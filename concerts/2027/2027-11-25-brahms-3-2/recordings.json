@@ -1,0 +1,707 @@
+{
+  "researched_at": "2026-10-15T13:07:51+00:00",
+  "program_hash": "755dd64c1ba7a506",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "Johannes Brahms",
+        "title": "Symphony No. 3",
+        "key": "F major",
+        "catalogue_no": "Op. 90",
+        "version": "完整四乐章管弦乐原作，1883年；依据所给节目推定。",
+        "movements": [
+          "Allegro con brio",
+          "Andante",
+          "Poco allegretto",
+          "Allegro"
+        ],
+        "typical_duration_min": [
+          33,
+          42
+        ],
+        "version_notes": "节目未确认具体校订版及第一乐章呈示部是否反复。省略该反复会缩短数分钟，但不等于缺少乐章；速度差异也很显著。未发现本场采用改编或特殊删节的证据，不能把推定写成已确认。",
+        "work": ""
+      },
+      "candidates": [
+        {
+          "conductor": "Otto Klemperer",
+          "orchestra": "Philharmonia Orchestra",
+          "soloists": [],
+          "label": "Warner Classics；原录音为 EMI",
+          "catalogue_no": "4043382",
+          "recorded": "1957-03-26至1957-03-27",
+          "venue": "Kingsway Hall, London",
+          "release_title": "Brahms: Symphonies, Overtures, Ein Deutsches Requiem",
+          "why": "据两篇专业比较综述的评价，我把它列为首选：分置小提琴、鲜明木管和清楚线条，适合反复追踪声部关系；我未完整试听本录音。Williams首推此版，Osborne则偏爱下一名Abbado，因此这不是评论界的一致排名，而是我针对你的复听目标作出的选择。代价是较有棱角的历史录音质感和偏古典的表达重心。",
+          "sources": [
+            {
+              "title": "Brahms Symphony No. 3: a guide to his most enigmatic symphony and its best recordings",
+              "url": "https://www.classical-music.com/features/recordings/brahms-symphony-3",
+              "publication": "BBC Music Magazine / Classical Music",
+              "critic": "Terry Williams",
+              "kind": "comparative survey",
+              "judgement": "首选1957年录音，肯定分置小提琴、木管表现及清晰而深情的诠释。"
+            },
+            {
+              "title": "Brahms's Symphony No 3: a guide to the best recordings",
+              "url": "https://www.gramophone.co.uk/features/article/brahms-s-symphony-no-3-a-guide-to-the-best-recordings",
+              "publication": "Gramophone",
+              "critic": "Richard Osborne",
+              "kind": "comparative survey",
+              "judgement": "将此版列为线条清晰、直接有力的典范，并推荐给偏重古典结构的听者。"
+            },
+            {
+              "title": "Brahms: Symphonies, Overtures, Ein Deutsches Requiem",
+              "url": "https://www.warnerclassics.com/release/brahms-symphonies-overtures-ein-deutsches-requiem",
+              "publication": "Warner Classics",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认2013年再版、演出阵容及CD条码5099940433820。"
+            },
+            {
+              "title": "Klemperer conducts the Brahms Symphonies — recording documentation",
+              "url": "https://www.pristineclassical.com/products/pabx027",
+              "publication": "Pristine Classical",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "同一1957年录音的再版资料确认第三交响曲录于3月26至27日、Kingsway Hall；此处不推荐其另行处理的母带。"
+            }
+          ],
+          "completeness_risk": "低。完整四乐章，约37分钟；Williams明确确认保留第一乐章呈示部反复。选择1957年录音，避免误选1971年音乐会版本。",
+          "spotify_queries": [
+            "Brahms Symphony 3 Klemperer Philharmonia",
+            "Klemperer Brahms Symphonies Warner 1957"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "Gramophone"
+          ]
+        },
+        {
+          "conductor": "Claudio Abbado",
+          "orchestra": "Berliner Philharmoniker",
+          "soloists": [],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "429 765-2",
+          "recorded": "1989-09",
+          "venue": "Philharmonie, Berlin",
+          "release_title": "Brahms: Symphony No. 3; Tragic Overture; Schicksalslied",
+          "why": "Osborne认为它兼具推进力与表达力，Williams也肯定其透明度和管弦乐分量；我未完整试听本录音。相较下一名Chailly，我更看重两篇比较综述对这一具体第三交响曲录音的共同支持，适合从情绪冲力逐渐听入结构。代价是它保留大乐队的厚度，声部位置不如第一名分置小提琴的呈现那样鲜明。",
+          "sources": [
+            {
+              "title": "Brahms's Symphony No 3: a guide to the best recordings",
+              "url": "https://www.gramophone.co.uk/features/article/brahms-s-symphony-no-3-a-guide-to-the-best-recordings",
+              "publication": "Gramophone",
+              "critic": "Richard Osborne",
+              "kind": "comparative survey",
+              "judgement": "列为单碟首选，尤其赞赏推进力、表达力与乐队演奏。"
+            },
+            {
+              "title": "Brahms Symphony No. 3: a guide to his most enigmatic symphony and its best recordings",
+              "url": "https://www.classical-music.com/features/recordings/brahms-symphony-3",
+              "publication": "BBC Music Magazine / Classical Music",
+              "critic": "Terry Williams",
+              "kind": "comparative survey",
+              "judgement": "肯定1989年版兼具透明织体与大乐队力度。"
+            },
+            {
+              "title": "Brahms: Symphony No. 3 — DG 4297652",
+              "url": "https://www.prestomusic.com/classical/products/7930861--brahms-symphony-no-3",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "仅采用发行及曲目元数据：确认目录号、1989年9月录音、柏林Philharmonie及完整四乐章。"
+            }
+          ],
+          "completeness_risk": "低。目录列齐四乐章，约37分27秒；本项限定1989年柏林爱乐录音。",
+          "spotify_queries": [
+            "Brahms Symphony 3 Abbado Berlin 1989",
+            "Abbado Brahms Tragic Overture Schicksalslied"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "Gramophone"
+          ]
+        },
+        {
+          "conductor": "Riccardo Chailly",
+          "orchestra": "Gewandhausorchester Leipzig",
+          "soloists": [],
+          "label": "Decca",
+          "catalogue_no": "478 5344；同录音再版478 7471",
+          "recorded": "2012-05",
+          "venue": "Gewandhaus, Leipzig",
+          "release_title": "Brahms: The Symphonies — Orchestral Works",
+          "why": "MacDonald特别肯定第三交响曲首乐章展开部的奔放，同时认为整套始终掌握结构；这使它适合听动机如何在紧张推进中变化，我未完整试听本录音。Gramophone的年度录音奖支持其整体成就，但奖项针对全套，不能直接证明第三交响曲优于前两名。它提供鲜明、紧凑的另一种理解，代价是较少停驻和舒展的空间。",
+          "sources": [
+            {
+              "title": "Brahms: The Symphonies",
+              "url": "https://www.classical-music.com/reviews/orchestral/brahms-symphonies-orchestral-dec-13",
+              "publication": "BBC Music Magazine",
+              "critic": "Calum MacDonald",
+              "kind": "review",
+              "judgement": "赞赏结构掌握与戏剧性，特别指出第三交响曲首乐章展开部的奔放。"
+            },
+            {
+              "title": "Gramophone Classical Music Awards 2014 — Recording of the Year",
+              "url": "https://www.gramophone.co.uk/awards/gramophone-classical-music-awards-2014",
+              "publication": "Gramophone",
+              "critic": "Gramophone评审团",
+              "kind": "award",
+              "judgement": "这套包含第三交响曲的莱比锡全集获2014年度录音奖；奖项评价对象为整套。"
+            },
+            {
+              "title": "Brahms The Symphonies / Riccardo Chailly",
+              "url": "https://www.deccaclassics.com/en/catalogue/products/brahms-the-symphonies-riccardo-chailly-11682",
+              "publication": "Decca Classics",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认莱比锡演出阵容及2013年发行，区别于Chailly早年的阿姆斯特丹全集。"
+            },
+            {
+              "title": "Brahms: The Symphonies — 4787471",
+              "url": "https://www.prestomusic.com/classical/products/8042086--brahms-the-symphonies",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "仅采用元数据：第三交响曲录于2012年5月、Gewandhaus，四乐章合计约34分20秒。"
+            }
+          ],
+          "completeness_risk": "低。目录列齐四乐章；约34分钟不能单独作为删节证据。录音年为2012年，2013年是首发年。",
+          "spotify_queries": [
+            "Brahms Symphony 3 Chailly Gewandhaus",
+            "Chailly Brahms The Symphonies Leipzig 2013"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "Gramophone"
+          ]
+        }
+      ],
+      "leads": [],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Otto Klemperer / Philharmonia Orchestra / Warner Classics；原录音为 EMI",
+        "why": "据两篇专业比较综述的评价，我把它列为首选：分置小提琴、鲜明木管和清楚线条，适合反复追踪声部关系；我未完整试听本录音。Williams首推此版，Osborne则偏爱下一名Abbado，因此这不是评论界的一致排名，而是我针对你的复听目标作出的选择。代价是较有棱角的历史录音质感和偏古典的表达重心。",
+        "sources": [
+          {
+            "title": "Brahms Symphony No. 3: a guide to his most enigmatic symphony and its best recordings",
+            "url": "https://www.classical-music.com/features/recordings/brahms-symphony-3",
+            "publication": "BBC Music Magazine / Classical Music",
+            "critic": "Terry Williams",
+            "kind": "comparative survey",
+            "judgement": "首选1957年录音，肯定分置小提琴、木管表现及清晰而深情的诠释。"
+          },
+          {
+            "title": "Brahms's Symphony No 3: a guide to the best recordings",
+            "url": "https://www.gramophone.co.uk/features/article/brahms-s-symphony-no-3-a-guide-to-the-best-recordings",
+            "publication": "Gramophone",
+            "critic": "Richard Osborne",
+            "kind": "comparative survey",
+            "judgement": "将此版列为线条清晰、直接有力的典范，并推荐给偏重古典结构的听者。"
+          },
+          {
+            "title": "Brahms: Symphonies, Overtures, Ein Deutsches Requiem",
+            "url": "https://www.warnerclassics.com/release/brahms-symphonies-overtures-ein-deutsches-requiem",
+            "publication": "Warner Classics",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认2013年再版、演出阵容及CD条码5099940433820。"
+          },
+          {
+            "title": "Klemperer conducts the Brahms Symphonies — recording documentation",
+            "url": "https://www.pristineclassical.com/products/pabx027",
+            "publication": "Pristine Classical",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "同一1957年录音的再版资料确认第三交响曲录于3月26至27日、Kingsway Hall；此处不推荐其另行处理的母带。"
+          }
+        ],
+        "album": {
+          "id": "27lBCPCSECxcx4dYZhSVKx",
+          "name": "Brahms: Symphonies - Ein deutsches Requiem (Klemperer Legacy)",
+          "release_date": "2013-01-04",
+          "artists": [
+            "Johannes Brahms",
+            "Otto Klemperer"
+          ],
+          "url": "https://open.spotify.com/album/27lBCPCSECxcx4dYZhSVKx"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:2v5QnUkJXwAvEFZB8YMNUr",
+            "name": "Brahms: Symphony No. 3 in F Major, Op. 90: I. Allegro con brio",
+            "disc": 2,
+            "track": 5,
+            "duration_ms": 784333,
+            "artists": [
+              "Johannes Brahms",
+              "Philharmonia Orchestra",
+              "Otto Klemperer"
+            ]
+          },
+          {
+            "uri": "spotify:track:6wL7QlvMKkMCzOUBc4JsVK",
+            "name": "Brahms: Symphony No. 3 in F Major, Op. 90: II. Andante",
+            "disc": 2,
+            "track": 6,
+            "duration_ms": 497093,
+            "artists": [
+              "Johannes Brahms",
+              "Philharmonia Orchestra",
+              "Otto Klemperer"
+            ]
+          },
+          {
+            "uri": "spotify:track:4rlCth52PSO2sIsfAzsTVW",
+            "name": "Brahms: Symphony No. 3 in F Major, Op. 90: III. Poco allegretto",
+            "disc": 2,
+            "track": 7,
+            "duration_ms": 372333,
+            "artists": [
+              "Johannes Brahms",
+              "Philharmonia Orchestra",
+              "Otto Klemperer"
+            ]
+          },
+          {
+            "uri": "spotify:track:0eoHSK23DZeyYoaCK5c70x",
+            "name": "Brahms: Symphony No. 3 in F Major, Op. 90: IV. Allegro",
+            "disc": 2,
+            "track": 8,
+            "duration_ms": 554240,
+            "artists": [
+              "Johannes Brahms",
+              "Philharmonia Orchestra",
+              "Otto Klemperer"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Allegro con brio",
+            "tracks": [
+              [
+                2,
+                5
+              ]
+            ]
+          },
+          {
+            "section": "Andante",
+            "tracks": [
+              [
+                2,
+                6
+              ]
+            ]
+          },
+          {
+            "section": "Poco allegretto",
+            "tracks": [
+              [
+                2,
+                7
+              ]
+            ]
+          },
+          {
+            "section": "Allegro",
+            "tracks": [
+              [
+                2,
+                8
+              ]
+            ]
+          }
+        ],
+        "total_min": 36.8,
+        "match_reason": "所给候选中，2013年《Brahms: Symphonies - Ein deutsches Requiem (Klemperer Legacy)》与指定再版对应；四轨均明确标示指定指挥和乐团，完整覆盖Op. 90四乐章，依序共36分47秒。候选元数据未直接显示录音日期、场地或目录号，1957年场次的判断依据所给再版身份资料。",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Otto Klemperer / Philharmonia Orchestra / Warner Classics；原录音为 EMI",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null,
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-10-15T13:07:51+00:00"
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Johannes Brahms",
+        "title": "Piano Concerto No. 2",
+        "key": "B-flat major",
+        "catalogue_no": "Op. 83",
+        "version": "完整四乐章钢琴与管弦乐队原作，1881年；依据所给节目推定。",
+        "movements": [
+          "Allegro non troppo",
+          "Allegro appassionato",
+          "Andante",
+          "Allegretto grazioso"
+        ],
+        "typical_duration_min": [
+          45,
+          53
+        ],
+        "version_notes": "第二乐章谐谑曲属于完整作品，不能因常见协奏曲只有三乐章而省去。本清单采用通行钢琴与乐队原作；历史钢琴或现代钢琴属于演奏媒介差异，不自动构成另一作品版本。速度、停顿及现场掌声会影响总时长；节目未确认特殊校订、改编或删节。",
+        "work": ""
+      },
+      "candidates": [
+        {
+          "conductor": "Eugen Jochum",
+          "orchestra": "Berliner Philharmoniker",
+          "soloists": [
+            "Emil Gilels",
+            "Ottomar Borwitzky"
+          ],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "447 446-2",
+          "recorded": "1972-06",
+          "venue": "Jesus-Christus-Kirche, Berlin",
+          "release_title": "Brahms: The Piano Concertos; Fantasien, Op. 116",
+          "why": "Levi肯定其慢乐章的色彩与强度，以及终乐章欢悦下的忧郁，Clements也把这套录音视为标杆；我未完整试听本录音。相较下一名Schiff，我优先选择评论所支持的情感跨度，让你反复辨认同一段音乐中并存的情绪，而不只听见雄伟或温柔。代价是尺度宽广，Andante约14分钟；若你更在意即时辨清乐队细部，第二名值得紧接着比较。",
+          "sources": [
+            {
+              "title": "Brahms: Piano Concerto No. 2; Four Piano Pieces, Op. 119",
+              "url": "https://www.classical-music.com/miscellaneous/brahms-252",
+              "publication": "BBC Music Magazine",
+              "critic": "Erik Levi",
+              "kind": "review",
+              "judgement": "比较Hamelin与Gilels的第二协奏曲，仍首推Gilels／Jochum，强调情感色彩及终乐章潜在的忧郁。"
+            },
+            {
+              "title": "Hough／Wigglesworth：勃拉姆斯两首钢琴协奏曲评论",
+              "url": "https://www.theguardian.com/music/2013/dec/04/brahms-piano-concertos-1-and-2-review",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "认为Gilels／Jochum这对录音尚未被超越。"
+            },
+            {
+              "title": "The Originals — Deutsche Grammophon官方说明书，卷11–12",
+              "url": "https://static.qobuz.com/goodies/90/000060709.pdf",
+              "publication": "Deutsche Grammophon，说明书由Qobuz托管",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认Gilels、Jochum、柏林爱乐，1972年6月Jesus-Christus-Kirche录音及第二协奏曲四乐章。"
+            },
+            {
+              "title": "Piano Concertos Nos. 1 & 2 — DG 4474462",
+              "url": "https://www.prestomusic.com/classical/products/7930697--piano-concertos-nos-1-2",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "仅采用发行元数据：确认4474462再版及Andante大提琴独奏Ottomar Borwitzky。"
+            }
+          ],
+          "completeness_risk": "低。完整四乐章，约52分钟；长于其他候选主要来自速度与慢乐章尺度。不要误选Gilels与Reiner合作的另一录音。",
+          "spotify_queries": [
+            "Brahms Piano Concerto 2 Gilels Jochum",
+            "Gilels Jochum Brahms Piano Concertos Fantasien"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        },
+        {
+          "conductor": "András Schiff，钢琴兼领奏；无另设指挥",
+          "orchestra": "Orchestra of the Age of Enlightenment",
+          "soloists": [
+            "András Schiff"
+          ],
+          "label": "ECM New Series",
+          "catalogue_no": "ECM 2690/91；国际发行号485 5770",
+          "recorded": "2019-12",
+          "venue": "Abbey Road Studios, London",
+          "release_title": "Johannes Brahms: Piano Concertos",
+          "why": "Gramophone肯定其鲜活表现，Weininger的评论导语也认为它兼具活力、优雅与亲密感；我未完整试听本录音。结合Clements对第二协奏曲透明度的肯定，我把它放在Freire之前，作为追踪钢琴与乐队互相回应的选择，而不是因古乐器身份加分。代价是历史钢琴及乐队的音色尺度不同于前后两版；希望体验厚重、宽广钢琴音响时，第一名更合适。",
+          "sources": [
+            {
+              "title": "Schiff／OAE：勃拉姆斯两首钢琴协奏曲评论",
+              "url": "https://www.theguardian.com/music/2021/jun/03/brahms-piano-concertos-nos-1-2-schiff-oae-review",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "认为第二协奏曲透明而不夸张，属于近年一流版本。"
+            },
+            {
+              "title": "The Best Classical Albums of 2021 — Brahms Piano Concertos",
+              "url": "https://www.gramophone.co.uk/features/article/the-best-classical-albums-of-2021",
+              "publication": "Gramophone",
+              "critic": "Gramophone编辑部",
+              "kind": "award",
+              "judgement": "将此录音收入年度Editor's Choice汇选，肯定优美演奏与令人信服的新鲜感。"
+            },
+            {
+              "title": "A pianist comes around on period instruments",
+              "url": "https://artdaily.com/news/136362/A-pianist-comes-around-on-period-instruments",
+              "publication": "The New York Times / NYT News Service，ArtDaily转载",
+              "critic": "David Weininger",
+              "kind": "review",
+              "judgement": "评论导语肯定这套录音的活力、优雅和亲密尺度；后续访谈中的演奏者自述不计作独立乐评。"
+            },
+            {
+              "title": "Johannes Brahms: Piano Concertos",
+              "url": "https://ecmrecords.com/product/johannes-brahms-piano-concertos-andras-schiff-orchestra-of-the-age-of-enlightenment/",
+              "publication": "ECM Records",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "仅用于确认目录号、2019年12月Abbey Road录音、历史钢琴及四乐章曲目，不以厂牌转载乐评充数。"
+            }
+          ],
+          "completeness_risk": "低。完整四乐章，约47分35秒；2021年为发行年。历史乐器演奏不是双钢琴缩编，也不是节选。",
+          "spotify_queries": [
+            "Brahms Piano Concertos Schiff Enlightenment",
+            "Andras Schiff Brahms ECM 2690"
+          ],
+          "professional_sources": [
+            "Gramophone",
+            "The Guardian"
+          ]
+        },
+        {
+          "conductor": "Riccardo Chailly",
+          "orchestra": "Gewandhausorchester Leipzig",
+          "soloists": [
+            "Nelson Freire"
+          ],
+          "label": "Decca",
+          "catalogue_no": "475 7637；同录音豪华数字版475 7755",
+          "recorded": "2005-11",
+          "venue": "Gewandhaus, Leipzig",
+          "release_title": "Brahms: The Piano Concertos",
+          "why": "MacDonald称赞乐句塑形和清楚织体，却认为戏剧锋芒不足；Clements更肯定其想象力与活力，Gramophone则授予整套年度录音奖，我未完整试听本录音。它适合沿着抒情乐句听懂大型段落如何连接，但这些分歧使我把它排在情感层次更受推崇的Gilels和对话更透明的Schiff之后。这里的代价是可能过于从容，而不是技术或录音清晰度不足。",
+          "sources": [
+            {
+              "title": "Brahms: Piano Concerto No. 1; Piano Concerto No. 2",
+              "url": "https://www.classical-music.com/miscellaneous/brahms-247",
+              "publication": "BBC Music Magazine",
+              "critic": "Calum MacDonald",
+              "kind": "review",
+              "judgement": "赞赏深思熟虑的抒情、乐句塑形和清晰织体，但批评戏剧危险感不足；批评尤其针对第一协奏曲。"
+            },
+            {
+              "title": "Freire／Chailly：勃拉姆斯两首钢琴协奏曲评论",
+              "url": "https://www.theguardian.com/music/2006/jun/16/classicalmusicandopera.shopping",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "肯定想象力及第二协奏曲谐谑曲的活力。"
+            },
+            {
+              "title": "Gramophone Awards 2007 — Concerto, Recording of the Year",
+              "url": "https://www.gramophone.co.uk/awards/gramophone-classical-music-awards-2007/concerto-recording-of-the-year",
+              "publication": "Gramophone",
+              "critic": "Gramophone评审团",
+              "kind": "award",
+              "judgement": "4757637两首协奏曲套装获协奏曲奖及年度录音奖；不能将套装奖项直接等同于第二协奏曲的单独排名。"
+            },
+            {
+              "title": "Brahms The Piano Concertos / Freire",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/brahms-the-piano-concertos-freire-9502",
+              "publication": "Universal Music / Decca",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认Freire、Chailly、莱比锡乐团、Decca厂牌及4757755数字版。"
+            },
+            {
+              "title": "Brahms: The Piano Concertos — Deluxe digital version",
+              "url": "https://www.prestomusic.com/classical/products/8052220---brahms-the-piano-concertos-deluxe-digital-version",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "仅采用元数据：第二协奏曲录于2005年11月、Gewandhaus，四乐章合计约48分31秒。"
+            }
+          ],
+          "completeness_risk": "低。完整四乐章，约49分钟。豪华数字版另附钢琴小品，不属于协奏曲第五乐章；同套第一协奏曲录于2006年，不能混作本曲录音年。",
+          "spotify_queries": [
+            "Brahms Piano Concerto 2 Freire Chailly",
+            "Nelson Freire Brahms Piano Concertos Gewandhaus"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "Gramophone",
+            "The Guardian"
+          ]
+        }
+      ],
+      "leads": [],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Eugen Jochum / Berliner Philharmoniker / Emil Gilels, Ottomar Borwitzky / Deutsche Grammophon",
+        "why": "Levi肯定其慢乐章的色彩与强度，以及终乐章欢悦下的忧郁，Clements也把这套录音视为标杆；我未完整试听本录音。相较下一名Schiff，我优先选择评论所支持的情感跨度，让你反复辨认同一段音乐中并存的情绪，而不只听见雄伟或温柔。代价是尺度宽广，Andante约14分钟；若你更在意即时辨清乐队细部，第二名值得紧接着比较。",
+        "sources": [
+          {
+            "title": "Brahms: Piano Concerto No. 2; Four Piano Pieces, Op. 119",
+            "url": "https://www.classical-music.com/miscellaneous/brahms-252",
+            "publication": "BBC Music Magazine",
+            "critic": "Erik Levi",
+            "kind": "review",
+            "judgement": "比较Hamelin与Gilels的第二协奏曲，仍首推Gilels／Jochum，强调情感色彩及终乐章潜在的忧郁。"
+          },
+          {
+            "title": "Hough／Wigglesworth：勃拉姆斯两首钢琴协奏曲评论",
+            "url": "https://www.theguardian.com/music/2013/dec/04/brahms-piano-concertos-1-and-2-review",
+            "publication": "The Guardian",
+            "critic": "Andrew Clements",
+            "kind": "review",
+            "judgement": "认为Gilels／Jochum这对录音尚未被超越。"
+          },
+          {
+            "title": "The Originals — Deutsche Grammophon官方说明书，卷11–12",
+            "url": "https://static.qobuz.com/goodies/90/000060709.pdf",
+            "publication": "Deutsche Grammophon，说明书由Qobuz托管",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认Gilels、Jochum、柏林爱乐，1972年6月Jesus-Christus-Kirche录音及第二协奏曲四乐章。"
+          },
+          {
+            "title": "Piano Concertos Nos. 1 & 2 — DG 4474462",
+            "url": "https://www.prestomusic.com/classical/products/7930697--piano-concertos-nos-1-2",
+            "publication": "Presto Music",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "仅采用发行元数据：确认4474462再版及Andante大提琴独奏Ottomar Borwitzky。"
+          }
+        ],
+        "album": {
+          "id": "4cVEYosgHYCHMxYWX94uz4",
+          "name": "Brahms: The Piano Concertos; Fantasias Op. 116",
+          "release_date": "1995",
+          "artists": [
+            "Johannes Brahms",
+            "Emil Gilels",
+            "Berliner Philharmoniker",
+            "Eugen Jochum"
+          ],
+          "url": "https://open.spotify.com/album/4cVEYosgHYCHMxYWX94uz4"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:1bzn80hKIJvVBsb2YslDCx",
+            "name": "Piano Concerto No. 2 in B-Flat Major, Op. 83: I. Allegro non troppo",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 1097720,
+            "artists": [
+              "Johannes Brahms",
+              "Emil Gilels",
+              "Berliner Philharmoniker",
+              "Eugen Jochum"
+            ]
+          },
+          {
+            "uri": "spotify:track:4KpGzcFVGo7BsNxzbbNU3G",
+            "name": "Piano Concerto No. 2 in B-Flat Major, Op. 83: II. Allegro appassionato",
+            "disc": 1,
+            "track": 5,
+            "duration_ms": 570613,
+            "artists": [
+              "Johannes Brahms",
+              "Emil Gilels",
+              "Berliner Philharmoniker",
+              "Eugen Jochum"
+            ]
+          },
+          {
+            "uri": "spotify:track:3uSmGrhD1P6Vc9sw9vcSqg",
+            "name": "Piano Concerto No. 2 in B-Flat Major, Op. 83: III. Andante - Più adagio",
+            "disc": 1,
+            "track": 6,
+            "duration_ms": 844093,
+            "artists": [
+              "Johannes Brahms",
+              "Emil Gilels",
+              "Ottomar Borwitzky",
+              "Berliner Philharmoniker",
+              "Eugen Jochum"
+            ]
+          },
+          {
+            "uri": "spotify:track:3AtbOTmwFo6chDnBIhQhs1",
+            "name": "Piano Concerto No. 2 in B-Flat Major, Op. 83: IV. Allegretto grazioso - Un poco più presto",
+            "disc": 1,
+            "track": 7,
+            "duration_ms": 586693,
+            "artists": [
+              "Johannes Brahms",
+              "Emil Gilels",
+              "Berliner Philharmoniker",
+              "Eugen Jochum"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Allegro non troppo",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          },
+          {
+            "section": "Allegro appassionato",
+            "tracks": [
+              [
+                1,
+                5
+              ]
+            ]
+          },
+          {
+            "section": "Andante",
+            "tracks": [
+              [
+                1,
+                6
+              ]
+            ]
+          },
+          {
+            "section": "Allegretto grazioso",
+            "tracks": [
+              [
+                1,
+                7
+              ]
+            ]
+          }
+        ],
+        "total_min": 51.7,
+        "match_reason": "专辑标题及全部指定演奏者吻合，Ottomar Borwitzky列于第三乐章。第4至7轨按序构成Op. 83完整四乐章，总时长51:37；排除第一协奏曲和Op. 116。所给Spotify元数据未显示厂牌、目录号、录音日期或场地。",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Eugen Jochum / Berliner Philharmoniker / Emil Gilels, Ottomar Borwitzky / Deutsche Grammophon",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null,
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-10-15T13:08:55+00:00"
+    }
+  ],
+  "matched_at": "2026-10-15T13:10:06+00:00"
+}

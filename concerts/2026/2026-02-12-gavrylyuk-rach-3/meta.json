@@ -1,0 +1,22 @@
+{
+  "tagline_en": "A piano that longs to sing, a mermaid who surrenders her voice, and two extraordinary journeys through love and longing.",
+  "tagline_zh": "一架渴望歌唱的钢琴，一位献出自己声音的美人鱼，两段穿越爱与渴望的非凡旅程。",
+  "people": [
+    {
+      "name": "Giordano Bellincampi",
+      "bio_en": "Born in Rome in 1965, Giordano Bellincampi studied trombone and conducting at the Royal Danish Academy of Music. His career spans the concert hall and the opera house, including principal conductorships with the Duisburg Philharmonic and Milan's I Pomeriggi Musicali.",
+      "bio_zh": "吉奥达诺·贝林坎皮于1965年出生于罗马，曾在丹麦皇家音乐学院学习长号与指挥。他的职业生涯横跨音乐厅与歌剧院，曾担任杜伊斯堡爱乐乐团和米兰音乐午后乐团的首席指挥。"
+    },
+    {
+      "name": "Alexander Gavrylyuk",
+      "bio_en": "Born in Ukraine in 1984, Australian pianist Alexander Gavrylyuk began studying piano at seven and gave his first concerto performance at nine. His 2017 BBC Proms debut with Rachmaninov's Piano Concerto No.3 earned exceptional critical acclaim.",
+      "bio_zh": "澳大利亚钢琴家亚历山大·加夫里柳克于1984年出生于乌克兰，七岁开始学习钢琴，九岁首次登台演奏协奏曲。2017年，他以拉赫玛尼诺夫第三钢琴协奏曲首次亮相BBC逍遥音乐节，赢得了评论界的高度赞誉。"
+    },
+    {
+      "name": "Vincent Hardaker",
+      "bio_en": "New Zealand conductor Vincent Hardaker studied conducting and viola at the New Zealand School of Music before studying conducting with Giordano Bellincampi and Michael Schønwandt at the Royal Danish Academy of Music. He was New Zealand's inaugural Assistant Conductor in Residence and subsequently became Resident Conductor of the Auckland Philharmonia Orchestra.",
+      "bio_zh": "新西兰指挥家文森特·哈达克曾在新西兰音乐学院学习指挥与中提琴，随后进入丹麦皇家音乐学院，师从吉奥达诺·贝林坎皮和米夏埃尔·申万特学习指挥。他是新西兰首位驻团助理指挥，随后担任奥克兰爱乐乐团驻团指挥。"
+    }
+  ],
+  "canonical_language": "en"
+}

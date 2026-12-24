@@ -1,0 +1,449 @@
+{
+  "concert_id": "2027-11-11-romantic-bruckner",
+  "files": {
+    "research.md": {
+      "source_sha256": "e80728efd7da1b45167355154790ca87c9d404c2848fe9e2bd820aa379b01fdd",
+      "blocks": [
+        {
+          "source_sha256": "915becbbec2041c11111b8eb90ff022a69fb21ed533ab3b029d6217f348bcba2",
+          "source": "## 1. 瓦格纳《纽伦堡的名歌手》前奏曲 · Wagner — Die Meistersinger: Prelude",
+          "text": "## 1. Wagner — Die Meistersinger: Prelude"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "243b085e7883582b73acdd1bf9bdac80fbc3e21533a122ffaff12ce1fb1639cc",
+          "source": "瓦格纳（Richard Wagner，1813—1883）最令人惊叹的本领，是让管弦乐拥有记忆：人物还未开口，乐队已经透露他的渴望；舞台上的事情过去了，音乐仍在追问它的意义。写《纽伦堡的名歌手》（Die Meistersinger von Nürnberg）时，他已深入《尼伯龙根的指环》（Der Ring des Nibelungen）的庞大世界，却暂时放下诸神与英雄，转向一座住着鞋匠、金匠、学徒与歌唱家的城市。这是他成熟时期唯一的喜歌剧，也是他关于艺术如何进入日常生活的一次深情想象。[2]",
+          "text": "Richard Wagner’s (1813–1883) most astonishing gift was giving the orchestra a memory: before a character speaks, the orchestra reveals a longing; after an event onstage, music continues questioning its meaning. Writing Die Meistersinger von Nürnberg, he was already deep in the vast world of Der Ring des Nibelungen, but temporarily set aside gods and heroes for a city of cobblers, goldsmiths, apprentices and singers. His only mature comic opera is also an affectionate imagining of art entering everyday life.[2]"
+        },
+        {
+          "source_sha256": "bedf0bcee9ff6dbbde0ffdc1142b7923fc6d174d2a2aa2983a7efc164f22440d",
+          "source": "它的明亮尤其动人，因为瓦格纳刚刚写过《特里斯坦与伊索尔德》（Tristan und Isolde）。那里，欲望像黑夜中的潮水，永远找不到岸；这里，阳光照进街道，人们必须学习怎样共同生活。[4]",
+          "text": "Its brightness is especially moving because Wagner had just written Tristan und Isolde. There, desire is a tide in darkness that never finds a shore; here, sunlight enters streets and people must learn to live together.[4]"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "4405d9b8af6e0f00bc9aa30e396e0d38c0ba5ad8b2ec423a9460420b938d9ec4",
+          "source": "故事的种子早在1845年便已出现，真正展开却要等到1860年代。瓦格纳经历了德累斯顿起义后的流亡，也不断面对作品难以上演、生活开支难以维持的困境。1861年，他向出版商弗朗茨·朔特（Franz Schott）提出一部大型喜歌剧，希望它比《指环》更容易登上现成的剧院舞台，也更容易为观众理解。这个看似务实的计划，最终长成了一部极其繁复的作品。[1]",
+          "text": "The story’s seed appeared in 1845, but its real unfolding waited until the 1860s. Wagner had experienced exile after the Dresden uprising and continued struggling to secure performances and meet living expenses. In 1861 he proposed a large comic opera to publisher Franz Schott, hoping it would be easier than the Ring to stage in existing theatres and for audiences to understand. This apparently practical plan ultimately grew into an immensely intricate work.[1]"
+        },
+        {
+          "source_sha256": "177abda336525562b492a8fd5c40b146d888fd8982910cfbb7d75d9022438f4d",
+          "source": "舞台设在十六世纪的纽伦堡。“名歌手”是有职业、有行规的市民艺术家，白天经营手艺，也认真研究怎样写诗、谱曲。年轻骑士瓦尔特·冯·施托尔青（Walther von Stolzing）带着未经规训的灵感进入他们的世界，爱上伊娃（Eva），也挑战了评判好音乐的旧办法。作品于是提出一个至今鲜活的问题：规则应该怎样帮助创造，又会在什么时候遮住耳朵？[3]",
+          "text": "The setting is sixteenth-century Nuremberg. The “Mastersingers” are citizen artists with trades and guild rules, practising crafts by day while seriously studying poetry and composition. Young knight Walther von Stolzing enters their world with untutored inspiration, falls in love with Eva and challenges old methods of judging good music. The work poses a still-living question: how should rules help creation, and when do they obstruct our ears?[3]"
+        },
+        {
+          "source_sha256": "c42ede478e4eca8d8b355dda830b0eaae11625aa03518475cc4e0f1b39632b94",
+          "source": "前奏曲比整部歌剧更早走到听众面前。1862年11月1日，瓦格纳亲自在莱比锡指挥它；歌剧则到1868年6月21日才在慕尼黑首演，由汉斯·冯·彪罗（Hans von Bülow）执棒，获得热烈成功。[1][2]",
+          "text": "The prelude reached listeners before the complete opera. Wagner conducted it himself in Leipzig on 1 November 1862; the opera premiered in Munich on 21 June 1868 under Hans von Bülow, to enthusiastic success.[1][2]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "6e299917337b1f30a2905f9fddbb71e82b8946c60a4454fdacdc1c1f7b5e14f6",
+          "source": "瓦格纳后来回忆，在从威尼斯前往维也纳的旅途中，前奏曲辉煌的Ｃ大调构想突然清晰地浮现。令人着迷的是，他先听见了这座城市的整体声音，随后才用多年时间，让其中的人物逐一获得生命。[2]",
+          "text": "Wagner later recalled the prelude’s radiant C major conception suddenly becoming clear on a journey from Venice to Vienna. Fascinatingly, he first heard the city’s collective sound, then spent years bringing its individual inhabitants to life.[2]"
+        },
+        {
+          "source_sha256": "19e663e8af6796b1397018a9f82a92f675d4b9254ad4d2a7c49fb6834d9645bf",
+          "source": "而歌剧最动人的人物，是鞋匠兼诗人汉斯·萨克斯（Hans Sachs）。他有真实历史人物作为原型，在剧中既懂手艺，也懂人心。他听出了年轻人音乐里的价值，同时必须承认自己的失落，放下对伊娃的感情，帮助另一段爱情实现。喜剧的圆满，因此包含一个成年人安静而艰难的退让。[3]",
+          "text": "The opera’s most moving character is cobbler-poet Hans Sachs. Based on a real historical figure, he understands both craft and human feeling. He hears value in the young man’s music but must also acknowledge his own loss, relinquishing his feelings for Eva and helping another love succeed. The comedy’s happy conclusion therefore includes an adult’s quiet, difficult yielding.[3]"
+        },
+        {
+          "source_sha256": "4d7bd37c199bf03668b6b4126ea02d59e93d88c1c5d74165ae408f0d270be87b",
+          "source": "知道这一点，再听前奏曲的庆典气氛，就会感到其中多了一层温度：这座城市之所以能够欢庆，是因为有人愿意为新声音腾出位置。",
+          "text": "Knowing this lends warmth to the prelude’s festivities: the city can celebrate because someone is willing to make room for a new voice."
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "66d2deaa351c70df709082ef4d4c6c71ec9b15dc3817fa9359ac55f53aa97b6f",
+          "source": "开头几乎不作准备，乐队便以明亮的Ｃ大调推开大门。宽阔、步履整齐的旋律带着行会列队而来的庄重，四拍子的重心清楚可辨。可以先记住它的轮廓与分量：稍后，同一份威严会被音乐拿来开玩笑，也会成为结尾的重要支柱。[5]",
+          "text": "With almost no preparation, the orchestra throws the doors open in bright C major. A broad, orderly-stepping melody has the solemnity of guilds arriving in procession, its four-beat weight clearly audible. Remember its outline and substance: the same dignity will later become a musical joke and an important pillar of the ending.[5]"
+        },
+        {
+          "source_sha256": "1e7b1c21208b8d3fd4bdce8a45848673774d638c5c6dea39809871f22560b7f7",
+          "source": "接下来，把注意力放在旋律的“说话方式”上。庄重的步伐逐渐让位给更柔软、更舒展的歌唱，爱情的气息进入公共广场。弦乐的句子像终于找到机会说出的心事，线条向上伸展，呼吸也变得自由。瓦格纳在这里让两种性格相遇：一边讲究秩序与共同传统，一边急于表达个人的热情。[4]",
+          "text": "Next attend to how the melody “speaks”. Solemn steps gradually yield to softer, more expansive song; love enters the public square. String phrases resemble private thoughts finally finding an opportunity for expression, lines reaching upwards and breathing freely. Wagner brings two characters together: one values order and shared tradition, the other urgently wants to express personal passion.[4]"
+        },
+        {
+          "source_sha256": "4505ff519d73a3469e385ab11f4396cfab9fd0e5c19b3844cd21c0a979ab1afb",
+          "source": "中段的变化尤其值得等候。开头端正的材料被拆开，木管以短促、絮叨的语气接话，庄严忽然显出滑稽的一面。这些音乐与剧中拘泥规则的贝克梅瑟（Beckmesser）有关。听觉上的趣味在于，你刚刚尊敬过的姿态，现在居然会眨眼、会踉跄。[4]",
+          "text": "Wait especially for the central change. The opening’s upright material is broken apart and woodwind answer in short, chattering phrases, suddenly showing solemnity’s comic side. This music connects with the rule-bound Beckmesser. The listening pleasure is that a bearing we just respected can now wink and stumble.[4]"
+        },
+        {
+          "source_sha256": "8e2fdd2fb37c6869532f143734f3c41f85b96f05a13fcff52f24fad7db43a58e",
+          "source": "随后，前奏曲展示真正的绝技：几条已经听过的主要旋律同时出现，却仍保持各自的方向。这叫对位（counterpoint），意思是不同旋律一起行进，同时彼此容纳。可以先追随最熟悉的开头主题，再听上方仍在流动的歌唱，感受庆典般的铜管怎样把空间撑开。原来互不相让的声音，终于能够共处。[5]",
+          "text": "The prelude then demonstrates its true tour de force: several principal melodies already heard appear simultaneously, each retaining its direction. This is counterpoint: different melodies moving together and making room for one another. First follow the familiar opening theme, then the song still flowing above, feeling festive brass expand the space. Voices that originally refused to yield can finally coexist.[5]"
+        },
+        {
+          "source_sha256": "4e1eec4fcf1d3ffcc65bf2a8b5e30a2c77019a41f4b0375677ed35998b58dca0",
+          "source": "这段高潮需要清晰，也需要弹性。乐谱研究者埃贡·福斯（Egon Voss）指出，原稿中细致的力度与断奏记号，显示出比某些厚重演奏传统更轻盈、鲜活的音响理想。听见庄严之中的敏捷，便更容易听懂瓦格纳的喜剧感。[1]",
+          "text": "This climax needs clarity and flexibility. Score scholar Egon Voss notes that the manuscript’s detailed dynamic and staccato markings suggest a lighter, livelier sonic ideal than some weighty performing traditions. Hearing agility within solemnity makes Wagner’s comic sense easier to understand.[1]"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "06f50ecd69899b5b5e89ffb7cd7855ae110db23caad663b7f5c275e050041718",
+          "source": "指挥 Giordano Bellincampi 与这首前奏曲已有实际的舞台缘分：2019年，他曾在巴勒莫带领西西里交响乐团演出它。[6]",
+          "text": "Conductor Giordano Bellincampi already has a performance connection with this prelude: he led the Orchestra Sinfonica Siciliana in it in Palermo in 2019.[6]"
+        },
+        {
+          "source_sha256": "286a62d5bd4c87e713f088c817970d8374605802897873b6db08cad12cd753c3",
+          "source": "放在2027年11月11日这场音乐会的开头，它像一扇特别合适的大门：先让耳朵认识铜管的光泽、弦乐的歌唱，以及多条旋律同时活动的乐趣，再进入施特劳斯更机敏的独奏对话。到了布鲁克纳，最初这座热闹的城市，又将向森林与远方敞开。[7]",
+          "text": "At the opening of the 11 November 2027 concert, it is an especially fitting door: first acquainting our ears with brass lustre, string song and the pleasure of several active melodies together, then leading into Strauss’s nimbler solo exchanges. With Bruckner, this initial bustling city opens towards forests and distance.[7]"
+        },
+        {
+          "source_sha256": "f037ada3e998aaebc325fbf8f4192d88989f072e2f63bbaf70b5eabd92f80b3e",
+          "source": "## 2. 理查·施特劳斯《滑稽曲》 · R. Strauss — Burleske",
+          "text": "## 2. R. Strauss — Burleske"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "3cb359e3046c546aed29f09d5b5f556a31d5f91283f6fa45ec30e7ee478bce8b",
+          "source": "理查·施特劳斯（Richard Strauss，1864—1949）后来能用管弦乐描绘山峰、人物的自我想象，甚至一瞬间难以言说的心理变化。《滑稽曲》（Burleske）让我们遇见更年轻的他：二十一岁，才刚进入职业音乐生活，技术已经出众，自己的声音正急着冲出前辈的影子。[8][9]",
+          "text": "Richard Strauss (1864–1949) would later use the orchestra to depict mountains, characters’ self-images and even momentary, inexpressible psychological changes. Burleske introduces his younger self: 21, just entering professional musical life, already technically outstanding and eager for his own voice to escape his predecessors’ shadow.[8][9]"
+        },
+        {
+          "source_sha256": "699d9b70fe0417bfa59c5c92c99400ed67d0fa605b67e791bc5c968fcb13c513",
+          "source": "他的成长环境充满一种有趣的矛盾。父亲是慕尼黑著名的圆号演奏家，尊崇古典大师，厌恶瓦格纳，却又在瓦格纳歌剧首演中出色地演奏那些艰难的圆号声部。年轻的施特劳斯则越来越被这个新世界吸引。《滑稽曲》就写在他开始独立选择音乐道路的门槛上。[8]",
+          "text": "His upbringing held an intriguing contradiction. His father, a celebrated Munich horn player, revered Classical masters and detested Wagner, yet brilliantly played the difficult horn parts at Wagner opera premieres. Young Strauss was increasingly drawn towards this new world. Burleske was written on the threshold of his independent musical choices.[8]"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "99aeaa6c024567261a390d148aeb9520176aaa03e45f39aecda863984e6c3502",
+          "source": "1885—1886年，施特劳斯在迈宁根工作，跟随彪罗学习指挥。那里拥有一支训练精良的乐队，也是勃拉姆斯（Johannes Brahms）音乐的重要据点。每天的排练，使年轻人直接接触到乐谱怎样转化为声音，也让他看见作曲家的想象会给演奏者带来怎样的实际困难。[9][11]",
+          "text": "In 1885–1886 Strauss worked in Meiningen, studying conducting with Bülow. Its finely trained orchestra was also an important stronghold of Johannes Brahms’s music. Daily rehearsals brought the young musician directly into contact with scores becoming sound and showed him the practical difficulties a composer’s imagination could pose for performers.[9][11]"
+        },
+        {
+          "source_sha256": "e46dac9c247cad0870a8ea13984f9a3246650df797a56ee2ce4e6aef4614e524",
+          "source": "他为钢琴与乐队写下这部作品，原先称它为谐谑曲（Scherzo）；在给母亲的信中，也把它叫作自己的钢琴协奏曲。它确实承担着协奏曲的角色，却把通常分散在多个乐章里的炫技、歌唱、冲突与幽默，压进一个紧凑的单乐章结构。[10]",
+          "text": "He originally called this work for piano and orchestra a Scherzo; in a letter to his mother he also called it his piano concerto. It does fill a concerto’s role, but compresses virtuosity, song, conflict and humour usually spread across movements into a compact single movement.[10]"
+        },
+        {
+          "source_sha256": "d3bb1fe833bc88f59d494e744e62811f62ff4c48a15f75a0eb87d1e7b00ddd6f",
+          "source": "原本的独奏人选是彪罗。然而，这位以钢琴技巧闻名的导师拒绝了它。作品搁置数年，直到欧根·达尔贝（Eugen d’Albert）愿意接手。1890年6月21日，达尔贝在艾森纳赫担任独奏，施特劳斯亲自指挥首演；同场还首演了他的《死与净化》（Tod und Verklärung）。年轻时留下的一份作业，就这样与已经走向成熟的新作并肩登台。[9][11]",
+          "text": "The intended soloist was Bülow, but the mentor celebrated for pianistic technique refused it. The work lay aside for years until Eugen d’Albert accepted it. He played the premiere in Eisenach on 21 June 1890, with Strauss conducting; Tod und Verklärung (“Death and Transfiguration”) also premiered. A youthful assignment thus stood onstage beside a new work already moving towards maturity.[9][11]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "270239b617cd2758443ddc41751681f9ff3dd060088f9fcd85c4a9378abbe675",
+          "source": "彪罗的抱怨非常具体：几乎每一小节都要更换手的位置，难道真要花上好几个星期，专门练这样一首难缠的曲子？施特劳斯起初也被打击，觉得配器太满，钢琴写得太琐细。[11]",
+          "text": "Bülow’s complaint was specific: hand positions changed almost every bar; was he really to spend weeks practising such a troublesome piece? Strauss was initially discouraged too, finding the orchestration overfull and piano writing too fussy.[11]"
+        },
+        {
+          "source_sha256": "b1dd49373372c3bd08eb59c6b68e9c69d71abb3303a242bacefb9f8385247d41",
+          "source": "这件事到今天仍能引起钢琴家的共鸣。鲁道夫·布赫宾德（Rudolf Buchbinder）谈起《滑稽曲》时，承认它属于自己最难学习、最难掌握的作品之列。困难包括陌生的和声、节奏与键盘动作；更微妙的是，演奏者必须在处理这些困难时，仍然显得机灵、有趣。[12]",
+          "text": "Pianists still recognise the difficulty today. Rudolf Buchbinder has called Burleske one of the hardest works for him to learn and master. Its challenges include unfamiliar harmonies, rhythms and keyboard movements; subtler still, the performer must handle them while appearing nimble-witted and amusing.[12]"
+        },
+        {
+          "source_sha256": "1a6b2e1774c8982848def310e65ede8bb1f439196b70b933d7d5efeff44c2a80",
+          "source": "于是，“滑稽”成了一项严肃的挑战。手指忙得不可开交，音乐却要像一个反应极快的人，话锋轻轻一转，就让满屋子的气氛改变。",
+          "text": "“Burlesque” thus becomes a serious challenge. Fingers are frantically busy, yet the music must resemble someone whose reactions are so quick that a slight conversational turn changes the whole room’s atmosphere."
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "cd1ce63ece0b41f00c423f5fa6cbffacc02e0616898f58b6ba15f6fff0967272",
+          "source": "第一位开口的“独奏家”，其实是定音鼓。几颗有明确音高的鼓声，先把主题抛出来；乐队与钢琴随后进入，由它引发的材料还会不断回来。开场就值得把目光投向乐队后方，记住那种干燥、略带挑衅的声音。[13]",
+          "text": "The first “soloist” to speak is actually timpani. A few clearly pitched drum notes throw out the theme; orchestra and piano follow, and material arising from it keeps returning. Look towards the back of the orchestra immediately and remember that dry, slightly provocative sound.[13]"
+        },
+        {
+          "source_sha256": "f90a11eacbbcf17cd62f91855bc955f4cc9c07fa3147636cbc18bee9475d7757",
+          "source": "钢琴加入后，音乐迅速变得活跃。密集音群、大幅跳跃、突然改变的重音，使它仿佛随时准备从自己的句子里逃走。这里的切分（syncopation），也就是重音偏离原本预期的位置，会让三拍子的脚步不断产生错觉：身体刚找到平衡，音乐又把地板轻轻抽开。[9]",
+          "text": "When piano joins, the music rapidly grows active. Dense figures, wide leaps and suddenly displaced accents make it seem ready to escape its own sentences. Syncopation, accent shifting from its expected position, repeatedly creates illusions within the triple-metre steps: just as the body finds balance, the music gently pulls away the floor.[9]"
+        },
+        {
+          "source_sha256": "4ade92c4f9fb4c83339a803cdb2d74cfbac7fa5de3d24e03f814400d5b998c3c",
+          "source": "全曲有奏鸣曲式（sonata form）的骨架：不同性格的主题出现，进入变化与交锋，随后返回。不过，聆听时更容易抓住的是性情的转换。尖锐、急促的动作会忽然让位给宽阔的歌唱；三拍子的摆动，有时又自然舒展成圆舞曲。施特劳斯后来在《玫瑰骑士》（Der Rosenkavalier）中展现的舞蹈魅力，在这里已经露出年轻的神情。[11]",
+          "text": "The piece has a sonata-form skeleton: contrasting themes appear, undergo transformation and confrontation, then return. But shifts in temperament are easier to catch in listening. Sharp, urgent gestures suddenly yield to broad song; triple-metre swaying sometimes opens naturally into waltz. The dance charm Strauss later showed in Der Rosenkavalier already has a youthful face here.[11]"
+        },
+        {
+          "source_sha256": "686234b3b4dede75754858ed7bfe17af020d3b15cb3d2537cc27bbff2433144a",
+          "source": "这些抒情段落值得认真停留。旋律刚刚显得顽皮，下一刻却会变得真挚，甚至带一点柔软的伤感。布赫宾德特别谈到这种突然出现的歌唱性旋律：施特劳斯很懂得怎样在幽默之中，一下触动听众。[12]",
+          "text": "Linger in these lyrical passages. A melody may be mischievous one moment, sincere the next, even softly wistful. Buchbinder particularly discusses these suddenly appearing singing melodies: Strauss knows how to touch listeners abruptly within humour.[12]"
+        },
+        {
+          "source_sha256": "24eff80643a02f53997bb30cafbbf5e8a039867bc2ccf7ff7afa8cd67953e810",
+          "source": "进入钢琴较自由的华彩段（cadenza），可以听独奏怎样暂时把乐队的公共时间拉成个人的思绪：声音在不同音区盘旋，和声似乎停驻，装饰却仍在生长。它让炫技成为戏剧的一部分，也让全曲的呼吸有了伸缩。[11]",
+          "text": "In the freer piano cadenza, hear the solo temporarily stretch the orchestra’s public time into personal thought: sound circles through registers, harmony seems stationary while ornaments keep growing. Virtuosity becomes part of drama and the work’s breath gains elasticity.[11]"
+        },
+        {
+          "source_sha256": "5c09445306756a85c8fd8e2e80263c31b57de10c65261feb4d3e5a061fb76d36",
+          "source": "最后，请把耳朵一直留到最末。接近结尾，弦乐展开新的歌唱，钢琴以闪烁的琶音衬托；喧闹散去，定音鼓重新出现，最终留下孤零零的Ｄ音。最先讲话的角色，也拿到了最后一句。[13]",
+          "text": "Keep listening to the very end. Near the close, strings unfold a new song over glittering piano arpeggios; bustle fades, timpani reappear and finally leave an isolated D. The first character to speak also gets the last word.[13]"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "3be60925306d3fe0e25055012a8d440b4d66ca358ef4cfe4809ce878823c6c48",
+          "source": "独奏家 Andrea Lam 在访谈中谈过，她会离开钢琴，在散步时想象作曲家的声音世界；她也提醒自己，纸上看似固定的音符，原本是一个人向另一个人传递思想与感受的方式。[14]",
+          "text": "In an interview, soloist Andrea Lam described leaving the piano and imagining a composer’s sound world while walking; she also reminds herself that notes appearing fixed on paper were originally one person’s means of conveying thoughts and feelings to another.[14]"
+        },
+        {
+          "source_sha256": "8b64ca78df797be2ebad0b0ba348d164c14bcb3f9598897c8c919912734bdb03",
+          "source": "这样的理解与《滑稽曲》十分相配。它要求独奏家既有准确的身手，也能听见乐队的插话，及时回应其中的玩笑。Andrea Lam 长期演奏室内乐，曾担任克莱蒙特三重奏（Claremont Trio）的钢琴家，这份与伙伴共同塑造音乐的经验，为这首协奏作品提供了令人期待的切入点。[15]",
+          "text": "This understanding fits Burleske closely. It demands precise execution and an ear for orchestral interruptions, responding promptly to the jokes. A long-standing chamber musician and former pianist of the Claremont Trio, Lam brings experience of shaping music with partners, a promising entry into this concertante work.[15]"
+        },
+        {
+          "source_sha256": "7bafa67ec55487a4e4fa81db486fee1fef74152eb109078d72943477038fa69d",
+          "source": "夹在瓦格纳与布鲁克纳之间，《滑稽曲》使整晚的浪漫主义获得了年轻、灵动的身体：宏大的情感，也可以从一次抢话、一个舞步和一声鼓点里诞生。",
+          "text": "Between Wagner and Bruckner, Burleske gives the evening’s Romanticism a youthful, agile body: grand emotions can also arise from an interruption, a dance step and a drumbeat."
+        },
+        {
+          "source_sha256": "267181ea9838f356f83827a5de52437a272616b77a6aca21ed5db59361a2944a",
+          "source": "## 3. 布鲁克纳《第四交响曲“浪漫”》 · Bruckner — Symphony No.4 ‘Romantic’",
+          "text": "## 3. Bruckner — Symphony No.4 ‘Romantic’"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "497c9a22010170062d20cb26d1a9f77a4125c51f543760176ee62611259c7acb",
+          "source": "布鲁克纳（Anton Bruckner，1824—1896）的音乐，常常让人先感到空间，然后才意识到旋律已经开始。他曾是教师、教堂管风琴师，长期创作宗教合唱音乐，后来才把主要抱负投向交响曲。1868年，他到维也纳任教；1874年完成《第四交响曲“浪漫”》（Symphony No.4 ‘Romantic’）初稿时，已近五十岁。[16]",
+          "text": "Anton Bruckner’s (1824–1896) music often makes us sense space before realising the melody has begun. He was a teacher and church organist, composing sacred choral music for many years before directing his main ambitions towards symphonies. He moved to Vienna to teach in 1868; when he completed the first version of the Fourth Symphony, “Romantic”, in 1874, he was nearly 50.[16]"
+        },
+        {
+          "source_sha256": "4a68e779bc070b0df05cdbc70f1b4dde3dc695705e9a71f65f28ee774040d6c0",
+          "source": "管风琴与合唱的经验，留在他处理乐队的方式里：弦乐、木管、铜管能够像不同的合唱队，各自发声，再汇成巨大的整体。极轻的独奏与震撼的齐奏之间，距离可以拉得很远；听众也因此逐渐学会，在他的音乐里等待。[16]",
+          "text": "Organ and choral experience remain in his handling of orchestra: strings, woodwind and brass can sound like separate choirs, then combine into an immense whole. He can stretch the distance between the quietest solo and overwhelming tutti enormously, gradually teaching listeners to wait within his music.[16]"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "a60aaa805e54b71566bf6c0eefda0b5f3da64b375bb495b148a01ec3c79e9b2f",
+          "source": "《第四交响曲》的形成，跨越了漫长的修改。1874年的第一版之后，布鲁克纳在1878年大幅重写，并换上一首全新的谐谑曲；1880年，又以重新构思的终乐章取代此前题为“民众节庆”（Volksfest）的版本。1881年2月20日，汉斯·里希特（Hans Richter）指挥维也纳爱乐乐团首演，为作品赢得重要成功。[17]",
+          "text": "The Fourth Symphony took shape through lengthy revision. After the 1874 first version, Bruckner substantially rewrote it in 1878, replacing the scherzo entirely; in 1880 he replaced the earlier “Volksfest” (“People’s Festival”) finale with a newly conceived movement. Hans Richter conducted the Vienna Philharmonic in the premiere on 20 February 1881, winning an important success for the work.[17]"
+        },
+        {
+          "source_sha256": "19ec69d1d8c3e1509d9cc5382e5fa4583c69facdbd24335f4c05c3735077ecab",
+          "source": "此后，他仍继续修改，形成1888年的又一版本，次年首次出版。不同版本保存着他对比例、音色与戏剧进程的不同选择，也记录着一部作品怎样经过实际演奏，逐步走向听众。[17][18]",
+          "text": "He continued revising afterwards, creating another version in 1888, first published the following year. Different versions preserve his different choices about proportion, timbre and dramatic progress, also recording how a work gradually reaches listeners through actual performance.[17][18]"
+        },
+        {
+          "source_sha256": "b827a424ff951392a92f45d364c3580641e8f5bae2456926a9277f71fb0893fa",
+          "source": "这些修改背后，有一个很朴素、也很执着的愿望。研究者本杰明·科斯特韦特（Benjamin M. Korstvedt）指出，布鲁克纳希望《第四交响曲》能够被理解，能够在音乐会上真正产生效果。反复修改，是他持续寻找最佳表达的一部分。[18]",
+          "text": "Behind these revisions lay a simple, persistent wish. Scholar Benjamin M. Korstvedt notes that Bruckner wanted the Fourth to be understood and truly effective in concert. Repeated revision belonged to his continuing search for the best expression.[18]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "3e65d8832587f89ef453fb3aae775d9172b76ccf9e38bca9c3ef1685f87bb1ca",
+          "source": "“浪漫”是布鲁克纳自己给出的名字。在他后来写给指挥赫尔曼·莱维（Hermann Levi）的信中，第一乐章有圆号宣告白昼，第二乐章是歌，第三乐章则让人想到狩猎，以及猎人在树林中休息时的音乐。[19]",
+          "text": "“Romantic” was Bruckner’s own name. In a later letter to conductor Hermann Levi, he described horns announcing daybreak in the first movement, song in the second, and hunting followed by music for hunters resting in the forest in the third.[19]"
+        },
+        {
+          "source_sha256": "c676d5e712895ddce8bf3a0782242f259f58b5ddecc1ac4e4fd707a5c5536116",
+          "source": "另一封信又添上更亲切的细节：圆号仿佛从市政厅报晓，生活随之苏醒；歌唱主题里有山雀的叫声，慢乐章包含歌唱、祈祷与小夜曲。辽阔的交响世界，原来可以从这么小的声音开始。[19]",
+          "text": "Another letter adds more intimate details: horns seem to announce dawn from the town hall and life awakens; a titmouse calls within the singing theme, and the slow movement includes song, prayer and serenade. A vast symphonic world can begin with such small sounds.[19]"
+        },
+        {
+          "source_sha256": "e9cd6e37d96a50791c369cfb9af77a166faa0212ab0109d8a653399d1026a921",
+          "source": "这些画面给听觉打开了一扇门。随后，音乐会带人走得更远：同一声号角，可以是清晨的召唤，也可以在经历漫长旅程之后，成为重新找到方向的声音。",
+          "text": "These pictures open a door for hearing. The music then takes us further: the same horn call can announce morning or, after a long journey, sound like rediscovered direction."
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "cb359a5c16f61fab9037496cb7cd0ffebc6d4289b08ad2673b0b8ddd54eb96ac",
+          "source": "第一乐章的开头，是整晚最值得屏息的地方之一。弦乐以极轻的震音（tremolo）铺出微微颤动的背景，圆号从中浮现，吹出建立在开阔音程上的呼唤。留意它四周的空气：旋律很简单，真正改变人的，是它怎样让原先空旷的空间获得深度。[20]",
+          "text": "The first movement’s opening is one of the evening’s most breath-catching passages. Very soft string tremolo lays out a faintly trembling background, from which a horn emerges with a call built on open intervals. Notice the air around it: the melody is simple, but what changes us is the way it gives an initially empty space depth.[20]"
+        },
+        {
+          "source_sha256": "e1fd0a4788b2a8e245ff7fc300c1889fb5a838f267a17b781728054414b36e08",
+          "source": "等乐队逐渐聚拢，可以听见布鲁克纳标志性的节奏组合：两个音接着三个音。两种分组彼此牵动，使音乐既有沉稳的步幅，又有向前滚动的动力。宏大段落之间，还有较轻柔的歌唱，让强弱、远近与不同声部形成鲜明层次。[16]",
+          "text": "As the orchestra gathers, hear Bruckner’s characteristic rhythmic combination: two notes followed by three. These groupings pull against one another, giving both steady strides and rolling propulsion. Gentler song between grand passages creates distinct layers of loud and soft, near and far, and different parts.[16]"
+        },
+        {
+          "source_sha256": "3c13e6f8e95438e44926dfef0f9df5880dc6917ec4bcbdbb28007d0ef2166118",
+          "source": "第一乐章的抒情主题尤其适合留意弦乐内部的对话：小提琴有近似鸟鸣的短小音型，中提琴则展开更长的旋律。远景里的山林，于是忽然有了近处的生命。[20]",
+          "text": "The first movement’s lyrical theme particularly rewards attention to conversation within the strings: short, birdlike violin figures above a longer viola melody. Distant wooded mountains suddenly gain close-up life.[20]"
+        },
+        {
+          "source_sha256": "b31075c3f84d8d43ead2ddb7967743393d90edcca18f9530fd44218fab1c91ce",
+          "source": "第二乐章把视线转向内心。开头大提琴的歌唱带着缓慢行进的重量；后来，中提琴接过一段绵长的旋律，其他弦乐以拨弦（pizzicato）陪伴。可以听两种触感怎样共存：一边是持续延伸的线，一边是落下即逝的声音。音乐的温柔，正来自这种彼此衬托。[16]",
+          "text": "The second movement turns inward. Opening cello song carries a slow, processional weight; later violas take over a long melody accompanied by pizzicato in other strings. Hear two sensations coexist: a continuously extending line and sounds vanishing as soon as they fall. The music’s tenderness comes from their mutual support.[16]"
+        },
+        {
+          "source_sha256": "317890208e237e86662bbce6a41e9de969b383a28e1536ef293f9ea28b9f96fe",
+          "source": "修订时新写的“狩猎谐谑曲”（Jagdscherzo），让圆号群走到前景。呼唤彼此应答，节奏有奔跑的弹性；中间的三声中部（Trio）则把气息放松下来，像行进途中忽然来到一块林间空地。等狩猎音乐回来，身体会比第一次更清楚地感到它的速度与分量。[19][20]",
+          "text": "The newly written Jagdscherzo, “Hunting Scherzo”, brings the horns forward. Calls answer one another and the rhythm has the elasticity of running; the central Trio relaxes, like suddenly entering a forest clearing on a journey. When hunting music returns, the body feels its speed and weight more distinctly than before.[19][20]"
+        },
+        {
+          "source_sha256": "cb36415590980eb1f59978b206fdc77d91a6b0965a9c3aa4c8a0e60db68ddaff",
+          "source": "终乐章重新积聚力量，阴影、歌唱与巨大的乐队声块轮流出现。这里可以把注意力放在每次高潮之后：声音怎样撤退，留下多大的空白，又从哪里重新生长。到了尾声，开头那份号角性的材料获得更宽广的光芒。最初孤独的一声呼唤，终于有整个乐队回应。[20]",
+          "text": "The finale gathers strength anew, with shadows, song and huge orchestral blocks appearing in turn. Attend after each climax: how does sound retreat, how much blank space remains and where does growth restart? In the coda, the opening horn-like material gains broader radiance. The initially solitary call finally has the whole orchestra’s response.[20]"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "3cc46b687b28847b6dd2d8764e8039a82cd5ceab3e21d9e68acd1f855008ceea",
+          "source": "Bellincampi 曾在谈及2022年乐季的访谈中，表达自己对《第四交响曲》的期待；他当时特别选择了1888年版本，也谈到布鲁克纳音乐所能抵达的精神高度。在他看来，这是一种需要全体乐手共同追求、也极具挑战的体验。[21]",
+          "text": "In an interview about the 2022 season, Bellincampi expressed his anticipation of the Fourth Symphony; he specifically chose the 1888 version then and discussed the spiritual heights Bruckner’s music can reach. He sees it as a highly challenging experience requiring every musician’s shared pursuit.[21]"
+        },
+        {
+          "source_sha256": "0a8e3403021d98be4e518bfb4877e0f3143a7579d29ba5ba08a47882efbf6177",
+          "source": "这份长期的投入，为本场的压轴作品增添了吸引力。听众可以留意，他怎样把宏大的齐奏与极轻的独奏接成同一次呼吸，怎样让漫长的段落始终保持方向。",
+          "text": "This long commitment adds to the closing work’s appeal. Listen for how he connects immense tuttis and very quiet solos into the same breath, and keeps long spans directed."
+        },
+        {
+          "source_sha256": "3fbb94ea0a3dd64e3b492136eaf3f152a0ee99a2ce60622dbb7aea95d639750e",
+          "source": "从瓦格纳的节庆城市，经由施特劳斯青春飞扬的钢琴，音乐会最终来到布鲁克纳的开阔天地。此时，耳朵已经认识了铜管的辉煌、旋律之间的对话与舞蹈的步伐；布鲁克纳将把这些经验慢慢拉开，让一声圆号拥有足以容纳整段旅程的空间。",
+          "text": "From Wagner’s festive city through Strauss’s youthful, soaring piano, the concert finally reaches Bruckner’s open world. Our ears already know brass splendour, melodic dialogue and dance steps; Bruckner slowly expands those experiences, giving one horn call enough space to contain the entire journey."
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "ebf9da11cd97151f39cdea3e8b54d327a4149f1167b4294d0ca69c326257441f",
+          "source": "1. Egon Voss：《Die Meistersinger von Nürnberg》乐谱前言，Schott Music — [原文](https://schott-production.s3.eu-central-1.amazonaws.com/public_content/element/222290/dl/meistersinger_Vorwort.pdf)。\n2. Malte Krasting：《“Die Meistersinger von Nürnberg”：Prelude to 1st Act》，柏林爱乐乐团 — [原文](https://www.berliner-philharmoniker.de/en/programme-notes/richard-wagner-die-meistersinger-von-nuernberg-prelude-to-1st-act/)。\n3. 《Die Meistersinger von Nürnberg》节目导赏，纽约大都会歌剧院 — [原文](https://www.metopera.org/user-information/nightly-met-opera-streams/week-34/program-notes/die-meistersinger-von-nurnberg/)。\n4. Thomas May：《Prelude to Act I of Die Meistersinger》，克利夫兰管弦乐团 — [原文](https://www.clevelandorchestra.com/works/wagner-prelude-to-act-i-of-die-meistersinger)。\n5. Robert Gibson：《The Music of Die Meistersinger》，悉尼交响乐团《Symphony，Suite and Slides》节目册 — [原文](https://www.sydneysymphony.com/uploads/images/Program-Books/2017/2017-Symphony-Suite-Slides-Program-Book.pdf)。\n6. 《Rachmaninov，Berlioz & Wagner》，西西里交响乐团2019年5月17、18日演出档案 — [原文](https://orchestrasinfonicasiciliana.it/it/attivita/stagione/rachmaninov-berlioz-wagner)。\n7. 《Romantic Bruckner》，Auckland Philharmonia演出资料 — [原文](https://aucklandphil.nz/concert/romantic-bruckner/)。\n8. 《Richard Strauss：Ein Leben für die Musik》，Richard Strauss官方传记 — [原文](https://www.richardstrauss.at/biographie.html)。\n9. Herbert Glass：《Burleske》，洛杉矶爱乐乐团 — [原文](https://www.laphil.com/works/burleske)。\n10. 《Mariss Jansons Conducts Strauss》，巴伐利亚广播交响乐团 — [原文](https://www.brso.de/en/cd-dvd/mariss-jansons-conducts-strauss/)。\n11. 《About Burleske》，悉尼交响乐团《Simone Young Conducts Richard Strauss》节目册 — [原文](https://files.baskercdn.com/sydneysymphony/files/3693_sso_programs2025_37_simoneyoungconductsrichardstrauss_art_web_singles.pdf)。\n12. Sylvia Schreiber：《Richard Strauss：Burleske für Klavier und Orchester——Ein frecher Jugendstreich》，含Rudolf Buchbinder访谈，BR-KLASSIK — [原文](https://www.br-klassik.de/themen/klassik-entdecken/starke-stuecke-strauss-burleske-104.html)。\n13. Christiaan Stefanus van Zyl：《Richard Strauss’s “Burleske”》，The Orchestra Now — [原文](https://ton.bard.edu/richard-strausss-burleske/)。\n14. Virginia Trioli：《How Award-Winning Pianist Andrea Lam Learned to Let Go of Perfection》，ABC — [原文](https://www.abc.net.au/news/2026-03-20/creative-types-andrea-lam-the-piano/106465212)。\n15. 《Andrea Lam：Biography》，演奏家官方网站 — [原文](https://www.andrealam.com/)。\n16. Bryan Gilliam：《Bruckner：Symphony No. 4，Romantic》，波士顿交响乐团 — [原文](https://www.bso.org/works/bruckner-symphony-no-4-romantic)。\n17. 《Symphony No. 4 in E Flat Major》，Musikwissenschaftlicher Verlag布鲁克纳全集版本说明 — [原文](https://www.mwv.at/en/content/show/29-SymphonyNo4inEflatmajor/)。\n18. Benjamin M. Korstvedt：《Bruckner’s Fourth》导论《A Long View of the Fourth Symphony》，牛津大学出版社，The Bruckner Journal提供 — [原文](https://www.brucknerjournal.com/Issues/ewExternalFiles/Korstvedt%20B4%20book%20I-ed.pdf)。\n19. René Spencer Saller：《Bruckner：Symphony No. 4》，圣路易斯交响乐团2018年节目册 — [原文](https://slso.org/wp-content/uploads/2023/11/18-bruckner4-program-notes.pdf)。\n20. David Nice：《Bruckner：Symphony No. 4》，LSO Live唱片说明，Hyperion Records — [原文](https://www.hyperion-records.co.uk/dc.asp?dc=D_LSO0716)。\n21. 《Giordano Bellincampi on the 2022 APO Season》，The Stuart Review访谈 — [原文](https://thestuartreview.wordpress.com/2021/10/29/giordano-bellincampi-on-the-2022-apo-season/)。\n22. 《Giordano Bellincampi》，丹麦皇家音乐学院人物介绍 — [原文](https://www.dkdm.dk/en/employee/giordano-bellincampi)。",
+          "text": "1. Egon Voss: Die Meistersinger von Nürnberg score preface, Schott Music — [Original](https://schott-production.s3.eu-central-1.amazonaws.com/public_content/element/222290/dl/meistersinger_Vorwort.pdf)。\n2. Malte Krasting: “‘Die Meistersinger von Nürnberg’: Prelude to 1st Act”, Berliner Philharmoniker — [Original](https://www.berliner-philharmoniker.de/en/programme-notes/richard-wagner-die-meistersinger-von-nuernberg-prelude-to-1st-act/)。\n3. Die Meistersinger von Nürnberg programme guide, Metropolitan Opera, New York — [Original](https://www.metopera.org/user-information/nightly-met-opera-streams/week-34/program-notes/die-meistersinger-von-nurnberg/)。\n4. Thomas May: “Prelude to Act I of Die Meistersinger”, Cleveland Orchestra — [Original](https://www.clevelandorchestra.com/works/wagner-prelude-to-act-i-of-die-meistersinger)。\n5. Robert Gibson: “The Music of Die Meistersinger”, Sydney Symphony Orchestra’s Symphony, Suite and Slides programme — [Original](https://www.sydneysymphony.com/uploads/images/Program-Books/2017/2017-Symphony-Suite-Slides-Program-Book.pdf)。\n6. Rachmaninov, Berlioz & Wagner, Orchestra Sinfonica Siciliana concert archive, 17 and 18 May 2019 — [Original](https://orchestrasinfonicasiciliana.it/it/attivita/stagione/rachmaninov-berlioz-wagner)。\n7. Romantic Bruckner, Auckland Philharmonia concert information — [Original](https://aucklandphil.nz/concert/romantic-bruckner/)。\n8. Richard Strauss: Ein Leben für die Musik, official Richard Strauss biography — [Original](https://www.richardstrauss.at/biographie.html)。\n9. Herbert Glass: Burleske, Los Angeles Philharmonic — [Original](https://www.laphil.com/works/burleske)。\n10. Mariss Jansons Conducts Strauss, Bavarian Radio Symphony Orchestra — [Original](https://www.brso.de/en/cd-dvd/mariss-jansons-conducts-strauss/)。\n11. “About Burleske”, Sydney Symphony Orchestra’s Simone Young Conducts Richard Strauss programme — [Original](https://files.baskercdn.com/sydneysymphony/files/3693_sso_programs2025_37_simoneyoungconductsrichardstrauss_art_web_singles.pdf)。\n12. Sylvia Schreiber: “Richard Strauss: Burleske für Klavier und Orchester — Ein frecher Jugendstreich”, including a Rudolf Buchbinder interview, BR-KLASSIK — [Original](https://www.br-klassik.de/themen/klassik-entdecken/starke-stuecke-strauss-burleske-104.html)。\n13. Christiaan Stefanus van Zyl: “Richard Strauss’s ‘Burleske’”, The Orchestra Now — [Original](https://ton.bard.edu/richard-strausss-burleske/)。\n14. Virginia Trioli: “How Award-Winning Pianist Andrea Lam Learned to Let Go of Perfection”, ABC — [Original](https://www.abc.net.au/news/2026-03-20/creative-types-andrea-lam-the-piano/106465212)。\n15. Andrea Lam: Biography, artist’s official website — [Original](https://www.andrealam.com/)。\n16. Bryan Gilliam: “Bruckner: Symphony No. 4, Romantic”, Boston Symphony Orchestra — [Original](https://www.bso.org/works/bruckner-symphony-no-4-romantic)。\n17. Symphony No. 4 in E Flat Major, Musikwissenschaftlicher Verlag notes on the Bruckner Complete Edition versions — [Original](https://www.mwv.at/en/content/show/29-SymphonyNo4inEflatmajor/)。\n18. Benjamin M. Korstvedt: “A Long View of the Fourth Symphony”, introduction to Bruckner’s Fourth, Oxford University Press, supplied by The Bruckner Journal — [Original](https://www.brucknerjournal.com/Issues/ewExternalFiles/Korstvedt%20B4%20book%20I-ed.pdf)。\n19. René Spencer Saller: “Bruckner: Symphony No. 4”, St Louis Symphony Orchestra 2018 programme — [Original](https://slso.org/wp-content/uploads/2023/11/18-bruckner4-program-notes.pdf)。\n20. David Nice: “Bruckner: Symphony No. 4”, LSO Live liner notes, Hyperion Records — [Original](https://www.hyperion-records.co.uk/dc.asp?dc=D_LSO0716)。\n21. “Giordano Bellincampi on the 2022 APO Season”, The Stuart Review interview — [Original](https://thestuartreview.wordpress.com/2021/10/29/giordano-bellincampi-on-the-2022-apo-season/)。\n22. Giordano Bellincampi, Royal Danish Academy of Music profile — [Original](https://www.dkdm.dk/en/employee/giordano-bellincampi)。"
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "6b73d50216048e3da84f8e210a9f983d42aa9863ca691d0afd2417e3ddda2608",
+      "origin": "adopted_legacy_pair"
+    },
+    "listening-guide.md": {
+      "source_sha256": "f24e31093ca296ffc8deab9dd8bbd4d15975dbd72abec30f1c94d564b69be197",
+      "blocks": [
+        {
+          "source_sha256": "6bc91caf6530f7decf5d5dd5f4ac07e735179fc21fba6b9e11ea4550bbfbc9d5",
+          "source": "## 1. 理查德·瓦格纳 —《纽伦堡的名歌手》：第一幕前奏曲",
+          "text": "## 1. Richard Wagner — Die Meistersinger von Nürnberg: Prelude to Act I"
+        },
+        {
+          "source_sha256": "62b6719e7d2a86e8ba272a36ee263e129cb08599fd936aabcbcff704bd2ef2d6",
+          "source": "本版本由 Iván Fischer 指挥布达佩斯节日管弦乐团演奏，Channel Classics 于 2013 年发行，音轨时长为 9:59。[1]",
+          "text": "This edition features Iván Fischer and the Budapest Festival Orchestra on Channel Classics, released in 2013, with a track duration of 9:59. [1]"
+        },
+        {
+          "source_sha256": "7ed1fa85fdae7b1ee8b8b477ea81fcb6e9dec97a474ff93493dc40073fc58b01",
+          "source": "- **音轨 1 · 0:00** 宽广的 C 大调开篇确立了名歌手们庄严的仪式性主题：留意旋律下方坚定的步伐，以及铜管如何强化其面向公众的辉煌气势。[2]\n- **音轨 1 · 约 2:00** 开篇约五分之一过后，留意庄重、行进式的乐句姿态与更柔和舒展的乐句之间的对比：管弦乐的表达开始柔化，转为歌唱。[2]\n- **音轨 1 · 约 4:00** 在这一位置附近，将抒情素材留在耳中；它更悠长、更流动的线条，带来了不同于开篇规整步伐的推进力。[2]\n- **音轨 1 · 约 5:00** 在中段，留意絮语般的木管与仪式性素材的片段：瓦格纳为开篇的庄严配上了一个灵巧、诙谐的对应形象，与贝克梅塞尔相关。[2]\n- **音轨 1 · 约 7:00** 在后段，试着追踪一条熟悉的旋律，同时听其他旋律如何在它周围流动；这种将独立线条同时组合起来的写法，就是对位。[2]\n- **音轨 1 · 约 9:00** 跟随音乐在临近结束时的最后一次铺展，聆听开篇的威仪与抒情音乐如何共同促成辉煌的 C 大调结尾。[2]",
+          "text": "- **Track 1 · 0:00** The broad C major opening establishes the Mastersingers' ceremonial theme: hear the firm tread beneath the melody and the brass reinforcing its public splendour. [2]\n- **Track 1 · approx. 2:00** In the opening fifth's aftermath, listen for the contrast between formal, processional gestures and more yielding phrases: the orchestral manner begins to soften into song. [2]\n- **Track 1 · approx. 4:00** Around this point, keep the lyrical material in your ear; its longer, more flowing lines provide a different kind of momentum from the opening's measured steps. [2]\n- **Track 1 · approx. 5:00** Through the central stretch, listen for chattering woodwinds and fragments of the ceremonial material: Wagner gives the opening's dignity a nimble, comic counterpart associated with Beckmesser. [2]\n- **Track 1 · approx. 7:00** In the later stretch, try following one familiar melody while others move around it; this simultaneous combination of independent lines is counterpoint. [2]\n- **Track 1 · approx. 9:00** Follow the final expansion towards the close, hearing how the opening's authority and the lyrical music contribute to the brilliant C major conclusion. [2]"
+        },
+        {
+          "source_sha256": "ebab3f309092fc5b97f1eb04bb8a96b58c61717f14e33f341ac1f73605e1f156",
+          "source": "## 2. 理查德·施特劳斯 —《钢琴与管弦乐队戏谑曲》",
+          "text": "## 2. Richard Strauss — Burleske for Piano and Orchestra"
+        },
+        {
+          "source_sha256": "fbd98333d7d905a5440c989404b9fe88eda2d1e26cc9e239b59eb1a9a8319ef5",
+          "source": "本版本由 Marc-André Hamelin 担任钢琴独奏，Ilan Volkov 指挥柏林广播交响乐团演奏，Hyperion 于 2011 年发行，音轨时长为 19:25。[1][3]",
+          "text": "This edition features Marc-André Hamelin with Ilan Volkov and the Rundfunk-Sinfonieorchester Berlin on Hyperion, released in 2011, with a track duration of 19:25. [1][3]"
+        },
+        {
+          "source_sha256": "a29e461fcd275549c0cd419021661d099b980657294b8faf7cbdc6fa5c0fd9b7",
+          "source": "- **音轨 1 · 0:00** 在钢琴成为主角之前，定音鼓先奏出一个具有明确音高的主题；记住它清晰、干涩的音色，结尾时还会再次出现。[4]\n- **音轨 1 · 约 3:55** 在全曲约五分之一处，集中聆听钢琴的大幅跳跃与错位重音：切分节奏让拍点听起来比基本节拍所暗示的更不安定。[5]\n- **音轨 1 · 约 7:45** 在接下来的一段中，留意躁动而炫目的音乐与更舒展的旋律之间的转换；作品的幽默也为感伤与戏剧性的表达留出了空间。[4]\n- **音轨 1 · 约 11:40** 过了中点，即使周围的音乐发生变化，也试着凭节奏与轮廓辨认重现的音乐构思：施特劳斯将奏鸣曲式中的对比与变形压缩进了一个乐章。[5]\n- **音轨 1 · 约 15:30** 在这一后段，留意钢琴独奏不断变化的织体，从厚重的和弦到倾泻而下的音型，并聆听华彩段中更自由的时间感。[3]\n- **音轨 1 · 约 17:30** 临近结尾时，留意闪烁的钢琴琶音上方出现的新弦乐旋律；在最后几次回顾之后，定音鼓重新接过对话，留下一个孤零零的 D 音。[4]",
+          "text": "- **Track 1 · 0:00** The timpani introduce a pitched theme before the piano takes centre stage; remember their distinct, dry sound, which will return at the end. [4]\n- **Track 1 · approx. 3:55** Around the first fifth, concentrate on the piano's wide leaps and displaced accents: syncopation makes the pulse feel less settled than the underlying metre suggests. [5]\n- **Track 1 · approx. 7:45** Through the next stretch, listen for changes between restless brilliance and more expansive melody; the work's humour leaves room for sentimental and dramatic expression. [4]\n- **Track 1 · approx. 11:40** Beyond the midpoint, recognise returning ideas by their rhythm and outline, even when their surroundings change: Strauss compresses the contrasts and transformations of sonata form into one movement. [5]\n- **Track 1 · approx. 15:30** In this later span, attend to the solo piano's changing textures, from weighty chords to cascading figures, and listen for the cadenza's freer sense of time. [3]\n- **Track 1 · approx. 17:30** Listen towards the ending for a fresh string melody over shimmering piano arpeggios; after the final recollections, the timpani reclaim the conversation and leave an isolated D. [4]"
+        },
+        {
+          "source_sha256": "cb51b09d092e504f0998d0352cd907b5d9e94f7dad64b48d6b2711b9ab4b79d0",
+          "source": "## 3. 安东·布鲁克纳 —《第四交响曲“浪漫”》",
+          "text": "## 3. Anton Bruckner — Symphony No. 4 ‘Romantic’"
+        },
+        {
+          "source_sha256": "b74c53b179ee5c4f4bf5e5d8a43c6c433cafeaae9ee8ded1cdc67325a4a45b90",
+          "source": "本现场录音版本由 Günter Wand 指挥柏林爱乐乐团演奏，RCA Victor Red Seal 于 1998 年发行，各乐章时长分别为 19:10、15:58、11:15 和 21:51。[1]",
+          "text": "This live edition features Günter Wand and the Berliner Philharmoniker on RCA Victor Red Seal, released in 1998, with movement durations of 19:10, 15:58, 11:15 and 21:51. [1]"
+        },
+        {
+          "source_sha256": "0478bfb9c12767860c09ab65b7af2afad35c1dbdc594ec0f3953227c08d76698",
+          "source": "- **音轨 1 · 0:00** 几乎听不见的弦乐震音，为开篇的圆号呼唤铺设背景；聆听这个孤独的声音与逐渐在其周围汇聚的管弦乐力量之间的距离感。[6]\n- **音轨 1 · 约 3:50** 在乐章约五分之一处，留意更温柔的弦乐对话：短小、宛如鸟鸣的小提琴音型，伴随着更宽广的中提琴旋律，为乐章带来亲密的尺度感。[7]\n- **音轨 1 · 约 12:45** 在约三分之二处，留意逐渐积聚的铜管音响，以及反复出现的先两音、后三音的节奏；追踪这些音型如何帮助支撑乐章的宏大高潮。[6]\n- **音轨 2 · 0:00** 大提琴在稳定、步行般的伴奏上奏出一首克制的 C 小调歌曲；聆听规整的律动如何赋予旋律行列前进般的庄重感。[6]\n- **音轨 2 · 约 3:10** 在乐章前段，留意形成对比的中提琴歌唱及其拨弦伴奏：绵延的旋律漂浮在几乎一响即逝的音符上方。[6]\n- **音轨 2 · 约 12:45** 在最后五分之一段，跟随重现的行进性格，听它如何变得更加坚定，再听乐章如何凝聚起来，走向结尾。[7]\n- **音轨 3 · 0:00** 圆号的呼唤开启了狩猎谐谑曲；捕捉其中富有弹性的节奏，以及管弦乐各声部的应答如何将一个简单信号化为集体的运动。[6]\n- **音轨 3 · 约 5:35** 在中间位置附近，留意中段的放松感：流动的木管线条与更柔和的律动，在谐谑曲充满活力的景象中开辟出一片空地。[7]\n- **音轨 3 · 约 9:00** 在最后五分之一段，辨认重现的狩猎音乐，并将它的力度与记忆中较为安静的中央插段作比较。[6]\n- **音轨 4 · 0:00** 终乐章以不祥的气氛开场，下行八度与第一乐章如黎明般的圆号呼唤形成更阴暗的呼应。[6]\n- **音轨 4 · 约 10:55** 在中段，跟随宏大的管弦乐陈述与沉思段落之间的交替；留意每一次收敛如何改变下一次力量积聚的规模感。[7]\n- **音轨 4 · 约 19:40** 在最后十分之一段，将注意力引向尾声，聆听第一乐章的开篇构思如何以更宽广的气度与更灿烂的管弦乐音响重现，完成由那支孤独圆号开启的旅程。[6][7]",
+          "text": "- **Track 1 · 0:00** Almost inaudible string tremolo creates the background for the opening horn call; listen to the distance between that solitary voice and the orchestral strength that gradually gathers around it. [6]\n- **Track 1 · approx. 3:50** Around the first fifth, listen for the gentler string conversation: short, birdlike violin figures accompany a broader viola melody, bringing an intimate scale into the movement. [7]\n- **Track 1 · approx. 12:45** Around two-thirds through, attend to the accumulating brass sonority and the recurring rhythm of two notes followed by three; follow how these figures help sustain the movement's large climaxes. [6]\n- **Track 2 · 0:00** The cellos begin a restrained C minor song over a steady walking accompaniment; hear how the measured pulse gives the melody a processional gravity. [6]\n- **Track 2 · approx. 3:10** In the early part of the movement, listen for the contrasting viola song and its pizzicato accompaniment: the sustained melody floats above notes that disappear almost immediately. [6]\n- **Track 2 · approx. 12:45** In the final fifth, follow the returning processional character as it grows more assertive, then hear how the movement gathers itself towards its conclusion. [7]\n- **Track 3 · 0:00** Horn calls launch the hunting scherzo; catch their rhythmic spring and the way answering orchestral voices turn a simple signal into collective motion. [6]\n- **Track 3 · approx. 5:35** Around the middle, listen for the Trio's relaxation: flowing woodwind lines and gentler movement create a clearing within the scherzo's vigorous landscape. [7]\n- **Track 3 · approx. 9:00** In the final fifth, recognise the returning hunting music and compare its force with the quieter central episode still in your memory. [6]\n- **Track 4 · 0:00** The finale opens ominously, with falling octaves offering a darker counterpart to the first movement's dawn-like horn call. [6]\n- **Track 4 · approx. 10:55** Through the middle span, follow the alternation between massive orchestral statements and reflective passages; notice how each withdrawal changes the scale of the next accumulation. [7]\n- **Track 4 · approx. 19:40** In the closing tenth, listen towards the coda for the first movement's opening idea returning with greater breadth and orchestral radiance, completing the journey begun by the solitary horn. [6][7]"
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "57ee5a9c10c45a86e07592875446405c4880d6de158cf4edee1dac9d01fd187f",
+          "source": "1. Spotify 上的录音名称、演出者、唱片厂牌、发行日期与音轨时长。每条音轨的时间均从头计算；标有“约”的条目，是根据音轨时长按比例作出的估计。\n2. Thomas May，[《〈纽伦堡的名歌手〉第一幕前奏曲》，克利夫兰管弦乐团](https://www.clevelandorchestra.com/works/wagner-prelude-to-act-i-of-die-meistersinger)。\n3. Nigel Simeone，[《雷格与理查德·施特劳斯：钢琴协奏曲》唱片内页说明，Hyperion](https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67635&vw=dc)。\n4. Christiaan Stefanus van Zyl，[《理查德·施特劳斯的〈戏谑曲〉》，The Orchestra Now](https://ton.bard.edu/richard-strausss-burleske/)。\n5. Herbert Glass，[《戏谑曲》，洛杉矶爱乐乐团](https://www.laphil.com/works/burleske)。\n6. Bryan Gilliam，[《布鲁克纳：第四交响曲“浪漫”》，波士顿交响乐团](https://www.bso.org/works/bruckner-symphony-no-4-romantic)。\n7. David Nice，[《布鲁克纳：第四交响曲》唱片内页说明，LSO Live](https://www.hyperion-records.co.uk/dc.asp?dc=D_LSO0716)。",
+          "text": "1. Recording names, artists, labels, release dates and track durations on Spotify. Times restart with each track; entries marked “approx.” are proportional estimates within the track durations.\n2. Thomas May, [“Prelude to Act I of Die Meistersinger,” The Cleveland Orchestra](https://www.clevelandorchestra.com/works/wagner-prelude-to-act-i-of-die-meistersinger).\n3. Nigel Simeone, [liner notes for *Reger & Strauss (R): Piano Concertos*, Hyperion](https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67635&vw=dc).\n4. Christiaan Stefanus van Zyl, [“Richard Strauss's Burleske,” The Orchestra Now](https://ton.bard.edu/richard-strausss-burleske/).\n5. Herbert Glass, [“Burleske,” Los Angeles Philharmonic](https://www.laphil.com/works/burleske).\n6. Bryan Gilliam, [“Bruckner: Symphony No. 4, Romantic,” Boston Symphony Orchestra](https://www.bso.org/works/bruckner-symphony-no-4-romantic).\n7. David Nice, [liner notes for *Bruckner: Symphony No 4*, LSO Live](https://www.hyperion-records.co.uk/dc.asp?dc=D_LSO0716)."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "229f1de4f9a48ba523d8b2aabf7a17185f71a652970e6770b5c513a1547dd214",
+      "origin": "authored_from_english_sources"
+    },
+    "selection.md": {
+      "source_sha256": "e4910d771a2e27676cc62efd6e1b3dc62fbe96fb475fa4a28a0b5855005ca0f6",
+      "blocks": [
+        {
+          "source_sha256": "e9416dd6ba00f4132ef1091a5504a910cbd58c1d9f769007db31ccac9203ad5f",
+          "source": "这些录音为聆听2027年11月11日的“浪漫布鲁克纳”音乐会提供了一条入门路径，重点在于听出音乐构思如何相互作用，以及宏观结构如何逐渐形成。选录偏重那些有乐评依据、且长处适合反复聆听的演绎：瓦格纳热烈奔放之中的清晰层次、施特劳斯作品中相互映照的不同性格，以及贯穿布鲁克纳恢宏交响曲的连贯感。",
+          "text": "These recordings offer a path into the Romantic Bruckner concert on 11 November 2027, with an emphasis on hearing how musical ideas interact and how larger structures emerge. The choices favour performances whose documented strengths suit repeated listening: clarity within Wagner’s exuberance, contrasting personalities in Strauss, and a sense of continuity across Bruckner’s expansive symphony."
+        },
+        {
+          "source_sha256": "51eb70cfa5aee1befc55995d4eb9ab0124d8bc97687fd52d96c33193b200c477",
+          "source": "伊万·费舍尔与布达佩斯节日管弦乐团在Channel Classics录制的瓦格纳《纽伦堡的名歌手》*第一幕前奏曲*，因兼具温暖、精准与轻盈活力而入选。《BBC音乐杂志》赞扬了这些特质，《留声机》也将同一张唱片列入“编辑之选”。这些优点使它很适合引导聆听者辨认：庄严的主题、抒情的旋律与活跃的伴奏声部如何逐渐交织。聆听的目标，是在欣赏辉煌音响的同时，同样细致地追踪这份辉煌如何构筑。因此，就此次聆听目的而言，费舍尔的版本优先于卡拉扬；相应的取舍是，他更轻盈、更流动的风格，可能少了几分卡拉扬演绎中常见的巍峨厚重。",
+          "text": "Iván Fischer and the Budapest Festival Orchestra’s Channel Classics recording of Wagner’s Prelude to Act I of *The Mastersingers of Nuremberg* was selected for its combination of warmth, precision and buoyancy. BBC Music Magazine praised these qualities, while Gramophone included the same release among its Editor’s Choices. That combination makes it a promising guide to the way ceremonial themes, lyrical melodies and animated accompanying parts gradually intertwine. The aim is to follow the construction of the splendour as closely as the splendour itself. Fischer therefore takes precedence over Karajan for this listening purpose, with the trade-off that his lighter, more flowing character may offer less of the monumental weight associated with Karajan."
+        },
+        {
+          "source_sha256": "5b0dd014bca42f0c7eea0f7b89e72fd4746e5f4b9112cde03b05a2943b09e303",
+          "source": "施特劳斯的*《钢琴与乐队戏谑曲》*选用马克-安德烈·哈梅林与伊兰·沃尔科夫、柏林广播交响乐团合作、由Hyperion发行的录音。Calum MacDonald赞扬哈梅林在圆舞曲段落中的优雅、机智与温暖，Michael Dervan则欣赏他从容自然的炫技。这些特质有助于听出华丽炫技、诙谐逗趣与抒情表达之间的交锋，也解释了此次为何更倾向于他，而非沙马尤。Stephen Estep的保留意见进一步明确了这一选择的取舍：他认为前半部分略显一本正经、用力偏重，而后半部分的浪漫情调与幽默感则更为成功。这份录音在音响的丰润华美上也有所牺牲，不过Estep认为，它相对精瘦的声音有助于避免浑浊。",
+          "text": "For Strauss’s *Burlesque for Piano and Orchestra*, Marc-André Hamelin joins Ilan Volkov and the Berlin Radio Symphony Orchestra on Hyperion. Calum MacDonald praised Hamelin’s elegance, wit and warmth in the waltz passages, and Michael Dervan admired his unforced virtuosity. These qualities support listening for the exchanges between dazzling display, teasing humour and lyrical expression, explaining the preference over Chamayou here. Stephen Estep’s reservations sharpen the choice: he found the earlier part somewhat earnest and forceful, while judging the later romance and humour more successful. The recording also sacrifices some sonic opulence, although Estep considered its relative leanness helpful in avoiding muddiness."
+        },
+        {
+          "source_sha256": "b1e3cdab0c41abab29c0544bc344c1a11c6f6c9f8bd1a5cbebd59036eb49bde9",
+          "source": "君特·旺德与柏林爱乐乐团在RCA Victor Red Seal录制的布鲁克纳《第四交响曲》，是这份选录的核心。BBC的*《Building a Library》*推荐，以及《Scherzo》对其透明度、结构连贯性和音乐流动感的赞誉，都表明这份演绎尤其适合用来追踪乐句、乐器层次与高潮之间的关系。它优先于伯姆的版本，部分原因在于BBC的比较评论对伯姆处理整体布局的方式持有保留意见。旺德在结构清晰度、情感力度与乐团个性之间取得了令人信服的平衡，但这些乐评依据也为其他取向留下了空间：《Scherzo》的评论者最终更偏爱切利比达克。选择旺德，在于他受到赞扬的那些特质，能够直接服务于此次聆听准备——帮助聆听者将交响曲的大跨度段落听作相互衔接的发展过程，让每一处落点都因之前的铺陈而获得意义。",
+          "text": "Günter Wand’s Bruckner Fourth with the Berlin Philharmonic on RCA Victor Red Seal anchors the selection. BBC’s *Building a Library* recommendation and Scherzo’s praise for transparency, architectural coherence and musical flow suggest a performance especially useful for tracing relationships between phrases, instrumental layers and climaxes. It was preferred to Böhm partly because the BBC comparison expressed reservations about Böhm’s handling of the larger design. Wand offers a persuasive balance of structural clarity, emotional force and orchestral character, but the critical evidence leaves room for other priorities: Scherzo’s reviewer ultimately preferred Celibidache. The choice of Wand rests on how directly his praised qualities serve this preparation—helping the listener hear the symphony’s long spans as connected developments, with each arrival gaining meaning from what precedes it."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "f3a7b03cce5a600e846057f732e47984c7d4b9ea88ec4c93181d43ac58d43157",
+      "origin": "authored_from_english_sources"
+    }
+  }
+}

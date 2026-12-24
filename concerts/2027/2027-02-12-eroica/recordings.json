@@ -1,0 +1,984 @@
+{
+  "researched_at": "2026-10-14T10:08:47+00:00",
+  "program_hash": "83d122e19ea0dc5b",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "Anna Clyne",
+        "work": "This Midnight Hour",
+        "key": null,
+        "catalogue_no": null,
+        "version": "2015年完整管弦乐作品；音乐会页面未注明版本，完整原作是推定。",
+        "movements": [],
+        "typical_duration_min": [
+          12,
+          14
+        ],
+        "version_notes": "单乐章连续作品，没有固定的分段标题。出版社标示约12分钟，已核实的商业录音为12分43秒；本次未核实到改变内容的修订版或组曲版。",
+        "sources": [
+          {
+            "title": "Anna Clyne — This Midnight Hour",
+            "url": "https://www.boosey.com/cr/music/Anna-Clyne-This-Midnight-Hour/101376?sl-id=4",
+            "publication": "Boosey & Hawkes",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认作品年份、管弦乐编制及约12分钟的时长。"
+          },
+          {
+            "title": "Eroica",
+            "url": "https://aucklandphil.nz/concert/eroica/",
+            "publication": "Auckland Philharmonia",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认2027年2月12日演出本曲，但未说明其他版本或删节。"
+          }
+        ]
+      },
+      "candidates": [],
+      "leads": [
+        {
+          "rank": 1,
+          "conductor": "Sakari Oramo",
+          "orchestra": "BBC Symphony Orchestra",
+          "soloists": [],
+          "label": "AVIE",
+          "catalogue_no": "AV2434",
+          "recorded": "2018-03-21",
+          "venue": "Barbican Hall, London",
+          "release_title": "Anna Clyne: Mythologies",
+          "why": "本曲仅核实到一版达到门槛的候选，因此这里不宣称它胜过其他录音；判断依据是专业评论，我未完整试听。Steph Power肯定其紧凑、猛烈而多彩的表现，Jarrett Hoffman则特别指出Oramo对长音与静默的大胆处理：两者共同支持你追踪疾驰、悬止与音色转换如何组织全曲。取舍是它来自现场，而且缺少已核实的合格替代录音，无法进行充分的版本比较。",
+          "sources": [
+            {
+              "title": "Anna Clyne: Mythologies album review",
+              "url": "https://www.classical-music.com/reviews/orchestral/anna-clyne-mythologies",
+              "publication": "BBC Music Magazine",
+              "critic": "Steph Power",
+              "kind": "review",
+              "judgement": "给予专辑四星，明确肯定Oramo在本曲中的猛烈表现，并认为它比同辑其他夜间题材作品更紧凑。"
+            },
+            {
+              "title": "Jennifer Koh: Mythologies",
+              "url": "https://www.thestrad.com/reviews/jennifer-koh-mythologies/11724.article",
+              "publication": "The Strad",
+              "critic": "Andrew Mellor",
+              "kind": "review",
+              "judgement": "明确讨论本曲，认为它保持急迫推进，同时比相邻的Masquerade有所节制。"
+            },
+            {
+              "title": "CD Review—Anna Clyne: Mythologies",
+              "url": "https://clevelandclassical.com/cd-review-anna-clyne-mythologies/",
+              "publication": "Cleveland Classical",
+              "critic": "Jarrett Hoffman",
+              "kind": "review",
+              "judgement": "特别赞赏Oramo延展长音与静默，使停滞和骤停成为打断、重组音乐能量的手段。"
+            },
+            {
+              "title": "Anna Clyne: Mythologies",
+              "url": "https://www.avie-records.com/releases/anna-clyne-mythologies/",
+              "publication": "AVIE Records",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认AV2434、Oramo与BBC Symphony Orchestra、本曲12分43秒，以及2018年3月21日Barbican Hall录音；专辑中的小提琴与人声独奏不属于本曲。"
+            }
+          ],
+          "completeness_risk": "低：官方曲目表列出完整连续作品，时长12分43秒；没有已核实的删节迹象。",
+          "spotify_queries": [
+            "Anna Clyne This Midnight Hour Sakari Oramo",
+            "This Midnight Hour BBC Symphony Orchestra",
+            "Anna Clyne Mythologies AV2434"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "lead",
+        "candidate_rank": 1,
+        "recording": "Sakari Oramo / BBC Symphony Orchestra / AVIE",
+        "why": "本曲仅核实到一版达到门槛的候选，因此这里不宣称它胜过其他录音；判断依据是专业评论，我未完整试听。Steph Power肯定其紧凑、猛烈而多彩的表现，Jarrett Hoffman则特别指出Oramo对长音与静默的大胆处理：两者共同支持你追踪疾驰、悬止与音色转换如何组织全曲。取舍是它来自现场，而且缺少已核实的合格替代录音，无法进行充分的版本比较。",
+        "sources": [
+          {
+            "title": "Anna Clyne: Mythologies album review",
+            "url": "https://www.classical-music.com/reviews/orchestral/anna-clyne-mythologies",
+            "publication": "BBC Music Magazine",
+            "critic": "Steph Power",
+            "kind": "review",
+            "judgement": "给予专辑四星，明确肯定Oramo在本曲中的猛烈表现，并认为它比同辑其他夜间题材作品更紧凑。"
+          },
+          {
+            "title": "Jennifer Koh: Mythologies",
+            "url": "https://www.thestrad.com/reviews/jennifer-koh-mythologies/11724.article",
+            "publication": "The Strad",
+            "critic": "Andrew Mellor",
+            "kind": "review",
+            "judgement": "明确讨论本曲，认为它保持急迫推进，同时比相邻的Masquerade有所节制。"
+          },
+          {
+            "title": "CD Review—Anna Clyne: Mythologies",
+            "url": "https://clevelandclassical.com/cd-review-anna-clyne-mythologies/",
+            "publication": "Cleveland Classical",
+            "critic": "Jarrett Hoffman",
+            "kind": "review",
+            "judgement": "特别赞赏Oramo延展长音与静默，使停滞和骤停成为打断、重组音乐能量的手段。"
+          },
+          {
+            "title": "Anna Clyne: Mythologies",
+            "url": "https://www.avie-records.com/releases/anna-clyne-mythologies/",
+            "publication": "AVIE Records",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认AV2434、Oramo与BBC Symphony Orchestra、本曲12分43秒，以及2018年3月21日Barbican Hall录音；专辑中的小提琴与人声独奏不属于本曲。"
+          }
+        ],
+        "album": {
+          "id": "2I2WD57FYUwLFGNxeuVazM",
+          "name": "Anna Clyne: Mythologies",
+          "release_date": "2020-10-16",
+          "artists": [
+            "Anna Clyne",
+            "BBC Symphony Orchestra",
+            "Jennifer Koh",
+            "Irene Buckley",
+            "Marin Alsop",
+            "Andrew Litton",
+            "Sakari Oramo",
+            "Andre de Ridder"
+          ],
+          "url": "https://open.spotify.com/album/2I2WD57FYUwLFGNxeuVazM"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:4Oq2WtIzMQROHjCI51sBdE",
+            "name": "This Midnight Hour",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 762400,
+            "artists": [
+              "Anna Clyne",
+              "BBC Symphony Orchestra",
+              "Sakari Oramo"
+            ]
+          }
+        ],
+        "coverage": [],
+        "total_min": 12.7,
+        "match_reason": "Anna Clyne: Mythologies matches the specified release, and track 1-2 explicitly credits BBC Symphony Orchestra and Sakari Oramo. This Midnight Hour is the complete single-movement work on one track; Spotify's 12:42 duration is consistent with the label's 12:43. No soloists or separately titled sections are specified.",
+        "warnings": [
+          "no reliable section list: completeness rests on duration and the release's track list",
+          "unverified lead (only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required): must be confirmed from a cited source"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "AVIE官方页面直接嵌入所给Spotify专辑，确认第2轨由Sakari Oramo指挥BBC Symphony Orchestra，录于2018年3月21日伦敦Barbican Hall，对应目标录音AV2434。Spotify显示12:42，厂牌标示12:43；这一秒差异不构成删节证据，完整作品以单轨呈现，所选曲目没有缺段或顺序问题。出版社确认这是2015年、约12分钟的管弦乐作品；音乐会未注明其他版本，因此与演出版一致仍以完整原作为合理推定。BBC Music Magazine与Cleveland Classical的评论均已实际打开，且明确讨论这版Oramo演绎，补足两家专业刊物的核实要求。",
+          "sources": [
+            {
+              "title": "AVIE Records — Anna Clyne: Mythologies",
+              "url": "https://www.avie-records.com/releases/anna-clyne-mythologies/"
+            },
+            {
+              "title": "Spotify — Anna Clyne: Mythologies（官方嵌入曲目表）",
+              "url": "https://open.spotify.com/embed/album/2I2WD57FYUwLFGNxeuVazM?utm_source=generator"
+            },
+            {
+              "title": "Boosey & Hawkes — This Midnight Hour",
+              "url": "https://www.boosey.com/cr/music/Anna-Clyne-This-Midnight-Hour/101376?sl-id=4"
+            },
+            {
+              "title": "Auckland Philharmonia — Eroica",
+              "url": "https://aucklandphil.nz/concert/eroica/"
+            },
+            {
+              "title": "BBC Music Magazine — Anna Clyne: Mythologies album review",
+              "url": "https://www.classical-music.com/reviews/orchestral/anna-clyne-mythologies"
+            },
+            {
+              "title": "Cleveland Classical — CD Review—Anna Clyne: Mythologies",
+              "url": "https://clevelandclassical.com/cd-review-anna-clyne-mythologies/"
+            }
+          ]
+        },
+        "accepted_under": "owner-standard-20261006"
+      },
+      "attempts": [
+        {
+          "tier": "lead",
+          "rank": 1,
+          "candidate": "Sakari Oramo / BBC Symphony Orchestra / AVIE",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "no reliable section list: completeness rests on duration and the release's track list",
+            "unverified lead (only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required): must be confirmed from a cited source"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "AVIE官方页面直接嵌入所给Spotify专辑，确认第2轨由Sakari Oramo指挥BBC Symphony Orchestra，录于2018年3月21日伦敦Barbican Hall，对应目标录音AV2434。Spotify显示12:42，厂牌标示12:43；这一秒差异不构成删节证据，完整作品以单轨呈现，所选曲目没有缺段或顺序问题。出版社确认这是2015年、约12分钟的管弦乐作品；音乐会未注明其他版本，因此与演出版一致仍以完整原作为合理推定。BBC Music Magazine与Cleveland Classical的评论均已实际打开，且明确讨论这版Oramo演绎，补足两家专业刊物的核实要求。",
+            "sources": [
+              {
+                "title": "AVIE Records — Anna Clyne: Mythologies",
+                "url": "https://www.avie-records.com/releases/anna-clyne-mythologies/"
+              },
+              {
+                "title": "Spotify — Anna Clyne: Mythologies（官方嵌入曲目表）",
+                "url": "https://open.spotify.com/embed/album/2I2WD57FYUwLFGNxeuVazM?utm_source=generator"
+              },
+              {
+                "title": "Boosey & Hawkes — This Midnight Hour",
+                "url": "https://www.boosey.com/cr/music/Anna-Clyne-This-Midnight-Hour/101376?sl-id=4"
+              },
+              {
+                "title": "Auckland Philharmonia — Eroica",
+                "url": "https://aucklandphil.nz/concert/eroica/"
+              },
+              {
+                "title": "BBC Music Magazine — Anna Clyne: Mythologies album review",
+                "url": "https://www.classical-music.com/reviews/orchestral/anna-clyne-mythologies"
+              },
+              {
+                "title": "Cleveland Classical — CD Review—Anna Clyne: Mythologies",
+                "url": "https://clevelandclassical.com/cd-review-anna-clyne-mythologies/"
+              }
+            ]
+          },
+          "search_expanded": true
+        }
+      ],
+      "last_try": "2026-10-15T10:47:56+00:00"
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Dmitri Shostakovich",
+        "work": "Violin Concerto No. 1",
+        "key": "A minor",
+        "catalogue_no": "Op. 77；初版使用Op. 99",
+        "version": "完整四乐章协奏曲；音乐会未注明采用通行修订文本，还是恢复原始终乐章开头。",
+        "movements": [
+          "Nocturne",
+          "Scherzo",
+          "Passacaglia",
+          "Burlesque"
+        ],
+        "typical_duration_min": [
+          35,
+          42
+        ],
+        "version_notes": "作品写于1947至1948年，1955年首演前经过修改；Op.77与Op.99指同一首协奏曲。通行文本应Oistrakh请求，将Burlesque开头交给乐队，让独奏者在长华彩后稍作休息；Ibragimova恢复由独奏小提琴继续奏出的原始开头。长华彩属于Passacaglia之后的连接，有些发行另设音轨，但完整演出必须包含它并接入Burlesque；不能只凭音轨数量判断完整性。",
+        "sources": [
+          {
+            "title": "Violin Concerto No 1 in A minor, Op 77 — CDA68313",
+            "url": "https://www.hyperion-records.co.uk/dw.asp?dc=W17397_68313",
+            "publication": "Hyperion Records",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "唱片说明确认作品编号沿革、四乐章与长华彩的关系，以及恢复原始终乐章开头的版本差异。"
+          },
+          {
+            "title": "Eroica",
+            "url": "https://aucklandphil.nz/concert/eroica/",
+            "publication": "Auckland Philharmonia",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "列出Gringolts演奏第一小提琴协奏曲，但未指定版次。"
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Vladimir Jurowski",
+          "orchestra": "State Academic Symphony Orchestra of Russia 'Evgeny Svetlanov'",
+          "soloists": [
+            "Alina Ibragimova — violin"
+          ],
+          "label": "Hyperion",
+          "catalogue_no": "CDA68313",
+          "recorded": "2019-07",
+          "venue": "New Jerusalem Museum and Exhibition Complex, Moscow, Russia",
+          "release_title": "Shostakovich: Violin Concertos",
+          "why": "依据专业评论而非我的完整试听，我将它排在Vengerov之前：David Nice对细微句法、Passacaglia的独奏与乐队对话，以及华彩中的逐步升级给出了尤其具体的肯定。这些判断最直接对应你从情绪进入结构、听懂压抑如何转化为爆发的要求。取舍是演奏容纳粗砺甚至惊怖的声音，而且采用原始Burlesque开头，未必与音乐会实际使用的文本一致。",
+          "sources": [
+            {
+              "title": "Shostakovich: Violin Concertos",
+              "url": "https://www.classical-music.com/reviews/instrumental/shostkovich-violin-concertos",
+              "publication": "BBC Music Magazine",
+              "critic": "David Nice",
+              "kind": "review",
+              "judgement": "五星评价；特别赞赏首乐章细腻的塑形、Passacaglia灼热的对话，以及华彩敢于走向粗砺、恐怖音色的表现。"
+            },
+            {
+              "title": "Classical home listening: Alina Ibragimova's Shostakovich; Haydn with the Dudoks; Britten on film",
+              "url": "https://www.theguardian.com/music/2020/jun/13/alina-ibragimova-shostakovich-violin-conertos-jurowski-haydn-op-20-vol-2-dudok-quartet-amsterdam-britten-on-film",
+              "publication": "The Guardian",
+              "critic": "Fiona Maddocks",
+              "kind": "review",
+              "judgement": "肯定三方合作对细微转折的敏感，以及愤怒爆发时的充分释放。"
+            },
+            {
+              "title": "Violin Concerto No 1 in A minor, Op 77 — CDA68313",
+              "url": "https://www.hyperion-records.co.uk/dw.asp?dc=W17397_68313",
+              "publication": "Hyperion Records",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认人员、CDA68313、2019年7月录音地点及本曲39分钟；说明采用原始终乐章开头。"
+            }
+          ],
+          "completeness_risk": "整曲完整，包含长华彩；版本匹配风险中等：恢复原始Burlesque开头，而音乐会采用哪一种开头尚未确认。",
+          "spotify_queries": [
+            "Alina Ibragimova Jurowski Shostakovich Violin Concertos",
+            "Ibragimova Shostakovich Violin Concerto 1 CDA68313",
+            "Jurowski Ibragimova Shostakovich 77"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        },
+        {
+          "rank": 2,
+          "conductor": "Mstislav Rostropovich",
+          "orchestra": "London Symphony Orchestra",
+          "soloists": [
+            "Maxim Vengerov — violin"
+          ],
+          "label": "Teldec",
+          "catalogue_no": "4509-92256-2",
+          "recorded": "1994-05-24, 1994-05-27, 1994-05-28",
+          "venue": "Abbey Road Studio 1, London",
+          "release_title": "Prokofiev & Shostakovich: Violin Concertos No. 1",
+          "why": "我未完整试听；David Fanning的比较节目选它为首选，David Nice肯定刚烈与抒情的平衡，Stereo Review也赞赏宽广慢段仍保持推进、录音清楚而均衡。这使它成为理解长旋律如何承载痛苦，以及快段如何将同一情绪转为凶猛运动的有力选择。对你的特定目标，我仍把Ibragimova放在前面，因为那一版获得了更具体的内部对话与细微塑形评价；本版的宽广呼吸与较近录音透视则是另一种取舍。",
+          "sources": [
+            {
+              "title": "Building a Library: Shostakovich Violin Concerto No. 1 — 25 November 2006",
+              "url": "https://downloads.bbc.co.uk/radio3/classical/cdreview/bal1112.pdf",
+              "publication": "BBC Radio 3 — Building a Library",
+              "critic": "David Fanning",
+              "kind": "comparative survey",
+              "judgement": "将1994年Vengerov、Rostropovich与LSO录音列为First Choice；所列发行是同一录音的Warner Elatus再版。"
+            },
+            {
+              "title": "Shostakovich: Violin Concertos",
+              "url": "https://www.classical-music.com/reviews/orchestral/shostakovich-violin-concertos",
+              "publication": "BBC Music Magazine",
+              "critic": "David Nice",
+              "kind": "review",
+              "judgement": "五星评价同一录音的Warner再版，认为Vengerov在令人痛苦的旅程中平衡了刚烈与抒情。"
+            },
+            {
+              "title": "Stereo Review, May 1995 — Vengerov's Prokofiev and Shostakovich concertos",
+              "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-HiFI-Stereo/90s/Stereo-Review-1995-05.pdf",
+              "publication": "Stereo Review",
+              "critic": null,
+              "kind": "review",
+              "judgement": "赞赏慢段的内在戏剧和持续推进、快段的深层强度，以及近距离却清楚、均衡的Teldec录音；署名未核实。"
+            },
+            {
+              "title": "LSO Discography — January 2025, entry 1852",
+              "url": "https://londonso-assets.s3.amazonaws.com/uploads/2025/01/LSO-Discography-January-2025.pdf",
+              "publication": "London Symphony Orchestra",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认1994年5月24、27、28日Abbey Road Studio 1录音、人员、Teldec 4509-92256-2及后续再版对应关系。"
+            }
+          ],
+          "completeness_risk": "低：完整四乐章及长华彩，采用通行终乐章开头；不要误选同组人员后来录制的第二协奏曲。",
+          "spotify_queries": [
+            "Vengerov Rostropovich Shostakovich Violin Concerto 1",
+            "Vengerov Prokofiev Shostakovich Violin Concertos No 1",
+            "Vengerov Teldec 4509 92256"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "BBC Radio 3"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Yevgeny Mravinsky",
+          "orchestra": "Leningrad Philharmonic Orchestra",
+          "soloists": [
+            "David Oistrakh — violin"
+          ],
+          "label": "Brilliant Classics — BBC所列再版",
+          "catalogue_no": "7620",
+          "recorded": "1956 — BBC资料所列年份",
+          "venue": null,
+          "release_title": null,
+          "why": "Fanning的比较节目将它选为历史录音推荐，因此它是值得继续核查的参照。我未完整试听这一转录，现有单家推荐还不足以判断其声部层次和细节是否符合你的要求。",
+          "sources": [
+            {
+              "title": "Building a Library: Shostakovich Violin Concerto No. 1 — 25 November 2006",
+              "url": "https://downloads.bbc.co.uk/radio3/classical/cdreview/bal1112.pdf",
+              "publication": "BBC Radio 3 — Building a Library",
+              "critic": "David Fanning",
+              "kind": "comparative survey",
+              "judgement": "列Oistrakh、Mravinsky与列宁格勒爱乐为Historic Choice，注明1956年及Brilliant Classics 7620。"
+            }
+          ],
+          "completeness_risk": "BBC资料指向整首协奏曲；具体发行标题、录音场地与转录来源仍未核实。",
+          "spotify_queries": [
+            "Oistrakh Mravinsky Shostakovich Violin Concerto 1 1956",
+            "Oistrakh Leningrad Shostakovich Brilliant 7620"
+          ],
+          "what_is_unverified": "未核实第二家专业刊物对这一具体录音的判断；发行标题、原始录音场地及该再版的转录身份也未完全确认，因此不排名。"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 2,
+        "recording": "Mstislav Rostropovich / London Symphony Orchestra / Maxim Vengerov — violin / Teldec",
+        "why": "我未完整试听；David Fanning的比较节目选它为首选，David Nice肯定刚烈与抒情的平衡，Stereo Review也赞赏宽广慢段仍保持推进、录音清楚而均衡。这使它成为理解长旋律如何承载痛苦，以及快段如何将同一情绪转为凶猛运动的有力选择。对你的特定目标，我仍把Ibragimova放在前面，因为那一版获得了更具体的内部对话与细微塑形评价；本版的宽广呼吸与较近录音透视则是另一种取舍。",
+        "sources": [
+          {
+            "title": "Building a Library: Shostakovich Violin Concerto No. 1 — 25 November 2006",
+            "url": "https://downloads.bbc.co.uk/radio3/classical/cdreview/bal1112.pdf",
+            "publication": "BBC Radio 3 — Building a Library",
+            "critic": "David Fanning",
+            "kind": "comparative survey",
+            "judgement": "将1994年Vengerov、Rostropovich与LSO录音列为First Choice；所列发行是同一录音的Warner Elatus再版。"
+          },
+          {
+            "title": "Shostakovich: Violin Concertos",
+            "url": "https://www.classical-music.com/reviews/orchestral/shostakovich-violin-concertos",
+            "publication": "BBC Music Magazine",
+            "critic": "David Nice",
+            "kind": "review",
+            "judgement": "五星评价同一录音的Warner再版，认为Vengerov在令人痛苦的旅程中平衡了刚烈与抒情。"
+          },
+          {
+            "title": "Stereo Review, May 1995 — Vengerov's Prokofiev and Shostakovich concertos",
+            "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-HiFI-Stereo/90s/Stereo-Review-1995-05.pdf",
+            "publication": "Stereo Review",
+            "critic": null,
+            "kind": "review",
+            "judgement": "赞赏慢段的内在戏剧和持续推进、快段的深层强度，以及近距离却清楚、均衡的Teldec录音；署名未核实。"
+          },
+          {
+            "title": "LSO Discography — January 2025, entry 1852",
+            "url": "https://londonso-assets.s3.amazonaws.com/uploads/2025/01/LSO-Discography-January-2025.pdf",
+            "publication": "London Symphony Orchestra",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认1994年5月24、27、28日Abbey Road Studio 1录音、人员、Teldec 4509-92256-2及后续再版对应关系。"
+          }
+        ],
+        "album": {
+          "id": "434k17nk3DeOL0uUpyYZU8",
+          "name": "Prokofiev : Violin Concerto No.1 - Shostakovich : Violin Concerto No.1",
+          "release_date": "1994-01-01",
+          "artists": [
+            "Maxim Vengerov, Mstislav Rostropovich, London Symphony Orchestra",
+            "Mstislav Rostropovich",
+            "London Symphony Orchestra"
+          ],
+          "url": "https://open.spotify.com/album/434k17nk3DeOL0uUpyYZU8"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:236BSDzqxu40xRFckXJDFJ",
+            "name": "Shostakovich: Violin Concerto No. 1 in A Minor, Op. 77: I. Nocturne. Moderato",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 790200,
+            "artists": [
+              "Dmitri Shostakovich",
+              "Maxim Vengerov",
+              "Mstislav Rostropovich",
+              "London Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:0UEG4ZFLsKADI8pRb3u4yG",
+            "name": "Shostakovich: Violin Concerto No. 1 in A Minor, Op. 77: II. Scherzo. Allegro",
+            "disc": 1,
+            "track": 5,
+            "duration_ms": 409600,
+            "artists": [
+              "Dmitri Shostakovich",
+              "Maxim Vengerov",
+              "Mstislav Rostropovich",
+              "London Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:7bOy53RBWi5dvaXTlUvYHF",
+            "name": "Shostakovich: Violin Concerto No. 1 in A Minor, Op. 77: III. Passacaglia. Andante",
+            "disc": 1,
+            "track": 6,
+            "duration_ms": 891760,
+            "artists": [
+              "Dmitri Shostakovich",
+              "Maxim Vengerov",
+              "Mstislav Rostropovich",
+              "London Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:4OC9jzYs2OatHsjvgBgYqP",
+            "name": "Shostakovich: Violin Concerto No. 1 in A Minor, Op. 77: IV. Burlesque. Allegro con brio - Presto",
+            "disc": 1,
+            "track": 7,
+            "duration_ms": 282786,
+            "artists": [
+              "Dmitri Shostakovich",
+              "Maxim Vengerov",
+              "Mstislav Rostropovich",
+              "London Symphony Orchestra"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Nocturne",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          },
+          {
+            "section": "Scherzo",
+            "tracks": [
+              [
+                1,
+                5
+              ]
+            ]
+          },
+          {
+            "section": "Passacaglia",
+            "tracks": [
+              [
+                1,
+                6
+              ]
+            ]
+          },
+          {
+            "section": "Burlesque",
+            "tracks": [
+              [
+                1,
+                7
+              ]
+            ]
+          }
+        ],
+        "total_min": 39.6,
+        "match_reason": "专辑的作品配对、演奏人员和四乐章时长均与指定1994年Teldec录音一致。第4至7轨组成完整第一小提琴协奏曲，总长39分32秒；长华彩包含在Passacaglia音轨中。第1至3轨为普罗科菲耶夫作品，排除。",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Vladimir Jurowski / State Academic Symphony Orchestra of Russia 'Evgeny Svetlanov' / Alina Ibragimova — violin / Hyperion",
+          "status": "insufficient",
+          "failures": [],
+          "warnings": [
+            "not shown in Spotify metadata: [\"State Academic Symphony Orchestra of Russia 'Evgeny Svetlanov'\"]"
+          ],
+          "evidence": {
+            "verdict": "unknown",
+            "findings": "所给Spotify元数据与Hyperion CDA68313的Ibragimova／Jurowski录音吻合，乐团名称省略“of Russia”不构成身份冲突。官方数字册列出前四轨依次为Nocturne、Scherzo、Passacaglia–Cadenza、Burlesque，时长12:36、6:26、15:02、4:56，与所选音轨的顺序及舍入时长一致，完整包含长华彩。唱片说明明确确认该录音恢复由独奏小提琴演奏的原始Burlesque开头。Auckland Philharmonia的Eroica官方页面未注明本场采用哪种开头，因此录音身份和完整性可确认，但与音乐会的版本匹配仍属未知。",
+            "sources": [
+              {
+                "title": "Hyperion — Shostakovich: Violin Concertos, CDA68313",
+                "url": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA68313"
+              },
+              {
+                "title": "Hyperion CDA68313 — 官方数字册、音轨时长及版本说明",
+                "url": "https://www.hyperion-records.co.uk/notes/68313-B.pdf"
+              },
+              {
+                "title": "Auckland Philharmonia — Eroica",
+                "url": "https://aucklandphil.nz/concert/eroica/"
+              }
+            ]
+          }
+        },
+        {
+          "tier": "candidate",
+          "rank": 2,
+          "candidate": "Mstislav Rostropovich / London Symphony Orchestra / Maxim Vengerov — violin / Teldec",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null
+        }
+      ],
+      "last_try": "2026-10-14T10:09:40+00:00"
+    },
+    {
+      "order": 3,
+      "spec": {
+        "composer": "Ludwig van Beethoven",
+        "work": "Symphony No. 3 'Eroica'",
+        "key": "E-flat major",
+        "catalogue_no": "Op. 55",
+        "version": "完整四乐章管弦乐交响曲；按原作推定，音乐会页面未说明采用哪种校订版或反复处理。",
+        "movements": [
+          "Allegro con brio",
+          "Marcia funebre",
+          "Scherzo",
+          "Finale"
+        ],
+        "typical_duration_min": [
+          40,
+          60
+        ],
+        "version_notes": "首乐章呈示部反复是否奏出，会明显改变总时长，但省略反复不等于缺失乐章。旧版与现代校订版、以及指挥对首乐章尾声小号声部的增补处理，也存在差异；不能把Mahler重新配器版自动当作本场版本。极慢或极快的完整演奏也可能超出上述近似范围。",
+        "sources": [
+          {
+            "title": "Programme Note — Symphony No. 3 in E flat major, op. 55 'Eroica'",
+            "url": "https://www.berliner-philharmoniker.de/en/programme-notes/ludwig-van-beethoven-symphony-no-3-in-e-flat-major-op-55-eroica/",
+            "publication": "Berliner Philharmoniker",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认作品身份，并给出约48分钟的参考时长。"
+          },
+          {
+            "title": "Eroica",
+            "url": "https://aucklandphil.nz/concert/eroica/",
+            "publication": "Auckland Philharmonia",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "列出第三交响曲，但未注明改编、删节、校订版或反复处理。"
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Nikolaus Harnoncourt",
+          "orchestra": "Chamber Orchestra of Europe",
+          "soloists": [],
+          "label": "Warner Classics — originally Teldec",
+          "catalogue_no": "0927497682",
+          "recorded": "1990-07-03",
+          "venue": "Stefaniensaal, Graz, Austria",
+          "release_title": "Beethoven: Symphonies Nos. 1–9",
+          "why": "我未完整试听；Kenyon的比较节目选择了这次演出，Richard Freed则同时肯定其清楚而有温度的录音、葬礼进行曲的自然庄严和贯穿全曲的推进。依据这些相互支持的判断，我将它放在Monteux之前，作为追踪宏大结构与局部声部关系的首选，同时保留足够鲜明的性格。取舍也来自Freed的具体批评：开头稍显平实，终乐章圆号的展开不如谐谑曲充分。",
+          "sources": [
+            {
+              "title": "Building a Library: Beethoven Symphony No. 3 'Eroica' — 31 January 2015",
+              "url": "https://downloads.bbc.co.uk/radio3/building_a_library/baL_factsheet_1999-2016.pdf",
+              "publication": "BBC Radio 3 — Building a Library",
+              "critic": "Nicholas Kenyon",
+              "kind": "comparative survey",
+              "judgement": "比较节目推荐Harnoncourt与COE的这一录音；资料列出的发行是包含同一演出的14CD套装Warner 2564637792。"
+            },
+            {
+              "title": "Harnoncourt's Beethoven — Stereo Review, February 1992",
+              "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-HiFI-Stereo/90s/Stereo-Review-1992-02.pdf",
+              "publication": "Stereo Review",
+              "critic": "Richard Freed",
+              "kind": "review",
+              "judgement": "认为本曲整体出色，葬礼进行曲庄严而不费力、谐谑曲灿烂、推进强；指出开头稍平实、终曲圆号可更舒展，并赞赏Teldec录音的清晰与温暖。"
+            },
+            {
+              "title": "Symphony guide: Beethoven's Third ('Eroica')",
+              "url": "https://www.theguardian.com/music/tomserviceblog/2014/aug/05/symphony-guide-beethovens-third-eroica-tom-service",
+              "publication": "The Guardian",
+              "critic": "Tom Service",
+              "kind": "comparative survey",
+              "judgement": "将其列入五版关键录音，肯定其发现感及历史演奏研究带来的启发。"
+            },
+            {
+              "title": "Beethoven: Symphonies Nos. 1–9",
+              "url": "https://www.harnoncourt.info/en/beethoven-symphonies-nos-1-9-2/",
+              "publication": "Nikolaus Harnoncourt — official archive",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认Warner 0927497682五CD再版及1990至1991年Graz现场录音。"
+            },
+            {
+              "title": "List of projects with Nikolaus Harnoncourt",
+              "url": "https://www.coeurope.org/wp-content/uploads/2017/10/List-of-projects-with-NH-Final.pdf",
+              "publication": "Chamber Orchestra of Europe",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认第三交响曲对应1990年7月3日Stefaniensaal演出。"
+            }
+          ],
+          "completeness_risk": "低：完整四乐章；须选择COE的1990年Graz录音，不要与Harnoncourt后来其他乐团的录音混淆。",
+          "spotify_queries": [
+            "Beethoven Eroica Harnoncourt Chamber Orchestra of Europe",
+            "Harnoncourt Beethoven Symphony 3 Graz 1990",
+            "Harnoncourt Beethoven Symphonies 0927497682"
+          ],
+          "professional_sources": [
+            "BBC Radio 3",
+            "The Guardian"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Riccardo Chailly",
+          "orchestra": "Gewandhausorchester Leipzig",
+          "soloists": [],
+          "label": "Decca",
+          "catalogue_no": "4783494",
+          "recorded": "2008–2009",
+          "venue": "Gewandhaus, Leipzig",
+          "release_title": "Beethoven: Symphonies Nos. 3 & 4",
+          "why": "这版的速度与清晰度取舍值得继续核查，但第二家专业刊物的具体判断尚未核实，因此不排名。我未完整试听，也未将同期现场演出的评论用于补足唱片评论。",
+          "sources": [
+            {
+              "title": "Beethoven: The Symphonies; etc – review",
+              "url": "https://www.theguardian.com/music/2011/nov/03/beethoven-chailly-gewandhaus-orchestra-review",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "肯定织体清晰，但认为Eroica首乐章的极快速度可能削弱分量。"
+            },
+            {
+              "title": "Beethoven Symphonies Nos. 3 & 4",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/beethoven-symphonies-nos-3-4-1846",
+              "publication": "Universal Music — Deutsche Grammophon catalogue",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认Chailly、Gewandhausorchester及Decca 4783494；4783493是第一、第二交响曲的另一张唱片。"
+            },
+            {
+              "title": "Deutsche Nationalbibliografie 2012 T 04",
+              "url": "https://d-nb.info/1022458191/34",
+              "publication": "German National Library",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认4783494及2008至2009年Leipzig Gewandhaus录音。"
+            }
+          ],
+          "completeness_risk": "低：发行包含完整第三、第四交响曲；具体第三交响曲录音日尚未细分核实。",
+          "spotify_queries": [
+            "Chailly Gewandhaus Beethoven Symphonies 3 4",
+            "Beethoven Eroica Chailly Decca 4783494",
+            "Chailly Beethoven Symphony 3 Leipzig"
+          ],
+          "what_is_unverified": "第二家专业刊物对这次具体录音的可核实评价不足；检索到的相关数据库记录没有提供足够正文，不能据此建立两家评论之间的比较。"
+        },
+        {
+          "rank": 2,
+          "conductor": "Pierre Monteux",
+          "orchestra": "Concertgebouw Orchestra, Amsterdam",
+          "soloists": [],
+          "label": "Decca Eloquence — originally Philips",
+          "catalogue_no": "4808895",
+          "recorded": "1962-07-01 to 1962-07-03",
+          "venue": "Grote Zaal, Concertgebouw, Amsterdam",
+          "release_title": "Beethoven: The Nine Symphonies",
+          "why": "据Richard Osborne与Hi-Fi+对这次1962年演出的评论，而非我的完整试听，它把强烈的音乐论证与清楚的乐器分工结合得尤其好。Osborne强调新鲜感、锋利的发音与清晰织体，Hi-Fi+具体解释小号停下后弦乐如何接续首乐章的论证，因此它很适合将感动转化为对配器作用的理解。排在稍后的一项明确取舍是省略首乐章呈示部反复；此外，评论涉及Philips发行的声音，本次未独立核验Eloquence再版转录的差别。",
+          "sources": [
+            {
+              "title": "Beethoven Symphony 3",
+              "url": "https://www.gramophone.co.uk/review/beethoven-symphony-3",
+              "publication": "Gramophone",
+              "critic": "Richard Osborne",
+              "kind": "review",
+              "judgement": "1988年评论明确针对1962年Concertgebouw录音，赞赏新鲜、洞察力、清楚而有锋芒的织体；注明省略呈示部反复，却保留原写小号声部。"
+            },
+            {
+              "title": "Hi-Fi+ Issue 35 — Eroica discussion, November 2004",
+              "url": "https://www.worldradiohistory.com/UK/Hi-Fi%2B/Hi-Fi%2BIssue-035-2004-11.pdf",
+              "publication": "Hi-Fi+",
+              "critic": null,
+              "kind": "review",
+              "judgement": "明确讨论1962年Philips版，赞赏平衡与清晰度，并指出弦乐如何在小号停止后继续承担音乐论证；署名未核实。"
+            },
+            {
+              "title": "Beethoven: The Nine Symphonies",
+              "url": "https://www.eloquenceclassics.com/releases-archive/beethoven-the-nine-symphonies/",
+              "publication": "Decca Eloquence",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认4808895、1962年7月1至3日Concertgebouw录音，并明确区分盒集中另一版1957年Vienna Philharmonic的Eroica。"
+            }
+          ],
+          "completeness_risk": "四乐章完整，但首乐章呈示部反复省略。发行识别风险中等：4808895同时收录Monteux的1957年Vienna与1962年Concertgebouw两版，必须选后者；不同再版转录的声音差异未另行核验。",
+          "spotify_queries": [
+            "Beethoven Eroica Monteux Concertgebouw 1962",
+            "Monteux Beethoven Symphony 3 Philips Concertgebouw",
+            "Monteux Concertgebouw Eroica 4808895"
+          ],
+          "professional_sources": [
+            "Gramophone"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (Gramophone); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Nikolaus Harnoncourt / Chamber Orchestra of Europe / Warner Classics — originally Teldec",
+        "why": "我未完整试听；Kenyon的比较节目选择了这次演出，Richard Freed则同时肯定其清楚而有温度的录音、葬礼进行曲的自然庄严和贯穿全曲的推进。依据这些相互支持的判断，我将它放在Monteux之前，作为追踪宏大结构与局部声部关系的首选，同时保留足够鲜明的性格。取舍也来自Freed的具体批评：开头稍显平实，终乐章圆号的展开不如谐谑曲充分。",
+        "sources": [
+          {
+            "title": "Building a Library: Beethoven Symphony No. 3 'Eroica' — 31 January 2015",
+            "url": "https://downloads.bbc.co.uk/radio3/building_a_library/baL_factsheet_1999-2016.pdf",
+            "publication": "BBC Radio 3 — Building a Library",
+            "critic": "Nicholas Kenyon",
+            "kind": "comparative survey",
+            "judgement": "比较节目推荐Harnoncourt与COE的这一录音；资料列出的发行是包含同一演出的14CD套装Warner 2564637792。"
+          },
+          {
+            "title": "Harnoncourt's Beethoven — Stereo Review, February 1992",
+            "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-HiFI-Stereo/90s/Stereo-Review-1992-02.pdf",
+            "publication": "Stereo Review",
+            "critic": "Richard Freed",
+            "kind": "review",
+            "judgement": "认为本曲整体出色，葬礼进行曲庄严而不费力、谐谑曲灿烂、推进强；指出开头稍平实、终曲圆号可更舒展，并赞赏Teldec录音的清晰与温暖。"
+          },
+          {
+            "title": "Symphony guide: Beethoven's Third ('Eroica')",
+            "url": "https://www.theguardian.com/music/tomserviceblog/2014/aug/05/symphony-guide-beethovens-third-eroica-tom-service",
+            "publication": "The Guardian",
+            "critic": "Tom Service",
+            "kind": "comparative survey",
+            "judgement": "将其列入五版关键录音，肯定其发现感及历史演奏研究带来的启发。"
+          },
+          {
+            "title": "Beethoven: Symphonies Nos. 1–9",
+            "url": "https://www.harnoncourt.info/en/beethoven-symphonies-nos-1-9-2/",
+            "publication": "Nikolaus Harnoncourt — official archive",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认Warner 0927497682五CD再版及1990至1991年Graz现场录音。"
+          },
+          {
+            "title": "List of projects with Nikolaus Harnoncourt",
+            "url": "https://www.coeurope.org/wp-content/uploads/2017/10/List-of-projects-with-NH-Final.pdf",
+            "publication": "Chamber Orchestra of Europe",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认第三交响曲对应1990年7月3日Stefaniensaal演出。"
+          }
+        ],
+        "album": {
+          "id": "1DgZ1qWpGuiNzd0a5ge7wn",
+          "name": "Beethoven: Symphonies Nos. 1 - 9",
+          "release_date": "1991-06-01",
+          "artists": [
+            "Ludwig van Beethoven",
+            "Nikolaus Harnoncourt",
+            "Chamber Orchestra of Europe"
+          ],
+          "url": "https://open.spotify.com/album/1DgZ1qWpGuiNzd0a5ge7wn"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:6YYWM7zRR7Yfac6g0xsxFD",
+            "name": "Beethoven: Symphony No. 3 in E-Flat Major, Op. 55 \"Eroica\": I. Allegro con brio",
+            "disc": 1,
+            "track": 5,
+            "duration_ms": 962066,
+            "artists": [
+              "Ludwig van Beethoven",
+              "Nikolaus Harnoncourt",
+              "Chamber Orchestra of Europe"
+            ]
+          },
+          {
+            "uri": "spotify:track:4qn0vWvIwLSNhduqiEWQKu",
+            "name": "Beethoven: Symphony No. 3 in E-Flat Major, Op. 55 \"Eroica\": II. Marcia funebre. Adagio assai",
+            "disc": 1,
+            "track": 6,
+            "duration_ms": 877973,
+            "artists": [
+              "Ludwig van Beethoven",
+              "Nikolaus Harnoncourt",
+              "Chamber Orchestra of Europe"
+            ]
+          },
+          {
+            "uri": "spotify:track:59doYEctJD4VZ7IMbmDBA5",
+            "name": "Beethoven: Symphony No. 3 in E-Flat Major, Op. 55 \"Eroica\": III. Scherzo. Allegro vivace",
+            "disc": 1,
+            "track": 7,
+            "duration_ms": 340933,
+            "artists": [
+              "Ludwig van Beethoven",
+              "Nikolaus Harnoncourt",
+              "Chamber Orchestra of Europe"
+            ]
+          },
+          {
+            "uri": "spotify:track:7MNjtcBuvNdFL2Gw7ik41b",
+            "name": "Beethoven: Symphony No. 3 in E-Flat Major, Op. 55 \"Eroica\": IV. Finale. Allegro molto",
+            "disc": 1,
+            "track": 8,
+            "duration_ms": 690960,
+            "artists": [
+              "Ludwig van Beethoven",
+              "Nikolaus Harnoncourt",
+              "Chamber Orchestra of Europe"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Allegro con brio",
+            "tracks": [
+              [
+                1,
+                5
+              ]
+            ]
+          },
+          {
+            "section": "Marcia funebre",
+            "tracks": [
+              [
+                1,
+                6
+              ]
+            ]
+          },
+          {
+            "section": "Scherzo",
+            "tracks": [
+              [
+                1,
+                7
+              ]
+            ]
+          },
+          {
+            "section": "Finale",
+            "tracks": [
+              [
+                1,
+                8
+              ]
+            ]
+          }
+        ],
+        "total_min": 47.9,
+        "match_reason": "依据所给候选，专辑标题对应指定的交响曲全集，指挥与乐团均一致；第5至8轨按顺序完整覆盖Op.55四乐章，总时长47:49，与同一COE录音的其他候选发行一致。",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Nikolaus Harnoncourt / Chamber Orchestra of Europe / Warner Classics — originally Teldec",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null
+        }
+      ],
+      "last_try": "2026-10-14T10:14:40+00:00"
+    }
+  ],
+  "matched_at": "2026-10-15T10:50:17+00:00"
+}

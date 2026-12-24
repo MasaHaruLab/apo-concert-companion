@@ -1,0 +1,17 @@
+{
+  "schema": "listening-plan-v1",
+  "source": "selected_by_you",
+  "confirmation_record": "decl-hisaishi-human-curation-20261016",
+  "preference_fingerprint": "aa2809dd52b66d12a89014f0812b096c14771d83053cc5e8c49b635db6162171",
+  "playlist_id": "6YTNAKQAaLxWYcPElpIA4H",
+  "url": "https://open.spotify.com/playlist/6YTNAKQAaLxWYcPElpIA4H",
+  "name": "久石讓 in 武道館",
+  "repertoire_confirmed_by_you": true,
+  "order_confirmed_by_you": true,
+  "order_matches_25th_budokan": true,
+  "recording_is_budokan_live": false,
+  "recording_versions_may_differ": true,
+  "official_programme": "not_announced",
+  "api_verified": false,
+  "items_readback": "not_requested_for_prelistening"
+}

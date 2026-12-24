@@ -1,0 +1,83 @@
+{
+  "url": "https://aucklandphil.nz/concert/haydn-shostakovich/",
+  "title": "Haydn & Shostakovich",
+  "series": "Classic Series",
+  "series_evidence": "Classic Series",
+  "performances": [
+    {
+      "date": "2026-10-01",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "venue_zh": "奥克兰市政厅大礼堂"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Karl-Heinz Steffens",
+      "role": "Conductor",
+      "name_zh": "卡尔-海因茨·施特芬斯",
+      "role_zh": "指挥"
+    },
+    {
+      "name": "Anastasia Kobekina",
+      "role": "Cello",
+      "name_zh": "阿纳斯塔西娅·科贝金娜",
+      "role_zh": "大提琴"
+    }
+  ],
+  "program": [
+    {
+      "order": 1,
+      "composer": "Grieg",
+      "work": "Peer Gynt",
+      "orchestrator_or_arranger": null,
+      "version": "Suite No.1",
+      "version_note": "Suite No.1 as stated on page; complete first suite from Grieg's Peer Gynt music",
+      "composer_zh": "格里格",
+      "work_zh": "《培尔·金特》第一组曲"
+    },
+    {
+      "order": 2,
+      "composer": "Shostakovich",
+      "work": "Cello Concerto No.1",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "Concerto; version not specified, presumably complete",
+      "composer_zh": "肖斯塔科维奇",
+      "work_zh": "第一大提琴协奏曲"
+    },
+    {
+      "order": 3,
+      "composer": "Haydn",
+      "work": "Symphony No.97",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "Symphony; version not specified, presumably complete",
+      "composer_zh": "海顿",
+      "work_zh": "第97号交响曲"
+    }
+  ],
+  "pre_concert_talk": {
+    "speaker": "Dr Gregory Camp",
+    "time": "18:45",
+    "venue": "Concert Chamber, Auckland Town Hall",
+    "evidence": "Pre-concert talks page lists 'Haydn & Shostakovich | Thu 1 October | Dr Gregory Camp' under Classic Series; page states 'All pre-concert talks will start at 6.45pm' in 'Concert Chamber'",
+    "speaker_zh": "格雷戈里·坎普博士",
+    "venue_zh": "奥克兰市政厅室内音乐厅"
+  },
+  "notes": [
+    "Anastasia Kobekina described as 'making her New Zealand debut'",
+    "Concert supported by David Lovell (Notes Fund)"
+  ],
+  "source": {
+    "fetched_at": "2026-10-06T09:52:46+00:00",
+    "text_hash": "0fa1153ab33a62a5344569f7c741c4448fab8c86998d6d32e54185a1e6a03066"
+  },
+  "history": [
+    {
+      "at": "2026-10-06T09:52:46+00:00",
+      "change": "created"
+    }
+  ],
+  "title_zh": "海顿与肖斯塔科维奇"
+}

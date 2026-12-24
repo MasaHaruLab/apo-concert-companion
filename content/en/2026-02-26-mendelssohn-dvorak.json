@@ -1,0 +1,914 @@
+{
+  "files": {
+    "research.md": {
+      "source_sha256": "beb4da8c41dbf0bf1e40b03a8791a399e973799ac177974dd02e52f9b6b0047a",
+      "blocks": [
+        {
+          "source_sha256": "4f214185c79e3d634c959020a2a2f30847b227683377a77efb522b0c4abe87aa",
+          "source": "## 1. 玛丽亚·格伦费尔 — 《希内莫阿》",
+          "text": "## 1. Maria Grenfell — Hinemoa"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "2b2bd5a2b2d3bf3ef0ac8f17df80ff6ad7b3c9e00859ab3acb2a710857f3cc56",
+          "source": "想象一下，坐在管弦乐团中间的某个位置，学习如何为整个乐团作曲。从小提琴手的座位上，你能听见身后木管乐手的呼吸，听见低音弦乐声部逐渐积聚的分量，也能听见当其他乐手纷纷收声时，一个音竟能传得那么远。",
+          "text": "Imagine learning to write for an orchestra from somewhere in the middle of it. From a violinist’s chair, you hear the breathing of the woodwind players behind you, the gathering weight of the lower strings, the extraordinary distance a single note can travel when the other musicians withdraw."
+        },
+        {
+          "source_sha256": "026604c8e3e28a7ef5e3654d5fb6f100fb7bd6317d3357cab5ea3b112b941535",
+          "source": "玛丽亚·格伦费尔正是带着这样的经历走上作曲之路的。她出生于马来西亚，在基督城长大，曾在基督城交响乐团和新西兰青年管弦乐团担任小提琴手。上学时，一位音乐老师鼓励她为一部音乐剧创作几首短曲。起初，她更喜欢拉小提琴和弹钢琴。自己将来或许会成为作曲家，这个念头让她花了些时间才慢慢习惯。[1][2]",
+          "text": "Maria Grenfell came to composition with precisely that experience. Born in Malaysia and raised in Christchurch, she played violin with the Christchurch Symphony and the New Zealand Youth Orchestra. At school, a music teacher encouraged her to write short pieces for a musical. She was initially more interested in playing the violin and piano, and the idea that she might become a composer took some getting used to.[1][2]"
+        },
+        {
+          "source_sha256": "48bb7240f61b9f59bff886c37b85acfcd7dcaf34105afe8f2f5ef0fb47b816f6",
+          "source": "在坎特伯雷大学学习之后，格伦费尔赴美国深造，于1998年在南加州大学取得博士学位。随后，她定居于塔斯马尼亚的霍巴特。西澳大利亚交响乐团的一次委约创作，帮助她在澳大利亚的音乐界站稳了脚跟。[1][2]",
+          "text": "After studying at the University of Canterbury, Grenfell continued her education in the United States, completing her doctorate at the University of Southern California in 1998. She then settled in Hobart, Tasmania, where a commission from the West Australian Symphony Orchestra helped establish her Australian career.[1][2]"
+        },
+        {
+          "source_sha256": "a1840d067fdd9cf33de238c5f23d19768c2c3be2addeaf558633302d13525a08",
+          "source": "到2007年创作*《希内莫阿》*时，格伦费尔也已开始帮助年轻作曲家探索管弦乐团的种种可能。就在前一年，她受邀创办一所学校，让澳大利亚初露头角的作曲家有机会亲耳听到塔斯马尼亚交响乐团排练和演奏自己的作品。[2]",
+          "text": "By the time she wrote *Hinemoa* in 2007, Grenfell was also helping younger composers discover what an orchestra could do. The previous year, she had been invited to establish a school where emerging Australian composers could hear their music rehearsed and performed by the Tasmanian Symphony Orchestra.[2]"
+        },
+        {
+          "source_sha256": "93268599154f8ebef12e6193d88a21753c5993c44de1df9941da29ef34808978",
+          "source": "这里有一种美妙的传承。那个曾经坐在乐团里、从内部认识管弦乐音响的女孩，如今也让其他人有机会亲耳听见想象中的音乐活了起来。",
+          "text": "There is a lovely continuity here. The girl who had learned about orchestral sound from inside the ensemble was now giving others the opportunity to hear their imagined music come alive."
+        },
+        {
+          "source_sha256": "5424be5bea0e330b8ed90567cae03d0cdaf0f46cddaf5c861ca11d059d8a558b",
+          "source": "### 历史与创作背景",
+          "text": "### Historical and creative context"
+        },
+        {
+          "source_sha256": "0294bfd8af31307d644d3a2fe833d08f2f868907765fb9814debd6ff75ad5f89",
+          "source": "*《希内莫阿》*是格伦费尔于2007年受昆士兰管弦乐团委约创作的作品。它的题材带我们越过塔斯曼海，回到格伦费尔长大的那个国家。[3]",
+          "text": "*Hinemoa* was commissioned by the Queensland Orchestra in 2007. Its subject takes us across the Tasman Sea, back to the country in which Grenfell grew up.[3]"
+        },
+        {
+          "source_sha256": "7319a2914a0a466316cd9c55af0d8f38d41efaab4330ba992cb3aa815d255e6f",
+          "source": "此前，她已在长笛协奏曲*《毛伊·蒂基蒂基·阿·塔朗加》*（1998年）和管弦乐作品*《盗走图图努伊》*（2000年）中汲取过毛利传统的灵感。后来，在与钢琴家邓珊合写的一篇文章中，格伦费尔将这两部作品与*《希内莫阿》*并列，说明移居澳大利亚之后，这些源自故土文化的故事如何继续滋养着她的想象力。[4]",
+          "text": "She had already drawn upon Māori traditions in her flute concerto *Maui Tikitiki a Taranga* (1998) and the orchestral work *Stealing Tutunui* (2000). In a later article written with pianist Shan Deng, Grenfell placed these works alongside *Hinemoa* as examples of the cultural stories that continued to nourish her imagination after she moved to Australia.[4]"
+        },
+        {
+          "source_sha256": "86ed5cf356fe295272562017ac8f391f2fb932436b3b82c004c8b147be26a1ca",
+          "source": "这个故事流传于蒂阿拉瓦部族，罗托鲁瓦湖和莫科亚岛都在他们祖祖辈辈生活的土地上。故事的主人公是住在湖岸的年轻女子希内莫阿，以及住在岛上的图塔内凯。两人相爱了，但希内莫阿的家人反对他们结合。[5][6]",
+          "text": "The story belongs to Te Arawa, whose ancestral landscape includes Lake Rotorua and the island of Mokoia. Its central figures are Hinemoa, a young woman living on the mainland, and Tūtānekai, who lives on the island. They fall in love, but Hinemoa’s family opposes their union.[5][6]"
+        },
+        {
+          "source_sha256": "f1149d7cad15fbeca5f3ae41561809b94722c74e048f5431d62182542f9e46a1",
+          "source": "两人之间，隔着一片辽阔的水面。",
+          "text": "Between them lies a considerable expanse of water."
+        },
+        {
+          "source_sha256": "284cf32de6a127fecc1b29ee6ae3826d61f66b74355d739643631f1750482fd9",
+          "source": "每到傍晚，水的那一头便传来乐声。",
+          "text": "Across that water, every evening, comes music."
+        },
+        {
+          "source_sha256": "0fab78dfa4c74dce631166ccd654a53dbd884d8c896a8dc07088b3d0d2fd5401",
+          "source": "### 一个值得了解的故事",
+          "text": "### A story worth knowing"
+        },
+        {
+          "source_sha256": "9eb294ea16d7301275dfa0c995583bc86e0f4460fbe55202a883dde1f4040fbf",
+          "source": "在格伦费尔的讲述中，故事开头有一个格外温柔的瞬间。希内莫阿听着笛声，想着自己心爱的男子。她还不知道，吹笛的正是他。[7]",
+          "text": "In Grenfell’s telling, there is a particularly tender moment early in the story. Hinemoa listens to the sound of a flute and thinks about the man she loves. She has yet to discover that he is the one playing it.[7]"
+        },
+        {
+          "source_sha256": "c4c1de54bbe5fa9e445f03c89e652fb41c913501d6ef13d4de826f83496e6d4d",
+          "source": "听故事的人知道一件希内莫阿还不知道的事。那个她渴望去见的人，已经在向她传递心意了。",
+          "text": "The listener knows something that Hinemoa does not. She is already receiving a message from the person she longs to reach."
+        },
+        {
+          "source_sha256": "a3f86b7ff6df1728836c79e3ce6eba40a21c164ab3621a0019186eaf8943c309",
+          "source": "在历史学家保罗·塔普塞尔记录的蒂阿拉瓦部族传说中，图塔内凯与朋友蒂基一同奏乐。他的笛子甚至有自己的名字，叫穆里朗加朗加。这是一件世代相传的珍贵乐器，有着属于自己的历史。[5]",
+          "text": "In the Te Arawa account recorded by historian Paul Tapsell, Tūtānekai plays alongside his friend Tiki. His flute even has a name, Murirangaranga. It is a treasured instrument with its own history, passed down through generations.[5]"
+        },
+        {
+          "source_sha256": "70a32d6b3de972a35a0c5c28b2aaf9124e78594455f24c42da0f5f777a21cbf7",
+          "source": "恋人约好，由希内莫阿划独木舟渡湖。家人料到她会离开，便把独木舟放到了她够不着的地方。一个又一个夜晚，她听着乐声，依旧留在岸上。",
+          "text": "The lovers arrange for Hinemoa to cross the lake by canoe. Her family, anticipating her departure, makes the canoes inaccessible. Night after night she hears the music and remains on the shore."
+        },
+        {
+          "source_sha256": "c9c45d70d868828cfe2ee601f4e96fc1cba570a28188808e1dc40e9a9e47cc92",
+          "source": "终于，她找来六个空葫芦，捆在一起，借它们的浮力让自己浮在水面上，等天黑后下了湖。乐声为她指引着游去的方向。[6]",
+          "text": "Eventually she gathers six empty gourds, fastens them together to help keep herself afloat and enters the lake after dark. The music gives her a direction in which to swim.[6]"
+        },
+        {
+          "source_sha256": "974ead4aa69bbbae462d7334f1aa8fad6c3cdb4098b5218f63f57a74aeff437f",
+          "source": "等她抵达莫科亚岛时，已经冻得厉害。她找到一处温泉，慢慢把身子浸入水中。在格伦费尔的讲述中，黑暗里突然响起一片脚步声和陌生的人声。即使已经游过了湖，希内莫阿仍有那么一会儿感到害怕。[7]",
+          "text": "By the time she reaches Mokoia, she is desperately cold. She finds a hot spring and lowers herself into the water. In Grenfell’s account, the darkness suddenly fills with footsteps and unfamiliar voices. For a little while longer, even after completing the crossing, Hinemoa is afraid.[7]"
+        },
+        {
+          "source_sha256": "e448d0d0ba7fb1ec5640e8fd72872cd67a622e67e779d73f0bbf2e7170d6d786",
+          "source": "然后，图塔内凯找到了她。",
+          "text": "Then Tūtānekai finds her."
+        },
+        {
+          "source_sha256": "05c06972278cb65532715de6dca1ef76b42ac5035c2bcd03ac296aba96441d02",
+          "source": "这个故事之所以是作曲家难得的好题材，在于音乐在其中所起的作用如此具体。笛声起初是孤独的流露，继而成了传递心意的方式，最后又成了辨认方向的凭依。",
+          "text": "What makes this such an extraordinary subject for a composer is the precise role music plays in it. The flute begins as an expression of loneliness. It becomes a means of communication and, finally, a means of navigation."
+        },
+        {
+          "source_sha256": "bf9e9868248e419fcf767efbc6985d7e9f9435523cc7b881455560bb2c945403",
+          "source": "一段旋律，竟有了把一个人平安带回家的力量。",
+          "text": "A melody has acquired the power to bring someone safely home."
+        },
+        {
+          "source_sha256": "c6047e4426ebc38ced66462b94495afe3608c01d567c2a5b0692b62fb57ff546",
+          "source": "### 音乐特色与聆听指南",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "4ca656c6689ba3baeb6c432149adc12275f5432750f047faeb4742cd017afdf4",
+          "source": "格伦费尔采用木管三管编制的完整管弦乐团，为这部约十三分钟的作品准备了极其丰富的音色。[7]",
+          "text": "Grenfell writes for a full orchestra with triple woodwind, giving herself an extensive palette of instrumental colours for a work lasting approximately thirteen minutes.[7]"
+        },
+        {
+          "source_sha256": "5dba87d54318eab2848c6068256918ae3fb02fa82f4a4d1a282c837d2ba547da",
+          "source": "不妨从乐团的规模开始聆听，这会很有意思。如此宏大的管弦乐构思，核心却是一个人为另一个人奏乐时，那亲密而私人的声音。",
+          "text": "The scale of that ensemble makes an interesting starting point for listening. At the heart of this large orchestral conception is the intimate sound of one person playing for another."
+        },
+        {
+          "source_sha256": "71d8442bf2e7329941fb5ca963ece55d81ca92aed288276e357f45ee6493934b",
+          "source": "**湖面。** 先从格伦费尔对湖水的描述开始。在她的想象中，即使没有风暴，月光下的湖面也始终泛着涟漪。[7]",
+          "text": "**The lake.** Begin with Grenfell’s description of the water. In her imagination, the moonlit surface is continually rippling, even in the absence of a storm.[7]"
+        },
+        {
+          "source_sha256": "b607b820ff1f4d55ea8c0f6564f28bb7ecbed87b06570fdc8d12d675b2fe300a",
+          "source": "听一听，流动与动荡之间有什么区别。在一条绵延的旋律线下方，几十位乐手都在轻轻奏出流动的音符，整个乐团却能给人一片宁静的印象。试着跟随伴奏音型听一会儿。留意一下，耳朵能把多少细微的活动听成一整片看似连绵不断的水面。",
+          "text": "Listen for the distinction between movement and disturbance. An orchestra can create an impression of stillness while dozens of musicians are quietly moving beneath a sustained melodic line. Follow the accompanying figures for a while. Notice how much activity the ear can absorb as a single, apparently continuous surface."
+        },
+        {
+          "source_sha256": "f8af3ce70c14ec98bcf63c08a47fd9f2653d579b41e8b56a05c82e2598294cd3",
+          "source": "**远方的乐手。** 每当一件管乐器的声音从乐团中清晰地浮现出来，听听它周围的空间。它的声音是否在寂静的衬托下独自显露？下方是否有另一件乐器用一个持续的长音回应它？当管弦乐的织体愈发丰厚时，你还能分辨出它独有的音色吗？",
+          "text": "**The distant musician.** Whenever a wind instrument emerges clearly from the ensemble, listen to the space surrounding it. Is its sound exposed against silence? Does another instrument sustain an answering note beneath it? Can you still distinguish its individual colour as the orchestral texture grows richer?"
+        },
+        {
+          "source_sha256": "12681e9d6b4fba88f88e75d31078da5bf9029bb61cd05e121f4e0eb4ddb63fad",
+          "source": "这些都是听出音乐中距离感的方法。即使演奏者始终坐在原来的位置上，一段旋律也能让人觉得它正向我们靠近。",
+          "text": "These are ways of hearing distance in music. A melody can appear to approach us even when the musician playing it remains seated in exactly the same place."
+        },
+        {
+          "source_sha256": "70a30cfa0440824c890185d11912233238b923b4992d61f5438adbf1b4a05b7d",
+          "source": "**渡湖。** 试着站在希内莫阿的位置上听，别从高处俯瞰湖面。身在水中，她会在一次次用力划水、一次次不得不换气的反复动作里感受湖水。一路上，大半时间她都看不见目的地。",
+          "text": "**The crossing.** Try listening from Hinemoa’s position rather than looking down upon the lake from above. As a swimmer, she would experience the water in repetitions, through the effort of each stroke and the necessity of each breath. Her destination would remain invisible for much of the journey."
+        },
+        {
+          "source_sha256": "9320feca65be1b59df627291655d424f78c5a7464506684148aefaa4de08a88c",
+          "source": "听听反复出现的律动与绵长乐句之间的关系。一个让人感到继续前行所要付出的体力，另一个让人明白继续前行的理由。",
+          "text": "Listen for the relationship between a recurring pulse and a longer melodic phrase. One can suggest the physical effort of continuing, the other the reason to continue."
+        },
+        {
+          "source_sha256": "de7022952aba0bc6515e4918fa03f2d5fdef0341422708c01ee22cd941aec4ce",
+          "source": "**抵达。** 记得那处温泉。经历了渡湖的寒冷与疲惫之后，温暖本身就是一个充满戏剧性的事件。留意管弦乐的音响密度、音区和音色如何变化，或许会让你的身体也感受到那一刻的放松。",
+          "text": "**The arrival.** Remember the hot spring. After the cold and exhaustion of the crossing, warmth is itself a dramatic event. Listen for changes in the density, register and colour of the orchestra that might give you that physical sensation of release."
+        },
+        {
+          "source_sha256": "b131c47e42aa0229864ba7e6118a6093acb3945bb64c32c5d59ec870802ae122",
+          "source": "有一个再简单不过的问题，带着它听完整首作品，或许最能有所发现。那个起初听来遥不可及的声音，究竟从哪一刻起，变得仿佛伸手就能触到？",
+          "text": "The most revealing question to carry through the piece is a wonderfully simple one. At what point does a sound that once seemed far away begin to feel close enough to touch?"
+        },
+        {
+          "source_sha256": "6791bdbfd7d6b7cc8ff01f3d8975fb4966fd6e66fbace02091ddb5312a126891",
+          "source": "### 在本场音乐会中的位置",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "d146f2aa57126f321bbd041aa387a992dd7b8c0694832476d5bc62f39f116747",
+          "source": "2026年2月26日，奥克兰爱乐乐团将上演《新西兰先驱报》旗舰系列音乐会之一的*《门德尔松与德沃夏克》*。乔尔达诺·贝林坎皮将以一个扎根于奥特亚罗瓦山水之间的故事揭开序幕。音乐会前讲座于18:45在奥克兰市政厅室内音乐厅开始，正式演出于19:30在市政厅大礼堂举行。[8][9]",
+          "text": "For the Auckland Philharmonia’s *Mendelssohn & Dvořák*, part of The New Zealand Herald Premier Series on 26 February 2026, Giordano Bellincampi begins with a story rooted in the landscape of Aotearoa. The pre-concert talk begins at 18:45 in the Concert Chamber, before the 19:30 performance in the Great Hall of Auckland Town Hall.[8][9]"
+        },
+        {
+          "source_sha256": "4867e3f4482dfe30d5f142190ee008e6a221692bac8546068740648eb2e0a9a9",
+          "source": "有一个美妙的理由，值得我们整晚都记着这首开场曲。三部作品都邀请我们在一片辽阔的管弦乐声中，追随一个独立的音乐声部。",
+          "text": "There is a beautiful reason to remember this opening piece throughout the evening. All three works invite us to follow an individual musical voice across an expanse of orchestral sound."
+        },
+        {
+          "source_sha256": "725955e0835a764c81d2aad14ab188b4f6d2df9ff55b1ccc9cef4832c80b9b66",
+          "source": "在门德尔松的作品里，这个声音属于坐在钢琴前的安德烈娅·林。在德沃夏克的作品里，一支孤独的长笛会突然出现在大提琴与管乐器汇聚而成的幽暗音响之上。",
+          "text": "In Mendelssohn, that voice will belong to Andrea Lam at the piano. In Dvořák, a solitary flute will suddenly appear above a dark gathering of cellos and winds."
+        },
+        {
+          "source_sha256": "a225463e1e95f23171e5aa1e0668079feca531e9774a2c33b9d1b3602b20ea58",
+          "source": "到那时，我们或许已经从希内莫阿身上学会了，人可以多么专注地去听一件乐器的声音。",
+          "text": "By then, we may already have learned something from Hinemoa about how intently one can listen for a single instrument."
+        },
+        {
+          "source_sha256": "02119d8ab997106ebe8348cc94db51cffd2ec5038680b0a4ca6c5fd7289c5d3c",
+          "source": "## 2. 门德尔松 — 《第一钢琴协奏曲》",
+          "text": "## 2. Mendelssohn — Piano Concerto No.1"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "4b7b679c7e108c0e7cb9f9d375bb862a4fb15cd8cb17c9496f872eb1cccfeaaf",
+          "source": "1831年秋天，费利克斯·门德尔松二十二岁，正在欧洲各地旅行。他身上带着一种自信，那是一个人已经发现自己拥有好几项非凡天赋之后才会有的自信。",
+          "text": "In the autumn of 1831, Felix Mendelssohn was twenty-two years old and travelling through Europe with the confidence of someone who had already discovered several of his extraordinary gifts."
+        },
+        {
+          "source_sha256": "027f62ec8e42f9a9566d6a79124989aa9ca4328c8033499efc534359906fc8a8",
+          "source": "十六岁时，他写下了《弦乐八重奏》，十七岁时又写下了*《仲夏夜之梦》*序曲。在意大利旅行期间，他一直在创作*《赫布里底群岛》*，也已动笔写那部后来以*《意大利》*之名闻世的交响曲。[10][11]",
+          "text": "He had written his String Octet at sixteen and the overture to *A Midsummer Night’s Dream* at seventeen. During his travels in Italy, he had worked on *The Hebrides* and begun the symphony that would become known as the *Italian*.[10][11]"
+        },
+        {
+          "source_sha256": "fc6e18d1c945df11f2c57ca14554771d580d862a8fb682e6cb6c3636056113e1",
+          "source": "他还是一位技艺惊人的钢琴家。",
+          "text": "He was also a formidable pianist."
+        },
+        {
+          "source_sha256": "2b204d229da4476b44e9de29f1920fc92fc20649bde4282db872dee52430bd74",
+          "source": "这一点对于这部协奏曲至关重要。门德尔松对钢琴有着演奏者切身体会得来的深刻理解，而当时钢琴制造技术的进步，正在改变独奏家在大型音乐厅里所能做到的事。钢琴的音量更为充沛，高音区尤其灿烂明亮。钢琴家既能让琴声越过整个乐团传向听众，又能随即收敛声势，奏出细若游丝的精巧音型。[11]",
+          "text": "That matters enormously in this concerto. Mendelssohn understood the instrument from the inside, at a moment when improvements in piano construction were changing what a soloist could accomplish in a large hall. The instrument had acquired greater power and a particularly brilliant upper register. A pianist could project over an orchestra, then retreat into the most delicate filigree.[11]"
+        },
+        {
+          "source_sha256": "45456015a661a8f537257f454ef833b31e84bfffc73d4c134a62fbe49a91fe0d",
+          "source": "面对这些可能性，门德尔松似乎几乎按捺不住自己的喜悦。在这部G小调协奏曲里，手指总能找到下一个想去的地方。",
+          "text": "Mendelssohn seems almost unable to contain his delight in these possibilities. In the G minor concerto, the fingers are forever discovering somewhere else to go."
+        },
+        {
+          "source_sha256": "7aa796592a0bde629bcde503f92da92ef7212508b1dc604372b700d4bc04bd4f",
+          "source": "然而，他最具独创性的成就，或许恰恰出现在那些手指慢下来的时候。",
+          "text": "Yet his most original achievement may be what happens when those fingers slow down."
+        },
+        {
+          "source_sha256": "5424be5bea0e330b8ed90567cae03d0cdaf0f46cddaf5c861ca11d059d8a558b",
+          "source": "### 历史与创作背景",
+          "text": "### Historical and creative context"
+        },
+        {
+          "source_sha256": "0ac90f4ef94e81deb2e5cf6c1f130868d6d1dd31d5055e78a5847dea702ce918",
+          "source": "1830年南下途中，门德尔松在慕尼黑停留，与年轻的钢琴家兼作曲家德尔菲娜·冯·绍罗特重逢。五年前，两人在巴黎初次相识。德尔菲娜从小就开始公开演出了。[10][12]",
+          "text": "On his way south in 1830, Mendelssohn had stopped in Munich and renewed his acquaintance with Delphine von Schauroth, a young pianist and composer whom he had first encountered in Paris five years earlier. She had been giving public performances since childhood.[10][12]"
+        },
+        {
+          "source_sha256": "ed8806d2d85efdd7801b02251ad088574108452fe560ab1a3d79aaf63fd3247a",
+          "source": "1831年，他重返慕尼黑，心里想着她，完成了《G小调钢琴协奏曲》，作品25。",
+          "text": "He returned to Munich in 1831 and completed his Piano Concerto in G minor, Op. 25, with her in mind."
+        },
+        {
+          "source_sha256": "da44d91d5ad54396620bbf63b5244c6627f4782059bf5294be7d6f8dba2dbe57",
+          "source": "10月17日，他在慕尼黑亲自担任独奏，首演了这部协奏曲。作品受到热烈欢迎，声誉迅速传开。弗朗茨·李斯特在巴黎的大力推介，使它成为欧洲钢琴曲目中最受追捧的炫技作品之一。克拉拉·舒曼后来也成为这部作品著名的诠释者之一。[12][13]",
+          "text": "On 17 October, he gave the first performance himself in Munich. The concerto was warmly received, and its reputation spread rapidly. Franz Liszt’s advocacy in Paris helped turn it into one of the most sought-after display pieces in the European piano repertoire. Clara Schumann would also become one of its celebrated interpreters.[12][13]"
+        },
+        {
+          "source_sha256": "69a0501af3458ef34576153e7229a68b0f724cfbd454a1492b1e76ea81b90f69",
+          "source": "这部作品实在太受欢迎，终于让埃克托·柏辽兹忍不住拿它开起了玩笑。在一篇音乐讽刺文章里，他设想有一架埃拉尔钢琴，门德尔松的这首协奏曲在它身上弹了太多遍，已经浸透了整架琴，以至于它自己也会不停地弹起来。连圣水都治不了它。[13]",
+          "text": "Its popularity eventually became an irresistible target for Hector Berlioz. In a piece of musical satire, he imagined an Érard piano so thoroughly saturated with performances of Mendelssohn’s concerto that it continued playing the music of its own accord. Even holy water failed to cure it.[13]"
+        },
+        {
+          "source_sha256": "67e71f43cadbb131f731da0670dcb7e04ef97b7123aa3a63e925ab0b80849355",
+          "source": "这个笑话之所以好笑，是因为人人都明白问题出在哪里。曾有那么一段时间，听众对这首曲子简直怎么听也听不够。",
+          "text": "The joke depended on everybody recognising the problem. There had been a time when audiences simply could not get enough of this piece."
+        },
+        {
+          "source_sha256": "0fab78dfa4c74dce631166ccd654a53dbd884d8c896a8dc07088b3d0d2fd5401",
+          "source": "### 一个值得了解的故事",
+          "text": "### A story worth knowing"
+        },
+        {
+          "source_sha256": "42681cfdac69219e01032bd62f15af54481512eb099fd51208ffabb6c4f6d0b2",
+          "source": "人们常把德尔菲娜·冯·绍罗特说成一位年轻作曲家的倾慕对象。她值得我们再多了解一点。",
+          "text": "Delphine von Schauroth deserves a little more attention than the familiar description of a young composer’s romantic interest allows."
+        },
+        {
+          "source_sha256": "bd17747db419012fd0e66f12e3e93ffbb45d84c645dcfa31987f9690d7b217c4",
+          "source": "1830年6月，门德尔松写信告诉姐姐范妮，德尔菲娜嘱咐他修改自己的*《随想回旋曲》*。他照办了，加上了一段慢速引子、一些新的旋律构思，以及若干展现钢琴写作新意的段落。写完那封信两天后，修改过的手稿便完成了。[10]",
+          "text": "In June 1830, Mendelssohn wrote to his sister Fanny explaining that Delphine had instructed him to revise his *Rondo capriccioso*. He duly added a slow introduction, new melodic ideas and fresh passages of pianistic invention. The revised manuscript was completed two days after he wrote the letter.[10]"
+        },
+        {
+          "source_sha256": "04661f65c4d318f9349457fc0e57b7e0e558a1cca9cec4223b4b62fd8f90b921",
+          "source": "透过这件小事，我们仿佛看见两位年轻音乐家亲切地讨论着，一首钢琴曲还可以变成什么样子。",
+          "text": "It is an affectionate glimpse of two young musicians discussing what a piece of piano music might become."
+        },
+        {
+          "source_sha256": "b81e25baee6eb3813f3b7d9f4e52fb0d56a7e350145842dd002040c926f1ac2f",
+          "source": "后来，就在这部协奏曲于慕尼黑首演的十天前，门德尔松在另一封家书里说了一件耐人寻味的事。他说，德尔菲娜为他的G小调协奏曲写了一个段落。究竟是哪一段，至今仍未能确切认定。[12]",
+          "text": "Then, ten days before the Munich premiere of the concerto, Mendelssohn made an intriguing remark in another family letter. Delphine, he said, had composed a passage for his G minor concerto. The passage has never been securely identified.[12]"
+        },
+        {
+          "source_sha256": "7f7cece9a2783970bb2e09eb22edb38817eefa9e9cd1687f5c48f6aeb00ea834",
+          "source": "1833年出版的德国版上，印着献给她的题词。[12]",
+          "text": "The German edition, published in 1833, carries her dedication.[12]"
+        },
+        {
+          "source_sha256": "0e1389a9d2a8babd9b446e0d8b2ffdd82d5b3b3a211c8af25eab5e2635baa666",
+          "source": "在这场光彩夺目的公开演奏背后，藏着两位钢琴家之间的私下交流。我们可以想象他们试弹一个乐句，重新琢磨一只手该放在什么位置，思量着某个段落换个音区，会不会唱得更美。",
+          "text": "Somewhere behind this dazzling public performance lies a private exchange between two pianists. We can imagine them trying out a phrase, reconsidering the position of a hand, wondering whether a passage might sing more beautifully in another register."
+        },
+        {
+          "source_sha256": "78514a1857ff86c70e66dd9e8c42b7c1a096e9308295afe917ffb1293314ddf9",
+          "source": "而在我们即将听到的音乐中，或许还有那么一处，最后说了算的依然是德尔菲娜。",
+          "text": "And somewhere in the music we are about to hear, Delphine may still have the last word."
+        },
+        {
+          "source_sha256": "c6047e4426ebc38ced66462b94495afe3608c01d567c2a5b0692b62fb57ff546",
+          "source": "### 音乐特色与聆听指南",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "d136a115bc8f0d843c2c9f7b503d976723f2ccf37e0862331ffcc8a6ea3748bb",
+          "source": "这部协奏曲共有三个乐章，连续演奏。门德尔松着迷于一种可能性，让整部协奏曲如同一个不曾中断的乐思，一气呵成地展开。多年以后，他在《E小调小提琴协奏曲》中又回到了这个构想。[11][12]",
+          "text": "The concerto has three movements, played continuously. Mendelssohn was fascinated by the possibility of making an entire concerto unfold as one uninterrupted musical thought. He would return to that idea years later in his Violin Concerto in E minor.[11][12]"
+        },
+        {
+          "source_sha256": "20f0937b08dcf2ffb1b35d248401af15b547fbf4c428e39cad76032f68af1bbb",
+          "source": "**I. 热情如火的甚快板**",
+          "text": "**I. Molto allegro con fuoco**"
+        },
+        {
+          "source_sha256": "dcd1c940df0619b783c7d7e3c3804459e5f2951d8928215f276d0fc89646c23f",
+          "source": "开场几乎不给人坐定的时间。",
+          "text": "There is scarcely time to settle into the opening."
+        },
+        {
+          "source_sha256": "afbd2b175d4e50f8f78a39346864216c7e8ff3d8740595e4ba6bd6580e76df01",
+          "source": "仅仅七个小节，乐团便从悄然绷紧的气氛中积聚起强大的力量。钢琴以一连串急速上行的八度音猛然闯入。惯常那段长长的乐队引子消失了，独奏者已经置身于戏剧冲突的中心。[12]",
+          "text": "The orchestra builds from quiet tension to considerable force in just seven bars. The piano bursts in with a rushing ascent in octaves. The customary extended orchestral introduction has vanished, and the soloist is already in the thick of the drama.[12]"
+        },
+        {
+          "source_sha256": "01f058989c7b413f45fe439c8a63cebb7e4045d94b40872bba65bebc03efe841",
+          "source": "听听音乐在空间中行进的方向。钢琴一次又一次地向上攀登，越往高处，势头越足。乐团接过主部主题，倾尽全力为它助势。",
+          "text": "Listen to the physical direction of the music. Again and again, the piano appears to be climbing, gathering momentum as it moves upwards. The orchestra catches the principal theme and throws its weight behind it."
+        },
+        {
+          "source_sha256": "a617319bff6def87658e7363e5c6c5dd2a029f439faaafce451084f7185c6cf2",
+          "source": "接着，音乐的神情第一次发生了显著的变化。",
+          "text": "Then comes the first great change of expression."
+        },
+        {
+          "source_sha256": "8c7df8b91e5d9245497ca04cca0e6674d204ac8e16190f0aaab4e5901204e07c",
+          "source": "一个抒情的副部主题在降B大调上出现，由一个个短小的乐句组成，其间的和声变换出人意料。音乐轻轻触及降B小调和降D大调，旋律几乎才刚露出微笑，便有一抹阴影从上面掠过。[12]",
+          "text": "A lyrical second theme arrives in B-flat major, built from short phrases that move through unexpectedly changing harmonies. The music touches B-flat minor and D-flat major, allowing a shadow to pass across the melody almost as soon as it has begun to smile.[12]"
+        },
+        {
+          "source_sha256": "6b746dc615d435b6e61a33a09bb72954a5ccf39aaa0a326ef8229fce71e1f1ee",
+          "source": "记住这支曲调。门德尔松对它另有安排。",
+          "text": "Remember this tune. Mendelssohn has plans for it."
+        },
+        {
+          "source_sha256": "393a5ae48e1cfce5d76b88003b026ef67f523988852b99a13557a5b38d4b1771",
+          "source": "当乐章一路向前，听来似乎就要收尾时，圆号和小号突然插入，吹出一声节奏鲜明的呼唤。钢琴作出回应，音乐随之转入关系遥远的E大调。[11][12]",
+          "text": "As the movement drives towards what sounds like its conclusion, horns and trumpets intervene with a striking rhythmic call. The piano answers, and the music finds its way into the distant key of E major.[11][12]"
+        },
+        {
+          "source_sha256": "c25cc909a8a9852d73725d63d84a0763442fc1cfc25c49b2c6ea86ff75a03c76",
+          "source": "没有掌声，没有停顿，音乐的情绪已全然变了温度。",
+          "text": "Without applause, without a pause, the entire emotional temperature changes."
+        },
+        {
+          "source_sha256": "130217ff3f3df94a68df8be5d6cd28583a7e6d970684367271e90a1da8d1999f",
+          "source": "**II. 行板**",
+          "text": "**II. Andante**"
+        },
+        {
+          "source_sha256": "bbb4325fdf20ea6622e8a849b41c210591315da6e5437288476d843618e20a83",
+          "source": "先听大提琴。",
+          "text": "Listen first to the cellos."
+        },
+        {
+          "source_sha256": "62259c9bdea8aee19edd447b3dfd086fa277607c5a3534f1d89544427785483c",
+          "source": "大提琴与中提琴一起，奏出一段格外温柔的旋律。门德尔松让大提琴进入较高的音区，在那里，琴声带上了几分人声歌唱时的温暖与脆弱。小提琴起初静默不语。[12]",
+          "text": "Together with the violas, they carry a melody of remarkable tenderness. Mendelssohn draws the cellos into their higher register, where their sound acquires something of the warmth and vulnerability of a human singing voice. The violins initially remain silent.[12]"
+        },
+        {
+          "source_sha256": "e118d0c4450ffdf135bff9e51abc29e9e1953e1f63cc6d44be279d6a7fb0a018",
+          "source": "这一安排妙极了。若把这段旋律交给第一小提琴，它或许会毫不费力地飘浮在乐团上方。如今，它从中低音弦乐声部中浮现出来，似乎需要多用一点气息，多费一点力气。",
+          "text": "The choice is exquisite. A melody given to the first violins might have floated effortlessly above the orchestra. Here, emerging from the middle and lower strings, it seems to require a little more breath, a little more effort."
+        },
+        {
+          "source_sha256": "654bba0bac3f70d579947519494ccee746caa331633f532913ceb45948cb5c64",
+          "source": "在这段旋律上方，钢琴逐渐探索出一个装饰音型愈发精巧繁复的世界。当主要音乐素材再度出现时，右手已来到清澈通透的高音区，歌唱的主体依然留在弦乐声部。[12]",
+          "text": "Above it, the piano gradually discovers a world of increasingly intricate decoration. When the principal material returns, the right hand occupies a high, transparent register, while the strings retain the substance of the song.[12]"
+        },
+        {
+          "source_sha256": "53b6dd80c50743e9768bdbd83d5dd658e62ea0d72bfe44d665575b2a173a7ec8",
+          "source": "试着从头到尾跟随大提琴的旋律，即使钢琴已经美得让人无法抗拒。然后，再把注意力转回钢琴家身上。",
+          "text": "Try following the cello melody all the way through, even when the piano becomes irresistibly beautiful. Then turn your attention back to the pianist."
+        },
+        {
+          "source_sha256": "814df21cc8db353e115a20d30f1d45d5ba21d55c308689ef4df66815b13651c5",
+          "source": "那些音符究竟要弹得多轻，才能让弦乐的旋律始终处于音乐的重心？",
+          "text": "How lightly must those notes be played for the string melody to remain the centre of gravity?"
+        },
+        {
+          "source_sha256": "9247852113ef1f6e59c93ba52a9a743f12c1ff70293ecbd4a1b5760c586ef7e8",
+          "source": "**III. 急板 — 活泼的甚快板**",
+          "text": "**III. Presto — Molto allegro e vivace**"
+        },
+        {
+          "source_sha256": "770e3cf1c45d00a0273c16cbe68a2fb89995b48511380cb2c46dc85c51b60165",
+          "source": "铜管的呼唤再次响起，沿用了先前将我们带进行板的那个节奏构思。这一次，它把我们推向G大调。[12]",
+          "text": "The brass call returns, using the same rhythmic idea that carried us into the Andante. This time it launches us towards G major.[12]"
+        },
+        {
+          "source_sha256": "4462d253faca6ed61dd6fc50b3647cf3b3d7d5c228b2f237cf454fa9bf24c1f1",
+          "source": "钢琴蓄足力量，气势磅礴地向上攀升，随即又以一连串琶音飞泻而下。接下来是一段轻快跳跃的回旋曲，附点节奏赋予主要曲调鲜活的动感，其间交替出现更轻盈、更俏皮的插部。",
+          "text": "The piano gathers itself into a tremendous ascent and spills downwards in a cascade of arpeggios. A buoyant rondo follows, its principal tune animated by dotted rhythms and alternating with lighter, more playful episodes."
+        },
+        {
+          "source_sha256": "85262ce290b5441b5044ff5e284161d6ddb5709f4a76ce2189f113f48cf8d6c2",
+          "source": "这份畅快淋漓，部分来自门德尔松用笔的精练。音乐几乎没有余地安顿下来。每一个乐思似乎都在推动下一个乐思起步。",
+          "text": "The exhilaration comes partly from Mendelssohn’s economy. There is very little room for the music to become comfortable. Each idea seems to set the next one in motion."
+        },
+        {
+          "source_sha256": "8ce7f600e43ab0b9ff3e238d57c9dc4d67e9a4ab8967af781d3b100414a94ee9",
+          "source": "接近尾声时，第一乐章那个抒情的副部主题再次出现。速度短暂放缓，音乐悬停片刻，打断了一路向前的疾驰。[12]",
+          "text": "Then, close to the end, the lyrical second theme of the first movement reappears. A brief slowing and a suspended moment interrupt the headlong rush.[12]"
+        },
+        {
+          "source_sha256": "af0b4b130df2cc89da616474369b0fb582ec19313cecc1183a39695322b068d1",
+          "source": "有那么一瞬间，这部协奏曲想起了自己年少时的模样。",
+          "text": "For an instant, the concerto remembers its younger self."
+        },
+        {
+          "source_sha256": "6fafe6440aecc7bc7d6c1c870528ababaa4a3743345710de63eb9a85ff3cc921",
+          "source": "随即，钢琴又飞奔而去。",
+          "text": "Then the piano is off again."
+        },
+        {
+          "source_sha256": "6791bdbfd7d6b7cc8ff01f3d8975fb4966fd6e66fbace02091ddb5312a126891",
+          "source": "### 在本场音乐会中的位置",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "7d30d9f0e0f8a01b74b1b424ba0c450db5c51b387df4aa1fe028b392dd74476c",
+          "source": "安德烈娅·林的演奏生涯中，有相当长一段时间是在纽约的克莱蒙特三重奏团担任钢琴手。在阿德莱德交响乐团一次关于克拉拉·舒曼《钢琴协奏曲》的访谈中，她格外动情地谈起作品中段钢琴与大提琴独奏之间那段亲密的二重奏。[14][15]",
+          "text": "Andrea Lam spent a significant part of her career as the pianist of New York’s Claremont Trio. In an interview with the Adelaide Symphony Orchestra about Clara Schumann’s Piano Concerto, she spoke particularly warmly about the intimacy of its central duet between piano and solo cello.[14][15]"
+        },
+        {
+          "source_sha256": "50056cddb2c8b8f03d63c66f90fd245f2da8bcc0e88abf288442cde5f2c41fc7",
+          "source": "门德尔松也给了她一种十分相近的乐趣。他的行板要求一位惯于吸引全场目光的钢琴家，化身为一位听觉和感受力极其敏锐的室内乐演奏家。",
+          "text": "Mendelssohn offers her a closely related pleasure. His Andante asks a pianist accustomed to commanding the attention of an entire hall to become an exceptionally sensitive chamber musician."
+        },
+        {
+          "source_sha256": "a0e0f32acd816aa4d778931906a2ef9c074c50522d8915237cb73fd0485394bc",
+          "source": "留意林、贝林坎皮与低音弦乐声部之间的交流。真正精妙之处，在于他们共同把握的时机，在于一位乐手如何收住一口气，另一位又如何接上。",
+          "text": "Watch the exchange between Lam, Bellincampi and the lower strings. The real delicacy lies in their shared timing, in how one musician finishes a breath and another begins."
+        },
+        {
+          "source_sha256": "a09339c48e61de6c41e29f7916b2d1d6da56237d0a0fe28d94c38fefa86b850c",
+          "source": "在*《希内莫阿》*里，我们听过一位乐手独自隔水奏乐。此刻，我们又一次聆听两个声音之间的距离。",
+          "text": "After *Hinemoa*, with its solitary musician playing across the water, we are listening once again to the distance between two voices."
+        },
+        {
+          "source_sha256": "bc293c241c4d4e025966e3ac78ce7fc2e5aa09233d5f4fffb740dc373b24e99a",
+          "source": "这一次，他们已经近得足以彼此应答。",
+          "text": "This time they are close enough to answer each other."
+        },
+        {
+          "source_sha256": "1613b4109befa53f5f290bc9127a65283134e045a1af987bafd8ab144c864696",
+          "source": "## 3. 德沃夏克 — 《第八交响曲》",
+          "text": "## 3. Dvořák — Symphony No.8"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "be1257ffa961befd48c2b46b02d205668e4a93337f14fce1ac503c83037dcb04",
+          "source": "1889年夏末，安东宁·德沃夏克回到布拉格西南方维索卡的乡间居所，静下心来，开始创作一部新的交响曲。",
+          "text": "In the late summer of 1889, Antonín Dvořák withdrew to his country home at Vysoká, south-west of Prague, and began to write a new symphony."
+        },
+        {
+          "source_sha256": "c1ae92c021badcae33a1a06174c4ec58fd13037d51adae364673612d35f99065",
+          "source": "他即将迎来四十八岁生日。*《斯拉夫舞曲》*为他赢得了国际声誉，他的合唱音乐在英国找到了热情的听众，室内乐创作也已臻于极为成熟的境地。在此前几年里，他写下了《A大调钢琴五重奏》《降E大调钢琴四重奏》和第二集*《斯拉夫舞曲》*。[16][17]",
+          "text": "He was approaching his forty-eighth birthday. His *Slavonic Dances* had brought him international recognition, his choral music had found an enthusiastic public in Britain, and his chamber music had reached an extraordinary maturity. In the preceding few years he had composed the A major Piano Quintet, the E-flat major Piano Quartet and a second collection of *Slavonic Dances*.[16][17]"
+        },
+        {
+          "source_sha256": "0aaf5ca390487cc5f82621946b46d5bc2ce2d30d117e5966d517f305bdd1cab5",
+          "source": "美国之旅还在未来等着他。他尚未写出*《自新大陆》*交响曲、《大提琴协奏曲》和歌剧*《水仙女》*。[18]",
+          "text": "The American adventure still lay ahead. He had yet to write the *New World* Symphony, the Cello Concerto or his opera *Rusalka*.[18]"
+        },
+        {
+          "source_sha256": "da5c49cf348771ce09f7189d735795a0a3f28733cbd932ed4bc48c11a61f41db",
+          "source": "《第八交响曲》诞生于他一生中创作格外丰沛的一段时期。四年前，《第七交响曲》面对的是一个更为幽暗、更为动荡的世界。如今在维索卡，德沃夏克发现自己可以相当自由地探索多得惊人的音乐构思。[16]",
+          "text": "The Eighth belongs to a particularly fertile interval in his life. Four years earlier, the Seventh Symphony had confronted a darker, more troubled world. At Vysoká, Dvořák now found himself able to explore an astonishing abundance of musical ideas with considerable freedom.[16]"
+        },
+        {
+          "source_sha256": "9e5ec7e78f5283a5d1be36ea81c21d88a0df6dc9a6933cb07d00f13c853b9349",
+          "source": "这部音乐里的田园风光很容易听见。需要多花些时间才能发现的，是德沃夏克运用了多么精妙的手法，才让这一切听来如此自然天成。",
+          "text": "The countryside is easy to hear in this music. What takes longer to discover is the sophistication with which Dvořák makes that apparent spontaneity possible."
+        },
+        {
+          "source_sha256": "5424be5bea0e330b8ed90567cae03d0cdaf0f46cddaf5c861ca11d059d8a558b",
+          "source": "### 历史与创作背景",
+          "text": "### Historical and creative context"
+        },
+        {
+          "source_sha256": "c1d30bc0f2a42af27a314da521c19eabb95dc03a2d1313ab6293b13ae2fd3ffc",
+          "source": "德沃夏克于1889年8月26日开始创作这部交响曲，11月8日完成总谱。他希望写出一部交响曲，让其中的乐思以一些新鲜的方式发展，使听惯了传统交响曲写法的听众耳目一新。[16][17]",
+          "text": "Dvořák began the symphony on 26 August 1889 and completed the full score on 8 November. He wanted to create a symphony whose musical ideas would develop in ways unfamiliar to listeners accustomed to established symphonic procedures.[16][17]"
+        },
+        {
+          "source_sha256": "61448ddeb725d0e3a91ee2f079dc50a63e1820c6ce9b7172372dd275b965920b",
+          "source": "他的出版商弗里茨·西姆罗克，关心的却是另一番事情。",
+          "text": "His publisher, Fritz Simrock, had rather different priorities."
+        },
+        {
+          "source_sha256": "66b8326e44237d2273b5112d4d37188724c1eb20fd2fbdb03c0905301fda4f5c",
+          "source": "*《斯拉夫舞曲》*卖得很好。钢琴小品、歌曲和室内乐都能带来稳定的商业回报。出版一部大型管弦乐总谱，投入则要大得多。西姆罗克曾为《第七交响曲》支付3,000马克，到了《第八交响曲》，却只肯出1,000马克。[17]",
+          "text": "The *Slavonic Dances* sold well. Piano pieces, songs and chamber music offered a dependable commercial return. A large orchestral score represented a much greater investment. Having paid 3,000 marks for the Seventh Symphony, Simrock offered only 1,000 for the Eighth.[17]"
+        },
+        {
+          "source_sha256": "a688eab4359a5547ea0af3228cd3af7d20b75ab0ebb3c4ecbf39a3cd917576cc",
+          "source": "德沃夏克一路走到今天，已无法接受自己的创作抱负只值这个价钱。双方谈判破裂，这部交响曲最终于1892年由伦敦的诺韦洛出版社出版。它偶尔被称为*《英国交响曲》*，很大程度上便源于这段出版经历。[16][17]",
+          "text": "Dvořák had come too far to accept that valuation of his ambitions. Negotiations collapsed, and the symphony eventually appeared in London through Novello in 1892. Its occasional nickname, the *English* Symphony, owes much to this publishing history.[16][17]"
+        },
+        {
+          "source_sha256": "7a492465ecf4b94d9614a0b7bd3ed51cfdc34db2a680179d1a069c1c85ed7f38",
+          "source": "1890年2月2日，德沃夏克亲自在布拉格鲁道夫音乐厅指挥国家剧院管弦乐团，首演了这部作品。4月24日，他又在伦敦圣詹姆斯音乐厅指挥了英国首演。[16]",
+          "text": "Dvořák himself conducted the premiere at Prague’s Rudolfinum on 2 February 1890, with the National Theatre Orchestra. On 24 April he conducted the British premiere at St James’s Hall in London.[16]"
+        },
+        {
+          "source_sha256": "9e688c1166f7f3b785f8d22b273bdcb6f15ea0c954b140404a59ce0a9178b11f",
+          "source": "演出后，他在写给朋友瓦茨拉夫·尤达·诺沃特尼的信中，描述了每个乐章结束后，掌声如何一阵比一阵响亮。到了最后，连乐团里的乐手和坐在他们身后的人也都加入了鼓掌的行列。那铺天盖地的喝彩声，几乎让人招架不住。[16]",
+          "text": "Writing afterwards to his friend Václav Juda Novotný, he described the applause growing louder after each movement. By the end, even the orchestral musicians and the people seated behind them were joining in. The sheer volume of approval became almost overwhelming.[16]"
+        },
+        {
+          "source_sha256": "5e709a8637ee937f3f1c593d56005fef445e9d94a38e8f4c7a0f3c43d4cbb722",
+          "source": "想象一下，第一次听这四个乐章，完全不知道作曲家下一步会做些什么。",
+          "text": "Imagine hearing those four movements for the first time, with no idea what the composer might do next."
+        },
+        {
+          "source_sha256": "0fab78dfa4c74dce631166ccd654a53dbd884d8c896a8dc07088b3d0d2fd5401",
+          "source": "### 一个值得了解的故事",
+          "text": "### A story worth knowing"
+        },
+        {
+          "source_sha256": "45fc9acdf780fc2cbcd8789d40f812d9af350617b95a0e5cf6c6e8046eebb033",
+          "source": "《第八交响曲》的第一段旋律听来如此理所当然，令人很难想象这部作品少了它会是什么样子。",
+          "text": "The first melody of the Eighth Symphony feels so inevitable that it is difficult to imagine the work without it."
+        },
+        {
+          "source_sha256": "ee4e62ee4ef18630f621795bcf2d91c691d75e99dfb28a308870fa434134884b",
+          "source": "然而，正如音乐学家迈克尔·斯坦伯格所指出的，这段旋律是后来才想到的。[17]",
+          "text": "Yet, as musicologist Michael Steinberg points out, it was an afterthought.[17]"
+        },
+        {
+          "source_sha256": "5fe93bdd5b092066d043e36453a1ba1985ecff5cca33665b38b555b597518f83",
+          "source": "德沃夏克为大提琴、单簧管、大管和圆号构思出了这个庄重、轻重分寸恰到好处的乐句，随后又找到了让它在乐章的关键时刻重现的办法。",
+          "text": "Dvořák found this solemn, beautifully weighted phrase for cellos, clarinets, bassoons and horns, then discovered how to bring it back at decisive moments in the movement."
+        },
+        {
+          "source_sha256": "c3ca9787edf2b9a6d3bebd3544b3a6947b4bf12fcfef749bc925918692333e73",
+          "source": "听开头时，值得记住这件事。交响乐曲目中最容易辨认的开场之一，竟是在周围的音乐构思已经逐渐成形之后才出现的。",
+          "text": "It is worth remembering that when you hear the opening. One of the most recognisable beginnings in the symphonic repertoire emerged after the surrounding musical conception was already taking shape."
+        },
+        {
+          "source_sha256": "8335f1790858f442a949b025a4cf68057f583ecbea3acbde5893ee6c5e266bcf",
+          "source": "另一段旋律的历史则要久远得多。",
+          "text": "Another melody has a much longer history."
+        },
+        {
+          "source_sha256": "7952fe6134a3f8fcf6684e4890edbdc7609e6751da798ecab9a2c1436e116a61",
+          "source": "在第三乐章中段，德沃夏克回到了大约十五年前创作的独幕喜歌剧*《倔强的恋人》*。剧中人物托尼克原本唱着这支曲调，调侃年轻人与老年人的种种荒唐事。如今，它化作一段迷人的管弦乐舞曲，再次响起。[16]",
+          "text": "In the middle of the third movement, Dvořák reaches back approximately fifteen years to his one-act comic opera *The Stubborn Lovers*. A tune originally associated with the character Toník, singing about the absurdities of youth and old age, returns as an enchanting orchestral dance.[16]"
+        },
+        {
+          "source_sha256": "cb61cd9a4ae3a8e167a88627af4a12cf475fca4d29bf4a2ba6a5486c61974770",
+          "source": "歌词消失了。喜剧色彩淡了下来。留下的是几分温情，还有一丝淡淡的惆怅。",
+          "text": "The words are gone. The comedy has softened. Something affectionate and faintly wistful remains."
+        },
+        {
+          "source_sha256": "7d97d01faeb7c2e4521c0d7e2825206d8346a8db3685000adaac0f8fa026b94d",
+          "source": "一位年近五十的作曲家，让年轻时写下的一段旋律有了新的生命。",
+          "text": "A composer approaching fifty has found a new life for a melody written by his younger self."
+        },
+        {
+          "source_sha256": "c6047e4426ebc38ced66462b94495afe3608c01d567c2a5b0692b62fb57ff546",
+          "source": "### 音乐特色与聆听指南",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "732bd7fc8c3951f5a7360cd1b61fcd71cf57f0ac6eb3067d164d48f7278981c6",
+          "source": "**I. 朝气蓬勃的快板**",
+          "text": "**I. Allegro con brio**"
+        },
+        {
+          "source_sha256": "40400bc5223531445f7676b10641428bba1eda19e28ecd65658889161aef8959",
+          "source": "这部交响曲的主调是G大调。开头的旋律却在G小调上。",
+          "text": "The symphony is in G major. Its opening melody is in G minor."
+        },
+        {
+          "source_sha256": "0b5dba0cc7b9d2e12f64798c9f4ebb4c93643b09e66a813c3e1eb862b96f1e8b",
+          "source": "听听大提琴，木管和圆号较为暗沉的音色为它增添了厚度。这个乐句先后经过降E大调和降A大调，直到音乐开始十七个小节之后，才终于抵达主调。[16][17]",
+          "text": "Listen to the cellos, reinforced by the darker colours of the woodwind and horns. Their phrase travels through E-flat major and A-flat major before finally arriving at the home key, seventeen bars after the music began.[16][17]"
+        },
+        {
+          "source_sha256": "96793aaab79751356ca85bb3afaa16aba0f234a6b3413e307d497729d3cc11ab",
+          "source": "然后，长笛进来了。",
+          "text": "Then the flute enters."
+        },
+        {
+          "source_sha256": "f885e9acddd47071e51e9709e006aa6914d82806f889b431ceaba6d0982f7d5e",
+          "source": "一个小小的上行琶音，突然让眼前豁然开朗。那效果几乎是看得见的，仿佛耳朵被一路引着，穿过阴影，来到一片林间空地。",
+          "text": "A little rising arpeggio suddenly opens the view. The effect is almost visual, as though the ear has been led through shadow into a clearing."
+        },
+        {
+          "source_sha256": "a70b2573b87f06b262cfb107c9e58390659d429967afdfd9d37fffc8cd9aafae",
+          "source": "这个不起眼、宛如鸟鸣的音型，是整部交响曲中最值得记住的细节之一。乐评人汤姆·瑟维斯提醒我们留意，它向上攀升的轮廓如何在终乐章的主要旋律中重现，又如何在作品的其他地方找到近亲。[19]",
+          "text": "This modest birdlike figure is one of the most important things to remember in the entire symphony. Critic Tom Service draws attention to the way its ascending shape reappears in the principal melody of the finale and finds relatives elsewhere in the work.[19]"
+        },
+        {
+          "source_sha256": "15d8e4dae57a20f7a360c0cd6aee0c3101eb0da8b456bfd8a08894646de325be",
+          "source": "眼下，先听听接踵而来的丰盛乐思。一段段旋律来得如此密集，让人几乎分不清通常意义上的主部主题和副部主题，妙趣也正在于此。",
+          "text": "For now, listen to the abundance that follows. Melodies arrive in such rapid succession that the usual distinction between a principal theme and a subordinate one becomes wonderfully elusive."
+        },
+        {
+          "source_sha256": "be5eb95ddd3ceaece009e36b1016697b132e083bb5d58b542b38ce736fbf9881",
+          "source": "开头那个庄重的乐句会在展开部开始时重现，并在再现部即将到来时又一次响起。[16] 每一次，它都给你一个熟悉的立足点，让你从那里重新眺望眼前的风景。自上次来过之后，这片风景已经大不相同。",
+          "text": "The solemn opening phrase will return at the beginning of the development and again at the approach to the recapitulation.[16] Each time, it gives you a familiar point from which to survey a landscape that has changed considerably since your last visit."
+        },
+        {
+          "source_sha256": "bfacb3ca7f302723943f60a2839151f111f22b1eb82d21033c1988f92ae6c883",
+          "source": "**II. 柔板**",
+          "text": "**II. Adagio**"
+        },
+        {
+          "source_sha256": "9df0db9b95427ef25fb94678a0ae729769b0919d329870c87314e878d1785168",
+          "source": "德沃夏克又一次让我们等了好一会儿，脚下的地面才变得踏实起来。",
+          "text": "Once again, Dvořák keeps us waiting for the ground beneath our feet to become firm."
+        },
+        {
+          "source_sha256": "995bbe33645534d5570c1f261097629fb199f8105c6f6179277f220d1b03c331",
+          "source": "开头的弦乐乐句暗示着降E大调。直到第八小节，音乐才在C小调上安定下来。随后，一连串庄重而步履有度的乐句依次行进，让斯坦伯格想起了贝多芬*《英雄交响曲》*中的葬礼进行曲。[17]",
+          "text": "The opening string phrases suggest E-flat major. Only in the eighth bar does the movement settle into C minor. A procession of grave, measured gestures follows, recalling for Steinberg the funeral march of Beethoven’s *Eroica* Symphony.[17]"
+        },
+        {
+          "source_sha256": "850bbcfa2ad15e6c859c249fd404d45c080688e7002ef07369039ea161482d90",
+          "source": "听听这种气氛能在多短的时间里被打破。木管乐器奏出几个短小、仿佛彼此交谈的音型。音乐渐渐汇成一段开阔的C大调乐段，攀上一个非同寻常的高潮，平息下来，随后又一次变得激昂。[17][19]",
+          "text": "Listen to how quickly this atmosphere can be disturbed. The woodwinds introduce small, conversational figures. The music gathers into an expansive C major passage, rises to an extraordinary climax, subsides and grows impassioned once more.[17][19]"
+        },
+        {
+          "source_sha256": "a53b5c83bacb2ec94c2be50a380760e1b66ad4ac7dec80e65bc91268736a811c",
+          "source": "这个乐章始终无法停留在同一种情绪里，这一点深深地触及了人性。",
+          "text": "There is something profoundly human about the movement’s inability to remain in a single emotional state."
+        },
+        {
+          "source_sha256": "e52b3b8db0dc78c853698d9b2f76dfc535af7c01788a74191b8c567937d4b198",
+          "source": "一个美好的清晨，可以打断悲伤。一瞬间的幸福，也可能唤回一段几乎已经遗忘的往事。",
+          "text": "Grief can be interrupted by a beautiful morning. A moment of happiness can bring back a memory one had almost forgotten."
+        },
+        {
+          "source_sha256": "7bb72b9025cc90fd0e8990c190ebb74db11554f57fd247c54e8303b047dbda6e",
+          "source": "到了最后几页乐谱，那份温柔让人觉得来之不易。",
+          "text": "By the time the closing pages arrive, the tenderness feels earned."
+        },
+        {
+          "source_sha256": "ee244fd50ecdc89bc32c69990af3ca676ef52bfbba7db405e9a6bbce657e1275",
+          "source": "**III. 优雅的小快板**",
+          "text": "**III. Allegretto grazioso**"
+        },
+        {
+          "source_sha256": "ffa62c050e483fc0a5ce2e732cb5323ff4aee135f94e748faf42ab9dbb407548",
+          "source": "在这里，德沃夏克带来一支G小调舞曲，旋律轻轻下落，带着圆舞曲摇曳的步态。它的妙处在于一种微妙的平衡，音乐一面向前流动，一面又对每个乐句依依不舍。[16][17]",
+          "text": "Here Dvořák gives us a dance in G minor, with a gently falling melody and the swaying movement of a waltz. The effect depends on a delicate balance between forward motion and reluctance to leave each phrase behind.[16][17]"
+        },
+        {
+          "source_sha256": "4823f555f6a35e4225befc5d21587578cf061e5aa3720ce935c47807afcb3169",
+          "source": "中间的三声中部转入G大调。留意那段借自*《倔强的恋人》*的旋律，记住它的轮廓。",
+          "text": "The central trio moves into G major. Listen for the melody borrowed from *The Stubborn Lovers*, and remember its shape."
+        },
+        {
+          "source_sha256": "38c4bc6c370bcce6b35c6b48c009378a403ab0f18134de80da5aef59ac4d61f3",
+          "source": "开头的舞曲重现之后，德沃夏克突然加快了脚步。三声中部的旋律换了一副模样，在活泼的收尾段落中再次出现。[17]",
+          "text": "After the opening dance returns, Dvořák abruptly quickens the pace. The trio melody comes back transformed in a lively closing passage.[17]"
+        },
+        {
+          "source_sha256": "73a48c183c1c0efca53e5d29e980d16712ee44d4b5dff9931a6155888bcee1e9",
+          "source": "刚才还那么乐于流连的同一支曲调，突然就跑了起来。",
+          "text": "The same tune that had seemed so content to linger can suddenly run."
+        },
+        {
+          "source_sha256": "a5c9660b4354ea9a9f9c3187c4d8ccc2ff91f42ccf7b462549acf710c7addf56",
+          "source": "特里·威廉斯在为*《BBC音乐杂志》*撰写的录音比较文章中，特别称赞了克劳迪奥·阿巴多与柏林爱乐乐团的演绎，认为他们在这里表现出的波希米亚舞蹈韵味十分令人信服。带着这个观察走进音乐厅，会很有帮助。听听每一步落下时的分量，节拍之间向上提起的轻盈，以及旋律在其上游走时的自在。[18]",
+          "text": "In his comparison of recordings for *BBC Music Magazine*, Terry Williams singled out Claudio Abbado’s performance with the Berlin Philharmonic for the convincing Bohemian dance character it achieves here. It is a useful observation to take into the hall. Listen for the weight of each step, the lift between beats and the freedom with which the melody moves above them.[18]"
+        },
+        {
+          "source_sha256": "4bdb6c1fed72d57b66e10a716df64d4bb2f3819d1047026f97d29da569a9cace",
+          "source": "**IV. 不过分的快板**",
+          "text": "**IV. Allegro ma non troppo**"
+        },
+        {
+          "source_sha256": "6794413a289ebb82bdc22b4afbd201bb74e61013fcbf26fd555ed6936ead1634",
+          "source": "小号吹响了。",
+          "text": "The trumpets sound."
+        },
+        {
+          "source_sha256": "a677a89c99d8884db9dd8cefe53f10b06fcff16e511ec6aaf45c24e0b24d2165",
+          "source": "捷克指挥家拉斐尔·库贝利克有一个广为人知的理解，他把这段号角声听作一份共舞的邀请。带着这个想法去听接下来的音乐，妙极了。[19]",
+          "text": "The Czech conductor Rafael Kubelík famously understood this fanfare as an invitation to dance. It is a wonderful way of hearing what follows.[19]"
+        },
+        {
+          "source_sha256": "c99f668f5930a8d94e1eb169bed7facb71e48464508938109b9e4cd4159d17f5",
+          "source": "灿烂的铜管声过后，大提琴奏起一段宽广、近乎庄严郑重的旋律。仔细听其中上行的音符。它与第一乐章里长笛那声短短的呼唤，果然有几分家族相貌。",
+          "text": "After the brilliance of the brass, the cellos begin a broad, almost ceremonious melody. Listen closely to its rising notes. There is the family resemblance to the little flute call from the first movement."
+        },
+        {
+          "source_sha256": "5ee48ae930f6e9c7d79f71ee8ed7d796f07405df3a0a51760757b2f9930fdd9d",
+          "source": "接下来，德沃夏克让这段旋律经历了一连串变奏。乐团从中发掘出愈来愈大胆华丽的可能性，其中有一段灵巧得令人惊叹的长笛变奏，还有圆号在高音区奏出的几处精彩绝伦、放纵不羁的颤音。[17]",
+          "text": "Dvořák now subjects this melody to a succession of variations. The orchestra discovers increasingly extravagant possibilities within it, including a spectacularly agile flute variation and some gloriously unruly trills high in the horns.[17]"
+        },
+        {
+          "source_sha256": "6d49ee942040d90ada4ea5c08d27a8d47760667bed91e5ddf93f6e11146904f5",
+          "source": "有一处，音乐突然暗了下来，转入一个强劲有力的小调插段。当小号的呼唤在整个乐团的全力支撑下再度破空而出时，那份振奋无与伦比。[19]",
+          "text": "At one point the music darkens into a forceful minor-key episode. When the trumpet call breaks through again with the weight of the orchestra behind it, the exhilaration is immense.[19]"
+        },
+        {
+          "source_sha256": "4a5da4db1afa2c2340f17267ed37404f79db9958f7a4fc79728975ba537cfca1",
+          "source": "接着，德沃夏克做了一件深深打动人心的事。",
+          "text": "And then Dvořák does something deeply affecting."
+        },
+        {
+          "source_sha256": "51f6b7be8911ac42e96508ac0e9504677cf7e7194df12e56aad20e0ed691d4d5",
+          "source": "他让兴奋渐渐消退。音乐重新找回了抒情的歌声。有那么一小段时间，我们得以回想起最初的那份温柔，眼前这一切欢庆，都是从那里生长出来的。",
+          "text": "He lets the excitement fall away. The music recovers its lyrical voice. For a little while, there is room to remember the gentleness from which all this celebration grew."
+        },
+        {
+          "source_sha256": "54fbd79c95d9fe116a85385e83731f9b235ea3e7896cd5ec416288dee671b94f",
+          "source": "最后的加速带着一股近乎肆无忌惮的劲头扑面而来。铜管辉煌齐鸣，圆号欢声呼啸，整个乐团仿佛快得连自己的双脚都要跟不上了。",
+          "text": "The final acceleration arrives with almost outrageous energy. The brass blaze, the horns whoop, and the entire orchestra seems in danger of outrunning its own feet."
+        },
+        {
+          "source_sha256": "6791bdbfd7d6b7cc8ff01f3d8975fb4966fd6e66fbace02091ddb5312a126891",
+          "source": "### 在本场音乐会中的位置",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "2afd8fb9deb5c3299c2df5a1aca72fbe6648e1e58966ae0195d4c41ba1592de2",
+          "source": "乔尔达诺·贝林坎皮的职业乐团生涯始于长号演奏，曾有一段时间在丹麦皇家管弦乐团任职。1994年，他首次以指挥的身份登台。[20]",
+          "text": "Giordano Bellincampi began his professional orchestral life as a trombonist, including a period with the Royal Danish Orchestra, before making his conducting debut in 1994.[20]"
+        },
+        {
+          "source_sha256": "e16aef376441440686734bda2f1bfa19fd8101b4c54f1d64e78a59fed74557be",
+          "source": "聆听《第八交响曲》时，有一件格外有趣的事可看，就是一位有着这样经历的指挥家，如何塑造铜管声部与乐团其他声部之间的关系。留意圆号如何融入开头那段阴郁的旋律，小号如何宣告终乐章的到来，以及舞蹈开始后，这些乐器的性情能发生多么彻底的变化。",
+          "text": "The Eighth offers a particularly enjoyable opportunity to watch a conductor with that experience shape the relationship between the brass and the rest of the ensemble. Notice how the horns blend into the sombre opening melody, how the trumpets announce the finale and how completely those instruments can change their personalities when the dancing begins."
+        },
+        {
+          "source_sha256": "c80fe3c196ef32af3753168548e54f00971944075804e3aa4ea4311c7ecf59f2",
+          "source": "贯穿整场音乐会，还有一段更长的旅程值得聆听。",
+          "text": "There is also a longer journey to hear across this programme."
+        },
+        {
+          "source_sha256": "f65f639b9261519c63e80fb7392cd5a83ec17bce39f4316c5dd7ef020817fea9",
+          "source": "门德尔松的协奏曲从G小调出发，最终冲入G大调。德沃夏克的交响曲接过了同样的两个调性，从小调的阴影中启程，在四个乐章的大部分时间里，探索着明亮所能呈现的种种色泽。",
+          "text": "Mendelssohn’s concerto begins in G minor and eventually breaks into G major. Dvořák’s symphony takes up those same two keys, beginning in the shadow of the minor and spending much of its four movements discovering different shades of brightness."
+        },
+        {
+          "source_sha256": "8d633dc4aa83f7f7450063836d8827cc088a428c9b3ad23920d463248d86c1b5",
+          "source": "而在这两部作品的深处，某个地方还留存着今晚第一个故事的记忆。",
+          "text": "And somewhere beneath both works lies the memory of the evening’s first story."
+        },
+        {
+          "source_sha256": "98b13c381b8bd54814aa54777fffec4eccc68999e194ee2e754b3fb7317b5373",
+          "source": "在罗托鲁瓦湖上，一支笛子给了一个年轻女子离开岸边的勇气。在德沃夏克的交响曲里，另一支长笛从大提琴幽暗的音响之上升起，带动了整个世界。",
+          "text": "On Lake Rotorua, a flute gave a young woman the courage to leave the shore. In Dvořák’s symphony, another flute rises above the dark sound of the cellos and sets an entire world in motion."
+        },
+        {
+          "source_sha256": "cf597237b56b6e1ef2f839d59aeb519bd254a39e84227e98707b4a9db1e57b7e",
+          "source": "到了最后几页乐谱，所有人都在跳舞。",
+          "text": "By the final pages, everyone is dancing."
+        },
+        {
+          "source_sha256": "95d93065e8a34be82d81b7e09fe98d491a8db7f8a206a74bedbb19ebdf2c6ecf",
+          "source": "## 参考资料",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "f8b47d896c66c1f2005f9a7740242aa2449d9eb70e373f2d37a3e292c73be4ba",
+          "source": "1. 玛丽亚·格伦费尔 — SOUNZ 新西兰音乐中心 — https://sounz.org.nz/contributors/1045\n2. 校友聚焦：玛丽亚·格伦费尔 — 南加州大学桑顿音乐学院 — https://music.usc.edu/spotlights/alumni-spotlight-maria-grenfell/\n3. 玛丽亚·格伦费尔，个人履历与作品目录 — 斯蒂芬·F·奥斯汀州立大学 — https://orion.sfasu.edu/courseinformation/cv/1541.pdf?634958882251908235=\n4. 玛丽亚·格伦费尔与邓珊，*《来自东方的五首歌》*，《Context》第42期（2017年），第37–52页 — 墨尔本大学 — https://contextjournal.music.unimelb.edu.au/context/files/2018/02/42.03-Grenfell-Deng-29350ip.pdf\n5. 保罗·塔普塞尔，图塔内凯的笛子 — Te Ara《新西兰百科全书》 — https://teara.govt.nz/en/photograph/4276/tutanekais-flute\n6. 毛利人的爱情故事 — Te Ara《新西兰百科全书》 — https://teara.govt.nz/mi/love-and-romance/page-1\n7. 《希内莫阿》（2007年），作曲家撰写的曲目解说与配器表 — 玛丽亚·格伦费尔 — https://www.mariagrenfell.com.au/orchestral-large-ensemble/hinemoa\n8. 门德尔松与德沃夏克，2026年2月26日 — 奥克兰爱乐乐团 — https://aucklandphil.nz/concert/mendelssohn-dvorak/\n9. 音乐会前讲座 — 奥克兰爱乐乐团 — https://aucklandphil.nz/experience-akl-phil/plan-your-visit/pre-concert-talks/\n10. 费利克斯·门德尔松·巴托尔迪，《随想回旋曲》，作品14，原典版前言，含与范妮·门德尔松的通信 — G. 亨乐出版社 — https://www.henle.de/media/92/18/b6/1690886068/0919-1690886068-sync.pdf\n11. 《第一钢琴协奏曲》，费利克斯·门德尔松 — 洛杉矶爱乐乐团 — https://www.laphil.com/works/piano-concerto-no-1-mendelssohn\n12. 《G小调第一钢琴与管弦乐队协奏曲》，作品25，MWV O 7 — PTNA钢琴音乐百科全书 — https://enc.piano.or.jp/en/musics/249\n13. 钢琴史上的本周：门德尔松《G小调钢琴协奏曲》首演，1831年10月17日 — Piano Inspires — https://pianoinspires.com/this-week-in-piano-history-the-premiere-of-mendelssohns-g-minor-piano-concerto-october-17-1831/\n14. 安德烈娅·林 — 澳大利亚国家音乐学院 — https://anam.com.au/about/our-people/board/andrea-lam-1005051\n15. 与钢琴家安德烈娅·林聊五分钟 — 阿德莱德交响乐团 — https://www.aso.com.au/5-minutes-with-pianist-andrea-lam/\n16. 《G大调第八交响曲》，作品88，B. 163，含德沃夏克与瓦茨拉夫·尤达·诺沃特尼的通信 — 安东宁·德沃夏克 — https://www.antonin-dvorak.cz/en/work/symphony-no-8/\n17. 迈克尔·斯坦伯格，德沃夏克：《第八交响曲》 — 波士顿交响乐团 — https://www.bso.org/works/dvorak-symphony-no-8\n18. 特里·威廉斯，德沃夏克《第八交响曲》的最佳录音 — 《BBC音乐杂志》 — https://www.classical-music.com/features/recordings/dvoraks-symphony-no-8-best-recordings\n19. 汤姆·瑟维斯，交响曲指南：德沃夏克《第八交响曲》 — 《卫报》 — https://www.theguardian.com/music/tomserviceblog/2014/jan/07/symphony-guide-dvorak-eighth-tom-service\n20. 乔尔达诺·贝林坎皮 — 丹麦皇家音乐学院 — https://www.dkdm.dk/en/employee/giordano-bellincampi",
+          "text": "1. Maria Grenfell — SOUNZ Centre for New Zealand Music — https://sounz.org.nz/contributors/1045\n2. Alumni Spotlight: Maria Grenfell — USC Thornton School of Music — https://music.usc.edu/spotlights/alumni-spotlight-maria-grenfell/\n3. Maria Grenfell, Curriculum Vitae and Catalogue of Compositions — Stephen F. Austin State University — https://orion.sfasu.edu/courseinformation/cv/1541.pdf?634958882251908235=\n4. Maria Grenfell and Shan Deng, *Five Songs from the East*, Context 42 (2017), pp. 37–52 — University of Melbourne — https://contextjournal.music.unimelb.edu.au/context/files/2018/02/42.03-Grenfell-Deng-29350ip.pdf\n5. Paul Tapsell, Tūtānekai’s flute — Te Ara, The Encyclopedia of New Zealand — https://teara.govt.nz/en/photograph/4276/tutanekais-flute\n6. Māori love stories — Te Ara, The Encyclopedia of New Zealand — https://teara.govt.nz/mi/love-and-romance/page-1\n7. Hinemoa (2007), Composer’s Programme Note and Instrumentation — Maria Grenfell — https://www.mariagrenfell.com.au/orchestral-large-ensemble/hinemoa\n8. Mendelssohn & Dvořák, 26 February 2026 — Auckland Philharmonia — https://aucklandphil.nz/concert/mendelssohn-dvorak/\n9. Pre-concert Talks — Auckland Philharmonia — https://aucklandphil.nz/experience-akl-phil/plan-your-visit/pre-concert-talks/\n10. Felix Mendelssohn Bartholdy, Rondo capriccioso Op. 14, Urtext Edition Preface, including correspondence with Fanny Mendelssohn — G. Henle Verlag — https://www.henle.de/media/92/18/b6/1690886068/0919-1690886068-sync.pdf\n11. Piano Concerto No. 1, Felix Mendelssohn — Los Angeles Philharmonic — https://www.laphil.com/works/piano-concerto-no-1-mendelssohn\n12. Konzert für Klavier und Orchester Nr. 1 g-Moll Op. 25, MWV O 7 — PTNA Piano Music Encyclopedia — https://enc.piano.or.jp/en/musics/249\n13. This Week in Piano History: The Premiere of Mendelssohn’s G Minor Piano Concerto, October 17, 1831 — Piano Inspires — https://pianoinspires.com/this-week-in-piano-history-the-premiere-of-mendelssohns-g-minor-piano-concerto-october-17-1831/\n14. Andrea Lam — Australian National Academy of Music — https://anam.com.au/about/our-people/board/andrea-lam-1005051\n15. 5 Minutes with Pianist Andrea Lam — Adelaide Symphony Orchestra — https://www.aso.com.au/5-minutes-with-pianist-andrea-lam/\n16. Symphony No. 8 in G major, Op. 88, B. 163, including Dvořák’s correspondence with Václav Juda Novotný — Antonín Dvořák — https://www.antonin-dvorak.cz/en/work/symphony-no-8/\n17. Michael Steinberg, Dvořák: Symphony No. 8 — Boston Symphony Orchestra — https://www.bso.org/works/dvorak-symphony-no-8\n18. Terry Williams, The Best Recordings of Dvořák’s Symphony No. 8 — BBC Music Magazine — https://www.classical-music.com/features/recordings/dvoraks-symphony-no-8-best-recordings\n19. Tom Service, Symphony Guide: Dvořák’s Eighth — The Guardian — https://www.theguardian.com/music/tomserviceblog/2014/jan/07/symphony-guide-dvorak-eighth-tom-service\n20. Giordano Bellincampi — Royal Danish Academy of Music — https://www.dkdm.dk/en/employee/giordano-bellincampi"
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "ac3083768f4918b5d8a13ed3d2e87ed5648ef2459753b01bf0bbe72e01ed7ac2",
+      "origin": "authored_from_english_sources"
+    },
+    "listening-guide.md": {
+      "source_sha256": "a13fc69dd45b90ef72522b38f18375c736bbdd3e409e3bfce985e3e321d37747",
+      "blocks": [
+        {
+          "source_sha256": "4f214185c79e3d634c959020a2a2f30847b227683377a77efb522b0c4abe87aa",
+          "source": "## 1. 玛丽亚·格伦费尔 — 《希内莫阿》",
+          "text": "## 1. Maria Grenfell — Hinemoa"
+        },
+        {
+          "source_sha256": "9e3a084f926d9b35b76cd42e3e61cdd61a5c9e504140759322f6a4ee1be31b0b",
+          "source": "Spotify 上暂无合适的版本。",
+          "text": "No suitable Spotify edition is available."
+        },
+        {
+          "source_sha256": "99cebb5bda5b486ed2ae25a1c597aa3a0613c4fa8f5dfefedf0a7a6ec6a21171",
+          "source": "## 2. 费利克斯·门德尔松·巴托尔迪 — G小调第一钢琴协奏曲，Op. 25，MWV O 7",
+          "text": "## 2. Felix Mendelssohn Bartholdy — Piano Concerto No. 1 in G minor, Op. 25, MWV O 7"
+        },
+        {
+          "source_sha256": "b91aa7bc36005faac081b09b579482f9ecee6261a13192a59e51a39bfde8b3d2",
+          "source": "在 Ondine 于 2022 年发行的专辑*《门德尔松：钢琴协奏曲》*中，拉尔斯·福格特担任钢琴独奏，并指挥巴黎室内乐团。[1]",
+          "text": "Lars Vogt plays the piano and directs the Orchestre de Chambre de Paris on *Mendelssohn: Piano Concertos*, released by Ondine in 2022. [1]"
+        },
+        {
+          "source_sha256": "a60621e55845d1eae963c0b4aea358e65874b966b7b1677ab19df14296f8c071",
+          "source": "- **音轨 1 · 0:00** *热情洋溢的甚快板（Molto allegro con fuoco）*以七个小节的乐队演奏开场，紧张感层层递增。留意钢琴如何以飞速上行的八度音程破势而出。[2]\n- **音轨 1 · 约 1:20** 一段更为抒情的旋律在降B大调中浮现。留意音乐如何短暂转入降B小调，以及降D大调带来的意外暖意。记住这段旋律的轮廓。[2]\n- **音轨 1 · 约 2:20** 乐队接过抒情旋律，钢琴则以流动的十六分音符环绕着它。试着透过璀璨的钢琴声，追随下方的乐队旋律线。[2]\n- **音轨 1 · 约 4:30** 留意开头的音乐素材再度出现。钢琴那熟悉的向上冲刺，重新带回了G小调的急迫感。[2]\n- **音轨 1 · 约 6:35** 圆号和小号吹出节奏鲜明的呼唤。钢琴以更轻柔的声音回应，逐渐将音乐引向关系较远的E大调。[2]\n- **音轨 2 · 0:00** *行板（Andante）*以中提琴和大提琴的共同吟唱开场。留意大提琴罕见的高音区，以及开头小提琴暂未加入所营造的温暖音色。[2]\n- **音轨 2 · 约 1:10** 跟随钢琴，听它如何接过这段歌唱般的旋律。留意即使伴奏始终在流动，旋律在乐句之间仍仿佛有呼吸。[2]\n- **音轨 2 · 约 3:40** 主旋律回归时，试着透过钢琴右手在高音区奏出的纤细音符，聆听下方更为饱满的弦乐声。[2]\n- **音轨 3 · 0:00** *急板（Presto）*再次响起第一乐章末尾的铜管呼唤。这一次，它指向G大调。留意钢琴如何一路攀升，随后又以琶音倾泻而下。[2]\n- **音轨 3 · 约 0:50** *甚快而活泼的快板（Molto allegro e vivace）*进入轻快的回旋曲段落。熟悉一下附点节奏中那一丝弹跳感，这样每当叠部回归时，你都能认出它。[2]\n- **音轨 3 · 约 5:10** 留意第一乐章中抒情的第二主题。它的回归让终乐章的欢腾暂歇，给了这段熟悉的旋律再次歌唱的空间。[2]\n- **音轨 3 · 约 5:45** 钢琴再次加速。跟随独奏与乐队之间的快速应答，一路听到铿锵有力的G大调结尾。[2]",
+          "text": "- **Track 1 · 0:00** The *Molto allegro con fuoco* opens with seven bars of mounting orchestral tension. Listen for the piano bursting through with a rapid ascent in octaves. [2]\n- **Track 1 · approx. 1:20** A more lyrical melody emerges in B-flat major. Listen for the fleeting change to B-flat minor and the unexpected warmth of D-flat major. Remember the shape of this tune. [2]\n- **Track 1 · approx. 2:20** The orchestra takes up the lyrical melody while the piano surrounds it with flowing semiquavers. Try following the orchestral line beneath the glittering keyboard part. [2]\n- **Track 1 · approx. 4:30** Listen for the return of the opening material. The familiar upward rush of the piano brings back the urgency of G minor. [2]\n- **Track 1 · approx. 6:35** Horns and trumpets sound a distinctive rhythmic call. The piano answers more gently, gradually leading the music into the distant key of E major. [2]\n- **Track 2 · 0:00** The *Andante* begins with violas and cellos singing together. Listen to the unusually high cello register and the warmth created by the initial absence of the violins. [2]\n- **Track 2 · approx. 1:10** Follow the piano as it takes up the song. Notice how the melody seems to breathe between phrases, even as the accompaniment keeps moving. [2]\n- **Track 2 · approx. 3:40** As the principal melody returns, listen through the delicate notes high in the piano's right hand to the fuller sound of the strings underneath. [2]\n- **Track 3 · 0:00** The *Presto* brings back the brass call from the end of the first movement. This time it points towards G major. Listen for the piano climbing upwards before tumbling down in arpeggios. [2]\n- **Track 3 · approx. 0:50** The *Molto allegro e vivace* settles into its buoyant rondo. Get to know the little spring in the dotted rhythm so that you can recognise the refrain whenever it returns. [2]\n- **Track 3 · approx. 5:10** Listen for the lyrical second theme from the first movement. Its return briefly interrupts the exhilaration of the finale, giving the familiar melody room to sing again. [2]\n- **Track 3 · approx. 5:45** The piano gathers speed once more. Follow the rapid exchanges between soloist and orchestra all the way to the emphatic G major close. [2]"
+        },
+        {
+          "source_sha256": "eda19c577497007ecb465ccee3ae786e60f3d31ad02d4ae978f15f12b5874f38",
+          "source": "## 3. 安东宁·德沃夏克 — G大调第八交响曲，Op. 88，B. 163",
+          "text": "## 3. Antonín Dvořák — Symphony No. 8 in G major, Op. 88, B. 163"
+        },
+        {
+          "source_sha256": "d67694d13a3be357846e5d9e1f4a9e2bd66673d31e19488173295f30bd44c541",
+          "source": "在 Supraphon 于 2005 年发行的专辑*《德沃夏克：第八与第九交响曲》*中，查尔斯·麦克拉斯指挥布拉格交响乐团。[3]",
+          "text": "Charles Mackerras conducts the Prague Symphony Orchestra on *Dvořák: Symphonies Nos. 8 & 9*, released by Supraphon in 2005. [3]"
+        },
+        {
+          "source_sha256": "76872237d6544e71469cb53250c80ab73c60b0c6b58963970485f4d9d59a3d06",
+          "source": "- **音轨 1 · 0:00** *充满活力的快板（Allegro con brio）*从G小调开始。留意大提琴、单簧管、巴松管和圆号如何交融出醇厚的音色，奏出庄严的开场旋律。[4][5]\n- **音轨 1 · 约 0:45** 一支长笛从乐队的音响中脱颖而出，吹出鸟鸣般的琶音。G大调已经到来。记住这个小音型上行的轮廓，等到终乐章时再听听看。[4][5]\n- **音轨 1 · 约 3:30** 庄严的开场旋律再次出现，引出展开部。留意当熟悉的音乐动机在各组乐器之间传递时，周围的音乐多快就变得躁动不安。[4]\n- **音轨 1 · 约 6:30** 再听一次开场旋律，这一次乐队的声势强大了许多。它的回归预示着再现部即将到来。[4][5]\n- **音轨 2 · 0:00** *柔板（Adagio）*以舒展的弦乐乐句开场，隐约透出降E大调的色彩。不到八个小节，和声便在C小调上稳定下来，阴郁的进行曲节奏开始浮现。[5]\n- **音轨 2 · 约 2:30** 留意一段更为明亮、开阔的插部。木管乐器在轻柔流动的伴奏之上歌唱，独奏小提琴又增添了一个格外亲切的声部。[4][5]\n- **音轨 2 · 约 5:30** 在色彩较为暗沉的中段，跟随乐队逐渐变得厚重的音响。留意铜管乐器和定音鼓如何改变开头弦乐营造的氛围。[4][5]\n- **音轨 3 · 0:00** *优雅的小快板（Allegretto grazioso）*以一段略带惆怅的G小调圆舞曲开场。聆听小提琴悠长的旋律，如何飘浮在轻轻摇曳的三拍子伴奏之上。[4][5]\n- **音轨 3 · 约 2:10** 中间的三声中部转入G大调。这段饱含柔情的舞曲旋律取自德沃夏克的喜歌剧*《固执的恋人》*。留意木管乐器更为轻盈的音色。[4][5]\n- **音轨 3 · 约 5:20** 开头的圆舞曲回归后，*极活泼的快板（Molto vivace）*尾声将三声中部的旋律变成了一支快得多的舞曲。听听换了节奏之后，你能多快认出它。[5]\n- **音轨 4 · 0:00** 小号奏出嘹亮的号角声，宣告*不太快的快板（Allegro ma non troppo）*开始。随后，大提琴引出一段宽广的旋律，其中上行的音符让人想起交响曲开头不久那支长笛。[4][5]\n- **音轨 4 · 约 2:30** 随着乐队音色的变化，追随旋律的种种变奏。尤其留意长笛如何灵巧地装饰旋律，以及圆号在高音区奏出的欢腾颤音。随后，音乐变得出人意料地温柔，继而乐队一路疾驰，奏响最后的和弦。[4][5]",
+          "text": "- **Track 1 · 0:00** The *Allegro con brio* begins in G minor. Listen for the rich blend of cellos, clarinets, bassoons and horns carrying the solemn opening melody. [4][5]\n- **Track 1 · approx. 0:45** A solitary flute rises above the orchestra with a birdlike arpeggio. G major has arrived. Remember the upward shape of this little figure for the finale. [4][5]\n- **Track 1 · approx. 3:30** The solemn opening melody returns to introduce the development. Listen to how quickly the surrounding music becomes restless as familiar ideas pass between instrumental groups. [4]\n- **Track 1 · approx. 6:30** Listen for the opening melody once more, now with considerably greater orchestral force. Its return marks the approach to the recapitulation. [4][5]\n- **Track 2 · 0:00** The *Adagio* opens with expansive string phrases that suggest E-flat major. Within eight bars the harmony settles into C minor, and a sombre march rhythm begins to emerge. [5]\n- **Track 2 · approx. 2:30** Listen for a brighter, more spacious episode. The woodwinds sing above a gently moving accompaniment, and a solo violin adds an especially intimate voice. [4][5]\n- **Track 2 · approx. 5:30** Follow the growing weight of the orchestra through the darker middle passages. Notice how the brass and timpani transform the atmosphere established by the opening strings. [4][5]\n- **Track 3 · 0:00** The *Allegretto grazioso* begins with a wistful G minor waltz. Listen to the long violin melody floating over the gently swaying three-beat accompaniment. [4][5]\n- **Track 3 · approx. 2:10** The central trio turns to G major. Its affectionate dance melody comes from Dvořák's comic opera *The Stubborn Lovers*. Listen for the lighter colours of the woodwinds. [4][5]\n- **Track 3 · approx. 5:20** After the opening waltz returns, the *Molto vivace* coda transforms the trio melody into a much quicker dance. See how soon you recognise it in its new rhythm. [5]\n- **Track 4 · 0:00** A trumpet fanfare announces the *Allegro ma non troppo*. The cellos then introduce a broad melody whose rising notes recall the flute near the beginning of the symphony. [4][5]\n- **Track 4 · approx. 2:30** Follow the variations as the orchestral colours change. Listen especially for the flute's agile decoration of the melody and the exuberant high trills of the horns. Later, the music grows unexpectedly tender before the orchestra races to its final chords. [4][5]"
+        },
+        {
+          "source_sha256": "95d93065e8a34be82d81b7e09fe98d491a8db7f8a206a74bedbb19ebdf2c6ecf",
+          "source": "## 参考资料",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "e2b2a6332a4797fe9e2f9f9ceebbfbe14157cdd9d63cebaab9dbfde7db3858e9",
+          "source": "[1] [Ondine — 《门德尔松：钢琴协奏曲》，拉尔斯·福格特与巴黎室内乐团](https://www.ondine.net/index.php?cid=2.2&lid=en&oid=6838)",
+          "text": "[1] [Ondine — Mendelssohn: Piano Concertos, Lars Vogt and Orchestre de Chambre de Paris](https://www.ondine.net/index.php?cid=2.2&lid=en&oid=6838)"
+        },
+        {
+          "source_sha256": "a2225e04dd048af3bde16061b14627a619d498e7e62fe8457e7b885787ecaf96",
+          "source": "[2] [Hyperion Records — 门德尔松：G小调第一钢琴协奏曲，Op. 25](https://www.hyperion-records.co.uk/dw.asp?dc=W2428_66969)",
+          "text": "[2] [Hyperion Records — Mendelssohn: Piano Concerto No. 1 in G minor, Op. 25](https://www.hyperion-records.co.uk/dw.asp?dc=W2428_66969)"
+        },
+        {
+          "source_sha256": "2f5395d87cd18269505e2c15aee77ab712b4a4f11cd0051e542cfbca0329f406",
+          "source": "[3] [Apple Music Classical — 《德沃夏克：第八与第九交响曲》，查尔斯·麦克拉斯与布拉格交响乐团](https://classical.music.apple.com/us/album/1751463121)",
+          "text": "[3] [Apple Music Classical — Dvořák: Symphonies Nos. 8 & 9, Charles Mackerras and Prague Symphony Orchestra](https://classical.music.apple.com/us/album/1751463121)"
+        },
+        {
+          "source_sha256": "47bf0373e6bc4641a0bf0180ad5632fff27652b386f5f442066e15042a4aad81",
+          "source": "[4] [安东宁·德沃夏克 — G大调第八交响曲，Op. 88，B. 163](https://www.antonin-dvorak.cz/en/work/symphony-no-8/)",
+          "text": "[4] [Antonín Dvořák — Symphony No. 8 in G major, Op. 88, B. 163](https://www.antonin-dvorak.cz/en/work/symphony-no-8/)"
+        },
+        {
+          "source_sha256": "6a06ee80d9b55ad7a8c03c11a9fc32782001ae7089e80b63fb463d1b9c4b12d5",
+          "source": "[5] [波士顿交响乐团 — 迈克尔·斯坦伯格撰写的德沃夏克《第八交响曲》导赏](https://www.bso.org/works/dvorak-symphony-no-8)",
+          "text": "[5] [Boston Symphony Orchestra — Michael Steinberg's notes on Dvořák's Symphony No. 8](https://www.bso.org/works/dvorak-symphony-no-8)"
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "9a4ef7fdb6d786f562d3ebad7773ab7c53f02bc251ec2f2e94167429adf97ff8",
+      "origin": "authored_from_english_sources"
+    },
+    "selection.md": {
+      "source_sha256": "7288bab801c7e9465f674e40a7f9f37e1969e96d224a52186e8d011470c90359",
+      "blocks": [
+        {
+          "source_sha256": "385010af36365d566f0a796f86cc3133743f47b5f2abf77ebfdb06bf3de59f2e",
+          "source": "把门德尔松和德沃夏克的作品放在一起听，乐趣之一就在于发现，两位作曲家都能如此迅速地改变一个乐段的情绪色彩。听这两张录音，尤其容易察觉乐队在这种转变中起了多大的作用，有时转变就在短短一个乐句之内完成。",
+          "text": "One of the pleasures of hearing Mendelssohn and Dvořák together is discovering how quickly each composer can change the emotional character of a passage. These two recordings make it particularly easy to hear how much of that transformation happens in the orchestra, sometimes in the space of a single phrase."
+        },
+        {
+          "source_sha256": "6b370395ca57ad59b409d6b02907dccddf872014c7adfb4b5afd7a58f169d404",
+          "source": "在门德尔松的《G小调第一钢琴协奏曲》中，拉尔斯·福格特一边弹奏钢琴，一边指挥巴黎室内乐团，整场演奏有着非凡的推进力。米沙·多纳特特别指出了开头的紧迫感，以及福格特从第二主题中发掘出的诗意。不妨留心听听，那条较为柔和的旋律是在哪一刻从开头的急流中浮现出来的。美妙的是，音乐仿佛找到了呼吸的空间，同时又保留了大半向前推进的势头。",
+          "text": "In Mendelssohn’s Piano Concerto No. 1 in G minor, Lars Vogt directs the Paris Chamber Orchestra from the piano in a performance of remarkable momentum. Misha Donat singles out the urgency of the opening and the poetry Vogt finds in the second theme. Listen for the moment when that gentler melody emerges from the rush of the opening. There is a lovely sense of the music finding room to breathe while retaining much of its forward motion."
+        },
+        {
+          "source_sha256": "85ee1cfa882458660aa4b87a299ad914c31f5ce4699aaaa60655cc14f78695d9",
+          "source": "马切伊·希任斯基特别提到，乐队的演奏清晰分明，反应敏锐。正是这一点，让福格特在 Ondine 录制的版本在这次比较中略胜罗纳德·布劳提甘与迈克尔·亚历山大·维伦斯合作的版本一筹。布劳提甘带来了古钢琴独特的音色，而福格特的演奏尤其令人信服地展现出，这部协奏曲可以当作一场对话来听，每一次情绪的变化都有乐队的一份功劳。不过，福格特开头的速度极快，确实也付出了代价。钢琴声部有些精巧复杂的细节转瞬即逝，值得再听一遍。",
+          "text": "Maciej Chiżyński draws particular attention to the clarity and responsiveness of the orchestral playing. That quality gives Vogt’s Ondine recording the edge here over Ronald Brautigam’s account with Michael Alexander Willens. Brautigam offers the distinctive sound of the fortepiano, but Vogt makes an especially persuasive case for listening to the concerto as a conversation in which the orchestra shares responsibility for every change of mood. His exceptionally fast opening does come at a price. Some of the intricacies of the piano writing slip by so quickly that they reward a second hearing."
+        },
+        {
+          "source_sha256": "210d560f69c2b8e88826288c4d603a53029576421a634ee73f63d373211c7658",
+          "source": "到了德沃夏克的《G大调第八交响曲》，相互对照的情绪之间究竟有着怎样的联系，就更难捉摸了。先听听乐曲一开始低音弦乐声部奏出的那段阴郁的旋律，再留意一声长笛的呼唤如何突然让阳光照进音乐里。随着乐章逐渐蓄积起力量，开头的那份悲伤，你还能听出多少？",
+          "text": "In Dvořák’s Symphony No. 8 in G major, the relationship between contrasting emotions becomes more elusive. Listen to the sombre melody in the lower strings at the very beginning, then notice how a flute call suddenly lets daylight into the music. How much of that initial sadness can you still hear as the movement gathers energy?"
+        },
+        {
+          "source_sha256": "04c6a5d83608b6cb48b2aceb394ceab01846be69555db4132c5dce17034cd171",
+          "source": "比较了众多演奏版本之后，特里·威廉斯选中了查尔斯·马克拉斯与布拉格交响乐团合作的版本，因为在他们的诠释中，喜悦与悲伤共存得格外自然。管乐演奏家们各具特色的声音，加上马克拉斯拿捏精妙的乐句处理，让人从头到尾都乐于追随整部交响曲中那些情绪的起伏变化。",
+          "text": "After comparing a wide range of performances, Terry Williams chose Charles Mackerras and the Prague Symphony Orchestra for the extraordinary naturalness with which joy and sadness coexist in their interpretation. The distinctive voices of the wind players and Mackerras’s finely judged phrasing make those shifts of feeling a pleasure to follow throughout the symphony."
+        },
+        {
+          "source_sha256": "f7bed3258bfbad89e3570bd1b8e9de661ed489bfa92a506fc0b5a42de8780ca4",
+          "source": "这张 Supraphon 的录音有着温暖的音乐厅音响，各件乐器的旋律线条听起来比曼弗雷德·霍内克在匹兹堡录制的版本稍欠分明。作为补偿，马克拉斯让人听得格外清楚，整部交响曲正朝着何处行进。即使在最欢腾的时刻，音乐似乎也还记得开头的那一缕忧郁。",
+          "text": "The warm concert-hall sound of this Supraphon recording gives individual instrumental lines slightly less separation than Manfred Honeck’s Pittsburgh account. What Mackerras offers in return is an unusually clear sense of where the whole symphony is going. Even at its most exuberant, the music seems to carry a memory of the melancholy with which it began."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "12258b54ad413d4a90f5553e8ed4cf6bd76fe08988c2409043289b73891e6fbd",
+      "origin": "authored_from_english_sources"
+    }
+  },
+  "concert_id": "2026-02-26-mendelssohn-dvorak"
+}

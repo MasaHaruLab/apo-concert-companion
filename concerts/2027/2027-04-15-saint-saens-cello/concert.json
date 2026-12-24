@@ -1,0 +1,83 @@
+{
+  "url": "https://aucklandphil.nz/concert/saint-saens-cello/",
+  "title": "Saint-Saëns’ Cello",
+  "title_zh": "圣-桑的大提琴",
+  "series": "The New Zealand Herald Premier Series",
+  "series_evidence": "The New Zealand Herald Premier Series",
+  "performances": [
+    {
+      "date": "2027-04-15",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "venue_zh": "奥克兰市政厅大礼堂"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Samy Rachid",
+      "role": "Conductor",
+      "name_zh": "萨米·拉希德",
+      "role_zh": "指挥"
+    },
+    {
+      "name": "Li-Wei Qin",
+      "role": "Cello",
+      "name_zh": "秦立巍",
+      "role_zh": "大提琴"
+    },
+    {
+      "name": "Auckland Phil",
+      "role": null,
+      "name_zh": "奥克兰爱乐乐团",
+      "role_zh": null
+    }
+  ],
+  "program": [
+    {
+      "order": 1,
+      "composer": "Gao Ping",
+      "composer_zh": "高平",
+      "work": "The Mountain",
+      "work_zh": "《山》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；暂按完整作品理解，无法确认是否为节选或改编。"
+    },
+    {
+      "order": 2,
+      "composer": "Saint-Saëns",
+      "composer_zh": "圣-桑",
+      "work": "Cello Concerto No.1",
+      "work_zh": "《第一大提琴协奏曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "大提琴协奏曲，推定完整演奏；页面未明确注明完整、节选或改编版本。"
+    },
+    {
+      "order": 3,
+      "composer": "Sibelius",
+      "composer_zh": "西贝柳斯",
+      "work": "Symphony No.1",
+      "work_zh": "《第一交响曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "交响曲，推定完整演奏；页面未明确注明完整、节选或改编版本。"
+    }
+  ],
+  "pre_concert_talk": null,
+  "notes": [
+    "正文明确提及秦立巍与 Auckland Phil 合作演出，但未给乐团单独标注角色，因此角色字段为 null。",
+    "讲座摘录没有列出本场音乐会；通用的 18:45 开始时间和 Concert Chamber 场地不作为本场已确认安排。",
+    "萨米·拉希德为音译；《山》为 The Mountain 的中文直译，页面未提供中文曲名。"
+  ],
+  "source": {
+    "fetched_at": "2026-10-14T09:40:24+00:00",
+    "text_hash": "6d61a3e97253cb9bda40928ed6caa5792b93c7c552a9a517e7948db9dc7a0600"
+  },
+  "history": [
+    {
+      "at": "2026-10-14T09:40:24+00:00",
+      "change": "created"
+    }
+  ]
+}

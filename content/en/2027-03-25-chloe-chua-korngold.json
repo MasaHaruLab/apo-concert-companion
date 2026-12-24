@@ -1,0 +1,629 @@
+{
+  "concert_id": "2027-03-25-chloe-chua-korngold",
+  "files": {
+    "research.md": {
+      "source_sha256": "9812c4723d400f1b94987edb7f97439daf5c046ee5781957892278c34351ff50",
+      "blocks": [
+        {
+          "source_sha256": "c5807f269d5c851b3f079ccef0334bad04ebde749fa1addf7290fb492141d2f0",
+          "source": "## 1. 小约翰·施特劳斯《蝙蝠》序曲 · Johann Strauss II — Die Fledermaus: Overture",
+          "text": "## 1. Johann Strauss II — Die Fledermaus: Overture"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "aca87e1f173c6da4b2d9afb3504f228b9c3d1cdad24754b16a993173e7bb4394",
+          "source": "小约翰·施特劳斯（Johann Strauss II，1825—1899）的音乐，仿佛知道一座城市怎样呼吸。咖啡馆里的闲谈、舞厅里旋转的裙摆、乐队领奏者扬起的琴弓，都能进入他的旋律。他继承了父亲经营舞曲乐队的传统，又将圆舞曲（Waltz）写得更富变化：优雅之中带着冲动，热闹之中藏着短暂的温柔。十九世纪七十年代初，当他开始投身轻歌剧（Operetta）时，早已是声名远播的“圆舞曲之王”。[[1]][1]",
+          "text": "The music of Johann Strauss II (1825–1899) seems to know how a city breathes. Café conversations, skirts whirling in ballrooms and the raised bow of a bandleader can all enter his melodies. Inheriting his father’s tradition of running a dance orchestra, he gave the waltz greater variety: elegance tinged with impulse, bustle concealing fleeting tenderness. By the early 1870s, when he began turning to operetta, he was already the celebrated “Waltz King”.[[1]][1]"
+        },
+        {
+          "source_sha256": "63f80456738d40138806fb9dd60ec9c067ac35067caaece0b3b9787af46ca641",
+          "source": "舞厅与剧院需要两种不同的本领。舞曲让身体随之运动，戏剧还要让人物显出性格。《蝙蝠》（Die Fledermaus）诞生于他将这两种本领结合得格外成熟的阶段：旋律既能让人忍不住跟着摇摆，也能揭穿人物口中的谎言。一个人正在假装伤心，伴奏却已经泄露了他迫不及待赴宴的心情。",
+          "text": "Ballroom and theatre require different abilities. Dance music makes bodies move; drama must also reveal character. Die Fledermaus came at a stage when Strauss combined these gifts with particular maturity: melodies can make us sway irresistibly while exposing the characters’ lies. Someone pretends to grieve, but the accompaniment has already betrayed his eagerness to attend a party."
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "6242fb13a97dfa45058374b09ec672cc2e63843c80214dbf23b5216d6f9ea09f",
+          "source": "想象一八七四年的维也纳。哈布斯堡帝国的首都仍拥有耀眼的剧院与舞会，但一八七三年五月的证券市场崩盘，已经使繁华蒙上阴影。在这样的城市里，《蝙蝠》提供了一夜短暂的逃离：戴上面具，换一个名字，走进王子的宴会厅，把债务、婚姻与体面暂时留在门外。剧中的欢腾因此有了一点回望盛世的滋味。[[1]][1]",
+          "text": "Imagine Vienna in 1874. The Habsburg capital still had glittering theatres and balls, but the May 1873 stock-market crash had cast a shadow over its prosperity. In this city, Die Fledermaus offered one night’s brief escape: put on a mask, change your name, enter a prince’s ballroom and leave debts, marriage and respectability outside for a while. The exuberance thus carries a hint of looking back towards more prosperous times.[[1]][1]"
+        },
+        {
+          "source_sha256": "cd8c87bbd43ce54b721bc7a547cf36fb0bb6d1201f255344e2e69ddbca86b6f5",
+          "source": "剧本经过跨越国界的旅行：德国喜剧《监狱》（Das Gefängnis）成为法国闹剧《除夕夜宴》（Le Réveillon）的基础，随后卡尔·哈夫纳（Karl Haffner）与理查德·热内（Richard Genée）又将它改造成适合维也纳舞台的德语轻歌剧。施特劳斯把圆舞曲、波尔卡（Polka）与疾驰般的舞曲节奏注入其中，让语言上的机锋变成音乐里的转身。作品于一八七四年四月五日在维也纳河畔剧院首演，由作曲家亲自指挥。[[2]][2]",
+          "text": "The libretto travelled across borders: the German comedy Das Gefängnis (“The Prison”) became the basis of the French farce Le Réveillon, which Karl Haffner and Richard Genée then adapted into a German-language operetta for the Viennese stage. Strauss infused it with waltzes, polkas and galloping dance rhythms, turning verbal wit into musical turns. The work premiered at the Theater an der Wien on 5 April 1874, conducted by the composer.[[2]][2]"
+        },
+        {
+          "source_sha256": "abba824b98041e62035a184d84e243afdc190ecc75d2dfe3ae86ef0ccbfdc4c2",
+          "source": "它最初一轮演出结束得较早，后来常被讲成“首演失败”的故事；剧院另有巡演团的档期安排，也是停演的原因。作品随后在柏林获得成功，同年重返维也纳舞台，逐渐成为这座城市最鲜明的音乐名片。[[2]][2]",
+          "text": "Its initial run ended fairly early, later often becoming a story of a “failed premiere”; another touring company’s scheduled appearance at the theatre also contributed to the closure. Success in Berlin followed, and the work returned to Vienna that year, gradually becoming one of the city’s most distinctive musical calling cards.[[2]][2]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "0a37cf3c7d5a1ce303f9d5173629051b27b63772e475d4aa78ba6a1ea4cf798b",
+          "source": "“蝙蝠”究竟在哪里？答案藏在故事开始以前。",
+          "text": "Where exactly is the bat? The answer lies before the story begins."
+        },
+        {
+          "source_sha256": "5f39b9fc70cc66307fa2e819e8de2f380230e57e6e63646629eaa494a66839d2",
+          "source": "法尔克（Falke）曾穿着蝙蝠服参加化装舞会，酒醉后被朋友艾森施泰因（Eisenstein）留在公共场所，第二天以那副狼狈模样遭人取笑。于是，他安排了一场精巧的报复：邀请这位朋友参加宴会，让不同人物以不同身份相遇，最后把所有误会收拢到一起。剧名里的动物，原来是一件让人记仇的戏服。[[1]][1]",
+          "text": "Falke once attended a masked ball dressed as a bat. Drunk, he was abandoned in public by his friend Eisenstein and mocked the next day in his ridiculous costume. He therefore plans an elaborate revenge: invite his friend to a party, have different characters meet under different identities and finally bring all the misunderstandings together. The animal in the title turns out to be a costume that inspired a grudge.[[1]][1]"
+        },
+        {
+          "source_sha256": "7b17376b3b03f6374beb6b8695fe394c537db17279b38af4ab22720a9325c4a5",
+          "source": "到了宴会上，艾森施泰因试图引诱一位神秘的“匈牙利伯爵夫人”，却认不出那正是自己的妻子罗莎琳德（Rosalinde）。女仆阿黛勒（Adele）也换上漂亮衣服，勇敢地扮演起另一种人生。这场喜剧最迷人的地方，是人们在旋律的保护下获得了片刻自由：身份可以改变，欲望可以承认，严肃的社会秩序暂时随着舞步松动。[[1]][1]",
+          "text": "At the party, Eisenstein tries to seduce a mysterious “Hungarian countess”, failing to recognise his own wife Rosalinde. The maid Adele also dresses beautifully and bravely acts out a different life. The comedy’s greatest charm is the momentary freedom people find under the protection of melody: identities can change, desires can be admitted, and the serious social order briefly loosens with the dance steps.[[1]][1]"
+        },
+        {
+          "source_sha256": "3b51d976f7f3e276fdb3acaba2f76a140de604564ec5500e2ecaef0312f48c23",
+          "source": "首演时，序曲甚至数次被掌声打断。还没有人物走上舞台，乐队已经让观众认出了这场喜剧的魅力。[[3]][3]",
+          "text": "At the premiere, applause even interrupted the overture several times. Before any character appeared onstage, the orchestra had already made the audience recognise the comedy’s charm.[[3]][3]"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "08f330f42ea96a5424949b2f8cc4689107d7609e50ba8975ae6d3f644aed0f89",
+          "source": "开头的乐队齐奏像大门突然打开：明亮的重音与迅速奔跑的音型，把听众直接带入行动。这里可以先听“反应”的速度：一句音乐刚说完，另一句便抢着回应；强奏之后的停顿，也像喜剧人物突然发现自己说漏了嘴。",
+          "text": "The opening orchestral tutti is like a door flung open: bright accents and rapidly running figures plunge us straight into action. Listen first for the speed of reactions: one phrase has barely finished before another rushes to answer; pauses after loud passages resemble comic characters suddenly realising they have let something slip."
+        },
+        {
+          "source_sha256": "cbdd52474d226e368d2bc699206d06415222d94e292b2a3b3e30536bf17bd3ad",
+          "source": "序曲将全剧的多支旋律组织成一段紧凑的戏剧。它先带出第三幕监狱场景的音乐材料，随后迎来第二幕宴会中著名的圆舞曲；中间还有带着忧郁色彩的双簧管（Oboe）旋律，以及活泼的波尔卡，末段再将熟悉的材料召回，推向灿烂的结束。[[2]][2][[3]][3]",
+          "text": "The overture organises several melodies from the operetta into a compact drama. It begins with material from the Act III prison scene, followed by the famous waltz from the Act II party; along the way come a melancholy oboe melody and a lively polka. Familiar material is recalled towards the end, driving to a brilliant conclusion.[[2]][2][[3]][3]"
+        },
+        {
+          "source_sha256": "b026ef35742d836ca03ec8f04edf5fa7d1b49c20b9f10f3507e77da203ea0be0",
+          "source": "圆舞曲出现时，留意脚下的感觉怎样变化。此前向前冲刺的音乐，开始围绕三拍子的重心旋转。低音托住舞步，小提琴将旋律向上提起；句尾稍稍舒展，下一句又轻巧接上。它的风度来自弹性：每一步有分量，整个身体却保持轻盈。",
+          "text": "When the waltz appears, notice the changing feeling beneath your feet. Music that had been rushing forward now begins to revolve around the centre of triple metre. The bass supports the steps and the violins lift the melody upwards; phrase endings expand slightly before the next phrase joins lightly. Its poise comes from elasticity: each step has weight while the whole body remains light."
+        },
+        {
+          "source_sha256": "fdf9954f6cf5131558c6889279b8dc8e64373e4f33654ef990055f3727da97b0",
+          "source": "双簧管的抒情段落尤其值得等候。宴会仿佛退到远处，一个人忽然获得独自说话的空间。可以听它怎样把音符连成长句，再听活泼节奏回来时，这点柔情怎样被重新卷入人群。短短一段序曲，因此拥有了比“热闹”更丰富的表情。",
+          "text": "The lyrical oboe passage is especially worth waiting for. The party seems to recede, suddenly giving one person room to speak alone. Hear the oboe connect notes into long phrases, then hear the returning lively rhythm sweep that tenderness back into the crowd. This short overture thus has a richer expression than simple excitement."
+        },
+        {
+          "source_sha256": "43dc6c3e07fb4142615ee1aed204f6454f93ed6c6d0f0fc86f27f3c4f6a87bc9",
+          "source": "最后，熟悉的旋律不断回归，乐队的反应越来越迅捷。听到这里，可以暂时放下辨认主题的任务，感受整支乐队如何一起完成喜剧的收场：弦乐的敏捷、木管的俏皮、铜管与打击乐的亮度，都在同一个节奏里闪光。",
+          "text": "At the end, familiar melodies keep returning and the orchestra responds ever more quickly. Set aside the task of recognising themes for a moment and feel the entire orchestra bring the comedy to a close together: agile strings, playful woodwind and the brightness of brass and percussion all sparkle in the same rhythm."
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "ffebb177266d6d1945b8769009e46160b065b6e7d68f1e7f85029b65a169298e",
+          "source": "二〇二七年三月二十五日，“Chloe Chua & Korngold”作为 The New Zealand Herald Premier Series 的一场演出，在奥克兰市政厅大礼堂展开；《蝙蝠》序曲是它的开场。它先让耳朵熟悉一种充满旋律、戏剧与色彩的语言。[[5]][5]",
+          "text": "On 25 March 2027, “Chloe Chua & Korngold”, a concert in The New Zealand Herald Premier Series, takes place in the Great Hall of Auckland Town Hall, opening with the Die Fledermaus overture. It first acquaints our ears with a language rich in melody, drama and colour.[[5]][5]"
+        },
+        {
+          "source_sha256": "a0fe09351f95d220b4ecfd57ab8223e8040949842d47f98f3df8efce1f35ed3e",
+          "source": "这也为科恩戈尔德铺好了道路。科恩戈尔德曾与导演马克斯·莱因哈特（Max Reinhardt）合作制作《蝙蝠》，对维也纳轻歌剧的舞台魅力十分熟悉。两首作品之间，连着一条真实的艺术经历：舞厅里的歌唱与旋转，随后会在独奏小提琴和更绚丽的管弦乐中继续生长。[[4]][4]",
+          "text": "It also prepares the way for Korngold. He collaborated with director Max Reinhardt on a production of Die Fledermaus and knew the theatrical appeal of Viennese operetta well. A real artistic experience connects the two works: the ballroom’s song and spinning movement will continue growing in a solo violin and still more sumptuous orchestration.[[4]][4]"
+        },
+        {
+          "source_sha256": "bb6a2040e838a0ddce97e3ce93a5958f1e7c54d8b35104eb7c8693f118aa936a",
+          "source": "## 2. 科恩戈尔德《小提琴协奏曲》 · Erich Wolfgang Korngold — Violin Concerto",
+          "text": "## 2. Erich Wolfgang Korngold — Violin Concerto"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "80abc4a11c1d0cddb1aaf67862ec8ba3b0d7ff6538a59f2456f8321f1f44d5c6",
+          "source": "埃里希·沃尔夫冈·科恩戈尔德（Erich Wolfgang Korngold，1897—1957）的人生，像一卷被历史突然剪断、又在另一块银幕上续接的电影。他少年时代便在维也纳成名，二十多岁时，歌剧《死城》（Die tote Stadt）已走上欧洲的重要舞台。他拥有惊人的旋律天赋，也懂得让庞大的乐队保持透明：最浓烈的情绪，可以拥有最精细的光泽。[[4]][4]",
+          "text": "The life of Erich Wolfgang Korngold (1897–1957) resembles a film reel abruptly cut by history and resumed on another screen. Famous in Vienna as a youth, he saw his opera Die tote Stadt (“The Dead City”) reach major European stages in his twenties. He possessed an astonishing melodic gift and knew how to keep a large orchestra transparent: the most intense emotions could have the most finely worked lustre.[[4]][4]"
+        },
+        {
+          "source_sha256": "b59be55a6cb8303094c872088fde9583aa632061853c115b600f0b7c2ad977ae",
+          "source": "一九三〇年代，他进入好莱坞，为电影建立起富于交响性与戏剧力量的声音世界。身为犹太作曲家，纳粹吞并奥地利使他无法回到原来的生活；电影工作也成为他与家人在美国立足的依靠。战争结束后，他重新投入音乐厅作品，《D大调小提琴协奏曲》（Violin Concerto in D major，作品三十五）于一九四五年完成，承载着这次重返的愿望。[[4]][4][[7]][7]",
+          "text": "In the 1930s he entered Hollywood, creating a film sound world of symphonic breadth and dramatic power. As a Jewish composer, the Nazi annexation of Austria prevented him from returning to his former life; film work also supported his family’s foothold in America. After the war he returned to concert music, completing the Violin Concerto in D major, Op.35, in 1945 with the hope embodied in that return.[[4]][4][[7]][7]"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "4c6a27b68bb121bc9eee300e981ffc15b1d481df05da063890c958f82c399038",
+          "source": "这部协奏曲献给阿尔玛·马勒－韦尔费尔（Alma Mahler-Werfel）。她既是科恩戈尔德家庭的老朋友，也属于流亡到加利福尼亚的欧洲艺术家群体。这个题献，将战后的协奏曲与作曲家记忆中的维也纳连接起来。[[7]][7]",
+          "text": "The concerto is dedicated to Alma Mahler-Werfel, both an old friend of the Korngold family and a member of the European artistic community exiled in California. The dedication links the postwar concerto to the Vienna of the composer’s memory.[[7]][7]"
+        },
+        {
+          "source_sha256": "7fb9c322e5740c4697288902b464336e614c30a3eafbcf99280db662656ceb3b",
+          "source": "作品里的旋律还有另一层身世。第一乐章使用电影《Another Dawn》与《Juarez》的音乐，第二乐章来自《Anthony Adverse》，终乐章则与《The Prince and the Pauper》相连。进入协奏曲后，这些旋律获得了新的篇幅、发展与独奏角色，开始按照自身的音乐逻辑展开。[[6]][6]",
+          "text": "Its melodies have another history too. The first movement uses music from Another Dawn and Juarez, the second from Anthony Adverse, and the finale connects with The Prince and the Pauper. Within the concerto, these melodies acquire new dimensions, development and solo roles, unfolding according to their own musical logic.[[6]][6]"
+        },
+        {
+          "source_sha256": "8a0e7c3db2855589ee4c302f33f5f954ca715d2792e565c129ddb7d21ee312f9",
+          "source": "一九四七年二月十五日，雅沙·海菲茨（Jascha Heifetz）与弗拉基米尔·戈尔施曼（Vladimir Golschmann）指挥的圣路易斯交响乐团首演了作品，现场反应热烈。但随后来到纽约，乐评界对“好莱坞协奏曲”的偏见迎面而来。对科恩戈尔德而言，这触及一个痛处：同样的旋律，在电影院受到欢迎，进入音乐厅却可能被视为过于甜美。[[6]][6][[7]][7]",
+          "text": "On 15 February 1947, Jascha Heifetz premiered the work with the St Louis Symphony Orchestra conducted by Vladimir Golschmann, to an enthusiastic audience response. When it subsequently reached New York, however, it met critical prejudice against a “Hollywood concerto”. This touched a sore point for Korngold: the same melodies welcomed in cinemas might be considered excessively sweet in the concert hall.[[6]][6][[7]][7]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "ff992adc25e5173e1965085b47ac3f8f6641ecd184a187b99dcc682f486cba78",
+          "source": "小提琴家布罗尼斯瓦夫·胡伯曼（Bronisław Huberman）多年催促科恩戈尔德写协奏曲，见面时总要问起这件事。等作品终于接近完成，海菲茨却成了它最有力的拥护者，也成为首演独奏家。一个长期存在于朋友间的承诺，最终遇上了能使它闪耀的演奏者。[[6]][6]",
+          "text": "Violinist Bronisław Huberman urged Korngold for years to write a concerto, asking about it whenever they met. When the work finally approached completion, Heifetz became its strongest champion and premiere soloist. A long-standing promise between friends ultimately found the performer who could make it shine.[[6]][6]"
+        },
+        {
+          "source_sha256": "14feba4cb4fc52144d40d029c3a981ca1cec5028d7d45a2d59f57935f0fd2242",
+          "source": "科恩戈尔德谈论这部作品时，用了一个格外贴切的比较：它的众多抒情段落，需要一位“小提琴上的卡鲁索”，也就是像恩里科·卡鲁索（Enrico Caruso）那样歌唱的演奏者。帕格尼尼式的技巧固然耀眼，贯穿全曲的长线条同样重要。[[8]][8]",
+          "text": "Discussing the work, Korngold made a particularly apt comparison: its many lyrical passages required a “Caruso of the violin”, a performer who could sing like Enrico Caruso. Paganini-like virtuosity is dazzling, but the long lines running through the work are equally important.[[8]][8]"
+        },
+        {
+          "source_sha256": "4e8610d4a6e56b2f1394a2885c6f22ba7e2091c139abd594644d733406f33a2e",
+          "source": "这句话能改变我们等待独奏家的方式。除了高音、速度与准确度，还可以期待一种更难量化的本领：让乐句保持呼吸，让最华丽的装饰也像从情感里自然长出来。",
+          "text": "This can change what we await from the soloist. Beyond high notes, speed and accuracy, we can anticipate a harder-to-measure gift: keeping phrases breathing and making even the most elaborate ornaments seem to grow naturally from emotion."
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "8d4f5b547cbe68d73fe854dc331161ee5fc012c21b4268036d13aa21513726bb",
+          "source": "第一乐章标为“高贵的中板”（Moderato nobile）。乐队轻轻托住和声，独奏小提琴立即唱出向上伸展的旋律。那种开阔的跳进，使声音像一步跨过地平线。先记住这个姿态：上升、舒展、渴望抵达某处。它会帮助你在后来的音乐里认出开头留下的印记。[[9]][9]",
+          "text": "The first movement is marked Moderato nobile, “noble moderato”. Over gently supported orchestral harmony, the solo violin immediately sings an upward-reaching melody. Its broad leaps make the sound seem to stride across the horizon. Remember that gesture: rising, expanding, yearning to arrive somewhere. It will help you recognise the opening’s imprint later.[[9]][9]"
+        },
+        {
+          "source_sha256": "3990982d828df3cf4b4f3b3c7a2fbbb59263bb1e8360e26890f12db08cd1dae8",
+          "source": "第二主题更加柔和；快速过渡与独奏的华彩段（Cadenza）随后增加张力，主要旋律又以变化的配器回来。可以留意同一支旋律怎样更换背景：第一次由独奏者亲密地说出，后来被乐队放大，再次回到小提琴时，已经带着一路累积的情绪。[[7]][7]",
+          "text": "The second theme is gentler; fast transitions and a solo cadenza then increase the tension before the principal melodies return in changing orchestration. Notice the same melody changing backgrounds: first spoken intimately by the soloist, later enlarged by the orchestra, then returning to the violin with emotions accumulated along the way.[[7]][7]"
+        },
+        {
+          "source_sha256": "75b7895c9d580e71f0a086ee9db28a1eeffdbdcd0831e23c6fccc5ba56d6024d",
+          "source": "第二乐章“浪漫曲”（Romance：Andante）像夜色中的无词歌。主旋律温暖而悠长，中间段落则变得幽微，竖琴（Harp）与钢片琴（Celesta）带出细小的光点。听这里时，可以把注意力放到独奏声音周围：旋律仍在前景，背景却不断改变它的温度与距离。[[9]][9]",
+          "text": "The second movement, Romance: Andante, resembles a nocturnal song without words. Its principal melody is warm and long-breathed, while the central passage grows mysterious, harp and celesta bringing tiny points of light. Listen around the solo sound: the melody remains in the foreground, but the background constantly alters its warmth and distance.[[9]][9]"
+        },
+        {
+          "source_sha256": "93baf9edc35d7ae0c19ef77d809f47e97b1247da70009c4e5ef03b499be3910d",
+          "source": "最动人的瞬间，往往是乐句接近落点却继续延伸的时候。小提琴仿佛已经说完一句话，又因舍不得放手而多停留片刻。随着主旋律回来，先前的温柔也获得了更深的回声。",
+          "text": "The most moving moments often come when a phrase approaches its destination but continues to extend. The violin seems to have finished a sentence, yet lingers because it cannot bear to let go. When the main melody returns, the earlier tenderness gains a deeper echo."
+        },
+        {
+          "source_sha256": "93cefcafefc713a3193d57af9aa9d0e980551db48ebd0542d7bdeeb5eaa927d9",
+          "source": "终乐章标为“十分活泼的快板”（Allegro assai vivace），以吉格舞（Jig）般的跳跃节奏起步。独奏者的短音、快速音型与明亮旋律交替出现，乐队不断接过并放大它们。末段的辉煌之后，还有一次格外轻柔的停顿，颤音琴（Vibraphone）的音色在其中闪烁，然后音乐再次奔向终点。[[9]][9]",
+          "text": "The finale, Allegro assai vivace, begins with a bounding, jig-like rhythm. Short solo notes, fast figures and bright melodies alternate, the orchestra constantly taking them up and enlarging them. After the late blaze comes an exceptionally gentle pause, with a glimmer of vibraphone, before the music races towards its destination again.[[9]][9]"
+        },
+        {
+          "source_sha256": "94c88836aaef5bab2273762d5261ebd17a94489bf4561b2162751574f266a7bb",
+          "source": "这次短暂收束，值得听得很仔细。它使最后的冲刺重新获得弹力，也提醒我们：科恩戈尔德的华丽，始终由明暗与呼吸共同塑造。",
+          "text": "Listen particularly closely to this brief settling. It restores spring to the final dash and reminds us that Korngold’s splendour is always shaped by light, shade and breathing together."
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "7e52539a52b6deb7367d275da8c6f398a5941ef0a5ce68079d92ad5771382a38",
+          "source": "蔡珂宜（Chloe Chua）与新加坡交响乐团录制过《四季》《梁祝》、帕格尼尼协奏曲及莫扎特小提琴协奏曲。这样的曲目经历，让歌唱性、舞蹈感与技巧成为她不断磨炼的不同面向。[[10]][10]",
+          "text": "Chloe Chua has recorded The Four Seasons, The Butterfly Lovers, a Paganini concerto and Mozart violin concertos with the Singapore Symphony Orchestra. This repertoire makes songfulness, dance feeling and technique different facets of her continuing development.[[10]][10]"
+        },
+        {
+          "source_sha256": "939e9697a6410d754b38b3761bd2606db3817406dd836f7a3aa40be8924db0d2",
+          "source": "她在访谈中谈到，帕格尼尼需要耐心的慢练，巴赫则要求内在的思考；海菲茨也是影响她的演奏家之一。听她演奏科恩戈尔德，最值得期待的，是这些能力怎样汇聚到同一条旋律里：开头唱得多远，慢乐章沉得多深，终乐章又能飞得多轻。[[11]][11]",
+          "text": "In interviews she has spoken of Paganini’s need for patient slow practice and Bach’s demand for inner reflection; Heifetz is also among her influences. In her Korngold, the most enticing prospect is how these abilities converge in a single melody: how far the opening sings, how deeply the slow movement settles and how lightly the finale can fly.[[11]][11]"
+        },
+        {
+          "source_sha256": "6b3dfe7abbe9639bbf6cedd8fb9af3ddf0106cc186f3b000d2c16cadd7ab6497",
+          "source": "## 3. 瓦格纳《帕西法尔》：圣星期五音乐 · Richard Wagner — Parsifal: Good Friday Music",
+          "text": "## 3. Richard Wagner — Parsifal: Good Friday Music"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "27d9cf4294ebb7b5c0c02b7ba580c7508f093eaf7e4ff4825f82a3623cf91066",
+          "source": "理查德·瓦格纳（Richard Wagner，1813—1883）用一生尝试扩大音乐戏剧的边界。他让乐队参与叙事，使旋律承载人物的记忆、欲望与命运；到了《帕西法尔》（Parsifal），这些探索进入一种异常凝练的晚年语言。声音可以十分宏大，也可以薄如透光的织物，几乎让人忘记时间正在流逝。[[12]][12]",
+          "text": "Richard Wagner (1813–1883) spent his life expanding the boundaries of music drama. He made the orchestra participate in storytelling and melodies carry characters’ memories, desires and destinies; in Parsifal these explorations entered an unusually concentrated late language. Sound can be immense or as thin as translucent fabric, almost making us forget time is passing.[[12]][12]"
+        },
+        {
+          "source_sha256": "73d7757d8ad49be377243997f4b982ef0a38bcd581e0764fb2d27446458643f9",
+          "source": "《帕西法尔》是他的最后一部歌剧。题材来自沃尔夫拉姆·冯·埃申巴赫（Wolfram von Eschenbach）的中世纪圣杯史诗《Parzival》，瓦格纳早在一八四五年便已读过。经过多年酝酿，他于一八七七年开始集中完成作品，最终在一八八二年迎来首演。[[12]][12]",
+          "text": "Parsifal was his last opera. Its subject comes from Wolfram von Eschenbach’s medieval Grail epic Parzival, which Wagner had read as early as 1845. After years of gestation he began concentrated work in 1877, leading finally to the premiere in 1882.[[12]][12]"
+        },
+        {
+          "source_sha256": "338fefed9577b9f874d830405452832de738b2bbde79bf2f2926b32b3268b8a2",
+          "source": "当年的年轻英雄常以勇武证明自己，而《帕西法尔》的主人公要学习的是理解痛苦。一个原本懵懂的人，怎样因悲悯获得真正的认识，成为这部晚年作品最深的动力。",
+          "text": "While young heroes traditionally proved themselves through valour, Parsifal’s protagonist must learn to understand suffering. How an initially uncomprehending person gains true knowledge through compassion becomes this late work’s deepest driving force."
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "3fb1bfd57c3330ec959cc55402f9fba0507f62645d81f8b3496b4efcfd7a668d",
+          "source": "瓦格纳为《帕西法尔》使用了特别的名称“舞台祝圣节庆剧”（Bühnenweihfestspiel），并将它与拜罗伊特节日剧院联系得极为紧密。首演于一八八二年七月二十六日在那里举行，由赫尔曼·莱维（Hermann Levi）指挥。它的戏剧世界汇聚了圣杯传说、基督教的救赎观念，以及叔本华（Arthur Schopenhauer）关于欲望与解脱的思想。[[12]][12][[15]][15]",
+          "text": "Wagner gave Parsifal the special designation Bühnenweihfestspiel, a “stage-consecrating festival play”, and tied it closely to the Bayreuth Festspielhaus. Its premiere took place there on 26 July 1882, conducted by Hermann Levi. Its dramatic world combines Grail legend, Christian redemption and Arthur Schopenhauer’s ideas about desire and release.[[12]][12][[15]][15]"
+        },
+        {
+          "source_sha256": "88878e4442e6db959011867057b09cfc303b31b549645bffaa7ede575db092fa",
+          "source": "《圣星期五音乐》（Good Friday Music）来自第三幕。帕西法尔历经漫长漂泊，带着圣矛返回圣杯的领域，准备医治国王阿姆福塔斯（Amfortas）无法愈合的伤口。老骑士古尔内曼茨（Gurnemanz）为他举行庄严的仪式；随后，主人公抬头看见春日的大地，惊讶于草木的美。[[14]][14][[15]][15]",
+          "text": "Good Friday Music comes from Act III. After long wanderings, Parsifal returns to the Grail’s domain carrying the holy spear, ready to heal King Amfortas’s unhealing wound. The old knight Gurnemanz performs a solemn ritual for him; the protagonist then looks up at the spring landscape, astonished by the beauty of its plants.[[14]][14][[15]][15]"
+        },
+        {
+          "source_sha256": "3e59dcab030917faa175dba92f629d9516f77d0909e0e9706217b8e336a1579b",
+          "source": "这份惊讶构成音乐的核心。圣星期五纪念基督受难，天地为何如此明媚？古尔内曼茨让他看见另一种联系：悲悯与救赎，也能够使世界得到更新。于是，痛苦的记忆与眼前的春光同时存在，音乐从两者之间缓缓生长。[[14]][14]",
+          "text": "That astonishment is the music’s heart. Good Friday commemorates Christ’s suffering; why is the world so radiant? Gurnemanz shows him another connection: compassion and redemption can also renew the world. The memory of pain and the present spring light coexist, and the music grows slowly between them.[[14]][14]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "1d0c504ff4ed2c5a79fe50238407c944f1fa71cab6ace5aeb554b7aea35eaad6",
+          "source": "瓦格纳在自传《我的一生》（Mein Leben）里，为《帕西法尔》的起源留下过一幅迷人的画面：一八五七年的春天，他在苏黎世住处看着花园，圣星期五的气氛突然唤起了整个戏剧的构想。",
+          "text": "In his autobiography Mein Leben (“My Life”), Wagner left an enchanting picture of Parsifal’s origins: in spring 1857, looking out at the garden of his Zurich home, the atmosphere of Good Friday suddenly inspired the entire drama’s conception."
+        },
+        {
+          "source_sha256": "794f9974b87b6986868d68e1c96d15520cd14be65e603a4015692f2e6751d3ee",
+          "source": "多年后，妻子科西玛·瓦格纳（Cosima Wagner）的日记却记录了他笑着修正这段回忆：那天其实并非圣星期五，只是自然中的美好心境，使他想到圣星期五应当拥有的样子。记忆已经悄悄被作品重新照亮。[[13]][13]",
+          "text": "Years later, however, his wife Cosima Wagner’s diary recorded him laughing as he corrected the recollection: it had not actually been Good Friday; a beautiful mood in nature had simply suggested what Good Friday ought to feel like. Memory had quietly been illuminated anew by the work.[[13]][13]"
+        },
+        {
+          "source_sha256": "5941d58ce4a1a0bed11ebd0c59d2c7d598f5a6705855497ee4dc16799774f853",
+          "source": "这件小事很适合带进音乐厅。创作的起点，可以是一片阳光、一阵空气，后来才获得故事与象征的形状。《圣星期五音乐》也保存着这样的力量：即使听众没有走过全剧的漫长旅程，仍能在声音里感到某种紧绷终于松开，某种阴影开始让路。",
+          "text": "This small incident travels well into the concert hall. Creation can begin with sunlight or a breath of air, acquiring the form of story and symbol only later. Good Friday Music retains this power: even without the opera’s long journey, listeners can sense some tension finally loosening, some shadow beginning to give way."
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "95290632e70cba114ac5cef8759dedbce0926ac2127912942a4965cf08b722b1",
+          "source": "先等候双簧管。它在柔和的弦乐上展开长长的旋律，音色既有人的气息，也有田野般的朴素。这支旋律后来扩展到弦乐中，仿佛原本由一个人看见的景象，逐渐成为整个乐队共同照亮的空间。[[14]][14]",
+          "text": "First wait for the oboe. Over gentle strings it unfolds a long melody, its tone combining human breath with the simplicity of the fields. The melody later expands into the strings, as though a sight first seen by one person gradually became a space illuminated by the whole orchestra.[[14]][14]"
+        },
+        {
+          "source_sha256": "91f6b692c794c2e3d347ac2debddf587c7cbb18cffdd729206671642c7373143",
+          "source": "可以先听它怎样起句，再听句子怎样回转。瓦格纳让旋律多次回来，每次都与周围的和声发生不同关系。第一次听见时，它像新发现的春色；下一次回来，我们已经经历了更复杂的情绪，熟悉的旋律于是显得更加珍贵。",
+          "text": "Hear how it begins a phrase, then how the phrase turns. Wagner brings the melody back repeatedly, each time in a different relationship with the surrounding harmonies. At first it resembles newly discovered spring colour; on its next return, we have experienced more complex feelings, making the familiar melody seem more precious."
+        },
+        {
+          "source_sha256": "e5681a0819b5f6a06da8a0999fe72a88b15b12c6f8515289cfb7fd145a10f35b",
+          "source": "这段音乐有一个细腻的特征：明朗的自然音阶旋律，会逐渐进入带着半音变化的句尾，然后重新获得光亮。半音（Chromaticism）是相邻音之间最小的常用音程，这些细微移动使和声产生牵引，也让平静中保存着尚未完全消散的疼痛。[[15]][15]",
+          "text": "A subtle feature of this music is the way a bright diatonic melody gradually enters chromatically inflected phrase endings, then regains its light. A semitone is the smallest commonly used interval between adjacent pitches; these tiny chromatic movements give harmony its pull, preserving pain not yet fully dissolved within the calm.[[15]][15]"
+        },
+        {
+          "source_sha256": "a3e40d6bd30f000637010a61d0855e9e796bd8dcc78a71c5f29122bb889bf59a",
+          "source": "因此，可以同时听两层声音：上方的旋律像宽阔的呼吸，下方的和声却一直缓慢移动。即使音量很轻，音乐仍在前进；即使旋律温柔，它也经过了等待。让耳朵跟住那些尚未落定的和声，再感受它们终于安稳下来时的变化。",
+          "text": "Listen on two levels at once: the upper melody breathes broadly, while harmony beneath moves constantly and slowly. Even quietly, the music progresses; even tenderly, the melody has passed through waiting. Follow the unsettled harmonies, then feel the change when they finally come to rest."
+        },
+        {
+          "source_sha256": "acedcc684aa3b5082fd14302464a4d58470130863ba862ee1bdcd1f55296c8de",
+          "source": "铜管的庄严音响也值得注意。在这片柔和的春色中，它们使仪式的尺度显现出来。随后木管与弦乐重新接过歌唱，人间的细小呼吸又回到前景。崇高与亲密，在同一段音乐里相互照应。[[15]][15]",
+          "text": "The solemn brass sounds also deserve attention. Within this gentle spring landscape they reveal the scale of ritual. Woodwind and strings then resume the song, bringing small human breaths back into the foreground. Sublimity and intimacy answer one another within the same music.[[15]][15]"
+        },
+        {
+          "source_sha256": "5314ff8d90af7e391fab4fe333126ab764154ac680ce01eeb33dbfa45ac5fe5a",
+          "source": "听这首选段，可以把“接下来会发生什么”的期待稍稍放缓，转而留意声音本身如何改变感受：一句旋律怎样使空间变宽，一个和声怎样令时间悬停，一次重现又怎样带来安慰。",
+          "text": "In this excerpt, ease the expectation of what will happen next and attend instead to how sound changes feeling: a melody broadens space, a harmony suspends time, and a return brings consolation."
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "31d2548377849a4aab70f93a5e02100e7b766423bb6ffc5d68dd3ef7de25b1a4",
+          "source": "安娜·苏乌科夫斯卡－米贡（Anna Sułkowska-Migoń）拥有中提琴演奏与合唱指挥的训练。她谈到，与合唱团一起呼吸的经验，会帮助她带领管弦乐团；准备音乐时，她也常通过亲自唱出乐句来寻找情感。[[20]][20]",
+          "text": "Anna Sułkowska-Migoń trained in viola performance and choral conducting. She has spoken of how breathing with a choir helps her lead an orchestra; when preparing music, she also often seeks its emotion by singing the phrases herself.[[20]][20]"
+        },
+        {
+          "source_sha256": "b21b7243cbe03bc70f42136920ad84e25095613146afecb4e7a8afd6932e4364",
+          "source": "这种对呼吸与歌唱的重视，与《圣星期五音乐》的长线条十分相契。放在科恩戈尔德之后，歌唱从一把独奏小提琴扩展到整个乐队；接着，卡尔沃维奇将继续把视野推远。瓦格纳在两者之间，为这场音乐会打开了一片安静而深邃的空间。",
+          "text": "This emphasis on breath and singing fits Good Friday Music’s long lines closely. After Korngold, song expands from a solo violin to the full orchestra; Karłowicz will then extend the view still further. Between them Wagner opens a quiet, profound space within the concert."
+        },
+        {
+          "source_sha256": "c9f7a81529f9503e2c4947665e9eb809a8bde0fc0494f90aa7edebe4ba1e7596",
+          "source": "## 4. 卡尔沃维奇《永恒之歌》 · Mieczysław Karłowicz — Eternal Songs",
+          "text": "## 4. Mieczysław Karłowicz — Eternal Songs"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "318c90e3093e748f4a2dcd44fba1e488ea59c8255c32c4324d7af7c01853b890",
+          "source": "米奇斯瓦夫·卡尔沃维奇（Mieczysław Karłowicz，1876—1909）留下的作品不多，却足以让人听见一种鲜明而完整的声音。他早年学习小提琴，后来在华沙与柏林转向作曲；他的创作最终集中到管弦乐，尤其是六部音诗（Symphonic Poem）。在这些作品里，悠长的旋律、浓密的和声与不断变化的音色，成为探索内心世界的工具。[[16]][16]",
+          "text": "Mieczysław Karłowicz (1876–1909) left relatively few works, but enough to reveal a distinctive, fully formed voice. He studied violin early, later turning to composition in Warsaw and Berlin; his work eventually centred on the orchestra, particularly six symphonic poems. Long melodies, dense harmonies and constantly changing timbres became tools for exploring the inner world.[[16]][16]"
+        },
+        {
+          "source_sha256": "072875a971b00aa01848332f8ad5ea4870f2d664e94e3ad8d74b7e5db99fcdc1",
+          "source": "他也是摄影者、登山者与写作者。塔特拉山脉（Tatra Mountains）在他的生活里占有重要位置；一九〇七年，他迁居山麓的扎科帕内（Zakopane）。《永恒之歌》（Eternal Songs，原名 Odwieczne pieśni，作品十）完成于一九〇六年，正处于他逐渐确立个人交响语言的阶段。[[16]][16]",
+          "text": "He was also a photographer, mountaineer and writer. The Tatra Mountains occupied an important place in his life; in 1907 he moved to Zakopane at their foot. Eternal Songs, originally Odwieczne pieśni, Op.10, was completed in 1906, as he was gradually establishing his individual symphonic language.[[16]][16]"
+        },
+        {
+          "source_sha256": "fa484c69d0b4e5b5a4008b8d3bf980598f62ee47d34da2135fcff80767193df8",
+          "source": "可以想象一位年轻作曲家离开城市，在山间停下脚步：近处是自己的呼吸，远处是绵延的峰峦。个人的忧伤并未消失，但它开始被放进更大的尺度里。",
+          "text": "Imagine a young composer leaving the city and pausing among mountains: his own breathing close at hand, endless peaks in the distance. Personal sadness has not vanished, but it is beginning to be placed within a larger scale."
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "5fe20886fce0dc6ed651f8beb9cf9863a4fe94d5cd0fbcbaffc7f039c41ebcef",
+          "source": "《永恒之歌》写于华沙与扎科帕内。那时波兰社会经历政治动荡，卡尔沃维奇的音乐却朝着内在与自然的深处展开。作品分成三个部分：“永恒渴望之歌”（Song of Everlasting Yearning）、“爱与死亡之歌”（Song of Love and Death）、“万有之歌”（Song of Eternal Being）。它们共同构成一部交响三联画。[[17]][17]",
+          "text": "Eternal Songs was composed in Warsaw and Zakopane. While Polish society was experiencing political turmoil, Karłowicz’s music turned towards the depths of inward life and nature. Its three parts — “Song of Everlasting Yearning”, “Song of Love and Death” and “Song of Eternal Being” — together form a symphonic triptych.[[17]][17]"
+        },
+        {
+          "source_sha256": "87fa47166bc8469543b65d4d9b315d81bcc14d7b159f3e51eb58078e34fb2b61",
+          "source": "三个标题给听众的，是一种精神旅程。第一部分提出永不满足的渴望，第二部分走入爱与死亡的交汇，第三部分将个人情感放进永恒存在的广阔视野。卡尔沃维奇研究者阿利斯泰尔·怀特曼（Alistair Wightman）将其联系到叔本华思想，以及作曲家在塔特拉山中体验到的自我消融感。[[19]][19]",
+          "text": "The titles suggest a spiritual journey: the first presents an unfulfilled yearning, the second enters the meeting of love and death, and the third places personal emotion within the broad view of eternal existence. Karłowicz scholar Alistair Wightman connects it with Schopenhauer’s thought and the composer’s experience of the self dissolving in the Tatra Mountains.[[19]][19]"
+        },
+        {
+          "source_sha256": "755bdb99e61a04d650bf742a604e54c1d6b112167001a2b60f37c678ae096eb7",
+          "source": "作品于一九〇七年三月二十一日在柏林首演，由格热戈日·菲泰尔贝格（Grzegorz Fitelberg）指挥；随后在华沙与维也纳也获得成功。它让卡尔沃维奇的声音跨出了本国音乐生活的边界。[[17]][17]",
+          "text": "The work premiered in Berlin on 21 March 1907, conducted by Grzegorz Fitelberg, with subsequent successes in Warsaw and Vienna. It carried Karłowicz’s voice beyond the boundaries of his country’s musical life.[[17]][17]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "700125a4ffbf7ca9fe301394bc1469c9dc18097ef35444eb7b06c85bb3a7249e",
+          "source": "卡尔沃维奇写过自己独处山巅时的感受：头顶是天空，四周是峰峦，个人仿佛渐渐融入周围的空间，烦恼在更长久的存在面前得到抚慰。这样的文字，为《永恒之歌》提供了一把温柔的钥匙。[[17]][17]",
+          "text": "Karłowicz wrote about being alone on a mountain summit: sky above, peaks all around, the individual gradually seeming to dissolve into the surrounding space, troubles soothed by a more enduring existence. Such words offer a gentle key to Eternal Songs.[[17]][17]"
+        },
+        {
+          "source_sha256": "d8a037a8106732ce1029338af43305f506f6b74a2d746423dbc7114ba6b515d6",
+          "source": "摄影与作曲，在这里似乎具有相近的目光。照片把短暂的光线留下，音乐让短暂的感受不断延伸；山峰的轮廓、远近的层次、云影改变景物的方式，也能帮助我们想象他如何安排乐队里的明暗与距离。",
+          "text": "Photography and composition seem to share a similar gaze here. A photograph preserves fleeting light; music extends a fleeting feeling. Mountain outlines, layers of distance and cloud shadows transforming a landscape can also help us imagine his arrangement of orchestral light, shade and perspective."
+        },
+        {
+          "source_sha256": "20f800eaa1d0254bf05a09a7af08feb163b62aef19b4e75f7c83384865be6f81",
+          "source": "一九〇九年二月八日，他在塔特拉山的一次独自滑雪途中遭遇雪崩，年仅三十二岁。就在此前不久，《永恒之歌》刚刚在华沙获得一次重要成功。这个人生的断裂，使作品的标题格外令人动容：他已经让音乐走向永恒，自己的时间却突然停止。[[16]][16][[18]][18]",
+          "text": "On 8 February 1909, he was caught in an avalanche while skiing alone in the Tatras, aged only 32. Not long before, Eternal Songs had enjoyed an important success in Warsaw. This abrupt break in his life makes the title especially moving: he had already sent his music towards eternity when his own time suddenly stopped.[[16]][16][[18]][18]"
+        },
+        {
+          "source_sha256": "5605325db3bb1ddc08d27bcff7754b19bee8dabdd8663a899a494cfcad06522b",
+          "source": "带着这段经历聆听，最值得珍惜的是作品仍然向前展开的力量。卡尔沃维奇的山野经验既包含忧思，也包含宁静、开阔与重新获得生命尺度的喜悦。",
+          "text": "Listening with this history in mind, treasure the work’s continuing forward movement. Karłowicz’s experience of the mountains contained melancholy, but also peace, openness and the joy of regaining life’s sense of scale."
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "9d18aefa9771d92ac98091741eea1ef5c39fd99f151a7e2856f1bbeb537ce4b9",
+          "source": "第一部分“永恒渴望之歌”标为“缓慢的行板”（Andante lento）。先抓住主要旋律的渴望感：乐句向前伸展，似乎始终在等待回应。随着张力增长，与“永恒”和“死亡”有关的主题也进入音乐；结尾，高处的小提琴留下了“永恒”主题的变化形态。[[17]][17]",
+          "text": "The first part, “Song of Everlasting Yearning”, is marked Andante lento. Begin by catching the yearning in its principal melody: phrases reach forward, seemingly always awaiting a response. As tension grows, themes associated with “eternity” and “death” enter; at the end, high violins leave a transformed version of the “eternity” theme.[[17]][17]"
+        },
+        {
+          "source_sha256": "7255a8c9db53e0d78e7320cf55238824b4ff4d5625b257f75cd256df009b58ff",
+          "source": "这里可以听旋律所处的位置。低处的声音让它显得沉重，升向高处时，距离与空气随之改变。相同的情感经过不同音区，会从倾诉变成远望。第一次聆听时，记住这种改变，比记住每一个音更有帮助。",
+          "text": "Listen to the melody’s position. Low sounds make it heavy; as it rises, distance and air change. The same feeling passes through different registers, turning from intimate telling to a far-off gaze. On a first hearing, remembering this change is more useful than remembering every note."
+        },
+        {
+          "source_sha256": "ae944e362a4fbcabd5492e8a579662b4c59478d169dde9d03b9da4629259c222",
+          "source": "第二部分“爱与死亡之歌”以“流动的行板”（Andante con moto）开始，爱的主题逐渐发展；当音乐回归时，死亡主题却占据了重要位置，并最终与永恒主题交织。[[17]][17]",
+          "text": "The second part, “Song of Love and Death”, begins Andante con moto, the love theme gradually developing. On the music’s return, however, the death theme occupies an important position, finally interweaving with the eternity theme.[[17]][17]"
+        },
+        {
+          "source_sha256": "d6f03a94f7a4b6eb96f07b5b0c111dc82b7b4f069a13c558709f551f8c48f651",
+          "source": "这个安排使“回来”具有复杂的意味。我们熟悉的温暖仍然存在，周围的世界却已改变。可以留意旋律怎样被更厚的乐队包围，也可以在强烈的段落之后，听它如何重新取得说话的空间。爱与死亡之间的联系，便通过这些具体的声音关系显现。",
+          "text": "This makes “return” complex. Familiar warmth remains, but the surrounding world has changed. Notice how thicker orchestration surrounds the melody, or hear it regain room to speak after intense passages. The connection between love and death emerges through these concrete relationships of sound."
+        },
+        {
+          "source_sha256": "7442c92c0454f5e70ab76257d007cee02cad6a4fad8dd13dfca415a62e6b1055",
+          "source": "第三部分“万有之歌”标为“中板”（Moderato），篇幅较短，力量却持续积累。此前的主题在这里获得新的尺度，最终形成永恒主题的辉煌陈述与庄严的铜管众赞歌（Chorale）。[[17]][17]",
+          "text": "The third part, “Song of Eternal Being”, is marked Moderato. It is shorter, but its strength keeps accumulating. Earlier themes acquire a new scale, eventually forming a radiant statement of the eternity theme and a solemn brass chorale.[[17]][17]"
+        },
+        {
+          "source_sha256": "f1bf197d7a3ddbe0bd59dbaffb80c21ba773ecba69fc85279c57ac450bdbe9ec",
+          "source": "众赞歌是整齐而宽阔的和弦式歌唱。听它出现时，可以回想第一部分那支孤独伸展的旋律：声音已经从一个人的渴望，扩大为整个乐队的宣告。此前带着阴影的材料，也参与塑造了最后的庄严。音乐的结束因此拥有一种包容力，将一路经过的情感共同纳入更宽广的视野。",
+          "text": "A chorale is orderly, broad singing in chords. When it appears, recall the first part’s lonely, reaching melody: one person’s yearning has expanded into the full orchestra’s declaration. Previously shadowed material also helps shape the final solemnity. The ending thus has an inclusive quality, taking all the emotions encountered along the way into a wider perspective."
+        },
+        {
+          "source_sha256": "0d17799bcd6109588e51dec06a2eb629650bf407f0828926fb0e12b24a8b94ce",
+          "source": "三个部分的联系，可以用一个简单问题去追随：熟悉的声音再次出现时，变得更亲密了，还是更遥远了？更脆弱了，还是更有力量了？这些变化，就是作品最重要的叙事。",
+          "text": "Follow the connections between the three parts with a simple question: when familiar sounds reappear, are they more intimate or more distant, more fragile or stronger? These changes form the work’s most important narrative."
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "01b195d9f800d8067f0be90b33ec06cefbbff54ab1dd0157eb0bfaf5985cca55",
+          "source": "苏乌科夫斯卡－米贡一直积极推广波兰作曲家的作品；她也在访谈中谈到对山间生活与自然的喜爱。这样的艺术兴趣与生活经验，为她带领听众进入卡尔沃维奇的世界提供了动人的联系。[[20]][20]",
+          "text": "Sułkowska-Migoń has actively promoted Polish composers and spoken in interviews about her love of mountain life and nature. These artistic interests and personal experiences offer a moving connection as she leads listeners into Karłowicz’s world.[[20]][20]"
+        },
+        {
+          "source_sha256": "8da8a0d1e92b9d8714dbb4a495c27764a8a13ea56bfe5f9d5aa985707a78c8dc",
+          "source": "《永恒之歌》与新西兰也已有一段音乐缘分：安东尼·维特（Antoni Wit）曾与新西兰交响乐团在惠灵顿录制这部作品。如今，它作为奥克兰这场音乐会的终曲，再次将波兰作曲家的广阔想象带到南半球。[[21]][21]",
+          "text": "Eternal Songs already has a New Zealand connection: Antoni Wit recorded it with the New Zealand Symphony Orchestra in Wellington. Now, as the finale of this Auckland concert, it brings the Polish composer’s expansive imagination to the Southern Hemisphere again.[[21]][21]"
+        },
+        {
+          "source_sha256": "3c3163b9d332beacb2344d56ebb65db12a28272ea614ea9d8adf9ae1ed0a299f",
+          "source": "从《蝙蝠》的舞会灯火走到这里，整场演出的空间已经越来越大：一座城市，一把歌唱的小提琴，一片得到更新的春野，最后是个人与天地相遇的声音。",
+          "text": "Since the ballroom lights of Die Fledermaus, the concert’s space has kept widening: a city, a singing violin, a renewed spring landscape, and finally the sound of an individual meeting earth and sky."
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "d76ac0af88c6aa6a1169f23d9bcf97bcb8a6e0919db4e191cc99baa5f0da4c7b",
+          "source": "1. Caitlin Brown：《Die Fledermaus》导赏，印第安纳大学雅各布斯音乐学院 — [https://operaballet.indiana.edu/archive-productions/2015-16-productions/die-fledermaus.html][1]\n2. Orly Tai：《Die Fledermaus》历史与序曲导赏，以色列爱乐乐团档案，第五十九页 — [https://ipoarchives.org/programs/2010/2013-2014/PR_2013-2014_28/59/][2]\n3. Orly Tai：《Die Fledermaus》音乐分析，以色列爱乐乐团档案，第五十七页 — [https://ipoarchives.org/programs/2010/2013-2014/PR_2013-2014_28/57/][3]\n4. 《Erich Wolfgang Korngold》作曲家生平年表，Schott Music — [https://www.schott-music.com/en/person/erich-wolfgang-korngold][4]\n5. 《Chloe Chua & Korngold》演出资料，Auckland Philharmonia — [https://aucklandphil.nz/concert/chloe-chua-korngold/][5]\n6. Tim Grieving：《Concerto in D major for Violin and Orchestra，Op．35》，洛杉矶爱乐乐团 — [https://www.laphil.com/musicdb/pieces/4517/violin-concerto][6]\n7. Hannah Chan-Hartley：《Truth in Our Time》节目导赏，加拿大国家艺术中心 — [https://nac-cna.ca/en/event/notes/29946][7]\n8. Stephen G．Buckley：《Korngold，Adams，Violin Concerto》唱片说明，Orchid Classics — [https://www.orchidclassics.com/releases/orc100066-korngold-adams-violin-concerto/][8]\n9. Don Reinhold：《Symphonic Metamorphosis》节目册中的科恩戈尔德导赏，威奇托交响乐团 — [https://wichitasymphony.org/assets/uploads/content_images/Symphonic_Metamorphosis_PDF_Program_Notes.pdf][9]\n10. 《Our Journey with Chloe Chua》，新加坡交响乐团 — [https://www.sso.org.sg/bravissimo/our-journey-with-chloe-chua][10]\n11. 《Chloe Chua on the Art of Expression Through the Violin》，Gramercy Music 访谈 — [https://gramercy.com.sg/blogs/humans-of-gramercy/chloe-chua-on-the-art-of-expression-through-the-violin][11]\n12. Matthew Van Vleet：《Parsifal》导赏，印第安纳大学雅各布斯音乐学院 — [https://operaballet.indiana.edu/archive-productions/2019-20-productions/parsifal.html][12]\n13. 《Parsifal Suite》唱片说明，含瓦格纳自传与科西玛日记引文，Orchid Classics — [https://cdn.naxosmusiclibrary.com/sharedfiles/booklets/OCH/booklet-ORC100207.pdf][13]\n14. Eric Bromberger：《The Good Friday Spell》导赏，明尼苏达管弦乐团二〇二五年三月节目册 — [https://res.cloudinary.com/minnesota-orchestral/image/upload/v1740949121/Uploads/PDF/Program-Notes/2024-25/005_March_2025_Sir_James_MacMillan.pdf][14]\n15. Gordon Kalton Williams：《The Good Friday Spell》导赏，悉尼交响乐团《Donald Runnicles Conducts The Protecting Veil》节目册 — [https://files.baskercdn.com/sydneysymphony/files/3471_sso_programs2024_06_donaldrunniclesconductstheprotectingveil_artrev_web.pdf][15]\n16. 《Mieczysław Karłowicz》生平、作品目录与研究书目，南加州大学 Polish Music Center — [https://polishmusic.usc.edu/research/composers/mieczyslaw-karlowicz/][16]\n17. Paul Banks：《Odwieczne pieśni，Op．10》乐谱前言，Musikproduktion Höflich — [https://repertoire-explorer.musikmph.de/wp-content/uploads/vorworte_prefaces/421.html][17]\n18. 《Quarta》二〇〇九年七月号，卡尔沃维奇专题，PWM Edition — [https://pwm.com.pl/pliki/7/7/4/2637_1256_Quarta_1_web.pdf][18]\n19. John Quinn：《Karłowicz：Three Symphonic Poems》，含阿利斯泰尔·怀特曼研究评述，MusicWeb International — [https://musicwebinternational.com/2024/09/karlowicz-symphonic-poems-chandos/][19]\n20. Florian Schär：《Interview with Anna Sułkowska-Migoń》，Classicpoint — [https://www.classicpoint.net/en/interviews/anna-sulkowska-migon][20]\n21. 《Karłowicz：Symphonic Poems，Vol．2》唱片资料，Naxos — [https://www.naxos.com/CatalogueDetail/?id=8.570295][21]\n22. 《Anna Sułkowska-Migoń》官方生平 — [https://annasulkowskamigon.com/][22]",
+          "text": "1. Caitlin Brown: Die Fledermaus guide, Indiana University Jacobs School of Music — [https://operaballet.indiana.edu/archive-productions/2015-16-productions/die-fledermaus.html][1]\n2. Orly Tai: Die Fledermaus history and overture guide, Israel Philharmonic Orchestra archive, page 59 — [https://ipoarchives.org/programs/2010/2013-2014/PR_2013-2014_28/59/][2]\n3. Orly Tai: Die Fledermaus musical analysis, Israel Philharmonic Orchestra archive, page 57 — [https://ipoarchives.org/programs/2010/2013-2014/PR_2013-2014_28/57/][3]\n4. “Erich Wolfgang Korngold”, composer’s biographical chronology, Schott Music — [https://www.schott-music.com/en/person/erich-wolfgang-korngold][4]\n5. “Chloe Chua & Korngold”, concert information, Auckland Philharmonia — [https://aucklandphil.nz/concert/chloe-chua-korngold/][5]\n6. Tim Grieving: “Concerto in D major for Violin and Orchestra, Op. 35”, Los Angeles Philharmonic — [https://www.laphil.com/musicdb/pieces/4517/violin-concerto][6]\n7. Hannah Chan-Hartley: “Truth in Our Time” programme guide, Canada’s National Arts Centre — [https://nac-cna.ca/en/event/notes/29946][7]\n8. Stephen G. Buckley: Korngold, Adams, Violin Concerto liner notes, Orchid Classics — [https://www.orchidclassics.com/releases/orc100066-korngold-adams-violin-concerto/][8]\n9. Don Reinhold: Korngold guide in the Symphonic Metamorphosis programme, Wichita Symphony Orchestra — [https://wichitasymphony.org/assets/uploads/content_images/Symphonic_Metamorphosis_PDF_Program_Notes.pdf][9]\n10. “Our Journey with Chloe Chua”, Singapore Symphony Orchestra — [https://www.sso.org.sg/bravissimo/our-journey-with-chloe-chua][10]\n11. “Chloe Chua on the Art of Expression Through the Violin”, Gramercy Music interview — [https://gramercy.com.sg/blogs/humans-of-gramercy/chloe-chua-on-the-art-of-expression-through-the-violin][11]\n12. Matthew Van Vleet: Parsifal guide, Indiana University Jacobs School of Music — [https://operaballet.indiana.edu/archive-productions/2019-20-productions/parsifal.html][12]\n13. Parsifal Suite liner notes, including quotations from Wagner’s autobiography and Cosima’s diaries, Orchid Classics — [https://cdn.naxosmusiclibrary.com/sharedfiles/booklets/OCH/booklet-ORC100207.pdf][13]\n14. Eric Bromberger: “The Good Friday Spell” guide, Minnesota Orchestra March 2025 programme — [https://res.cloudinary.com/minnesota-orchestral/image/upload/v1740949121/Uploads/PDF/Program-Notes/2024-25/005_March_2025_Sir_James_MacMillan.pdf][14]\n15. Gordon Kalton Williams: “The Good Friday Spell” guide, Sydney Symphony Orchestra’s Donald Runnicles Conducts The Protecting Veil programme — [https://files.baskercdn.com/sydneysymphony/files/3471_sso_programs2024_06_donaldrunniclesconductstheprotectingveil_artrev_web.pdf][15]\n16. “Mieczysław Karłowicz”, biography, catalogue and research bibliography, University of Southern California Polish Music Center — [https://polishmusic.usc.edu/research/composers/mieczyslaw-karlowicz/][16]\n17. Paul Banks: Odwieczne pieśni, Op. 10 score preface, Musikproduktion Höflich — [https://repertoire-explorer.musikmph.de/wp-content/uploads/vorworte_prefaces/421.html][17]\n18. Quarta, July 2009 issue, Karłowicz feature, PWM Edition — [https://pwm.com.pl/pliki/7/7/4/2637_1256_Quarta_1_web.pdf][18]\n19. John Quinn: “Karłowicz: Three Symphonic Poems”, including discussion of Alistair Wightman’s research, MusicWeb International — [https://musicwebinternational.com/2024/09/karlowicz-symphonic-poems-chandos/][19]\n20. Florian Schär: “Interview with Anna Sułkowska-Migoń”, Classicpoint — [https://www.classicpoint.net/en/interviews/anna-sulkowska-migon][20]\n21. Karłowicz: Symphonic Poems, Vol. 2 recording information, Naxos — [https://www.naxos.com/CatalogueDetail/?id=8.570295][21]\n22. “Anna Sułkowska-Migoń”, official biography — [https://annasulkowskamigon.com/][22]"
+        },
+        {
+          "source_sha256": "d09866f4fb42c0ee11056aa17cc229e818d208e1c4eae572d1f9d4d1b874d9bd",
+          "source": "[1]: https://operaballet.indiana.edu/archive-productions/2015-16-productions/die-fledermaus.html\n[2]: https://ipoarchives.org/programs/2010/2013-2014/PR_2013-2014_28/59/\n[3]: https://ipoarchives.org/programs/2010/2013-2014/PR_2013-2014_28/57/\n[4]: https://www.schott-music.com/en/person/erich-wolfgang-korngold\n[5]: https://aucklandphil.nz/concert/chloe-chua-korngold/\n[6]: https://www.laphil.com/musicdb/pieces/4517/violin-concerto\n[7]: https://nac-cna.ca/en/event/notes/29946\n[8]: https://www.orchidclassics.com/releases/orc100066-korngold-adams-violin-concerto/\n[9]: https://wichitasymphony.org/assets/uploads/content_images/Symphonic_Metamorphosis_PDF_Program_Notes.pdf\n[10]: https://www.sso.org.sg/bravissimo/our-journey-with-chloe-chua\n[11]: https://gramercy.com.sg/blogs/humans-of-gramercy/chloe-chua-on-the-art-of-expression-through-the-violin\n[12]: https://operaballet.indiana.edu/archive-productions/2019-20-productions/parsifal.html\n[13]: https://cdn.naxosmusiclibrary.com/sharedfiles/booklets/OCH/booklet-ORC100207.pdf\n[14]: https://res.cloudinary.com/minnesota-orchestral/image/upload/v1740949121/Uploads/PDF/Program-Notes/2024-25/005_March_2025_Sir_James_MacMillan.pdf\n[15]: https://files.baskercdn.com/sydneysymphony/files/3471_sso_programs2024_06_donaldrunniclesconductstheprotectingveil_artrev_web.pdf\n[16]: https://polishmusic.usc.edu/research/composers/mieczyslaw-karlowicz/\n[17]: https://repertoire-explorer.musikmph.de/wp-content/uploads/vorworte_prefaces/421.html\n[18]: https://pwm.com.pl/pliki/7/7/4/2637_1256_Quarta_1_web.pdf\n[19]: https://musicwebinternational.com/2024/09/karlowicz-symphonic-poems-chandos/\n[20]: https://www.classicpoint.net/en/interviews/anna-sulkowska-migon\n[21]: https://www.naxos.com/CatalogueDetail/?id=8.570295\n[22]: https://annasulkowskamigon.com/",
+          "text": "[1]: https://operaballet.indiana.edu/archive-productions/2015-16-productions/die-fledermaus.html\n[2]: https://ipoarchives.org/programs/2010/2013-2014/PR_2013-2014_28/59/\n[3]: https://ipoarchives.org/programs/2010/2013-2014/PR_2013-2014_28/57/\n[4]: https://www.schott-music.com/en/person/erich-wolfgang-korngold\n[5]: https://aucklandphil.nz/concert/chloe-chua-korngold/\n[6]: https://www.laphil.com/musicdb/pieces/4517/violin-concerto\n[7]: https://nac-cna.ca/en/event/notes/29946\n[8]: https://www.orchidclassics.com/releases/orc100066-korngold-adams-violin-concerto/\n[9]: https://wichitasymphony.org/assets/uploads/content_images/Symphonic_Metamorphosis_PDF_Program_Notes.pdf\n[10]: https://www.sso.org.sg/bravissimo/our-journey-with-chloe-chua\n[11]: https://gramercy.com.sg/blogs/humans-of-gramercy/chloe-chua-on-the-art-of-expression-through-the-violin\n[12]: https://operaballet.indiana.edu/archive-productions/2019-20-productions/parsifal.html\n[13]: https://cdn.naxosmusiclibrary.com/sharedfiles/booklets/OCH/booklet-ORC100207.pdf\n[14]: https://res.cloudinary.com/minnesota-orchestral/image/upload/v1740949121/Uploads/PDF/Program-Notes/2024-25/005_March_2025_Sir_James_MacMillan.pdf\n[15]: https://files.baskercdn.com/sydneysymphony/files/3471_sso_programs2024_06_donaldrunniclesconductstheprotectingveil_artrev_web.pdf\n[16]: https://polishmusic.usc.edu/research/composers/mieczyslaw-karlowicz/\n[17]: https://repertoire-explorer.musikmph.de/wp-content/uploads/vorworte_prefaces/421.html\n[18]: https://pwm.com.pl/pliki/7/7/4/2637_1256_Quarta_1_web.pdf\n[19]: https://musicwebinternational.com/2024/09/karlowicz-symphonic-poems-chandos/\n[20]: https://www.classicpoint.net/en/interviews/anna-sulkowska-migon\n[21]: https://www.naxos.com/CatalogueDetail/?id=8.570295\n[22]: https://annasulkowskamigon.com/"
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "976fb9ea12f5cda4fd4b439954100bf1413751e50858c25c7e2d0284090a138a",
+      "origin": "adopted_legacy_pair"
+    },
+    "listening-guide.md": {
+      "source_sha256": "221924a56e5639befe12468d8c59ec6ca12a7059bf86db857ccdd942f1b952b0",
+      "blocks": [
+        {
+          "source_sha256": "9f02700996a336f9180465b62b048785c469a4e721a3e2dc4d51078b3f4baeb9",
+          "source": "## 1. 小约翰·施特劳斯 — 《蝙蝠》序曲",
+          "text": "## 1. Johann Strauss II — Die Fledermaus: Overture"
+        },
+        {
+          "source_sha256": "528e49b00d6d21d95e86ada9858c6531f573ee68efe6084a2544880b640101ff",
+          "source": "在德意志留声机公司1976年的这版录音中，卡洛斯·克莱伯指挥巴伐利亚国立管弦乐团（Bayerisches Staatsorchester）。",
+          "text": "Carlos Kleiber conducts the Bayerisches Staatsorchester (Bavarian State Orchestra) in this 1976 Deutsche Grammophon recording."
+        },
+        {
+          "source_sha256": "b9fdb8f69d15e8547dd5568f84abdaf7c60409ce7485a3cfcf73cfd08c8c8c64",
+          "source": "- **第1轨 · 0:00** 全乐团以强劲有力的和弦和飞驰的弦乐骤然奏响。留意各个乐句之间那些极短的停顿，仿佛几个人在争相打断对方的话。\n- **第1轨 · 约 0:45** 留意时钟敲响的六下钟声。钟声在乐团喧闹的演奏中穿插响起，随后弦乐引出另一段富有舞蹈韵律的旋律。[1]\n- **第1轨 · 约 1:35** 著名的圆舞曲渐渐浮现。先在低音声部找到第一拍，再感受后面两拍的伴奏跟得有多轻盈。小提琴仿佛漂浮在这三拍之上。\n- **第1轨 · 约 2:40** 跟着圆舞曲感受音乐的起伏。留意克莱伯如何让乐句在最高点舒展开来，随后舞者又恢复了前行的势头。\n- **第1轨 · 约 3:30** 一支双簧管吹出哀婉的旋律，留意此时情绪的变化。单簧管和大提琴相继接过旋律，各自为罗莎琳德的哀叹添上一抹不同的柔情。[1]\n- **第1轨 · 约 4:35** 音乐开始流露出那一派愁容背后的喜剧意味。留意饱含感情的旋律与越来越不耐烦的伴奏之间的反差。[2]\n- **第1轨 · 约 5:35** 轻快的波尔卡节奏占了上风。试着按两拍子数一数，感受在连绵起伏的圆舞曲之后，乐团的重音显得多么鲜明利落。\n- **第1轨 · 约 6:40** 熟悉的曲调接连迅速重现。在愈发辉煌的铜管乐和打击乐声中，循着高音弦乐声部一路听到最后几个强有力的和弦。",
+          "text": "- **Track 1 · 0:00** The full orchestra bursts in with emphatic chords and racing strings. Listen for the tiny gaps between gestures, as though several people were interrupting one another.\n- **Track 1 · approx. 0:45** Listen for six strokes of the clock. The bells punctuate the orchestral bustle before the strings introduce another dancing melody. [1]\n- **Track 1 · approx. 1:35** The famous waltz comes into view. Find the first beat in the bass, then feel how lightly the two accompanying beats follow it. The violins seem to float above all three.\n- **Track 1 · approx. 2:40** Follow the swelling and subsiding of the waltz. Notice how Kleiber allows a phrase to stretch at its summit before the dancers regain their momentum.\n- **Track 1 · approx. 3:30** Listen for the change of mood as a plaintive oboe emerges. The clarinet and cello take up the melody, each giving Rosalinde's lament a different shade of tenderness. [1]\n- **Track 1 · approx. 4:35** The music begins to betray the comedy behind all that apparent sorrow. Listen for the contrast between the expressive melody and the increasingly impatient accompaniment. [2]\n- **Track 1 · approx. 5:35** A brisk polka rhythm takes over. Try counting in two and notice how much sharper the orchestral accents feel after the rolling waltz.\n- **Track 1 · approx. 6:40** Familiar tunes return in quick succession. Follow the upper strings through the increasingly brilliant brass and percussion, right up to the emphatic final chords."
+        },
+        {
+          "source_sha256": "20fb140655a56b4054803cf72a340bce25c39c202f552b8649362092349d872a",
+          "source": "## 2. 埃里希·沃尔夫冈·科恩戈尔德 — D大调小提琴协奏曲",
+          "text": "## 2. Erich Wolfgang Korngold — Violin Concerto in D major"
+        },
+        {
+          "source_sha256": "d25e24d8795e21254373f2f919ab2ef2c385f087a1e95c42bdaae81c62996a2a",
+          "source": "在华纳古典音乐2016年的这版录音中，维尔德·弗朗与法兰克福广播交响乐团（hr-Sinfonieorchester）合作演奏，由詹姆斯·加菲根指挥。",
+          "text": "Vilde Frang performs with the Frankfurt Radio Symphony Orchestra (hr-Sinfonieorchester), conducted by James Gaffigan, in this 2016 Warner Classics recording."
+        },
+        {
+          "source_sha256": "b7c565d9e2cb41ec604cc42b1ccae897eeae65a138661113c2981313b6191c0f",
+          "source": "- **第1轨 · 0:00** *庄重的中板（Moderato nobile）*一开始，独奏小提琴几乎立即进入。记住第一段旋律向上伸展时的开阔气势，以及弗朗如何在跨越那些大音程时保持旋律线的连贯。[3]\n- **第1轨 · 约 2:20** 留意更为柔和的第二主题。乐句的处理更显亲切私密，让小提琴得以在个别音符上流连，而下方的和声则不断变换。[3]\n- **第1轨 · 约 4:40** 独奏声部的写法愈发繁复。跟着小提琴进入华彩段，听它如何借助音区的变换和快速的音型，以一件乐器营造出多个声部的效果。\n- **第1轨 · 约 6:40** 留意开头那些旋律片段的重现。正因为已经熟悉了它们，你更容易听出乐团的伴奏如何改变了它们的情感分量。\n- **第1轨 · 约 8:35** 小提琴舒展的抒情旋律让位于一阵集中爆发的炫技演奏。听听乐团如何将独奏者的这股能量汇聚到最后几个小节中。\n- **第2轨 · 0:00** 在*浪漫曲（Romanze）*中，留意小提琴进入时四周那一片柔和的音响。循着旋律悠长的弧线听下去，尤其留意那些仿佛即将收束却又继续延伸的乐句。[4]\n- **第2轨 · 约 3:30** 中间的插部带来一种更难以捉摸的氛围。留意小提琴背后钢片琴细腻如铃的音色，以及竖琴拨弦后独特的余韵。\n- **第2轨 · 约 6:15** 主旋律重现。把小提琴持续音的温暖与前一段较为动荡的和声作个比较。\n- **第2轨 · 约 8:05** 留意伴奏如何渐渐减弱。随着声音越来越轻，小提琴乐句之间的留白也变得格外传神。\n- **第3轨 · 0:00** *十分活泼的快板（Allegro assai vivace）*以吉格舞曲般跳跃的节奏蓬勃展开。留意弗朗奏出的短音与乐团兴致勃勃的应答之间那清晰利落的分隔。[4]\n- **第3轨 · 约 2:40** 一段更为舒展的旋律从舞蹈性的音乐素材中浮现。试着听出这段歌唱般的曲调与开头灵巧的音型之间有哪些相似之处。[4]\n- **第3轨 · 约 6:15** 留意乐团辉煌的音响过后，音乐如何短暂地柔和下来，其间闪过一丝颤音琴的音色。小提琴再次蓄势，冲向令人振奋的终点。",
+          "text": "- **Track 1 · 0:00** The *Moderato nobile* opens almost immediately with the solo violin. Remember the generous upward reach of its first melody and the way Frang sustains the line across those wide intervals. [3]\n- **Track 1 · approx. 2:20** Listen for a gentler second theme. Its more intimate phrasing gives the violin room to linger over individual notes while the harmony shifts underneath. [3]\n- **Track 1 · approx. 4:40** The solo writing grows increasingly intricate. Follow the violin into the cadenza, where changes of register and rapid figures allow one instrument to suggest several voices.\n- **Track 1 · approx. 6:40** Listen for the return of the opening melodic gestures. Their familiarity makes it easier to hear how the orchestral accompaniment changes their emotional weight.\n- **Track 1 · approx. 8:35** The violin's lyrical expansiveness gives way to a concentrated burst of virtuosity. Hear how the orchestra gathers the soloist's energy into the closing bars.\n- **Track 2 · 0:00** In the *Romanze*, listen to the softness surrounding the violin's entrance. Follow the melody through its long arches, especially where a phrase seems ready to settle and then continues. [4]\n- **Track 2 · approx. 3:30** The central episode introduces a more elusive atmosphere. Listen behind the violin for the delicate, bell-like colours of the celesta and the distinct plucked resonance of the harp.\n- **Track 2 · approx. 6:15** The principal melody returns. Compare the warmth of the violin's sustained notes with the more unsettled harmonies of the preceding passage.\n- **Track 2 · approx. 8:05** Follow the diminishing accompaniment. As the sound grows quieter, the space between the violin's phrases becomes especially expressive.\n- **Track 3 · 0:00** The *Allegro assai vivace* springs into action with a bounding, jig-like rhythm. Listen for the crisp separation between Frang's short notes and the orchestra's spirited replies. [4]\n- **Track 3 · approx. 2:40** A broader melody emerges from the dancing material. Try to recognise the family resemblance between this singing tune and the nimble opening figures. [4]\n- **Track 3 · approx. 6:15** Listen for a brief softening after the orchestral brilliance, with a glimmer of vibraphone. The violin gathers momentum once more for the exhilarating final dash."
+        },
+        {
+          "source_sha256": "42a99bcee0b2be8b4834e7f615558a5b1f2d875f591f21725222c463794dc6a9",
+          "source": "## 3. 理查德·瓦格纳 — 《帕西法尔》：耶稣受难日音乐 / Karfreitagszauber",
+          "text": "## 3. Richard Wagner — Parsifal: Good Friday Music / Karfreitagszauber"
+        },
+        {
+          "source_sha256": "69de3844e08216a7426345a6758c1f9ab0616911b25478aaead1d04f93abfc77",
+          "source": "在德意志留声机公司1998年的这版录音中，克里斯蒂安·蒂勒曼指挥费城管弦乐团。",
+          "text": "Christian Thielemann conducts The Philadelphia Orchestra in this 1998 Deutsche Grammophon recording."
+        },
+        {
+          "source_sha256": "3301922867250ca5a1fa4dddfb31b2a9477931494deeda570675be8e09130e40",
+          "source": "- **第1轨 · 0:00** 留意与帕西法尔这一人物相关的庄严圆号号角声。宽广的音程和从容有度的演奏营造出一种庄重的仪式感。[5]\n- **第1轨 · 约 1:50** 循着乐团奏出的赞美诗般的上行乐句听下去。留意“德累斯顿阿门”，这一独特的上行音型在整部*《帕西法尔》*中都与圣杯相联系。[6]\n- **第1轨 · 约 3:40** 随着乐团的织体变得柔和，留意一件件管乐器如何从弦乐的持续音中浮现。听听每个乐句如何从前面的和声中轻柔地生发出来。\n- **第1轨 · 约 5:10** 留意双簧管那段悠长的旋律，正是它赋予了《耶稣受难日音乐》独特的田园气息。在柔和的弦乐映衬下，双簧管略带簧片质感的音色显得格外动人。[5]\n- **第1轨 · 约 6:50** 循着旋律听到每个乐句的末尾。伴奏声部中细微的半音进行投下一瞬间的阴影，随后和声又明亮起来。\n- **第1轨 · 约 8:25** 弦乐拓展了双簧管歌声的情感表现空间。听听一位管乐演奏者的气息与整个弦乐声部绵延起伏的音浪有何不同。[5]\n- **第1轨 · 约 10:05** 把注意力转向乐团的低音声部。缓慢变化的低音与内声部和声，让上方舒展的旋律有了一种安静而持续的流动感。\n- **第1轨 · 约 11:40** 一路听到最后，感受紧张感渐渐消解的过程。留意在各个音符仍在流动时，乐团能让和声已然解决的感觉延续多久。",
+          "text": "- **Track 1 · 0:00** Listen for the solemn horn fanfare associated with Parsifal. Its broad intervals and measured delivery establish a ceremonial atmosphere. [5]\n- **Track 1 · approx. 1:50** Follow the rising, hymn-like phrases in the orchestra. Listen for the Dresden Amen, a distinctive ascending figure associated with the Grail throughout *Parsifal*. [6]\n- **Track 1 · approx. 3:40** As the orchestral texture softens, listen for individual wind instruments emerging from the sustained strings. Notice how gently one phrase grows out of the preceding harmony.\n- **Track 1 · approx. 5:10** Listen for the long oboe melody that gives the Good Friday Music its distinctive pastoral character. Its slightly reedy sound stands out beautifully against the soft strings. [5]\n- **Track 1 · approx. 6:50** Follow the melody to the ends of its phrases. Small chromatic movements in the accompanying voices introduce a momentary shadow before the harmony brightens again.\n- **Track 1 · approx. 8:25** The strings broaden the expressive world of the oboe's song. Listen for the difference between the breath of a single wind player and the sustained sweep of an entire string section. [5]\n- **Track 1 · approx. 10:05** Turn your attention to the lower orchestral voices. The slowly changing bass and inner harmonies give the expansive upper melody a quiet but persistent sense of movement.\n- **Track 1 · approx. 11:40** Listen through the final relaxation of tension. Notice how long the orchestra can sustain a feeling of resolution while individual notes are still moving."
+        },
+        {
+          "source_sha256": "aa85d6b1587d816e3b0f2aa5be1dc80d0775db388ce8774035b08d8b194a73a0",
+          "source": "## 4. 米奇斯瓦夫·卡尔沃维奇 — 《永恒之歌》 / Odwieczne pieśni",
+          "text": "## 4. Mieczysław Karłowicz — Eternal Songs / Odwieczne pieśni"
+        },
+        {
+          "source_sha256": "4f198208093a461fc6ab7a4d4ddfbc1863d1b42d819c069b4ead4355894ce045",
+          "source": "在尚多斯唱片公司2002年的这版录音中，扬·帕斯卡尔·托特利耶指挥BBC爱乐乐团。",
+          "text": "Yan Pascal Tortelier conducts the BBC Philharmonic in this 2002 Chandos recording."
+        },
+        {
+          "source_sha256": "a89f9ab35ba60ba9fea260316edfb834fcc28e38f27fed90f95ad4efacf9936f",
+          "source": "- **第1轨 · 0:00** *《永恒的渴望之歌》*以F小调开始。留意英国管如何以其独特的幽暗、圆润的音色引出主主题。它与双簧管同属一家，声音更为低沉。[7]\n- **第1轨 · 约 2:40** 跟着这段满怀渴望的旋律，听它如何在乐团各声部间铺展开来。留意每一次重新上行，似乎都让抵达终点的时刻又推迟了一些。\n- **第1轨 · 约 5:20** 速度加快，乐团的织体也变得更加密集。试着在愈发急切的高音弦乐下方，循着低音乐器的声部听下去。\n- **第1轨 · 约 7:20** 留意长号和大号如何宣告永恒主题的到来。宽广的音程为乐章逐渐形成的高潮增添了雄伟庄严的气势。[7]\n- **第1轨 · 约 9:25** 音乐回到最初的慢速。随着织体变得愈发通透，把注意力移向高音声部，听高音区的小提琴如何让永恒主题显得更加遥远而明亮。\n- **第2轨 · 0:00** *《爱与死之歌》*以降D大调开始。留意流畅的爱情主题，把它的温暖与第一乐章开头那种幽暗而上下求索的情绪作个比较。[7]\n- **第2轨 · 约 2:45** 爱情主题变得愈发激动。随着音乐加速，留意乐团织体的疏密变化，以及旋律下方不断增强的紧迫感。[7]\n- **第2轨 · 约 5:40** 留意与死亡相关的那段较为缓慢的音乐。它的旋律源自一首白俄罗斯葬礼歌曲，轻轻摇曳的律动却又带着几分摇篮曲的意味。[7]\n- **第2轨 · 约 8:50** 循着那个摇曳的音型听下去，感受音乐如何渐渐变得轻盈。乐团的音色逐渐淡去，给结尾的篇章带来一种非同寻常的宁静感。[7]\n- **第3轨 · 0:00** *《永恒存在之歌》*以F大调开始。留意那些让人想起第一乐章永恒主题的宽广音程，如今它们已扩展成一段依自然泛音列而形成的旋律。[7]\n- **第3轨 · 约 2:00** 中段的*稍快一些（Più mosso）*为音乐带来更流畅、更富歌唱性的气质。留意乐团织体内部的流动，同时听听主题的大致轮廓如何依然清晰可辨。\n- **第3轨 · 约 4:15** 音乐回到开头的速度。听听乐团宽广的音响，再回想整部作品开篇时那支孤独的英国管。从F小调到F大调的历程，在这里清晰地呈现出来。[7]",
+          "text": "- **Track 1 · 0:00** *Song of Everlasting Yearning* begins in F minor. Listen for the cor anglais, the oboe's deeper-voiced relative, introducing the principal theme with its distinctive dark, rounded tone. [7]\n- **Track 1 · approx. 2:40** Follow the yearning melody as it spreads through the orchestra. Notice how each renewed ascent seems to postpone the moment of arrival.\n- **Track 1 · approx. 5:20** The pace quickens and the orchestral texture becomes denser. Try following the lower instruments beneath the increasingly urgent upper strings.\n- **Track 1 · approx. 7:20** Listen for the trombones and tuba announcing the theme of eternity. Its spacious intervals bring a monumental quality to the movement's gathering climax. [7]\n- **Track 1 · approx. 9:25** The original slow tempo returns. Listen upwards as the texture grows more transparent and the high violins give the theme of eternity a more distant, luminous character.\n- **Track 2 · 0:00** *Song of Love and Death* opens in D-flat major. Listen for the flowing love theme and compare its warmth with the searching, darker opening of the first movement. [7]\n- **Track 2 · approx. 2:45** The love theme becomes increasingly agitated. Follow the changes in orchestral density and the growing pressure beneath the melody as the music accelerates. [7]\n- **Track 2 · approx. 5:40** Listen for the slower music associated with death. Its melody derives from a Belarusian funeral song, yet its gentle rocking motion has something of a lullaby about it. [7]\n- **Track 2 · approx. 8:50** Follow that rocking figure as the music gradually loses its weight. The fading orchestral colours give the closing pages an extraordinary sense of tranquillity. [7]\n- **Track 3 · 0:00** *Song of Eternal Being* opens in F major. Listen for the spacious intervals that recall the first movement's eternity theme, now expanded into a melody shaped by the natural harmonic series. [7]\n- **Track 3 · approx. 2:00** The central *Più mosso* brings a more flowing, singing quality. Listen for the movement within the orchestral texture while the broad outline of the theme remains recognisable.\n- **Track 3 · approx. 4:15** The opening tempo returns. Listen for the breadth of the orchestral sonority and recall the solitary cor anglais that began the entire work. The journey from F minor to F major comes into focus here. [7]"
+        },
+        {
+          "source_sha256": "95d93065e8a34be82d81b7e09fe98d491a8db7f8a206a74bedbb19ebdf2c6ecf",
+          "source": "## 参考资料",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "0a916f2b8aacfd16c799a642995843e79347c129d1842ed1f824ed910fe0567e",
+          "source": "[1] [范德堡大学管弦乐团 — 《蝙蝠》序曲，节目册解说](https://events.vanderbilt.edu/live/files/677-download-the-vanderbilt-orchestras-program-#page=6)",
+          "text": "[1] [Vanderbilt University Orchestra — Die Fledermaus: Overture, programme notes](https://events.vanderbilt.edu/live/files/677-download-the-vanderbilt-orchestras-program-#page=6)"
+        },
+        {
+          "source_sha256": "0a6638aab1ea1e9fafe2a4549de0cb173bebed55da9990155afe4fa166f635f6",
+          "source": "[2] [密尔沃基交响乐团 — 《蝙蝠》序曲，节目册解说](https://www.mso.org/app/uploads/2020/02/1920_MSO-web-PrgmNotes-1819-CL13.pdf#page=4)",
+          "text": "[2] [Milwaukee Symphony Orchestra — Die Fledermaus: Overture, programme notes](https://www.mso.org/app/uploads/2020/02/1920_MSO-web-PrgmNotes-1819-CL13.pdf#page=4)"
+        },
+        {
+          "source_sha256": "16b56ab3579fd57320207ef57635c8f01c3b7e71af886f11f582a64a5a6751ca",
+          "source": "[3] [波士顿交响乐团 — 科恩戈尔德，D大调小提琴协奏曲，作品35](https://www.bso.org/works/korngold-violin-concerto-in-d-opus-35)",
+          "text": "[3] [Boston Symphony Orchestra — Korngold, Violin Concerto in D, Opus 35](https://www.bso.org/works/korngold-violin-concerto-in-d-opus-35)"
+        },
+        {
+          "source_sha256": "1b28713c096ca2474fcf7442735b172991c03914242df7fa5c137c989005d939",
+          "source": "[4] [阿德莱德交响乐团 — 科恩戈尔德，小提琴协奏曲，节目册解说](https://aso.lbcdn.io/uploads/2022/11/aso23-SS8-program-20pp-web3.pdf#page=9)",
+          "text": "[4] [Adelaide Symphony Orchestra — Korngold, Violin Concerto, programme notes](https://aso.lbcdn.io/uploads/2022/11/aso23-SS8-program-20pp-web3.pdf#page=9)"
+        },
+        {
+          "source_sha256": "72c41f04f4b278f7ffa0709b80f22668c8052dc23fb7db093ebac4e4a9f5391c",
+          "source": "[5] [明尼苏达管弦乐团 — 埃里克·布龙伯格为瓦格纳《耶稣受难日音乐》撰写的解说](https://res.cloudinary.com/minnesota-orchestral/image/upload/v1740949121/Uploads/PDF/Program-Notes/2024-25/005_March_2025_Sir_James_MacMillan.pdf#page=3)",
+          "text": "[5] [Minnesota Orchestra — Eric Bromberger's notes on Wagner's Good Friday Music](https://res.cloudinary.com/minnesota-orchestral/image/upload/v1740949121/Uploads/PDF/Program-Notes/2024-25/005_March_2025_Sir_James_MacMillan.pdf#page=3)"
+        },
+        {
+          "source_sha256": "7c2ed6a68e0acf0851f9e7c7b71883d15f81e4a22dc460137a88587ae84afb5f",
+          "source": "[6] [昆士兰瓦格纳协会 — 迈克尔·奥洛克林，《帕西法尔》：耶稣受难日音乐的结构与意义](https://wagnerqld.com.au/past-meetings/)",
+          "text": "[6] [Wagner Society in Queensland — Michael O'Loghlin, Parsifal: Structure and Meaning in the Good Friday Music](https://wagnerqld.com.au/past-meetings/)"
+        },
+        {
+          "source_sha256": "a14268e43e3682ff564df7d022b82ee1bf0dc462d8421de741205a78376c5f64",
+          "source": "[7] [尚多斯唱片公司 — 阿利斯泰尔·怀特曼为卡尔沃维奇《永恒之歌》撰写的唱片内页解说，BBC爱乐乐团与扬·帕斯卡尔·托特利耶，CHAN 9986](https://www.chandos.net/chanimages/Booklets/CH9986.pdf)",
+          "text": "[7] [Chandos Records — Alistair Wightman's booklet notes for Karłowicz: Eternal Songs, BBC Philharmonic and Yan Pascal Tortelier, CHAN 9986](https://www.chandos.net/chanimages/Booklets/CH9986.pdf)"
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "2990e10334d50ac5d4c519b27b3c56e05be4456c8634606da1aaa33711ceb7af",
+      "origin": "authored_from_english_sources"
+    },
+    "selection.md": {
+      "source_sha256": "b2ea0a39a3e7bf51e5761a15fb9945a40b3cbb134ff1ee5c993d3d2b8ec06818",
+      "blocks": [
+        {
+          "source_sha256": "18aa8bb05a29c2014dbca85261089b3527b6ba6633ffd75779cbf39a58dd8227",
+          "source": "为蔡珂宜的科恩戈尔德音乐会提前做些聆听准备，乐趣之一就在于追随一段旋律，听它在独奏者与乐团之间，或在乐团各声部之间传递时，如何变换性格。想领略这门艺术，不妨从卡洛斯·克莱伯与巴伐利亚国立管弦乐团演奏的小约翰·施特劳斯*《蝙蝠》*序曲听起，格外生动活泼。*《留声机》*认为，克莱伯的诠释之所以清新，得益于他对细微变化的敏锐听觉，以及乐团合奏时非凡的精准度。*《BBC音乐杂志》*的克里斯托弗·库克也将其奉为录音室版本的标杆。正是这些特质，让这个版本在这里略胜卡拉扬1955年的录音一筹。留心听听，那些抒情的间奏和乐器之间的快速应答，如何让每支熟悉的舞曲旋律再次响起时，给你带来不同的感受。克莱伯把整出戏的精彩浓缩在七分四十秒里。若想感受另一番现场气氛，*《卫报》*的安德鲁·克莱门茨更偏爱克莱伯在慕尼黑的现场演出。",
+          "text": "One pleasure of listening ahead to Chloe Chua’s Korngold concert is following how a melody changes character as it passes between soloist and orchestra, or from one section of the orchestra to another. Carlos Kleiber and the Bavarian State Orchestra make a particularly lively introduction to that art in the overture to Johann Strauss II’s *The Bat*. *Gramophone* credits the freshness of Kleiber’s interpretation to his ear for nuance and the extraordinary precision of the ensemble. Christopher Cook of *BBC Music Magazine* also takes it as the studio benchmark. Those qualities give it the edge here over Karajan’s 1955 account. Listen for how the lyrical interludes and quick exchanges between instruments change the way each familiar dance tune strikes you on its return. Kleiber packs the drama into seven minutes and forty seconds. For a different sense of the occasion, Andrew Clements of *The Guardian* prefers Kleiber’s live Munich performance."
+        },
+        {
+          "source_sha256": "4c8ec73d2f6e22a69bcea1da2fe4b45cc5a4bdd52277c1af015e0c50b176a63c",
+          "source": "在科恩戈尔德的《小提琴协奏曲》中，维尔德·弗朗的第一个乐句就引出了一个问题，值得为此把她的版本与首选的詹姆斯·埃内斯版放在一起听。独奏旋律能承载多重的情感，才不至于让人难以把握音乐更长远的走向？凯特·莫勒森欣赏弗朗演奏中流露的脆弱感，杰西卡·杜兴却觉得开头过于抒情。这张录音之所以值得入选，在于杜兴从詹姆斯·加菲根指挥的法兰克福广播交响乐团的演奏中听到的那份通透。试着追随弗朗小提琴声下方乐团各声部的起伏，听听她着意强调的乐句处理，在哪些地方让乐章的轮廓更为鲜明。",
+          "text": "In Korngold’s Violin Concerto, Vilde Frang’s opening phrase immediately raises a question that makes her account worth hearing alongside a first choice of James Ehnes. How much expressive weight can the solo line carry before the longer musical arc becomes hard to follow? Kate Molleson admires the vulnerability in Frang’s playing, while Jessica Duchen finds the opening excessively lyrical. What earns this recording its place is the transparency Duchen hears in the Frankfurt Radio Symphony Orchestra under James Gaffigan. Try following the rise and fall of the orchestral parts beneath Frang’s violin to hear where her emphatic phrasing illuminates the shape of the movement."
+        },
+        {
+          "source_sha256": "1d9c2fccfbc334f334687ab52ba4faf508a1953bcb08aebcc87781f1a862fa44",
+          "source": "在瓦格纳*《帕西法尔》*的《耶稣受难日音乐》中，克里斯蒂安·蒂勒曼与费城管弦乐团把时间拉得更长。巴里·米林顿觉得，那些悠长的乐句和音乐悬而未落的瞬间，有着令人难以抵挡的表现力。听听和声解决前的最后一息，凝聚了多少情感。戴维·尼斯欣赏内声部的丰富色彩，不过他觉得有些处理刻意追求效果，高音弦乐的音色也有些生硬，偶尔还略显紧涩。若论弦乐音色层次的细腻变化，马克·埃尔德仍是首选。",
+          "text": "Christian Thielemann and the Philadelphia Orchestra stretch time even further in the Good Friday Music from Wagner’s *Parsifal*. Barry Millington finds the long phrases and moments of suspension overwhelmingly expressive. Listen to how much feeling gathers in the last breath before a harmony resolves. David Nice admires the colours of the inner voices, though he finds some gestures calculated for effect and hears a hard, occasionally pinched quality in the upper strings. Mark Elder remains the first choice for subtle gradations of string tone."
+        },
+        {
+          "source_sha256": "4abfd6983c5d3363a788a1ffa1026df710bb3500977cdc3f3f0eed031a80d025",
+          "source": "同样着眼于管弦乐的音色，在米奇斯瓦夫·卡尔沃维奇的*《永恒之歌》*中，扬·帕斯卡尔·托特利耶与BBC爱乐乐团的演绎比耶日·马克西米乌克的版本更胜一筹。约翰·奎因赞赏托特利耶即使在配器最密集的地方，也能让各声部保持清晰。你因此能一路听清弦乐与管乐如何合力将音乐推向高潮，又如何逐渐舒缓那股紧张感。*《留声机》*更偏爱托特利耶的版本，威廉·克赖因德勒则更欣赏耶日·萨尔瓦罗夫斯基始终维持的戏剧张力。罗布·巴尼特既道出了托特利耶处理乐句时那份绝妙平衡的魅力，也点出了为此付出的代价。音乐中有几分炽烈的锋芒被磨柔了，留下的光辉仿佛从内部透出。",
+          "text": "That ear for orchestral colour favours Yan Pascal Tortelier and the BBC Philharmonic over Jerzy Maksymiuk in Mieczysław Karłowicz’s *Eternal Songs*. John Quinn praises the clarity Tortelier preserves even in the densest scoring. It lets you follow how the strings and winds build a climax together, then gradually release its tension. *Gramophone* prefers Tortelier to Jerzy Salwarowski, whose sustained dramatic tension appeals more to William Kreindler. Rob Barnett catches the attraction of Tortelier’s beautifully balanced phrasing and its cost. Some of the music’s fiery edge softens, leaving a glow that seems to come from within."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "f757961b10a411b801a04932b456dfd1f7a2d05498222958a02feb91cdc323e9",
+      "origin": "authored_from_english_sources"
+    }
+  }
+}

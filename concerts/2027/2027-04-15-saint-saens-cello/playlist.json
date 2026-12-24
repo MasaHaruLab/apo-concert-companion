@@ -1,0 +1,109 @@
+{
+  "id": "7JxqFgT5GncQ1rqLBMTmPR",
+  "url": "https://open.spotify.com/playlist/7JxqFgT5GncQ1rqLBMTmPR",
+  "name": "2027.04.15 Saint-Saëns’ Cello No.05",
+  "seq": 5,
+  "criteria": 2,
+  "track_count": 8,
+  "verified": true,
+  "verified_at": "2026-10-16T09:39:50+00:00",
+  "missing_works": [],
+  "relinked": [],
+  "readback_problems": [],
+  "discussion_confirmation": {
+    "kind": "human_confirmed_existing_playlist",
+    "at": "2026-10-16T09:39:50+00:00"
+  },
+  "track_snapshot": [
+    {
+      "id": "6UcAwtQFE31tBUvJHhNHb9",
+      "uri": "spotify:track:6UcAwtQFE31tBUvJHhNHb9",
+      "name": "The Mountain",
+      "duration_ms": 714920,
+      "artists": [
+        "Ping Gao",
+        "Jun Bouterey-Ishido"
+      ]
+    },
+    {
+      "id": "6c8aLdYrGRAAjSr6TJmkLc",
+      "uri": "spotify:track:6c8aLdYrGRAAjSr6TJmkLc",
+      "name": "Cello Concerto No. 1, Op. 33: Allegro non troppo",
+      "duration_ms": 360666,
+      "artists": [
+        "Camille Saint-Saëns",
+        "Neeme Järvi",
+        "Bergen Philharmonic Orchestra",
+        "Truls Mørk"
+      ]
+    },
+    {
+      "id": "2DoZCA11RSgXgZruDg1h6E",
+      "uri": "spotify:track:2DoZCA11RSgXgZruDg1h6E",
+      "name": "Cello Concerto No. 1, Op. 33: Allegretto con moto Cadenza",
+      "duration_ms": 305706,
+      "artists": [
+        "Camille Saint-Saëns",
+        "Neeme Järvi",
+        "Bergen Philharmonic Orchestra",
+        "Truls Mørk"
+      ]
+    },
+    {
+      "id": "428K7XjGfhi6KyQe8mZ4rx",
+      "uri": "spotify:track:428K7XjGfhi6KyQe8mZ4rx",
+      "name": "Cello Concerto No. 1, Op. 33: Tempo I",
+      "duration_ms": 550626,
+      "artists": [
+        "Camille Saint-Saëns",
+        "Neeme Järvi",
+        "Bergen Philharmonic Orchestra",
+        "Truls Mørk"
+      ]
+    },
+    {
+      "id": "3iPERb5UNKtvoLDOM9Sbne",
+      "uri": "spotify:track:3iPERb5UNKtvoLDOM9Sbne",
+      "name": "Symphony No. 1 in E Minor, Op. 39: I. Andante ma non troppo - Allegro energico",
+      "duration_ms": 686997,
+      "artists": [
+        "Jean Sibelius",
+        "Gothenburg Symphony Orchestra",
+        "Santtu-Matias Rouvali"
+      ]
+    },
+    {
+      "id": "0ZoGwUOoKjnn5iFHpJQPRc",
+      "uri": "spotify:track:0ZoGwUOoKjnn5iFHpJQPRc",
+      "name": "Symphony No. 1 in E Minor, Op. 39: II. Andante (Ma non troppo lento)",
+      "duration_ms": 553649,
+      "artists": [
+        "Jean Sibelius",
+        "Gothenburg Symphony Orchestra",
+        "Santtu-Matias Rouvali"
+      ]
+    },
+    {
+      "id": "71rUcwMrC6xQT9CEyEXaCw",
+      "uri": "spotify:track:71rUcwMrC6xQT9CEyEXaCw",
+      "name": "Symphony No. 1 in E Minor, Op. 39: III. Scherzo (Allegro)",
+      "duration_ms": 328157,
+      "artists": [
+        "Jean Sibelius",
+        "Gothenburg Symphony Orchestra",
+        "Santtu-Matias Rouvali"
+      ]
+    },
+    {
+      "id": "3F7O36ZryCjQuzlhHjl6FD",
+      "uri": "spotify:track:3F7O36ZryCjQuzlhHjl6FD",
+      "name": "Symphony No. 1 in E Minor, Op. 39: IV. Finale (Andante - Allegro molto - Andante assai - Allegro molo come prima - Andante)",
+      "duration_ms": 812704,
+      "artists": [
+        "Jean Sibelius",
+        "Gothenburg Symphony Orchestra",
+        "Santtu-Matias Rouvali"
+      ]
+    }
+  ]
+}

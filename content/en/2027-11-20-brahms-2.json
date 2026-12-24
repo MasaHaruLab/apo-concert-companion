@@ -1,0 +1,324 @@
+{
+  "files": {
+    "research.md": {
+      "source_sha256": "9cd5c2d1a4efc3f4ffd9c8f43a2c16509d3979c4070cfb0e700cc921765320b6",
+      "blocks": [
+        {
+          "source_sha256": "47ead57b5a57b9848ddb26e889e3612d6de223337ceb538d1ee7659ddc6b0a6c",
+          "source": "## 1. 勃拉姆斯《第一钢琴协奏曲》 · Brahms — Piano Concerto No.1",
+          "text": "## 1. Brahms’s Piano Concerto No. 1 · Brahms — Piano Concerto No.1"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The Composer"
+        },
+        {
+          "source_sha256": "bdb5864558c5ca8e9e0cf68e406dae0f26f783f8effb56916bfde2836c49c254",
+          "source": "二十岁的约翰内斯·勃拉姆斯（Johannes Brahms）走进舒曼家的时候，还没有后来那副浓密的胡须。他是从汉堡来的青年钢琴家，带着自己的作品，面对当时德国音乐生活中极有分量的两个人：作曲家罗伯特·舒曼（Robert Schumann）与钢琴家克拉拉·舒曼（Clara Schumann）。舒曼听过他的演奏，随即发表《新道路》（Neue Bahnen），把这个青年推到公众面前，预言他将在更宏大的音乐领域有所作为。赞誉来得惊人，期待也随之压上肩头。[1]",
+          "text": "When the twenty-year-old Johannes Brahms first entered the Schumanns’ home, he had yet to grow the luxuriant beard of his later years. He was a young pianist from Hamburg, bringing his own compositions before two towering figures in German musical life: the composer Robert Schumann and the pianist Clara Schumann. After hearing him play, Schumann promptly published “New Paths” (Neue Bahnen), bringing the young man to public attention and predicting that he would achieve great things in more expansive musical realms. The praise was extraordinary, and the weight of expectation soon settled on his shoulders.[1]"
+        },
+        {
+          "source_sha256": "b84680a6187903e2a453ae9bb0874804a971583c97d809a89643f2994b72e1aa",
+          "source": "《第一钢琴协奏曲》便诞生在这样的门槛上。勃拉姆斯已经能在钢琴上构筑壮阔的世界，却还在学习怎样让整支乐队说出同样有重量的话。这部作品保留了年轻人的炽热，也留下了他反复推敲、迟迟不肯放手的痕迹。[2]",
+          "text": "The First Piano Concerto emerged as Brahms stood at this threshold. He could already build a vast musical world at the piano, but he was still learning how to make a full orchestra speak with equal weight. The work retains the ardour of youth, while bearing the traces of his painstaking revisions and reluctance to let it go.[2]"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and Compositional Background"
+        },
+        {
+          "source_sha256": "5c9d86bb33b0e29f21c766a4d9478cb11c21b043cbb8be6bc632957af110eacd",
+          "source": "1854年，舒曼投身莱茵河，获救后进入疗养院。勃拉姆斯赶到杜塞尔多夫，陪伴并帮助克拉拉。他对舒曼的敬重、对克拉拉日益深厚的感情，与突如其来的家庭灾难交织在一起，成为这几年无法绕开的生活背景。1856年舒曼去世时，这首协奏曲仍在成形。[1]",
+          "text": "In 1854, Schumann threw himself into the Rhine. After being rescued, he was admitted to a sanatorium. Brahms hurried to Düsseldorf to offer Clara companionship and support. His reverence for Schumann and his deepening feelings for Clara became entwined with the sudden tragedy that had overtaken the family—an inescapable part of his life during these years. When Schumann died in 1856, the concerto was still taking shape.[1]"
+        },
+        {
+          "source_sha256": "24cc99f24fbbfdfc132af6edf1a9d1823709ade8c9a751a667dc76246b012d28",
+          "source": "音乐最初的容器是一首双钢琴奏鸣曲。勃拉姆斯与克拉拉一起弹过它，却逐渐发现，两架钢琴仍不足以容纳心中的声音。于是，他尝试把第一乐章改成一部交响曲的开头，随后又转向钢琴与乐队。经历数年的修改，最终留下了今天这部Ｄ小调、作品15的协奏曲：钢琴保有贴近个人呼吸的声音，乐队则拥有独立而庞大的意志。[2]",
+          "text": "The music first took shape as a sonata for two pianos. Brahms played it with Clara, but gradually came to realise that even two pianos could not contain the sounds he imagined. He then tried recasting the first movement as the opening of a symphony, before turning to piano and orchestra. After several years of revision, the result was the concerto we know today, in D minor, Op. 15: the piano retains a voice as intimate as an individual’s breathing, while the orchestra has a powerful, independent will of its own.[2]"
+        },
+        {
+          "source_sha256": "ecd53174301d26a6edd8723a828717dac41de9f0faf37c5364cebf59936a4b42",
+          "source": "1859年1月22日，勃拉姆斯亲自担任独奏，由好友约瑟夫·约阿希姆（Joseph Joachim）指挥，在汉诺威首演。五天后，作品来到莱比锡，迎接它的却是冷淡与嘘声。[1][3]",
+          "text": "Brahms himself was the soloist at the premiere in Hanover on 22 January 1859, with his close friend Joseph Joachim conducting. Five days later, the work reached Leipzig, where it was met with indifference and hisses.[1][3]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Interesting Stories"
+        },
+        {
+          "source_sha256": "f5337097ba7555f925c69713549d82e75579fe010ea7489fde2887e1d97d460c",
+          "source": "莱比锡演出后的第二天，勃拉姆斯给约阿希姆写信，用近乎黑色幽默的口气报告自己的“辉煌而彻底的失败”。读到这里，很容易想象一个年轻人努力把伤口说成笑话：他已经把数年的心血放上舞台，听众却没有接受。[3]",
+          "text": "The day after the Leipzig performance, Brahms wrote to Joachim, reporting his own “splendid and utter failure” in a tone bordering on black humour. Reading this, it is easy to imagine a young man trying to turn his hurt into a joke: he had brought years of work to the stage, only to find that the audience had not embraced it.[3]"
+        },
+        {
+          "source_sha256": "881e096eb6274c9fcbab1f91453e67f5c06644366f275a5a34930b4776dc0574",
+          "source": "这首协奏曲的确要求听众改变习惯。钢琴要在漫长的乐队陈述之后才进入，而且第一次开口相当克制；整个乐章的重心，也持续在独奏与乐队之间移动。期待耀眼独奏的耳朵，首先遇见的是一座需要慢慢辨认内部道路的建筑。[2][4]",
+          "text": "This concerto does ask listeners to change their habits. The piano enters only after a long orchestral statement, and its first words are quite restrained; throughout the movement, the centre of gravity keeps shifting between soloist and orchestra. Ears expecting a dazzling solo display first encounter a building whose inner passageways take time to discover.[2][4]"
+        },
+        {
+          "source_sha256": "efbb88be41cfd57547e53d76725faf75043494eccccfbff810942ed4bd9a8186",
+          "source": "而在这座建筑最安静的房间里，留下了克拉拉的身影。勃拉姆斯告诉她，慢乐章是一幅她的“温柔肖像”；手稿上还写着弥撒经文“Benedictus qui venit in nomine Domini”，意为“奉主名而来的，当受赞美”。肖像与祈祷在这里重叠：音乐没有说出对象，却有一种专注凝望的亲密。[1]",
+          "text": "In the quietest room of this building, Clara’s presence lingers. Brahms told her that the slow movement was a “tender portrait” of her; the manuscript also bears the words of the Mass, “Benedictus qui venit in nomine Domini”, meaning “Blessed is he who comes in the name of the Lord.” Portrait and prayer overlap here: the music does not name its subject, yet it has the intimacy of a gaze held in deep attention.[1]"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical Features and What to Listen For"
+        },
+        {
+          "source_sha256": "d8fc47289a85efe7a57a775b5a80c9a9b2e44d6938392c95f7c4d03ba1ae03aa",
+          "source": "第一乐章标为“庄严地”（Maestoso）。开头，定音鼓与低声部托住一个令人不安的持续音，弦乐旋律带着强烈重音和震颤般的颤音压下来。可以先听声音怎样站立：底下几乎不动，上方却不断挣扎，仿佛同一片地面承受着越来越大的压力。[5]",
+          "text": "The first movement is marked Maestoso (“majestically”). At the opening, the timpani and lower voices underpin an unsettling sustained note, while the string melody bears down with strong accents and shuddering trills. Begin by listening to how the sound holds itself upright: underneath, there is scarcely any movement, while above, the struggle continues, as though the same patch of ground were bearing ever greater pressure.[5]"
+        },
+        {
+          "source_sha256": "b9ac0ff4f5ba6de31055779346965645317c111dfc9a1647f4dfacea20ae2b88",
+          "source": "钢琴终于进入时，值得留意它的音量和口气。它先用迟疑、内敛的旋律加入已经展开的谈话，随后才接过那些凶猛的颤音。独奏者必须在极短的距离内，从低声自语走向正面抗衡。这也解释了作品的技术难度：八度、厚重和弦与快速音型，都负担着具体的情绪和结构。[1][5]",
+          "text": "When the piano finally enters, listen closely to its volume and tone of voice. It first joins the conversation already underway with a hesitant, inward melody, and only later takes up those fierce trills. In a very short span, the soloist must move from quiet self-communing to direct confrontation. This also helps explain the work’s technical demands: octaves, weighty chords and rapid figurations all carry specific emotional and structural responsibilities.[1][5]"
+        },
+        {
+          "source_sha256": "0fe121a1df3c2a9e633d71b2120af3a1c6d504298801a3c3b81f639b40d377db",
+          "source": "这个乐章很长，聆听时可以抓住两种状态：一边是开头那种坚硬、反复袭来的力量，一边是钢琴逐渐展开的歌唱。进入奏鸣曲式（sonata form）的发展部以后，主题被拆开、转移、重新组合；等熟悉的材料回来，配器与上下文已经改变。可以把注意力放在“同一句话，这次由谁说、用什么声音说”，长篇幅便会有清晰的方向。[4]",
+          "text": "This is a long movement, and two contrasting states can help guide your listening: the hard, repeatedly surging force of the opening, and the piano’s gradually unfolding song. In the development section of the sonata form, themes are broken apart, shifted and recombined; when familiar material returns, its orchestration and context have changed. Listen for “who is saying the same phrase this time, and in what voice”, and the movement’s long span will gain a clear sense of direction.[4]"
+        },
+        {
+          "source_sha256": "409f838e377a5dfc42cec224b4c4c00f20a61e63e0b1fa4ecb18334322867979",
+          "source": "第二乐章“柔板”（Adagio）把空间一下拉远。乐队先铺开安静的旋律，钢琴随后进入，与管乐独奏相互缠绕。这里最值得听的是句子的尾端：钢琴怎样把声音交给另一件乐器，乐队怎样替它延续呼吸。中间仍会浮现阴影，平静因此有了深度；等最初的气息回来，安慰也像经过了一番努力。[1][4]",
+          "text": "The second movement, Adagio, suddenly opens up a more distant space. The orchestra unfolds a quiet melody before the piano enters, intertwining with solo wind instruments. Listen especially to the ends of phrases: how the piano hands its sound to another instrument, and how the orchestra carries its breath onward. Shadows still emerge in the central section, lending depth to the calm; when the opening atmosphere returns, the consolation, too, feels earned.[1][4]"
+        },
+        {
+          "source_sha256": "14b31bbae14c6da5237374d917790e8515d463b8e3aad36d4e4f773dc3934453",
+          "source": "第三乐章是“回旋曲：不太快的快板”（Rondo：Allegro non troppo）。这回钢琴先行动，清楚而有弹性的主题立刻把音乐推向前方。回旋曲（rondo）的听法很直观：认住开头的主题，等待它经过不同插段后返回。中段还会出现模仿声部依次加入的赋格段（fugato），各条线像接力一样追逐起来。随着主题不断变换面貌，最初的急切获得越来越开阔的出口。[4][5]",
+          "text": "The third movement is marked Rondo: Allegro non troppo. This time the piano takes the initiative, its clear, springy theme immediately propelling the music forward. A rondo offers a straightforward way to listen: get to know the opening theme, then listen for its return after contrasting episodes. A fugato also appears in the central section, with imitative voices entering one after another, the lines chasing each other like runners in a relay. As the theme continually changes its guise, the initial urgency finds ever more expansive outlets.[4][5]"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Connections with this performance"
+        },
+        {
+          "source_sha256": "3b7f1db4ea1ea59e9d36c3b827285addf32e0640b4cd3fa74607d6d10ef674c3",
+          "source": "本场独奏家亚历山大·加夫里柳克（Alexander Gavrylyuk）曾在访谈中谈到，勃拉姆斯的钢琴音乐几乎处处具有交响性；他也强调，技术首先是表达音乐的工具。这些话恰好指向本曲最迷人的要求：钢琴需要穿透乐队，也需要听见乐队，在力量之中保留细腻的层次。[6]",
+          "text": "This concert’s soloist, Alexander Gavrylyuk, has observed in an interview that Brahms’s piano music is symphonic almost throughout; he has also emphasised that technique is, above all, a means of expressing the music. These remarks point directly to this concerto’s most compelling demand: the piano must project through the orchestra while also listening to it, preserving subtle gradations within its power.[6]"
+        },
+        {
+          "source_sha256": "0fb2d896ffa33f905c6cc0c8e6bf2a10f4f1d4966bc91948cc2869154e170657",
+          "source": "2027年11月20日的“Brahms 2”由乔尔达诺·贝林坎皮（Giordano Bellincampi）指挥，协奏曲之后接《第二交响曲》。[7] 两部作品之间隔着近二十年的创作历程。先听青年勃拉姆斯怎样寻找庞大声音的形状，再听成熟的他怎样让整支乐队自然歌唱，这个夜晚便有了一条可以亲耳追随的成长线索。",
+          "text": "The “Brahms 2” concert on 20 November 2027 is conducted by Giordano Bellincampi, with the Second Symphony following the concerto.[7] Nearly twenty years of compositional development separate the two works. Hearing first how the young Brahms seeks to give shape to a vast sound, then how the mature composer lets the whole orchestra sing naturally, gives the evening a thread of growth that listeners can follow with their own ears."
+        },
+        {
+          "source_sha256": "0414747dfac3b0239a7e33dc0f43e9328001d162d064838f24efccf64a723a54",
+          "source": "## 2. 勃拉姆斯《第二交响曲》 · Brahms — Symphony No.2",
+          "text": "## 2. Brahms’s Second Symphony · Brahms — Symphony No.2"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "e6c4c15673ac825c06fcaf2ab70669b87ecd0af2c747123f250f618d8fdc4e9a",
+          "source": "写《第二交响曲》时，勃拉姆斯四十四岁。他终于越过了困扰自己多年的一道关口：1876年，《第一交响曲》首演。这部作品经过二十余年的酝酿，背后始终站着贝多芬（Ludwig van Beethoven）的巨大身影。面对交响曲这种体裁，勃拉姆斯的自我要求尤其严苛。[8]",
+          "text": "Brahms was forty-four when he wrote his Second Symphony. He had finally crossed a threshold that had troubled him for years: in 1876, his First Symphony received its premiere. That work had been more than twenty years in the making, with the towering presence of Ludwig van Beethoven always looming behind it. Brahms held himself to particularly exacting standards when approaching the symphony as a genre.[8]"
+        },
+        {
+          "source_sha256": "1ec1901e5a6dc60b520ee43b7f708c1198f334f71a44ae2ca3dde36a2127a6c2",
+          "source": "然而，《第二交响曲》来得出人意料地快。前一部还像长年雕凿的岩石，后一部已在1877年的夏天舒展开来。两部作品紧邻着诞生，让人听见同一个作曲家不同的步态：终于有能力从容展开的旋律，依然受到极精密的结构支撑。[8]",
+          "text": "Yet the Second Symphony came with surprising speed. While its predecessor seemed like rock painstakingly carved over many years, this new work unfolded in the summer of 1877. Born so close together, the two works let us hear the same composer moving at different paces: melodies that could at last unfold at leisure, still supported by a structure of extraordinary precision.[8]"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and Compositional Context"
+        },
+        {
+          "source_sha256": "f7bf8ec2fcd7f0c1f708c59fd2b5fa16b92f3aed396c633ed29ceec47f1e40eb",
+          "source": "1877年夏天，勃拉姆斯来到奥地利韦尔特湖（Wörthersee）畔的珀查赫（Pörtschach）。他在信里描写湖水、森林与远处带雪的群山，还向乐评家爱德华·汉斯立克（Eduard Hanslick）打趣，说这里的旋律多得飞来飞去，走路都得留心别踩着。到了秋天，他把新交响曲的部分音乐弹给克拉拉听，她在日记中记下自己的喜悦。[9]",
+          "text": "In the summer of 1877, Brahms arrived in Pörtschach, on the shores of Austria’s Wörthersee. In his letters, he described the lake, the forests and the distant snow-capped mountains. He also joked to the music critic Eduard Hanslick that melodies were flying about so thickly here that one had to be careful not to step on them. That autumn, he played Clara portions of the new symphony, and she recorded her delight in her diary.[9]"
+        },
+        {
+          "source_sha256": "f759636960799260384a526cebea9aeeac9eb4bbf779c286d71b62df99c24c85",
+          "source": "这部Ｄ大调、作品73的交响曲于同年10月底完成总谱。12月30日，汉斯·里希特（Hans Richter）指挥维也纳爱乐乐团（Vienna Philharmonic）首演，反应热烈，第三乐章当场重演。与《第一钢琴协奏曲》早年的遭遇相比，这一次，听众迅速走进了他的世界。[9]",
+          "text": "The full score of this symphony in D major, Op. 73, was completed in late October that year. On December 30, Hans Richter conducted the Vienna Philharmonic in its premiere. The reception was enthusiastic, and the third movement was encored. Compared with the reception his First Piano Concerto had met years earlier, this time listeners readily entered his world.[9]"
+        },
+        {
+          "source_sha256": "ad65c8b2d35865ce6ec1852e2f1df62383fd73830cb3846301ff94d9b2a50fa2",
+          "source": "圆号、木管与低音弦乐带来的温暖，以及贯穿音乐的歌唱与舞蹈气息，使它渐渐获得勃拉姆斯“田园交响曲”的称呼。[8]",
+          "text": "The warmth of the horns, woodwinds and lower strings, together with the spirit of song and dance that runs through the music, gradually earned it the name of Brahms’s “Pastoral Symphony.”[8]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### An Intriguing Story"
+        },
+        {
+          "source_sha256": "e4e5c724954de8e80d30ede1ce778b8c7380c179ffef455c6a9fc992c39088f6",
+          "source": "在作品问世前，勃拉姆斯偏偏故意往相反的方向描述它：音乐悲伤得不得了，乐手得戴着黑纱演奏，出版时还该给乐谱加上黑边。等听众真正听到那些舒展的旋律，这场一本正经的恶作剧才露出笑意。[8]",
+          "text": "Before the work was unveiled, Brahms deliberately described it in quite the opposite terms: the music was so unbearably sad that the musicians would have to wear black crêpe, and the published score ought to have a black border. Only when listeners actually heard those expansive melodies did the smile behind this straight-faced prank become apparent.[8]"
+        },
+        {
+          "source_sha256": "eddba90ae85735e35ae4e5d8926590a63439aea50b387b622bc46b4bf30c206e",
+          "source": "但乐曲里的阴影也有它认真的一面。指挥家文森茨·拉赫纳（Vinzenz Lachner）后来写信问他：第一乐章已经如此优美，为什么要让定音鼓与低音铜管发出那些不祥的声音？勃拉姆斯的回答罕见地坦白。他说自己内心深有忧郁，头顶总有黑翼掠过，并把这部交响曲与经文歌《为何赐光明给受苦的人》（Warum ist das Licht gegeben dem Mühseligen）联系起来。[9][10]",
+          "text": "Yet the shadows in the music also had a serious side. The conductor Vinzenz Lachner later wrote to ask him: with a first movement of such beauty, why introduce those ominous sounds from the timpani and low brass? Brahms’s reply was unusually candid. He spoke of the deep melancholy within him, of black wings always passing overhead, and linked the symphony to his motet Why Is Light Given to Those in Misery (Warum ist das Licht gegeben dem Mühseligen).[9][10]"
+        },
+        {
+          "source_sha256": "fa4b30b0874fd65c74edea9c3230aa31e49570f332c78c27737d16c6d64ef0e5",
+          "source": "于是，那些明暗交替便值得重新听一遍。湖面确实明亮，树影也确实存在。留意阴影出现的位置，反而更能感到这部作品的温暖有多具体。",
+          "text": "Those alternations of light and shade, then, are worth hearing again. The lake is indeed bright, and the shadows of the trees are there too. Listening for where the shadows fall makes the work’s warmth feel all the more tangible."
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical Features and What to Listen For"
+        },
+        {
+          "source_sha256": "1012267998313696beed692b0eed2d3709334ece98f8a4e6e2b8b94c7db6ec98",
+          "source": "第一乐章“不太快的快板”（Allegro non troppo）从极小的动作开始：大提琴与低音提琴奏出Ｄ、升Ｃ、Ｄ的回转，随后圆号在上方展开旋律。先记住低处那三音的摇摆，它会以不同形态进入后面的音乐，成为整部交响曲内部的联系。[10][11]",
+          "text": "The first movement, marked “fast, but not too fast” (Allegro non troppo), begins with the smallest of gestures: the cellos and double basses trace a turn from D to C-sharp and back to D, before the horns unfold a melody above. Keep that three-note rocking figure in the lower strings in mind: it will enter the music that follows in different guises, providing an internal thread through the entire symphony.[10][11]"
+        },
+        {
+          "source_sha256": "5395c848c4574fca6c2833ce70e537c0856510e07089ed295ec13fa8d61c2d5d",
+          "source": "接着，中提琴与大提琴唱出一段柔软的旋律，让人想起勃拉姆斯著名的《摇篮曲》（Wiegenlied）。可以听它怎样从乐队中间浮现，再被更明亮的音色接续。旋律十分亲切，周围的节奏却常常轻轻错开：重音挪了位置，原本稳妥的步伐便像忽然换了脚。[11][12]",
+          "text": "Next, the violas and cellos sing a tender melody reminiscent of Brahms’s famous Lullaby (Wiegenlied). Listen to how it emerges from the middle of the orchestra, then passes to brighter instrumental colours. The melody is warmly familiar, yet the rhythms around it often fall gently out of alignment: the accents shift, and a once-steady tread seems suddenly to change feet.[11][12]"
+        },
+        {
+          "source_sha256": "aff2b8caeb4c730887402f7deba2534bbfddd0e33640d3e6a0178cd9a88c3f34",
+          "source": "开头不久，定音鼓低声滚动，长号与大号带来沉暗的和声，这是全曲很重要的一个听觉路标。到了发展部，原先宽松的材料会彼此追赶，压力逐渐累积。留意同一种音色如何改变意义，能听见田园景象内部始终活动着的情绪。[10]",
+          "text": "Early in the movement, the timpani roll softly, while the trombones and tuba introduce sombre harmonies—an important aural landmark in the work. In the development section, the initially relaxed musical ideas begin to chase one another, and tension gradually builds. Notice how the same instrumental colour can take on a different meaning, and you can hear the emotions continually stirring within the pastoral scene.[10]"
+        },
+        {
+          "source_sha256": "cd40ac77cfcba4c55ba6a63da251ec72b3bc009697f5b133f1855525b4ed5ce5",
+          "source": "第二乐章“不太慢的柔板”（Adagio non troppo）把歌声交给大提琴，巴松在另一方向上行进。两条线同时存在，形成对位（counterpoint），也让开头带着难以完全安顿的感觉。这里可以试着先跟住大提琴，再把耳朵移向它背后的低音管乐；同一段音乐会显出另一层走势。随着切分节奏（syncopation）和和声变化加密，情绪逐步升高，再缓缓松开。[11]",
+          "text": "The second movement, marked “slow, but not too slow” (Adagio non troppo), gives the song to the cellos, while the bassoon moves in another direction. The two lines sound together, forming counterpoint and lending the opening a feeling that cannot quite settle. Try following the cellos first, then turning your ear to the low woodwinds behind them; another layer of movement will emerge from the same passage. As the syncopation and harmonic changes become more frequent, the emotional intensity gradually rises, then slowly eases.[11]"
+        },
+        {
+          "source_sha256": "589f147c9982c89a1885e5a7642aa2bcba75544243e4eaa318abb2fb680b09b5",
+          "source": "第三乐章“优雅的小快板，近似小行板”（Allegretto grazioso，quasi andantino）终于让身体轻起来。双簧管唱着小巧的旋律，大提琴用拨奏（pizzicato）给它垫上轻盈的脚步。中间两次更快的段落突然跑起来，节拍与重音随之改变；开头的旋律回来时，却仍保有自己的从容。听它怎样从散步变成奔跑，再恢复散步，是辨认这个乐章最愉快的方法。[10][11]",
+          "text": "The third movement, marked “a graceful allegretto, almost andantino” (Allegretto grazioso, quasi andantino), finally brings a sense of physical lightness. The oboe sings a delicate melody, with pizzicato cellos providing light footsteps beneath it. Two faster episodes suddenly break into a run, with changes of metre and accent; when the opening melody returns, it retains its unhurried ease. Listening to how the music moves from walking to running and back to walking is one of the most delightful ways to find your bearings in this movement.[10][11]"
+        },
+        {
+          "source_sha256": "ec29096cb400f63fc749b0a241724cce97cbdecc7d0fc3a5a10b7b15a462e4d2",
+          "source": "终乐章“精神饱满的快板”（Allegro con spirito）先压低声音，把能量藏在弦乐的运动里，随后全乐队突然打开。第二主题标着“宽广地”（largamente），舒展的歌唱与前面的奔涌形成鲜明差别。即使到了这里，音乐也还会退入极轻、近乎悬停的段落，让最后的释放继续等待。[12]",
+          "text": "The finale, marked “fast and spirited” (Allegro con spirito), begins quietly, concealing its energy in the motion of the strings, before the full orchestra suddenly opens out. The second theme is marked “broadly” (largamente), its expansive singing a striking contrast to the preceding surge. Even here, the music still retreats into very soft passages that seem almost suspended, keeping the final release waiting a little longer.[12]"
+        },
+        {
+          "source_sha256": "06760be68b80edc5df4d3d5a0b7cb09f8420de918636ae3e70e98813a44fc71b",
+          "source": "尤其值得留意长号。它们直到再现部才重新进入这个乐章，原先沉暗的音色终于获得灿烂的位置。结尾的辉煌因此有漫长的准备：一路听过来的耳朵，会感到乐队终于把积蓄的气息完整地呼了出来。[10]",
+          "text": "Listen especially for the trombones. They do not return to this movement until the recapitulation, when their previously sombre tone finally finds a radiant place. The brilliance of the ending thus has a long preparation: listeners who have followed the music all the way will feel the orchestra finally releasing, in one full breath, all that it has held in reserve.[10]"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Connections to this performance"
+        },
+        {
+          "source_sha256": "7b584e5837dea7c7ad9625a7c5455dccd4347b07336d437932a151c0a978e100",
+          "source": "贝林坎皮早年曾任丹麦皇家管弦乐团（Royal Danish Orchestra）的长号演奏员，后来转向指挥。[13] 这为本曲提供了一个有趣的聆听入口：观察指挥怎样安排低音铜管的进入，怎样让它们既融入整体，又保留改变景色的分量。第一乐章的一层阴影与终乐章的一片光亮，可以由同一组乐器完成。",
+          "text": "Early in his career, Bellincampi was a trombonist in the Royal Danish Orchestra before turning to conducting.[13] This offers an intriguing way into the work: listen to how the conductor places the entrances of the low brass, allowing them to blend into the whole while retaining their power to transform the landscape. The same group of instruments can cast a shadow over the first movement and bathe the finale in light."
+        },
+        {
+          "source_sha256": "021b5c2bebdbe0bf3e42d76cd79169a06e1e1ddfcacdf8492dc07419c2325249",
+          "source": "这首交响曲在本场接续《第一钢琴协奏曲》。[7] 两部作品都让温柔与强烈情绪共同存在，处理它们的方式却已有变化。协奏曲里，钢琴与乐队常常迎面相遇；交响曲里，细小动机、交织声部与音色的变化，把起伏编进了更连续的呼吸。等最后的铜管响起，开场那场风暴仍留在记忆里，眼前的天空却已经宽了许多。",
+          "text": "In this concert, the symphony follows the Piano Concerto No. 1.[7] Both works allow tenderness and intense emotion to coexist, yet the way they handle them has changed. In the concerto, piano and orchestra often meet head-on; in the symphony, small motifs, interwoven parts and shifting tone colours weave the ebb and flow into a more continuous breath. When the final brass resounds, the opening storm still lingers in the memory, but the sky before us has grown much wider."
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "6799db1e86082449e8d77f29139ad5ead1f134dfca28b941b5303fbc697c5ca4",
+          "source": "1. Malte Krasting：《Concerto for Piano and Orchestra No. 1 in D minor，op. 15》节目说明，柏林爱乐乐团 — [原文](https://www.berliner-philharmoniker.de/en/programme-notes/johannes-brahms-concerto-for-piano-and-orchestra-no-1-in-d-minor-op-15/)\n2. 《Johannes Brahms：Piano Concerto No. 1 in D minor，Op. 15》作品介绍，Breitkopf & Härtel — [原文](https://www.breitkopf.com/en/work/1261/piano-concerto-no.-1-in-d-minor-op.-15)\n3. 《Beethoven’s Seventh Symphony》节目册中的勃拉姆斯《第一钢琴协奏曲》说明，Royal Northern Sinfonia／The Glasshouse — [原文](https://theglasshouseicm.org/royal-northern-sinfonia/programmes/beethovens-seventh-symphony/)\n4. Paul Serotsky：《Brahms：Piano Concerto No. 1》，MusicWeb International — [原文](https://www.musicweb-international.com/programme_notes/brahms_pianconc1.htm)\n5. Dennis Bade：《Piano Concerto No. 1 in D Minor，Op. 15》，洛杉矶爱乐乐团 — [原文](https://www.laphil.com/works/piano-concerto-no-1-in-d-minor-op-15)\n6. 《Alexander Gavrylyuk》访谈，Pianistique，2009年 — [原文](https://www.pianistique.com/home/english-interviews/alexander-gavrylyuk)\n7. 《Brahms 2》，Auckland Philharmonia，演出日期、演出者及曲目 — [演出页面](https://aucklandphil.nz/concert/brahms-2/)\n8. Richard Bratby：《Rush Hour Concert：Brahms 2》节目说明，伯明翰市立交响乐团 — [原文](https://cbso.co.uk/programmes/rush-hour-concert-brahms-2)\n9. Klaus Döge：《Symphony No. 2，Op. 73》乐谱前言，Richard Clarke编订，Edition Eulenburg — [前言与乐谱预览](https://api.pageplace.de/preview/DT0400.9783795713690_A29754251/preview-9783795713690_A29754251.pdf)\n10. John Mangum：《Symphony No. 2 in D major，Op. 73》，洛杉矶爱乐乐团 — [原文](https://www.laphil.com/works/symphony-no-2-in-d-major-op-73)\n11. Katherine Buzard：《Brahms Symphony No. 2》，Grant Park Music Festival — [原文](https://www.grantparkmusicfestival.com/digital-programs/digital-programs-2025/brahms-symphony-no-2/)\n12. Matthew Lorenzon：《Deep Listen：Brahms Second Symphony》，ABC Classic — [原文](https://www.abc.net.au/listen/classic/features/deep-listen-brahms-second-symphony/9710648)\n13. 《Giordano Bellincampi》，丹麦皇家音乐学院 — [生平简介](https://www.dkdm.dk/en/employee/giordano-bellincampi)\n14. 《Biography：Alexander Gavrylyuk》，演奏家官方网站 — [生平简介](https://alexandergavrylyuk.com/biography/)",
+          "text": "1. Malte Krasting: “Concerto for Piano and Orchestra No. 1 in D minor, op. 15,” programme note, Berliner Philharmoniker — [Original](https://www.berliner-philharmoniker.de/en/programme-notes/johannes-brahms-concerto-for-piano-and-orchestra-no-1-in-d-minor-op-15/)\n2. “Johannes Brahms: Piano Concerto No. 1 in D minor, Op. 15,” work overview, Breitkopf & Härtel — [Original](https://www.breitkopf.com/en/work/1261/piano-concerto-no.-1-in-d-minor-op.-15)\n3. Note on Brahms’s Piano Concerto No. 1 in the “Beethoven’s Seventh Symphony” programme, Royal Northern Sinfonia / The Glasshouse — [Original](https://theglasshouseicm.org/royal-northern-sinfonia/programmes/beethovens-seventh-symphony/)\n4. Paul Serotsky: “Brahms: Piano Concerto No. 1,” MusicWeb International — [Original](https://www.musicweb-international.com/programme_notes/brahms_pianconc1.htm)\n5. Dennis Bade: “Piano Concerto No. 1 in D Minor, Op. 15,” Los Angeles Philharmonic — [Original](https://www.laphil.com/works/piano-concerto-no-1-in-d-minor-op-15)\n6. “Alexander Gavrylyuk,” interview, Pianistique, 2009 — [Original](https://www.pianistique.com/home/english-interviews/alexander-gavrylyuk)\n7. “Brahms 2,” Auckland Philharmonia, concert date, performers and programme — [Concert page](https://aucklandphil.nz/concert/brahms-2/)\n8. Richard Bratby: “Rush Hour Concert: Brahms 2,” programme note, City of Birmingham Symphony Orchestra — [Original](https://cbso.co.uk/programmes/rush-hour-concert-brahms-2)\n9. Klaus Döge: “Symphony No. 2, Op. 73,” score preface, edited by Richard Clarke, Edition Eulenburg — [Preface and score preview](https://api.pageplace.de/preview/DT0400.9783795713690_A29754251/preview-9783795713690_A29754251.pdf)\n10. John Mangum: “Symphony No. 2 in D major, Op. 73,” Los Angeles Philharmonic — [Original](https://www.laphil.com/works/symphony-no-2-in-d-major-op-73)\n11. Katherine Buzard: “Brahms Symphony No. 2,” Grant Park Music Festival — [Original](https://www.grantparkmusicfestival.com/digital-programs/digital-programs-2025/brahms-symphony-no-2/)\n12. Matthew Lorenzon: “Deep Listen: Brahms Second Symphony,” ABC Classic — [Original](https://www.abc.net.au/listen/classic/features/deep-listen-brahms-second-symphony/9710648)\n13. “Giordano Bellincampi,” Royal Danish Academy of Music — [Biography](https://www.dkdm.dk/en/employee/giordano-bellincampi)\n14. “Biography: Alexander Gavrylyuk,” the artist’s official website — [Biography](https://alexandergavrylyuk.com/biography/)"
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "633bbf34495ade8302d6b134b2b2a456e9c898117e1220fc672dc160d5e10973",
+      "origin": "legacy_zh_translation"
+    },
+    "listening-guide.md": {
+      "source_sha256": "d9ab3f4c7876013a6ed226808be96cbb4c3f03aed1f566094320bdee16efa2c9",
+      "blocks": [
+        {
+          "source_sha256": "1463767138d40bfeee391db0f9510fea3261a1c652f324a139a7c0724ab569de",
+          "source": "## 1. 勃拉姆斯《第一钢琴协奏曲》",
+          "text": "## 1. Brahms: Piano Concerto No. 1"
+        },
+        {
+          "source_sha256": "a85f715217433d0970acd5d3590a0d2547095608ba4dc525fe60dbd13c877bee",
+          "source": "对应版本：András Schiff（钢琴兼指挥）、Orchestra of the Age of Enlightenment，使用约1859年制造的 Blüthner 钢琴，ECM New Series，2021年发行。[1]",
+          "text": "Reference recording: András Schiff (piano and conductor), Orchestra of the Age of Enlightenment, using a Blüthner piano built around 1859, ECM New Series, released in 2021.[1]"
+        },
+        {
+          "source_sha256": "db0a0a3911c9399932c93167bc473cc6de154b6d774750a6a4953bd04b2bec05",
+          "source": "- **曲目 1 · 0:00** Maestoso。先听底部持续不动的低音与定音鼓，再听弦乐带着重音、trill 压下来：下面稳住，上面剧烈翻腾，开场的张力就来自这两层声音。[2]\n- **曲目 1 · 约 4:00** 留意钢琴第一次开口。经历漫长的乐队铺陈，它以轻声、略带停顿的旋律加入；先认住这份克制，再听钢琴怎样逐渐接过开头凶猛的 trill。[2]\n- **曲目 1 · 约 7:00** 把注意力放在钢琴较宽广的歌唱上。旋律从厚实的和弦间浮出来，句子有了更长的呼吸；听右手怎样突出歌声，让伴随的音符退到后面。\n- **曲目 1 · 约 20:00** 乐章进入最后的收束。钢琴的快速音型与乐队的强烈回应重新聚拢，开场的重量再次压近；留意结尾如何牢牢落回 D minor。\n- **曲目 2 · 0:00** Adagio。弦乐先铺开安静、近似合唱的长句，管乐融入其中。先跟住旋律的起伏，听每一句怎样缓缓落下，感受它与上一乐章截然不同的呼吸。[2]\n- **曲目 2 · 约 2:00** 钢琴已走进乐队的歌声。听旋律上方细小的装饰，以及句尾留下的空隙；木管接续时，把耳朵从琴键移过去，追踪同一句音乐怎样换一种音色继续。\n- **曲目 2 · 约 10:30** 留意接近尾声时钢琴轻柔的 trill。声音悬在上方，乐队在下面缓慢移动；等装饰音渐渐松开，听最后的安静怎样一点点形成。\n- **曲目 3 · 0:00** Rondo。Allegro non troppo。钢琴独自抛出节奏鲜明的主题，乐队随后接手。记住主题开头那股向前冲的劲头，后面每次听见它回来，就能找到新的路标。[2]\n- **曲目 3 · 约 11:30** 顺着最后一段向结尾听，注意音乐转向 D major 后的明亮感。钢琴的奔跑与乐队的重音越发紧密，最后以坚决的和弦结束整部作品。",
+          "text": "- **Track 1 · 0:00** Maestoso. First listen to the sustained bass note and timpani beneath, then to the strings bearing down with accents and trills: the lower layer holds firm while the upper one churns violently. The opening tension comes from these two layers of sound.[2]\n- **Track 1 · approx. 4:00** Listen for the piano’s first entrance. After the long orchestral introduction, it joins with a quiet, slightly hesitant melody. Take in this restraint, then listen to how the piano gradually takes up the fierce trills of the opening.[2]\n- **Track 1 · approx. 7:00** Focus on the piano’s more expansive singing line. The melody emerges from rich chords, and the phrases begin to breathe more broadly. Listen to how the right hand brings out the singing line, allowing the accompanying notes to recede.\n- **Track 1 · approx. 20:00** The movement enters its final stretch. The piano’s rapid figuration and the orchestra’s forceful responses draw together again, bringing the weight of the opening close once more. Listen to how firmly the ending settles back into D minor.\n- **Track 2 · 0:00** Adagio. The strings open with quiet, almost choral phrases, with the winds blending into them. Follow the rise and fall of the melody, listening to how each phrase slowly comes to rest, and feel how differently this music breathes from the previous movement.[2]\n- **Track 2 · approx. 2:00** The piano has joined the orchestra’s song. Listen for the delicate ornaments above the melody and the spaces left at the ends of phrases. When the woodwinds take over, shift your ear from the keyboard to them, tracing how the same musical phrase continues in a different timbre.\n- **Track 2 · approx. 10:30** Listen for the piano’s gentle trills as the close approaches. The sound hangs above the orchestra as it moves slowly below. As the ornaments gradually loosen their hold, listen to how the final stillness takes shape, little by little.\n- **Track 3 · 0:00** Rondo. Allegro non troppo. The piano alone launches the rhythmically distinct theme, and the orchestra then takes it up. Remember the forward thrust at the start of the theme: each time it returns, you will have another landmark to guide you.[2]\n- **Track 3 · approx. 11:30** Follow the final stretch towards the ending, listening for the brightness as the music turns to D major. The piano’s runs and the orchestra’s accents draw ever closer together, until decisive chords bring the whole work to an end."
+        },
+        {
+          "source_sha256": "88569cb08f1a77f8030e080b4c6ce9842830a46f672b88e62c954c5f6e55611b",
+          "source": "## 2. 勃拉姆斯《第二交响曲》",
+          "text": "## 2. Brahms: Symphony No. 2"
+        },
+        {
+          "source_sha256": "5ccb938bc5c50fe29724911cc5ea9be2094ec4e1873f3fcd7e343ef62c776f3a",
+          "source": "对应版本：Vladimir Jurowski 指挥 London Philharmonic Orchestra，London Philharmonic Orchestra 唱片品牌，2010年发行。[3]",
+          "text": "Reference recording: Vladimir Jurowski conducting the London Philharmonic Orchestra, released on the London Philharmonic Orchestra label in 2010.[3]"
+        },
+        {
+          "source_sha256": "a5d97c980ec265ec4bfae12d7f66932b85e164dae77a78ccc0af277ef8f750ee",
+          "source": "- **曲目 1 · 0:00** Allegro non troppo。大提琴与低音提琴先奏出 D、C♯、D 的小小回转，圆号随后展开温暖的旋律。先记住低处那三音，听它怎样托起上方更长的歌声。[4]\n- **曲目 1 · 约 1:00** 明亮的开场渐渐出现阴影。留意定音鼓低声滚动，以及长号、大号沉暗的和声：乐队没有突然变得喧闹，景色却已经改变。[4]\n- **曲目 1 · 约 2:30** 中提琴与大提琴唱出柔软的第二主题，轮廓让人想起《摇篮曲》（Wiegenlied）。先跟住中低音的歌声，再听旋律如何被其他声部接过去。[5]\n- **曲目 1 · 约 16:30** 进入接近尾声的舒缓区域，留意圆号较突出的歌唱。经历中段的紧张之后，乐队逐渐放松；听最初那份摇摆感怎样重新变得轻巧。\n- **曲目 2 · 0:00** Adagio non troppo。大提琴唱出绵长的旋律，巴松在背后沿另一条线行进。先听前景的大提琴，再听背景的巴松，两条旋律会显出彼此牵引的方向。\n- **曲目 2 · 约 5:00** 留意中段逐渐积聚的压力。弦乐的运动变密，重音与和声让原本宽缓的歌声变得急切；听这股力量怎样推高，又怎样退去。[4]\n- **曲目 3 · 0:00** Allegretto grazioso（quasi andantino）。双簧管唱出小巧的主题，大提琴的 pizzicato 在下面垫出脚步。旋律轻轻摆动，像一支从容的乡间舞曲。[4]\n- **曲目 3 · 约 1:00** 等待第一次突然加快的 Presto ma non assai。弦乐带头跑起来，短音与重音改变了身体感受到的步伐；把它与刚才双簧管的悠闲歌唱放在一起听。[4][5]\n- **曲目 3 · 约 4:00** 经过第二轮快速插段，开头的从容逐渐回来。重新找到那支熟悉的小曲，听乐队怎样收轻音量，让一连串奔跑安静下来。\n- **曲目 4 · 0:00** Allegro con spirito。弦乐先压低声音快速前进，能量藏在轻声的音符里；继续听，开头半分钟内，全乐队会突然爆发，把积蓄的力量一下打开。[5]\n- **曲目 4 · 约 1:30** 留意标作 largamente 的第二主题。弦乐把旋律拉宽，歌唱越过下方持续向前的节奏；音乐仍在奔涌，旋律却获得了更开阔的空间。[5]\n- **曲目 4 · 约 8:00** 进入最后的冲刺，把注意力移向铜管，尤其是高处明亮的长号。第一乐章里带来阴影的音色，如今参与最灿烂的 D major 收束，直到最后几记全乐队和弦。[4]",
+          "text": "- **Track 1 · 0:00** Allegro non troppo. The cellos and double basses begin with a little turn through D, C♯, D, followed by a warm melody unfolding in the horns. Remember those three low notes, and listen to how they support the longer singing line above.[4]\n- **Track 1 · approx. 1:00** Shadows gradually enter the bright opening. Listen for the quiet timpani rolls and the dark harmonies of the trombones and tuba: the orchestra has not suddenly grown loud, yet the landscape has already changed.[4]\n- **Track 1 · approx. 2:30** The violas and cellos sing a tender second theme whose contours recall the Lullaby (Wiegenlied). Follow the singing in the middle and lower registers, then listen to how the other parts take up the melody.[5]\n- **Track 1 · approx. 16:30** As the music enters a more restful passage near the close, listen for the prominent singing of the horn. After the tension of the middle section, the orchestra gradually relaxes. Listen to how the gentle sway of the opening regains its lightness.\n- **Track 2 · 0:00** Adagio non troppo. The cellos sing a long, flowing melody, while the bassoons follow a separate line behind them. Listen first to the cellos in the foreground, then to the bassoons in the background, and hear how the two melodic lines draw on one another.\n- **Track 2 · approx. 5:00** Listen for the pressure gradually building in the middle section. The string writing grows busier, while accents and harmonies give urgency to the previously broad, unhurried singing. Hear how this force gathers and rises, then recedes.[4]\n- **Track 3 · 0:00** Allegretto grazioso (quasi andantino). The oboe sings a dainty theme, with cello pizzicato providing the footsteps beneath. The melody sways gently, like a leisurely country dance.[4]\n- **Track 3 · approx. 1:00** Listen for the first sudden acceleration into Presto ma non assai. The strings lead the rush, and short notes and accents change the pulse you feel in your body. Hear this alongside the oboe’s leisurely singing just before it.[4][5]\n- **Track 3 · approx. 4:00** After the second fast episode, the opening’s ease gradually returns. Find the familiar little tune again, and listen to how the orchestra softens, bringing all that rushing motion to rest.\n- **Track 4 · 0:00** Allegro con spirito. The strings move swiftly forward at a hushed dynamic, their energy concealed within the quiet notes. Keep listening: within the first half-minute, the full orchestra suddenly bursts out, releasing its pent-up force all at once.[5]\n- **Track 4 · approx. 1:30** Listen for the second theme, marked largamente. The strings broaden the melody, its singing line rising above the steady forward motion beneath. The music is still surging, but the melody now has more room to unfold.[5]\n- **Track 4 · approx. 8:00** As the final dash begins, turn your attention to the brass, especially the bright trombones in their upper register. The timbre that brought shadows to the first movement now joins in the most radiant D major close, right through to the final full-orchestra chords.[4]"
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "359bc125d6c56997ea67bda4d65d8f313a059df5c9f22f059a0cd5ed79916781",
+          "source": "[1] [ECM Records：《Johannes Brahms：Piano Concertos》](https://ecmrecords.com/product/johannes-brahms-piano-concertos-andras-schiff-orchestra-of-the-age-of-enlightenment/)。",
+          "text": "[1] [ECM Records: Johannes Brahms: Piano Concertos](https://ecmrecords.com/product/johannes-brahms-piano-concertos-andras-schiff-orchestra-of-the-age-of-enlightenment/)."
+        },
+        {
+          "source_sha256": "63f877b62a31d9923e675f07d7eab65e26324e8a7b88299ff6ea53ce2b381e2b",
+          "source": "[2] [Dennis Bade：《Piano Concerto No. 1 in D Minor，Op. 15》，洛杉矶爱乐乐团](https://www.laphil.com/works/piano-concerto-no-1-in-d-minor-op-15)。",
+          "text": "[2] [Dennis Bade: Piano Concerto No. 1 in D Minor, Op. 15, Los Angeles Philharmonic](https://www.laphil.com/works/piano-concerto-no-1-in-d-minor-op-15)."
+        },
+        {
+          "source_sha256": "407f84d0cf6ad4a0e5cb9aabe497221b727cefd73cb6a072bac4a5ee43f555bd",
+          "source": "[3] [London Philharmonic Orchestra：《Brahms：Symphonies Nos. 1 & 2》](https://lpo.org.uk/recording/brahms-symphonies-nos-1-2/)。",
+          "text": "[3] [London Philharmonic Orchestra: Brahms: Symphonies Nos. 1 & 2](https://lpo.org.uk/recording/brahms-symphonies-nos-1-2/)."
+        },
+        {
+          "source_sha256": "24c59eca0d480619e93de69e29495d55efa6bb2b1fee27b80bf026c289c86e1c",
+          "source": "[4] [John Mangum：《Symphony No. 2 in D major，Op. 73》，洛杉矶爱乐乐团](https://www.laphil.com/works/symphony-no-2-in-d-major-op-73)。",
+          "text": "[4] [John Mangum: “Symphony No. 2 in D major, Op. 73,” Los Angeles Philharmonic](https://www.laphil.com/works/symphony-no-2-in-d-major-op-73)."
+        },
+        {
+          "source_sha256": "fa0e855953cc5368fb6f1937009fc71daf3cfed146e3671143dac64f5e5e6fcd",
+          "source": "[5] [Matthew Lorenzon：《Deep Listen：Brahms Second Symphony》，ABC Classic](https://www.abc.net.au/listen/classic/features/deep-listen-brahms-second-symphony/9710648)。",
+          "text": "[5] [Matthew Lorenzon: “Deep Listen: Brahms Second Symphony,” ABC Classic](https://www.abc.net.au/listen/classic/features/deep-listen-brahms-second-symphony/9710648)."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "29ceb6a2c71a9a3905024f3b4606e56fd4ee472dfc5349db38a1b680d9354e28",
+      "origin": "legacy_zh_translation"
+    },
+    "selection.md": {
+      "source_sha256": "07ebb56d648ab39c17be9fac392d92cb4319e04581dd3ad7096ea99b290ac7ff",
+      "blocks": [
+        {
+          "source_sha256": "382d29d6d6033058d0b485c8622ee699d37d2bb1140ef080eed1caca39f4d745",
+          "source": "2027年11月20日“Brahms 2”的选版，着眼于让听众从感动逐渐听懂音乐的组织。第一钢琴协奏曲选András Schiff与Orchestra of the Age of Enlightenment的《Brahms: Piano Concertos Nos 1 & 2》（ECM New Series）：[《BBC Music Magazine》的Northcott](https://www.classical-music.com/reviews/concerto/brahms-piano-concertos-nos-1-2-schiff-oae)肯定其结构连贯、低音清晰，乐队细节因而更易浮现。这些特点适合追踪钢琴如何融入织体、长乐章如何保持方向；相较Eugen Jochum／Emil Gilels的厚重包围感，这里优先选择声部透明度，接受1859年Blüthner较细硬的音色与稍干的空间。第二交响曲选Vladimir Jurowski与London Philharmonic Orchestra的《Brahms: Symphonies Nos. 1 & 2》：[《BBC Music Magazine》的Johnson](https://www.classical-music.com/reviews/orchestral/brahms-symphonies-nos-1-2)赞赏长线歌唱与中间乐章的对比，[The Arts Desk的Rickson](https://theartsdesk.com/classical-music/classical-music-cds-round-5)强调阴影逐渐转向终乐章光明的过程。循着第一乐章铜管对田园气息的冲击，再听轻重交替如何积蓄结尾的释放，情绪转变便有了线索；相较Riccardo Chailly的紧凑推进，这里取其舒展与现场感，让转折有充分展开的余地。",
+          "text": "The recordings chosen for “Brahms 2” on November 20, 2027, aim to help listeners move gradually from an emotional response towards an understanding of how the music is organised. For the First Piano Concerto, the choice is András Schiff and the Orchestra of the Age of Enlightenment’s *Brahms: Piano Concertos Nos 1 & 2* (ECM New Series). [Northcott in *BBC Music Magazine*](https://www.classical-music.com/reviews/concerto/brahms-piano-concertos-nos-1-2-schiff-oae) praises its structural coherence and clear bass lines, which allow orchestral details to emerge more readily. These qualities make it easier to follow how the piano becomes part of the texture and how the long movements sustain a sense of direction. Compared with the rich, enveloping sonority of Eugen Jochum and Emil Gilels, the priority here is clarity between the parts, accepting the leaner, harder-edged tone of the 1859 Blüthner and the somewhat dry acoustic. For the Second Symphony, the choice is Vladimir Jurowski and the London Philharmonic Orchestra’s *Brahms: Symphonies Nos. 1 & 2*. [Johnson in *BBC Music Magazine*](https://www.classical-music.com/reviews/orchestral/brahms-symphonies-nos-1-2) admires the long, singing lines and the contrasts in the middle movements, while [Rickson in The Arts Desk](https://theartsdesk.com/classical-music/classical-music-cds-round-5) emphasises the gradual journey from shadow towards the light of the finale. Following the brass as it disrupts the pastoral atmosphere of the first movement, then listening to how the alternation of lightness and weight builds towards the release at the close, gives listeners a thread through these emotional changes. Compared with Riccardo Chailly’s taut forward momentum, the appeal here lies in the breadth and sense of live performance, giving the changes of direction ample room to unfold."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "3b57aed0ca83e08722a77a83ccd84cd3f080417bb6a877c191f03a7960922142",
+      "origin": "legacy_zh_translation"
+    }
+  },
+  "concert_id": "2027-11-20-brahms-2"
+}

@@ -1,0 +1,979 @@
+{
+  "files": {
+    "research.md": {
+      "source_sha256": "bea7313f50c5bf6650d083f77176405d59893bc7c35042c9119c3d5532d7d460",
+      "blocks": [
+        {
+          "source_sha256": "34d287e8c501a6e36f8fe17b3245081a6ad7c57aee8ce993aabff563eaf48ccf",
+          "source": "## 1. 勃拉姆斯——《学院节庆序曲》",
+          "text": "## 1. Brahms — Academic Festival Overture"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "3d30b93c804ea0cb554d12247c70c4b7df5f7c62e92ea4caa37df742ad39fbe3",
+          "source": "约翰内斯·勃拉姆斯四十七岁那年，收到了一份邀请，要他为一段自己从未真正有过的经历写一首庆祝乐曲。他要为一所大学作曲。",
+          "text": "Johannes Brahms was forty-seven when he received an invitation to celebrate an experience he had never quite had. He was to write music for a university."
+        },
+        {
+          "source_sha256": "83ea01fde23eaba9efc0d40df3ecc6e3ec93089d1ebc295dcebdb1c9228915c1",
+          "source": "勃拉姆斯于1833年出生在汉堡，父亲以演奏音乐为生。靠着钢琴课、私下研习，以及青年时代几段非同寻常的友谊，他一步步走进了音乐界。到1880年，他已定居维也纳，成为欧洲最杰出的作曲家之一。《德意志安魂曲》、两部交响曲和《小提琴协奏曲》都已问世。各所大学开始向这位从未上过大学的人授予荣誉。[1][2]",
+          "text": "Born in Hamburg in 1833, the son of a working musician, Brahms had made his way into the musical world through piano lessons, private study and the extraordinary friendships of his youth. By 1880, he was living in Vienna and had become one of Europe's most distinguished composers. His German Requiem, two symphonies and Violin Concerto were already behind him. Universities were beginning to confer honours upon a man who had never attended one.[1][2]"
+        },
+        {
+          "source_sha256": "edaa3aa1ca123d0813a0e32053f34645a2dfa3ec338b9d81e1546d8c64c9c818",
+          "source": "然而，在公众眼中，勃拉姆斯仿佛是一座象征德国音乐严肃精神的丰碑。这个形象与他本人之间有一种颇为有趣的反差。他喜欢通俗曲调、匈牙利舞曲、恶作剧，也享受与好友相聚的乐趣。他可以花上好几年打磨一部交响曲，也能从一支满屋子的人都会唱的小曲中得到莫大的快活。",
+          "text": "There was, however, something wonderfully misleading about the public image of Brahms as a monument to German musical seriousness. He loved popular melodies, Hungarian dances, practical jokes and the pleasures of good company. He could spend years refining a symphony and take enormous delight in a tune that everybody in the room could sing."
+        },
+        {
+          "source_sha256": "b09a8c9165803c080f480d008e6e146c4ec550f2c4f1b1e0f6d626e9e06792e8",
+          "source": "在作品第80号*《学院节庆序曲》*里，他性格中的这两面有机会共度一个夜晚。",
+          "text": "The *Academic Festival Overture*, Op. 80, gives both sides of his personality an evening together."
+        },
+        {
+          "source_sha256": "5424be5bea0e330b8ed90567cae03d0cdaf0f46cddaf5c861ca11d059d8a558b",
+          "source": "### 历史与创作背景",
+          "text": "### Historical and creative context"
+        },
+        {
+          "source_sha256": "6c7b198344fa5c6d9b05802816b8b6846379a920ee8d4b6094f7203fc5e657ba",
+          "source": "1879年，布雷斯劳大学授予勃拉姆斯荣誉哲学博士学位。布雷斯劳就是今天波兰的弗罗茨瓦夫。拉丁文授予辞称他为当世德国最杰出的严肃音乐作曲家。[2]",
+          "text": "In 1879, the University of Breslau, in what is now Wrocław, Poland, awarded Brahms an honorary doctorate in philosophy. The Latin citation described him as the foremost living German composer of serious music.[2]"
+        },
+        {
+          "source_sha256": "50c587f2443b2da7c25991da9298df7611ca83c4b7b553106420891c12b50217",
+          "source": "勃拉姆斯寄了一张明信片致谢。",
+          "text": "Brahms sent a postcard of thanks."
+        },
+        {
+          "source_sha256": "7de2a864b78e2ac14eec3c09a2808cbfb6cd03ef671da25a1759ee31b25f1e97",
+          "source": "他的朋友、该市音乐总监伯恩哈德·朔尔茨委婉地向他解释，校方的期待还要多一些。新科博士或许可以考虑为此写一部交响曲？至少，写一首典礼用的歌曲，校方也会很欢迎。为了让邀请更有吸引力，朔尔茨还提到会有一顿庆祝晚宴，饭后可以玩上一晚九柱戏。[2]",
+          "text": "His friend Bernhard Scholz, the city's director of music, gently explained that the university had rather more in mind. Perhaps the new doctor might consider writing a symphony for the occasion? At the very least, a ceremonial song would be welcome. Scholz sweetened the invitation with the prospect of a celebratory dinner and an evening of skittles.[2]"
+        },
+        {
+          "source_sha256": "4cd3a2c9ae52932c4174501cf6e3aca979169b67b3d0994506a0735593751ea0",
+          "source": "1880年夏天，勃拉姆斯在奥地利温泉小镇巴德伊施尔度假期间，交出了他的答卷。他向一位朋友形容这部作品是“一首闹腾得很的苏佩式学生歌曲集锦”，说的是那位极受欢迎的维也纳轻歌剧作曲家弗朗茨·冯·苏佩。[2][3]",
+          "text": "During the summer of 1880, staying in the Austrian spa town of Bad Ischl, Brahms produced his answer. He described it to a friend as “a very boisterous potpourri of student songs à la Suppé”, invoking Franz von Suppé, the immensely popular Viennese composer of operettas.[2][3]"
+        },
+        {
+          "source_sha256": "b8c15557210daa49c6ec55d9879b2070be28adafc9828c0b615ed0230d90261b",
+          "source": "与此同时，他还在创作*《悲剧序曲》*。这两部作品构成了非同寻常的一对。一部汇聚了人群欢庆时的活力，另一部直面一个充满冲突与黑暗的世界。它们诞生于同一个夏天，出自同一个人的想象。[4]",
+          "text": "He was simultaneously working on the *Tragic Overture*. The two pieces make an extraordinary pair. One gathers the energy of a crowd in celebration, while the other confronts a world of conflict and darkness. Both emerged from the same summer and the same imagination.[4]"
+        },
+        {
+          "source_sha256": "06c38cfb42c53e3e149674b8f54e7f5b3838f7e3eaed7f6af6f69eea7511cbdd",
+          "source": "1881年1月4日，勃拉姆斯在布雷斯劳亲自指挥了*《学院节庆序曲》*的首演。虽然当时听众反应的详细记录没有留存下来，这首序曲后来却成了他上演最频繁的管弦乐作品之一。[2][3]",
+          "text": "Brahms conducted the first performance of the *Academic Festival Overture* in Breslau on 4 January 1881. Although no detailed account of the audience's reaction survives, the piece went on to become one of his most frequently performed orchestral works.[2][3]"
+        },
+        {
+          "source_sha256": "bb0000728c7cb5dc1e4d915c40c54d01d3c38c21cbe98c7db859a673f443260e",
+          "source": "### 一个值得一听的故事",
+          "text": "### A story worth knowing"
+        },
+        {
+          "source_sha256": "79b47fbd1977fdb5b29e1dbe3087209225678b7658ad910d7b8011bc64c761e2",
+          "source": "要明白勃拉姆斯为什么对大学生的生活如此熟悉，我们得回到1853年的夏天。",
+          "text": "To understand why Brahms knew so much about student life, we need to travel back to the summer of 1853."
+        },
+        {
+          "source_sha256": "5b4b820ad4c1ec4390b57013ff7e5326192cc1e43f8fd2df22c81a58c55cf2d3",
+          "source": "那年他二十岁，还默默无闻，不久前刚与一道巡演的匈牙利小提琴家爱德华·雷梅尼分道扬镳。一位新朋友给他提供了一个格外诱人的落脚去处。小提琴家约瑟夫·约阿希姆当时正在哥廷根大学参加暑期课程。[3]",
+          "text": "He was twenty, still largely unknown, and had recently parted company with the Hungarian violinist Eduard Reményi, with whom he had been touring. A new friend offered him a particularly attractive refuge. The violinist Joseph Joachim was attending summer courses at the University of Göttingen.[3]"
+        },
+        {
+          "source_sha256": "f0a868b64603aa250296904b39e0a312693d31d5edd79ea528602b09648c655a",
+          "source": "勃拉姆斯去那里和他一起住了几个星期。他读书、喝啤酒、与人交流思想，尽情享受大学里的社交生活，还有一个相当大的好处——不用准备任何考试。[2]",
+          "text": "Brahms joined him there for several weeks. He enjoyed reading, drinking beer, exchanging ideas and participating in the sociable life of the university, with the considerable advantage of having no examinations to prepare for.[2]"
+        },
+        {
+          "source_sha256": "c790d951edc538ef5da90265410fe21f1d82850765241be62e0c55dfea36a363",
+          "source": "将近三十年后，那个夏天的一些情景似乎悄悄走进了这首序曲。",
+          "text": "Nearly three decades later, something of that summer seems to have found its way into the overture."
+        },
+        {
+          "source_sha256": "eb53b42186c93ce7a22be960ac0d08236123432ff49bab30da5017fe76576ef4",
+          "source": "约阿希姆这个名字也值得记住。这位与勃拉姆斯共度无忧时光的年轻小提琴家，后来成了他一生中最重要的音乐家之一。两人的友谊日后经历了一场令人痛心的决裂。今晚的下一部作品，就与他们如何重归于好的故事有关。",
+          "text": "And Joachim is worth remembering. The young violinist who shared those carefree days would become one of the most important musicians in Brahms's life. Their friendship would eventually suffer a painful rupture. The next work on tonight's programme belongs to the story of how they found their way back to each other."
+        },
+        {
+          "source_sha256": "c6047e4426ebc38ced66462b94495afe3608c01d567c2a5b0692b62fb57ff546",
+          "source": "### 音乐特色与聆听指南",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "36a70a7dffd3c824a4b95772c9c102f5e6a19ed87299b43615f74b300cc8b985",
+          "source": "这首序曲里有一处妙趣横生的戏剧性障眼法。勃拉姆斯动用了他平生用过的规模最大的乐队编制之一，短笛、低音大管、三支小号、长号、大号、大鼓、钹和三角铁一应俱全。可开头的声音轻得近乎耳语。[3]",
+          "text": "The overture contains a delicious piece of theatrical misdirection. Brahms has assembled one of the largest orchestras he would ever use, complete with piccolo, contrabassoon, three trumpets, trombones, tuba, bass drum, cymbals and triangle. He begins almost in a whisper.[3]"
+        },
+        {
+          "source_sha256": "ba307bffabfc6c23edade732d9f4369a789e45ce17e3ee37e7c36d14aa3c661e",
+          "source": "**开场——一支在远处集结的队伍**",
+          "text": "**The opening — a procession gathering in the distance**"
+        },
+        {
+          "source_sha256": "6f6f3b0d8982ccef3195a32cac88360654d626818099187f32d209386473e4a7",
+          "source": "听听弦乐在C小调中轻声而坚定地行进。那声音里有几分密谋的意味。零星的乐句片段时隐时现，音量突然膨胀，整支乐队仿佛就在我们耳边渐渐集结起来。",
+          "text": "Listen to the quiet, purposeful movement of the strings in C minor. There is something conspiratorial about it. Little fragments appear and disappear, the dynamics suddenly swell, and the orchestra seems to be assembling itself before our ears."
+        },
+        {
+          "source_sha256": "967b8b451b6bfa164c1403777abd176efbc5c91a8f22ae8ded6e31f47bf99d96",
+          "source": "接着，一阵轻柔的滚鼓声过后，三支小号奏出了第一首大学生歌曲。",
+          "text": "Then, following a gentle drumroll, three trumpets introduce the first of the university songs."
+        },
+        {
+          "source_sha256": "b4ab0fb89e6e8449ef841c1d30123d72fcc2fcf8d8a1a0eefd8b967c844a1319",
+          "source": "**第一首歌——*Wir hatten gebauet ein stattliches Haus***",
+          "text": "**The first song — *Wir hatten gebauet ein stattliches Haus***"
+        },
+        {
+          "source_sha256": "8a4b0e0474acbe9876cd377212b8d82a7d5033767e8893c42b48f554b7f4dc39",
+          "source": "歌名意为“我们曾建起一座堂皇的大厦”。1819年，耶拿的学生在他们的社团解散后唱起了这首歌，从此这支旋律便带上了政治意味。[3]",
+          "text": "The title means “We had built a stately house”. The melody had acquired political associations in 1819, when students in Jena sang it following the dissolution of their association.[3]"
+        },
+        {
+          "source_sha256": "0cb68702fcf003cf3630fb8b4e1884afaffa185935694fffd3b9debc131ad730",
+          "source": "旋律高贵而从容，让这首序曲有了片刻真切的庄严。留意勃拉姆斯为小号留下了多么充裕的空间。有那么一会儿，这音乐几乎能满足校方对一场庄重典礼的期待。",
+          "text": "Its noble, measured character gives the overture a moment of genuine dignity. Listen to how much space Brahms allows the trumpets. For a few moments, the music could almost fulfil the university's expectations of a solemn ceremony."
+        },
+        {
+          "source_sha256": "f3347bcbfa939cce447890764efacfe86a869f17109f55f04326b09291d24402",
+          "source": "**第二首歌——*Der Landesvater***",
+          "text": "**The second song — *Der Landesvater***"
+        },
+        {
+          "source_sha256": "b15a36210ec1b8c3cb47ec91f54a238f900fffa9acdbdacfa2911fb1d195c139",
+          "source": "小提琴和中提琴引出一支宽广而深情的旋律，与一项传统的大学生仪式有关。听过小号面向众人的宣告，弦乐的温暖几乎像是专为你一人而来。[3]",
+          "text": "The violins and violas introduce a broad, affectionate melody associated with a traditional student ceremony. After the public declaration of the trumpets, the warmth of the strings feels almost personal.[3]"
+        },
+        {
+          "source_sha256": "24a18f949396d6094f3a01505bc38400329f07fe9d984746bc346cc5a2680c84",
+          "source": "留意勃拉姆斯如何毫不费力地改变音乐的情绪。音乐素材简单得听一遍就能记住，环绕它们的管弦乐音响却在不断变化。",
+          "text": "Notice how effortlessly Brahms changes the emotional temperature. The musical materials are simple enough to remember after a single hearing, yet their orchestral surroundings are continually changing."
+        },
+        {
+          "source_sha256": "d7e99cb38501e3b333ffc7f21a2ab6f280f3945df90333e75ebb844a773e1076",
+          "source": "**第三首歌——*Was kommt dort von der Höh'?***",
+          "text": "**The third song — *Was kommt dort von der Höh'?***"
+        },
+        {
+          "source_sha256": "e1b865da6effc8d36208beabb773cb37bf4e7f99c1c7162616e506a7b7d6888a",
+          "source": "这下轮到大管出风头了。",
+          "text": "Here the bassoons have their moment."
+        },
+        {
+          "source_sha256": "ea0386dfa69b5b047a874ab9fb37e47f5892082e58c510983076c0af7b062af7",
+          "source": "这首歌与新生入会仪式有关，传统上称作*Fuchslied*，即《狐狸之歌》。勃拉姆斯把轻快俏皮的旋律交给大管，中提琴和大提琴则在弱拍上轻轻推着节奏往前走。[3]",
+          "text": "This was a song associated with the initiation of new students, traditionally known as the *Fuchslied*, or Fox Song. Brahms gives its jaunty melody to the bassoons, with the violas and cellos nudging the rhythm along on the offbeats.[3]"
+        },
+        {
+          "source_sha256": "b9e130564bf5f907c6839832f3f3ec8e4fab81d80be792a789ef63aa5bf4d05d",
+          "source": "幽默感就藏在写法的精准之中。那几支木管的声音一本正经得可爱，却仿佛突然对这个场合有了一种全然不合时宜的领会。",
+          "text": "The humour lies in the precision of the writing. Those wonderfully solemn wooden voices seem to have acquired an entirely inappropriate sense of occasion."
+        },
+        {
+          "source_sha256": "415685a225c3832d2772526c8d1d430347435f6308abadcf1f64314b20bd289a",
+          "source": "随着序曲展开，留意这些曲调中熟悉的片段如何在不同乐器上重现。勃拉姆斯让它们彼此交谈、相互重叠，再把它们卷入自己原创音乐的推进之势中。看似随意的表面之下，藏着极为精巧的管弦乐结构。",
+          "text": "As the overture develops, listen for recognisable fragments of these tunes returning in different instruments. Brahms puts them into conversation, overlaps them and draws them into the momentum of his own original music. The apparent informality conceals a remarkably sophisticated piece of orchestral construction."
+        },
+        {
+          "source_sha256": "6b1914609e286788edd28a74844eacdec7e60e3e67b0e6f4eece61c7b0956c99",
+          "source": "**终曲——*Gaudeamus igitur***",
+          "text": "**The finale — *Gaudeamus igitur***"
+        },
+        {
+          "source_sha256": "c4b5346ec54138702439fdecd3a073e0675a9ff845ee25eaf8d1e2d9f62e94d1",
+          "source": "终于，那首著名的拉丁文学生颂歌响起，整支乐队以最辉煌的音响将它高高唱出。",
+          "text": "At last comes the great Latin student anthem, proclaimed with the full splendour of the orchestra."
+        },
+        {
+          "source_sha256": "d17ed3a81fd8884ebda615951ce41c6112a87c66dbeecffccf9b0d7f1e4f5341",
+          "source": "开头的邀请大家都很熟悉。“那么，趁我们还年轻，让我们尽情欢乐吧。”这一节余下的歌词却让人清醒了几分。青春会逝去，衰老将随之而来，最终，大地会接纳我们所有人。[5]",
+          "text": "Its opening invitation is familiar. “Let us rejoice, therefore, while we are young.” The remaining lines of the verse are more sobering. Youth will pass, old age will follow, and eventually the earth will receive us all.[5]"
+        },
+        {
+          "source_sha256": "f1b3d96aaa192d31694db087adffb664c10ef022f1b71c2c471483027c4ab01e",
+          "source": "知道了这些歌词，再听结尾，感受便有所不同。在灿烂的铜管声与轰然的钹声背后，藏着人类自古就懂得的一个道理，解释了欢庆为何如此重要。",
+          "text": "Knowing those words changes the experience of the ending. Behind the blazing brass and crashing cymbals is an old human understanding of why celebration matters so much."
+        },
+        {
+          "source_sha256": "96070680d2ca4a3c82908c9974bd8d3db0a56aea8953ab8879e490687a7daaa5",
+          "source": "留给我们欢庆的时间实在太少了。",
+          "text": "We have so little time in which to do it."
+        },
+        {
+          "source_sha256": "debc4786ce692e97cf3ee0d9f43c4c75a22dcdc9542ec7a8f8c0081d32d625a2",
+          "source": "### 这部作品在本场音乐会中的位置",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "0676c680f5a227b153f62c77449c9469fccecaa6ecf44bd26fcae2614ea46e3d",
+          "source": "焦尔达诺·贝林坎皮以勃拉姆斯最爱与人同乐的一面，为*《勃拉姆斯精粹》*音乐会揭开序幕。从吹响高贵曲调的小号，到悄悄拆典礼台的大管，奥克兰爱乐乐团的所有乐器都能参与这场玩笑。[6]",
+          "text": "Giordano Bellincampi opens *Best of Brahms* with the composer at his most sociable. The Auckland Philharmonia's entire instrumental community gets to participate in the joke, from the trumpets announcing their noble tune to the bassoons quietly undermining the ceremony.[6]"
+        },
+        {
+          "source_sha256": "de7dd12b8d0a2d1f6a52fc0e5535100543ec3a0eea74a155cc4fc3e0a43b468f",
+          "source": "这首序曲也提出了一个将伴随我们一整晚的问题。勃拉姆斯能从一支现成的旋律中引出多么丰富的情感？",
+          "text": "The overture also introduces a question that will accompany us throughout the evening. How much feeling can Brahms draw from a melody that already exists?"
+        },
+        {
+          "source_sha256": "2ead655b68f869aa71e7ee7fcaaf68733eb01c219903c20b7f0bc3e6687057fa",
+          "source": "在这里，他把一代代学生共同唱过的歌，化作对集体记忆的礼赞。到了《第四交响曲》的终乐章，他将取用一个从遥远过去传下来的音乐型态，围绕它构筑起一整个悲剧世界。",
+          "text": "Here, he takes songs that generations of students have sung together and turns them into a celebration of collective memory. By the end of the Fourth Symphony, he will take a musical pattern inherited from the distant past and build an entire world of tragedy around it."
+        },
+        {
+          "source_sha256": "6b70b1bcde06ae96cdb523ea5f0e88b25307b2f09a210ee0fac8d8709db5b6cb",
+          "source": "## 2. 勃拉姆斯——《小提琴与大提琴双协奏曲》",
+          "text": "## 2. Brahms — Double Concerto for Violin and Cello"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "1c77bc656704de1ed8196771205428f5755e90399a2af4ac5970156eb1463438",
+          "source": "1887年夏天，约翰内斯·勃拉姆斯五十四岁。他的四部交响曲都已完成，声望稳固，音乐传遍欧洲，经济上的独立也让他可以随自己的心意作曲。[1][7]",
+          "text": "In the summer of 1887, Johannes Brahms was fifty-four years old. All four of his symphonies had been completed. His reputation was secure, his music travelled throughout Europe, and his financial independence allowed him to compose according to his own inclinations.[1][7]"
+        },
+        {
+          "source_sha256": "8cc796f5c97fd841187cdcf6aee41504478ded91da251aed108572c746b23639",
+          "source": "那个夏天，他在瑞士图恩湖畔度过，四周山水环绕。这一时期，他的室内乐创作尤其丰盛。就在前一年，他写出了《第二大提琴奏鸣曲》《第二小提琴奏鸣曲》和《第三钢琴三重奏》。",
+          "text": "He was spending the summer beside Lake Thun in Switzerland, surrounded by mountains and water. It was a particularly fertile period for chamber music. The previous year had brought the Second Cello Sonata, the Second Violin Sonata and the Third Piano Trio."
+        },
+        {
+          "source_sha256": "ff565c97c43dacfb888e9bc88db18ef4662110c4b57549e671b4d71725cb78f8",
+          "source": "如今，他在琢磨一项颇不寻常的尝试。两件性格与音域如此不同的弦乐器，能否在一部大型管弦乐协奏曲中共同担任主角？",
+          "text": "Now he was contemplating a rather unusual experiment. Could two string instruments, so different in character and range, share the central role in a great orchestral concerto?"
+        },
+        {
+          "source_sha256": "af15c0e8083481f44c2cb4f808dce3572f60cce88307cff29b5d445baa5ed30d",
+          "source": "在写给克拉拉·舒曼的信中，勃拉姆斯先是兴致勃勃地谈起种种可能，随后又坦承自己的顾虑。钢琴是他再熟悉不过的乐器。可说到小提琴和大提琴，怎样写才能让演奏者的手指自然顺畅地落在弦上，他心里就没那么有底了。[7]",
+          "text": "Writing to Clara Schumann, Brahms delighted in the possibilities, then confessed his misgivings. The piano was an instrument he understood intimately. With the violin and cello, he felt considerably less certain of what would lie naturally beneath a player's fingers.[7]"
+        },
+        {
+          "source_sha256": "7aa11f59d4e3636e287b0522e98ead29f17d2627742cd0f96c91a7d5312c3bf8",
+          "source": "事实证明，他与两位音乐家的交情在这时帮了大忙。",
+          "text": "His acquaintance with two particular musicians would prove invaluable."
+        },
+        {
+          "source_sha256": "6d3747584796ff1eeee6e056eaa194a613115b606415b6bb21e6bfe198a5b4a4",
+          "source": "由此诞生的A小调《双协奏曲》，作品第102号，成了他一生中最后一部大型管弦乐作品。[8]",
+          "text": "The resulting Double Concerto in A minor, Op. 102, became the last major orchestral work of his life.[8]"
+        },
+        {
+          "source_sha256": "5424be5bea0e330b8ed90567cae03d0cdaf0f46cddaf5c861ca11d059d8a558b",
+          "source": "### 历史与创作背景",
+          "text": "### Historical and creative context"
+        },
+        {
+          "source_sha256": "67dc2132b16860064989b0bc379302bef261f0230adf4581a020111f598cfae0",
+          "source": "大提琴家罗伯特·豪斯曼是著名的约阿希姆四重奏团成员。他有着勃拉姆斯所看重的那种音乐悟性，两人不久前还一起演奏过勃拉姆斯的《第二大提琴奏鸣曲》。豪斯曼也曾表示，希望能有一首专为自己而写的音乐会作品。[8]",
+          "text": "The cellist Robert Hausmann was a member of the celebrated Joachim Quartet. He possessed the kind of musical intelligence Brahms valued, and the two had recently performed the composer's Second Cello Sonata together. Hausmann had also expressed a wish for a concert piece of his own.[8]"
+        },
+        {
+          "source_sha256": "c0976650d06c90cbee1e440c5a0b1918cab415a38a20458206601cd7797cb911",
+          "source": "与他搭档的小提琴家，最自然的人选就是约瑟夫·约阿希姆。",
+          "text": "The obvious violinist to join him was Joseph Joachim."
+        },
+        {
+          "source_sha256": "8a6f638695a955957069cbebacdd394223581dc41ce765852bcc692d14996cad",
+          "source": "三十多年来，约阿希姆在勃拉姆斯的生命中一直占据着非同寻常的位置。他很早就看出了这位年轻作曲家的才华，帮他结识了颇具影响力的音乐家，又在勃拉姆斯创作《小提琴协奏曲》期间，提供了至关重要的演奏技术建议。1879年，首演这部协奏曲的也是约阿希姆。[7]",
+          "text": "For more than thirty years, Joachim had occupied an extraordinary position in Brahms's life. He had recognised the young composer's gifts early, helped introduce him to influential musicians and provided essential technical advice during the composition of the Violin Concerto. Joachim had also given that concerto its premiere in 1879.[7]"
+        },
+        {
+          "source_sha256": "495a0abf180a5a8d4515522839a136a7295f6b365e8bb9864bc8dca1b35c228e",
+          "source": "可是，两人的友谊已经破裂。",
+          "text": "But their friendship had broken down."
+        },
+        {
+          "source_sha256": "8e87b582d23d960e7348d135999ee9e5f5b016f85ae2a57f13fa46f0d761f7bc",
+          "source": "约阿希姆与歌唱家阿玛莉·约阿希姆的婚姻走向破裂时，勃拉姆斯曾私下写信给阿玛莉，表示支持她。这封信后来被用于离婚诉讼。约阿希姆感到自己遭到了背叛，两位音乐家之间的亲密私交就此终结，尽管他仍继续演奏勃拉姆斯的作品。[7]",
+          "text": "During the collapse of Joachim's marriage to the singer Amalie Joachim, Brahms wrote privately to Amalie expressing his support. The letter was subsequently used in the divorce proceedings. Joachim felt betrayed, and the personal intimacy between the two musicians came to an end, although he continued to perform Brahms's music.[7]"
+        },
+        {
+          "source_sha256": "9f1950958b0d2b9e22cec3d991ec860d42227ab979033865781e72154cc01bac",
+          "source": "人们常说，《双协奏曲》是勃拉姆斯特意为求和而写的。校勘版乐谱的编辑米夏埃尔·施特鲁克从两人的通信中读出了更细微的区别。豪斯曼想要一部协奏曲的愿望促成了这部作品的诞生，而勃拉姆斯与约阿希姆的和解，则是在一起排练、演奏的具体过程中逐渐发生的。[8]",
+          "text": "The Double Concerto is often described as a deliberately composed peace offering. Michael Struck, editor of the critical edition, draws a finer distinction from their correspondence. Hausmann's wish for a concerto helped give rise to the piece, and the reconciliation with Joachim grew out of the practical business of making music together.[8]"
+        },
+        {
+          "source_sha256": "1a7fd11f099d4d7b9259393f8916b2f2bd4f10d5da34dd53aa3131988c6a143f",
+          "source": "1887年9月，勃拉姆斯在巴登-巴登亲自弹钢琴，与两位独奏家排练了这部作品。9月23日，乐团参与了一场非公开演出。10月18日，勃拉姆斯在科隆居策尼希音乐厅指挥了公开首演，约阿希姆和豪斯曼担任独奏。[8]",
+          "text": "In September 1887, Brahms rehearsed the work at the piano with both soloists in Baden-Baden. A private orchestral performance followed on 23 September. On 18 October, Brahms conducted the public premiere at the Gürzenich in Cologne, with Joachim and Hausmann as soloists.[8]"
+        },
+        {
+          "source_sha256": "4953a3cbfb20e11b1bd650f0d69bd467ee20af7e5e77fd49c3177f640870a60e",
+          "source": "各方反响不一。就连克拉拉·舒曼和颇具影响力的维也纳乐评家爱德华·汉斯立克，也怀疑这部作品能否长久留在常演曲目之中。约阿希姆到了晚年，似乎反倒把它看得比《小提琴协奏曲》还高。[8]",
+          "text": "The reception was divided. Even Clara Schumann and the influential Viennese critic Eduard Hanslick doubted whether the work would survive in the repertoire. Joachim, by contrast, appears to have valued it above the Violin Concerto towards the end of his life.[8]"
+        },
+        {
+          "source_sha256": "bb0000728c7cb5dc1e4d915c40c54d01d3c38c21cbe98c7db859a673f443260e",
+          "source": "### 一个值得一听的故事",
+          "text": "### A story worth knowing"
+        },
+        {
+          "source_sha256": "8bd7a8d0dafbdcaed983ea4c7c67fd5a76b5ff4d5555012bbb5df2881869e82e",
+          "source": "从勃拉姆斯与豪斯曼谈论新作的方式里，可以窥见他性格中十分可爱的一面。",
+          "text": "There is a lovely trace of Brahms's personality in the way he communicated with Hausmann about the new piece."
+        },
+        {
+          "source_sha256": "24c9695e3f6db82ba930560c78939f3959810f0b13985007ac88e2d89693fde3",
+          "source": "好不容易满足了这位大提琴家想要一部协奏曲的愿望，勃拉姆斯却打趣说，豪斯曼生气了，因为作曲家竟然自作主张，往曲子里加了一把独奏小提琴。[8]",
+          "text": "Having finally answered the cellist's request for a concerto, Brahms joked that Hausmann had taken offence because the composer had presumed to put a solo violin into it.[8]"
+        },
+        {
+          "source_sha256": "4673259e3f79e851994fff144cbef0c32fcce4dae5f8056d9978250e9bc5f914",
+          "source": "等你听到开头，就更能体会这个玩笑的妙处。",
+          "text": "The joke becomes particularly good when you hear the opening."
+        },
+        {
+          "source_sha256": "ed18d4e98dade7770f4d4358ab96ab545942f0dc020dc9ea915329ca52c32070",
+          "source": "有那么一会儿，这部《双协奏曲》听起来当真像一部大提琴协奏曲。乐队作出强有力的宣告，大提琴立刻占据了整个舞台。小提琴则要过上一阵，才逐渐确立自己的主角地位。",
+          "text": "For a few moments, the Double Concerto really does sound like a cello concerto. The orchestra makes a forceful declaration, and the cello immediately takes possession of the stage. Only gradually does the violin establish its own claim."
+        },
+        {
+          "source_sha256": "5e5e1ea80c13934d85a08283f8bb120ff1efcd79128138d0d26c11532630cd32",
+          "source": "第二年还留下了一份更为私人的文字。1888年6月，勃拉姆斯在约阿希姆那本刚刚出版的总谱上题写道：“致这部作品为之而写的那个人，谨致亲切的问候。”[8]",
+          "text": "A second, more intimate document survives from the following year. In June 1888, Brahms inscribed Joachim's copy of the newly published score with the words “To the man for whom it was written, with cordial greetings.”[8]"
+        },
+        {
+          "source_sha256": "3f112118944b44260b05c5cd43949ff41cd55d4d461c5e56ccf1762bdf48732a",
+          "source": "克拉拉·舒曼明白他们之间发生了什么。她在日记中记下，这部协奏曲让疏远多年的勃拉姆斯和约阿希姆重新有了交谈。[7]",
+          "text": "Clara Schumann understood what had happened between them. Her diary records that the concerto had brought Brahms and Joachim back into conversation after years of estrangement.[7]"
+        },
+        {
+          "source_sha256": "2a385da506ecd678da405ac87c0436ea340932c704b06375bf72aea0203111db",
+          "source": "这场交谈所采取的形式尤其动人。两人还没能找回老朋友相处时的自在，却仍然可以讨论一段难奏的乐句、一次运弓的轻重、一个乐句的起伏。",
+          "text": "There is something deeply moving about the form that conversation took. Before the two men could recover the ease of an old friendship, they could still discuss a difficult passage, the weight of a bow stroke, the shape of a phrase."
+        },
+        {
+          "source_sha256": "6ac7ab0548d26a52a9e75843998c8ba3c989ec62b4f535a7d505e406a594f23f",
+          "source": "他们依然有一种共同的语言。",
+          "text": "They still shared a language."
+        },
+        {
+          "source_sha256": "c6047e4426ebc38ced66462b94495afe3608c01d567c2a5b0692b62fb57ff546",
+          "source": "### 音乐特色与聆听指南",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "76a84fa17ad0c78088ca9ce25d6d478c286a95477410e66b7534b42c848efe59",
+          "source": "聆听这部协奏曲的一大乐趣，在于发现两件乐器之间竟能有如此多样的关系。",
+          "text": "One of the great pleasures of this concerto is discovering how many relationships can exist between two instruments."
+        },
+        {
+          "source_sha256": "468a98f9e5b1ded2ebab26074fc33ec119371bed9591f6e59756406078fd428d",
+          "source": "它们可以争辩，彼此模仿，互相伴奏，打断对方，也可以彼此安慰。它们甚至能暂时放下各自独立的身份。",
+          "text": "They can argue, imitate, accompany, interrupt and console one another. They can also temporarily surrender their separate identities."
+        },
+        {
+          "source_sha256": "d7ac5186db190fbc5cd47bc4ece3e98f08e750644dbf71a9b2048cfa5edaa88c",
+          "source": "小提琴家诺亚·本迪克斯-巴尔格利在接受柏林爱乐乐团采访时，谈到勃拉姆斯有时会让人产生一种感觉，仿佛听到的是一件有八根弦的乐器。他的同事、大提琴家布鲁诺·德勒佩莱尔则谈到，这样的搭档需要不断交流音乐上的想法。[9]",
+          "text": "In an interview with the Berliner Philharmoniker, violinist Noah Bendix-Balgley described the impression that Brahms sometimes creates of a single instrument with eight strings. His colleague, cellist Bruno Delepelaire, discussed the constant exchange of musical ideas that such a partnership requires.[9]"
+        },
+        {
+          "source_sha256": "2441f8bd0f6585433450a03e1a73f4854bf3f6f869427b2aa5f47c1057dc5970",
+          "source": "聆听时，不妨把这件想象中的乐器放在心里。",
+          "text": "Keep that imaginary instrument in mind as you listen."
+        },
+        {
+          "source_sha256": "eb44f6098e2b2d364f568ae2db6547dacaa036035959366ca29e720bcc349ee9",
+          "source": "**I. 快板——寻找共同的语言**",
+          "text": "**I. Allegro — Finding a common language**"
+        },
+        {
+          "source_sha256": "b6e951085d3818ea90aa7f33e1cecb317ec524e56cce3e1e1bd8becbc9cde0aa",
+          "source": "乐队才奏了四小节，大提琴就闯了进来，展开一段宽广、近乎即兴的独奏。木管试着引出一支更柔和的旋律。小提琴作出回应，很快，两位独奏家便一同投入了一段华彩。[10]",
+          "text": "After just four bars of orchestral music, the cello breaks in with an expansive, almost improvisatory solo. The woodwinds attempt to introduce a gentler melody. The violin responds, and soon both soloists are caught up in a shared cadenza.[10]"
+        },
+        {
+          "source_sha256": "39dddea569600658e0db982718986b176cfd76c7ad5604a1e1dde3c9eea2317f",
+          "source": "留意它们跨越了多么广阔的音域。两件乐器合在一起，可以从大提琴幽暗、共鸣深厚的低音区，一路走到小提琴光彩夺目的高音区。在这段开场对话的末尾，两位演奏者各自在四根弦上奏响和弦，仅凭两个人就发出了异常饱满的声音。[10]",
+          "text": "Watch how much territory they cover. Between them, the two instruments can travel from the dark, resonant depths of the cello to the brilliant upper reaches of the violin. At the end of this introductory exchange, both players strike chords across all four strings, producing an extraordinary fullness of sound from just two musicians.[10]"
+        },
+        {
+          "source_sha256": "1ff3c1335fbf0d83ba089ab13c1bb1a18310378b30573783cfb562caf6ed5676",
+          "source": "直到这时，乐队才安下心来，充分呈示自己的音乐素材。",
+          "text": "Only now does the orchestra settle down to present its material at length."
+        },
+        {
+          "source_sha256": "279d6d03ed0b1120c535694db580b42b97bafdbb55106ff8f0175cbd932d0009",
+          "source": "这个乐章的长度几乎相当于后两个乐章的总和。它的结构让音乐有了一种格外从容充裕的时间感。主题在变化了的环境中重现，音乐究竟从何时结束展开、踏上归途，变得难以分辨。[7][11]",
+          "text": "The movement is almost as long as the following two combined. Its architecture gives the music an unusually generous sense of time. Themes return in altered surroundings, and the boundary between development and homecoming becomes difficult to locate.[7][11]"
+        },
+        {
+          "source_sha256": "efa16633594032cb8b1c053fa3ffc92c2c5f24527403275ee5c49261a95ca173",
+          "source": "乐章后段有一处格外美妙，值得留意。抒情的第二主题再次出现，谱面上标着*dolce*（柔美地）。小提琴先唱出旋律，随后大提琴接了过来。[11]",
+          "text": "One particularly beautiful landmark comes late in the movement. The lyrical second theme returns, marked *dolce*. The violin sings it first, then the cello takes it up.[11]"
+        },
+        {
+          "source_sha256": "9e6ef8c4f54455d5337b9d2d45b340f5075901b1b9a491eabff1c823547829c8",
+          "source": "听听同一句话由两个人说出来，有什么不同。小提琴为这个乐句带来一种独特的明亮与脆弱。大提琴从较低的音区进入，仿佛揭开了藏在乐句里的一段记忆。",
+          "text": "Listen to the difference between hearing the same words spoken by two people. The violin brings a particular brightness and vulnerability to the phrase. The cello, entering lower down, seems to reveal a memory inside it."
+        },
+        {
+          "source_sha256": "acc56689aed025076c76c5b834c33a0f8e23a8474076895ce10d40df867e73e6",
+          "source": "开场音乐那种严峻而威严的气势再度归来，为这个乐章画上句号。",
+          "text": "The movement closes with a return of the opening music's stern authority."
+        },
+        {
+          "source_sha256": "ab794fc7a1426634ecc43d36921d87afe50c082944cd6dd4228b5750eba02969",
+          "source": "**II. 行板——一同呼吸**",
+          "text": "**II. Andante — Breathing together**"
+        },
+        {
+          "source_sha256": "0b55cb5464e34da649b0c931f6fa5e68cdc09afb3d9ee8e490a63c5324ceb6bf",
+          "source": "圆号奏出两个音，开启慢乐章。其他管乐器作出回应。随后，小提琴和大提琴相隔八度同时进入，铺展开一支悠长的D大调旋律。[11][12]",
+          "text": "Two notes from the horns open the slow movement. The other winds answer. Then the violin and cello enter together in octaves, unfolding a long melody in D major.[11][12]"
+        },
+        {
+          "source_sha256": "a6d268d732336aa8cb20953b4dd0295b5b826a58e7ad214f9f7aea457fb9c1f2",
+          "source": "这正是聆听那件八弦乐器的时刻。",
+          "text": "This is the moment to listen for the eight-stringed instrument."
+        },
+        {
+          "source_sha256": "3d554feda76c5be32b58cb4e68bba1c0bd4e38f1d6b00baf25edce2266145d58",
+          "source": "两位独奏家相隔一个八度，表现上的难处却在于让旋律如同出自同一次呼吸。留意每个音如何开始、如何结束，乐句上行时力度如何微微积聚，以及两位演奏者如何一同放开声音，让它归于寂静。",
+          "text": "An octave separates the soloists, yet the expressive challenge is to make the melody breathe as one. Listen for the beginnings and endings of notes, the slight gathering of intensity as a phrase rises, and the way both players release a sound into silence."
+        },
+        {
+          "source_sha256": "452008cb1e9196aa1a6624e63c873254cef6e16b62b83b7913b32958ef9ebb33",
+          "source": "旋律有着民歌般的质朴。在它下方，勃拉姆斯悄悄动摇了我们对最强拍落在何处的判断。音乐仿佛飘过了一道道小节线。[7]",
+          "text": "The melody has the simplicity of a folk song. Beneath it, Brahms gently unsettles our sense of where the strongest beat falls. The music seems to float across the bar lines.[7]"
+        },
+        {
+          "source_sha256": "8209fc6abdae4a879554f2cf97ec7f3e4ded4602a86f81a7865d97914bde7505",
+          "source": "中段，木管奏出一个更为宁静、近似赞美诗的乐思，两件独奏乐器围绕它编织出细腻的装饰。当开头的旋律再次响起，那份熟悉感带来的慰藉，几乎能从身体里感受到。",
+          "text": "In the central section, the woodwinds offer a quieter, almost hymn-like idea, and the soloists weave delicate decorations around it. When the opening melody returns, its familiarity feels like a physical comfort."
+        },
+        {
+          "source_sha256": "17ead72be0ca5197889ce69595636b7511ac4f9e671ddb180ff94534ff9eafff",
+          "source": "**III. 不过分的活板——演奏的乐趣**",
+          "text": "**III. Vivace non troppo — The pleasure of playing**"
+        },
+        {
+          "source_sha256": "24960eb2cc15fff699d516c4ebb845e87ffa8468db5f31a7822afb02669289e1",
+          "source": "又是大提琴先开口，这回奏的是一支灵巧、音符彼此分明的小曲。小提琴接了过去，乐队随即让人听出，这支小曲里原来藏着那么多能量。",
+          "text": "The cello begins again, this time with a nimble, detached little tune. The violin picks it up, and the orchestra suddenly reveals how much energy has been hiding inside it."
+        },
+        {
+          "source_sha256": "4a3dae559bf86cb26d0f9697bd3ae50d14cf7c9039a95bd006387eb96c86517f",
+          "source": "终乐章兼有回旋曲主题反复归来的乐趣，以及奏鸣曲式更为绵长的戏剧性进程。留意第一支曲调如何在大管、双簧管和长笛之间传递，也留意途中由乐队弦乐声部引出的那支出人意料的宏伟旋律。[11]",
+          "text": "The finale combines the recurring pleasures of a rondo with the longer dramatic journey of sonata form. Listen for the first tune passing through the bassoon, oboe and flute, and for the unexpectedly grand melody that the orchestral strings introduce along the way.[11]"
+        },
+        {
+          "source_sha256": "93ee1c869bae8cb349f94d631cde32d0e78e63e1ccbe7cde7646831335733341",
+          "source": "节奏中带着匈牙利风味，让人想起勃拉姆斯年轻时接触过的音乐世界。乐章最终转入A大调，整部协奏曲以三个铿锵有力的和弦收尾。[7][11][12]",
+          "text": "There is a Hungarian flavour to the rhythms, a reminder of the musical world Brahms had encountered in his youth. The movement eventually finds its way into A major, and the concerto closes with three emphatic chords.[7][11][12]"
+        },
+        {
+          "source_sha256": "0b7926d0c01ef8ccabc39ff2ec1f8a3c99d052108f9cd79571890416bdb00caa",
+          "source": "经历了第一乐章热切的探寻和第二乐章非同寻常的亲密，结尾这份纯粹的快乐显得来之不易。",
+          "text": "After the searching intensity of the first movement and the extraordinary closeness of the second, the sheer enjoyment of this ending feels earned."
+        },
+        {
+          "source_sha256": "debc4786ce692e97cf3ee0d9f43c4c75a22dcdc9542ec7a8f8c0081d32d625a2",
+          "source": "### 这部作品在本场音乐会中的位置",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "aff80561942060305d52ef2b3de0171ff27ffcc9f85c3acf8d78b2f0f29eefb8",
+          "source": "安德鲁·比尔和阿什利·布朗为这部作品带来了一层格外有趣的关系。本场音乐会举行时，比尔是奥克兰爱乐乐团的乐团首席，布朗是大提琴首席。焦尔达诺·贝林坎皮是他们的音乐总监。[6]",
+          "text": "Andrew Beer and Ashley Brown bring a particularly interesting relationship to this work. At the time of this concert, Beer is the Auckland Philharmonia's Concertmaster and Brown its Principal Cello. Giordano Bellincampi is their Music Director.[6]"
+        },
+        {
+          "source_sha256": "067872fc3ffaaf0cd9794247fd304f5e7337350e5683b1284dd1c61b3b0f4780",
+          "source": "这两位音乐家早已习惯隔着一支乐队彼此交流。比尔带领第一小提琴声部，布朗塑造大提琴声部的音响。对方如何回应指挥的手势，如何准备进入，又如何让一个乐句自然呼吸，两人都已有所了解。",
+          "text": "These are musicians accustomed to communicating across an orchestra. Beer leads the first violins. Brown shapes the sound of the cello section. Each already knows something about how the other responds to a conductor's gesture, prepares an entrance or allows a phrase to breathe."
+        },
+        {
+          "source_sha256": "3377e652b68547e2ad57040beeff67c680c8e4cbe9f5f22da10f8bf73fca805a",
+          "source": "今晚，这些平时大多看不见的交流将走到台前。",
+          "text": "Tonight, much of that normally invisible communication comes into the foreground."
+        },
+        {
+          "source_sha256": "38c892fbf8ceb91ed279c66f84c7ec4ded946d90c005b0c912a0d70f7872ed91",
+          "source": "在行板乐章里观察他们，尤其是在那支动人的开场旋律即将奏响的一瞬间。头部一个细小的动作、一次共同的呼吸、不到一秒的等待，都可能决定两个独立的声音如何融为一体。",
+          "text": "Watch them during the Andante, especially in the instant before they begin the great opening melody. A small movement of the head, a shared breath, a fraction of a second of waiting can determine how two independent voices become one."
+        },
+        {
+          "source_sha256": "e09aa5236e47ab84a94de185565979434d854999a08654f08ad3ecdbbfc379c2",
+          "source": "## 3. 勃拉姆斯——《第四交响曲》",
+          "text": "## 3. Brahms — Symphony No.4"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "97197df9617f03ee965895826c544b5fbfa1f61b24a1a926335525c61ec871ab",
+          "source": "勃拉姆斯《第四交响曲》的开头有一种奇妙的亲密感。小提琴奏起旋律，声音那么轻，那么自然，让人觉得自己仿佛在某个人回忆往事时半途走了进来。",
+          "text": "There is a curious intimacy about the opening of Brahms's Fourth Symphony. The violins begin a melody so quietly and naturally that you might imagine arriving halfway through someone's recollection."
+        },
+        {
+          "source_sha256": "d88a37e4553b8d8fe1e8e5dcd133c78e49cb1868c575365e1226aba348f5b9ae",
+          "source": "很难想象，人生走到这个阶段，勃拉姆斯竟还会如此焦虑，担心究竟有没有人能理解自己。",
+          "text": "It is difficult to believe that, at this stage of his life, Brahms was still capable of such anxiety about whether anyone would understand him."
+        },
+        {
+          "source_sha256": "82c030dc70087796dabe613b40a48b2156063831c3427da58a6e6a62e67b9866",
+          "source": "在音乐生涯的早期，他有很长一段时间活在贝多芬的阴影下。四十三岁时完成的《第一交响曲》，凝聚了他多年来为探索交响曲这一体裁的种种可能而付出的艰苦努力。此后九年间，又有三部交响曲相继问世。[1]",
+          "text": "He had spent much of his early career living in the shadow of Beethoven. His First Symphony, completed when he was forty-three, represented the culmination of years of struggle with the possibilities of the form. Over the following nine years, three more symphonies appeared.[1]"
+        },
+        {
+          "source_sha256": "437f23e48ecfca793fa7a49a6ef2187b325e4ac51b87ec42b3b8ac52353e2fbd",
+          "source": "开始创作《第四交响曲》时，勃拉姆斯已是享誉国际的作曲家、钢琴家和指挥家。俭朴的生活习惯和丰厚的收入给了他相当大的自由。他可以自己选择去哪里度夏、参加多少演出，以及哪些音乐问题值得花心思研究。[13]",
+          "text": "By the time he began the Fourth, Brahms was an internationally celebrated composer, pianist and conductor. His modest habits and substantial earnings had given him considerable freedom. He could choose where to spend his summers, how much to perform and which musical problems deserved his attention.[13]"
+        },
+        {
+          "source_sha256": "ba63b802945bb5ee2464683a14e6c29b2af6fe48f92ef2ac2d814de875680cb1",
+          "source": "其中一个问题让他着迷了许多年。他想知道，在一种十分古老、十分严格的曲式之中，情感的表达究竟能有多大的自由。",
+          "text": "One of those problems had fascinated him for years. He wanted to discover how much emotional freedom could exist inside a very old and very strict musical form."
+        },
+        {
+          "source_sha256": "eb023f10b0352d5210ac9411500007554057da47f083b22d6a0398267a2b54a2",
+          "source": "答案成了他最后一部交响曲的终乐章。",
+          "text": "The answer would become the finale of his last symphony."
+        },
+        {
+          "source_sha256": "5424be5bea0e330b8ed90567cae03d0cdaf0f46cddaf5c861ca11d059d8a558b",
+          "source": "### 历史与创作背景",
+          "text": "### Historical and creative context"
+        },
+        {
+          "source_sha256": "8bef90196c3fb46fd073a1202cec2e31ee74e9ec398c264ee8948d4842fb6dd4",
+          "source": "1884年和1885年的夏天，勃拉姆斯在奥地利阿尔卑斯山区的小镇米尔茨楚施拉格创作了E小调《第四交响曲》，作品第98号。1885年8月底，这部作品告成。[13][14]",
+          "text": "Brahms composed the Symphony No. 4 in E minor, Op. 98, during the summers of 1884 and 1885 in Mürzzuschlag, a small town in the Austrian Alps. He completed it towards the end of August 1885.[13][14]"
+        },
+        {
+          "source_sha256": "9ba637c349cfee9708377391c5c3c69e0725834c54deb191928df3120cbd5c64",
+          "source": "当地风光秀美。从这片风景中生长出来的音乐却异乎寻常地严峻。",
+          "text": "The landscape was beautiful. The music emerging from it was unusually severe."
+        },
+        {
+          "source_sha256": "950172a0a83dc61c0cea52d7e8b30d5e1a4165b2a1df8028db288b46732c1e6f",
+          "source": "勃拉姆斯在写给指挥家汉斯·冯·彪罗的信中，把新交响曲比作当地的气候，开玩笑说那里的樱桃酸得没法吃。[15]",
+          "text": "Writing to the conductor Hans von Bülow, Brahms compared the new symphony to the local climate, joking that the cherries there were too sour to eat.[15]"
+        },
+        {
+          "source_sha256": "ac88fcee7519762bf580461a381cf517286d70c0ce1a18aa1df27d166b0943cd",
+          "source": "这句玩笑背后藏着一份认真的担忧。他此前的几部交响曲虽然各走各的路，最终都在大调中结束。《第四交响曲》却要走向一个毫不妥协的E小调结局。它的音乐语言也变得极为凝练。寥寥几个音就能生发出数个看似毫不相干的乐思，听众甚至可能察觉不到其中的变化。[15]",
+          "text": "The remark conceals a serious concern. His previous symphonies had all arrived, by different routes, at endings in major keys. The Fourth would travel towards an uncompromising conclusion in E minor. Its musical language had also become extraordinarily concentrated. A handful of notes could generate several apparently unrelated ideas, and the listener might scarcely notice the transformation taking place.[15]"
+        },
+        {
+          "source_sha256": "5d858e0b62180658fabcac6f1c868aeee5c7e05bed4d553dd296a4a97f8f6fd9",
+          "source": "1885年10月14日，在维也纳弗里德里希·埃尔巴尔的钢琴陈列厅里，勃拉姆斯与钢琴家伊格纳茨·布吕尔为一小群朋友演奏了这部交响曲的双钢琴改编版。[14]",
+          "text": "On 14 October 1885, Brahms and the pianist Ignaz Brüll played a two-piano arrangement to a small gathering of friends in Friedrich Ehrbar's piano showroom in Vienna.[14]"
+        },
+        {
+          "source_sha256": "b62cccb29f1f292ec5f9213dc46d6d000c2038bd7ce7a5ad7ce932235002028d",
+          "source": "朋友们的反应令人不安。爱德华·汉斯立克平日里是勃拉姆斯最坚定的拥护者之一，却说听第一乐章的感觉就像挨了两个绝顶聪明的人一顿打。[15]",
+          "text": "The response was unsettling. Eduard Hanslick, usually one of Brahms's most devoted champions, compared the experience of hearing the first movement to being beaten by two exceptionally clever people.[15]"
+        },
+        {
+          "source_sha256": "2bd81d1c7baf6726879f4d538b433b814d516a1d2abb366bd1869af3b3ddab87",
+          "source": "十一天后，10月25日，勃拉姆斯指挥迈宁根宫廷乐团举行了管弦乐版首演。现场听众反响热烈，随后乐团巡演所到之处，听众也同样热情。[14]",
+          "text": "Eleven days later, on 25 October, Brahms conducted the orchestral premiere with the Meiningen Court Orchestra. The audience responded enthusiastically, as did listeners on the orchestra's subsequent tour.[14]"
+        },
+        {
+          "source_sha256": "d0f75faca422de38f24ccacfe33d03b6fcece2f8aaf4d4e26930f1a053f3c2d7",
+          "source": "管弦乐的丰富音色打开了一扇门。此前在钢琴声中，就连勃拉姆斯最亲近的一些朋友也费尽心思才隐约摸到这扇门。",
+          "text": "The colours of the orchestra had opened a door that even some of Brahms's closest friends had struggled to find at the piano."
+        },
+        {
+          "source_sha256": "bb0000728c7cb5dc1e4d915c40c54d01d3c38c21cbe98c7db859a673f443260e",
+          "source": "### 一个值得一听的故事",
+          "text": "### A story worth knowing"
+        },
+        {
+          "source_sha256": "7514398174754b0f42c52a7ef30a2640cf40999ac831557b3a4230cb16624b9c",
+          "source": "勃拉姆斯差一点就给了我们一个不同的开头。",
+          "text": "Brahms nearly gave us a different beginning."
+        },
+        {
+          "source_sha256": "a171f08cb14f3062d5058aea53c90b2a3bb18b4c147bab06487c4e65917e050e",
+          "source": "在准备双钢琴改编版时，他为第一乐章加了一段四小节的引子。几乎可以肯定，他的朋友们在维也纳那场私人演奏会上听到过这段引子。直到管弦乐版首演之后的11月初，他才最终删去了这四小节。[14]",
+          "text": "While preparing the two-piano arrangement, he added a four-bar introduction to the first movement. His friends almost certainly heard it at the private performance in Vienna. He finally discarded those four bars in early November, after the orchestral premiere.[14]"
+        },
+        {
+          "source_sha256": "320c8033f3c0e4e702ed41981b4d319563889eef69e0112fa857056d5dc9a76e",
+          "source": "这个决定之所以耐人寻味，是因为今天我们熟悉的开头听来如此顺理成章，仿佛只能如此。",
+          "text": "The decision is fascinating because the opening we know today feels so inevitable."
+        },
+        {
+          "source_sha256": "53b78c48e0a52cc8c85e3726701cd2d098952f956a027df9df792e42a7acfd0f",
+          "source": "没有典礼般的宣告，没有乐队各声部的逐步集结，也没有预先交代即将展开的音乐图景。当我们遇见这支旋律时，它已经在行进之中了。",
+          "text": "There is no ceremonial announcement, no gathering of orchestral forces, no preliminary explanation of the musical landscape. The melody is already moving when we encounter it."
+        },
+        {
+          "source_sha256": "8a75e376c21284fcff54f24c2e4c504a9663e1c54efc3d3ae09f2c15c815093b",
+          "source": "听最初几秒时，不妨想着那几小节被删去的音乐。想象一位作曲家花了两个夏天构筑起一篇宏大的音乐论述，最后却决定，最有表现力的开场方式，就是不给听众任何准备。",
+          "text": "Listen to the first few seconds with those missing bars in mind. Imagine a composer who has spent two summers constructing an immense musical argument and then decides that the most eloquent way to begin is to remove the listener's preparation."
+        },
+        {
+          "source_sha256": "ca25267cb5c5f4745b3f5614ef5fbf4d77fd85c81e80f49e55291dd3e6ad4793",
+          "source": "这部交响曲仿佛在乐队开始演奏之前就已存在。有那么一刻，我们只是有幸听见了它。",
+          "text": "The symphony seems to have existed before the orchestra began playing. For a moment, we are simply allowed to hear it."
+        },
+        {
+          "source_sha256": "c6047e4426ebc38ced66462b94495afe3608c01d567c2a5b0692b62fb57ff546",
+          "source": "### 音乐特色与聆听指南",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "5468310e5409feffbd6ff7d84f71d69570cd8509989fac41760bd81ccb89277d",
+          "source": "**I. 不过分的快板——由下行三度构成的旋律**",
+          "text": "**I. Allegro non troppo — A melody made of falling thirds**"
+        },
+        {
+          "source_sha256": "10f816f1caa61d2e085bbfb8981ee2434d37dafe14953b749975777c2db5b2f9",
+          "source": "小提琴以一连串两音一组的音型起奏。每一组都仿佛向下一组倾去。有些向下走了一小段，有些则向上跃出远得多的距离。",
+          "text": "The violins begin with a succession of two-note gestures. Each seems to lean towards the next. Some descend a small distance, others reach upwards much further."
+        },
+        {
+          "source_sha256": "19044ac66bc9d70a9bc685da454e7a092909169386091bd8ddb5e7238813ca7e",
+          "source": "这番优雅的起伏之下，有一个极为简单的设计。把这些音移到同一音区，它们就会构成一连串下行三度。勃拉姆斯把其中一些音移高或移低一个八度，将一个规整的模式化作交响音乐中最令人感到渴望的旋律之一。[13][15]",
+          "text": "Underneath this elegant movement is a remarkably simple design. If the notes are brought into the same register, they form a chain of descending thirds. Brahms has displaced some of them by an octave, turning a regular pattern into one of the most yearning melodies in symphonic music.[13][15]"
+        },
+        {
+          "source_sha256": "20db0e83a35b27f64bc8849bd33fb67ab7dc0eebc54a91da76bd6a5c5d79e963",
+          "source": "试着先听那一对对音符，再把注意力放宽到整个乐句。每个小音型都像在叹息，绵长的旋律却总能找到继续走下去的力量。",
+          "text": "Try listening first to the pairs of notes. Then let your attention expand to the whole phrase. The individual gestures seem to sigh, while the longer melody keeps finding the strength to continue."
+        },
+        {
+          "source_sha256": "bea356a6dfe8ad39e0908aaf54c6123a4bb8c6af5c7f0c87e735e920c1552722",
+          "source": "一个号角般的音型开始扰动这片气氛。大提琴引出一支更为舒展的旋律，伴奏带着一种奇特的沉重与不安。木管送来几缕短暂的温柔，随后弦乐又开始涌动。[15]",
+          "text": "A fanfare-like figure begins to disturb this atmosphere. The cellos introduce a more expansive melody, supported by an accompaniment of curious weight and restlessness. The woodwinds offer brief passages of tenderness before the strings begin to stir again.[15]"
+        },
+        {
+          "source_sha256": "a90ad7e7bf21144cdf1972f9c9916ec6a96cb0f09c79320786ed2f70f3c3203d",
+          "source": "开头的旋律不止一次归来。其中一次，听来仿佛要以熟悉的反复让人安心，勃拉姆斯却转而把我们引向展开部更深处。",
+          "text": "The opening melody returns more than once. One return seems to promise the familiar reassurance of a repeat, only for Brahms to lead us further into the development."
+        },
+        {
+          "source_sha256": "6af3e717f96e89e7e66ff01930ddc74a8a63ed48109bc14b02a3f4cb4715b01f",
+          "source": "随着乐章愈发激烈，留意最突出那支曲调下方的声音。乐队不同声部常常朝着相反的方向运动，好几层节奏与旋律同时争夺我们的注意力。乐评家汤姆·瑟维斯特别指出，这里的写作密度令人惊叹，已经预示了二十世纪管弦乐中某些复杂的节奏手法。[16]",
+          "text": "As the movement gathers intensity, listen beneath the most prominent tune. Different sections of the orchestra are often moving against one another, with several layers of rhythm and melody competing for attention. The critic Tom Service has drawn attention to the astonishing density of this writing, which anticipates some of the rhythmic complexities of twentieth-century orchestral music.[16]"
+        },
+        {
+          "source_sha256": "c4eb18d4fedfb5b61fc8fb13c958cc3c7a6e32bda76468f32c26fdd0a21ff4f0",
+          "source": "到了总谱最后几页，开头那些纤细的音型已有了巨大的力量。乐章结束时，仿佛某种起初只在心底浮现的思绪，终于再也压抑不住。",
+          "text": "By the final pages, those delicate opening gestures have acquired enormous force. The movement ends as though something that began in private thought has become impossible to contain."
+        },
+        {
+          "source_sha256": "ec4c1e02b28fa9268effd461987b4e6b34a11e9626484dcc6e6053a566baee90",
+          "source": "**II. 中庸的行板——来自更古老世界的声音**",
+          "text": "**II. Andante moderato — The sound of an older world**"
+        },
+        {
+          "source_sha256": "c1c2d05b6b6d5046876d87cdf96cb4c3f5a64e2db0977c0527f1231d928856a1",
+          "source": "圆号的呼唤划破寂静。",
+          "text": "The horns call out across the silence."
+        },
+        {
+          "source_sha256": "9cc0c4410dcce6d8163aa3c30075df1e8f347eda89941dbd737709e39b3084ee",
+          "source": "这支旋律有一种不同寻常的色彩，部分原因在于勃拉姆斯运用了弗里几亚调式，一种古老的音程排列方式。虽然乐章最终会在E大调中安顿下来，开头却要过上一阵，才显露出这个调性的温暖。[13][15]",
+          "text": "There is an unusual colour to this melody, partly because Brahms draws on the Phrygian mode, an ancient arrangement of musical intervals. Although the movement will settle into E major, its opening takes some time to reveal the warmth of that key.[13][15]"
+        },
+        {
+          "source_sha256": "31d2f38c89c5dca15df7940cf657b334893f2f1c8d3e002bc2fb2fec59ad1717",
+          "source": "木管接过这声呼唤，弦乐以轻柔的拨奏相伴。",
+          "text": "The woodwinds take up the call, accompanied by softly plucked strings."
+        },
+        {
+          "source_sha256": "352ac9235060afe715013a7d86ec4336c813ace21a17c57552a71a64fc493db2",
+          "source": "请特别留意大提琴。这里出现了勃拉姆斯笔下最美妙的变化之一。一个原本颇有力度的音型被拉长到原来的两倍，化作一支舒展如歌的旋律。[15]",
+          "text": "Listen particularly for the cellos. One of Brahms's most beautiful transformations occurs here. A relatively forceful musical figure is stretched to twice its original length, becoming a spacious, singing melody.[15]"
+        },
+        {
+          "source_sha256": "cbb2c695e61459e31f1e32bf8cc4509b0ea20150bfdf5ec5e65035fb65d0d563",
+          "source": "稍后，小提琴接过这支旋律，按惯例在最低的那根弦上演奏。音色幽暗而醇厚，近乎人声。音乐仿佛在升入另一个音区的同时，仍保留着大提琴的深沉。",
+          "text": "Later, the violins inherit that melody, traditionally playing it on their lowest string. The sound has a dark, almost vocal richness. It is as though the music has retained the depth of the cello even as it rises into another register."
+        },
+        {
+          "source_sha256": "5d9119df174b57c87fc5b5c3e9fdd0640cbf6bb5ee0d631e2244ddc5488fc656",
+          "source": "乐章中几次气势磅礴的乐队爆发，让那些安静的时刻格外动人。当圆号的呼唤终于在不断变化的和声中归来，开头的一切仿佛已属于遥远得多的过去。",
+          "text": "The movement's great orchestral outbursts make its quieter moments especially affecting. When the horn call finally returns, surrounded by changing harmonies, the opening seems to belong to a much more distant past."
+        },
+        {
+          "source_sha256": "3262ea1ed0beaa020969e541040dedde657cb9d9fcfff0a79ebc3b865468807e",
+          "source": "**III. 欢乐的快板——骤然迸发的日光**",
+          "text": "**III. Allegro giocoso — A sudden blaze of daylight**"
+        },
+        {
+          "source_sha256": "8b53473b8066bdabba5337ab79f73991495ca65f9f64f1fab13a4c0277210b81",
+          "source": "第三乐章带着一股直抵身体的巨大能量，猛然冲入C大调。勃拉姆斯在这里加入了短笛，还有格外引人注意的三角铁。[15]",
+          "text": "The third movement bursts into C major with tremendous physical energy. Brahms brings in the piccolo and, most conspicuously, the triangle.[15]"
+        },
+        {
+          "source_sha256": "6590f5c6cab6b1bb79616b1f24a92f9215e85532dd7334a1dbe4be0398650deb",
+          "source": "留意那一闪而过、穿透整支乐队的细小金属声。听过前两个乐章克制的音色，它几乎显得有些放肆。",
+          "text": "Listen for the tiny flash of metal that cuts through the orchestra. After the restrained colours of the first two movements, it can feel almost outrageous."
+        },
+        {
+          "source_sha256": "d5ba8a09330dd3c6b025479cef4dcf77c0545e5961ba2c4d681f084e90c7027f",
+          "source": "这里有重重敲下的重音，有热闹喧腾的应答，也有突然变得细腻的段落。节奏的推进之势让人仿佛看见一群人不由自主地卷入了一场酣畅淋漓的舞蹈。",
+          "text": "There are pounding accents, boisterous exchanges and sudden passages of delicacy. The rhythmic momentum gives the impression of a crowd swept into an exuberant dance."
+        },
+        {
+          "source_sha256": "a41be2dec38278adb052ca4404ce8ec217b39413860d6bda9ac700099f598cd1",
+          "source": "勃拉姆斯的朋友、早期传记作者马克斯·卡尔贝克从这段音乐中想象出一场民众共庆的节日。他也在欢腾之下听出了几分讽刺，仿佛有一张严肃的脸正从狂欢节面具后面向外张望。[15]",
+          "text": "Max Kalbeck, Brahms's friend and early biographer, imagined a public festival in this music. He also sensed something satirical beneath its exuberance, as though a serious face were looking out from behind a carnival mask.[15]"
+        },
+        {
+          "source_sha256": "683ee73236dc1bd87c7d5e634a95b2a5342d800cec48e32e97ddad54f0633f20",
+          "source": "指挥如何处理这个乐章，会深刻影响随后终乐章的效果。乐评家戴维·麦克戴德在评论赫伯特·布隆斯泰特与莱比锡布商大厦管弦乐团的录音时，尤其惊叹于终乐章的悲剧意味竟能如此自然地从先前的欢庆中生长出来。[17]",
+          "text": "How a conductor shapes this movement profoundly affects the finale that follows. Reviewing Herbert Blomstedt's recording with the Leipzig Gewandhaus Orchestra, critic David McDade was struck by how naturally the tragedy of the finale seemed to grow out of the preceding celebration.[17]"
+        },
+        {
+          "source_sha256": "21c5d5eae9b3c1d6b7433245fa73f2cf31d5071bc7045822b23a2368ef61d091",
+          "source": "听过谐谑曲的最后一个和弦，先别放松注意力。紧随其后的寂静，是整部交响曲中最富张力的时刻之一。",
+          "text": "Keep listening through the last chord of the scherzo. The silence immediately afterwards is one of the most charged moments in the symphony."
+        },
+        {
+          "source_sha256": "e732fa34455e0b21027516ebcd2ac3859eb103650fd0a812ffd426da0a9c47e2",
+          "source": "**IV. 有力而热情的快板——八个音与永恒的对峙**",
+          "text": "**IV. Allegro energico e passionato — Eight notes against eternity**"
+        },
+        {
+          "source_sha256": "f181cde555f2fe02cd611e903256fe6965b7392472b8ba26325ac6a8aedf4a5c",
+          "source": "长号在这部交响曲中第一次响起。",
+          "text": "The trombones enter the symphony for the first time."
+        },
+        {
+          "source_sha256": "4c9420216986dad9ba074adb67c0b33165d13d609742ebdf0d73aa1bed549f70",
+          "source": "长号与其他管乐器一道，庄严地奏出一连串气势宏大的和弦。和弦的最高声部贯穿着一个八音主题，改编自康塔塔*《主啊，我渴望你》（Nach dir, Herr, verlanget mich）*（BWV 150）的终乐章。在勃拉姆斯的认知中，这是约翰·塞巴斯蒂安·巴赫的作品。[18]",
+          "text": "Together with the other winds, they proclaim a succession of immense chords. Across the top of those chords runs an eight-note theme, adapted from the closing movement of the cantata *Nach dir, Herr, verlanget mich*, BWV 150, known to Brahms as a work by Johann Sebastian Bach.[18]"
+        },
+        {
+          "source_sha256": "82b1dc0457d0567caf01fb1b9e77bdc3826e7c3f21164c0d6326e0d23effeaca",
+          "source": "这八个音将支配此后几乎所有的音乐。",
+          "text": "These eight notes will govern almost everything that follows."
+        },
+        {
+          "source_sha256": "653730bd45afc9f6a6d8dfafd7aeca4505f4ca27e677f4d907e2a9b5e89cf050",
+          "source": "这里采用的是帕萨卡利亚曲式，与恰空舞曲关系密切。一个反复出现的音乐型态，构成一连串不间断变奏的基础。勃拉姆斯让这个型态在不同音区和乐器之间游移，有时清晰得一听便知，有时又几乎完全隐去。",
+          "text": "The form is a passacaglia, closely related to the chaconne. A repeating musical pattern provides the foundation for a continuous succession of variations. Brahms allows the pattern to migrate between registers and instruments, sometimes making it unmistakable, sometimes concealing it almost completely."
+        },
+        {
+          "source_sha256": "346f16a49a3c5f605f9157cfca68d657fe6e0441a525ddcbf10f1d79699ea8ea",
+          "source": "即使不逐一数着变奏，你也能跟上这个乐章。留意三个关键之处，就能体会这段情感历程的跨度有多么惊人。",
+          "text": "You can follow the movement without counting every variation. Three landmarks reveal the extraordinary scale of its emotional journey."
+        },
+        {
+          "source_sha256": "b799d00b9f3917ce0b4508bd3fbd5b375029e0f857d2af959964886120a1768e",
+          "source": "*力量的积聚。* 开场的宣告过后，弦乐开始填充主题周围的空间。节奏愈发急迫。到了第四变奏，最初的音型已经沉入低音提琴声部，托起上方高音区的一支新旋律。[18]",
+          "text": "*The gathering force.* After the opening proclamation, the strings begin to fill the space around the theme. Rhythms become increasingly urgent. By the fourth variation, the original pattern has descended into the double basses, supporting a new melody high above it.[18]"
+        },
+        {
+          "source_sha256": "19c0b674106778c57a08c79f01f8782534d42f229445c797b97d7dfd248ff7d5",
+          "source": "*孤独的长笛。* 到了第十二变奏，音乐仿佛退回了自己的内心。一支长笛独自唱出悠长、几乎无遮无掩的旋律。听过整支乐队汇聚起来的力量，这一缕气息独自发出的声音显得如此脆弱，几乎让人不忍卒听。[18]",
+          "text": "*The solitary flute.* In the twelfth variation, the music seems to withdraw into itself. A flute sings a long, exposed melody. After all the collective strength of the orchestra, the vulnerability of that single breath of sound is almost unbearable.[18]"
+        },
+        {
+          "source_sha256": "e85cc61775f48ba4179c55fbc0f77fb8a4aca97f9ff924b571b10ec03f1b9ce8",
+          "source": "接下来是一组大调变奏。开头那样威严的长号，此刻显露出异常温柔的一面。有那么一小会儿，平静似乎有了可能。[13][15]",
+          "text": "A group of variations in the major key follows. The trombones, so imposing at the opening, reveal their capacity for extraordinary tenderness. For a little while, peace seems possible.[13][15]"
+        },
+        {
+          "source_sha256": "57ce26acf8699aaa27e11bbf08af5986d2b885c8bb4261b836f975ff7fb3b255",
+          "source": "*归来。* 开头的和弦以摧枯拉朽之势重新响起。变奏再次向前推进。弦乐演奏者在相邻的琴弦间猛烈换弦，铜管的声音愈发执拗，层层积聚的张力把音乐推向最后的灾难。[15]",
+          "text": "*The return.* The opening chords reassert themselves with devastating force. The variations press forward again. The strings cross their bows fiercely between neighbouring strings, the brass grows increasingly insistent, and the accumulated tension carries the music towards its final catastrophe.[15]"
+        },
+        {
+          "source_sha256": "779859970a9c961dd32ea39b131c25f6bcf88dbcaa885a772646e651cdcbed22",
+          "source": "音乐不会转入光芒四射的大调。这部交响曲在E小调中结束。",
+          "text": "There will be no transformation into a radiant major key. The symphony ends in E minor."
+        },
+        {
+          "source_sha256": "4557b6ebde4fc16e32d977191bb2e012c5f2a6d7d38a0c26ebc83ba0ad0e221d",
+          "source": "结尾之所以如此震撼，是因为无论我们是否清楚地意识到，都知道同样的八个音已陪伴我们走过几乎每一种心境。它们承托过愤怒、温柔、孤独，还有某种近乎慰藉的情感。",
+          "text": "What makes the ending so overwhelming is our knowledge, conscious or otherwise, that the same eight notes have accompanied us through almost every state of feeling. They have supported anger, tenderness, solitude and something very close to consolation."
+        },
+        {
+          "source_sha256": "408b7cb96f6cfa8ea579df12afca3592a43da9dd740714918e9e559b5ac910ce",
+          "source": "那个音型依然存在。我们围绕它感受过的一切，都已逝去。",
+          "text": "The pattern endures. Everything we have felt around it passes."
+        },
+        {
+          "source_sha256": "debc4786ce692e97cf3ee0d9f43c4c75a22dcdc9542ec7a8f8c0081d32d625a2",
+          "source": "### 这部作品在本场音乐会中的位置",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "0b169f6f051e104c640b21e96b3d35fee8439e3283a48c2df098504c903077a3",
+          "source": "在*《勃拉姆斯精粹》*这场音乐会里，人们以三种截然不同的方式走到了一起。",
+          "text": "There are three very different kinds of togetherness in *Best of Brahms*."
+        },
+        {
+          "source_sha256": "ed67704c8787dec91c8624ff0ecbb322093aeaccaefba5c25942764203cad310",
+          "source": "*《学院节庆序曲》*从人们一同歌唱的记忆出发。《双协奏曲》让两位音乐家建立起非同寻常的亲密关系。《第四交响曲》则让整支乐队围绕一个可以追溯到许多代人以前的乐思凝聚在一起。",
+          "text": "The *Academic Festival Overture* begins with the memory of people singing together. The Double Concerto brings two musicians into a relationship of extraordinary intimacy. The Fourth Symphony gathers the entire orchestra around a musical idea that reaches back across generations."
+        },
+        {
+          "source_sha256": "bfcf8a38c378a958c98fec44191381829b996f967ada667d1c061344f0b470d8",
+          "source": "曲目的编排还颠倒了创作的先后顺序，这一点颇有深意。勃拉姆斯完成《第四交响曲》比完成《双协奏曲》早了两年。写下这个令人心碎的结尾之后，他又写出了充满温情、玩心与和解可能的音乐。[7][14]",
+          "text": "There is also a revealing reversal in the programme's chronology. Brahms completed the Fourth Symphony two years before the Double Concerto. The man who wrote this devastating ending would go on to write music filled with affection, playfulness and the possibility of reconciliation.[7][14]"
+        },
+        {
+          "source_sha256": "9fdb813da4bb7b577ae80a310fa70bd0a0a4cac86f5f415f6f95cb2e8313fcc7",
+          "source": "知道这一点，《第四交响曲》就更令人动容了。它的悲剧属于勃拉姆斯在这四个乐章之中创造的世界。他也懂得其他的可能，而今晚，我们已经听过了。",
+          "text": "That knowledge makes the Fourth Symphony even more moving. Its tragedy belongs to the world Brahms has created within these four movements. He understood other possibilities, and tonight we have already heard them."
+        },
+        {
+          "source_sha256": "d015314bf9bdcaa4c6a5746c8ad513f95678f3aefb103a53da18a1fe35eedb0e",
+          "source": "当焦尔达诺·贝林坎皮与奥克兰爱乐乐团奏到总谱最后几页时，请想起那首为序曲收尾的学生颂歌。",
+          "text": "As Giordano Bellincampi and the Auckland Philharmonia approach the final pages, remember the student anthem that concluded the overture."
+        },
+        {
+          "source_sha256": "a3796725d3ab1ac2b797f0769c324abcc04ccd3c3623d580213e4dc3bbae5a9c",
+          "source": "趁我们还年轻，尽情欢乐吧。",
+          "text": "Rejoice while we are young."
+        },
+        {
+          "source_sha256": "2029ee6d5fe96a664dec2839304cec6085126ab1dc8374cd5fc8be3addca9da5",
+          "source": "音乐会开始时，我们听到了这份邀请。到了尾声，或许我们才明白它为何如此急切。",
+          "text": "At the beginning of the evening, we heard the invitation. At the end, perhaps we understand its urgency."
+        },
+        {
+          "source_sha256": "95d93065e8a34be82d81b7e09fe98d491a8db7f8a206a74bedbb19ebdf2c6ecf",
+          "source": "## 参考资料",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "7f8a293d8198e86562e6edab0e83f3acf387a373f157590a4165af6d7a97f944",
+          "source": "1. [约翰内斯·勃拉姆斯——吕贝克音乐学院勃拉姆斯研究所](https://brahmsinstitut.de/index.php?cID=591)\n2. [勃拉姆斯的《学院节庆序曲》：一个荣誉博士学位如何催生了这首热闹非凡的序曲——《BBC音乐杂志》](https://www.classical-music.com/features/works/brahmss-academic-festival-overture)\n3. [《学院节庆序曲》——洛杉矶爱乐乐团](https://www.laphil.com/works/academic-festival-overture)\n4. [《悲剧序曲》——洛杉矶爱乐乐团](https://www.laphil.com/works/tragic-overture)\n5. [《Gaudeamus Igitur》：历史、拉丁文歌词与译文——加州理工学院](https://inauguration.caltech.edu/events/inauguration-ceremony-program)\n6. [《勃拉姆斯精粹》，2026年2月19日——奥克兰爱乐乐团](https://aucklandphil.nz/concert/best-of-brahms/)\n7. [勃拉姆斯《双协奏曲》，扬·斯瓦福德撰写的节目册文章——波士顿交响乐团](https://www.bso.org/works/brahms-double-concerto)\n8. [约翰内斯·勃拉姆斯：《双协奏曲》，作品第102号，米夏埃尔·施特鲁克撰写的校勘版前言——亨乐出版社](https://www.henle.de/media/g0/1e/74/1690899704/9852-1690899704-sync.pdf)\n9. [“就像和家人一起演奏”：诺亚·本迪克斯-巴尔格利与布鲁诺·德勒佩莱尔访谈——柏林爱乐乐团](https://www.berliner-philharmoniker.de/en/blog/salzburg-easter-festival-2026/interview-with-noah-bendix-balgley-and-bruno-delepelaire/)\n10. [勃拉姆斯：《双协奏曲》与《第四交响曲》——加拿大国家艺术中心管弦乐团](https://nac-cna.ca/en/orchestra/recordings/brahms-double-concerto-symphony-no4-album)\n11. [《双协奏曲》，约翰·曼格姆撰写的节目册文章——洛杉矶爱乐乐团](https://www.laphil.com/works/double-concerto)\n12. [贝多芬《三重协奏曲》与勃拉姆斯《双协奏曲》，唱片说明册 CHAN 10564——尚多斯唱片公司](https://www.chandos.net/chanimages/Booklets/CH10564.pdf)\n13. [勃拉姆斯的《第四交响曲》——圣路易斯交响乐团](https://slso.org/program-notes-brahms-fourth-symphony/)\n14. [约翰内斯·勃拉姆斯：《第三交响曲》与《第四交响曲》，钢琴四手联弹改编版，校勘版前言——亨乐出版社](https://www.henle.de/media/cf/de/6d/1697725777/1199-1697725777-sync.pdf)\n15. [凝视虚空：勃拉姆斯E小调《第四交响曲》，作品第98号——休斯敦交响乐团](https://houstonsymphony.org/brahms-symphony-4/)\n16. [交响曲指南：勃拉姆斯的《第四交响曲》，汤姆·瑟维斯撰——《卫报》](https://www.theguardian.com/music/tomserviceblog/2014/may/13/symphony-guide-brahms-fourth-tom-service)\n17. [勃拉姆斯：《第三交响曲》与《第四交响曲》，赫伯特·布隆斯泰特与莱比锡布商大厦管弦乐团，戴维·麦克戴德撰写的乐评——MusicWeb International](https://www.musicweb-international.com/classrev/2022/Jun/Brahms-syms-PTC5186852.htm)\n18. [芝加哥交响乐团与里卡尔多·穆蒂：勃拉姆斯《第四交响曲》，曲目解说——Cal Performances](https://calperformances.org/program-notes/2025-26/chicago-symphony-orchestra-riccardo-muti-conductor/)\n19. [焦尔达诺·贝林坎皮——丹麦皇家音乐学院](https://www.dkdm.dk/en/employee/giordano-bellincampi)\n20. [焦尔达诺·贝林坎皮：艺术家简介——IMG Artists](https://imgartists.com/roster/giordano-bellincampi/)\n21. [新加坡交响乐团任命安德鲁·比尔为乐团首席——新加坡交响乐团](https://www.sso.org.sg/press/singapore-symphony-appoints-andrew-beer-as-concertmaster)\n22. [阿什利·布朗：艺术家简介——马丁伯勒音乐节](https://martinboroughmusicfestival.co.nz/ashley-brown/)\n23. [音乐会前讲座：2026年经典系列——奥克兰爱乐乐团](https://aucklandphil.nz/experience-akl-phil/plan-your-visit/pre-concert-talks/)\n24. [2025年新西兰咏叹调大赛规程：乐团乐谱库——新西兰咏叹调信托基金](https://nzaria.org.nz/wp-content/uploads/2025/08/2025-NZ-Aria-Syllabus-2.pdf)",
+          "text": "1. [Johannes Brahms — Brahms-Institut an der Musikhochschule Lübeck](https://brahmsinstitut.de/index.php?cID=591)\n2. [Brahms's Academic Festival Overture: How an Honorary Doctorate Inspired His Rowdy Overture — BBC Music Magazine](https://www.classical-music.com/features/works/brahmss-academic-festival-overture)\n3. [Academic Festival Overture — Los Angeles Philharmonic](https://www.laphil.com/works/academic-festival-overture)\n4. [Tragic Overture — Los Angeles Philharmonic](https://www.laphil.com/works/tragic-overture)\n5. [Gaudeamus Igitur: History, Latin Text and Translation — California Institute of Technology](https://inauguration.caltech.edu/events/inauguration-ceremony-program)\n6. [Best of Brahms, 19 February 2026 — Auckland Philharmonia](https://aucklandphil.nz/concert/best-of-brahms/)\n7. [Brahms — Double Concerto, programme essay by Jan Swafford — Boston Symphony Orchestra](https://www.bso.org/works/brahms-double-concerto)\n8. [Johannes Brahms: Double Concerto, Op. 102, critical edition preface by Michael Struck — G. Henle Verlag](https://www.henle.de/media/g0/1e/74/1690899704/9852-1690899704-sync.pdf)\n9. [“It's Like Making Music with Your Family”: Interview with Noah Bendix-Balgley and Bruno Delepelaire — Berliner Philharmoniker](https://www.berliner-philharmoniker.de/en/blog/salzburg-easter-festival-2026/interview-with-noah-bendix-balgley-and-bruno-delepelaire/)\n10. [Brahms: Double Concerto and Symphony No. 4 — National Arts Centre Orchestra, Canada](https://nac-cna.ca/en/orchestra/recordings/brahms-double-concerto-symphony-no4-album)\n11. [Double Concerto, programme essay by John Mangum — Los Angeles Philharmonic](https://www.laphil.com/works/double-concerto)\n12. [Beethoven: Triple Concerto and Brahms: Double Concerto, recording booklet CHAN 10564 — Chandos Records](https://www.chandos.net/chanimages/Booklets/CH10564.pdf)\n13. [Brahms' Fourth Symphony — St. Louis Symphony Orchestra](https://slso.org/program-notes-brahms-fourth-symphony/)\n14. [Johannes Brahms: Symphonies Nos. 3 and 4, arrangements for piano four hands, critical edition preface — G. Henle Verlag](https://www.henle.de/media/cf/de/6d/1697725777/1199-1697725777-sync.pdf)\n15. [Gazing into the Void: Brahms' Symphony No. 4 in E Minor, Opus 98 — Houston Symphony](https://houstonsymphony.org/brahms-symphony-4/)\n16. [Symphony Guide: Brahms's Fourth, by Tom Service — The Guardian](https://www.theguardian.com/music/tomserviceblog/2014/may/13/symphony-guide-brahms-fourth-tom-service)\n17. [Brahms: Symphonies Nos. 3 and 4, Herbert Blomstedt and the Leipzig Gewandhaus Orchestra, review by David McDade — MusicWeb International](https://www.musicweb-international.com/classrev/2022/Jun/Brahms-syms-PTC5186852.htm)\n18. [Chicago Symphony Orchestra and Riccardo Muti: Brahms Symphony No. 4, programme notes — Cal Performances](https://calperformances.org/program-notes/2025-26/chicago-symphony-orchestra-riccardo-muti-conductor/)\n19. [Giordano Bellincampi — Royal Danish Academy of Music](https://www.dkdm.dk/en/employee/giordano-bellincampi)\n20. [Giordano Bellincampi: Artist Biography — IMG Artists](https://imgartists.com/roster/giordano-bellincampi/)\n21. [Singapore Symphony Appoints Andrew Beer as Concertmaster — Singapore Symphony Orchestra](https://www.sso.org.sg/press/singapore-symphony-appoints-andrew-beer-as-concertmaster)\n22. [Ashley Brown: Artist Biography — Martinborough Music Festival](https://martinboroughmusicfestival.co.nz/ashley-brown/)\n23. [Pre-concert Talks: 2026 Classic Series — Auckland Philharmonia](https://aucklandphil.nz/experience-akl-phil/plan-your-visit/pre-concert-talks/)\n24. [2025 New Zealand Aria Syllabus: Orchestra Library — New Zealand Aria Trust](https://nzaria.org.nz/wp-content/uploads/2025/08/2025-NZ-Aria-Syllabus-2.pdf)"
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "0f10eb5c911ced1f03d3cd5ca6b4fa9206729a12dcc13bf0cf54303ebaab9c5a",
+      "origin": "authored_from_english_sources"
+    },
+    "listening-guide.md": {
+      "source_sha256": "19d55ca9b4785c578797801314d589198a6ea9c59e198bf6cf160ad0be45165a",
+      "blocks": [
+        {
+          "source_sha256": "bc1ac12354a45d3b825d5a70fb1293ce92cc187a8d2d90909529090858490a8b",
+          "source": "## 1. 约翰内斯·勃拉姆斯 — C小调《学院节庆序曲》，作品80",
+          "text": "## 1. Johannes Brahms — Academic Festival Overture in C minor, Op. 80"
+        },
+        {
+          "source_sha256": "02cb925056f3e1da1aa627bd18798b211baeadfebf126678fccb7de87292fc31",
+          "source": "这份录音由赫伯特·布隆斯泰特指挥莱比锡布商大厦管弦乐团，于2021年为 Pentatone 录制。",
+          "text": "Herbert Blomstedt conducts the Gewandhausorchester Leipzig in this 2021 recording for Pentatone."
+        },
+        {
+          "source_sha256": "97b442b16ae20c35583d7ad579e8361c5ad7d6dafda940bb518154c9c691cb17",
+          "source": "- **第1轨 · 0:00** 聆听弦乐在C小调中轻声而坚定的步伐。木管乐器不时插入的短句与乐队突然涌起的声浪，仿佛一支行进的队伍正逐渐映入眼帘。[1]\n- **第1轨 · 约1:40** 定音鼓轻柔的滚奏为三支小号的登场做了铺垫。它们奏出的庄重的C大调旋律，是第一首学生歌曲 *Wir hatten gebauet ein stattliches Haus*（《我们曾建起一座宏伟的房子》）。[1][2]\n- **第1轨 · 约2:15** 开头的音乐素材再度出现，这一次有了整个乐队的力量支撑。留意那支起初透着神秘感的进行曲，如今变得多么坚定有力。[1]\n- **第1轨 · 约3:20** 小提琴和中提琴引出 *Der Landesvater*（《国父》）。循着这条宽广而深情的旋律，听木管乐器如何逐渐接过它，每一次交接都让旋律的音色发生变化。[1][2]\n- **第1轨 · 约4:10** 两支巴松管引出 *Was kommt dort von der Höh'?*（《从那高处下来的是什么？》），这首歌又名 *Fuchslied*，即《狐狸之歌》。听听它们那妙趣横生、一本正经的演奏下方，轻巧跳动的伴奏。[1][2]\n- **第1轨 · 约5:10** 《狐狸之歌》中那些熟悉的旋律片段再次浮现。听听勃拉姆斯如何将旋律拆成更短小的音型，分给乐队中的不同乐器演奏。[1]\n- **第1轨 · 约6:35** C小调让位于辉煌的C大调。三角铁为乐队的音响添上了一抹新的亮色，而一个持续的低音让兴奋感在暗中不断积聚。[1]\n- **第1轨 · 约7:15** *Der Landesvater*（《国父》）再度响起。听听在越发繁复的乐队伴奏映衬下，那熟悉的旋律如何舒展开来。[1]\n- **第1轨 · 约8:40** 著名的学生颂歌 *Gaudeamus igitur*（《让我们欢乐吧》）辉煌登场。循着一个接一个的乐句，听铜管、弦乐与打击乐如何将一支众人齐唱的曲调化为壮丽的管弦乐结尾。[1][2]",
+          "text": "- **Track 1 · 0:00** Listen to the quiet, purposeful tread of the strings in C minor. Little woodwind interjections and sudden orchestral swells suggest a procession gradually coming into view. [1]\n- **Track 1 · approx. 1:40** A soft timpani roll prepares the entrance of three trumpets. Their dignified melody in C major is the first student song, *Wir hatten gebauet ein stattliches Haus*. [1][2]\n- **Track 1 · approx. 2:15** The opening material returns with the weight of the orchestra behind it. Notice how much more assertive that initially secretive march has become. [1]\n- **Track 1 · approx. 3:20** The violins and violas introduce *Der Landesvater*. Follow the broad, affectionate melody as the woodwinds gradually take it over, changing its colour with each exchange. [1][2]\n- **Track 1 · approx. 4:10** Two bassoons introduce *Was kommt dort von der Höh'?*, known as the *Fuchslied*, or Fox Song. Listen for the lightly bouncing accompaniment beneath their wonderfully straight-faced delivery. [1][2]\n- **Track 1 · approx. 5:10** Recognisable fragments of the Fox Song resurface. Listen for the way Brahms breaks the melody into smaller gestures and distributes them across the orchestra. [1]\n- **Track 1 · approx. 6:35** C minor gives way to a brilliant C major. The triangle adds a new glint to the orchestral sound, while a sustained bass note keeps the excitement simmering. [1]\n- **Track 1 · approx. 7:15** *Der Landesvater* returns. Listen for the familiar sweep of the melody against the increasingly elaborate orchestral accompaniment. [1]\n- **Track 1 · approx. 8:40** The great student anthem *Gaudeamus igitur* arrives in all its splendour. Follow the successive phrases as brass, strings and percussion turn a communal singing tune into a magnificent orchestral conclusion. [1][2]"
+        },
+        {
+          "source_sha256": "f2c38fb1736aeca8e3fcde3883b086290efd8172c91ad8a3adbd6790d8c3f265",
+          "source": "## 2. 约翰内斯·勃拉姆斯 — A小调小提琴与大提琴协奏曲，作品102（《双重协奏曲》）",
+          "text": "## 2. Johannes Brahms — Concerto for Violin and Cello in A minor, Op. 102 (Double Concerto)"
+        },
+        {
+          "source_sha256": "bc8f3cbb082c141144a9ef2aed6d17657c06f2b894aba5aa3406a17418a6aed7",
+          "source": "这份录音由雷诺·卡普松（小提琴）和戈蒂耶·卡普松（大提琴）与郑明勋指挥的古斯塔夫·马勒青年管弦乐团合作，于2007年为 Virgin Classics / Erato 录制。",
+          "text": "Renaud Capuçon (violin) and Gautier Capuçon (cello) perform with the Gustav Mahler Jugendorchester under Myung-Whun Chung in this 2007 recording for Virgin Classics / Erato."
+        },
+        {
+          "source_sha256": "b8530ec99ec4f0830f2d38416c479d7a9a293cc80621c7a5c042c851933199f5",
+          "source": "- **第1轨 · 0:00** *快板（Allegro）* 以乐队四小节强有力的宣告开场。戈蒂耶·卡普松随即以一段舒展的大提琴独奏打断了乐队。听他如何自如地穿梭于大提琴共鸣丰厚的低音区与歌唱般的高音区之间。[3][4]\n- **第1轨 · 约1:15** 木管乐器隐约奏出一条更柔和的旋律。雷诺·卡普松加入，两位独奏者逐渐汇合，共同奏出一段华彩。留意两件乐器合奏的和弦有多么饱满。[3][4]\n- **第1轨 · 约2:45** 乐队重新占据主导。开头那个严峻的乐思如今有了充分展开的空间，发展成一个分量十足的主题，低音弦乐更为它增添了厚重感。[4]\n- **第1轨 · 约5:30** 循着小提琴与大提琴之间的对答，听两位独奏者如何探索乐队先前奏出的音乐素材。留意当一件乐器担起旋律时，另一件乐器如何自然而然地转为伴奏。[3][4]\n- **第1轨 · 约14:30** 留意标有 *dolce*（柔美地）的抒情第二主题再次出现。先是小提琴歌唱，随后大提琴接过旋律。同样的旋律线条到了较低的音区，便染上了更温暖、更深沉的色彩。[4]\n- **第1轨 · 约17:15** 开头音乐的严峻气质再度占据上风。听两件独奏乐器的声部如何愈发急切，乐队则将这一乐章推向铿锵有力的A小调结尾。[3][4]\n- **第2轨 · 0:00** 圆号的两个音开启了 *行板（Andante）*。管乐随之应答，两位独奏者以八度齐奏进入，奏出一条悠长的D大调旋律。不妨把它们听成一件拥有八根弦的乐器，一同呼吸，一同塑造每一个乐句。[3][5]\n- **第2轨 · 约3:00** 一条更为轻柔、宛如赞美诗的木管旋律引出中段。透过独奏者细腻的装饰音，听听下方和声平稳的行进。[3][5]\n- **第2轨 · 约5:30** 开头的旋律再度响起。留意重音如何在小节线两侧微妙地移位，以及两位演奏者如何一同轻轻收住每个乐句的尾音。[3][5]\n- **第3轨 · 0:00** *不过分活泼的快板（Vivace non troppo）* 以一支灵巧、音符彼此分明的大提琴曲调开始。小提琴接过曲调，乐队则突出了它极富感染力的舞蹈节奏。记住这支曲调，后面它还会多次出现。[3][5]\n- **第3轨 · 约2:30** 留意乐队弦乐声部奏出的一条更宽广、更具气势的旋律。它那舒展大方的气韵，让轻快跳跃的叠部主题再次出现时显得格外俏皮。[5]\n- **第3轨 · 约7:30** 音乐转向A大调。循着兄弟俩愈发活跃的对答，听协奏曲如何不断积蓄动势，最终以三个强有力的和弦收尾。[3][5]",
+          "text": "- **Track 1 · 0:00** The *Allegro* opens with four bars of forceful orchestral declaration. Gautier Capuçon immediately interrupts with an expansive cello solo. Listen to how freely he moves between the instrument's resonant lower register and its singing upper voice. [3][4]\n- **Track 1 · approx. 1:15** The woodwinds suggest a gentler melody. Renaud Capuçon enters, and the two soloists gradually draw together in a shared cadenza. Listen for the extraordinary fullness of their combined chords. [3][4]\n- **Track 1 · approx. 2:45** The orchestra takes command again. The stern opening idea now has room to develop into a substantial theme, with the lower strings giving it considerable weight. [4]\n- **Track 1 · approx. 5:30** Follow the exchange between violin and cello as the soloists explore the orchestral material. Notice how easily one instrument can become the accompaniment while the other carries the melody. [3][4]\n- **Track 1 · approx. 14:30** Listen for the return of the lyrical second theme, marked *dolce*. The violin sings first, followed by the cello. The same melodic contour acquires a warmer, darker complexion in the lower register. [4]\n- **Track 1 · approx. 17:15** The opening music's severity reasserts itself. Listen to the increasing urgency of the solo writing as the orchestra draws the movement towards its emphatic A minor conclusion. [3][4]\n- **Track 2 · 0:00** Two horn notes open the *Andante*. The winds answer, and the soloists enter in octaves with a long D major melody. Try hearing them as a single instrument with eight strings, breathing and shaping each phrase together. [3][5]\n- **Track 2 · approx. 3:00** A quieter, hymn-like woodwind melody introduces the central section. Listen beneath the soloists' delicate embellishments for the steady movement of the underlying harmonies. [3][5]\n- **Track 2 · approx. 5:30** The opening melody returns. Follow the slight shifts of emphasis across the bar lines and the way the two players soften the ends of their phrases together. [3][5]\n- **Track 3 · 0:00** The *Vivace non troppo* begins with a nimble, detached cello tune. The violin takes it up, and the orchestra brings out its infectious dance rhythm. Remember this tune for its many returns. [3][5]\n- **Track 3 · approx. 2:30** Listen for a broader, more imposing melody in the orchestral strings. Its generous sweep makes the little skipping refrain seem even more mischievous when it reappears. [5]\n- **Track 3 · approx. 7:30** The music turns towards A major. Follow the increasingly animated exchanges between the brothers as the concerto gathers momentum and ends with three emphatic chords. [3][5]"
+        },
+        {
+          "source_sha256": "71a44abe783fa460c23dfd0fe8ad0805aa62b093de9a6bbb1d08c291b53a750c",
+          "source": "## 3. 约翰内斯·勃拉姆斯 — E小调第四交响曲，作品98",
+          "text": "## 3. Johannes Brahms — Symphony No. 4 in E minor, Op. 98"
+        },
+        {
+          "source_sha256": "64f45415e9b72c561f3b69101dac2a9ea0f5cb3df17545b05a92b38e59b57978",
+          "source": "这份现场录音由曼弗雷德·霍内克指挥匹兹堡交响乐团，于2021年为 Reference Recordings — FRESH! 录制。",
+          "text": "Manfred Honeck conducts the Pittsburgh Symphony Orchestra in this 2021 live recording for Reference Recordings — FRESH!"
+        },
+        {
+          "source_sha256": "5fb1f73d8b478fab4127bc4c18da7ad8805cbd2e7ce9fd91f71b7ff474b8e1d2",
+          "source": "- **第1轨 · 0:00** *不过分的快板（Allegro non troppo）* 以一连串轻声叹息般的小提琴乐句开始。留意反复出现的下行三度，以及与之呼应的向上跳进。这些小小的音程将成为这一乐章大部分音乐发展的基础。[6][7]\n- **第1轨 · 约2:00** 一种更具进行曲气息的节奏浮现出来，为大提琴那条格外舒展的旋律做了铺垫。听听在高音弦乐流动的音符环绕下，大提琴温暖的音色。[6][7]\n- **第1轨 · 约7:30** 留意开头的小提琴旋律如何循路归来。勃拉姆斯将那些熟悉的音程拉长，让每个音持续得更久。在原来的律动重新清晰起来之前，旋律的回归仿佛让时间悬停了片刻。[6][7]\n- **第1轨 · 约11:15** 开头的音乐素材迸发出巨大的力量。听那些下行音程如何贯穿整个乐队，弦乐愈发躁动不安，铜管则一路推进，直抵最后的E小调和弦。[6][7]\n- **第2轨 · 0:00** *中庸的行板（Andante moderato）* 以一声肃穆的圆号召唤开场。听单簧管如何在弦乐轻柔的拨奏之上，接过那条带有古老韵味的弗里几亚调式旋律，再留意和声如何逐渐转暖，进入E大调。[6][7]\n- **第2轨 · 约3:15** 大提琴展开一条宽广而温柔的旋律。听高音弦乐如何以持续的和声将它环绕，让开头那从容有度的步伐变得格外亲切动人。[6][7]\n- **第2轨 · 约8:15** 抒情的弦乐旋律再度响起，乐队的音响也更加丰厚。循着旋律下方内声部的流动，听乐章临近宁静的结尾时，乐声如何渐渐退去。[6][7]\n- **第3轨 · 0:00** *欢快的快板（Allegro giocoso）* 在C大调中骤然迸发。留意短笛明亮而锐利的音色、低音巴松管在低声部的深沉支撑，以及三角铁那一听便能辨认的闪亮声响。强劲的二拍子节奏赋予音乐一种让身体也随之跃动的旺盛活力。[6][7]\n- **第3轨 · 约3:15** 音乐的步伐短暂放缓，进入一段以圆号为主的柔和乐段。在开头的节奏再度奔涌而来之前，尽情感受这份突如其来的开阔感。[6][7]\n- **第4轨 · 0:00** *充满力量与激情的快板（Allegro energico e passionato）* 以木管与铜管奏出的八个气势雄伟的和弦开始，长号也在这里首次出现在这部交响曲中。数一数这八个小节。它们构成了一首帕萨卡利亚舞曲的基础，整首舞曲包含三十个变奏和一个尾声。[6][8]\n- **第4轨 · 约2:50** 乐队的织体骤然变得稀薄，只留下一条孤独的长笛旋律。在接下来的几个变奏中，留意音乐如何转入E大调，以及长号庄严而交融得极为优美的音响。在这份出人意料的静谧之下，八小节的基本型依然延续着。[6][8]\n- **第4轨 · 约5:50** 开头的和弦再度有力地响起，这一次伴随着流动的弦乐。循着余下几个变奏中愈发密集、迅疾的音乐律动，在约8:45进入尾声。整部交响曲毫不妥协地在E小调中结束。[7][8]",
+          "text": "- **Track 1 · 0:00** The *Allegro non troppo* begins with a chain of gently sighing violin phrases. Listen for the recurring falling thirds and the answering upward leaps. These small intervals will supply much of the movement's musical argument. [6][7]\n- **Track 1 · approx. 2:00** A more martial rhythm emerges, preparing a wonderfully expansive melody in the cellos. Follow the warmth of their sound beneath the surrounding movement of the upper strings. [6][7]\n- **Track 1 · approx. 7:30** Listen for the opening violin melody finding its way home. Brahms stretches its familiar intervals into longer notes, making the return feel suspended in time before the original pulse becomes clear again. [6][7]\n- **Track 1 · approx. 11:15** The opening material acquires tremendous force. Listen for the falling intervals driving through the orchestra as the strings become increasingly restless and the brass presses towards the final E minor chords. [6][7]\n- **Track 2 · 0:00** The *Andante moderato* opens with an austere horn call. Listen to the clarinets taking up its ancient-sounding Phrygian melody over softly plucked strings, then notice how the harmony gradually warms into E major. [6][7]\n- **Track 2 · approx. 3:15** The cellos unfold a broad, tender melody. Listen to the higher strings surrounding it with sustained harmony, transforming the measured tread of the opening into something remarkably intimate. [6][7]\n- **Track 2 · approx. 8:15** The lyrical string melody returns with greater orchestral richness. Follow the inner voices moving underneath it and the gradual withdrawal of sound as the movement approaches its quiet conclusion. [6][7]\n- **Track 3 · 0:00** The *Allegro giocoso* bursts into C major. Listen for the bright edge of the piccolo, the deep reinforcement of the contrabassoon and the unmistakable sparkle of the triangle. The emphatic two-beat rhythm gives the music its exuberant physical energy. [6][7]\n- **Track 3 · approx. 3:15** The pace briefly relaxes for a gentler passage featuring the horns. Enjoy the sudden spaciousness before the opening rhythm comes charging back. [6][7]\n- **Track 4 · 0:00** The *Allegro energico e passionato* begins with eight imposing wind and brass chords, including the symphony's first appearance of the trombones. Count the eight bars. This is the foundation of a passacaglia comprising thirty variations and a coda. [6][8]\n- **Track 4 · approx. 2:50** The orchestral texture thins dramatically for a solitary flute melody. Listen through the following variations for the change into E major and the solemn, beautifully blended sound of the trombones. The eight-bar pattern continues beneath this unexpected stillness. [6][8]\n- **Track 4 · approx. 5:50** The opening chords return with renewed force, now accompanied by moving strings. Follow the accelerating activity through the remaining variations and into the coda at approximately 8:45. The symphony closes uncompromisingly in E minor. [7][8]"
+        },
+        {
+          "source_sha256": "d3139efa9eb212e63b381f2922926497f514c50740b039c38ed19596a27e06f3",
+          "source": "## 参考来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "6ac2e65dc413fbd434a5b96a5cbd53f5967c4a08575c8bc78b59ccc7728937b3",
+          "source": "[1] 凯利·迪恩·汉森，[《学院节庆序曲》，作品80 — 聆听指南](https://www.scribd.com/document/358431487/The-Academic-Festival-Overture)。",
+          "text": "[1] Kelly Dean Hansen, [Academic Festival Overture, Op. 80 — Listening Guide](https://www.scribd.com/document/358431487/The-Academic-Festival-Overture)."
+        },
+        {
+          "source_sha256": "f42d72565ec04d412b618ff090c0659fcb70ca81c9e4eec540972a43fb22896f",
+          "source": "[2] 洛杉矶爱乐乐团，[《学院节庆序曲》](https://www.laphil.com/works/academic-festival-overture)。",
+          "text": "[2] Los Angeles Philharmonic, [Academic Festival Overture](https://www.laphil.com/works/academic-festival-overture)."
+        },
+        {
+          "source_sha256": "4d82990b68fe39a5f4541924855518788d4ca303bb5d51e09d2c214841c08311",
+          "source": "[3] 波士顿交响乐团，[勃拉姆斯 — 《双重协奏曲》](https://www.bso.org/works/brahms-double-concerto)。",
+          "text": "[3] Boston Symphony Orchestra, [Brahms — Double Concerto](https://www.bso.org/works/brahms-double-concerto)."
+        },
+        {
+          "source_sha256": "a36f003bf9f7377e5f772e7cde769147473289f0083de47ea42745a21421b165",
+          "source": "[4] 詹姆斯·赫波科斯基，[勃拉姆斯 — 《第一交响曲》与《双重协奏曲》，卡内基音乐厅讲座](https://jameshepokoski.com/wp-content/uploads/2019/04/2003-Carnegie-Hall-Brahms-Symphony-1-Double-Concerto.pdf)。",
+          "text": "[4] James Hepokoski, [Brahms — Symphony No. 1 and Double Concerto, Carnegie Hall lecture](https://jameshepokoski.com/wp-content/uploads/2019/04/2003-Carnegie-Hall-Brahms-Symphony-1-Double-Concerto.pdf)."
+        },
+        {
+          "source_sha256": "b7a0745fd8a7ec532597cd2de5add43c19c90f76b3ecd6c6df532e0807fb71f6",
+          "source": "[5] 洛杉矶爱乐乐团，[《双重协奏曲》](https://www.laphil.com/works/double-concerto)。",
+          "text": "[5] Los Angeles Philharmonic, [Double Concerto](https://www.laphil.com/works/double-concerto)."
+        },
+        {
+          "source_sha256": "095e1f974fb1ade9f856c820782f7de06445e17497a494a37885306cfabd4e35",
+          "source": "[6] 克利夫兰管弦乐团，[勃拉姆斯 — 《第四交响曲》](https://www.clevelandorchestra.com/works/brahms-symphony-no-4)。",
+          "text": "[6] The Cleveland Orchestra, [Brahms — Symphony No. 4](https://www.clevelandorchestra.com/works/brahms-symphony-no-4)."
+        },
+        {
+          "source_sha256": "ce07f52627aa2c94d05ffd5e60a534497b062b9e915a9b9d20572958bd4e0016",
+          "source": "[7] 圣路易斯交响乐团，[勃拉姆斯的《第四交响曲》](https://slso.org/program-notes-brahms-fourth-symphony/)。",
+          "text": "[7] St. Louis Symphony Orchestra, [Brahms' Fourth Symphony](https://slso.org/program-notes-brahms-fourth-symphony/)."
+        },
+        {
+          "source_sha256": "c70d8f7af46455c7be05059b24e7037e5ec5427bd13ca37ec0cf40823b35c301",
+          "source": "[8] 麻省理工学院开放式课程，[勃拉姆斯，E小调第四交响曲，第四乐章 — 聆听指南](https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-10-recitation-10b-listening-reading-goetjen/)。",
+          "text": "[8] MIT OpenCourseWare, [Brahms, Symphony No. 4 in E minor, Movement 4 — Listening Guide](https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-10-recitation-10b-listening-reading-goetjen/)."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "dc1ee265d367291eeaab50faacd04634f6317ecdac512c36ea08a9210418f9b0",
+      "origin": "authored_from_english_sources"
+    },
+    "selection.md": {
+      "source_sha256": "6c708c637f379340c3e181f6c7765f7f4a43870e1d6fe87a0c0ca542f0adc97b",
+      "blocks": [
+        {
+          "source_sha256": "ddae4832396bba069946678548096c153b7a60b67521b517b8b048486157236d",
+          "source": "聆听勃拉姆斯的一大乐趣，就是听一个似乎只属于某件乐器的乐思，如何渐渐感染整个乐团。赫伯特·布隆斯泰特指挥莱比锡布商大厦管弦乐团录制的《学院节庆序曲》，让人特别容易听清这一变化的过程。低调的开场透着一丝顽皮，等到弦乐和铜管也加入进来凑热闹时，不妨留神听听巴松管。杰弗里·莫利纽克斯格外欣赏这场演奏洋溢的青春活力，而《今日古典》则特别称道它的温暖与清晰。随着欢庆的气氛愈发热烈，你就能听出这几样长处兼而有之的妙处。莱比锡乐团丰厚的弦乐为这场庆典增添了十足的分量，巴松管开的玩笑却依然听得一清二楚。玛琳·阿尔索普处理起节奏来还要俏皮几分，但听布隆斯泰特让那个安静的开场一路发展得如此恢宏，实在是这首作品里少有的快意。",
+          "text": "One of the pleasures of listening to Brahms is hearing how an idea that seems to belong to a single instrument gradually takes hold of the whole orchestra. Herbert Blomstedt’s recording of the Academic Festival Overture with the Leipzig Gewandhaus Orchestra makes that transformation especially easy to follow. There’s a hint of mischief in the subdued opening, and it’s worth keeping an ear on the bassoons as the strings and brass join in the fun. Geoffrey Molyneux delights in the performance’s youthful exuberance, while Classics Today singles out its warmth and clarity. You can hear the virtues of that combination as the festivities gather momentum. The rich Leipzig strings give the celebration considerable weight, yet the bassoons can still make their jokes heard. Marin Alsop brings a little more cheek to the rhythms, but few things are as satisfying here as hearing just how grand Blomstedt lets that quiet opening become."
+        },
+        {
+          "source_sha256": "20feeec99cb40f9a8f541c471e970f1c56b2629bfe53848d2b4b7a822ad24e88",
+          "source": "听《A小调双重协奏曲》的乐趣，在于听两个个性鲜明的声音如何找到一同歌唱的方式。安德鲁·克莱门茨描述了戈蒂耶·卡普松开场的大提琴独奏如何渐渐将哥哥雷诺的小提琴和整个乐团引入它的情感世界。在郑明勋指挥的古斯塔夫·马勒青年管弦乐团伴奏下，兄弟俩有充分的余地展开詹姆斯·因弗恩如此欣赏的那种自在对话。相比之下，在雅科夫·克赖茨贝格的指挥下，尤莉娅·菲舍尔和丹尼尔·米勒-肖特把第一乐章处理得更为紧凑。卡普松兄弟演奏得稍稍从容一些，到了慢乐章，便能听出这样处理的好处。两位独奏家仿佛连呼吸都融为一体，你却依然能分辨出两件乐器各自的音色质感。",
+          "text": "In the Double Concerto in A minor, the pleasure lies in hearing two distinctive voices discover how to sing together. Andrew Clements describes how Gautier Capuçon’s opening cello solo gradually draws his brother Renaud’s violin and the orchestra into its expressive world. With Myung-Whun Chung conducting the Gustav Mahler Youth Orchestra, the brothers have room to exercise the conversational freedom James Inverne so admires. Julia Fischer and Daniel Müller-Schott give the first movement a tighter shape under Yakov Kreizberg. The reward for taking a little more time with the Capuçons comes in the slow movement, when you can still pick out the grain of each instrument’s sound even as the two soloists seem to breathe as one."
+        },
+        {
+          "source_sha256": "d8f86474012e0373ea29199153d53abe136790cac4ad556417353c04a870578e",
+          "source": "曼弗雷德·霍内克与匹兹堡交响乐团的演奏，让人从《E小调第四交响曲》的第一个音起，就想这样细细聆听。埃里克·利维提醒听众留意霍内克如何在这个音上稍作停留，让开头的旋律带上了一丝迟疑。利维还指出，终乐章开始不久，音量便有一次出人意料的增强。不妨听听这股升势多早就开始营造紧张感，再随着同一音型的反复出现，听听乐团的音色如何变换。卡洛斯·克莱伯则以更为直接、一气呵成的气势，带你听完整部交响曲。霍内克的指挥手法更容易听出来，而这恰恰是这版录音如此值得反复聆听的原因。一旦知道音乐将走向何方，你就能听出，重音的一次变化多早就开始将音乐引向那里。",
+          "text": "Manfred Honeck and the Pittsburgh Symphony Orchestra invite you to listen just as closely to the very first note of the Fourth Symphony in E minor. Erik Levi draws attention to the way Honeck lingers over it, letting a shade of hesitation into the opening melody. Levi also points out an unexpected swell in volume early in the finale. Listen for how soon that surge begins to build tension, then follow the changing orchestral colours as the same pattern returns. Carlos Kleiber carries you through the symphony with a more direct sweep. Honeck’s hand is easier to hear, and that’s precisely what makes this recording so rewarding to revisit. Once you know where the music is heading, you can hear how early a single change of emphasis begins to steer it there."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "f8eea50e99baf44d4a18d59c528b936c75070a52065bee72d808f2974bf4fe30",
+      "origin": "authored_from_english_sources"
+    }
+  },
+  "concert_id": "2026-02-19-best-of-brahms"
+}

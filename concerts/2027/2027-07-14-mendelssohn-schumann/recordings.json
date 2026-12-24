@@ -1,0 +1,1192 @@
+{
+  "researched_at": "2026-10-14T12:15:03+00:00",
+  "program_hash": "1d305e559c4318e4",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "Felix Mendelssohn Bartholdy",
+        "work": "Calm Sea and Prosperous Voyage / Meeresstille und glückliche Fahrt",
+        "version": "完整管弦乐音乐会序曲，通常演奏的出版修订稿。",
+        "movements": [
+          "Meeresstille",
+          "Glückliche Fahrt"
+        ],
+        "typical_duration_min": [
+          11,
+          14
+        ],
+        "version_notes": "1828年初稿此后经过修订；Chandos册页标注1834年修订。上述两项是同一首序曲的相连段落，发行时可能合为一轨，也可能分成两轨；分轨数量不能作为完整性标准。2027年现场采用的具体版本与低音乐器配置尚未注明，以下选择不代表已核实与现场使用同一版谱。",
+        "duration_evidence": {
+          "range_min": 12,
+          "range_max": 13,
+          "source": {
+            "title": "Mendelssohn: Overture Meeresstille und glückliche Fahrt — Program Notes",
+            "url": "https://sheetmusicinternational.com/program-notes/mendelssohn-felix-1809-1847-overture-overture-meeresstille-und-gluckliche-fahrt-op27-orchestra-707",
+            "verified": true
+          }
+        },
+        "duration_notes": "来源给出的通常时长为12—13分钟；11—14分钟是用于核对完整演奏的较宽参考范围，不是删节判定线。",
+        "identity_source": {
+          "title": "Mendelssohn in Birmingham, Volume 5 — official booklet",
+          "url": "https://www.chandos.net/chanimages/Booklets/CH5235.pdf"
+        },
+        "selection_notes": "已优先检索BBC Building a Library及Gramophone比较性材料，但未能核实专门比较本曲众多录音的专业综述。以下只排名具有两家不同专业刊物、且明确评价这段具体录音的版本；排序是依据评论作出的适配判断，不是综述冠军榜，也不是我完整试听后的结论。",
+        "live_version": {
+          "status": "unknown",
+          "reason": "official programme does not state an exact live version"
+        },
+        "structure": {
+          "kind": "sectioned"
+        },
+        "structure_required": true,
+        "selection_policy": "prelisten-identity-v1"
+      },
+      "candidates": [
+        {
+          "conductor": "Edward Gardner",
+          "orchestra": "City of Birmingham Symphony Orchestra",
+          "soloists": [],
+          "label": "Chandos",
+          "catalogue_no": "CHSA 5235",
+          "recorded": "2014-02-15至2014-02-16",
+          "venue": "Town Hall, Birmingham, England",
+          "release_title": "Mendelssohn in Birmingham, Volume 5: Overtures",
+          "why": "综合Sillitoe对本曲细微处理与音色呈现的赞赏，以及Hodgson对幽静引子和录音细节的评价，我把它排在Gardiner之前：它最均衡地兼顾静止中的不安、启航的推动力与温暖而清楚的声音。反复听时，可以沿着低声部的支撑、逐渐活跃的织体和结尾定音鼓，理解情绪如何从停滞发展到抵港的释放。取舍是少了Gardiner近乎悬空的无揉弦色彩，也没有Abbado那么悠长的沉思空间。",
+          "sources": [
+            {
+              "title": "Mendelssohn Overtures — CHSA5235",
+              "url": "https://www.musicweb-international.com/classrev/2019/Aug/Mendelssohn_overtures_CHSA5235.htm",
+              "publication": "MusicWeb International",
+              "critic": "Stuart Sillitoe",
+              "kind": "review",
+              "judgement": "以Abbado为参照，特别赞赏本曲富于细微变化的处理和显现出来的音色，并肯定整体动力与录音。"
+            },
+            {
+              "title": "Mendelssohn in Birmingham, Volume 5 – Eight Overtures",
+              "url": "https://www.classicalsource.com/cd/mendelssohn-in-birmingham-volume-5-eight-overtures-cbso-edward-gardner-chandos/",
+              "publication": "The Classical Source",
+              "critic": "Antony Hodgson",
+              "kind": "review",
+              "judgement": "认为本曲幽静引子处理敏感，结尾定音鼓效果鲜明；肯定乐团温暖音质与录音声学。"
+            },
+            {
+              "title": "Mendelssohn in Birmingham, Volume 5 — 官方说明书",
+              "url": "https://www.chandos.net/chanimages/Booklets/CH5235.pdf",
+              "publication": "Chandos",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "列明唱片编号、演奏者、本曲录音日期与场地，以及两个连续段落的分轨。"
+            }
+          ],
+          "completeness_risk": "低。必须连续播放第7、8轨；只播放4:03的Meeresstille或7:43的Glückliche Fahrt均不完整。说明书标示全曲11:48，两个分轨标示相加为11:46，存在两秒的索引或标时差异。",
+          "spotify_queries": [
+            "Mendelssohn Gardner Birmingham Meeresstille",
+            "Mendelssohn in Birmingham Volume 5",
+            "Gardner Calm Sea Prosperous Voyage"
+          ],
+          "professional_sources": [
+            "MusicWeb International",
+            "The Classical Source"
+          ]
+        },
+        {
+          "conductor": "John Eliot Gardiner",
+          "orchestra": "London Symphony Orchestra",
+          "soloists": [],
+          "label": "LSO Live",
+          "catalogue_no": "LSO0775",
+          "recorded": "2014-10-02现场；乐团唱片目录另记2014-10-03补录",
+          "venue": "Barbican Hall, London, England",
+          "release_title": "Mendelssohn: Symphony No. 5 'Reformation'; Ruy Blas; Calm Sea and Prosperous Voyage",
+          "why": "我把它排在Abbado之前，主要依据Wright对两版的直接比较：他认为Gardiner的木管更生动，航程更有冲力，抵港时的小号与定音鼓也更清脆，最终在本曲选择Gardiner。Levi与Thompson又都赞赏开头少用揉弦的弦乐，使你能把静止听成困境，并追踪长笛带来的第一阵风如何改变整个音乐的运动。取舍是Barbican声音较干，Wright对强奏音质有所保留，Thompson则觉得结尾的喜悦略受克制，因此总体平衡仍让位于Gardner。",
+          "sources": [
+            {
+              "title": "Mendelssohn — Symphony No.5; Ruy Blas; Calm Sea and Prosperous Voyage",
+              "url": "https://www.classical-music.com/reviews/orchestral/mendelssohn-0-2",
+              "publication": "BBC Music Magazine",
+              "critic": "Erik Levi",
+              "kind": "review",
+              "judgement": "特别赞赏本曲开头无揉弦弦乐的迷人效果，认为它揭示了Mendelssohn配器的听觉想象力。"
+            },
+            {
+              "title": "Mendelssohn — LSO0775",
+              "url": "https://www.musicweb-international.com/classrev/2015/May/Mendelssohn_sy5_LSO0775.htm",
+              "publication": "MusicWeb International",
+              "critic": "Simon Thompson",
+              "kind": "review",
+              "judgement": "赞赏静止段落的戏剧性、长笛进入后的持续推进；认为结尾的欢欣略受少揉弦处理限制。"
+            },
+            {
+              "title": "Mendelssohn — LSO0775, second review",
+              "url": "https://www.musicweb-international.com/classrev/2015/Jul/Mendelssohn_sy5_LSO0775.htm",
+              "publication": "MusicWeb International",
+              "critic": "Leslie Wright",
+              "kind": "review",
+              "judgement": "直接比较Abbado，最终在本曲偏爱Gardiner的木管、航行活力与清脆结尾，同时保留对录音强奏质感的批评。"
+            },
+            {
+              "title": "Mendelssohn: Symphony No.5 'Reformation' — 官方发行页",
+              "url": "https://lsolive.lso.co.uk/collections/all-products/products/lso0775-mendelssohn",
+              "publication": "LSO Live",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认演奏者、唱片编号、曲目与2014年Barbican录音。"
+            },
+            {
+              "title": "LSO Discography, January 2025 — entry 2520",
+              "url": "https://londonso-assets.s3.amazonaws.com/uploads/2025/01/LSO-Discography-January-2025.pdf#page=1099",
+              "publication": "London Symphony Orchestra",
+              "critic": "Philip Stuart（目录编纂）",
+              "kind": "identity",
+              "judgement": "将本曲与LSO0775对应，并列出2014年10月2至3日现场及后续补录。"
+            }
+          ],
+          "completeness_risk": "低。第2轨包含完整序曲，约11:48；不要将专辑中《宗教改革》交响曲的四个乐章算入本曲。",
+          "spotify_queries": [
+            "Mendelssohn Gardiner Calm Sea LSO",
+            "Gardiner Meeresstille glückliche Fahrt",
+            "Mendelssohn Reformation Gardiner 2015"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "MusicWeb International"
+          ]
+        },
+        {
+          "conductor": "Claudio Abbado",
+          "orchestra": "London Symphony Orchestra",
+          "soloists": [],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "423 104-2",
+          "recorded": "1986-11-27至1986-11-29",
+          "venue": "All Saints' Church, Tooting, London, England",
+          "release_title": "Mendelssohn: Overtures",
+          "why": "这是更适合细听开头和声悬置与长线呼吸的选择：Moore赞赏《平静的海》开篇的幽深气氛及录音的平衡、空间与细节，Wright也特别肯定其长笛和丰润弦乐。它的较宽速度提供了理解静止如何积蓄张力的另一种路径，但Wright认为Gardiner的木管对话和航程更鲜活，并指出Abbado结尾定音鼓偏轰响。综合这些分歧，我把它放在第三，作为前两版之外富有沉思感的对照，而非以较慢速度换取清晰的首选。",
+          "sources": [
+            {
+              "title": "Mendelssohn: Overtures — Deutsche Grammophon",
+              "url": "https://musicwebinternational.com/2025/11/mendelssohn-overtures-deutsche-grammophon/",
+              "publication": "MusicWeb International",
+              "critic": "Ralph Moore",
+              "kind": "review",
+              "judgement": "赞赏本曲开头的幽深气氛，并认为整套录音平衡优秀、富有空间感且细节丰富。"
+            },
+            {
+              "title": "Mendelssohn — LSO0775, comparison with Abbado",
+              "url": "https://www.musicweb-international.com/classrev/2015/Jul/Mendelssohn_sy5_LSO0775.htm",
+              "publication": "MusicWeb International",
+              "critic": "Leslie Wright",
+              "kind": "review",
+              "judgement": "赞赏Abbado的平静段落、长笛与丰润弦乐，但认为定音鼓偏轰响，最终在本曲选择Gardiner。"
+            },
+            {
+              "title": "LSO Discography, January 2025 — entry 1443",
+              "url": "https://londonso-assets.s3.amazonaws.com/uploads/2025/01/LSO-Discography-January-2025.pdf#page=781",
+              "publication": "London Symphony Orchestra",
+              "critic": "Philip Stuart（目录编纂）",
+              "kind": "identity",
+              "judgement": "确认本曲录于1986年11月27至29日All Saints, Tooting，并对应DG 423 104-2。"
+            }
+          ],
+          "completeness_risk": "低。完整序曲合为一轨，约13:08；也收入DG 471 467-2交响曲与序曲合集，同一录音的较长时长不表示增加了乐章。",
+          "spotify_queries": [
+            "Mendelssohn Abbado Meeresstille",
+            "Mendelssohn Overtures Abbado London Symphony",
+            "Abbado Calm Sea Prosperous Voyage"
+          ],
+          "professional_sources": [
+            "MusicWeb International"
+          ]
+        }
+      ],
+      "leads": [],
+      "policy_research": {
+        "policy": "prelisten-identity-v1",
+        "at": "2026-10-15T22:08:17+00:00",
+        "outcome": "refreshed"
+      },
+      "policy_research_history": [
+        {
+          "policy": "prelisten-identity-v1",
+          "at": "2026-10-15T22:08:17+00:00",
+          "prior_research": {
+            "spec": {
+              "composer": "Felix Mendelssohn",
+              "work": "Calm Sea and Prosperous Voyage / Meeresstille und glückliche Fahrt，D大调，Op.27，MWV P5",
+              "version": "完整管弦乐音乐会序曲；现场采用的具体版次未公布，预听暂按通行修订谱。",
+              "movements": [
+                "Meeresstille",
+                "Glückliche Fahrt"
+              ],
+              "typical_duration_min": [
+                11,
+                14
+              ],
+              "version_notes": "这是连续演奏的一首序曲，两部分可能合为一轨，也可能分轨。1828年初稿后来经过修订；Chandos所录通行谱标作1834年修订。不能将单独约4分钟的Meeresstille误作全曲，也不要混入贝多芬同名合唱作品Op.112。",
+              "sources": [
+                {
+                  "title": "Mendelssohn & Schumann — concert programme",
+                  "url": "https://aucklandphil.nz/concert/mendelssohn-schumann/"
+                },
+                {
+                  "title": "Mendelssohn in Birmingham, Volume 5 — booklet",
+                  "url": "https://www.chandos.net/chanimages/Booklets/CH5235.pdf"
+                }
+              ]
+            },
+            "candidates": [],
+            "leads": [
+              {
+                "conductor": "Claudio Abbado",
+                "orchestra": "London Symphony Orchestra",
+                "soloists": [],
+                "label": "Deutsche Grammophon",
+                "catalogue_no": "423 104-2",
+                "recorded": "1986-11-28",
+                "venue": "All Saints' Church, London, England",
+                "release_title": "Mendelssohn: Overtures",
+                "why": "值得继续核验的传统乐队录音线索，尤其适合与Gardner比较开端的静止感及弦乐音色。现有直接核读的本曲评价主要来自MusicWeb，按选版规定不足以支持入选；这里不作演绎排名或声效优劣断言。",
+                "sources": [
+                  {
+                    "title": "Mendelssohn Overtures / Abbado",
+                    "url": "https://www.deutschegrammophon.com/en/catalogue/products/mendelssohn-overtures-abbado-1095",
+                    "publication": "Deutsche Grammophon",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "确认专辑、乐团、指挥及423104发行身份。"
+                  },
+                  {
+                    "title": "Mendelssohn: Symphonies & Overtures — track metadata",
+                    "url": "https://www.prestomusic.com/classical/products/7931094--mendelssohn-symphonies-overtures",
+                    "publication": "Presto Music",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "仅用曲目元数据确认同一录音的日期、场地及约13分08秒时长，不将零售页评论摘录计入双刊门槛。"
+                  }
+                ],
+                "completeness_risk": "低。完整序曲约13分08秒；不同再版封面或目录号不代表不同演出。",
+                "spotify_queries": [
+                  "Mendelssohn Abbado Calm Sea",
+                  "Mendelssohn Overtures Abbado London Symphony"
+                ],
+                "what_is_unverified": "尚未直接核读两家合格专业刊物针对这次录音中本曲的评价，因此不排名。"
+              },
+              {
+                "conductor": "Edward Gardner",
+                "orchestra": "City of Birmingham Symphony Orchestra",
+                "soloists": [],
+                "label": "Chandos",
+                "catalogue_no": "CHSA 5235",
+                "recorded": "2014-02-15至2014-02-16",
+                "venue": "Town Hall, Birmingham, England",
+                "release_title": "Mendelssohn in Birmingham, Volume 5: Overtures",
+                "why": "这是本曲此次核验中唯一满足双刊评论与录音身份要求的入选，不能据此宣称它胜过所有其他录音。Hodgson与Manheim的评论共同支持它兼有沉静开端、推进力和清楚的器乐细节；据此，我把它作为追踪“停滞—起风—航行—抵港”发展过程的首选，尤其留意定音鼓怎样参与结尾。取舍是Gardner整体较强健、直接；这不是我完整试听后的判断。",
+                "sources": [
+                  {
+                    "title": "Mendelssohn in Birmingham, Volume 5 — Eight Overtures",
+                    "url": "https://www.classicalsource.com/cd/mendelssohn-in-birmingham-volume-5-eight-overtures-cbso-edward-gardner-chandos/",
+                    "publication": "The Classical Source",
+                    "critic": "Antony Hodgson",
+                    "kind": "review",
+                    "judgement": "肯定本曲安静引子的敏感处理，并指出定音鼓细节清楚、接近结尾的独奏格外醒目。"
+                  },
+                  {
+                    "title": "Mendelssohn in Birmingham, Vol. 5: Overtures",
+                    "url": "https://www.allmusic.com/album/mendelssohn-in-birmingham-vol-5-overtures-mw0003274860",
+                    "publication": "AllMusic",
+                    "critic": "James Manheim",
+                    "kind": "review",
+                    "judgement": "赞赏推进力，特别推荐本曲沉静的处理；同时认为录音场地的声学条件并非特别出众。"
+                  },
+                  {
+                    "title": "CHSA 5235 — recording details",
+                    "url": "https://www.chandos.net/products/catalogue/CHSA%205235",
+                    "publication": "Chandos",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "确认演出者、目录号、本曲录音日期、场地及连续两部分的完整收录。"
+                  }
+                ],
+                "completeness_risk": "低。须连续播放Meeresstille与Glückliche Fahrt两轨，合计约11分48秒；只播放第一轨是不完整的。",
+                "spotify_queries": [
+                  "Mendelssohn Gardner Meeresstille",
+                  "Mendelssohn Birmingham Volume 5 Overtures"
+                ],
+                "professional_sources": [],
+                "what_is_unverified": "only 0 professional publication(s) with a working link (none); 2 required"
+              }
+            ],
+            "attempts": [
+              {
+                "tier": "lead",
+                "rank": 1,
+                "candidate": "Claudio Abbado / London Symphony Orchestra / Deutsche Grammophon",
+                "status": "insufficient",
+                "failures": [],
+                "warnings": [
+                  "coverage map does not account for each selected track exactly once",
+                  "unverified lead (尚未直接核读两家合格专业刊物针对这次录音中本曲的评价，因此不排名。): must be confirmed from a cited source"
+                ],
+                "evidence": {
+                  "verdict": "unknown",
+                  "findings": "DG目录与LSO官方录音目录支持这是所求的Abbado／伦敦交响乐团录音；Presto明确列出1986年11月28日、All Saints Church及13:08，Spotify的1985发行日期不能据此判为另一演出。所选第3轨在Spotify列为13:04的完整Op.27／MWV P5，覆盖映射应为该轨一次包含Meeresstille→Glückliche Fahrt，两部分无需重复计轨。Chandos册页确认1834修订版及两部分顺序，但不能证明Abbado采用的具体谱本，而奥克兰爱乐节目页也未公布现场版次，因此版本一致性仍无法确认。两家合格专业刊物针对这次录音中本曲的评价亦未核实，不能据此支持入选或排名。",
+                  "sources": [
+                    {
+                      "title": "Deutsche Grammophon — Mendelssohn Overtures / Abbado",
+                      "url": "https://www.deutschegrammophon.com/en/catalogue/products/mendelssohn-overtures-abbado-1095"
+                    },
+                    {
+                      "title": "LSO Discography — November 1986 sessions and DG 423 104",
+                      "url": "https://londonso-assets.s3.amazonaws.com/uploads/2025/01/LSO-Discography-January-2025.pdf"
+                    },
+                    {
+                      "title": "Presto Music — Mendelssohn: Symphonies & Overtures",
+                      "url": "https://www.prestomusic.com/classical/products/7931094--mendelssohn-symphonies-overtures"
+                    },
+                    {
+                      "title": "Spotify — Mendelssohn: Overtures",
+                      "url": "https://open.spotify.com/album/6HBkTbJKYdw5sSJSsVbBId"
+                    },
+                    {
+                      "title": "Chandos CHSA 5235 — booklet",
+                      "url": "https://www.chandos.net/chanimages/Booklets/CH5235.pdf"
+                    },
+                    {
+                      "title": "Auckland Philharmonia — Mendelssohn & Schumann",
+                      "url": "https://aucklandphil.nz/concert/mendelssohn-schumann/"
+                    }
+                  ]
+                },
+                "search_expanded": false
+              },
+              {
+                "tier": "lead",
+                "rank": 2,
+                "candidate": "Edward Gardner / City of Birmingham Symphony Orchestra / Chandos",
+                "status": "reject",
+                "failures": [
+                  "this recording was not found among the expanded Spotify results"
+                ],
+                "warnings": null,
+                "evidence": null,
+                "search_expanded": true
+              }
+            ]
+          }
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Edward Gardner / City of Birmingham Symphony Orchestra / Chandos",
+        "why": "综合Sillitoe对本曲细微处理与音色呈现的赞赏，以及Hodgson对幽静引子和录音细节的评价，我把它排在Gardiner之前：它最均衡地兼顾静止中的不安、启航的推动力与温暖而清楚的声音。反复听时，可以沿着低声部的支撑、逐渐活跃的织体和结尾定音鼓，理解情绪如何从停滞发展到抵港的释放。取舍是少了Gardiner近乎悬空的无揉弦色彩，也没有Abbado那么悠长的沉思空间。",
+        "sources": [
+          {
+            "title": "Mendelssohn Overtures — CHSA5235",
+            "url": "https://www.musicweb-international.com/classrev/2019/Aug/Mendelssohn_overtures_CHSA5235.htm",
+            "publication": "MusicWeb International",
+            "critic": "Stuart Sillitoe",
+            "kind": "review",
+            "judgement": "以Abbado为参照，特别赞赏本曲富于细微变化的处理和显现出来的音色，并肯定整体动力与录音。"
+          },
+          {
+            "title": "Mendelssohn in Birmingham, Volume 5 – Eight Overtures",
+            "url": "https://www.classicalsource.com/cd/mendelssohn-in-birmingham-volume-5-eight-overtures-cbso-edward-gardner-chandos/",
+            "publication": "The Classical Source",
+            "critic": "Antony Hodgson",
+            "kind": "review",
+            "judgement": "认为本曲幽静引子处理敏感，结尾定音鼓效果鲜明；肯定乐团温暖音质与录音声学。"
+          },
+          {
+            "title": "Mendelssohn in Birmingham, Volume 5 — 官方说明书",
+            "url": "https://www.chandos.net/chanimages/Booklets/CH5235.pdf",
+            "publication": "Chandos",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "列明唱片编号、演奏者、本曲录音日期与场地，以及两个连续段落的分轨。"
+          }
+        ],
+        "accepted_under": "owner-standard-20261006",
+        "album": {
+          "id": "4klsdA5aGGO9KZAOcbahUH",
+          "name": "Mendelssohn in Birmingham, Vol. 3",
+          "release_date": "2015-02-01",
+          "artists": [
+            "Felix Mendelssohn",
+            "Edward Gardner",
+            "City Of Birmingham Symphony Orchestra",
+            "Sophie Bevan",
+            "Mary Bevan",
+            "Benjamin Hulett",
+            "City of Birmingham Symphony Orchestra Chorus"
+          ],
+          "url": "https://open.spotify.com/album/4klsdA5aGGO9KZAOcbahUH"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:1BPGclkUfYjyjaXLjs6xW7",
+            "name": "Meeresstill und glückliche Fahrt (Calm Sea and Prosperous Voyage), Op. 27: I. Meersstille. Adagio (Revised 1834)",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 245906,
+            "artists": [
+              "Felix Mendelssohn",
+              "City Of Birmingham Symphony Orchestra",
+              "Edward Gardner"
+            ]
+          },
+          {
+            "uri": "spotify:track:4tIeaJlaPcssOeYaaIyxNl",
+            "name": "Meeresstill und glückliche Fahrt (Calm Sea and Prosperous Voyage), Op. 27: II. Glückliche Fahrt. Molto allegro e vivace (Revised 1834)",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 473760,
+            "artists": [
+              "Felix Mendelssohn",
+              "City Of Birmingham Symphony Orchestra",
+              "Edward Gardner"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Meeresstille",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Glückliche Fahrt",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          }
+        ],
+        "total_min": 12.0,
+        "match_reason": "Vol. 3（Chandos CHSA 5151）收录指定的同次录音：Chandos官方资料确认指挥、乐团、2014年2月15—16日及伯明翰Town Hall均与Vol. 5所收本曲一致。完整序曲由第1、2轨连续组成。候选Spotify标时合计11:58，与唱片册页11:48有差异；此标时差异本身不构成不同演出或缺段的证据。",
+        "warnings": [
+          "total 12.0 min outside typical 12-13 min: check version and official track list"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "所选Vol. 3（CHSA 5151）虽不是指定的Vol. 5发行（CHSA 5235），但本曲是同一份Gardner指挥伯明翰市交响乐团、2014年2月15—16日在伯明翰Town Hall录制的录音，后来收入Vol. 5。Chandos将其标为1834年修订的完整音乐会序曲，所选第1、2轨依次覆盖Meeresstille与Glückliche Fahrt，段落齐全且顺序正确。Chandos标示全曲11:48，Presto的Vol. 3数字曲目表则列4:05及7:53、合计11:58，与所给约12分钟相符；这些标时差异不构成删节证据，自动时长警报不能成立。官方现场节目未注明具体版谱，因此无法比较2027年现场版本，这不构成冲突。",
+          "sources": [
+            {
+              "title": "Chandos — Mendelssohn in Birmingham, Volume 3, CHSA 5151",
+              "url": "https://www.chandos.net/products/catalogue/CHSA%205151"
+            },
+            {
+              "title": "Chandos — Mendelssohn in Birmingham, Volume 5, CHSA 5235",
+              "url": "https://www.chandos.net/products/catalogue/CHSA%205235"
+            },
+            {
+              "title": "MusicWeb International — Mendelssohn Overtures, CHSA 5235",
+              "url": "https://www.musicweb-international.com/classrev/2019/Aug/Mendelssohn_overtures_CHSA5235.htm"
+            },
+            {
+              "title": "Presto Music — Mendelssohn in Birmingham, Vol. 3: track list and recording details",
+              "url": "https://www.prestomusic.com/classical/products/8053683--mendelssohn-in-birmingham-vol-3"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "lead",
+          "rank": 1,
+          "candidate": "Claudio Abbado / London Symphony Orchestra / Deutsche Grammophon",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "coverage map does not account for each selected track exactly once",
+            "total 13.1 min outside typical 12-13 min: check version and official track list",
+            "unverified lead (录音身份、日期与地点已核实；尚未核到两家符合你定义的专业刊物对这段具体录音的评价。交响曲套装的总体声誉、零售商摘录和MusicWeb好评均未用于补足数量，因此不排名。): must be confirmed from a cited source"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "该选择对应 Abbado／伦敦交响乐团的 DG 423 104-2：DG 官方页确认发行身份，LSO 唱片目录第780页将本曲对应至1986年11月27—29日 All Saints, Tooting 录音，因此 Spotify 的1985年日期不能作为本曲录音年份。所选第3轨收录完整 Op.27 序曲，覆盖依次相连的 Meeresstille → Glückliche Fahrt，应将该轨整体映射一次，无须拆成两轨；资料支持通常发行的完整序曲身份，但未注明具体校订谱。Spotify 显示13:04，同目录号的 Presto 曲目表为13:05，与输入的约13.1分钟相符，略超12—13分钟参考值不构成版本或完整性冲突。官方现场节目未注明具体版本，无法比较现场版谱；本次身份确认也不表示已满足两家专业刊物评价的排名门槛。",
+            "sources": [
+              {
+                "title": "MENDELSSOHN Overtures / Abbado — Deutsche Grammophon",
+                "url": "https://www.deutschegrammophon.com/de/katalog/produkte/mendelssohn-overtures-abbado-1095"
+              },
+              {
+                "title": "LSO Discography, January 2025 — 第780页，条目1443",
+                "url": "https://londonso-assets.s3.amazonaws.com/uploads/2025/01/LSO-Discography-January-2025.pdf"
+              },
+              {
+                "title": "Mendelssohn: Overtures — Spotify",
+                "url": "https://open.spotify.com/album/6HBkTbJKYdw5sSJSsVbBId"
+              },
+              {
+                "title": "Mendelssohn — Overtures, DG 4231042 — Presto Music 曲目表",
+                "url": "https://www.prestomusic.com/classical/products/7924061--mendelssohn-overtures"
+              }
+            ]
+          },
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-10-15T22:08:22+00:00",
+      "recompare": {
+        "standard": "owner-standard-20261006",
+        "at": "2026-10-21T03:56:36+00:00",
+        "previous": {
+          "recording": "Claudio Abbado / London Symphony Orchestra / Deutsche Grammophon",
+          "album": "6HBkTbJKYdw5sSJSsVbBId",
+          "why": "MusicWeb International的Ralph Moore赞本曲安静开头的神秘气氛，并肯定整张录音兼有空间感、平衡与细节，因此它是有价值的进一步核查对象。按照设定的证据门槛，MusicWeb不计入专业刊物数量，不能凭这篇好评或Abbado的名望把它排进候选榜；我也未完整试听。"
+        },
+        "attempts": [
+          {
+            "rank": 1,
+            "candidate": "Edward Gardner / City of Birmingham Symphony Orchestra / Chandos",
+            "status": "pass",
+            "failures": [],
+            "warnings": [
+              "total 12.0 min outside typical 12-13 min: check version and official track list"
+            ]
+          }
+        ],
+        "outcome": "replaced"
+      }
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Max Bruch",
+        "work": "Violin Concerto No.1，G小调，Op.26",
+        "version": "完整小提琴与管弦乐协奏曲；预听采用1867年定稿、1868年出版的通行版本，现场未另注明特殊版本。",
+        "movements": [
+          "Vorspiel: Allegro moderato",
+          "Adagio",
+          "Finale: Allegro energico"
+        ],
+        "typical_duration_min": [
+          22,
+          28
+        ],
+        "version_notes": "1866年首演后经历修订，Joachim参与定稿；不能把1866年首演日期当作现场采用初稿的证据。第一乐章直接进入第二乐章；独奏与钢琴缩编、单独Adagio及剪辑选段不等于完整协奏曲。",
+        "sources": [
+          {
+            "title": "Mendelssohn & Schumann — concert programme",
+            "url": "https://aucklandphil.nz/concert/mendelssohn-schumann/"
+          },
+          {
+            "title": "Bruch Violin Concerto Op.26 — editorial preface",
+            "url": "https://www.henle.de/media/40/cc/d7/1718793823/0708.pdf"
+          }
+        ]
+      },
+      "candidates": [],
+      "leads": [
+        {
+          "conductor": "Jiří Rožeň",
+          "orchestra": "Royal Stockholm Philharmonic Orchestra",
+          "soloists": [
+            "Inmo Yang"
+          ],
+          "label": "Konserthuset Play",
+          "catalogue_no": null,
+          "recorded": "2025-01-30",
+          "venue": "Konserthuset Stockholm, Sweden",
+          "release_title": "Bruch Violin Concerto No.1 — concert film",
+          "why": "这份官方影像确实能帮助认识杨仁模的演奏声音，但目前没有双刊评论支持，不能因他是现场独奏者而提升为正式推荐。它只作为补充线索；我没有完整观看，也不将它当作2027年演出的预告。",
+          "sources": [
+            {
+              "title": "Bruch Violin Concerto No.1 — Konserthuset Play",
+              "url": "https://prod.konserthuset.se/en/play/bruch-violin-concerto-no-1/",
+              "publication": "Konserthuset Stockholm",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认杨仁模、Rožeň、皇家斯德哥尔摩爱乐及2025年1月30日摄录日期；官方介绍不计作专业评论。"
+            }
+          ],
+          "completeness_risk": "曲目身份已确认，但英文页面承载整场约105分钟节目，需定位协奏曲完整三乐章。未确认Spotify发行。",
+          "spotify_queries": [
+            "Inmo Yang Bruch",
+            "Inmo Yang Rozen Bruch Stockholm"
+          ],
+          "what_is_unverified": "缺少两家专业刊物对这次摄录演出的评价；没有确认商业音频目录号或Spotify发行。"
+        },
+        {
+          "conductor": "Andrew Litton",
+          "orchestra": "Bergen Philharmonic Orchestra",
+          "soloists": [
+            "Vadim Gluzman"
+          ],
+          "label": "BIS",
+          "catalogue_no": "BIS-SACD-1852",
+          "recorded": "2009-10",
+          "venue": "Grieg Hall, Bergen, Norway",
+          "release_title": "Bruch: Violin Concerto No.1; Romance; String Quintet",
+          "why": "我把它排在Leong之前，主要依据Levi对乐队细致回应独奏分句的具体肯定，适合你同时听见歌唱线条与伴奏如何推动音乐。Levi与Midgette均肯定它的表现力而未认为表达过火；据此推断，它适合作为反复预听的稳定参照，代价是没有Leong那样突出的个人化停驻与独白感。以上是评论综合判断，我未完整试听。",
+          "sources": [
+            {
+              "title": "Bruch: Violin Concerto No.1; Romance; String Quintet",
+              "url": "https://www.classical-music.com/reviews/orchestral/bruch-violin-concerto-no-1-g-minor-op-26-romance-f-op-85-string-quintet-minor-op-posth-1918",
+              "publication": "BBC Music Magazine",
+              "critic": "Erik Levi",
+              "kind": "review",
+              "judgement": "赞赏独奏的抒情、激情与终曲活力，特别肯定乐队细致回应分句及第一乐章末尾的紧迫感。"
+            },
+            {
+              "title": "CD review: Beautiful Bruch",
+              "url": "https://www.washingtonpost.com/entertainment/music/cd-review-beautiful-bruch/2011/05/04/AFsIE09F_story.html",
+              "publication": "The Washington Post",
+              "critic": "Anne Midgette",
+              "kind": "review",
+              "judgement": "音色丰美，处理深思而不过度。"
+            },
+            {
+              "title": "BIS-SACD-1852 — original booklet",
+              "url": "https://eclassical.textalk.se/shop/17115/art49/4463549-b9dc7e-BIS-1852-SA_booklet.pdf",
+              "publication": "BIS",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认协奏曲于2009年10月在Grieg Hall录制；不要与同专辑五重奏的德国录音场地混淆。"
+            }
+          ],
+          "completeness_risk": "低。协奏曲为前三轨，约24分17秒；后接的Romance与String Quintet不是协奏曲乐章。",
+          "spotify_queries": [
+            "Bruch Gluzman Litton Violin Concerto",
+            "Gluzman Bruch BIS 1852"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        },
+        {
+          "conductor": "Patrick Hahn",
+          "orchestra": "Philharmonia Orchestra",
+          "soloists": [
+            "Kerson Leong"
+          ],
+          "label": "Alpha Classics",
+          "catalogue_no": "ALPHA 946",
+          "recorded": "2022-01",
+          "venue": "Fairfield Halls, Croydon, England",
+          "release_title": "Britten & Bruch: Violin Concertos",
+          "why": "这是更突出个人语气的第二选择：Bhesania肯定表达真诚而不夸张，Ueno则具体描述了富于停驻感的开场和温暖灵活的揉句，两者并不矛盾。我的推断是它特别适合听旋律怎样获得近似人声的呼吸，但Ueno指出录音让独奏明显居前，因此在你重视的乐队对话上，我仍优先Gluzman。此判断来自评论交叉阅读，并非我完整试听。",
+          "sources": [
+            {
+              "title": "The Strad Recommends: Violinist Kerson Leong: Britten, Bruch",
+              "url": "https://www.thestrad.com/reviews/the-strad-recommends-violinist-kerson-leong-britten-bruch/16549.article",
+              "publication": "The Strad",
+              "critic": "Edward Bhesania",
+              "kind": "review",
+              "judgement": "针对布鲁赫第一协奏曲，肯定技巧与风采服务于真诚表达，认为没有夸张造作。"
+            },
+            {
+              "title": "Double Review: Violin Concertos by Bruch, Britten & Price — Goosby, Leong",
+              "url": "https://theclassicreview.com/album-reviews/double-review-violin-concertos-by-bruch-britten-price-goosby-leong/",
+              "publication": "The Classic Review",
+              "critic": "Azusa Ueno",
+              "kind": "review",
+              "judgement": "与Goosby逐乐章比较，赞赏Leong的内省、揉句及亲密感，同时指出独奏在录音中明显居前。"
+            },
+            {
+              "title": "Violin concertos — ALPHA946 library catalogue",
+              "url": "https://www.finna.fi/Record/anders.1945805",
+              "publication": "Finna / Anders Libraries",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认演出者、ALPHA946、2022年1月及Fairfield Halls；部分零售宣传文字另写2021年，存在元数据冲突。"
+            }
+          ],
+          "completeness_risk": "低。选择完整三乐章的Bruch Op.26；同专辑另有Britten协奏曲及Bruch In memoriam，不能混入。录音年份采用图书馆编目与AllMusic一致的2022年。",
+          "spotify_queries": [
+            "Kerson Leong Bruch Hahn",
+            "Britten Bruch Leong Alpha 946"
+          ],
+          "professional_sources": [],
+          "what_is_unverified": "only 0 professional publication(s) with a working link (none); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "lead",
+        "candidate_rank": 2,
+        "recording": "Andrew Litton / Bergen Philharmonic Orchestra / Vadim Gluzman / BIS",
+        "why": "我把它排在Leong之前，主要依据Levi对乐队细致回应独奏分句的具体肯定，适合你同时听见歌唱线条与伴奏如何推动音乐。Levi与Midgette均肯定它的表现力而未认为表达过火；据此推断，它适合作为反复预听的稳定参照，代价是没有Leong那样突出的个人化停驻与独白感。以上是评论综合判断，我未完整试听。",
+        "sources": [
+          {
+            "title": "Bruch: Violin Concerto No.1; Romance; String Quintet",
+            "url": "https://www.classical-music.com/reviews/orchestral/bruch-violin-concerto-no-1-g-minor-op-26-romance-f-op-85-string-quintet-minor-op-posth-1918",
+            "publication": "BBC Music Magazine",
+            "critic": "Erik Levi",
+            "kind": "review",
+            "judgement": "赞赏独奏的抒情、激情与终曲活力，特别肯定乐队细致回应分句及第一乐章末尾的紧迫感。"
+          },
+          {
+            "title": "CD review: Beautiful Bruch",
+            "url": "https://www.washingtonpost.com/entertainment/music/cd-review-beautiful-bruch/2011/05/04/AFsIE09F_story.html",
+            "publication": "The Washington Post",
+            "critic": "Anne Midgette",
+            "kind": "review",
+            "judgement": "音色丰美，处理深思而不过度。"
+          },
+          {
+            "title": "BIS-SACD-1852 — original booklet",
+            "url": "https://eclassical.textalk.se/shop/17115/art49/4463549-b9dc7e-BIS-1852-SA_booklet.pdf",
+            "publication": "BIS",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认协奏曲于2009年10月在Grieg Hall录制；不要与同专辑五重奏的德国录音场地混淆。"
+          }
+        ],
+        "album": {
+          "id": "2Na3Kw06AjhvBtasyw2xPk",
+          "name": "Bruch: Violin Concerto - Romanze",
+          "release_date": "2011-04-05",
+          "artists": [
+            "Max Bruch",
+            "Vadim Gluzman"
+          ],
+          "url": "https://open.spotify.com/album/2Na3Kw06AjhvBtasyw2xPk"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:5k4KanLaxOhwmwoWoBu7dU",
+            "name": "I. Prelude. Allegro moderato",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 496413,
+            "artists": [
+              "Max Bruch",
+              "Vadim Gluzman",
+              "Bergen Philharmonic Orchestra",
+              "Andrew Litton"
+            ]
+          },
+          {
+            "uri": "spotify:track:3W4r68QemcYP7tlm2cZPLG",
+            "name": "II. Adagio",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 520599,
+            "artists": [
+              "Max Bruch",
+              "Vadim Gluzman",
+              "Bergen Philharmonic Orchestra",
+              "Andrew Litton"
+            ]
+          },
+          {
+            "uri": "spotify:track:0pWfs1ZE6ii8i2kbyle3KX",
+            "name": "III. Finale. Allegro energico",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 453573,
+            "artists": [
+              "Max Bruch",
+              "Vadim Gluzman",
+              "Bergen Philharmonic Orchestra",
+              "Andrew Litton"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Vorspiel: Allegro moderato",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Adagio",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Finale: Allegro energico",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          }
+        ],
+        "total_min": 24.5,
+        "match_reason": "该专辑的独奏、乐团、指挥及曲目组合均与指定录音吻合。前三轨依次覆盖完整协奏曲的三个乐章；Prelude对应Vorspiel。候选时长合计24分29秒，与所给约24分17秒略有差异。第4轨Romanze及第5—8轨弦乐五重奏属于其他作品，排除。",
+        "warnings": [
+          "unverified lead (only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required): must be confirmed from a cited source"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "所给Spotify曲目与BIS-SACD-1852的Gluzman、Litton及Bergen Philharmonic录音相符，原册确认协奏曲于2009年10月在Grieg Hall录制。BIS原册讨论的是修订后的通行版本，并列出前三轨为Prelude、Adagio、Finale，第一乐章标注attacca，与指定版本及完整顺序一致。Presto同一唱片的数字曲目时长为8:16、8:40、7:33，逐项对应所给四舍五入分钟数；它们与原册时长略有差异，但没有证据表明采用其他版本或删节。Anne Midgette的Washington Post评论已成功打开，补足第二家专业评论来源。",
+          "sources": [
+            {
+              "title": "BIS-SACD-1852 — original booklet",
+              "url": "https://eclassical.textalk.se/shop/17115/art49/4463549-b9dc7e-BIS-1852-SA_booklet.pdf"
+            },
+            {
+              "title": "Vadim Gluzman plays Bruch — catalogue, digital track timings and BBC review",
+              "url": "https://www.prestomusic.com/classical/products/7996930--vadim-gluzman-plays-bruch"
+            },
+            {
+              "title": "Bruch Violin Concerto Op.26 — Henle editorial preface",
+              "url": "https://www.henle.de/media/40/cc/d7/1718793823/0708.pdf"
+            },
+            {
+              "title": "Anne Midgette: CD review: Beautiful Bruch — The Washington Post",
+              "url": "https://www.washingtonpost.com/entertainment/music/cd-review-beautiful-bruch/2011/05/04/AFsIE09F_story.html"
+            }
+          ]
+        },
+        "accepted_under": "owner-standard-20261006"
+      },
+      "attempts": [
+        {
+          "tier": "lead",
+          "rank": 1,
+          "candidate": "Jiří Rožeň / Royal Stockholm Philharmonic Orchestra / Inmo Yang / Konserthuset Play",
+          "status": "reject",
+          "failures": [
+            "this recording was not found among the Spotify results"
+          ],
+          "warnings": null,
+          "evidence": null
+        },
+        {
+          "tier": "lead",
+          "rank": 2,
+          "candidate": "Andrew Litton / Bergen Philharmonic Orchestra / Vadim Gluzman / BIS",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "unverified lead (only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required): must be confirmed from a cited source"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "所给Spotify曲目与BIS-SACD-1852的Gluzman、Litton及Bergen Philharmonic录音相符，原册确认协奏曲于2009年10月在Grieg Hall录制。BIS原册讨论的是修订后的通行版本，并列出前三轨为Prelude、Adagio、Finale，第一乐章标注attacca，与指定版本及完整顺序一致。Presto同一唱片的数字曲目时长为8:16、8:40、7:33，逐项对应所给四舍五入分钟数；它们与原册时长略有差异，但没有证据表明采用其他版本或删节。Anne Midgette的Washington Post评论已成功打开，补足第二家专业评论来源。",
+            "sources": [
+              {
+                "title": "BIS-SACD-1852 — original booklet",
+                "url": "https://eclassical.textalk.se/shop/17115/art49/4463549-b9dc7e-BIS-1852-SA_booklet.pdf"
+              },
+              {
+                "title": "Vadim Gluzman plays Bruch — catalogue, digital track timings and BBC review",
+                "url": "https://www.prestomusic.com/classical/products/7996930--vadim-gluzman-plays-bruch"
+              },
+              {
+                "title": "Bruch Violin Concerto Op.26 — Henle editorial preface",
+                "url": "https://www.henle.de/media/40/cc/d7/1718793823/0708.pdf"
+              },
+              {
+                "title": "Anne Midgette: CD review: Beautiful Bruch — The Washington Post",
+                "url": "https://www.washingtonpost.com/entertainment/music/cd-review-beautiful-bruch/2011/05/04/AFsIE09F_story.html"
+              }
+            ]
+          }
+        }
+      ],
+      "last_try": "2026-10-14T21:08:14+00:00"
+    },
+    {
+      "order": 3,
+      "spec": {
+        "composer": "Robert Schumann",
+        "work": "Symphony No.4，D小调，Op.120",
+        "version": "完整交响曲；官方节目未说明1841年原版或1851年修订版，无法确认现场的确切版本。",
+        "movements": [
+          "Introduction – Allegro",
+          "Romanze",
+          "Scherzo",
+          "Finale"
+        ],
+        "typical_duration_min": [
+          23,
+          34
+        ],
+        "version_notes": "上述时长覆盖两个完整版本，不能据此认定现场采用其中之一。1841原版通常约23–30分钟，1851修订版约26–34分钟；速度与反复处理也会影响时长。两版均有四个主要乐章，修订版强化连续衔接；终曲慢引子可能另分一轨，因此五轨也可以完整。Mahler改配器版及其他指挥的配器修订应另行标明，不能仅凭Op.120视为同一文本。",
+        "sources": [
+          {
+            "title": "Mendelssohn & Schumann — concert programme",
+            "url": "https://aucklandphil.nz/concert/mendelssohn-schumann/"
+          },
+          {
+            "title": "Schumann: The Symphonies — 1851 version track listing",
+            "url": "https://www.linnrecords.com/recording-schumann-symphonies"
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "conductor": "Robin Ticciati",
+          "orchestra": "Scottish Chamber Orchestra",
+          "soloists": [],
+          "label": "Linn Records",
+          "catalogue_no": "CKD 450；CD再版CKR 450",
+          "recorded": "2013",
+          "venue": "Perth Concert Hall, Perth, Scotland",
+          "release_title": "Schumann: The Symphonies",
+          "why": "这是1851修订版的第二选择；Clements与Donat都肯定它的细节和鲜明个性，Donat还明确认为值得反复聆听。相较Gardiner，我将它视为更便于细看分句与局部色彩的补充，但两位评论家分别对第四交响曲的谐谑曲三声中部和浪漫曲偏慢提出保留，持续推进因此是主要取舍。这个排序来自评论比较，我未完整试听。",
+          "sources": [
+            {
+              "title": "Schumann: Symphonies Nos 1–4 — Robin Ticciati",
+              "url": "https://www.theguardian.com/music/2014/sep/17/schumann-symphonies-nos-1-4-review-robin-ticciati",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "细节鲜明；第四的三声中部偏慢。"
+            },
+            {
+              "title": "Schumann: Symphonies Nos 1–4",
+              "url": "https://www.classical-music.com/reviews/orchestral/schumann-symphonies-nov-14",
+              "publication": "BBC Music Magazine",
+              "critic": "Misha Donat",
+              "kind": "review",
+              "judgement": "肯定警醒的演奏、细节与个性，认为值得反复听；但第四交响曲浪漫曲的速度慢得有风险。"
+            },
+            {
+              "title": "Schumann: The Symphonies — catalogue and track listing",
+              "url": "https://www.linnrecords.com/recording-schumann-symphonies",
+              "publication": "Linn Records",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认CKD450及第四交响曲明确采用1851版本，四乐章合计约29分35秒。"
+            },
+            {
+              "title": "Robert Schumann: The Symphonies — recording metadata",
+              "url": "https://www.allmusic.com/album/robert-schumann-the-symphonies-mw0002711546",
+              "publication": "AllMusic",
+              "critic": "James Manheim",
+              "kind": "identity",
+              "judgement": "仅用于交叉确认2013年录音及Perth Concert Hall场地。"
+            }
+          ],
+          "completeness_risk": "低。1851修订版四轨完整，约29分35秒；若现场后来确认采用1841原版，此录音不能作为逐段完全对应的参照。",
+          "spotify_queries": [
+            "Schumann Ticciati Symphony 4",
+            "Schumann Scottish Chamber Orchestra Ticciati Linn"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "John Eliot Gardiner",
+          "orchestra": "Orchestre Révolutionnaire et Romantique",
+          "soloists": [],
+          "label": "Archiv Produktion",
+          "catalogue_no": "457 591-2",
+          "recorded": "1997",
+          "venue": "Main Hall, Colosseum, Watford, England",
+          "release_title": "Schumann: Complete Symphonies",
+          "why": "我把它排在Ticciati之前，依据Beaujean对两组小提琴相互应答、管乐存在感及演奏能量的具体肯定，这直接对应你要听清内部关系的要求。两位评论家都认可演出，但对作品版本意见不同：Beaujean偏爱原版的清瘦与刺激，Swed认为修订版最终更令人满足；同套收录两版，适合反复比较主题如何重新连接。取舍是音色与发音较鲜明、弦乐振动较克制；排序是评论综合推断，我未完整试听。",
+          "sources": [
+            {
+              "title": "Absage an philharmonischen Klang",
+              "url": "https://www.nmz.de/kritik/rezensionen/cd/absage-philharmonischen-klang",
+              "publication": "neue musikzeitung",
+              "critic": "Alfred Beaujean",
+              "kind": "review",
+              "judgement": "赞赏清楚的管乐与分置小提琴对话，认为慢乐章并不干涩；比较两版后偏爱1841原版。"
+            },
+            {
+              "title": "Rededicated to Schumann",
+              "url": "https://www.latimes.com/archives/la-xpm-1998-aug-23-ca-15638-story.html",
+              "publication": "Los Angeles Times",
+              "critic": "Mark Swed",
+              "kind": "review",
+              "judgement": "两版皆有说服力；修订版更令人满足。"
+            },
+            {
+              "title": "Complete Symphonies — original release documentation",
+              "url": "https://www.musik-sammler.de/release/robert-schumann-complete-symphonies-3-cd-942930/",
+              "publication": "Musik-Sammler",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "仅作发行身份核验：确认457591-2、1997年录音及Watford Colosseum Main Hall，不作评论依据。"
+            }
+          ],
+          "completeness_risk": "低，但选曲风险较高：同套同时收录1841原版与1851修订版。原版约24分03秒；修订版约27分33秒，其终曲慢引子与快板分轨，必须都播放。",
+          "spotify_queries": [
+            "Schumann Gardiner Symphony 4 1851",
+            "Schumann Gardiner Symphony 4 1841",
+            "Schumann Complete Symphonies Gardiner Archiv"
+          ],
+          "professional_sources": [],
+          "what_is_unverified": "only 0 professional publication(s) with a working link (none); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Robin Ticciati / Scottish Chamber Orchestra / Linn Records",
+        "why": "这是1851修订版的第二选择；Clements与Donat都肯定它的细节和鲜明个性，Donat还明确认为值得反复聆听。相较Gardiner，我将它视为更便于细看分句与局部色彩的补充，但两位评论家分别对第四交响曲的谐谑曲三声中部和浪漫曲偏慢提出保留，持续推进因此是主要取舍。这个排序来自评论比较，我未完整试听。",
+        "sources": [
+          {
+            "title": "Schumann: Symphonies Nos 1–4 — Robin Ticciati",
+            "url": "https://www.theguardian.com/music/2014/sep/17/schumann-symphonies-nos-1-4-review-robin-ticciati",
+            "publication": "The Guardian",
+            "critic": "Andrew Clements",
+            "kind": "review",
+            "judgement": "细节鲜明；第四的三声中部偏慢。"
+          },
+          {
+            "title": "Schumann: Symphonies Nos 1–4",
+            "url": "https://www.classical-music.com/reviews/orchestral/schumann-symphonies-nov-14",
+            "publication": "BBC Music Magazine",
+            "critic": "Misha Donat",
+            "kind": "review",
+            "judgement": "肯定警醒的演奏、细节与个性，认为值得反复听；但第四交响曲浪漫曲的速度慢得有风险。"
+          },
+          {
+            "title": "Schumann: The Symphonies — catalogue and track listing",
+            "url": "https://www.linnrecords.com/recording-schumann-symphonies",
+            "publication": "Linn Records",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认CKD450及第四交响曲明确采用1851版本，四乐章合计约29分35秒。"
+          },
+          {
+            "title": "Robert Schumann: The Symphonies — recording metadata",
+            "url": "https://www.allmusic.com/album/robert-schumann-the-symphonies-mw0002711546",
+            "publication": "AllMusic",
+            "critic": "James Manheim",
+            "kind": "identity",
+            "judgement": "仅用于交叉确认2013年录音及Perth Concert Hall场地。"
+          }
+        ],
+        "album": {
+          "id": "6zCtl3jJC1dEfS9QNcIokP",
+          "name": "Schumann: The Symphonies",
+          "release_date": "2014-09-01",
+          "artists": [
+            "Robert Schumann",
+            "Scottish Chamber Orchestra",
+            "Robin Ticciati"
+          ],
+          "url": "https://open.spotify.com/album/6zCtl3jJC1dEfS9QNcIokP"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:1EtFAJ7Zss7viosMUmSdQW",
+            "name": "Symphony No. 4 in D Minor, Op. 120: I. Ziemlich langsam - Lebhaft - 1851 Version",
+            "disc": 2,
+            "track": 6,
+            "duration_ms": 630881,
+            "artists": [
+              "Robert Schumann",
+              "Scottish Chamber Orchestra",
+              "Robin Ticciati"
+            ]
+          },
+          {
+            "uri": "spotify:track:1X57wNbNRSrj3xG9yUyxYh",
+            "name": "Symphony No. 4 in D Minor, Op. 120: II. Romanze. Ziemlich langsam - 1851 Version",
+            "disc": 2,
+            "track": 7,
+            "duration_ms": 246218,
+            "artists": [
+              "Robert Schumann",
+              "Scottish Chamber Orchestra",
+              "Robin Ticciati"
+            ]
+          },
+          {
+            "uri": "spotify:track:6T1IqGnfU2gHoiwqNbon9j",
+            "name": "Symphony No. 4 in D Minor, Op. 120: III. Scherzo. Lebhaft - 1851 Version",
+            "disc": 2,
+            "track": 8,
+            "duration_ms": 329258,
+            "artists": [
+              "Robert Schumann",
+              "Scottish Chamber Orchestra",
+              "Robin Ticciati"
+            ]
+          },
+          {
+            "uri": "spotify:track:1APXfYoVyaiWJLRIcsZkjO",
+            "name": "Symphony No. 4 in D Minor, Op. 120: IV. Langsam - Lebhaft - 1851 Version",
+            "disc": 2,
+            "track": 9,
+            "duration_ms": 568811,
+            "artists": [
+              "Robert Schumann",
+              "Scottish Chamber Orchestra",
+              "Robin Ticciati"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Introduction – Allegro",
+            "tracks": [
+              [
+                2,
+                6
+              ]
+            ]
+          },
+          {
+            "section": "Romanze",
+            "tracks": [
+              [
+                2,
+                7
+              ]
+            ]
+          },
+          {
+            "section": "Scherzo",
+            "tracks": [
+              [
+                2,
+                8
+              ]
+            ]
+          },
+          {
+            "section": "Finale",
+            "tracks": [
+              [
+                2,
+                9
+              ]
+            ]
+          }
+        ],
+        "total_min": 29.6,
+        "match_reason": "《Schumann: The Symphonies》与指定发行及指挥、乐团一致。第二碟第6–9轨按顺序完整覆盖第四交响曲四个乐章，均明确标注1851 Version，所列时长合计29分33秒。现场采用的版本仍未确认。",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Robin Ticciati / Scottish Chamber Orchestra / Linn Records",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null
+        }
+      ],
+      "last_try": "2026-10-14T21:10:06+00:00"
+    }
+  ],
+  "matched_at": "2026-10-15T22:10:12+00:00"
+}

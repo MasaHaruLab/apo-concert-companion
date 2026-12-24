@@ -1,0 +1,1121 @@
+{
+  "researched_at": "2026-10-06T09:54:32+00:00",
+  "program_hash": "3918e2fac0145281",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "Edvard Grieg",
+        "work": "Peer Gynt Suite No. 1",
+        "key": "Multiple keys, opening in E major and ending in B minor",
+        "catalogue_no": "Op. 46",
+        "version": "Complete four-movement orchestral concert suite, arranged by Grieg from his incidental music to Henrik Ibsen's Peer Gynt, Op. 23",
+        "movements": [
+          "Morning Mood",
+          "Åse's Death",
+          "Anitra's Dance",
+          "In the Hall of the Mountain King"
+        ],
+        "typical_duration_min": [
+          13,
+          16
+        ],
+        "version_notes": "The First Suite was published in 1888. Its four movements follow a different dramatic order from the original play. The complete incidental music, Op. 23, contains additional numbers, voices and potentially spoken dialogue. Suite No. 2, Op. 55, is a separate work. The orchestral concert version of In the Hall of the Mountain King dispenses with the stage chorus. Differences in pacing, particularly in Åse's Death, can substantially affect the duration without implying cuts.",
+        "duration_evidence": {
+          "range_min": 13,
+          "range_max": 16,
+          "source": {
+            "title": "Peer Gynt, Suite No. 1, Op. 46",
+            "url": "https://www.laphil.com/works/peer-gynt-suite-no-1-op-46",
+            "verified": true
+          },
+          "note": "The Los Angeles Philharmonic gives approximately 13 minutes. The upper bound is rounded from complete recorded performances, including Engeset at 14:39, Suitner at 15:41 and Oramo at 15:54.",
+          "additional_sources": [
+            {
+              "title": "Grieg: Peer Gynt Suites — Engeset, Naxos track listing",
+              "url": "https://www.naxos.com/SharedFiles/pdf/rear/8.570236r.pdf"
+            },
+            {
+              "title": "Grieg: Peer Gynt Suites Nos. 1 & 2 — Suitner",
+              "url": "https://www.prestomusic.com/classical/products/7937112--grieg-peer-gynt-suites-nos-1-2"
+            },
+            {
+              "title": "Grieg: Peer Gynt Suite No. 1, Op. 46, etc. — Oramo",
+              "url": "https://www.prestomusic.com/classical/products/7925748--grieg-peer-gynt-suite-no-1-op-46-etc"
+            }
+          ]
+        },
+        "live_version": {
+          "status": "confirmed",
+          "official_version": "Suite No.1"
+        },
+        "structure": {
+          "kind": "sectioned"
+        },
+        "structure_required": true,
+        "selection_policy": "prelisten-identity-v2"
+      },
+      "candidates": [
+        {
+          "conductor": "Bjarte Engeset",
+          "orchestra": "Malmö Symphony Orchestra",
+          "soloists": [],
+          "label": "Naxos",
+          "catalogue_no": "8.570236",
+          "recorded": "23–24 May 2006",
+          "venue": "Concert Hall of the Malmö Symphony Orchestra, Malmö, Sweden",
+          "release_title": "Grieg: Orchestral Music, Vol. 4 — Peer Gynt Suites, Six Orchestral Songs",
+          "why": "My first choice because the critics describe an unusually persuasive combination of emotional directness, rhythmic intelligence and audible orchestral detail across all four movements. Stephen Francis Vasta identifies the fascinating three-bar pizzicato groupings beneath Anitra's four-bar melodic phrases, while David Hurwitz praises the survival of the melody through the finale's mounting frenzy. Compared with Ruud, this offers a more revealing account of how rhythmic tension accumulates, although Åse's Death favours resignation over overwhelming tragedy.",
+          "sources": [
+            {
+              "title": "Grieg: Peer Gynt/Engeset",
+              "url": "https://www.classicstoday.com/review/review-14008/",
+              "publication": "ClassicsToday",
+              "critic": "David Hurwitz",
+              "kind": "review",
+              "judgement": "Rated the performance and sound 9/10, praising the pacing, emotional sincerity and melodic clarity at the finale's climax."
+            },
+            {
+              "title": "Grieg: Peer Gynt Suites — Naxos 8.570236",
+              "url": "https://www.musicweb-international.com/classrev/2009/sept09/Grieg_8570236.htm",
+              "publication": "MusicWeb International",
+              "critic": "Stephen Francis Vasta",
+              "kind": "review",
+              "judgement": "Especially admired the First Suite's phrasing, woodwind articulation, rhythmic subtleties, sustained emotional arc and excellent engineering."
+            },
+            {
+              "title": "Grieg: Peer Gynt Suites, Six Orchestral Songs",
+              "url": "https://www.musicweb-international.com/classrev/2007/dec07/Grieg_8570236.htm",
+              "publication": "MusicWeb International",
+              "critic": "Göran Forsling",
+              "kind": "review",
+              "judgement": "Found the dynamic shaping of Åse's Death touching, Anitra's Dance elastic and the finale capable of genuine shock."
+            },
+            {
+              "title": "Grieg: Peer Gynt Suites — original release back cover",
+              "url": "https://www.naxos.com/SharedFiles/pdf/rear/8.570236r.pdf",
+              "publication": "Naxos",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the recording sessions, venue, catalogue number and four movements totalling 14:39."
+            }
+          ],
+          "completeness_risk": "Very low. Tracks 1–4 constitute the complete First Suite, lasting 14:39. The vocal soloists appear in separate works on the album.",
+          "spotify_queries": [
+            "Grieg Peer Gynt Engeset Malmö",
+            "Bjarte Engeset Grieg Op 46",
+            "Grieg Orchestral Music Vol 4 Engeset"
+          ],
+          "professional_sources": [
+            "Classics Today",
+            "MusicWeb International"
+          ]
+        },
+        {
+          "conductor": "Ole Kristian Ruud",
+          "orchestra": "Bergen Philharmonic Orchestra",
+          "soloists": [],
+          "label": "BIS",
+          "catalogue_no": "BIS-SACD-1591",
+          "recorded": "November 2005",
+          "venue": "Grieg Hall, Bergen, Norway",
+          "release_title": "Grieg: Peer Gynt Suites",
+          "why": "An especially rewarding choice for hearing how instrumental colour creates a landscape, with Vasta distinguishing the individual personalities of Bergen's flute, oboe and clarinet and praising the strings' finely graduated dynamics. I place it above Suitner for the spacious recording and the opportunity to follow these exchanges and changes of texture in depth. Both Vasta and Michael Scott Rohan find the Mountain King less extraordinary than the quieter movements, and Vasta occasionally hears percussion obscuring detail in stereo.",
+          "sources": [
+            {
+              "title": "Grieg: Peer Gynt Suites — BIS-SACD-1591",
+              "url": "https://www.musicweb-international.com/classrev/2008/nov08/grieg_peer_gynt_bissacd1591.htm",
+              "publication": "MusicWeb International",
+              "critic": "Stephen Francis Vasta",
+              "kind": "review",
+              "judgement": "Praised the distinctive woodwinds, flowing Åse's Death, beautifully controlled string dynamics and mostly superb engineering, with reservations about the marches and stereo percussion balance."
+            },
+            {
+              "title": "Grieg: Peer Gynt Suite; Funeral March in Memory of Rikard Nordraak; Old Norwegian Melody with Variations; Bell Ringing",
+              "url": "https://www.classical-music.com/miscellaneous/grieg-39",
+              "publication": "BBC Music Magazine",
+              "critic": "Michael Scott Rohan",
+              "kind": "review",
+              "judgement": "Admired the fresh Norwegian character, graceful dances and spacious sound, while finding the finale short of Beecham's excitement or Karajan's power."
+            },
+            {
+              "title": "Grieg: Peer Gynt Suites — BIS-SACD-1591 recording booklet",
+              "url": "https://www.eclassical.com/shop/art21/BIS-SACD-1591_booklet.pdf-f7a542.pdf#page=31",
+              "publication": "BIS",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Specifies November 2005 at Grieg Hall for the Peer Gynt sessions, distinguishing them from the album's earlier recordings."
+            },
+            {
+              "title": "Grieg: Peer Gynt Suites — Bergen Philharmonic Orchestra and Ole Kristian Ruud",
+              "url": "https://bis.eclassical.com/label/bis/grieg-peer-gynt-suites.html",
+              "publication": "BIS",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Identifies the orchestral suites release and its performers."
+            }
+          ],
+          "completeness_risk": "Very low. All four movements are present, lasting approximately 15½–16 minutes. Select BIS-SACD-1591, since Ruud also recorded the complete theatrical score for BIS.",
+          "spotify_queries": [
+            "Grieg Peer Gynt Suites Ruud Bergen",
+            "Ole Kristian Ruud Grieg Op 46",
+            "Grieg Ruud Bell Ringing"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "MusicWeb International"
+          ]
+        },
+        {
+          "conductor": "Otmar Suitner",
+          "orchestra": "Bamberger Symphoniker",
+          "soloists": [],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "477 5482",
+          "recorded": "29 August 1952",
+          "venue": "Dominikanerbau, Bamberg, Germany",
+          "release_title": "Grieg: Peer Gynt Suites Nos. 1 & 2; Liszt: Orpheus and Mazeppa",
+          "why": "Victor Carr Jr's account makes this a worthwhile contrasting interpretation for studying how a conductor gives a familiar melody character through articulation and rhythmic inflection. Listen particularly for the relationship between the woodwind colours in Morning Mood, the sustained string line in Åse's Death and the dancing pulse of Anitra. The vintage mono recording offers less spatial separation than Engeset or Ruud, making this my third choice despite the performance's freshness.",
+          "sources": [
+            {
+              "title": "Grieg & Liszt: Peer Gynt; Mazeppa, etc./Suitner",
+              "url": "https://www.classicstoday.com/review/review-12511/",
+              "publication": "ClassicsToday",
+              "critic": "Victor Carr Jr",
+              "kind": "review",
+              "judgement": "Admired Suitner's orchestral colour, string tone and rhythmic lilt, while judging the mono sound respectable and acknowledging stronger modern competition."
+            },
+            {
+              "title": "Grieg: Peer Gynt Suites Nos. 1 & 2",
+              "url": "https://www.prestomusic.com/classical/products/7937112--grieg-peer-gynt-suites-nos-1-2",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms catalogue number, conductor, orchestra, exact recording date, venue and the complete 15:41 First Suite."
+            },
+            {
+              "title": "Grieg: Peer-Gynt-Suiten 1 + 2 / Suitner",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/grieg-peer-gynt-suiten-1-2-suitner-8254",
+              "publication": "Deutsche Grammophon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the Deutsche Grammophon release featuring Suitner and the Bamberg orchestra."
+            }
+          ],
+          "completeness_risk": "Very low. The four movements of Op. 46 are individually indexed and total 15:41. The second suite comes from a separate 1953 session.",
+          "spotify_queries": [
+            "Grieg Peer Gynt Suitner Bamberg",
+            "Otmar Suitner Peer Gynt Suites",
+            "Suitner Grieg Liszt Mazeppa"
+          ],
+          "professional_sources": [
+            "Classics Today"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Sakari Oramo",
+          "orchestra": "City of Birmingham Symphony Orchestra",
+          "soloists": [],
+          "label": "Erato",
+          "catalogue_no": "8573-82917-2",
+          "recorded": "May–June 2000 according to Scherzo",
+          "venue": "Birmingham, England",
+          "release_title": "Grieg: Peer Gynt Suites Nos. 1 & 2; In Autumn; Symphonic Dances",
+          "why": "A fascinating critical disagreement makes this particularly interesting for attentive listening. Gramophone praises the expressive response of the strings to the opening flute and the mischievous bassoon counterpoint in the finale, while Robert Layton admires Oramo's ability to renew familiar music. David Hurwitz hears excessive smoothness in Åse's Death and insufficient propulsion in the finale, making this a revealing test of where expressive breadth becomes inertia.",
+          "sources": [
+            {
+              "title": "Grieg: Peer Gynt Suite No. 1; Peer Gynt Suite No. 2; In Autumn; Symphonic Dances",
+              "url": "https://www.classical-music.com/reviews/orchestral/grieg-6",
+              "publication": "BBC Music Magazine",
+              "critic": "Robert Layton",
+              "kind": "review",
+              "judgement": "Praised the freshness of Oramo's interpretation and the recording's warmth and presence."
+            },
+            {
+              "title": "Grieg: Peer Gynt Suite No. 1, Op. 46, etc. — Gramophone Classical Music Guide review",
+              "url": "https://www.prestomusic.com/classical/products/7925748--grieg-peer-gynt-suite-no-1-op-46-etc",
+              "publication": "Gramophone Classical Music Guide, 2010, reproduced by Presto Music",
+              "critic": null,
+              "kind": "review",
+              "judgement": "Commended expressive phrasing, the quiet conclusion of Åse's Death and the unusually characterful bassoon counterpoint."
+            },
+            {
+              "title": "Peer Gynt Oramo Erato C",
+              "url": "https://www.classicstoday.com/review/review-6165/",
+              "publication": "ClassicsToday",
+              "critic": "David Hurwitz",
+              "kind": "review",
+              "judgement": "Found the First Suite disappointing, criticising excessive legato in Åse's Death and a lack of excitement in the finale."
+            },
+            {
+              "title": "Grieg: Peer Gynt",
+              "url": "https://www.warnerclassics.com/release/grieg-peer-gynt",
+              "publication": "Warner Classics",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the Oramo and Birmingham orchestral suites recording in its digital reissue."
+            },
+            {
+              "title": "Scherzo, February 2001, issue 151 — Grieg: Peer Gynt",
+              "url": "https://scherzo.es/wp-content/uploads/2001/01/2001-02-151.pdf#page=93",
+              "publication": "Scherzo",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Gives the original Erato catalogue number and identifies Birmingham sessions in May and June 2000."
+            }
+          ],
+          "completeness_risk": "Very low. The original album lists all four movements, lasting 15:54, including an expansive 5:07 Åse's Death.",
+          "spotify_queries": [
+            "Grieg Peer Gynt Sakari Oramo",
+            "Oramo Birmingham Grieg Op 46",
+            "Grieg Oramo Symphonic Dances"
+          ],
+          "what_is_unverified": "The exact recording hall and the specific First Suite session date remain unresolved. Scherzo gives May–June 2000 for the album, while some secondary catalogue information gives 1999."
+        }
+      ],
+      "policy_research": {
+        "policy": "prelisten-identity-v2",
+        "at": "2026-12-24T02:31:28+00:00",
+        "outcome": "refreshed"
+      },
+      "policy_research_history": [
+        {
+          "policy": "prelisten-identity-v2",
+          "at": "2026-12-24T02:31:28+00:00",
+          "prior_research": {
+            "spec": {
+              "composer": "Edvard Grieg",
+              "work": "Peer Gynt, Suite No. 1, Op. 46 (from the incidental music, Op. 23)",
+              "version": "Concert Suite No. 1 (1888): the four-movement suite, not the complete incidental music",
+              "movements": [
+                "Morning Mood",
+                "Åse's Death",
+                "Anitra's Dance",
+                "In the Hall of the Mountain King"
+              ],
+              "typical_duration_min": [
+                13,
+                16
+              ],
+              "version_notes": "The suite is drawn from the 1875 stage score, which Grieg reorchestrated and rearranged. Complete-score recordings (e.g. Neeme Järvi on DG, Blomstedt on Decca) contain far more music, so make sure you pick the Suite No. 1 tracks. 'Mountain King' is purely orchestral in the suite, with no chorus or soloists. 'Åse's Death' is strings only."
+            },
+            "candidates": [],
+            "leads": [
+              {
+                "conductor": "Herbert Blomstedt",
+                "orchestra": "San Francisco Symphony",
+                "soloists": [],
+                "label": "Decca",
+                "catalogue_no": "425 448-2 (as reported in search results)",
+                "recorded": "c. 1988-89 (unverified)",
+                "venue": "Davies Symphony Hall (unverified)",
+                "release_title": "Grieg: Peer Gynt (incidental music, Op. 23, with suites)",
+                "why": "Gramophone (March 1990) is reported to have called it 'the best single-disc version of Peer Gynt', with excellent engineering. That is a single critic's judgement as relayed in search results. It includes the complete score, so the Suite No. 1 numbers would need to be extracted.",
+                "sources": [
+                  {
+                    "title": "Grieg Peer Gynt (Blomstedt), Gramophone review",
+                    "url": "https://www.gramophone.co.uk/reviews/grieg-peer-gynt-excerpts",
+                    "publication": "Gramophone",
+                    "critic": "unverified",
+                    "kind": "review",
+                    "judgement": "Quoted via search excerpt as 'the best single-disc version of Peer Gynt to be had'. Page not opened."
+                  }
+                ],
+                "what_is_unverified": "Only one professional publication traced. The recording date, venue and catalogue number were not checked on a label page. I could not confirm which Gramophone page carries the quote."
+              },
+              {
+                "conductor": "Neeme Järvi",
+                "orchestra": "Gothenburg Symphony Orchestra",
+                "soloists": [],
+                "label": "Deutsche Grammophon",
+                "catalogue_no": "423 079 (LP box 423 079-1; CD number unverified)",
+                "recorded": "1987 (unverified)",
+                "venue": "Gothenburg Concert Hall (unverified)",
+                "release_title": "Grieg: Peer Gynt, complete incidental music, Op. 23",
+                "why": "Gramophone (May 1988) and a Classics Today review of Järvi's Grieg orchestral series exist, but I did not read either. The disc is the complete 26-number score, so it is a way to hear the suite pieces in dramatic context rather than a suite recording.",
+                "sources": [
+                  {
+                    "title": "Grieg Peer Gynt - Complete Incidental Music",
+                    "url": "https://www.gramophone.co.uk/reviews/grieg-peer-gynt-complete-incidental-music",
+                    "publication": "Gramophone",
+                    "critic": "unverified",
+                    "kind": "review",
+                    "judgement": "Search excerpt only: notes DG recorded all 26 numbers of the 1875 original. Page not opened."
+                  },
+                  {
+                    "title": "Grieg - complete music with orchestra - Neeme Järvi",
+                    "url": "https://www.classicstoday.com/review/review-6687/",
+                    "publication": "Classics Today",
+                    "critic": "unverified",
+                    "kind": "review",
+                    "judgement": "Not read (page would not load)."
+                  }
+                ],
+                "what_is_unverified": "I could not read either review. The match between the reviewed issue and this catalogue number was not checked. It is not a Suite No. 1 recording."
+              },
+              {
+                "conductor": "Sir Thomas Beecham",
+                "orchestra": "Royal Philharmonic Orchestra",
+                "soloists": [],
+                "label": "EMI / Warner",
+                "catalogue_no": "unverified",
+                "recorded": "1957 (unverified)",
+                "venue": "unverified",
+                "release_title": "Grieg: Peer Gynt (suites)",
+                "why": "Often cited as a library classic, but I only found forum and retailer-level sources for it.",
+                "sources": [],
+                "what_is_unverified": "No professional review found. Catalogue number, date and venue are all unverified."
+              }
+            ],
+            "attempts": [
+              {
+                "tier": "lead",
+                "rank": 1,
+                "candidate": "Herbert Blomstedt / San Francisco Symphony / Decca",
+                "status": "reject",
+                "failures": [
+                  "tracks are not in the release's playback order (disc, track)"
+                ],
+                "warnings": [
+                  "track numbers jump from (1, 8) to (1, 7): possible missing section",
+                  "track numbers jump from (1, 7) to (1, 11): possible missing section",
+                  "track numbers jump from (1, 11) to (1, 4): possible missing section",
+                  "unverified lead (Only one professional publication traced. The recording date, venue and catalogue number were not checked on a label page. I could not confirm which Gramophone page carries the quote.): must be confirmed from a cited source"
+                ],
+                "evidence": null
+              },
+              {
+                "tier": "lead",
+                "rank": 2,
+                "candidate": "Neeme Järvi / Gothenburg Symphony Orchestra / Deutsche Grammophon",
+                "status": "reject",
+                "failures": [
+                  "this recording was not found among the Spotify results"
+                ],
+                "warnings": null,
+                "evidence": null
+              },
+              {
+                "tier": "lead",
+                "rank": 3,
+                "candidate": "Sir Thomas Beecham / Royal Philharmonic Orchestra / EMI / Warner",
+                "status": "reject",
+                "failures": [
+                  "this recording was not found among the Spotify results"
+                ],
+                "warnings": null,
+                "evidence": null
+              }
+            ]
+          }
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Bjarte Engeset / Malmö Symphony Orchestra / Naxos",
+        "why": "My first choice because the critics describe an unusually persuasive combination of emotional directness, rhythmic intelligence and audible orchestral detail across all four movements. Stephen Francis Vasta identifies the fascinating three-bar pizzicato groupings beneath Anitra's four-bar melodic phrases, while David Hurwitz praises the survival of the melody through the finale's mounting frenzy. Compared with Ruud, this offers a more revealing account of how rhythmic tension accumulates, although Åse's Death favours resignation over overwhelming tragedy.",
+        "sources": [
+          {
+            "title": "Grieg: Peer Gynt/Engeset",
+            "url": "https://www.classicstoday.com/review/review-14008/",
+            "publication": "ClassicsToday",
+            "critic": "David Hurwitz",
+            "kind": "review",
+            "judgement": "Rated the performance and sound 9/10, praising the pacing, emotional sincerity and melodic clarity at the finale's climax."
+          },
+          {
+            "title": "Grieg: Peer Gynt Suites — Naxos 8.570236",
+            "url": "https://www.musicweb-international.com/classrev/2009/sept09/Grieg_8570236.htm",
+            "publication": "MusicWeb International",
+            "critic": "Stephen Francis Vasta",
+            "kind": "review",
+            "judgement": "Especially admired the First Suite's phrasing, woodwind articulation, rhythmic subtleties, sustained emotional arc and excellent engineering."
+          },
+          {
+            "title": "Grieg: Peer Gynt Suites, Six Orchestral Songs",
+            "url": "https://www.musicweb-international.com/classrev/2007/dec07/Grieg_8570236.htm",
+            "publication": "MusicWeb International",
+            "critic": "Göran Forsling",
+            "kind": "review",
+            "judgement": "Found the dynamic shaping of Åse's Death touching, Anitra's Dance elastic and the finale capable of genuine shock."
+          },
+          {
+            "title": "Grieg: Peer Gynt Suites — original release back cover",
+            "url": "https://www.naxos.com/SharedFiles/pdf/rear/8.570236r.pdf",
+            "publication": "Naxos",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms the recording sessions, venue, catalogue number and four movements totalling 14:39."
+          }
+        ],
+        "album": {
+          "id": "7LAtSJ7ksVSGfSKemLO4Cr",
+          "name": "Grieg: Orchestral Music, Vol. 4: Peer Gynt Suites - Orchestral Songs",
+          "release_date": "2007-10-30",
+          "artists": [
+            "Edvard Grieg",
+            "Bjarte Engeset",
+            "Malmö Symphony Orchestra"
+          ],
+          "url": "https://open.spotify.com/album/7LAtSJ7ksVSGfSKemLO4Cr"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:0iGWnv3gl7s4H9yMzs1enF",
+            "name": "Peer Gynt, Op. 23: No. 15, Prelude. Morning Mood",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 256680,
+            "artists": [
+              "Edvard Grieg",
+              "Malmö Symphony Orchestra",
+              "Bjarte Engeset"
+            ]
+          },
+          {
+            "uri": "spotify:track:1pGgBbb6Y5yi6ZMxNYhuPw",
+            "name": "Peer Gynt Suite No. 1, Op. 46: II. Ases død (The Death of Ase)",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 251693,
+            "artists": [
+              "Edvard Grieg",
+              "Malmö Symphony Orchestra",
+              "Bjarte Engeset"
+            ]
+          },
+          {
+            "uri": "spotify:track:3CWlhXttSlFiF7K3VIdDCB",
+            "name": "Peer Gynt Suite No. 1, Op. 46: III. Anitra's Dance",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 211333,
+            "artists": [
+              "Edvard Grieg",
+              "Malmö Symphony Orchestra",
+              "Bjarte Engeset"
+            ]
+          },
+          {
+            "uri": "spotify:track:3FSUVco5aKDQTCJfEfwkuG",
+            "name": "Peer Gynt Suite No. 1, Op. 46: IV. I Dovregubbens hall (In the Hall of the Mountain King)",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 159546,
+            "artists": [
+              "Edvard Grieg",
+              "Malmö Symphony Orchestra",
+              "Bjarte Engeset"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Morning Mood",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Åse's Death",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Anitra's Dance",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "section": "In the Hall of the Mountain King",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          }
+        ],
+        "total_min": 14.7,
+        "match_reason": "The 2007 Vol. 4 release matches Naxos 8.570236, with the requested conductor and orchestra credited on all four tracks. Although Spotify labels Morning Mood as Op. 23, its position and duration agree with the original release's First Suite sequence. Tracks 1–4 total 14:37, within two seconds of the published 14:39. Track 5 begins Suite No. 2.",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Bjarte Engeset / Malmö Symphony Orchestra / Naxos",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null,
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-12-24T02:31:37+00:00"
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Dmitri Shostakovich",
+        "work": "Cello Concerto No. 1 in E-flat major, Op. 107",
+        "version": "Original 1959 score, complete, for cello and orchestra with a single horn as the second solo voice (a pair of horns in the orchestra)",
+        "movements": [
+          "Allegretto",
+          "Moderato",
+          "Cadenza",
+          "Allegro con moto"
+        ],
+        "typical_duration_min": [
+          26,
+          31
+        ],
+        "version_notes": "The Cadenza is a long solo bridge and the third movement; the finale follows without a pause. Some players treat it as an extended end of the Moderato. There is no widely used alternative version. Differences in length come mainly from tempo, especially in the Moderato and Cadenza. The concerto is built on the Soviet 'four-note' motif (a Stalin-era folk song, 'Suliko', is quoted in the first movement)."
+      },
+      "candidates": [],
+      "leads": [
+        {
+          "conductor": "Eugene Ormandy",
+          "orchestra": "Philadelphia Orchestra",
+          "soloists": [
+            "Mstislav Rostropovich (cello)"
+          ],
+          "label": "Sony (CBS)",
+          "catalogue_no": "unverified",
+          "recorded": "1959 (US premiere recording, unverified)",
+          "venue": "unverified",
+          "release_title": "Shostakovich: Cello Concerto No. 1 (Sony reissue)",
+          "why": "Gramophone's '30 Recommended Recordings' (via search result) singles it out as a Rostropovich signature work on blistering form. That is the dedicatee's own account, which gives a strong sense of the piece. The sound is historic and I found no second professional review.",
+          "sources": [
+            {
+              "title": "Shostakovich: 30 Recommended Recordings",
+              "url": "https://www.gramophone.co.uk/features/article/shostakovich-30-recommended-recordings",
+              "publication": "Gramophone",
+              "critic": "unverified",
+              "kind": "comparative survey",
+              "judgement": "Page returned HTTP 403. The recommendation is known only from a search summary."
+            }
+          ],
+          "what_is_unverified": "Catalogue number, venue and a second professional review. I did not read the Gramophone page."
+        },
+        {
+          "conductor": "Mariss Jansons",
+          "orchestra": "London Philharmonic Orchestra",
+          "soloists": [
+            "Truls Mørk (cello)"
+          ],
+          "label": "Virgin Classics (now Warner)",
+          "catalogue_no": "unverified",
+          "recorded": "1995 (as reported)",
+          "venue": "unverified",
+          "release_title": "Shostakovich: Cello Concertos Nos. 1 & 2",
+          "why": "An International Record Review excerpt (not on your list of publications) praises the orchestral clarity and the 'remarkable economy of the scoring'. That matches your need to hear parts answering each other. I could not trace two qualifying publications.",
+          "sources": [
+            {
+              "title": "Shostakovich - Mørk, Jansons, LPO - Cello Concertos 1 & 2",
+              "url": "https://www.discogs.com/release/5231677-Shostakovich-Truls-M%C3%B8rk-Mariss-JansonsLondon-Philharmonic-Cello-Concertos-1-2",
+              "publication": "Discogs (identity only)",
+              "critic": "n/a",
+              "kind": "identity",
+              "judgement": "Release identity only."
+            }
+          ],
+          "what_is_unverified": "No qualifying professional review page was read. Catalogue number, venue and exact date were not confirmed."
+        },
+        {
+          "conductor": "Pablo Heras-Casado",
+          "orchestra": "Symphonieorchester des Bayerischen Rundfunks",
+          "soloists": [
+            "Alisa Weilerstein (cello)"
+          ],
+          "label": "Decca",
+          "catalogue_no": "483 0835",
+          "recorded": "c. 2015-16 (unverified; the Strad and Presto pages were not checked for date)",
+          "venue": "Munich (Bavarian Radio studio, unverified). Per search results, No. 1 is a studio take and No. 2 a live concert.",
+          "release_title": "Shostakovich: Cello Concertos Nos. 1 & 2",
+          "why": "It is the only recording I could trace to two professional publications. Per search excerpts and the Strad page, critics found it emotionally committed, with a narrative sense and with the horn and orchestral detail captured clearly. This is critics' judgement, not mine. The trade-off is that it is weighted more towards humanity than relentless darkness (The Strad), and Gramophone and the BBC and FT scores are 4/5, not top marks.",
+          "sources": [
+            {
+              "title": "Shostakovich: Cello Concertos no.1 in E flat major op.107, no.2 in G minor op.126",
+              "url": "https://thestrad.com/4921.article",
+              "publication": "The Strad (December 2016)",
+              "critic": "unverified",
+              "kind": "review",
+              "judgement": "Read: praises a 'mesmerising account' that explores the music's 'rich vein of humanity', with close orchestral following and excellent balance."
+            },
+            {
+              "title": "Gramophone Oct 2016 review of Weilerstein/Heras-Casado",
+              "url": null,
+              "publication": "Gramophone (October 2016)",
+              "critic": "unverified",
+              "kind": "review",
+              "judgement": "From search excerpt: praises accomplished playing, the horn tone and Decca's ravishing detail. Page address not confirmed."
+            },
+            {
+              "title": "BBC Music Magazine and Financial Times, 4/5 each",
+              "url": null,
+              "publication": "BBC Music Magazine; Financial Times",
+              "critic": "unverified",
+              "kind": "review",
+              "judgement": "Reported only through a search-result summary (4 stars each); pages not opened."
+            },
+            {
+              "title": "Shostakovich: Cello Concertos Nos. 1 & 2 - Decca: 4830835",
+              "url": "https://www.prestomusic.com/classical/products/8161196--shostakovich-cello-concertos-nos-1-2",
+              "publication": "Presto (identity only)",
+              "critic": "n/a",
+              "kind": "identity",
+              "judgement": "Confirms Decca 483 0835, Weilerstein, Heras-Casado and the Bavarian RSO."
+            }
+          ],
+          "completeness_risk": "Low. Both concertos are complete and the Cadenza is not split off. Check that the streaming version is the Decca release and not an excerpt single.",
+          "spotify_queries": [
+            "Weilerstein Shostakovich Cello Concerto No. 1 Heras-Casado",
+            "Shostakovich Cello Concertos Weilerstein Bavarian Radio"
+          ],
+          "professional_sources": [],
+          "what_is_unverified": "only 0 professional publication(s) with a working link (none); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "lead",
+        "candidate_rank": 1,
+        "recording": "Eugene Ormandy / Philadelphia Orchestra / Mstislav Rostropovich (cello) / Sony (CBS)",
+        "why": "Gramophone's '30 Recommended Recordings' (via search result) singles it out as a Rostropovich signature work on blistering form. That is the dedicatee's own account, which gives a strong sense of the piece. The sound is historic and I found no second professional review.",
+        "sources": [
+          {
+            "title": "Shostakovich: 30 Recommended Recordings",
+            "url": "https://www.gramophone.co.uk/features/article/shostakovich-30-recommended-recordings",
+            "publication": "Gramophone",
+            "critic": "unverified",
+            "kind": "comparative survey",
+            "judgement": "Page returned HTTP 403. The recommendation is known only from a search summary."
+          }
+        ],
+        "album": {
+          "id": "6Xf0M9LsvUtnmHJkmOZBrF",
+          "name": "Shostakovich: Cello Concerto in E-Flat Major, Op. 107 & Symphony No. 1 in F Major, Op. 10",
+          "release_date": "1960",
+          "artists": [
+            "Dmitri Shostakovich",
+            "Eugene Ormandy",
+            "Mstislav Rostropovich",
+            "Philadelphia Orchestra"
+          ],
+          "url": "https://open.spotify.com/album/6Xf0M9LsvUtnmHJkmOZBrF"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:4pvFPc6E4wtYNAQkKoseks",
+            "name": "Cello Concerto No. 1 in E-Flat Major, Op. 107: I. Allegretto",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 393213,
+            "artists": [
+              "Dmitri Shostakovich",
+              "Mstislav Rostropovich",
+              "Eugene Ormandy",
+              "Philadelphia Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:03n6MzFBSJ1GdiwDS53V1W",
+            "name": "Cello Concerto No. 1 in E-Flat Major, Op. 107: II. Moderato",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 637880,
+            "artists": [
+              "Dmitri Shostakovich",
+              "Mstislav Rostropovich",
+              "Eugene Ormandy",
+              "Philadelphia Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:6rkBm0xY3mjfsuNxdN0vcN",
+            "name": "Cello Concerto No. 1 in E-Flat Major, Op. 107: III. Cadenza",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 332426,
+            "artists": [
+              "Dmitri Shostakovich",
+              "Mstislav Rostropovich",
+              "Eugene Ormandy",
+              "Philadelphia Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:5VflBw8HLWZkpbiZf3D6tV",
+            "name": "Cello Concerto No. 1 in E-Flat Major, Op. 107: IV. Allegro con moto",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 275573,
+            "artists": [
+              "Dmitri Shostakovich",
+              "Mstislav Rostropovich",
+              "Eugene Ormandy",
+              "Philadelphia Orchestra"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Allegretto",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Moderato",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Cadenza",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "section": "Allegro con moto",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          }
+        ],
+        "total_min": 27.3,
+        "match_reason": "Exact match: Ormandy conducting Rostropovich with the Philadelphia Orchestra. Release date 1960 corresponds to the 1959 recording. Album includes complete Cello Concerto No. 1 in four movements as specified, plus Symphony No. 1. Total concerto duration ~27 min (within spec's 26–31 min range).",
+        "warnings": [
+          "matcher: performers not shown on release: ['Solo horn (unspecified)']",
+          "unverified lead (Catalogue number, venue and a second professional review. I did not read the Gramophone page.): must be confirmed from a cited source"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "The Audaud review of the Sony Great Performances CD, which I opened, covers Rostropovich, Ormandy and the Philadelphia Orchestra in the Cello Concerto No. 1 coupled with Symphony No. 1. It calls the concerto the premiere recording and praises Rostropovich's performance. That matches the Spotify album's artists, coupling and 1960 release date, which is consistent with the 1959 sessions. The four Spotify tracks run 6.6, 10.6, 5.5 and 4.6 minutes, about 27.3 minutes in total and in the standard Allegretto, Moderato, Cadenza, Allegro con moto order. A search-result summary (not a page I opened) gives the sessions as 8 November 1959 with Mason Jones on solo horn, and timings of 6:28, 10:38, 5:32 and 4:36 that match the Spotify tracks. I found no sign of a cut or alternative version; the Audaud page gave no timings or venue, so the venue and the horn name are unverified from an opened page.",
+          "sources": [
+            {
+              "title": "Audaud review: Shostakovich Cello Concerto No. 1 / Symphony No. 1 – Rostropovich, Ormandy, Sony Great Performances",
+              "url": "https://www.audaud.com/shostakovich-cello-concerto-no-1-in-e-flat-major-op-107-symphony-no-1-in-f-minor-op-10-mstislav-rostropovich-cello-philadelphia-orchestraeugene-ormandy-sony-great-performances/"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "lead",
+          "rank": 1,
+          "candidate": "Eugene Ormandy / Philadelphia Orchestra / Mstislav Rostropovich (cello) / Sony (CBS)",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "matcher: performers not shown on release: ['Solo horn (unspecified)']",
+            "unverified lead (Catalogue number, venue and a second professional review. I did not read the Gramophone page.): must be confirmed from a cited source"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "The Audaud review of the Sony Great Performances CD, which I opened, covers Rostropovich, Ormandy and the Philadelphia Orchestra in the Cello Concerto No. 1 coupled with Symphony No. 1. It calls the concerto the premiere recording and praises Rostropovich's performance. That matches the Spotify album's artists, coupling and 1960 release date, which is consistent with the 1959 sessions. The four Spotify tracks run 6.6, 10.6, 5.5 and 4.6 minutes, about 27.3 minutes in total and in the standard Allegretto, Moderato, Cadenza, Allegro con moto order. A search-result summary (not a page I opened) gives the sessions as 8 November 1959 with Mason Jones on solo horn, and timings of 6:28, 10:38, 5:32 and 4:36 that match the Spotify tracks. I found no sign of a cut or alternative version; the Audaud page gave no timings or venue, so the venue and the horn name are unverified from an opened page.",
+            "sources": [
+              {
+                "title": "Audaud review: Shostakovich Cello Concerto No. 1 / Symphony No. 1 – Rostropovich, Ormandy, Sony Great Performances",
+                "url": "https://www.audaud.com/shostakovich-cello-concerto-no-1-in-e-flat-major-op-107-symphony-no-1-in-f-minor-op-10-mstislav-rostropovich-cello-philadelphia-orchestraeugene-ormandy-sony-great-performances/"
+              }
+            ]
+          }
+        }
+      ],
+      "last_try": "2026-10-06T09:55:27+00:00"
+    },
+    {
+      "order": 3,
+      "spec": {
+        "composer": "Joseph Haydn",
+        "work": "Symphony No. 97 in C major, Hob. I:97 (London symphony, 1792)",
+        "version": "Standard four-movement score, complete",
+        "movements": [
+          "Adagio – Vivace",
+          "Adagio ma non troppo",
+          "Menuetto: Allegretto – Trio",
+          "Finale: Presto assai"
+        ],
+        "typical_duration_min": [
+          24,
+          31
+        ],
+        "version_notes": "The length depends mostly on whether repeats are taken and on the tempo of the slow movement. The strings play sul ponticello in the slow movement's variations, which period-instrument bands often make very audible. The score includes trumpets and timpani. There are no known cuts or revised versions, but some older recordings omit the repeats."
+      },
+      "candidates": [],
+      "leads": [
+        {
+          "conductor": "Nikolaus Harnoncourt",
+          "orchestra": "Royal Concertgebouw Orchestra",
+          "soloists": [],
+          "label": "Teldec (Warner)",
+          "catalogue_no": "unverified",
+          "recorded": "early 1990s (unverified)",
+          "venue": "Concertgebouw, Amsterdam (unverified)",
+          "release_title": "Haydn: London Symphonies",
+          "why": "Gramophone reviewed it in April 1994, and search results describe it as sharply articulated with transparent textures and 'searching' slow movements. That fits your wish to hear phrasing and contrast. I did not open the review and could not find a second qualifying publication.",
+          "sources": [
+            {
+              "title": "Haydn 'London' Symphonies, etc",
+              "url": "https://www.gramophone.co.uk/reviews/haydn-london-symphonies-etc",
+              "publication": "Gramophone",
+              "critic": "unverified",
+              "kind": "review",
+              "judgement": "Page returned HTTP 403, so the judgement is known only from a search summary."
+            }
+          ],
+          "what_is_unverified": "Catalogue number, dates and venue. Whether Gramophone's page covers this exact set. A second professional review."
+        },
+        {
+          "conductor": "Ádám Fischer",
+          "orchestra": "Danish Chamber Orchestra / Austro-Hungarian Haydn Orchestra (unverified)",
+          "soloists": [],
+          "label": "unverified",
+          "catalogue_no": "unverified",
+          "recorded": "2007 (as reported)",
+          "venue": "unverified",
+          "release_title": "Haydn: Symphonies Nos. 97 & 102",
+          "why": "It appeared in search results and an AllMusic entry. I found no qualifying review.",
+          "sources": [],
+          "what_is_unverified": "Orchestra, label, catalogue number and all reviews."
+        },
+        {
+          "conductor": "Sir Colin Davis",
+          "orchestra": "London Symphony Orchestra",
+          "soloists": [],
+          "label": "LSO Live",
+          "catalogue_no": "LSO0702",
+          "recorded": "live, c. 2012-13 (unverified; check the LSO Live booklet)",
+          "venue": "Barbican Hall, London (unverified)",
+          "release_title": "Haydn: Symphonies Nos. 92, 93 and 97-99",
+          "why": "Per the review excerpts I found, BBC Music Magazine (4/5, October 2014) called it warm and personal, and Gramophone (Awards issue 2014) noted Davis's audible affection and the LSO's sensitive playing. This is critics' judgement, not mine. The trade-off is that critics describe the style as stately and non-period, so it will not show the crisp edge or sul ponticello colour of a period-instrument reading.",
+          "sources": [
+            {
+              "title": "BBC Music Magazine, October 2014 review of LSO0702",
+              "url": null,
+              "publication": "BBC Music Magazine",
+              "critic": "unverified",
+              "kind": "review",
+              "judgement": "From search excerpt: 'warmer and more personal... glows with affection'. 4/5. Page not opened."
+            },
+            {
+              "title": "Gramophone Awards issue 2014 review of LSO0702",
+              "url": null,
+              "publication": "Gramophone",
+              "critic": "unverified",
+              "kind": "review",
+              "judgement": "From search excerpt: Davis's love for the music is palpable and the LSO play with style and sensitivity. Page address not confirmed."
+            },
+            {
+              "title": "Haydn: Symphonies Nos 92-3 & 97-9 - LSO0702",
+              "url": "https://www.hyperion-records.co.uk/dc.asp?dc=D_LSO0702",
+              "publication": "Hyperion Records (identity only)",
+              "critic": "n/a",
+              "kind": "identity",
+              "judgement": "Confirms the catalogue number and contents."
+            }
+          ],
+          "completeness_risk": "Low. Check that the Symphony No. 97 tracks have all four movements.",
+          "spotify_queries": [
+            "Haydn Symphony 97 Colin Davis London Symphony Orchestra",
+            "Haydn Symphonies 92 93 97 98 99 LSO Live"
+          ],
+          "professional_sources": [],
+          "what_is_unverified": "only 0 professional publication(s) with a working link (none); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "lead",
+        "candidate_rank": 2,
+        "recording": "Ádám Fischer / Danish Chamber Orchestra / Austro-Hungarian Haydn Orchestra (unverified) / unverified",
+        "why": "It appeared in search results and an AllMusic entry. I found no qualifying review.",
+        "sources": [],
+        "album": {
+          "id": "4muHxru2VqLANZARrPXw16",
+          "name": "Haydn: Symphony No. 97 & 102",
+          "release_date": "2007-08-01",
+          "artists": [
+            "Joseph Haydn",
+            "Ádám Fischer",
+            "Österreichisch-Ungarische Haydn Philharmonie"
+          ],
+          "url": "https://open.spotify.com/album/4muHxru2VqLANZARrPXw16"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:1bRo51B8QFLMMOiFf7xszK",
+            "name": "Symphony in C Major, Hob. I:97: I. Adagio - Vivace",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 469253,
+            "artists": [
+              "Joseph Haydn",
+              "Ádám Fischer",
+              "Österreichisch-Ungarische Haydn Philharmonie"
+            ]
+          },
+          {
+            "uri": "spotify:track:5kcMT71ivZUKHlZJHXIZl1",
+            "name": "Symphony in C Major, Hob. I:97: II. Adagio ma non troppo",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 401853,
+            "artists": [
+              "Joseph Haydn",
+              "Ádám Fischer",
+              "Österreichisch-Ungarische Haydn Philharmonie"
+            ]
+          },
+          {
+            "uri": "spotify:track:1vNjumkEfsOCW020im3L1i",
+            "name": "Symphony in C Major, Hob. I:97: III. Menuetto. Allegretto",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 229413,
+            "artists": [
+              "Joseph Haydn",
+              "Ádám Fischer",
+              "Österreichisch-Ungarische Haydn Philharmonie"
+            ]
+          },
+          {
+            "uri": "spotify:track:4wSLavbyKL4okiIKsT20tk",
+            "name": "Symphony in C Major, Hob. I:97: IV. Finale. Presto assai",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 321453,
+            "artists": [
+              "Joseph Haydn",
+              "Ádám Fischer",
+              "Österreichisch-Ungarische Haydn Philharmonie"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Adagio – Vivace",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Adagio ma non troppo",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Menuetto: Allegretto – Trio",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "section": "Finale: Presto assai",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          }
+        ],
+        "total_min": 23.7,
+        "match_reason": "Album released 2007-08-01 with Ádám Fischer conducting Österreichisch-Ungarische Haydn Philharmonie (Austro-Hungarian Haydn Orchestra in English). Title matches spec: 'Haydn: Symphony No. 97 & 102'. All four movements of Symphony No. 97 in C major present in complete form.",
+        "warnings": [
+          "total 23.7 min outside typical 24-31 min: check version and official track list",
+          "not shown in Spotify metadata: ['Danish Chamber Orchestra / Austro-Hungarian Haydn Orchestra (unverified)']",
+          "unverified lead (Orchestra, label, catalogue number and all reviews.): must be confirmed from a cited source"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "Brilliant Classics' page for Ádám Fischer's complete Haydn symphonies lists the Austro-Hungarian Haydn Orchestra as the performers. It places Symphony No. 97 on Disk 30 with four movements in the standard order: Adagio–Vivace, Adagio ma non troppo, Menuetto & trio, and Finale: Presto assai. The Spotify album's Österreichisch-Ungarische Haydn Philharmonie is the German name for that orchestra, and its four tracks match those movements. The Danish Chamber Orchestra lead is wrong, since Fischer's Danish orchestra is a separate ensemble, so the orchestra is the Austro-Hungarian one. The Spotify total of 23.7 min is just under the typical range. That fits brisk tempi or some repeats omitted, not a cut or a different version. I could not open a page with per-track timings, a recording venue or the standalone 97/102 catalogue number, and the Discogs and Presto pages returned 403. The Spotify release is therefore very likely a single-disc reissue of material from the 2006 Brilliant box set.",
+          "sources": [
+            {
+              "title": "Haydn: Symphonies (Complete) - Brilliant Classics",
+              "url": "https://www.brilliantclassics.com/articles/h/haydn-symphonies-complete/"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "lead",
+          "rank": 1,
+          "candidate": "Nikolaus Harnoncourt / Royal Concertgebouw Orchestra / Teldec (Warner)",
+          "status": "reject",
+          "failures": [
+            "this recording was not found among the Spotify results"
+          ],
+          "warnings": null,
+          "evidence": null
+        },
+        {
+          "tier": "lead",
+          "rank": 2,
+          "candidate": "Ádám Fischer / Danish Chamber Orchestra / Austro-Hungarian Haydn Orchestra (unverified) / unverified",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "total 23.7 min outside typical 24-31 min: check version and official track list",
+            "not shown in Spotify metadata: ['Danish Chamber Orchestra / Austro-Hungarian Haydn Orchestra (unverified)']",
+            "unverified lead (Orchestra, label, catalogue number and all reviews.): must be confirmed from a cited source"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "Brilliant Classics' page for Ádám Fischer's complete Haydn symphonies lists the Austro-Hungarian Haydn Orchestra as the performers. It places Symphony No. 97 on Disk 30 with four movements in the standard order: Adagio–Vivace, Adagio ma non troppo, Menuetto & trio, and Finale: Presto assai. The Spotify album's Österreichisch-Ungarische Haydn Philharmonie is the German name for that orchestra, and its four tracks match those movements. The Danish Chamber Orchestra lead is wrong, since Fischer's Danish orchestra is a separate ensemble, so the orchestra is the Austro-Hungarian one. The Spotify total of 23.7 min is just under the typical range. That fits brisk tempi or some repeats omitted, not a cut or a different version. I could not open a page with per-track timings, a recording venue or the standalone 97/102 catalogue number, and the Discogs and Presto pages returned 403. The Spotify release is therefore very likely a single-disc reissue of material from the 2006 Brilliant box set.",
+            "sources": [
+              {
+                "title": "Haydn: Symphonies (Complete) - Brilliant Classics",
+                "url": "https://www.brilliantclassics.com/articles/h/haydn-symphonies-complete/"
+              }
+            ]
+          }
+        }
+      ],
+      "last_try": "2026-10-06T09:56:09+00:00"
+    }
+  ],
+  "matched_at": "2026-12-24T02:31:56+00:00"
+}

@@ -1,0 +1,993 @@
+{
+  "researched_at": "2026-10-06T08:43:17+00:00",
+  "program_hash": "e6af3a71153273ce",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "Bohuslav Martinů",
+        "work": "Les Fresques de Piero della Francesca (The Frescoes of Piero della Francesca), H. 352 (1955)",
+        "version": "Complete three-movement orchestral work, original version, premiered by Kubelík and the Vienna Philharmonic, Salzburg, 26 Aug 1956",
+        "movements": [
+          "I. Andante poco moderato",
+          "II. Adagio",
+          "III. Poco allegro"
+        ],
+        "typical_duration_min": [
+          17,
+          21
+        ],
+        "version_notes": "No alternative versions known. Timings differ mainly with tempo choice. Netopil's disc runs 18:20. Disc listings sometimes give a single track instead of three."
+      },
+      "candidates": [
+        {
+          "conductor": "Tomáš Netopil",
+          "orchestra": "Prague Radio Symphony Orchestra (Czech Radio SO)",
+          "soloists": [],
+          "label": "Supraphon",
+          "catalogue_no": "SU 4295-2",
+          "recorded": "January–May 2021",
+          "venue": "Czech Radio Studio 1, Prague",
+          "release_title": "Martinů: Overture, Les Fresques de Piero della Francesca, The Rock, The Parables, Estampes",
+          "why": "Ranked first because it is a complete, modern, clearly documented recording, and the review sources I found rate it at or above the older benchmarks. Classics Today's critic judged it marginally preferable to Ančerl, with better sound. That should let you follow the string layers and woodwind answers in the Adagio and the build of the finale. It is also the concert conductor's own Martinů, so it works as a tie-breaker too; the studio acoustic is somewhat drier than a hall. I have not heard the whole recording myself.",
+          "sources": [
+            {
+              "title": "MusicWeb International review, Supraphon SU42952",
+              "url": "http://www.musicweb-international.com/classrev/2021/Nov/Martinu-orchestral-SU42952.htm"
+            },
+            {
+              "title": "Classics Today: Netopil's Fine Martinu Explorations Continue",
+              "url": "https://www.classicstoday.com/review/netopils-fine-martinu-explorations-continue/"
+            },
+            {
+              "title": "Supraphon: Tomáš Netopil about Martinů",
+              "url": "https://www.supraphon.com/articles/360-tomas-netopil-about-martinu"
+            }
+          ],
+          "completeness_risk": "Low. The full three-movement work is listed (18:20 total).",
+          "spotify_queries": [
+            "Netopil Martinů Les Fresques de Piero della Francesca",
+            "Martinů Estampes The Parables Netopil Prague Radio Symphony"
+          ]
+        },
+        {
+          "conductor": "Charles Mackerras",
+          "orchestra": "Prague Radio Symphony Orchestra",
+          "soloists": [],
+          "label": "Supraphon",
+          "catalogue_no": "SU 3276-2",
+          "recorded": "15–16 February 1982",
+          "venue": "Not confirmed from the sources I read (Prague Radio studio presumed)",
+          "release_title": "Martinů: Field Mass, Double Concerto, Les Fresques de Piero della Francesca",
+          "why": "This is the second choice because it is an analogue-era reading by a conductor with a long Czech tradition behind him, and it gives you a contrasting, more tightly driven view of the structure. Its sound is probably less transparent than Netopil's, which is why it ranks below. The Mackerras date and catalogue number come from a catalogue listing and the Supraphon page; I have found no critic's comparison.",
+          "sources": [
+            {
+              "title": "Supraphon album page (Mackerras)",
+              "url": "https://www.supraphon.com/album/507-martinu-field-mass-double-concerto-les-fresques-de-piero-del"
+            },
+            {
+              "title": "Qobuz listing",
+              "url": "https://www.qobuz.com/us-en/album/martinu-field-mass-double-concerto-les-fresques-de-piero-della-francesca-vaclav-zitek-josef-ruzicka-jan-bouse-charles-mackerras-lubomir-matl-czech-philharmonic-prague-philharmonic-choir-prague-radio-symphony-orchestra/dyvgydj14055a"
+            }
+          ],
+          "completeness_risk": "Low, but check that the three movements are tracked separately.",
+          "spotify_queries": [
+            "Mackerras Martinů Field Mass Double Concerto Fresques",
+            "Martinů Les Fresques de Piero della Francesca Mackerras"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Karel Ančerl",
+          "orchestra": "Czech Philharmonic",
+          "soloists": [],
+          "label": "Supraphon",
+          "catalogue_no": "not confirmed (Ančerl Gold Edition vol. 24)",
+          "recorded": "c. 1959–61 (not confirmed)",
+          "venue": "Prague (presumed)",
+          "release_title": "Ančerl Gold Edition 24: Janáček Sinfonietta; Martinů Les Fresques, The Parables",
+          "why": "The historic benchmark that critics compare Netopil against. I could not read its page, so the details below are unconfirmed.",
+          "what_is_unverified": "Catalogue number, exact recording dates and venue, mono or stereo.",
+          "sources": [
+            {
+              "title": "Supraphon: Ančerl Gold Edition 24",
+              "url": "https://www.supraphon.com/album/1376-ancerl-gold-edition-24-janacek-sinfonietta-martinu-les-fresq"
+            }
+          ],
+          "completeness_risk": "Low",
+          "spotify_queries": [
+            "Ančerl Gold Edition 24 Martinů Fresques"
+          ]
+        },
+        {
+          "conductor": "Jiří Bělohlávek",
+          "orchestra": "BBC Symphony Orchestra",
+          "soloists": [],
+          "label": "BBC Music / Proms-related release (not confirmed)",
+          "catalogue_no": "not confirmed",
+          "recorded": "live, year not confirmed",
+          "venue": "Not confirmed (a Proms concert, per Discogs)",
+          "release_title": "Brahms: Symphony No. 2; Martinů: Frescoes of Piero della Francesca",
+          "why": "A conductor with a strong Martinů reputation. It is a live coupling with Brahms 2, and I have seen no critic's comparison.",
+          "what_is_unverified": "Label, catalogue number, date, venue.",
+          "sources": [
+            {
+              "title": "Discogs listing",
+              "url": "https://www.discogs.com/release/1444152-Johannes-Brahms-Bohuslav-Martin%C5%AF-BBC-Symphony-Orchestra-Ji%C5%99i-B%C4%9Blohl%C3%A1vek-Brahms-Symphony-No-2-In-"
+            }
+          ],
+          "completeness_risk": "Unknown",
+          "spotify_queries": [
+            "Bělohlávek BBC Symphony Martinů Frescoes"
+          ]
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "candidate_rank": 1,
+        "recording": "Tomáš Netopil / Prague Radio Symphony Orchestra (Czech Radio SO) / Supraphon",
+        "why": "Ranked first because it is a complete, modern, clearly documented recording, and the review sources I found rate it at or above the older benchmarks. Classics Today's critic judged it marginally preferable to Ančerl, with better sound. That should let you follow the string layers and woodwind answers in the Adagio and the build of the finale. It is also the concert conductor's own Martinů, so it works as a tie-breaker too; the studio acoustic is somewhat drier than a hall. I have not heard the whole recording myself.",
+        "sources": [
+          {
+            "title": "MusicWeb International review, Supraphon SU42952",
+            "url": "http://www.musicweb-international.com/classrev/2021/Nov/Martinu-orchestral-SU42952.htm"
+          },
+          {
+            "title": "Classics Today: Netopil's Fine Martinu Explorations Continue",
+            "url": "https://www.classicstoday.com/review/netopils-fine-martinu-explorations-continue/"
+          },
+          {
+            "title": "Supraphon: Tomáš Netopil about Martinů",
+            "url": "https://www.supraphon.com/articles/360-tomas-netopil-about-martinu"
+          }
+        ],
+        "album": {
+          "id": "1aFDkJivWQAj5nZ7is5PwI",
+          "name": "Martinů: les fresques, the parables, estampes",
+          "release_date": "2021-09-10",
+          "artists": [
+            "Bohuslav Martinů",
+            "Tomáš Netopil",
+            "Prague Radio Symphony Orchestra"
+          ],
+          "url": "https://open.spotify.com/album/1aFDkJivWQAj5nZ7is5PwI"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:0ZaYCn71gYRbPNWcZnMfmE",
+            "name": "Les Fresques de Piero della Francesca, .: Andante poco moderato",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 457781,
+            "artists": [
+              "Bohuslav Martinů",
+              "Prague Radio Symphony Orchestra",
+              "Tomáš Netopil"
+            ]
+          },
+          {
+            "uri": "spotify:track:3t7IU0MlHOTOdmMr3jcQVj",
+            "name": "Les Fresques de Piero della Francesca, .: Adagio",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 345941,
+            "artists": [
+              "Bohuslav Martinů",
+              "Prague Radio Symphony Orchestra",
+              "Tomáš Netopil"
+            ]
+          },
+          {
+            "uri": "spotify:track:5Z2fSDnHmUlQpxVFD3EoyH",
+            "name": "Les Fresques de Piero della Francesca, .: Poco allegro",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 297122,
+            "artists": [
+              "Bohuslav Martinů",
+              "Prague Radio Symphony Orchestra",
+              "Tomáš Netopil"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "I. Andante poco moderato",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "II. Adagio",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "section": "III. Poco allegro",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          }
+        ],
+        "total_min": 18.3,
+        "match_reason": "Album matches on conductor (Netopil) and orchestra (Prague Radio Symphony Orchestra). All three movements present as separate tracks (7:37 + 5:45 + 4:57 = 18:19, matching spec's 18:20). Release date 2021-09-10 aligns with recording dates January–May 2021. Title abbreviates to 'les fresques, the parables, estampes' on Spotify; full album also contains Overture, The Rock, and The Parables as listed in the wanted release title.",
+        "warnings": [
+          "not shown in Spotify metadata: ['Prague Radio Symphony Orchestra (Czech Radio SO)']"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "The Spotify album (Netopil, Prague Radio Symphony, released 2021-09-10) matches the Supraphon release SU 4295-2 / SU42952. MusicWeb's review gives the same orchestra and conductor, recording dates of January–May 2021 and Czech Radio Studio 1, with Les Fresques at about 18:20. The three selected tracks (Andante poco moderato, Adagio, Poco allegro) are in order and total about 18.4 min (7.6 + 5.8 + 5.0), which fits the 18:20 timing and the 17–21 min expected range. The work has no alternative versions. The orchestra's name is simply missing from the Spotify metadata, which lists it as Prague Radio Symphony Orchestra; that is the same ensemble as Czech Radio SO.",
+          "sources": [
+            {
+              "title": "MusicWeb International review, Supraphon SU42952",
+              "url": "http://www.musicweb-international.com/classrev/2021/Nov/Martinu-orchestral-SU42952.htm"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "rank": 1,
+          "candidate": "Tomáš Netopil / Prague Radio Symphony Orchestra (Czech Radio SO) / Supraphon",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "not shown in Spotify metadata: ['Prague Radio Symphony Orchestra (Czech Radio SO)']"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "The Spotify album (Netopil, Prague Radio Symphony, released 2021-09-10) matches the Supraphon release SU 4295-2 / SU42952. MusicWeb's review gives the same orchestra and conductor, recording dates of January–May 2021 and Czech Radio Studio 1, with Les Fresques at about 18:20. The three selected tracks (Andante poco moderato, Adagio, Poco allegro) are in order and total about 18.4 min (7.6 + 5.8 + 5.0), which fits the 18:20 timing and the 17–21 min expected range. The work has no alternative versions. The orchestra's name is simply missing from the Spotify metadata, which lists it as Prague Radio Symphony Orchestra; that is the same ensemble as Czech Radio SO.",
+            "sources": [
+              {
+                "title": "MusicWeb International review, Supraphon SU42952",
+                "url": "http://www.musicweb-international.com/classrev/2021/Nov/Martinu-orchestral-SU42952.htm"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Joseph Haydn",
+        "work": "Trumpet Concerto in E-flat major, Hob. VIIe:1 (1796)",
+        "version": "Complete concerto for keyed trumpet. Usually played on a modern valved trumpet in E-flat or B-flat; some players use a keyed or natural trumpet.",
+        "movements": [
+          "I. Allegro",
+          "II. Andante",
+          "III. Finale: Allegro"
+        ],
+        "typical_duration_min": [
+          13,
+          17
+        ],
+        "version_notes": "Written for Anton Weidinger's keyed trumpet. Modern players may add small octave adjustments or cadenzas. Keyed-trumpet or period-instrument recordings sound different and may take different tempi. Runs are usually 13–16 minutes."
+      },
+      "candidates": [
+        {
+          "conductor": "Neville Marriner",
+          "orchestra": "Academy of St Martin in the Fields",
+          "soloists": [
+            "Håkan Hardenberger (trumpet)"
+          ],
+          "label": "Philips",
+          "catalogue_no": "420 203-2",
+          "recorded": "October 1986",
+          "venue": "St John's, Smith Square, London",
+          "release_title": "Haydn, Hummel, Hertel, Stamitz: Trumpet Concertos",
+          "why": "Ranked first because Gramophone's critics described this as probably the finest single collection of trumpet concertos in the catalogue, and the recording is clearly documented. The trumpet and a small orchestra stay in good balance, so you can hear the soloist and the strings and winds answer each other in Haydn's phrasing. The trade-off is a polished, brilliant style rather than a risk-taking one. This is the critics' judgement; I have not listened to the whole recording myself.",
+          "sources": [
+            {
+              "title": "Presto: Philips 420 203-2",
+              "url": "https://www.prestomusic.com/classical/products/7927316--haydn-trumpet-concerto-in-e-flat-major-hob-viie-1-etc"
+            },
+            {
+              "title": "Gramophone review of the Hardenberger/Marriner collection",
+              "url": "https://www.gramophone.co.uk/reviews/trumpet-concertos-2"
+            },
+            {
+              "title": "Discogs release",
+              "url": "https://www.discogs.com/release/4901600-Haydn-Hummel-Hertel-Stamitz-H%C3%A5kan-Hardenberger-Academy-Of-St-Martin-in-the-Fields-Sir-Neville-Marri"
+            }
+          ],
+          "completeness_risk": "Low. It is the full three-movement concerto.",
+          "spotify_queries": [
+            "Hardenberger Marriner Haydn Trumpet Concerto",
+            "Hardenberger Haydn Hummel Hertel Stamitz"
+          ]
+        },
+        {
+          "conductor": "Raymond Leppard",
+          "orchestra": "National Philharmonic Orchestra",
+          "soloists": [
+            "Wynton Marsalis (trumpet)"
+          ],
+          "label": "CBS Masterworks",
+          "catalogue_no": "CK 38746",
+          "recorded": "15–17 December 1982",
+          "venue": "EMI Studio No. 1, Abbey Road, London",
+          "release_title": "Haydn, Hummel, L. Mozart: Trumpet Concertos",
+          "why": "Second choice. It is a famous, warmly phrased reading that rewards repeated listening, and it gives a rounder, more relaxed contrast to Hardenberger. The trade-off is a bigger orchestra than Haydn's, with less crisp inner detail. I found no critic's comparative remarks in this search, so it is placed by reputation rather than by cited criticism.",
+          "sources": [
+            {
+              "title": "Wynton Marsalis discography page",
+              "url": "https://wyntonmarsalis.org/discography/title/trumpet-concertos"
+            }
+          ],
+          "completeness_risk": "Low",
+          "spotify_queries": [
+            "Wynton Marsalis Haydn Trumpet Concerto Leppard",
+            "Marsalis Haydn Hummel L. Mozart Trumpet Concertos"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Not confirmed",
+          "orchestra": "Philharmonia Orchestra",
+          "soloists": [
+            "John Wallace (trumpet)"
+          ],
+          "label": "Nimbus",
+          "catalogue_no": "NI 7016 (reported in a Gramophone snippet, not confirmed)",
+          "recorded": "not confirmed",
+          "venue": "not confirmed",
+          "release_title": "Classical trumpet pieces / concertos (Gramophone, Feb 1995)",
+          "why": "Gramophone's critic said it is less refined than Antonsen or Hardenberger but has a natural freshness.",
+          "what_is_unverified": "Conductor, whether the Haydn concerto is on the disc, date, venue.",
+          "sources": [
+            {
+              "title": "Gramophone: Classical Trumpet Concertos",
+              "url": "https://www.gramophone.co.uk/reviews/classical-trumpet-concertos-0"
+            }
+          ],
+          "completeness_risk": "Unknown",
+          "spotify_queries": [
+            "John Wallace Haydn Trumpet Concerto Philharmonia"
+          ]
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "candidate_rank": 1,
+        "recording": "Neville Marriner / Academy of St Martin in the Fields / Håkan Hardenberger (trumpet) / Philips",
+        "why": "Ranked first because Gramophone's critics described this as probably the finest single collection of trumpet concertos in the catalogue, and the recording is clearly documented. The trumpet and a small orchestra stay in good balance, so you can hear the soloist and the strings and winds answer each other in Haydn's phrasing. The trade-off is a polished, brilliant style rather than a risk-taking one. This is the critics' judgement; I have not listened to the whole recording myself.",
+        "sources": [
+          {
+            "title": "Presto: Philips 420 203-2",
+            "url": "https://www.prestomusic.com/classical/products/7927316--haydn-trumpet-concerto-in-e-flat-major-hob-viie-1-etc"
+          },
+          {
+            "title": "Gramophone review of the Hardenberger/Marriner collection",
+            "url": "https://www.gramophone.co.uk/reviews/trumpet-concertos-2"
+          },
+          {
+            "title": "Discogs release",
+            "url": "https://www.discogs.com/release/4901600-Haydn-Hummel-Hertel-Stamitz-H%C3%A5kan-Hardenberger-Academy-Of-St-Martin-in-the-Fields-Sir-Neville-Marri"
+          }
+        ],
+        "album": {
+          "id": "2Nle45HVeKJufYteziTJ8X",
+          "name": "Haydn, Hummel, Hertel & Stamitz Trumpet Concertos",
+          "release_date": "1987-01-01",
+          "artists": [
+            "Håkan Hardenberger",
+            "Academy of St. Martin in the Fields",
+            "Sir Neville Marriner"
+          ],
+          "url": "https://open.spotify.com/album/2Nle45HVeKJufYteziTJ8X"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:5hPsgM3vw1wElWV5Nrif4y",
+            "name": "Trumpet Concerto in E-Flat Major, Hob. VIIe:1: I. Allegro",
+            "disc": 1,
+            "track": 10,
+            "duration_ms": 370000,
+            "artists": [
+              "Joseph Haydn",
+              "Håkan Hardenberger",
+              "Academy of St. Martin in the Fields",
+              "Sir Neville Marriner"
+            ]
+          },
+          {
+            "uri": "spotify:track:2FHD6fykhKdCUkhjb4Pi3m",
+            "name": "Trumpet Concerto in E-Flat Major, Hob. VIIe:1: II. Andante",
+            "disc": 1,
+            "track": 11,
+            "duration_ms": 227493,
+            "artists": [
+              "Joseph Haydn",
+              "Håkan Hardenberger",
+              "Academy of St. Martin in the Fields",
+              "Sir Neville Marriner"
+            ]
+          },
+          {
+            "uri": "spotify:track:0VEJTocBjyYNSOCndnTS2Z",
+            "name": "Trumpet Concerto in E-Flat Major, Hob. VIIe:1: III. Rondo. Allegro",
+            "disc": 1,
+            "track": 12,
+            "duration_ms": 266506,
+            "artists": [
+              "Joseph Haydn",
+              "Håkan Hardenberger",
+              "Academy of St. Martin in the Fields",
+              "Sir Neville Marriner"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "I. Allegro",
+            "tracks": [
+              [
+                1,
+                10
+              ]
+            ]
+          },
+          {
+            "section": "II. Andante",
+            "tracks": [
+              [
+                1,
+                11
+              ]
+            ]
+          },
+          {
+            "section": "III. Finale: Allegro",
+            "tracks": [
+              [
+                1,
+                12
+              ]
+            ]
+          }
+        ],
+        "total_min": 14.4,
+        "match_reason": "Album 1 is the exact recording: Hardenberger/Marriner/ASMF, Philips 1987 release of the 1986 recording. Complete three-movement concerto. Track 1-12 labels the finale as 'Rondo. Allegro' (standard alternate title). Total duration 14:23 fits the 13–17 min spec.",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "rank": 1,
+          "candidate": "Neville Marriner / Academy of St Martin in the Fields / Håkan Hardenberger (trumpet) / Philips",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "spec": {
+        "composer": "Modest Mussorgsky, orch. Maurice Ravel (1922)",
+        "work": "Pictures at an Exhibition (Kartinki s vystavki), original for piano 1874",
+        "version": "Complete orchestral version by Ravel, with all ten pictures and all the Promenades",
+        "movements": [
+          "Promenade",
+          "1. Gnomus",
+          "Promenade",
+          "2. Il vecchio castello",
+          "Promenade",
+          "3. Tuileries",
+          "4. Bydło",
+          "Promenade",
+          "5. Ballet of the Unhatched Chicks",
+          "6. Samuel Goldenberg und Schmuÿle",
+          "7. Limoges: Le marché",
+          "8. Catacombae (Sepulcrum romanum) – Cum mortuis in lingua mortua",
+          "9. The Hut on Fowl's Legs (Baba-Yaga)",
+          "10. The Great Gate of Kiev"
+        ],
+        "typical_duration_min": [
+          30,
+          37
+        ],
+        "version_notes": "Ravel's score is the standard version. Some conductors omit the repeat of a Promenade, but a complete performance has all ten pictures and the three or four Promenades. Other orchestrations exist (Stokowski, Funtek, etc.) but are not the one listed."
+      },
+      "candidates": [
+        {
+          "conductor": "Mariss Jansons",
+          "orchestra": "Royal Concertgebouw Orchestra",
+          "soloists": [],
+          "label": "RCO Live",
+          "catalogue_no": "RCO 09004 (hybrid SACD)",
+          "recorded": "2008",
+          "venue": "Concertgebouw, Amsterdam (presumed, not stated in the page I read)",
+          "release_title": "Mussorgsky: Pictures at an Exhibition (Ravel)",
+          "why": "Ranked first because the reviewer (Wayne Donnelly, Enjoy the Music) judged the sound sensational and said Jansons's command of phrasing and dynamics brings out many details that other readings obscure. That fits a listener who wants to hear the instruments answer each other and the changes of colour inside the strings. The trade-off is a short disc of about 33 minutes, so there are no extras. This is the reviewer's view, not my own listening.",
+          "sources": [
+            {
+              "title": "Enjoy the Music review of Jansons/RCO",
+              "url": "https://www.enjoythemusic.com/magazine/music/0310/classical/mussorgsky.htm"
+            }
+          ],
+          "completeness_risk": "Low, but check the disc lists all ten pictures, since the disc is short.",
+          "spotify_queries": [
+            "Jansons Concertgebouw Pictures at an Exhibition",
+            "Mussorgsky Pictures Jansons Royal Concertgebouw RCO Live"
+          ]
+        },
+        {
+          "conductor": "Vasily Petrenko",
+          "orchestra": "Royal Liverpool Philharmonic Orchestra",
+          "soloists": [],
+          "label": "Onyx",
+          "catalogue_no": "ONYX4211",
+          "recorded": "2019",
+          "venue": "Liverpool Philharmonic Hall (presumed, not confirmed)",
+          "release_title": "Mussorgsky: Pictures at an Exhibition; Khachaturian: Spartacus Suite; Kabalevsky; Shchedrin; Rachmaninov",
+          "why": "Second choice. A review source I found says it is notable for balance, clarity and a beautifully judged picture of the orchestra, with exceptional recorded detail, which suits repeated listening. BBC Music Magazine, on the other hand, found the recording marginally overforward. Its drama is steadier than Jansons's, so it ranks below him. These are the critics' judgements, not mine.",
+          "sources": [
+            {
+              "title": "Gramophone: Petrenko Pictures",
+              "url": "https://www.gramophone.co.uk/reviews/mussorgsky-pictures-at-an-exhibition-petrenko"
+            },
+            {
+              "title": "Presto: ONYX4211",
+              "url": "https://www.prestomusic.com/classical/products/8700190--mussorgsky-pictures-at-an-exhibition-khachaturian-kabalevsky-shchedrin-rachmaninov"
+            },
+            {
+              "title": "The Classic Review: top five Pictures",
+              "url": "https://theclassicreview.com/best-of/top-five-mussorgsky-pictures-at-an-exhibition-orch-ravel-the-best-recordings/"
+            },
+            {
+              "title": "BBC Music Magazine (PressReader)",
+              "url": "https://www.pressreader.com/uk/bbc-music-magazine/20200123/282961042081113"
+            }
+          ],
+          "completeness_risk": "Low",
+          "spotify_queries": [
+            "Petrenko Royal Liverpool Pictures at an Exhibition",
+            "Mussorgsky Pictures Petrenko Onyx"
+          ]
+        },
+        {
+          "conductor": "Fritz Reiner",
+          "orchestra": "Chicago Symphony Orchestra",
+          "soloists": [],
+          "label": "RCA Victor Living Stereo",
+          "catalogue_no": "LSC-2201 (original LP; later CD/SACD reissues have different numbers)",
+          "recorded": "1957",
+          "venue": "Orchestra Hall, Chicago",
+          "release_title": "Mussorgsky/Ravel: Pictures at an Exhibition",
+          "why": "Third choice. Critics treat it as the reference for clarity, precision and orchestral discipline. For a listener who wants to hear structure and detail it is a strong choice, and the tension is high. The trade-off is 1957 sound, which has less depth in the strings than modern recordings. This is the critics' judgement; I have not listened to the whole recording myself.",
+          "sources": [
+            {
+              "title": "The Classic Review: top five Pictures",
+              "url": "https://theclassicreview.com/best-of/top-five-mussorgsky-pictures-at-an-exhibition-orch-ravel-the-best-recordings/"
+            },
+            {
+              "title": "Discogs: Reiner Pictures",
+              "url": "https://www.discogs.com/release/5416855-Mussorgsky-Ravel-Fritz-Reiner-Chicago-Symphony-Orchestra-Pictures-At-An-Exhibition"
+            },
+            {
+              "title": "MusicBrainz release",
+              "url": "https://musicbrainz.org/release/91cd3b67-5fa3-40d7-93ad-1bf5ac47124d"
+            }
+          ],
+          "completeness_risk": "Low, but the disc is short, so check you are getting the full work.",
+          "spotify_queries": [
+            "Reiner Chicago Pictures at an Exhibition 1957",
+            "Mussorgsky Ravel Pictures Reiner Living Stereo"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "George Szell",
+          "orchestra": "Cleveland Orchestra",
+          "soloists": [],
+          "label": "Sony Classical / CBS (Epic)",
+          "catalogue_no": "not confirmed (a Sony Essential Classics reissue exists)",
+          "recorded": "1963 (an Oct 30 date appeared in one result, unconfirmed)",
+          "venue": "Severance Hall, Cleveland (presumed)",
+          "release_title": "Mussorgsky: Pictures at an Exhibition (Szell)",
+          "why": "Frequently recommended in forum threads alongside Reiner and Kubelík.",
+          "what_is_unverified": "Catalogue number, recording date, venue, and whether it is the Ravel version on every reissue.",
+          "sources": [
+            {
+              "title": "Discogs: Szell Pictures",
+              "url": "https://www.discogs.com/release/3041989-Mussorgsky-Kod%C3%A1ly-Prokofiev-Cleveland-Orchestra-George-Szell-Pictures-At-An-Exhibition-H%C3%A1ry-J%C3%A1nos"
+            }
+          ],
+          "completeness_risk": "Unknown",
+          "spotify_queries": [
+            "Szell Cleveland Pictures at an Exhibition"
+          ]
+        },
+        {
+          "conductor": "Charles Dutoit",
+          "orchestra": "Not confirmed (Montreal Symphony presumed)",
+          "soloists": [],
+          "label": "Decca",
+          "catalogue_no": "not confirmed",
+          "recorded": "1985 (per a forum comment)",
+          "venue": "not confirmed",
+          "release_title": "Mussorgsky: Pictures at an Exhibition (Dutoit)",
+          "why": "A forum source called it hard to criticise for sound and performance together.",
+          "what_is_unverified": "Orchestra, catalogue number, venue.",
+          "sources": [
+            {
+              "title": "Steve Hoffman forum thread",
+              "url": "https://forums.stevehoffman.tv/threads/best-analogue-recordings-of-mussorgskys-pictures-at-an-exhibition-available-on-redbook-cd.375128/"
+            }
+          ],
+          "completeness_risk": "Unknown",
+          "spotify_queries": [
+            "Dutoit Montreal Pictures at an Exhibition"
+          ]
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "candidate_rank": 1,
+        "recording": "Mariss Jansons / Royal Concertgebouw Orchestra / RCO Live",
+        "why": "Ranked first because the reviewer (Wayne Donnelly, Enjoy the Music) judged the sound sensational and said Jansons's command of phrasing and dynamics brings out many details that other readings obscure. That fits a listener who wants to hear the instruments answer each other and the changes of colour inside the strings. The trade-off is a short disc of about 33 minutes, so there are no extras. This is the reviewer's view, not my own listening.",
+        "sources": [
+          {
+            "title": "Enjoy the Music review of Jansons/RCO",
+            "url": "https://www.enjoythemusic.com/magazine/music/0310/classical/mussorgsky.htm"
+          }
+        ],
+        "album": {
+          "id": "5YjDcOzVgFlsWnYcsAeAXe",
+          "name": "Mussorgsky: Pictures at an Exhibition (Live)",
+          "release_date": "2009-01-11",
+          "artists": [
+            "Modest Mussorgsky",
+            "Royal Concertgebouw Orchestra",
+            "Mariss Jansons"
+          ],
+          "url": "https://open.spotify.com/album/5YjDcOzVgFlsWnYcsAeAXe"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:5euIZWafGfaOcNrjh5fDek",
+            "name": "Mussorgsky: Pictures at an Exhibition: I. Promenade 1 - Live",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 97546,
+            "artists": [
+              "Modest Mussorgsky",
+              "Royal Concertgebouw Orchestra",
+              "Mariss Jansons"
+            ]
+          },
+          {
+            "uri": "spotify:track:258Yxb8njeuTWEkkt61Lfe",
+            "name": "Mussorgsky: Pictures at an Exhibition: II. Gnomus - Live",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 168440,
+            "artists": [
+              "Modest Mussorgsky",
+              "Royal Concertgebouw Orchestra",
+              "Mariss Jansons"
+            ]
+          },
+          {
+            "uri": "spotify:track:4iQw1SqVhT6GKZTCA8gqGK",
+            "name": "Mussorgsky: Pictures at an Exhibition: III. Promenade 2 - Live",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 58746,
+            "artists": [
+              "Modest Mussorgsky",
+              "Royal Concertgebouw Orchestra",
+              "Mariss Jansons"
+            ]
+          },
+          {
+            "uri": "spotify:track:5f7fzXanX41zsqExcSljFE",
+            "name": "Mussorgsky: Pictures at an Exhibition: IV. The Old Castle - Live",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 267160,
+            "artists": [
+              "Modest Mussorgsky",
+              "Royal Concertgebouw Orchestra",
+              "Mariss Jansons"
+            ]
+          },
+          {
+            "uri": "spotify:track:4Y7Caqkys47JfoxbNuhqhl",
+            "name": "Mussorgsky: Pictures at an Exhibition: V. Promenade 3 - Live",
+            "disc": 1,
+            "track": 5,
+            "duration_ms": 30896,
+            "artists": [
+              "Modest Mussorgsky",
+              "Royal Concertgebouw Orchestra",
+              "Mariss Jansons"
+            ]
+          },
+          {
+            "uri": "spotify:track:4l6uUjyikbJcFeDshp3aq8",
+            "name": "Mussorgsky: Pictures at an Exhibition: VI. Tuileries - Live",
+            "disc": 1,
+            "track": 6,
+            "duration_ms": 65543,
+            "artists": [
+              "Modest Mussorgsky",
+              "Royal Concertgebouw Orchestra",
+              "Mariss Jansons"
+            ]
+          },
+          {
+            "uri": "spotify:track:1FUQzoooomrexw0xWl6tFE",
+            "name": "Mussorgsky: Pictures at an Exhibition: VII. Bydlo - Live",
+            "disc": 1,
+            "track": 7,
+            "duration_ms": 166093,
+            "artists": [
+              "Modest Mussorgsky",
+              "Royal Concertgebouw Orchestra",
+              "Mariss Jansons"
+            ]
+          },
+          {
+            "uri": "spotify:track:1OZIH6VUH8qTnl7u4xZSZn",
+            "name": "Mussorgsky: Pictures at an Exhibition: VIII. Promenade 4 - Live",
+            "disc": 1,
+            "track": 8,
+            "duration_ms": 45866,
+            "artists": [
+              "Modest Mussorgsky",
+              "Royal Concertgebouw Orchestra",
+              "Mariss Jansons"
+            ]
+          },
+          {
+            "uri": "spotify:track:4bZ3nMZtL2WoSPkZ49WnXV",
+            "name": "Mussorgsky: Pictures at an Exhibition: IX. Ballet of the Chickens in Their Shells - Live",
+            "disc": 1,
+            "track": 9,
+            "duration_ms": 73786,
+            "artists": [
+              "Modest Mussorgsky",
+              "Royal Concertgebouw Orchestra",
+              "Mariss Jansons"
+            ]
+          },
+          {
+            "uri": "spotify:track:3vPO8KQy0XndzztJRwDZTM",
+            "name": "Mussorgsky: Pictures at an Exhibition: X. Samuel Goldenberg and Schmuyle - Live",
+            "disc": 1,
+            "track": 10,
+            "duration_ms": 153266,
+            "artists": [
+              "Modest Mussorgsky",
+              "Royal Concertgebouw Orchestra",
+              "Mariss Jansons"
+            ]
+          },
+          {
+            "uri": "spotify:track:7bdzbiYthIT9veH5aN86Az",
+            "name": "Mussorgsky: Pictures at an Exhibition: XI. The Market at Limoges - Live",
+            "disc": 1,
+            "track": 11,
+            "duration_ms": 83080,
+            "artists": [
+              "Modest Mussorgsky",
+              "Royal Concertgebouw Orchestra",
+              "Mariss Jansons"
+            ]
+          },
+          {
+            "uri": "spotify:track:1ScoAcD9IVXnjrdFES1VBd",
+            "name": "Mussorgsky: Pictures at an Exhibition: XII. Catacombs - Live",
+            "disc": 1,
+            "track": 12,
+            "duration_ms": 129160,
+            "artists": [
+              "Modest Mussorgsky",
+              "Royal Concertgebouw Orchestra",
+              "Mariss Jansons"
+            ]
+          },
+          {
+            "uri": "spotify:track:7LmCLkhmiQcNBb62AouXN9",
+            "name": "Mussorgsky: Pictures at an Exhibition: XIII. Cum mortuis in lingua mortua - Live",
+            "disc": 1,
+            "track": 13,
+            "duration_ms": 124533,
+            "artists": [
+              "Modest Mussorgsky",
+              "Royal Concertgebouw Orchestra",
+              "Mariss Jansons"
+            ]
+          },
+          {
+            "uri": "spotify:track:4l0ldahtzD35qiiMlspyHu",
+            "name": "Mussorgsky: Pictures at an Exhibition: XIV. The Hut on Hen's Legs - Live",
+            "disc": 1,
+            "track": 14,
+            "duration_ms": 208266,
+            "artists": [
+              "Modest Mussorgsky",
+              "Royal Concertgebouw Orchestra",
+              "Mariss Jansons"
+            ]
+          },
+          {
+            "uri": "spotify:track:5Y8olblWyj4ro9w8nesR6r",
+            "name": "Mussorgsky: Pictures at an Exhibition: XV. The Great Gate of Kiev - Live",
+            "disc": 1,
+            "track": 15,
+            "duration_ms": 342826,
+            "artists": [
+              "Modest Mussorgsky",
+              "Royal Concertgebouw Orchestra",
+              "Mariss Jansons"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Promenade",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "1. Gnomus",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Promenade",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "section": "2. Il vecchio castello",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          },
+          {
+            "section": "Promenade",
+            "tracks": [
+              [
+                1,
+                5
+              ]
+            ]
+          },
+          {
+            "section": "3. Tuileries",
+            "tracks": [
+              [
+                1,
+                6
+              ]
+            ]
+          },
+          {
+            "section": "4. Bydło",
+            "tracks": [
+              [
+                1,
+                7
+              ]
+            ]
+          },
+          {
+            "section": "Promenade",
+            "tracks": [
+              [
+                1,
+                8
+              ]
+            ]
+          },
+          {
+            "section": "5. Ballet of the Unhatched Chicks",
+            "tracks": [
+              [
+                1,
+                9
+              ]
+            ]
+          },
+          {
+            "section": "6. Samuel Goldenberg und Schmuÿle",
+            "tracks": [
+              [
+                1,
+                10
+              ]
+            ]
+          },
+          {
+            "section": "7. Limoges: Le marché",
+            "tracks": [
+              [
+                1,
+                11
+              ]
+            ]
+          },
+          {
+            "section": "8. Catacombae (Sepulcrum romanum) – Cum mortuis in lingua mortua",
+            "tracks": [
+              [
+                1,
+                12
+              ],
+              [
+                1,
+                13
+              ]
+            ]
+          },
+          {
+            "section": "9. The Hut on Fowl's Legs (Baba-Yaga)",
+            "tracks": [
+              [
+                1,
+                14
+              ]
+            ]
+          },
+          {
+            "section": "10. The Great Gate of Kiev",
+            "tracks": [
+              [
+                1,
+                15
+              ]
+            ]
+          }
+        ],
+        "total_min": 33.6,
+        "match_reason": "Complete Ravel orchestration with all ten pictures and all four Promenades. Duration ~33:29 matches expected 30–37 min. Recorded 2008, released 2009. All movements accounted for; Catacombae and Cum mortuis split across tracks 1-12 and 1-13 as is standard.",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "rank": 1,
+          "candidate": "Mariss Jansons / Royal Concertgebouw Orchestra / RCO Live",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null
+        }
+      ]
+    }
+  ],
+  "matched_at": "2026-10-06T09:19:28+00:00"
+}

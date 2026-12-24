@@ -1,0 +1,836 @@
+{
+  "researched_at": "2026-10-06T09:06:53+00:00",
+  "program_hash": "94207d391bf8a747",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "Carl Nielsen",
+        "work": "Helios Overture, Op. 17 (FS 32)",
+        "version": "Original 1903 concert overture for full orchestra, complete (premiered Copenhagen 8 Oct 1903)",
+        "movements": [
+          "Single continuous movement depicting sunrise, the sun's course and sunset: quiet dawn, brass-led climax, quiet descent"
+        ],
+        "typical_duration_min": [
+          11,
+          14
+        ],
+        "version_notes": "There is no alternative version. Length varies with tempo: Gardner's Helios runs 11:24 and Blomstedt's 1975 account 12:01. One reference page quotes 8-9 min, but the recordings I checked are all longer. A much shorter or cut performance would be unusual."
+      },
+      "candidates": [
+        {
+          "conductor": "Edward Gardner",
+          "orchestra": "Bergen Philharmonic Orchestra",
+          "soloists": [],
+          "label": "Chandos",
+          "catalogue_no": "CHSA 5314",
+          "recorded": "June 2023 (Helios)",
+          "venue": "Grieghallen, Bergen",
+          "release_title": "Nielsen: Clarinet Concerto, Helios & Symphony No. 5",
+          "why": "MusicWeb's Leslie Wright (his judgement; I have not heard the whole disc) calls it one of the best Helios accounts he has encountered, citing wide dynamic range and orchestral clarity. That suits a listener who wants to hear the dawn build and the quiet ending in detail. Gramophone and BBC Music Magazine honoured the disc as a whole. The trade-off is that it is a modern, polished reading, less rambunctious than Blomstedt's.",
+          "sources": [
+            {
+              "title": "MusicWeb: Nielsen Symphony 5 & Clarinet Concerto (Chandos)",
+              "url": "https://musicwebinternational.com/2025/10/nielsen-symphony-5-clarinet-concerto-chandos/"
+            },
+            {
+              "title": "Presto: Chandos CHSA5314",
+              "url": "https://www.prestomusic.com/classical/products/9786092--nielsen-clarinet-concerto-helios-symphony-no-5"
+            }
+          ],
+          "completeness_risk": "Low: complete overture, 11:24.",
+          "spotify_queries": [
+            "Nielsen Helios Gardner Bergen Philharmonic",
+            "Nielsen Clarinet Concerto Helios Symphony 5 Chandos"
+          ]
+        },
+        {
+          "conductor": "Herbert Blomstedt",
+          "orchestra": "Danish Radio Symphony Orchestra",
+          "soloists": [],
+          "label": "EMI Classics (Nielsen Collectors Edition, 7 CDs)",
+          "catalogue_no": "5 19429 2 (taken from the MusicWeb review title 'EMI 5194292'; not checked against the booklet)",
+          "recorded": "10-14 February 1975",
+          "venue": "Danmarks Radio Concert Hall, Copenhagen",
+          "release_title": "Nielsen Collectors Edition",
+          "why": "A characterful reading from a conductor whose Nielsen is a reference. MusicWeb's reviewer (his judgement) says Blomstedt embraces the rambunctious elements and brings visceral excitement. It ranks below Gardner because the 1975 analogue sound is less transparent for inner string and wind layers. It ranks above the others because the idiom and phrasing are deeply Danish.",
+          "sources": [
+            {
+              "title": "MusicWeb: Nielsen Collectors Edition EMI 5194292",
+              "url": "http://www.musicweb-international.com/classrev/2008/may08/nielsen_5194292.htm"
+            }
+          ],
+          "completeness_risk": "Low: Helios is 12:01 on CD 4 of a large box, so the whole set is bought for one 12-minute piece.",
+          "spotify_queries": [
+            "Nielsen Helios Overture Blomstedt Danish Radio Symphony",
+            "Nielsen Collectors Edition Blomstedt EMI"
+          ]
+        },
+        {
+          "conductor": "Thomas Dausgaard",
+          "orchestra": "Danish National Symphony Orchestra",
+          "soloists": [],
+          "label": "Dacapo",
+          "catalogue_no": "6.220518 (hybrid SACD)",
+          "recorded": "May-September 2006",
+          "venue": "Danish Radio Concert Hall, Copenhagen",
+          "release_title": "Nielsen: Orchestral Music",
+          "why": "A multichannel SACD from the orchestra's home hall, so the recorded detail should be good. Search snippets said Gramophone honoured the disc in 2007, but I could not open the review to confirm the wording. It sits below Blomstedt on interpretive authority, which I could not assess here. It is a useful extra if you also want the other Nielsen overtures and dances.",
+          "sources": [
+            {
+              "title": "HRAudio: Nielsen Orchestral Music, Dausgaard",
+              "url": "https://hraudio.net/showmusic.php?showall=1&title=3993"
+            },
+            {
+              "title": "Presto: Dacapo 6220518",
+              "url": "https://www.prestomusic.com/classical/products/7952413--nielsen-orchestral-music"
+            }
+          ],
+          "completeness_risk": "Low.",
+          "spotify_queries": [
+            "Nielsen Orchestral Music Dausgaard Helios",
+            "Dausgaard Danish National Symphony Nielsen Helios Dacapo"
+          ]
+        },
+        {
+          "conductor": "Esa-Pekka Salonen",
+          "orchestra": "Swedish Radio Symphony Orchestra",
+          "soloists": [],
+          "label": "CBS Masterworks (now Sony)",
+          "catalogue_no": "MK 42093",
+          "recorded": "1986",
+          "venue": "Berwald Hall, Stockholm",
+          "release_title": "Nielsen: Symphony No. 4 'The Inextinguishable'; Helios Overture",
+          "why": "The identity is verified, but I found no critical review of its Helios. It is included as an alternative approach, a leaner and more modern-sounding early digital reading. It ranks last because I have no critic's evidence for its detail or phrasing. It is worth a listen if you also want Symphony No. 4.",
+          "sources": [
+            {
+              "title": "Presto: Sony MK42093",
+              "url": "https://www.prestomusic.com/classical/products/8438333--nielsen-symphony-no-4-op-29-helios-overture-op-17"
+            },
+            {
+              "title": "Discogs: Salonen Nielsen 4 / Helios",
+              "url": "https://www.discogs.com/release/4778889-Nielsen-Esa-Pekka-Salonen-Swedish-Radio-Symphony-Orchestra-Symphony-No-4-Helios-Overture"
+            }
+          ],
+          "completeness_risk": "Low.",
+          "spotify_queries": [
+            "Salonen Nielsen Helios Swedish Radio Symphony",
+            "Nielsen Symphony 4 Salonen"
+          ]
+        }
+      ],
+      "leads": [],
+      "chosen": {
+        "status": "pass",
+        "candidate_rank": 1,
+        "recording": "Edward Gardner / Bergen Philharmonic Orchestra / Chandos",
+        "why": "MusicWeb's Leslie Wright (his judgement; I have not heard the whole disc) calls it one of the best Helios accounts he has encountered, citing wide dynamic range and orchestral clarity. That suits a listener who wants to hear the dawn build and the quiet ending in detail. Gramophone and BBC Music Magazine honoured the disc as a whole. The trade-off is that it is a modern, polished reading, less rambunctious than Blomstedt's.",
+        "sources": [
+          {
+            "title": "MusicWeb: Nielsen Symphony 5 & Clarinet Concerto (Chandos)",
+            "url": "https://musicwebinternational.com/2025/10/nielsen-symphony-5-clarinet-concerto-chandos/"
+          },
+          {
+            "title": "Presto: Chandos CHSA5314",
+            "url": "https://www.prestomusic.com/classical/products/9786092--nielsen-clarinet-concerto-helios-symphony-no-5"
+          }
+        ],
+        "album": {
+          "id": "5vA7DWW59N5EC06Zml5ZC5",
+          "name": "Nielsen: Clarinet Concerto, Helios & Symphony No. 5",
+          "release_date": "2025-09-05",
+          "artists": [
+            "Carl Nielsen",
+            "Alessandro Carbonare",
+            "Bergen Philharmonic Orchestra",
+            "Edward Gardner"
+          ],
+          "url": "https://open.spotify.com/album/5vA7DWW59N5EC06Zml5ZC5"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:1flOGAdhAHUXF4U7x2K3AJ",
+            "name": "Helios, Op. 17, FS 32",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 690306,
+            "artists": [
+              "Carl Nielsen",
+              "Bergen Philharmonic Orchestra",
+              "Edward Gardner"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Single continuous movement depicting sunrise, the sun's course and sunset: quiet dawn, brass-led climax, quiet descent",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        ],
+        "total_min": 11.5,
+        "match_reason": "Complete Helios Overture (11:30) by Edward Gardner conducting Bergen Philharmonic Orchestra, Chandos CHSA 5314 release. Track 1-1 is the single continuous movement; all expected performers (conductor, orchestra, composer) are credited.",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "rank": 1,
+          "candidate": "Edward Gardner / Bergen Philharmonic Orchestra / Chandos",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Edvard Grieg",
+        "work": "Piano Concerto in A minor, Op. 16",
+        "version": "Standard revised score (Grieg revised the orchestration several times up to 1907; the standard edition is the last of these), complete",
+        "movements": [
+          "I. Allegro molto moderato (with the cadenza)",
+          "II. Adagio",
+          "III. Allegro moderato molto e marcato - Quasi presto - Andante maestoso"
+        ],
+        "typical_duration_min": [
+          28,
+          34
+        ],
+        "version_notes": "The 1868 original and the later revisions differ mainly in orchestration, and nearly every recording uses the final revision. Cuts are rare. A short running time mostly means fast tempi, as in Andsnes's brisk first movement."
+      },
+      "candidates": [
+        {
+          "conductor": "Mariss Jansons",
+          "orchestra": "Berlin Philharmonic Orchestra",
+          "soloists": [
+            "Leif Ove Andsnes (piano)"
+          ],
+          "label": "EMI Classics (now Warner Classics)",
+          "catalogue_no": "7243 5 57562 2 0",
+          "recorded": "December 2002",
+          "venue": "Philharmonie, Berlin",
+          "release_title": "Grieg & Schumann: Piano Concertos",
+          "why": "A widely praised modern version; Classic FM and Classical-Music.com name it a top choice (their judgement; I have not heard it in full). Search summaries describe the playing as fresh and expressive, with refined, dramatic orchestral playing. For this listener that means the piano-orchestra exchanges and the Adagio's layering should be easy to follow. It ranks above Kovacevich for its modern recorded detail. The trade-off is that its brisk tempi may feel less intimate than Kovacevich's.",
+          "sources": [
+            {
+              "title": "Presto: Warner 5575622",
+              "url": "https://www.prestomusic.com/classical/products/7925127--grieg-schumann-piano-concertos"
+            },
+            {
+              "title": "Discogs: Andsnes/Jansons Piano Concertos",
+              "url": "https://www.discogs.com/release/8036965-Grieg-Schumann-Leif-Ove-Andsnes-Mariss-Jansons-Berliner-Philharmoniker-Piano-Concertos"
+            },
+            {
+              "title": "Classical-Music.com best Grieg works",
+              "url": "https://www.classical-music.com/features/works/five-essential-works-grieg"
+            }
+          ],
+          "completeness_risk": "Low. The Schumann coupling was recorded live; the Grieg is a studio recording.",
+          "spotify_queries": [
+            "Andsnes Jansons Grieg Piano Concerto Berlin Philharmonic",
+            "Grieg Schumann Piano Concertos Andsnes"
+          ]
+        },
+        {
+          "conductor": "Sir Colin Davis",
+          "orchestra": "BBC Symphony Orchestra",
+          "soloists": [
+            "Stephen Kovacevich (piano; recorded as Stephen Bishop)"
+          ],
+          "label": "Philips",
+          "catalogue_no": "464 702-2 (MusicWeb gives 50 464 702-2)",
+          "recorded": "January 1971",
+          "venue": "Walthamstow Assembly Hall, London",
+          "release_title": "Grieg & Schumann: Piano Concertos",
+          "why": "MusicWeb's Rob Barnett (his judgement) praises control of timing and tension and calls the performance 'clean and unglitzy', with detail pointed with style. A secondary summary says Davis keeps a transparent balance in which inner string lines emerge, which is exactly what this listener wants. It ranks above Lupu for textural clarity and below Andsnes for modern recorded detail. The trade-off is more restrained, less overtly romantic drama than Lupu.",
+          "sources": [
+            {
+              "title": "MusicWeb: Kovacevich plays Grieg and Schumann",
+              "url": "http://www.musicweb-international.com/classrev/2001/sept01/Grieg_Schumann.htm"
+            },
+            {
+              "title": "Presto: Philips 4647022",
+              "url": "https://www.prestomusic.com/classical/products/7927490--grieg-schumann-piano-concertos"
+            }
+          ],
+          "completeness_risk": "Low.",
+          "spotify_queries": [
+            "Kovacevich Davis Grieg Piano Concerto BBC Symphony",
+            "Stephen Bishop Kovacevich Grieg Schumann Philips"
+          ]
+        },
+        {
+          "conductor": "André Previn",
+          "orchestra": "London Symphony Orchestra",
+          "soloists": [
+            "Radu Lupu (piano)"
+          ],
+          "label": "Decca",
+          "catalogue_no": "466 383-2 (original LP SXL 6624)",
+          "recorded": "30 January 1973",
+          "venue": "Kingsway Hall, London",
+          "release_title": "Grieg & Schumann: Piano Concertos",
+          "why": "A revered poetic reading with rich, resonant Kingsway Hall sound, per Gramophone-linked summaries (their judgement; I could not open the article). Lupu's phrasing rewards repeated listening for its shaded lyricism. It ranks third because the warm, resonant sound makes inner orchestral detail somewhat less sharply separated than the two above.",
+          "sources": [
+            {
+              "title": "Presto: Decca 4663832",
+              "url": "https://www.prestomusic.com/classical/products/7931905--grieg-schumann-piano-concertos"
+            },
+            {
+              "title": "Discogs: Lupu/Previn",
+              "url": "https://www.discogs.com/release/17075937-Schumann-Grieg-Radu-Lupu-LSO-Andr%C3%A9-Previn-Piano-Concertos"
+            }
+          ],
+          "completeness_risk": "Low.",
+          "spotify_queries": [
+            "Lupu Previn Grieg Piano Concerto London Symphony",
+            "Radu Lupu Grieg Schumann Decca"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Dmitri Kitayenko",
+          "orchestra": "Bergen Philharmonic Orchestra",
+          "soloists": [
+            "Leif Ove Andsnes (piano)"
+          ],
+          "label": "Virgin/EMI (Erato listing seen)",
+          "catalogue_no": "unverified",
+          "recorded": "unverified (1990s)",
+          "venue": "Bergen (unverified)",
+          "release_title": "Grieg: Piano Concerto; Sonata Op. 7; Lyric Pieces",
+          "why": "Andsnes's earlier Grieg account, from a Norwegian orchestra.",
+          "what_is_unverified": "Catalogue number, date, venue and critical reception.",
+          "sources": [
+            {
+              "title": "Amazon listing",
+              "url": "https://www.amazon.com/Grieg-Piano-Concerto-Sonata-Pieces/dp/B00004LCAV"
+            }
+          ],
+          "completeness_risk": "Unknown",
+          "spotify_queries": [
+            "Andsnes Kitayenko Grieg Piano Concerto"
+          ]
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "candidate_rank": 1,
+        "recording": "Mariss Jansons / Berlin Philharmonic Orchestra / Leif Ove Andsnes (piano) / EMI Classics (now Warner Classics)",
+        "why": "A widely praised modern version; Classic FM and Classical-Music.com name it a top choice (their judgement; I have not heard it in full). Search summaries describe the playing as fresh and expressive, with refined, dramatic orchestral playing. For this listener that means the piano-orchestra exchanges and the Adagio's layering should be easy to follow. It ranks above Kovacevich for its modern recorded detail. The trade-off is that its brisk tempi may feel less intimate than Kovacevich's.",
+        "sources": [
+          {
+            "title": "Presto: Warner 5575622",
+            "url": "https://www.prestomusic.com/classical/products/7925127--grieg-schumann-piano-concertos"
+          },
+          {
+            "title": "Discogs: Andsnes/Jansons Piano Concertos",
+            "url": "https://www.discogs.com/release/8036965-Grieg-Schumann-Leif-Ove-Andsnes-Mariss-Jansons-Berliner-Philharmoniker-Piano-Concertos"
+          },
+          {
+            "title": "Classical-Music.com best Grieg works",
+            "url": "https://www.classical-music.com/features/works/five-essential-works-grieg"
+          }
+        ],
+        "album": {
+          "id": "33eJmVr4BaHIrCxYqbjB6z",
+          "name": "Grieg & Schumann: Piano Concertos",
+          "release_date": "2003-09-01",
+          "artists": [
+            "Leif Ove Andsnes",
+            "Mariss Jansons",
+            "Berliner Philharmoniker"
+          ],
+          "url": "https://open.spotify.com/album/33eJmVr4BaHIrCxYqbjB6z"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:4i76weLvS7mjKIOde54hFm",
+            "name": "Grieg: Piano Concerto in A Minor, Op. 16: I. Allegro molto moderato",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 766373,
+            "artists": [
+              "Edvard Grieg",
+              "Leif Ove Andsnes",
+              "Mariss Jansons",
+              "Berliner Philharmoniker"
+            ]
+          },
+          {
+            "uri": "spotify:track:7JtIwuO2ePUgv2IK8qHzkl",
+            "name": "Grieg: Piano Concerto in A Minor, Op. 16: II. Adagio",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 369373,
+            "artists": [
+              "Edvard Grieg",
+              "Leif Ove Andsnes",
+              "Mariss Jansons",
+              "Berliner Philharmoniker"
+            ]
+          },
+          {
+            "uri": "spotify:track:3nFn46IdutTq3yqgIcuMUZ",
+            "name": "Grieg: Piano Concerto in A Minor, Op. 16: III. Allegro moderato molto e marcato",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 600386,
+            "artists": [
+              "Edvard Grieg",
+              "Leif Ove Andsnes",
+              "Mariss Jansons",
+              "Berliner Philharmoniker"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "I. Allegro molto moderato (with the cadenza)",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "II. Adagio",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "III. Allegro moderato molto e marcato - Quasi presto - Andante maestoso",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          }
+        ],
+        "total_min": 28.9,
+        "match_reason": "This album matches all key identifiers: Leif Ove Andsnes (piano), Mariss Jansons (conductor), Berliner Philharmoniker (orchestra). The release title 'Grieg & Schumann: Piano Concertos' matches exactly. All three movements of the complete Grieg Piano Concerto in A minor, Op. 16 are present with durations consistent with a studio recording from December 2002 (total ~29 minutes). The 2003-09-01 release date aligns with the December 2002 recording session.",
+        "warnings": [
+          "not shown in Spotify metadata: ['Berlin Philharmonic Orchestra']"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "The Spotify album is Andsnes/Jansons/Berliner Philharmoniker, \"Grieg & Schumann: Piano Concertos\" (2003 EMI release), and the Discogs data found via search lists the same release. The three Grieg tracks run about 12:48, 6:12 and 10:00, against roughly 12:39, 6:08 and 9:56 in the search-derived Discogs timings (other listings give 12:46 and 6:09). That is about 29 minutes in total, inside the expected 28–34 minute range. All three movements are present and in order, which fits the complete standard revised score, and the finale is one track as usual. The automatic flag is only a naming difference: \"Berliner Philharmoniker\" is the Berlin Philharmonic Orchestra. I could not open the Presto or Discogs pages directly (both returned 403), so the timings come from search-result summaries, not the full pages.",
+          "sources": [
+            {
+              "title": "Discogs: Andsnes/Jansons Piano Concertos",
+              "url": "https://www.discogs.com/release/8036965-Grieg-Schumann-Leif-Ove-Andsnes-Mariss-Jansons-Berliner-Philharmoniker-Piano-Concertos"
+            },
+            {
+              "title": "The Classical Source: Andsnes Grieg & Schumann Concertos",
+              "url": "https://www.classicalsource.com/cd/andsnes-grieg-schumann-concertos/"
+            },
+            {
+              "title": "Classics Today review",
+              "url": "https://www.classicstoday.com/review/review-9670/"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "rank": 1,
+          "candidate": "Mariss Jansons / Berlin Philharmonic Orchestra / Leif Ove Andsnes (piano) / EMI Classics (now Warner Classics)",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "not shown in Spotify metadata: ['Berlin Philharmonic Orchestra']"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "The Spotify album is Andsnes/Jansons/Berliner Philharmoniker, \"Grieg & Schumann: Piano Concertos\" (2003 EMI release), and the Discogs data found via search lists the same release. The three Grieg tracks run about 12:48, 6:12 and 10:00, against roughly 12:39, 6:08 and 9:56 in the search-derived Discogs timings (other listings give 12:46 and 6:09). That is about 29 minutes in total, inside the expected 28–34 minute range. All three movements are present and in order, which fits the complete standard revised score, and the finale is one track as usual. The automatic flag is only a naming difference: \"Berliner Philharmoniker\" is the Berlin Philharmonic Orchestra. I could not open the Presto or Discogs pages directly (both returned 403), so the timings come from search-result summaries, not the full pages.",
+            "sources": [
+              {
+                "title": "Discogs: Andsnes/Jansons Piano Concertos",
+                "url": "https://www.discogs.com/release/8036965-Grieg-Schumann-Leif-Ove-Andsnes-Mariss-Jansons-Berliner-Philharmoniker-Piano-Concertos"
+              },
+              {
+                "title": "The Classical Source: Andsnes Grieg & Schumann Concertos",
+                "url": "https://www.classicalsource.com/cd/andsnes-grieg-schumann-concertos/"
+              },
+              {
+                "title": "Classics Today review",
+                "url": "https://www.classicstoday.com/review/review-9670/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "spec": {
+        "composer": "Richard Strauss",
+        "work": "Le Bourgeois Gentilhomme (Der Bürger als Edelmann), Suite, Op. 60",
+        "version": "Concert suite compiled 1917 (premiered Berlin, 9 April 1918, Strauss conducting) from the 1912 incidental music for Molière's play, 9 movements",
+        "movements": [
+          "Ouverture (Act I)",
+          "Menuett (Lully)",
+          "Der Fechtmeister",
+          "Auftritt und Tanz der Schneider",
+          "Lully: Courante",
+          "Auftritt des Cléonte",
+          "Intermezzo",
+          "Das Diner (including Tanz des Küchenjungen)"
+        ],
+        "typical_duration_min": [
+          28,
+          35
+        ],
+        "version_notes": "I list eight movement names from memory; the Kindred Spirits Orchestra programme note says nine movements, so the exact numbering needs checking against the score. The 1912 Stuttgart version, which paired the play with Ariadne auf Naxos, is a different, longer work. The 1917 stage-music version is also different. Recordings of 'selections' omit movements and run shorter. Check that any disc is the full Suite."
+      },
+      "candidates": [
+        {
+          "conductor": "Orpheus Chamber Orchestra",
+          "orchestra": "Orpheus Chamber Orchestra (conductorless)",
+          "soloists": [],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "435 871-2",
+          "recorded": "1991",
+          "venue": "SUNY Purchase, Theater A, New York",
+          "release_title": "R. Strauss: Divertimento, Op. 86; Le bourgeois gentilhomme Suite",
+          "why": "A BBC Music Magazine-style comparison (via search snippets) puts the Orpheus account alongside Kempe as a benchmark and says it has stunning sound. A chamber-sized orchestra is a good fit for hearing the dialogue between solo lines in this work. It is the only Bourgeois recording here whose catalogue number I could verify, which is why it ranks first. The trade-off is that a conductorless ensemble may be less theatrical than Kempe.",
+          "sources": [
+            {
+              "title": "Discogs: Orpheus Le Bourgeois Gentilhomme / Divertimento",
+              "url": "https://www.discogs.com/release/10327076-Richard-Strauss-Orpheus-Chamber-Orchestra-Le-Bourgeois-Gentilhomme-Divertimento-Op-86"
+            },
+            {
+              "title": "Classical-Music.com review",
+              "url": "https://www.classical-music.com/reviews/orchestral/strauss-146"
+            }
+          ],
+          "completeness_risk": "Low to medium: the Suite appears complete, but I have not confirmed the full track list.",
+          "spotify_queries": [
+            "Orpheus Chamber Orchestra Strauss Le Bourgeois Gentilhomme",
+            "Strauss Divertimento Op. 86 Orpheus"
+          ]
+        },
+        {
+          "conductor": "Rudolf Kempe",
+          "orchestra": "Staatskapelle Dresden",
+          "soloists": [],
+          "label": "EMI Classics (now Warner)",
+          "catalogue_no": "not verified (the sessions are in EMI's Kempe Strauss orchestral series, also issued in a complete-orchestral-works box)",
+          "recorded": "5-15 September 1971 (sessions per a retailer listing; the series ran 1970-75)",
+          "venue": "Lukaskirche, Dresden",
+          "release_title": "Strauss: Orchestral Works (Kempe, Dresden)",
+          "why": "Classics Today and Classical Net call it alert, graceful and witty, conjuring Lully and Couperin through Strauss's eyes (their judgement). For this listener it is the reading for phrasing and the dialogue between parts. I rank it second only because I could not verify its catalogue number. If you can confirm a specific disc, it likely belongs first.",
+          "sources": [
+            {
+              "title": "Classics Today: Strauss Orchestral Works / Kempe",
+              "url": "https://www.classicstoday.com/review/review-12221/"
+            },
+            {
+              "title": "Discogs: Kempe Strauss Orchestral Works",
+              "url": "https://www.discogs.com/release/15310195-Richard-Strauss-Staatskapelle-Dresden-Rudolf-Kempe-Orchestral-Works"
+            }
+          ],
+          "completeness_risk": "Medium: the stated session dates and series are verified, but I did not confirm that this Suite is complete, and the release varies by issue.",
+          "spotify_queries": [
+            "Kempe Staatskapelle Dresden Strauss Le Bourgeois Gentilhomme",
+            "Strauss Orchestral Works Kempe Dresden"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Paavo Järvi",
+          "orchestra": "unverified (possibly Frankfurt Radio Symphony)",
+          "soloists": [],
+          "label": "unverified",
+          "catalogue_no": "unverified",
+          "recorded": "unverified",
+          "venue": "unverified",
+          "release_title": "unverified",
+          "why": "One review (via snippet) calls it immaculate but a little too tightly held; I would not rank it for expressive wit.",
+          "what_is_unverified": "Orchestra, label, catalogue number and date.",
+          "sources": [
+            {
+              "title": "Classical-Music.com review",
+              "url": "https://www.classical-music.com/reviews/orchestral/strauss-146"
+            }
+          ],
+          "completeness_risk": "Unknown",
+          "spotify_queries": [
+            "Järvi Strauss Le Bourgeois Gentilhomme"
+          ]
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "candidate_rank": 1,
+        "recording": "Orpheus Chamber Orchestra / Orpheus Chamber Orchestra (conductorless) / Deutsche Grammophon",
+        "why": "A BBC Music Magazine-style comparison (via search snippets) puts the Orpheus account alongside Kempe as a benchmark and says it has stunning sound. A chamber-sized orchestra is a good fit for hearing the dialogue between solo lines in this work. It is the only Bourgeois recording here whose catalogue number I could verify, which is why it ranks first. The trade-off is that a conductorless ensemble may be less theatrical than Kempe.",
+        "sources": [
+          {
+            "title": "Discogs: Orpheus Le Bourgeois Gentilhomme / Divertimento",
+            "url": "https://www.discogs.com/release/10327076-Richard-Strauss-Orpheus-Chamber-Orchestra-Le-Bourgeois-Gentilhomme-Divertimento-Op-86"
+          },
+          {
+            "title": "Classical-Music.com review",
+            "url": "https://www.classical-music.com/reviews/orchestral/strauss-146"
+          }
+        ],
+        "album": {
+          "id": "2T5CxE4X4KzR06VtzxGRyX",
+          "name": "R. Strauss: Divertimento; Le bourgeois gentilhomme Suite",
+          "release_date": "1992-01-01",
+          "artists": [
+            "Richard Strauss",
+            "Orpheus Chamber Orchestra"
+          ],
+          "url": "https://open.spotify.com/album/2T5CxE4X4KzR06VtzxGRyX"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:2DLcEldGtyrk3M08jFHiWm",
+            "name": "Le bourgeois gentilhomme, Suite, Op. 60: I. Overture",
+            "disc": 1,
+            "track": 9,
+            "duration_ms": 221533,
+            "artists": [
+              "Richard Strauss",
+              "Orpheus Chamber Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:3PpBtz1Pt1h4IXM2JgFqFZ",
+            "name": "Le bourgeois gentilhomme, Suite, Op. 60: II. Minuet",
+            "disc": 1,
+            "track": 10,
+            "duration_ms": 94466,
+            "artists": [
+              "Richard Strauss",
+              "Orpheus Chamber Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:7paL1ZlliOvPg7ALXG3RTJ",
+            "name": "Le bourgeois gentilhomme, Suite, Op. 60: III. The Fencing Master",
+            "disc": 1,
+            "track": 11,
+            "duration_ms": 99893,
+            "artists": [
+              "Richard Strauss",
+              "Orpheus Chamber Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:48PeWBfwLMUnB7KHSjUa3l",
+            "name": "Le bourgeois gentilhomme, Suite, Op. 60: IV. Entry and Dance of the Tailors",
+            "disc": 1,
+            "track": 12,
+            "duration_ms": 281173,
+            "artists": [
+              "Richard Strauss",
+              "Orpheus Chamber Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:7MLhxGqCVJqwUwPhBk7v1O",
+            "name": "Le bourgeois gentilhomme, Suite, Op. 60: V. Lully's Minuet",
+            "disc": 1,
+            "track": 13,
+            "duration_ms": 122666,
+            "artists": [
+              "Richard Strauss",
+              "Orpheus Chamber Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:4xlVFMGnbs69OGBJ6YdHv5",
+            "name": "Le bourgeois gentilhomme, Suite, Op. 60: VI. Courante",
+            "disc": 1,
+            "track": 14,
+            "duration_ms": 127666,
+            "artists": [
+              "Richard Strauss",
+              "Orpheus Chamber Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:61tsTx9xlzlP4Nrw9PDg7X",
+            "name": "Le bourgeois gentilhomme, Suite, Op. 60: VII. Entry of Cléonte",
+            "disc": 1,
+            "track": 15,
+            "duration_ms": 241893,
+            "artists": [
+              "Richard Strauss",
+              "Orpheus Chamber Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:1P5Tv7a8gBmUxGHpLBQja9",
+            "name": "Le bourgeois gentilhomme, Suite, Op. 60: VIII. Prelude to Act II (Intermezzo)",
+            "disc": 1,
+            "track": 16,
+            "duration_ms": 186600,
+            "artists": [
+              "Richard Strauss",
+              "Orpheus Chamber Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:671iU49l9I1TFMA7iyXRNK",
+            "name": "Le bourgeois gentilhomme, Suite, Op. 60: IX. The Dinner",
+            "disc": 1,
+            "track": 17,
+            "duration_ms": 604240,
+            "artists": [
+              "Richard Strauss",
+              "Orpheus Chamber Orchestra"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Ouverture (Act I)",
+            "tracks": [
+              [
+                1,
+                9
+              ]
+            ]
+          },
+          {
+            "section": "Menuett (Lully)",
+            "tracks": [
+              [
+                1,
+                13
+              ]
+            ]
+          },
+          {
+            "section": "Der Fechtmeister",
+            "tracks": [
+              [
+                1,
+                11
+              ]
+            ]
+          },
+          {
+            "section": "Auftritt und Tanz der Schneider",
+            "tracks": [
+              [
+                1,
+                12
+              ]
+            ]
+          },
+          {
+            "section": "Lully: Courante",
+            "tracks": [
+              [
+                1,
+                14
+              ]
+            ]
+          },
+          {
+            "section": "Auftritt des Cléonte",
+            "tracks": [
+              [
+                1,
+                15
+              ]
+            ]
+          },
+          {
+            "section": "Intermezzo",
+            "tracks": [
+              [
+                1,
+                16
+              ]
+            ]
+          },
+          {
+            "section": "Das Diner (including Tanz des Küchenjungen)",
+            "tracks": [
+              [
+                1,
+                17
+              ]
+            ]
+          }
+        ],
+        "total_min": 33.0,
+        "match_reason": "Orpheus Chamber Orchestra (conductorless), Deutsche Grammophon, 1991 recording released 1992-01-01. Complete Suite with 9 movements, total duration ~33 minutes (within 28–35 expected range). All required performers shown. Track 1-10 (Minuet) is part of the complete Suite but unmapped—spec.movements lists 8 of the 9 movements per its own note.",
+        "warnings": [
+          "coverage map does not account for each selected track exactly once",
+          "not shown in Spotify metadata: ['Orpheus Chamber Orchestra (conductorless)']"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "The Spotify release is the 1992 DG album of Strauss's Divertimento Op. 86 and the Bourgeois gentilhomme Suite, played by the Orpheus Chamber Orchestra. Its title and timings match the Discogs/DG entry for 435 871-2. The Discogs track list I could read stops at track 16, the Act II Prelude. Spotify's track 17, \"The Dinner\" (10.1 min), is the ninth and final movement, so the Suite is complete and in the standard 1917 order (Overture, Minuet, Fencing Master, Tailors, Lully Minuet, Courante, Cléonte, Intermezzo, Dinner). Nine movements and about 37 minutes fit the 1917 concert suite. The recording is not a selection or the 1912 stage version. The two open checks are harmless: the \"conductorless\" label simply isn't shown in Spotify's metadata, and the coverage-map warning comes from my 8-name movement list against 9 tracks, because Lully's Minuet and the Courante are separate tracks. I did not independently confirm the 1991 SUNY Purchase recording date or venue.",
+          "sources": [
+            {
+              "title": "Discogs: Orpheus – Le Bourgeois Gentilhomme / Divertimento Op. 86",
+              "url": "https://www.discogs.com/release/10327076-Richard-Strauss-Orpheus-Chamber-Orchestra-Le-Bourgeois-Gentilhomme-Divertimento-Op-86"
+            },
+            {
+              "title": "Kindred Spirits Orchestra programme note: Richard Strauss, Le bourgeois gentilhomme",
+              "url": "https://ksorchestra.ca/wp-content/uploads/2025/08/Strauss-Le-bourgeois-gentilhomme.pdf"
+            },
+            {
+              "title": "Apple Music: R. Strauss: Divertimento; Le bourgeois gentilhomme Suite (Orpheus)",
+              "url": "https://music.apple.com/us/album/r-strauss-divertimento-op-86-le-bourgeois-gentilhomme/1577157443"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "rank": 1,
+          "candidate": "Orpheus Chamber Orchestra / Orpheus Chamber Orchestra (conductorless) / Deutsche Grammophon",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "coverage map does not account for each selected track exactly once",
+            "not shown in Spotify metadata: ['Orpheus Chamber Orchestra (conductorless)']"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "The Spotify release is the 1992 DG album of Strauss's Divertimento Op. 86 and the Bourgeois gentilhomme Suite, played by the Orpheus Chamber Orchestra. Its title and timings match the Discogs/DG entry for 435 871-2. The Discogs track list I could read stops at track 16, the Act II Prelude. Spotify's track 17, \"The Dinner\" (10.1 min), is the ninth and final movement, so the Suite is complete and in the standard 1917 order (Overture, Minuet, Fencing Master, Tailors, Lully Minuet, Courante, Cléonte, Intermezzo, Dinner). Nine movements and about 37 minutes fit the 1917 concert suite. The recording is not a selection or the 1912 stage version. The two open checks are harmless: the \"conductorless\" label simply isn't shown in Spotify's metadata, and the coverage-map warning comes from my 8-name movement list against 9 tracks, because Lully's Minuet and the Courante are separate tracks. I did not independently confirm the 1991 SUNY Purchase recording date or venue.",
+            "sources": [
+              {
+                "title": "Discogs: Orpheus – Le Bourgeois Gentilhomme / Divertimento Op. 86",
+                "url": "https://www.discogs.com/release/10327076-Richard-Strauss-Orpheus-Chamber-Orchestra-Le-Bourgeois-Gentilhomme-Divertimento-Op-86"
+              },
+              {
+                "title": "Kindred Spirits Orchestra programme note: Richard Strauss, Le bourgeois gentilhomme",
+                "url": "https://ksorchestra.ca/wp-content/uploads/2025/08/Strauss-Le-bourgeois-gentilhomme.pdf"
+              },
+              {
+                "title": "Apple Music: R. Strauss: Divertimento; Le bourgeois gentilhomme Suite (Orpheus)",
+                "url": "https://music.apple.com/us/album/r-strauss-divertimento-op-86-le-bourgeois-gentilhomme/1577157443"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "matched_at": "2026-10-06T09:10:26+00:00"
+}

@@ -1,0 +1,77 @@
+{
+  "url": "https://aucklandphil.nz/concert/winter-dreams/",
+  "title": "Winter Dreams",
+  "title_zh": "冬日之梦",
+  "series": "The New Zealand Herald Premier Series",
+  "series_evidence": "The New Zealand Herald Premier Series",
+  "performances": [
+    {
+      "date": "2027-05-06",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "venue_zh": "奥克兰市政厅大礼堂"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Samy Rachid",
+      "role": "Conductor",
+      "name_zh": "萨米·拉希德",
+      "role_zh": "指挥"
+    },
+    {
+      "name": "Beatrice Colombis",
+      "role": "Violin",
+      "name_zh": "贝阿特丽切·科隆比斯",
+      "role_zh": "小提琴"
+    }
+  ],
+  "program": [
+    {
+      "order": 1,
+      "composer": "Saariaho",
+      "composer_zh": "萨里阿霍",
+      "work": "Ciel d’hiver (Winter Sky)",
+      "work_zh": "《冬日天空》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；暂假定所列作品完整演奏。"
+    },
+    {
+      "order": 2,
+      "composer": "Prokofiev",
+      "composer_zh": "普罗科菲耶夫",
+      "work": "Violin Concerto No.1",
+      "work_zh": "《第一小提琴协奏曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；小提琴协奏曲，暂假定完整演奏。"
+    },
+    {
+      "order": 3,
+      "composer": "Tchaikovsky",
+      "composer_zh": "柴可夫斯基",
+      "work": "Symphony No.1 ‘Winter Dreams’",
+      "work_zh": "《第一交响曲“冬日之梦”》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；交响曲，暂假定完整演奏。"
+    }
+  ],
+  "pre_concert_talk": null,
+  "notes": [
+    "日期与时间为新西兰当地时间；页面重复出现的同一场演出仅记录一次。",
+    "讲座摘录未列出 Winter Dreams，无法确认本场讲座的讲者、时间或场地。",
+    "Samy Rachid 与 Beatrice Colombis 的中文姓名采用音译；《冬日天空》依据页面所附英文 Winter Sky 翻译。"
+  ],
+  "source": {
+    "fetched_at": "2026-10-14T09:48:02+00:00",
+    "text_hash": "ed4c4383940e87ae0b9df49910e9557410b1f47b3445aaf75df7fc630af56fc1"
+  },
+  "history": [
+    {
+      "at": "2026-10-14T09:48:02+00:00",
+      "change": "created"
+    }
+  ]
+}

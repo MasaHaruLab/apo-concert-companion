@@ -1,0 +1,66 @@
+{
+  "url": "https://aucklandphil.nz/concert/brahms-2/",
+  "title": "Brahms 2",
+  "title_zh": "勃拉姆斯第二交响曲",
+  "series": "BrahmsFest",
+  "series_evidence": "BrahmsFest",
+  "performances": [
+    {
+      "date": "2027-11-20",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "venue_zh": "奥克兰市政厅大礼堂"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Giordano Bellincampi",
+      "role": "Conductor",
+      "name_zh": "乔尔达诺·贝林坎皮",
+      "role_zh": "指挥"
+    },
+    {
+      "name": "Alexander Gavrylyuk",
+      "role": "Piano",
+      "name_zh": "亚历山大·加夫里柳克",
+      "role_zh": "钢琴"
+    }
+  ],
+  "program": [
+    {
+      "order": 1,
+      "composer": "Brahms",
+      "composer_zh": "勃拉姆斯",
+      "work": "Piano Concerto No.1",
+      "work_zh": "《第一钢琴协奏曲》",
+      "version": "as_listed",
+      "version_note": "官网未注明其他版本；不另行假定改编。",
+      "orchestrator_or_arranger": null
+    },
+    {
+      "order": 2,
+      "composer": "Brahms",
+      "composer_zh": "勃拉姆斯",
+      "work": "Symphony No.2",
+      "work_zh": "《第二交响曲》",
+      "version": "as_listed",
+      "version_note": "官网未注明其他版本；不另行假定改编。",
+      "orchestrator_or_arranger": null
+    }
+  ],
+  "pre_concert_talk": null,
+  "notes": [
+    "BrahmsFest四场中的第二场；第一和第三场已在原乐季档案中。"
+  ],
+  "source": {
+    "fetched_at": "2026-10-14T21:04:05+00:00",
+    "text_hash": "4284882acc948463cfa7fb23e860ea0bf5c6d09fa59549f9f82ffa3773630cb7",
+    "method": "manual_verified_official_page"
+  },
+  "history": [
+    {
+      "at": "2026-10-14T21:04:05+00:00",
+      "change": "created"
+    }
+  ]
+}

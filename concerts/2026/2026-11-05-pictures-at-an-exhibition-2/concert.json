@@ -1,0 +1,120 @@
+{
+  "url": "https://aucklandphil.nz/concert/pictures-at-an-exhibition-2/",
+  "title": "Pictures at an Exhibition",
+  "series": "Classic Series",
+  "series_evidence": "Classic Series",
+  "performances": [
+    {
+      "date": "2026-11-05",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "venue_zh": "奥克兰市政厅大礼堂"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Tomáš Netopil",
+      "role": "Conductor",
+      "name_zh": "托马什·内托皮尔",
+      "role_zh": "指挥"
+    },
+    {
+      "name": "Selina Ott",
+      "role": "Trumpet",
+      "name_zh": "塞琳娜·奥特",
+      "role_zh": "小号"
+    }
+  ],
+  "program": [
+    {
+      "order": 1,
+      "composer": "Martinů",
+      "work": "The Frescoes of Piero della Francesca",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "No version specified; presumably complete orchestral work",
+      "composer_zh": "马蒂努",
+      "work_zh": "《皮耶罗·德拉·弗朗切斯卡的壁画》"
+    },
+    {
+      "order": 2,
+      "composer": "Haydn",
+      "work": "Trumpet Concerto",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "Concerto, presumably complete; program notes reference 'the limpid slow movement'",
+      "composer_zh": "海顿",
+      "work_zh": "小号协奏曲"
+    },
+    {
+      "order": 3,
+      "composer": "Mussorgsky",
+      "work": "Pictures at an Exhibition",
+      "orchestrator_or_arranger": "Ravel",
+      "version": "orchestral arrangement",
+      "version_note": "Orchestrated by Maurice Ravel; originally composed for piano",
+      "composer_zh": "穆索尔斯基",
+      "work_zh": "《图画展览会》（拉威尔配器）"
+    }
+  ],
+  "pre_concert_talk": {
+    "speaker": "Madison Vienna",
+    "time": "18:45",
+    "venue": "Concert Chamber, Auckland Town Hall",
+    "evidence": "Pre-concert talks page lists 'Pictures At An Exhibition, Thu 5 November, Madison Vienna' under Classic Series; general text states 'All pre-concert talks will start at 6.45pm' in 'the Concert Chamber'",
+    "speaker_zh": "麦迪逊·维也纳",
+    "venue_zh": "奥克兰市政厅室内音乐厅"
+  },
+  "notes": [
+    "Program notes fund: 'Music for this concert has been supported by Gene Dillman'"
+  ],
+  "source": {
+    "fetched_at": "2026-10-06T09:01:03+00:00",
+    "text_hash": "f1e3298b9637ccb023e1f68efd0f4ff9d3b909c7d48d6d7b8e8cc4f458a9a7cf"
+  },
+  "history": [
+    {
+      "at": "2026-10-06T08:11:36+00:00",
+      "change": "created"
+    },
+    {
+      "at": "2026-10-06T09:01:03+00:00",
+      "change": "updated: program, pre_concert_talk",
+      "before": {
+        "program": [
+          {
+            "order": 1,
+            "composer": "Martinů",
+            "work": "The Frescoes of Piero della Francesca",
+            "orchestrator_or_arranger": null,
+            "version": "as_listed",
+            "version_note": "Complete work as titled on page"
+          },
+          {
+            "order": 2,
+            "composer": "Haydn",
+            "work": "Trumpet Concerto",
+            "orchestrator_or_arranger": null,
+            "version": "as_listed",
+            "version_note": "Complete concerto, presumably standard version"
+          },
+          {
+            "order": 3,
+            "composer": "Mussorgsky",
+            "work": "Pictures at an Exhibition",
+            "orchestrator_or_arranger": "Ravel",
+            "version": "orchestral",
+            "version_note": "Orchestrated by Ravel; originally composed for piano by Mussorgsky"
+          }
+        ],
+        "pre_concert_talk": {
+          "speaker": "Madison Vienna",
+          "time": "18:45",
+          "venue": "Concert Chamber, Auckland Town Hall",
+          "evidence": "Pre-concert talks page, Classic Series row: Pictures At An Exhibition | Thu 5 November | Madison Vienna; page states 'All pre-concert talks will start at 6.45pm' and 'Join us in the Concert Chamber'"
+        }
+      }
+    }
+  ],
+  "title_zh": "图画展览会"
+}

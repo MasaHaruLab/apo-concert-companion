@@ -1,0 +1,268 @@
+{
+  "concert_id": "2026-10-15-beethovens-piano-no-4",
+  "files": {
+    "research.md": {
+      "source_sha256": "21ecfcd9502b9cc666cfdf599f43bd0517c9959e8c2864f4f34490ee4a318a73",
+      "blocks": [
+        {
+          "source_sha256": "2cc25d0344ce75dbcf82439212631b41b1cf51bc10bd09f916831c18cee89aad",
+          "text": "## 1. Ludwig van Beethoven — Piano Concerto No.4"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "6674cd9ecc3836ee68f5465c04cd9e18c36fd24182a3d7eee624017e629f8acf",
+          "text": "The orchestra is seated onstage. People await a solemn opening, but piano speaks first, alone: a few gentle chords, like someone quietly saying what matters most before the bustle begins."
+        },
+        {
+          "source_sha256": "0932eb5e33a6602a648fc24f743f2860b218ef11de4bec9b12f6e3a10b89e0f6",
+          "text": "Ludwig van Beethoven (1770–1827), who wrote this opening, had already earned renown in Vienna through piano playing and improvisation. Principally written in 1805–1806, the Fourth Piano Concerto belongs to his fertile middle period, alongside the Appassionata Sonata, Symphony No.4 and Violin Concerto. These works reveal different Beethovens: fierce, humorous, expansive and capable of great tenderness.[1][2]"
+        },
+        {
+          "source_sha256": "e5c6b591b5e4573387ca763ee8e8a0dae85829e5a0332c64fc4e13900f185acf",
+          "text": "The tenderness here has its own strength. A pianist famous for fiery playing lets the lightest sound command the whole hall first. Soloist-orchestra relations begin to be rearranged at that moment."
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "99546b13b6d524ac8615ed88c4a723e52aa832b4e15f13e0aef9d7dfd7b1488a",
+          "text": "In Beethoven’s time a piano concerto was also the composer-performer’s personal stage. He wrote new works for himself, then sat at the keyboard to combine creation and performance in one adventure. A July 1806 letter to Breitkopf & Härtel already mentions a new piano concerto; the work was subsequently performed at Prince Lobkowitz’s Vienna residence in March 1807.[3]"
+        },
+        {
+          "source_sha256": "7b031fd8abb2e151ff3f0e20359fb1e93f0435d02553dffc17dd9de9bca49dd5",
+          "text": "The published concerto was dedicated to Archduke Rudolph. This musically gifted aristocrat later became Beethoven’s pupil and enduring supporter and played the Fourth himself. Behind a dedication lies the practical need for listeners, sympathetic understanding and a secure livelihood.[3][4]"
+        },
+        {
+          "source_sha256": "541b156e677d39b10f1fb24b430ecd49b0ede3efef08197cf6cfe66b342c181a",
+          "text": "The public first heard it on 22 December 1808. On a cold winter evening, the Theater an der Wien accommodated an astonishing programme: Symphony No.5, Symphony No.6 and this concerto all received public premieres. Beethoven was the piano soloist, and the long concert also included choral music and improvisation.[5]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "fb7a445ce06cf4c79a93adb0f519d877239552482dcf68f31badabc7831fa636",
+          "text": "That celebrated concert makes us envious today and made its original audience cold. Composer and travel writer Johann Friedrich Reichardt endured four hours of cold and concentrated music, yet Beethoven’s playing moved him. He particularly recorded the slow movement: the piano sang profound melancholy, drawing listeners into the same state of mind.[5]"
+        },
+        {
+          "source_sha256": "7d45e441caad7f0b9e4215fea828f0e0cc8bee844b247d51ecc487591eabbd02",
+          "text": "The detail is touching. We often imagine Beethoven with clenched fists; one witness that evening remembered how he made a piano sing."
+        },
+        {
+          "source_sha256": "2a2ce87431245d22d2c8f220a424d323de4a37e35c4113016a54bf0e77214221",
+          "text": "The cadenzas commonly heard today have another history. A cadenza originally gave the soloist space to improvise; most of Beethoven’s written cadenzas date from around 1809 and were intended for other pianists. Thus, when the orchestra suddenly stops near the first movement’s end, hear the solo as a close-up: music briefly leaves the public scene for the piano’s own thoughts.[4]"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "text": "### Musical features and how to listen"
+        },
+        {
+          "source_sha256": "7abe833085acf14bc3d08e516dd7eca66fff5483342c43d67c0de3396c43c283",
+          "text": "**First movement, Allegro moderato: remember the opening, then hear its returns.** Piano establishes a quiet G-major world in five bars, but strings answer in distant B major. The same contour, its harmonic colour changed, suddenly seems unfamiliar, like another light illuminating a familiar room.[6]"
+        },
+        {
+          "source_sha256": "d57ca7bfe39134740573fc7e6b2be9cb1170b3971a86d0d424038a1e7d50b65f",
+          "text": "The orchestra then unfolds a complete exposition; piano re-enters and scales, ornaments and flowing details grow around the melody. Follow the opening rhythm’s short repetitions and subsequent expansion: it hides in different parts and provides the development’s continuing thoughts. In the recapitulation, the opening piano monologue returns fuller and more ornamented, then quickly softens again. After travelling far, it keeps its original intimacy.[5][7]"
+        },
+        {
+          "source_sha256": "347be40c3b52671dd3f95d37e7cf4675e19b9a67f367f4db296a44b7ee23114c",
+          "text": "**Second movement, Andante con moto: hear two ways of speaking.** All winds fall silent, leaving piano and strings. Unison string phrases are short, hard and severe; piano replies gently, like statements struggling to remain calm. As the exchanges proceed, strings diminish in force while piano gains increasingly broad expressive space.[6]"
+        },
+        {
+          "source_sha256": "739d6ddb9462ae3549ce11cb87ba521f822a8ff5b62356b64e6ec5e65b8b3f6d",
+          "text": "Later listeners have often associated this with Orpheus soothing the powers of the underworld through song. The image is especially useful for grasping its drama: one side applies pressure, the other keeps singing, until severity is finally changed.[5]"
+        },
+        {
+          "source_sha256": "09ee9771ed6d37abaaa194cb8a5484fabf778123149265c5cfaf2ee58235c697",
+          "text": "Notice the piano’s soft sounds and trills. Beethoven’s una corda pedal instructions lend the sound a distant, fragile colour; this small timbral change is itself the action. At the slow movement’s end, the air seems still to tremble as the finale follows.[6]"
+        },
+        {
+          "source_sha256": "6552a13ab5584678188424cd6682baae2485d682a253c7815a87df7c180cbbd6",
+          "text": "**Third movement, Rondo: Vivace: hear joy expand.** Strings softly introduce the theme, temporarily remaining in C major before turning back to the work’s G major. The circuitous opening turns the previous movement’s tension into wit and play. Trumpets and timpani, waiting until now, finally join, suddenly opening the hall’s space. The rondo theme returns repeatedly and piano-orchestra conversation at last shares an eagerness to move forward.[6]"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "text": "### Connections with this concert"
+        },
+        {
+          "source_sha256": "db63a33b45e3873f8704250773c0ee3dfa9d29c8bd60d7294d9c6b7fb3b05903",
+          "text": "On 15 October 2026, pianist Sophia Liu makes her Australasian debut with this work. The concert is part of The New Zealand Herald Premier Series, conducted by Karl-Heinz Steffens.[8]"
+        },
+        {
+          "source_sha256": "b3d8214389e7308d0ed0320306b85ae2d905ddf9cff41f2557e79bfca1e35862",
+          "text": "Sophia Liu has studied with Dang Thai Son since childhood. In an interview she described seeking respect for the music while keeping her own personality; she also loves opera. This offers an inviting listening entrance tonight: how she makes piano phrases breathe and moves between tenderness and decision.[9][10]"
+        },
+        {
+          "source_sha256": "225dee8493a8e1327023a5db25412c2e03017ed581eaf75f6d57c38b4422cd95",
+          "text": "After the concerto, the wordless drama between soloist and orchestra passes to Bartók’s fairy-tale world. Remember first the second movement’s subtle event: music can change another force."
+        },
+        {
+          "source_sha256": "84883db475f6ba458c64993d0e26dc1c3bb913e00352053a7197d779b85bf3ba",
+          "text": "## 2. Béla Bartók — The Wooden Prince"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "24fe5ca5a1bf363aab594bdb9c4c34ec6bf87a13f7b4fe13a10828a7f1774121",
+          "text": "Béla Bartók (1881–1945) had two working postures: sitting at a piano and entering villages to hear people sing. From 1906 he worked with Zoltán Kodály on folk-music research, collecting across languages and regions. Those melodies’ rhythms, scales and speech-like curves gradually entered his compositions.[11]"
+        },
+        {
+          "source_sha256": "310d3e35351ad681005f63b03c397aa61a781c140eb9861fb4cc14f0c6986825",
+          "text": "The Wooden Prince was written in 1914–1917. Bartók had found his own direction while retaining his youthful love of grand Romantic orchestras. This forest therefore contains broad, brilliant sound, a simple folk-song spirit and dance steps that suddenly grow sharp and clumsy.[11][12]"
+        },
+        {
+          "source_sha256": "6c39f0b1d5e194ec8520304d38494aff23c23b0a1f5592b7ea035ba56ed698d2",
+          "text": "Here we meet a Bartók easily obscured by his later reputation: he could write piercing modern sounds and patiently unfold morning light, slowly turning a whole orchestra into a living landscape."
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "c07c91e70723feaeb872b5f39d1ffebac29bb21b7b4c0c9d3268820c728f744a",
+          "text": "The story by Béla Balázs appeared in the literary journal Nyugat (The West) in 1912. The two had already collaborated on Duke Bluebeard’s Castle, but the opera had been rejected and remained unperformed. Bartók therefore began a dance work to make a full evening with it, letting a new fairy tale open the theatre’s doors for the older work.[13][14]"
+        },
+        {
+          "source_sha256": "82cbf1c02f5ad5031cda1901b58ba80e6e901c33f239803ccc11d92afffc4173",
+          "text": "Composition spanned the First World War. The fairy-tale prince must cross forest and river to approach the princess; the real composer had to overcome the theatre’s hesitation over unfamiliar music. Italian conductor Egisto Tango undertook the premiere; after intensive rehearsals, the work reached the Budapest Opera stage on 12 May 1917 and succeeded.[12][13]"
+        },
+        {
+          "source_sha256": "74e1c3b91664b74373a377995ddf2b1043ae8beb1c2a231371949191b8e68d11",
+          "text": "Duke Bluebeard’s Castle was finally staged the following year. These stage works’ success helped establish Bartók within Hungarian musical life and became an important turning point towards the international stage.[11]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "eb3801e2bb8de19e3d85911a8dbb12102e84e315c75509fa1434915665023683",
+          "text": "The fairy tale’s most painful detail is that the prince makes his own rival."
+        },
+        {
+          "source_sha256": "9cd8cd09948284a8ea9bbdd1b7a5ac6e7650f9c2e494e51cffb245ea6b9c1515",
+          "text": "To attract the princess he dresses a wooden staff as a little prince, giving it clothes, a crown and even his own hair. She finally emerges but falls for its beautiful appearance. The fairy brings the puppet to life and it dances; the real prince, stripped of adornment, watches alone as his own substitute wins favour.[12][13]"
+        },
+        {
+          "source_sha256": "1c845ff705cfe418957d006598c9360f6d409404dc6bf314331aa601ac7579a7",
+          "text": "An unforgettable question arises: do others love a person, or the image that person presents to the world?"
+        },
+        {
+          "source_sha256": "cc73a7649e1a76879337ea8540a3c277f7e09718c34d841b10befdb0f9d53cb2",
+          "text": "The story later reverses. The puppet loses vitality, and the princess seeks the real prince, only to be stopped by the forest herself. She must abandon her finery and experience the same frustration before they can meet. Bartók writes this mirroring into the large structure: earlier events are answered in reverse order, until each character stands where the other once stood.[13]"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "text": "### Musical features and how to listen"
+        },
+        {
+          "source_sha256": "9953fe9d6479b67a32859e39a8894008227c0aba6747430f630aee237d1914ea",
+          "text": "Tonight’s The Wooden Prince is the complete ballet. An introduction, seven principal dances and an epilogue form a continuous journey; follow the plot to recognise musical changes.[8][14]"
+        },
+        {
+          "source_sha256": "e1e0470c91289f89a8f77f336a2ade26194774e061586a2eda5ed28db2ba3445",
+          "text": "**Introduction: hear a landscape wake.** The opening grows slowly from low down, parts gradually accumulating as brightness and volume increase, until a radiant morning-like scene unfolds. Set aside the search for a main tune and hear sound’s distance, thickness and transformation from stillness into breathing.[14]"
+        },
+        {
+          "source_sha256": "8453029fe760657df56f24884b122d73018d83f89fe2e4dfc1c8d68133729b26",
+          "text": "**First Dance: the princess dances in the forest.** Solo clarinet brings a light, playful gesture. The character barely appears before music introduces her: free, beautiful and, for now, unaware of another’s longing.[14]"
+        },
+        {
+          "source_sha256": "a7f715b756c8b53495feea9c5430cc71456aa02428aa2c53e475c20fdcc49b1e",
+          "text": "**Second Dance, Dance of the Trees; Third Dance, Dance of the Waves.** The fairy turns nature into an obstacle. Forest ceases to be background and river mere scenery; orchestral motion suddenly acquires will. Hear rhythms block progress and waves repeatedly surge, then the prince seek a path between these forces. Resistance normally shown through scenery and bodies is now carried entirely by sound.[13][14]"
+        },
+        {
+          "source_sha256": "5a245fcbc850593e9a3e8cfc9e30c6f5a2a1919b76415442fa5ed1384ee4bc69",
+          "text": "**Fourth Dance: the princess dances with the puppet.** One of the most immediately memorable sections, it grows ever more boisterous, with exaggerated, grotesque edges. Notice adjacent notes pressing together and awkward rhythmic weight: even alive, the puppet’s sound retains wooden clumsiness. It dazzles and disturbs.[14]"
+        },
+        {
+          "source_sha256": "6c4cdaa655bc3aed085711a8ee2155cfb155a540d67290636d97de09debeb027",
+          "text": "The vast orchestra adds saxophones, two harps, celesta and abundant percussion to the usual instruments. They make the forest glitter and the puppet’s world strange. Notice timbral handovers: bright sound turning rough, heavy ensemble withdrawing into transparency.[12][15]"
+        },
+        {
+          "source_sha256": "dec473acc2d16ef19f7a0a625d94168892d42779ad81ee0f1de89b32b6775f36",
+          "text": "**Fifth to Seventh Dances: hear the same love story change direction.** The puppet’s steps deteriorate, the princess tries to attract the real prince and forest blocks her. The prince’s earlier frustration now enters her music. At their final meeting, notice especially how previous agitation relaxes. The epilogue gradually restores peace, the opening world seemingly closing again; its inhabitants have changed through trial.[13][14]"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "text": "### Connections with this concert"
+        },
+        {
+          "source_sha256": "a030ee3a26fe43ad01cc7c05a5767e64d19673c2ce1d9e92e6a967aa873158e3",
+          "text": "From Beethoven’s Fourth Concerto to The Wooden Prince, tonight’s stage changes scale immensely: first one person’s piano converses with an orchestra, then the orchestra simultaneously plays characters, landscape and fate. The complete ballet lets us hear the whole transformation, especially how the story continues inwards after the puppet’s wild dance.[8]"
+        },
+        {
+          "source_sha256": "0ff6791894cbcbc5a27d3f1f0bbe2f4a3251399edf6023528f39c7c2c8ade09e",
+          "text": "Steffens was Principal Clarinet of the Symphonieorchester des Bayerischen Rundfunks and Berliner Philharmoniker before turning to conducting. In an interview he described its attraction as weaving many parts’ threads into a whole. That experience makes an especially apt point of anticipation for this score’s constantly changing characters and colours.[16][17]"
+        },
+        {
+          "source_sha256": "b3f820166af9dbb5c88e331175b29f14f15ee2172051ba63c2c8e81ee9864c94",
+          "text": "Before the concert, Robert Johnson speaks at 18:45 in the Town Hall’s Concert Chamber. During the performance, carry one simple question: who is acting now, and who is being changed by the music?[18]"
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "f24a94b0402107f8a1535fadcb35acb507cc9dc8e481bea587086b5e9a2cb0db",
+          "text": "1. Jan Swafford: Piano Concerto No.4 in G, Opus 58 — [Boston Symphony Orchestra](https://www.bso.org/works/piano-concerto-no-4)\n2. Piano Concerto No.4, work introduction and composer chronology — [G. Henle Verlag](https://www.henle.de/cn/Piano-Concerto-no.-4-G-major-op.-58/HN-629)\n3. Opus 058: composition, publication, correspondence and dedication study — [Beethoven Music Research Center](https://www.lvbeethoven.org/opus058/)\n4. Beethoven performing Beethoven? The composer writing his own cadenzas — [Henle Blog](https://blog.henle.de/en/2019/12/09/beethoven-performing-beethoven-the-composer-writing-his-own-cadenzas/)\n5. Stephen Johnson: Piano Concerto No.4, score preface — [Eulenburg / Schott, publication preview](https://api.pageplace.de/preview/DT0400.9783795714116_A29709796/preview-9783795714116_A29709796.pdf)\n6. Howard Posner: Piano Concerto No.4 in G major, Op.58 — [Los Angeles Philharmonic](https://www.laphil.com/works/piano-concerto-no-4-in-g-major-op-58)\n7. Program Notes: Beethoven Piano Concerto No.4 — [Colorado Symphony](https://coloradosymphony.org/program-notes-beethoven-piano-concerto-no-4/)\n8. Beethoven’s Piano No.4, date, performers and complete ballet programme — [Auckland Philharmonia](https://aucklandphil.nz/concert/beethovens-piano-no-4/)\n9. Sophia Liu: Biography — [Sophia Liu’s official website](https://sophialiu.com/about/)\n10. Gloria Galbiati: Interview with Sophia Liu — [GIA Brescia](https://giabrescia.it/2024/10/intervista-a-sophia-liu-2/)\n11. Béla Bartók, life and works exhibition — [Budapest Bartók Archives](https://www.zti.hu/bartok/exhibition/main.htm)\n12. The Wooden Prince, composition, premiere and orchestration notes — [Los Angeles Philharmonic](https://www.laphil.com/works/the-wooden-prince)\n13. The Wooden Prince, Op.13, plot and structure introduction — [Hungarian National Philharmonic](https://www.filharmonikusok.hu/en/muvek/a-fabol-faragott-kiralyfi-op-13/)\n14. Bartók: The Wooden Prince / Hungarian Pictures, recording booklet — [Chandos Records](https://www.chandos.net/chanimages/Booklets/CH241-52.pdf)\n15. Malcolm Gillies: The Wooden Prince: Ballet — [Boosey & Hawkes](https://www.boosey.com/pages/Opera/catalogue/cat_detail?musicid=4605)\n16. Karl-Heinz Steffens, artist biography — [Berliner Festspiele](https://www.berlinerfestspiele.de/en/artist/ae935b40-1465-43f9-ba2c-09be15e05bc8/karl-heinz-steffens)\n17. Klemens Hippel: Interview Karl-Heinz Steffens — [concerti](https://www.concerti.ch/interviews-ch/karl-heinz-steffens-ich-muss-mich-nicht-als-maestro-produzieren/)\n18. Pre-concert talks, speakers, times and venues — [Auckland Philharmonia](https://aucklandphil.nz/experience-akl-phil/plan-your-visit/pre-concert-talks/)\n19. Michael Hill International Violin Competition, 2023 programme, Robert Johnson programme-note credit — [competition’s official website](https://michaelhillviolincompetition.co.nz/wp-content/uploads/2023/06/2023-MHIVC-Programme-Book-low-res.pdf)"
+        }
+      ]
+    },
+    "listening-guide.md": {
+      "source_sha256": "ec3b6de688a20ec857703125dbe9fc2ba9ea4c9dc13f9c9dcff3315332e70ded",
+      "blocks": [
+        {
+          "source_sha256": "81b5faad233a595d983b0e6023781d54e3e6624407247b98417aa08717ccb3fb",
+          "text": "## 1. Beethoven: Piano Concerto No.4"
+        },
+        {
+          "source_sha256": "9a2bedf7bbb1e0cf0fd4528a6a643137033c83c320ebaa7a157d742fc2f66bc7",
+          "text": "Reference recording: Maria João Pires (piano), Swedish Radio Symphony Orchestra conducted by Daniel Harding, Onyx, 2014; timings begin at the start of each track."
+        },
+        {
+          "source_sha256": "a8b12569dfb127d502e50bc697b908db142fe2daa099dcf9982848d88e5ff0e0",
+          "text": "- **Track 1 · 0:00** Allegro moderato. Piano plays gentle chords alone, the phrase opening out after several short notes. Remember this rhythmic outline: later music repeatedly grows around it.[1]\n- **Track 1 · Approx. 0:20** Strings gently take up the piano’s words, but harmony shifts from G major to B major. The same theme suddenly changes light: hear the melody remain familiar while its colour grows distant.[1]\n- **Track 2 · 0:00** Andante con moto. Strings play short, hard unison phrases and piano answers in soft chords. There are no winds; notice pauses between the two sounds, like conversational spaces awaiting another’s words.[1]\n- **Track 2 · Approx. 4:20** Near the ending, hear strings withdraw their original sharpness into gentle support beneath piano. The piano sound also gradually dissolves; the two initially opposed sides can finally coexist.[1]\n- **Track 3 · 0:00** Rondo: Vivace. Strings open with a light, springy theme in C major before circling back to G major. Nimble steps dispel the previous movement’s heaviness; notice the piano make the melody livelier when it answers.[1]\n- **Track 3 · Approx. 1:00** Hear the orchestral sound suddenly expand: previously silent trumpets and timpani join, making a quiet game into a bright celebration. Remember this Rondo theme and hear piano and orchestra rearrange its bearing at each return.[1]"
+        },
+        {
+          "source_sha256": "66247c7b36052344c49a41313fd27c32c54cd352deec6be84fc774a4f94eda31",
+          "text": "## 2. Bartók: The Wooden Prince"
+        },
+        {
+          "source_sha256": "18dcf94a7f61b68294c029374d0767bd81eec592c0b2c664068e3179c3859515",
+          "text": "Reference recording: Chicago Symphony Orchestra conducted by Pierre Boulez, Deutsche Grammophon, 1992; timings begin at the start of each track."
+        },
+        {
+          "source_sha256": "4864466c66bb4d2ba55e591c2b5d2bfb699d5b91cd7f78946eafa9b6b40e2726",
+          "text": "- **Track 1 · 0:00** Introduction. From sustained low sound, hear parts join layer by layer, expanding the register upwards. Hear the whole soundscape grow, as the forest slowly wakes from sleep.[2]\n- **Track 2 · 0:00** 1st Dance. Clarinet brings the princess’s light steps, melody turning nimbly with playful spirit. Notice handovers between solo woodwind and orchestra: the character’s gestures appear through changes of colour.[2]\n- **Track 3 · 0:00** 2nd Dance. Trees move and forest becomes resistance instead of scenery. Hear repeated rhythms and accumulating ensemble make progress difficult; only as their force eases can the prince pass.[2]\n- **Track 4 · 0:00** 3rd Dance. Waves replace trees as the prince’s obstacle, orchestral motion surging, receding and surging again. Follow this repetition: whenever he tries again to cross, water rises anew.[2]\n- **Track 5 · 0:00** 4th Dance. Princess and puppet dance, awkward rhythmic edges and crowded neighbouring notes making the bustle grotesque. Notice col legno strings striking with the wood of the bow: alive though it is, the puppet retains a wooden texture.[2]\n- **Track 6 · 0:00** 5th Dance. The princess tugs at the puppet to keep it dancing, but music increasingly resembles ineffectual gestures. Hear steps lose continuity as her agitation clashes with its weakness.[2]\n- **Track 7 · 0:00** 6th Dance. The princess turns to the real prince, dancing to attract him. Hear melody resume a seductive bearing without recovering former jubilation: he does not join, leaving distance within this short dance.[2]\n- **Track 8 · 0:00** 7th Dance. The princess hurries after the prince and forest blocks the way again. Compare this with track 3: resistance returns, but now the princess experiences frustration.[2]\n- **Track 8 · Approx. 7:00** In the final peace, hear heavy ensemble retreat and the opening’s slow, broad breathing re-emerge. The forest quietens and the pair’s meeting finally needs no exaggerated dance steps.[2]"
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "2b0007c97d42248f9d26a6c4b87a5fa23b1c5f28a694f8ee87f1e2f5b6777470",
+          "text": "[1] Howard Posner: [Piano Concerto No.4 in G major, Op.58, programme notes, Los Angeles Philharmonic](https://www.laphil.com/works/piano-concerto-no-4-in-g-major-op-58)."
+        },
+        {
+          "source_sha256": "ebe55d1788826b343712720044cb36bf3e35dbcf0b6038c1506058c68ae870c9",
+          "text": "[2] Chandos Records: [The Wooden Prince, recording booklet, plot and musical introduction](https://www.chandos.net/chanimages/Booklets/CH241-52.pdf)."
+        }
+      ]
+    },
+    "selection.md": {
+      "source_sha256": "54dab50d4011792c4f12e7fc5e8ece2a5fcbf95944a657e64cf7b8825050102c",
+      "blocks": [
+        {
+          "source_sha256": "4dfec51959f9d8b66d789f197b4d618ca7b2ba80fad2296be969d2fe0ada9db8",
+          "text": "The recordings for Beethoven’s Piano No.4 focus on hearing solo-orchestra dialogue and layers within the orchestra. Beethoven’s Fourth Piano Concerto is represented by Daniel Harding / Swedish Radio Symphony Orchestra / Maria João Pires on Onyx: Pires’s intimacy and flexibility respond to Harding’s detailed approach. MusicWeb International praises expressive orchestral detail; Classical Music magazine admires the opening’s electricity and the slow movement’s continuous melodic line; Gramophone awarded it Editor’s Choice. Clear interaction between solo and orchestral lines puts it ahead of the Bernard Haitink / Murray Perahia alternative. The trade-off is a preference for unhurried lyricism; listeners seeking fiercer conflict can turn to Kovacevich. Bartók’s The Wooden Prince is represented by Pierre Boulez / Chicago Symphony Orchestra and Chorus on Deutsche Grammophon, helping listeners identify orchestral layers and the magical forest’s string lustre. Classical Music magazine finds each detail in its place; MusicWeb’s Dan Morgan praises its taut power and names it a first choice. The former nevertheless finds the violent passages restrained: compared with Antal Doráti, clarity and refinement come at the cost of some heat."
+        }
+      ]
+    }
+  }
+}

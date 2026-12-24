@@ -1,0 +1,76 @@
+{
+  "url": "https://aucklandphil.nz/concert/eroica/",
+  "title": "Eroica",
+  "title_zh": "英雄",
+  "series": "The New Zealand Herald Premier Series",
+  "series_evidence": "The New Zealand Herald Premier Series",
+  "performances": [
+    {
+      "date": "2027-02-12",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "venue_zh": "奥克兰市政厅大礼堂"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Giordano Bellincampi",
+      "role": "Conductor",
+      "name_zh": "乔尔达诺·贝林坎皮",
+      "role_zh": "指挥"
+    },
+    {
+      "name": "Ilya Gringolts",
+      "role": "Violin",
+      "name_zh": "伊利亚·格林戈尔茨",
+      "role_zh": "小提琴"
+    }
+  ],
+  "program": [
+    {
+      "order": 1,
+      "composer": "Anna Clyne",
+      "composer_zh": "安娜·克莱恩",
+      "work": "This Midnight Hour",
+      "work_zh": "《午夜时分》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；推定为完整作品。"
+    },
+    {
+      "order": 2,
+      "composer": "Shostakovich",
+      "composer_zh": "肖斯塔科维奇",
+      "work": "Violin Concerto No.1",
+      "work_zh": "《第一小提琴协奏曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；推定为完整协奏曲。"
+    },
+    {
+      "order": 3,
+      "composer": "Beethoven",
+      "composer_zh": "贝多芬",
+      "work": "Symphony No.3 ‘Eroica’",
+      "work_zh": "《第三交响曲“英雄”》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；推定为完整交响曲。"
+    }
+  ],
+  "pre_concert_talk": null,
+  "notes": [
+    "音乐会页面特别注明本场为周五晚演出。",
+    "演前讲座摘录未列出 Eroica。Thu 12 February 对应 Gavryluk & Rach 3，不能将其讲者或场地用于本场；通用的 18:45 开始时间也未获本场条目确认。"
+  ],
+  "source": {
+    "fetched_at": "2026-10-14T09:21:05+00:00",
+    "text_hash": "58bb956e5073a571bdad5d70536046ecc16adbe61205cff76bffb32d0aaade40"
+  },
+  "history": [
+    {
+      "at": "2026-10-14T09:21:05+00:00",
+      "change": "created"
+    }
+  ]
+}

@@ -1,0 +1,683 @@
+{
+  "researched_at": "2026-10-06T09:03:14+00:00",
+  "program_hash": "bbf4f6c28861a1f2",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "Ludwig van Beethoven",
+        "work": "Piano Concerto No. 4 in G major, Op. 58",
+        "version": "As listed: the standard complete concerto for solo piano and orchestra (1805-06).",
+        "movements": [
+          "I. Allegro moderato (opens with the solo piano alone, before the orchestra enters)",
+          "II. Andante con moto (stern orchestral unisons answered by a muted, pleading piano)",
+          "III. Rondo: Vivace (attacca, with no break after the Andante)"
+        ],
+        "typical_duration_min": [
+          32,
+          38
+        ],
+        "version_notes": "Pianists choose between Beethoven's own two first-movement cadenzas, and a few add their own, which shifts the length by a minute or so. Some pianists also ornament the solo line, which Classical Music magazine criticised in Brautigam's recording. Period-instrument and chamber-orchestra versions usually run on the quicker side. Pires/Harding is 35:01 (timing from MusicWeb)."
+      },
+      "candidates": [
+        {
+          "conductor": "Daniel Harding",
+          "orchestra": "Swedish Radio Symphony Orchestra",
+          "soloists": [
+            "Maria João Pires (piano)"
+          ],
+          "label": "Onyx",
+          "catalogue_no": "ONYX4125",
+          "recorded": "9-11 October 2013",
+          "venue": "Berwaldhalle, Stockholm",
+          "release_title": "Beethoven: Piano Concertos Nos. 3 & 4 (released July 2014)",
+          "why": "Ranked first because it combines intimate, flexible solo playing with orchestral detail that is easy to follow. In MusicWeb's judgement (not mine, as I have not heard the whole recording), Harding draws out telling orchestral detail. Classical Music magazine calls the opening 'utterly electric' and praises Pires' continuity of line in the slow movement, and Gramophone gave it an Editor's Choice. Trade-off: it is more poised and lyrical than combative, so listeners wanting a stormier Fourth may prefer Kovacevich. Pires is also not a tie-break 'preview' case, since she is not the performer tonight.",
+          "sources": [
+            {
+              "title": "MusicWeb International review, Onyx 4125",
+              "url": "http://www.musicweb-international.com/classrev/2014/Nov14/Beethoven_PCs_4125.htm"
+            },
+            {
+              "title": "Presto: Onyx ONYX4125 listing",
+              "url": "https://www.prestomusic.com/classical/products/8042401--beethoven-piano-concertos-nos-3-4"
+            },
+            {
+              "title": "Classical Music magazine guide to Beethoven 4",
+              "url": "https://www.classical-music.com/features/recordings/beethovens-piano-concerto-4-guide-best-recordings"
+            },
+            {
+              "title": "Gramophone",
+              "url": "https://www.gramophone.co.uk/reviews/beethoven-piano-concerto-no-4"
+            }
+          ],
+          "completeness_risk": "Low. It is a complete concerto and part of a coupling with No. 3.",
+          "spotify_queries": [
+            "Pires Harding Beethoven Piano Concerto 4 Swedish Radio",
+            "Beethoven Piano Concertos 3 & 4 Maria João Pires Onyx"
+          ]
+        },
+        {
+          "conductor": "Bernard Haitink",
+          "orchestra": "Concertgebouw Orchestra (Amsterdam)",
+          "soloists": [
+            "Murray Perahia (piano)"
+          ],
+          "label": "Sony Classical",
+          "catalogue_no": "G010001222380W (download edition of the Nos. 3 & 4 coupling)",
+          "recorded": "1986 (as given by Classical Music magazine; I did not verify the exact session dates)",
+          "venue": "Not verified in the sources I consulted (presumably Amsterdam)",
+          "release_title": "Beethoven: Piano Concertos Nos. 3 & 4",
+          "why": "Ranked second because it is the clearest model of piano and orchestra answering each other. Classical Music magazine's judgement is that it is 'spacious and civilised', with a 'minutely attuned' partnership between Perahia and Haitink and superb sound. It ranks below Pires because it is more serene and less risk-taking, though it pays off on repeated listening. Trade-off: it is less overtly dramatic, and I could not verify the venue or the exact dates.",
+          "sources": [
+            {
+              "title": "Classical Music magazine guide to Beethoven 4",
+              "url": "https://www.classical-music.com/features/recordings/beethovens-piano-concerto-4-guide-best-recordings"
+            },
+            {
+              "title": "Presto: Sony G010001222380W",
+              "url": "https://www.prestomusic.com/classical/products/8083412--beethoven-piano-concertos-nos-3-4"
+            }
+          ],
+          "completeness_risk": "Low. The Sony catalogue number is for the download edition. CD editions differ, so check the track list before relying on one.",
+          "spotify_queries": [
+            "Perahia Haitink Beethoven Piano Concerto 4 Concertgebouw",
+            "Murray Perahia Beethoven Piano Concertos 3 & 4"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Colin Davis",
+          "orchestra": "BBC Symphony Orchestra",
+          "soloists": [
+            "Stephen Kovacevich (piano)"
+          ],
+          "label": "Philips (now Decca/Eloquence reissues)",
+          "catalogue_no": "Philips 422 482-2 (per Classical Music magazine); also 475 6319 (Presto listing) and Decca 478 6452",
+          "recorded": "Sources conflict: 1971 (Classical Music magazine) vs 1974-12-20 (a database entry)",
+          "venue": "Sources conflict: Walthamstow Assembly Hall vs Brent Town Hall, Wembley",
+          "release_title": "Beethoven: Piano Concertos (Kovacevich/Davis)",
+          "why": "Classical Music magazine describes 'clarity and delicacy' with a desolate slow movement. It is a strongly characterful alternative to the two candidates above.",
+          "what_is_unverified": "The recording date, the venue and the right catalogue number for a single-disc Concerto 4 release.",
+          "sources": [
+            {
+              "title": "Classical Music magazine guide to Beethoven 4",
+              "url": "https://www.classical-music.com/features/recordings/beethovens-piano-concerto-4-guide-best-recordings"
+            },
+            {
+              "title": "Presto: Kovacevich plays Beethoven",
+              "url": "https://www.prestomusic.com/classical/products/7933239--stephen-kovacevich-plays-beethoven"
+            }
+          ],
+          "completeness_risk": "Low",
+          "spotify_queries": [
+            "Kovacevich Colin Davis Beethoven Piano Concerto 4 BBC Symphony"
+          ]
+        },
+        {
+          "conductor": "Paul van Kempen",
+          "orchestra": "Berlin Philharmonic",
+          "soloists": [
+            "Wilhelm Kempff (piano)"
+          ],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "DG 476 5299",
+          "recorded": "1953",
+          "venue": "Not verified",
+          "release_title": "Kempff Beethoven concerto set",
+          "why": "Classical Music magazine hears 'steely intensity' even at a whisper, and says emotional and intellectual insight are 'rarely so integrated'.",
+          "what_is_unverified": "The venue, the exact dates and what the catalogue number covers. It is a mono recording, so it fits the 'hear the instruments answering each other' criterion less well.",
+          "sources": [
+            {
+              "title": "Classical Music magazine guide to Beethoven 4",
+              "url": "https://www.classical-music.com/features/recordings/beethovens-piano-concerto-4-guide-best-recordings"
+            }
+          ],
+          "completeness_risk": "Low",
+          "spotify_queries": [
+            "Kempff van Kempen Beethoven Piano Concerto 4 1953"
+          ]
+        },
+        {
+          "conductor": "Pablo Heras-Casado",
+          "orchestra": "Freiburger Barockorchester",
+          "soloists": [
+            "Kristian Bezuidenhout (fortepiano)"
+          ],
+          "label": "Harmonia Mundi",
+          "catalogue_no": "Not verified",
+          "recorded": "c. 2020 (as listed by Classical Music magazine)",
+          "venue": "Not verified",
+          "release_title": "Beethoven piano concertos (Bezuidenhout/Heras-Casado)",
+          "why": "Classical Music magazine's guide describes rhythmic directness and an imaginative approach on period instruments. It would show the dialogue between parts in a different light.",
+          "what_is_unverified": "The catalogue number, the venue and the recording dates.",
+          "sources": [
+            {
+              "title": "Classical Music magazine guide to Beethoven 4",
+              "url": "https://www.classical-music.com/features/recordings/beethovens-piano-concerto-4-guide-best-recordings"
+            }
+          ],
+          "completeness_risk": "Low",
+          "spotify_queries": [
+            "Bezuidenhout Heras-Casado Beethoven Piano Concerto 4"
+          ]
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "candidate_rank": 1,
+        "recording": "Daniel Harding / Swedish Radio Symphony Orchestra / Maria João Pires (piano) / Onyx",
+        "why": "Ranked first because it combines intimate, flexible solo playing with orchestral detail that is easy to follow. In MusicWeb's judgement (not mine, as I have not heard the whole recording), Harding draws out telling orchestral detail. Classical Music magazine calls the opening 'utterly electric' and praises Pires' continuity of line in the slow movement, and Gramophone gave it an Editor's Choice. Trade-off: it is more poised and lyrical than combative, so listeners wanting a stormier Fourth may prefer Kovacevich. Pires is also not a tie-break 'preview' case, since she is not the performer tonight.",
+        "sources": [
+          {
+            "title": "MusicWeb International review, Onyx 4125",
+            "url": "http://www.musicweb-international.com/classrev/2014/Nov14/Beethoven_PCs_4125.htm"
+          },
+          {
+            "title": "Presto: Onyx ONYX4125 listing",
+            "url": "https://www.prestomusic.com/classical/products/8042401--beethoven-piano-concertos-nos-3-4"
+          },
+          {
+            "title": "Classical Music magazine guide to Beethoven 4",
+            "url": "https://www.classical-music.com/features/recordings/beethovens-piano-concerto-4-guide-best-recordings"
+          },
+          {
+            "title": "Gramophone",
+            "url": "https://www.gramophone.co.uk/reviews/beethoven-piano-concerto-no-4"
+          }
+        ],
+        "album": {
+          "id": "0C3lYgxFkYqhsCvsCs5jiD",
+          "name": "Beethoven: Piano Concertos Nos. 3 & 4",
+          "release_date": "2014-07-28",
+          "artists": [
+            "Ludwig van Beethoven",
+            "Maria João Pires",
+            "Daniel Harding",
+            "Swedish Radio Symphony Orchestra"
+          ],
+          "url": "https://open.spotify.com/album/0C3lYgxFkYqhsCvsCs5jiD"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:53BzQVXAY9vuR51ZxzoiTq",
+            "name": "Piano Concerto No. 4 in G Major, Op. 58: I. Allegro moderato",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 1183003,
+            "artists": [
+              "Ludwig van Beethoven",
+              "Maria João Pires",
+              "Daniel Harding",
+              "Swedish Radio Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:3Mv3axGhKZUvBfGbnx0q7e",
+            "name": "Piano Concerto No. 4 in G Major, Op. 58: II. Andante con moto",
+            "disc": 1,
+            "track": 5,
+            "duration_ms": 297175,
+            "artists": [
+              "Ludwig van Beethoven",
+              "Maria João Pires",
+              "Daniel Harding",
+              "Swedish Radio Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:0pugL6Pbm3ur17nKEETwLo",
+            "name": "Piano Concerto No. 4 in G Major, Op. 58: III. Rondo: Vivace",
+            "disc": 1,
+            "track": 6,
+            "duration_ms": 623964,
+            "artists": [
+              "Ludwig van Beethoven",
+              "Maria João Pires",
+              "Daniel Harding",
+              "Swedish Radio Symphony Orchestra"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "I. Allegro moderato (opens with the solo piano alone, before the orchestra enters)",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          },
+          {
+            "section": "II. Andante con moto (stern orchestral unisons answered by a muted, pleading piano)",
+            "tracks": [
+              [
+                1,
+                5
+              ]
+            ]
+          },
+          {
+            "section": "III. Rondo: Vivace (attacca, with no break after the Andante)",
+            "tracks": [
+              [
+                1,
+                6
+              ]
+            ]
+          }
+        ],
+        "total_min": 35.1,
+        "match_reason": "Album released July 2014 (2014-07-28) on Onyx, couples Piano Concertos Nos. 3 & 4 with Pires/Harding/Swedish Radio Symphony Orchestra; all three movements of No. 4 present as separate tracks with total duration 34:03 (19:43 + 4:57 + 10:23).",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "rank": 1,
+          "candidate": "Daniel Harding / Swedish Radio Symphony Orchestra / Maria João Pires (piano) / Onyx",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Béla Bartók",
+        "work": "The Wooden Prince (A fából faragott királyfi), Op. 13, Sz. 60, BB 74 — one-act pantomime ballet (1914-16)",
+        "version": "Complete ballet (not the concert suite). It was premiered at the Budapest Opera on 12 May 1917 and is scored for a very large orchestra, including saxophones.",
+        "movements": [
+          "Continuous one-act ballet in three tableaux, played without breaks. The numbered section headings differ between editions and recordings, so I have not fixed an exact list. In story order the sections are:",
+          "Prelude, with its Rheingold-like sunrise",
+          "The princess's dance in the forest",
+          "The magic forest (the prince's cloak and crown on the wooden figure)",
+          "The wooden prince's dance and the princess's dance with it",
+          "The fairy's ending, with the princess's flight and return",
+          "Final dance and reunion"
+        ],
+        "typical_duration_min": [
+          50,
+          56
+        ],
+        "version_notes": "The full ballet runs about 52-54 minutes (Boulez/NYPO 52:38; Mälkki/Helsinki 53:48). Bartók's 1931 concert suite is much shorter, about 25-30 minutes (my recollection, not verified from a source), so any recording much shorter than the full ballet is probably the suite. Check the track list for the 'complete ballet' label."
+      },
+      "candidates": [
+        {
+          "conductor": "Pierre Boulez",
+          "orchestra": "Chicago Symphony Orchestra and Chorus",
+          "soloists": [],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "435 863-2",
+          "recorded": "20-21 December 1991",
+          "venue": "Not verified in the sources I consulted",
+          "release_title": "Bartók: Cantata profana; The Wooden Prince",
+          "why": "Ranked first because it is the account where the score's layers are most audible: Classical Music magazine hears 'every detail in its proper place' and a shimmering magic forest from super-refined Chicago strings. MusicWeb's Dan Morgan (another critic's judgement) calls it 'taut, very muscular' and his top choice. Trade-off: the Classical Music reviewer thinks Boulez 'pulls a few punches' in the violent passages, so it is cooler than Dorati's.",
+          "sources": [
+            {
+              "title": "Classical Music magazine review, DG 435 863-2",
+              "url": "https://www.classical-music.com/reviews/orchestral/bart-k-17"
+            },
+            {
+              "title": "MusicWeb review of Mälkki (comparisons)",
+              "url": "https://www.musicweb-international.com/classrev/2019/Jun/Bart%C3%B3k_prince_BIS2328.htm"
+            },
+            {
+              "title": "Chicago Symphony Orchestra, 125 Moments",
+              "url": "https://cso.org/experience/article/8823/125-moments-102-bartoks-the-wooden-prince-and"
+            }
+          ],
+          "completeness_risk": "Low. It is the complete ballet, but check the track list for the full-length version.",
+          "spotify_queries": [
+            "Boulez Chicago Symphony Bartók The Wooden Prince",
+            "Bartók Wooden Prince Cantata profana Boulez"
+          ]
+        },
+        {
+          "conductor": "Antal Doráti",
+          "orchestra": "London Symphony Orchestra",
+          "soloists": [],
+          "label": "Mercury Living Presence",
+          "catalogue_no": "SR 90426 (original LP); CD reissue 434 357-2 (per search results)",
+          "recorded": "24-25 June 1964",
+          "venue": "Watford Town Hall",
+          "release_title": "Bartók: The Wooden Prince (Mercury Living Presence)",
+          "why": "Ranked second because it has Hungarian theatrical authority and warm vividness that Boulez lacks. A review snippet praises the LSO's 'verve and style' and Mercury's 'mirror-like clarity' in the three-microphone sound. It ranks below Boulez because the 1964 analogue sound is less transparent in the biggest tuttis. Trade-off: it is more dramatic and less analytical.",
+          "sources": [
+            {
+              "title": "Discogs: Dorati/LSO Wooden Prince",
+              "url": "https://www.discogs.com/release/15231923-Bart%C3%B3k-London-Symphony-Antal-Dorati-The-Wooden-Prince"
+            },
+            {
+              "title": "Eloquence: Dorati in London vol. 2",
+              "url": "https://www.eloquenceclassics.com/releases-archive/antal-dorati-in-london-volume-2/"
+            }
+          ],
+          "completeness_risk": "Low to medium. Several reissues exist (single disc, coupled with other works, or in the Mercury boxes), so check the track list.",
+          "spotify_queries": [
+            "Dorati London Symphony Bartók The Wooden Prince Mercury",
+            "Bartók Wooden Prince Dorati 1964"
+          ]
+        },
+        {
+          "conductor": "Marin Alsop",
+          "orchestra": "Bournemouth Symphony Orchestra",
+          "soloists": [],
+          "label": "Naxos",
+          "catalogue_no": "8.570534",
+          "recorded": "9-10 May 2007",
+          "venue": "Concert Hall, Lighthouse, Poole",
+          "release_title": "Bartók: The Wooden Prince (complete ballet)",
+          "why": "Ranked third because it is theatrical and warm; MusicWeb's Dan Morgan (critic's judgement) calls it his 'clear second choice' after Boulez/Chicago. It ranks below Dorati because a Classical Source reviewer found the acoustic 'far too ambient', with detail clear but a lack of edge. Trade-off: romantic and nuanced, but the detail is blurrier.",
+          "sources": [
+            {
+              "title": "Classical Source review",
+              "url": "https://www.classicalsource.com/cd/bartok-the-wooden-prince-marin-alsop/"
+            },
+            {
+              "title": "Naxos 8.570534",
+              "url": "https://www.naxos.com/CatalogueDetail/?id=8.570534"
+            },
+            {
+              "title": "MusicWeb review of Mälkki (comparisons)",
+              "url": "https://www.musicweb-international.com/classrev/2019/Jun/Bart%C3%B3k_prince_BIS2328.htm"
+            }
+          ],
+          "completeness_risk": "Low. It is billed as the complete ballet.",
+          "spotify_queries": [
+            "Alsop Bournemouth Symphony Bartók Wooden Prince",
+            "Bartók The Wooden Prince Naxos Alsop"
+          ]
+        },
+        {
+          "conductor": "Pierre Boulez",
+          "orchestra": "New York Philharmonic",
+          "soloists": [],
+          "label": "Dutton Epoch (SACD remaster of Sony/CBS)",
+          "catalogue_no": "CDLX7375",
+          "recorded": "13 October 1975 (Wooden Prince); 22 February 1972 (Dance Suite)",
+          "venue": "Manhattan Center, New York (Wooden Prince); Philharmonic Hall (Dance Suite)",
+          "release_title": "Bartók: The Wooden Prince & Dance Suite",
+          "why": "Ranked fourth because it duplicates Boulez's reading, and the later Chicago recording is more polished. MusicWeb's John Quinn calls it 'very vivid and detailed' with 'enjoyable and rewarding' playing. Trade-off: it is earlier and less theatrical, but it has a Boulez-style clarity with analogue impact.",
+          "sources": [
+            {
+              "title": "MusicWeb review, Dutton CDLX7375",
+              "url": "https://www.musicweb-international.com/classrev/2020/Aug/Bartok-prince-CDLX7375.htm"
+            }
+          ],
+          "completeness_risk": "Low. Timing 52:38.",
+          "spotify_queries": [
+            "Boulez New York Philharmonic Bartók Wooden Prince 1975"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Iván Fischer",
+          "orchestra": "Budapest Festival Orchestra",
+          "soloists": [],
+          "label": "Philips",
+          "catalogue_no": "Not verified",
+          "recorded": "Not verified",
+          "venue": "Not verified",
+          "release_title": "Bartók: The Wooden Prince (Philips)",
+          "why": "Search results describe Fischer as negotiating the detailed action with great clarity and sympathy for the nature music, but I did not confirm the source for this.",
+          "what_is_unverified": "The catalogue number, the recording dates, the venue and the quality of the reviewer source.",
+          "sources": [
+            {
+              "title": "Search results on Fischer (Presto)",
+              "url": "https://www.prestomusic.com/classical/conductors/1583/browse"
+            }
+          ],
+          "completeness_risk": "Unknown",
+          "spotify_queries": [
+            "Iván Fischer Budapest Festival Orchestra Bartók Wooden Prince"
+          ]
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "candidate_rank": 1,
+        "recording": "Pierre Boulez / Chicago Symphony Orchestra and Chorus / Deutsche Grammophon",
+        "why": "Ranked first because it is the account where the score's layers are most audible: Classical Music magazine hears 'every detail in its proper place' and a shimmering magic forest from super-refined Chicago strings. MusicWeb's Dan Morgan (another critic's judgement) calls it 'taut, very muscular' and his top choice. Trade-off: the Classical Music reviewer thinks Boulez 'pulls a few punches' in the violent passages, so it is cooler than Dorati's.",
+        "sources": [
+          {
+            "title": "Classical Music magazine review, DG 435 863-2",
+            "url": "https://www.classical-music.com/reviews/orchestral/bart-k-17"
+          },
+          {
+            "title": "MusicWeb review of Mälkki (comparisons)",
+            "url": "https://www.musicweb-international.com/classrev/2019/Jun/Bart%C3%B3k_prince_BIS2328.htm"
+          },
+          {
+            "title": "Chicago Symphony Orchestra, 125 Moments",
+            "url": "https://cso.org/experience/article/8823/125-moments-102-bartoks-the-wooden-prince-and"
+          }
+        ],
+        "album": {
+          "id": "1SDfzVIXhOJjyQ7smaie6w",
+          "name": "Bartók: The Wooden Prince; Cantata Profana",
+          "release_date": "1992-01-01",
+          "artists": [
+            "Béla Bartók",
+            "Chicago Symphony Orchestra",
+            "Pierre Boulez"
+          ],
+          "url": "https://open.spotify.com/album/1SDfzVIXhOJjyQ7smaie6w"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:0NnJZjkp9ohy3MSInP5YEs",
+            "name": "The Wooden Prince, Sz. 60: Introduction",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 313826,
+            "artists": [
+              "Béla Bartók",
+              "Chicago Symphony Orchestra",
+              "Pierre Boulez"
+            ]
+          },
+          {
+            "uri": "spotify:track:4kJEf0fp8JEAXunzFVIV4P",
+            "name": "The Wooden Prince, Sz. 60: 1st Dance. Dance of the Princess in the Forest",
+            "disc": 1,
+            "track": 5,
+            "duration_ms": 304600,
+            "artists": [
+              "Béla Bartók",
+              "Chicago Symphony Orchestra",
+              "Pierre Boulez"
+            ]
+          },
+          {
+            "uri": "spotify:track:6qu3AEGO9AGQwOytNtSdQX",
+            "name": "The Wooden Prince, Sz. 60: 2nd Dance. Dance of the Trees",
+            "disc": 1,
+            "track": 6,
+            "duration_ms": 326573,
+            "artists": [
+              "Béla Bartók",
+              "Chicago Symphony Orchestra",
+              "Pierre Boulez"
+            ]
+          },
+          {
+            "uri": "spotify:track:2nCryukWT5kypWxjbWQeEA",
+            "name": "The Wooden Prince, Sz. 60: 3rd Dance. Dance of the Waves",
+            "disc": 1,
+            "track": 7,
+            "duration_ms": 695760,
+            "artists": [
+              "Béla Bartók",
+              "Chicago Symphony Orchestra",
+              "Pierre Boulez"
+            ]
+          },
+          {
+            "uri": "spotify:track:2QNrrL19fMF2TvJ2BkXJd2",
+            "name": "The Wooden Prince, Sz. 60: 4th Dance. Dance of the Princess with the Wooden Doll",
+            "disc": 1,
+            "track": 8,
+            "duration_ms": 920600,
+            "artists": [
+              "Béla Bartók",
+              "Chicago Symphony Orchestra",
+              "Pierre Boulez"
+            ]
+          },
+          {
+            "uri": "spotify:track:2MVnoTAQI5apfFpWAqawom",
+            "name": "The Wooden Prince, Sz. 60: 5th Dance. The Princess Pulls and Tugs at the Wooden Prince and Tries to Make Him Dance",
+            "disc": 1,
+            "track": 9,
+            "duration_ms": 115106,
+            "artists": [
+              "Béla Bartók",
+              "Chicago Symphony Orchestra",
+              "Pierre Boulez"
+            ]
+          },
+          {
+            "uri": "spotify:track:3SHtgrckfGIKoYuZWbllqg",
+            "name": "The Wooden Prince, Sz. 60: 6th Dance. She Tries to Attract the Real Prince with Her Seductive Dancing",
+            "disc": 1,
+            "track": 10,
+            "duration_ms": 97533,
+            "artists": [
+              "Béla Bartók",
+              "Chicago Symphony Orchestra",
+              "Pierre Boulez"
+            ]
+          },
+          {
+            "uri": "spotify:track:1R7tOW6IjHGqPgrya9iG8U",
+            "name": "The Wooden Prince, Sz. 60: 7th Dance. Dismayed, the Princess Attempts to Hurry After the Prince, but the Forest Bars Her Way",
+            "disc": 1,
+            "track": 11,
+            "duration_ms": 523000,
+            "artists": [
+              "Béla Bartók",
+              "Chicago Symphony Orchestra",
+              "Pierre Boulez"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Prelude, with its Rheingold-like sunrise",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          },
+          {
+            "section": "The princess's dance in the forest",
+            "tracks": [
+              [
+                1,
+                5
+              ]
+            ]
+          },
+          {
+            "section": "The magic forest (the prince's cloak and crown on the wooden figure)",
+            "tracks": [
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                7
+              ]
+            ]
+          },
+          {
+            "section": "The wooden prince's dance and the princess's dance with it",
+            "tracks": [
+              [
+                1,
+                8
+              ],
+              [
+                1,
+                9
+              ]
+            ]
+          },
+          {
+            "section": "The fairy's ending, with the princess's flight and return",
+            "tracks": [
+              [
+                1,
+                10
+              ]
+            ]
+          },
+          {
+            "section": "Final dance and reunion",
+            "tracks": [
+              [
+                1,
+                11
+              ]
+            ]
+          }
+        ],
+        "total_min": 54.9,
+        "match_reason": "Complete ballet recording by specified conductor and orchestra. Wooden Prince movements total 54:53—matching the specified 52–54 minute runtime for the full ballet, not the shorter concert suite. Deutsche Grammophon 435 863-2 (catalogue matches spec).",
+        "warnings": [
+          "no reliable section list: completeness rests on duration and the release's track list",
+          "not shown in Spotify metadata: ['Chicago Symphony Orchestra and Chorus']"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "The Discogs/AllMusic-style listing for DG 435 863-2 (Boulez, Chicago Symphony Orchestra & Chorus) gives The Wooden Prince as tracks 4–11, totalling 54:56, with the same seven dances plus introduction as the Spotify selection. The track timings match the Spotify ones (5.2, 5.1, 5.4, 11.6, 15.3, 1.9, 1.6, 8.7 min), so all sections are present and in order. Classical Music magazine reviews this same catalogue number and says 'The Wooden Prince is much better complete', so it is the full ballet and not the suite. The Spotify release is the same coupling (Wooden Prince plus Cantata profana), and the chorus credit is not shown in Spotify metadata, which is a harmless omission because the chorus only sings in the Cantata. Recording dates were not checked against a source.",
+          "sources": [
+            {
+              "title": "Classical Music magazine review, DG 435 863-2",
+              "url": "https://www.classical-music.com/reviews/orchestral/bart-k-17"
+            },
+            {
+              "title": "Discogs: Boulez/CSO Cantata Profana / The Wooden Prince (track list with timings)",
+              "url": "https://www.discogs.com/release/1008189-B%C3%A9la-Bart%C3%B3k-Pierre-Boulez-Chicago-Symphony-Orchestra-Chorus-Cantata-Profana-Sz-94-The-Wooden-Princ"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "rank": 1,
+          "candidate": "Pierre Boulez / Chicago Symphony Orchestra and Chorus / Deutsche Grammophon",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "no reliable section list: completeness rests on duration and the release's track list",
+            "not shown in Spotify metadata: ['Chicago Symphony Orchestra and Chorus']"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "The Discogs/AllMusic-style listing for DG 435 863-2 (Boulez, Chicago Symphony Orchestra & Chorus) gives The Wooden Prince as tracks 4–11, totalling 54:56, with the same seven dances plus introduction as the Spotify selection. The track timings match the Spotify ones (5.2, 5.1, 5.4, 11.6, 15.3, 1.9, 1.6, 8.7 min), so all sections are present and in order. Classical Music magazine reviews this same catalogue number and says 'The Wooden Prince is much better complete', so it is the full ballet and not the suite. The Spotify release is the same coupling (Wooden Prince plus Cantata profana), and the chorus credit is not shown in Spotify metadata, which is a harmless omission because the chorus only sings in the Cantata. Recording dates were not checked against a source.",
+            "sources": [
+              {
+                "title": "Classical Music magazine review, DG 435 863-2",
+                "url": "https://www.classical-music.com/reviews/orchestral/bart-k-17"
+              },
+              {
+                "title": "Discogs: Boulez/CSO Cantata Profana / The Wooden Prince (track list with timings)",
+                "url": "https://www.discogs.com/release/1008189-B%C3%A9la-Bart%C3%B3k-Pierre-Boulez-Chicago-Symphony-Orchestra-Chorus-Cantata-Profana-Sz-94-The-Wooden-Princ"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "matched_at": "2026-10-06T09:20:36+00:00"
+}

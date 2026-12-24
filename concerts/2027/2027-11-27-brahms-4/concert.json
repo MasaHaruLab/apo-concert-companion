@@ -1,0 +1,76 @@
+{
+  "url": "https://aucklandphil.nz/concert/brahms-4/",
+  "title": "Brahms 4",
+  "title_zh": "勃拉姆斯第四交响曲",
+  "series": "BrahmsFest",
+  "series_evidence": "BrahmsFest",
+  "performances": [
+    {
+      "date": "2027-11-27",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "venue_zh": "奥克兰市政厅大礼堂"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Giordano Bellincampi",
+      "role": "Conductor",
+      "name_zh": "乔尔达诺·贝林坎皮",
+      "role_zh": "指挥"
+    },
+    {
+      "name": "James Ehnes",
+      "role": "Violin",
+      "name_zh": "詹姆斯·埃内斯",
+      "role_zh": "小提琴"
+    }
+  ],
+  "program": [
+    {
+      "order": 1,
+      "composer": "Brahms",
+      "composer_zh": "勃拉姆斯",
+      "work": "Academic Festival Overture",
+      "work_zh": "《学院节庆序曲》",
+      "version": "as_listed",
+      "version_note": "官网未注明其他版本；不另行假定改编。",
+      "orchestrator_or_arranger": null
+    },
+    {
+      "order": 2,
+      "composer": "Brahms",
+      "composer_zh": "勃拉姆斯",
+      "work": "Violin Concerto",
+      "work_zh": "《小提琴协奏曲》",
+      "version": "as_listed",
+      "version_note": "官网未注明其他版本；不另行假定改编。",
+      "orchestrator_or_arranger": null
+    },
+    {
+      "order": 3,
+      "composer": "Brahms",
+      "composer_zh": "勃拉姆斯",
+      "work": "Symphony No.4",
+      "work_zh": "《第四交响曲》",
+      "version": "as_listed",
+      "version_note": "官网未注明其他版本；不另行假定改编。",
+      "orchestrator_or_arranger": null
+    }
+  ],
+  "pre_concert_talk": null,
+  "notes": [
+    "BrahmsFest四场中的第四场；第一和第三场已在原乐季档案中。"
+  ],
+  "source": {
+    "fetched_at": "2026-10-14T21:04:06+00:00",
+    "text_hash": "147a3057c52c883c342e94e37504b37b2ec9bb49b8bc36093cd1fb0efee70986",
+    "method": "manual_verified_official_page"
+  },
+  "history": [
+    {
+      "at": "2026-10-14T21:04:06+00:00",
+      "change": "created"
+    }
+  ]
+}

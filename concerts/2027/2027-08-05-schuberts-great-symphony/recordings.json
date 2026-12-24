@@ -1,0 +1,981 @@
+{
+  "researched_at": "2026-10-14T12:38:48+00:00",
+  "program_hash": "145dd6302a5b31d8",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "Wolfgang Amadeus Mozart",
+        "work": "Symphony No. 32 in G major",
+        "key": "G major",
+        "catalogue_no": "K. 318",
+        "version": "Complete orchestral symphony, also called the Overture in the Italian Style; three connected sections.",
+        "movements": [
+          "Allegro spiritoso",
+          "Andante",
+          "Tempo primo"
+        ],
+        "typical_duration_min": [
+          6,
+          9
+        ],
+        "version_notes": "The supplied concert listing supports a complete performance but does not establish the edition or orchestration. The original Salzburg scoring lacks the subsequently added trumpets and the timpani part used in many performances; this changes colour rather than substantially changing duration. Releases may index the continuous work as one, two or three tracks: track count alone cannot establish completeness.",
+        "sources": [
+          {
+            "title": "Symphony (Overture) No. 32, K. 318: Urtext score",
+            "url": "https://www.barenreiter.co.uk/symphony-overture-no-32-in-g-major-k-318-full-score.html",
+            "publication": "Bärenreiter",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms the work's identity and connected overture-symphony design."
+          },
+          {
+            "title": "Mozart: Posthorn Serenade and Symphony K. 318",
+            "url": "https://www.classical-music.com/reviews/orchestral/mozart-254",
+            "publication": "BBC Music Magazine",
+            "critic": null,
+            "kind": "review",
+            "judgement": "Identifies an original-orchestration recording without trumpets and timpani, explaining an important scoring variant."
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Sir Charles Mackerras",
+          "orchestra": "Scottish Chamber Orchestra",
+          "soloists": [],
+          "label": "Linn Records",
+          "catalogue_no": "CKD350",
+          "recorded": "2009",
+          "venue": "City Halls, Glasgow",
+          "release_title": "Mozart: Symphonies Nos. 29, 31 ‘Paris’, 32, 35 ‘Haffner’ & 36 ‘Linz’",
+          "why": "综合两位评论家的判断，我把它排在加德纳之前：Simon Thompson认为第32既兴奋又容许中央行板舒展，Antony Hodgson则特别赞赏末段高音圆号的清晰色彩；我未完整试听这份录音。它最适合让你反复追踪强奏、歌唱性段落与回归之间的联系，同时保留饱满的合奏质感。取舍是整体紧凑、推进直接，若你希望句尾更从容、声音更宽厚，卡拉扬会提供另一种吸引力。",
+          "sources": [
+            {
+              "title": "Mozart Symphonies — Mackerras, Linn CKD350",
+              "url": "https://www.musicweb-international.com/classrev/2010/May10/Mozart_Symphonies_CKD350.htm",
+              "publication": "MusicWeb International",
+              "critic": "Simon Thompson",
+              "kind": "review",
+              "judgement": "认为第32充满兴奋感，中央行板仍有停留与舒展的空间，并称赞Linn录音。"
+            },
+            {
+              "title": "Sir Charles Mackerras — Mozart Symphonies 29, 31, 32, 35 & 36",
+              "url": "https://www.classicalsource.com/cd/sir-charles-mackerras-mozart-symphonies-29-31-32-35-36/",
+              "publication": "The Classical Source",
+              "critic": "Antony Hodgson",
+              "kind": "review",
+              "judgement": "称第32有力量和推进感；行板流动，定音鼓不喧宾夺主，末段高音圆号清楚鲜明。"
+            },
+            {
+              "title": "Mozart — Symphonies Nos. 29, 31, 32, 35 & 36",
+              "url": "https://www.prestomusic.com/classical/products/7983521--mozart-symphonies-nos-29-31-32-35-36",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认演出者、Linn CKD350、发行身份及第32约7分38秒的两轨编排。"
+            }
+          ],
+          "completeness_risk": "低。完整演奏约7:38–7:39；部分平台将Andante与最后的Tempo primo合为第二轨，须连续播放两轨。采用含小号、定音鼓的版本。",
+          "spotify_queries": [
+            "Mozart 32 Mackerras Scottish Chamber Linn",
+            "Mozart K318 Mackerras 2010"
+          ],
+          "professional_sources": [
+            "MusicWeb International",
+            "The Classical Source"
+          ]
+        },
+        {
+          "rank": 2,
+          "conductor": "Sir John Eliot Gardiner",
+          "orchestra": "English Baroque Soloists",
+          "soloists": [],
+          "label": "Philips",
+          "catalogue_no": "442 604-2；原单碟422 419-2",
+          "recorded": "1988",
+          "venue": "London；所查发行资料未细列场馆",
+          "release_title": "Mozart: Symphonies Nos. 29, 31–36 & 38–41",
+          "why": "David Wilkins的乐评肯定这批录音中古弦与木管的鲜明质地，并特别指出第32具有近乎贝多芬式的英雄气概；我未完整试听，据此将它列为比卡拉扬更适合辨认发音与乐器色彩的第二选择。反复听时，可以留意不同声部怎样以不同音色接续同一句话，以及定音鼓怎样改变强奏的重量。取舍是自然铜管与硬槌定音鼓的冲击更突出，音色融合与宽厚感不及卡拉扬；Wilkins对合集其他交响曲的冷淡评价，不应直接套到他明确赞许的第32上。",
+          "sources": [
+            {
+              "title": "Mozart: Symphonies Nos. 29, 31, 32, 33, 34, 35, 36, 38, 39, 40 & 41",
+              "url": "https://www.classical-music.com/special-edition/mozart-349",
+              "publication": "BBC Music Magazine",
+              "critic": "David Wilkins",
+              "kind": "review",
+              "judgement": "赞赏古乐器的直接质感，认为第32出现英雄性的强烈时刻；同时对合集若干搭配作品提出保留。"
+            },
+            {
+              "title": "Mozart: Symphonies Nos. 32, 35 & 36",
+              "url": "https://www.prestomusic.com/classical/products/8059215--mozart-symphonies-nos-32-35-36",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认原单碟Philips 4224192、演出者、1988年伦敦录音及第32单轨8分36秒。"
+            }
+          ],
+          "completeness_risk": "低。第32为单轨8:36，曲目标题包含Allegro、Andante和Tempo I全部三个段落；不要把单轨误认为节选。",
+          "spotify_queries": [
+            "Mozart K318 Gardiner English Baroque Soloists",
+            "Mozart 32 35 36 Gardiner Philips"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ]
+        },
+        {
+          "rank": 3,
+          "conductor": "Herbert von Karajan",
+          "orchestra": "Berliner Philharmoniker",
+          "soloists": [],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "435 070-2",
+          "recorded": "1977-10",
+          "venue": "Philharmonie, Berlin",
+          "release_title": "Mozart: Symphonies Nos. 32, 33, 35 ‘Haffner’ & 36 ‘Linz’",
+          "why": "Ralph Moore认为这份第32充分展现修辞性姿态以及速度、力度的鲜明反差，并赞赏录音保存的低音重量；我未完整试听，把它列为前两版之外最有价值的宽厚、大编制读法。它能帮助你听懂这首短作品怎样通过不同规模和气势的段落建立戏剧，而非只听到一首轻快的开场曲。排在加德纳之后，是因为温暖而较浓密的声场对逐条追踪内声部不如前两版有利，代价换来的是弦乐的连贯歌唱与更充实的低音基础。",
+          "sources": [
+            {
+              "title": "Mozart: Symphonies Nos. 32, 33, 35 & 36 — DG 435 070-2",
+              "url": "https://www.musicweb-international.com/classrev/2021/Oct/Mozart-sys-4350702.htm",
+              "publication": "MusicWeb International",
+              "critic": "Ralph Moore",
+              "kind": "review",
+              "judgement": "称第32具有丰富修辞与鲜明速度、力度反差；录音温暖有重量，也较浓密。"
+            },
+            {
+              "title": "Mozart Symphonien 32 33 35 36 — Karajan",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/mozart-symphonien-32-33-35-36-karajan-1586",
+              "publication": "Deutsche Grammophon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认柏林爱乐、卡拉扬、曲目组合及与4350702对应的发行条码。"
+            }
+          ],
+          "completeness_risk": "低。完整单轨约8:58，包含全部三个相连段落；这里指1977年柏林录音。",
+          "spotify_queries": [
+            "Mozart K318 Karajan Berlin 1977",
+            "Mozart 32 33 35 36 Karajan"
+          ],
+          "professional_sources": [
+            "MusicWeb International"
+          ]
+        }
+      ],
+      "leads": [],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Sir Charles Mackerras / Scottish Chamber Orchestra / Linn Records",
+        "why": "综合两位评论家的判断，我把它排在加德纳之前：Simon Thompson认为第32既兴奋又容许中央行板舒展，Antony Hodgson则特别赞赏末段高音圆号的清晰色彩；我未完整试听这份录音。它最适合让你反复追踪强奏、歌唱性段落与回归之间的联系，同时保留饱满的合奏质感。取舍是整体紧凑、推进直接，若你希望句尾更从容、声音更宽厚，卡拉扬会提供另一种吸引力。",
+        "sources": [
+          {
+            "title": "Mozart Symphonies — Mackerras, Linn CKD350",
+            "url": "https://www.musicweb-international.com/classrev/2010/May10/Mozart_Symphonies_CKD350.htm",
+            "publication": "MusicWeb International",
+            "critic": "Simon Thompson",
+            "kind": "review",
+            "judgement": "认为第32充满兴奋感，中央行板仍有停留与舒展的空间，并称赞Linn录音。"
+          },
+          {
+            "title": "Sir Charles Mackerras — Mozart Symphonies 29, 31, 32, 35 & 36",
+            "url": "https://www.classicalsource.com/cd/sir-charles-mackerras-mozart-symphonies-29-31-32-35-36/",
+            "publication": "The Classical Source",
+            "critic": "Antony Hodgson",
+            "kind": "review",
+            "judgement": "称第32有力量和推进感；行板流动，定音鼓不喧宾夺主，末段高音圆号清楚鲜明。"
+          },
+          {
+            "title": "Mozart — Symphonies Nos. 29, 31, 32, 35 & 36",
+            "url": "https://www.prestomusic.com/classical/products/7983521--mozart-symphonies-nos-29-31-32-35-36",
+            "publication": "Presto Music",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认演出者、Linn CKD350、发行身份及第32约7分38秒的两轨编排。"
+          }
+        ],
+        "accepted_under": "owner-standard-20261006",
+        "album": {
+          "id": "5hFjKPNqAWpd7fn9Z3xDhD",
+          "name": "Mozart: Symphonies 29, 31 \"Paris\", 32, 35 \"Haffner\" & 36 \"Linz\"",
+          "release_date": "2010-01-01",
+          "artists": [
+            "Wolfgang Amadeus Mozart",
+            "Scottish Chamber Orchestra",
+            "Sir Charles Mackerras"
+          ],
+          "url": "https://open.spotify.com/album/5hFjKPNqAWpd7fn9Z3xDhD"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:7l8Bd9C8iYgTmVYhD9bRIj",
+            "name": "Symphony No. 32 in G Major, K. 318: I. Allegro spiritoso",
+            "disc": 1,
+            "track": 9,
+            "duration_ms": 177360,
+            "artists": [
+              "Wolfgang Amadeus Mozart",
+              "Scottish Chamber Orchestra",
+              "Sir Charles Mackerras"
+            ]
+          },
+          {
+            "uri": "spotify:track:3xoK96k09yLt0QToZQ266U",
+            "name": "Symphony No. 32 in G Major, K. 318: II. Andante",
+            "disc": 1,
+            "track": 10,
+            "duration_ms": 281906,
+            "artists": [
+              "Wolfgang Amadeus Mozart",
+              "Scottish Chamber Orchestra",
+              "Sir Charles Mackerras"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Allegro spiritoso",
+            "tracks": [
+              [
+                1,
+                9
+              ]
+            ]
+          },
+          {
+            "section": "Andante",
+            "tracks": [
+              [
+                1,
+                10
+              ]
+            ]
+          },
+          {
+            "section": "Tempo primo",
+            "tracks": [
+              [
+                1,
+                10
+              ]
+            ]
+          }
+        ],
+        "total_min": 7.7,
+        "match_reason": "The album title, conductor, orchestra and two-track timing match the requested Linn CKD350 recording. Tracks 1-9 and 1-10 total 7:38 and constitute the complete K. 318; the concluding Tempo primo shares track 1-10 with the Andante, although its title lists only Andante.",
+        "warnings": [
+          "coverage map does not account for each selected track exactly once"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "这份发行对应所求的 Mackerras／苏格兰室内乐团 Linn CKD350，2009年录于格拉斯哥 City Halls，作品为莫扎特《G大调第32交响曲》K.318。Presto列出完整作品7:38，依次为Allegro spiritoso（2:57）和Andante（4:41），与所选第9、10轨及其四舍五入时长吻合。结合Hodgson明确评论该录音的快速末段，可以确认第10轨包含Andante及Tempo primo回归，连续播放9→10即按顺序覆盖全部三个段落，两轨均只需播放一次。MusicWeb确认采用含小号和定音鼓的配器；音乐会官方 listing 未确立现场版次，因此无法比较现场配器，这项未知不构成冲突。",
+          "sources": [
+            {
+              "title": "Presto Music — Mozart: Symphonies Nos. 29, 31, 32, 35 & 36, Linn CKD350",
+              "url": "https://www.prestomusic.com/classical/products/7983521--mozart-symphonies-nos-29-31-32-35-36"
+            },
+            {
+              "title": "Simon Thompson — Mozart Symphonies, Mackerras, Linn CKD350",
+              "url": "https://www.musicweb-international.com/classrev/2010/May10/Mozart_Symphonies_CKD350.htm"
+            },
+            {
+              "title": "Antony Hodgson — Sir Charles Mackerras: Mozart Symphonies 29, 31, 32, 35 & 36",
+              "url": "https://www.classicalsource.com/cd/sir-charles-mackerras-mozart-symphonies-29-31-32-35-36/"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "lead",
+          "rank": 1,
+          "candidate": "Sir Charles Mackerras / Scottish Chamber Orchestra / Linn Records",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "coverage map does not account for each selected track exactly once",
+            "unverified lead (only 1 professional publication(s) with a working link (The Guardian); 2 required): must be confirmed from a cited source"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "The supplied Spotify metadata and selected tracks match Mackerras and the Scottish Chamber Orchestra’s Linn CKD 350 recording, whose provenance the label booklet confirms. Coverage is track 9 = Allegro spiritoso, followed by track 10 = Andante–Tempo primo: all three connected sections are included in order despite Spotify’s abbreviated second title. Qobuz lists 2:57 and 4:40, totalling 7:37; the booklet’s conflicting 6:39 total is a timing discrepancy, with no evidence of a different musical version. Working Classical Source and Classic FM reviews resolve the professional-source concern; the concert’s precise orchestration remains unspecified, so an exact scoring match cannot be established.",
+            "sources": [
+              {
+                "title": "Linn Records: Sir Charles Mackerras Conducts Mozart — booklet",
+                "url": "https://cdn.outhere-music.com/outhere.prod/public/imported/albums/sir-charles-mackerras-conducts-mozart-ckd651-20250515063244-booklet.pdf"
+              },
+              {
+                "title": "Qobuz: Mozart Symphonies 29, 31, 32, 35 & 36 — credits and track timings",
+                "url": "https://www.qobuz.com/us-en/album/mozart-symphonies-29-31-paris-32-35-haffner-36-linz-scottish-chamber-orchestra-and-sir-charles-mackerras/mh2bzz1rshfbc"
+              },
+              {
+                "title": "Antony Hodgson: Sir Charles Mackerras — Mozart Symphonies 29, 31, 32, 35 & 36",
+                "url": "https://www.classicalsource.com/cd/sir-charles-mackerras-mozart-symphonies-29-31-32-35-36/"
+              },
+              {
+                "title": "Classic FM: Mackerras focuses on Mozart and Dvořák",
+                "url": "https://www.classicfm.com/composers/mozart/album-reviews/mackerras-focuses-mozart-and-dvorak/"
+              }
+            ]
+          }
+        }
+      ],
+      "last_try": "2026-10-14T21:14:46+00:00",
+      "recompare": {
+        "standard": "owner-standard-20261006",
+        "at": "2026-10-21T04:16:57+00:00",
+        "previous": {
+          "recording": "Sir Charles Mackerras / Scottish Chamber Orchestra / Linn Records",
+          "album": "5hFjKPNqAWpd7fn9Z3xDhD",
+          "why": "This is the sole ranked candidate whose identity and sufficiently specific professional assessments I could verify; no superiority over an inadequately documented alternative is implied, and I have not auditioned the complete recording myself. Hodgson's praise of the flowing central section, clearly projected high horns and forceful outer sections makes it especially promising for hearing how Mozart joins contrasting moods into one continuous argument. Classic FM supports its combination of clarity and substantial character, while Clements supplies the reservation that the approach can occasionally feel blunt."
+        },
+        "attempts": [
+          {
+            "rank": 1,
+            "candidate": "Sir Charles Mackerras / Scottish Chamber Orchestra / Linn Records",
+            "status": "pass",
+            "failures": [],
+            "warnings": [
+              "coverage map does not account for each selected track exactly once"
+            ]
+          }
+        ],
+        "outcome": "confirmed"
+      }
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Carl Nielsen",
+        "work": "Concerto for Flute and Orchestra",
+        "key": "No single governing key",
+        "catalogue_no": "FS 119; CNW 42",
+        "version": "Complete two-movement concerto, provisionally assuming the standard version with Nielsen's revised ending first performed in Copenhagen in 1927.",
+        "movements": [
+          "Allegro moderato",
+          "Allegretto, un poco"
+        ],
+        "typical_duration_min": [
+          17,
+          22
+        ],
+        "version_notes": "The concert listing does not identify the ending or edition. The October 1926 Paris premiere used a provisional ending; Nielsen's replacement ending is 72 bars longer and recalls first-movement material, changing both duration and structural meaning. Adagio and Tempo di marcia passages belong inside the second movement, not to additional movements.",
+        "sources": [
+          {
+            "title": "Concerto for Flute and Orchestra, CNW 42",
+            "url": "https://www.kb.dk/dcm/cnw/document.xq?doc=cnw0042.xml",
+            "publication": "Royal Danish Library",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms catalogue numbers and the two ordered movements."
+          },
+          {
+            "title": "Carl Nielsen's Flute Concerto: Form and Revision of the Ending",
+            "url": "https://tidsskrift.dk/carlnielsenstudies/article/view/27737",
+            "publication": "Carl Nielsen Studies",
+            "critic": "Kirsten Flensborg Petersen",
+            "kind": "identity",
+            "judgement": "Documents the two endings and the revised ending's additional 72 bars and structural consequences."
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Edward Gardner",
+          "orchestra": "Bergen Philharmonic Orchestra",
+          "soloists": [
+            "Adam Walker"
+          ],
+          "label": "Chandos",
+          "catalogue_no": "CHSA 5312",
+          "recorded": "June 2023",
+          "venue": "Grieghallen, Bergen, Norway",
+          "release_title": "Nielsen: Flute Concerto, Symphony No. 3, Pan and Syrinx",
+          "why": "I place this above Miilmann/Luisi because Rickson and Seckerson independently describe successful handling of the concerto's contrasting personalities, whereas the next candidate attracts a specific objection about continuity; this is a synthesis of criticism, not my own complete audition. Their accounts suggest that Walker's pastoral phrasing remains expressive while the trombone, timpani and contrapuntal interruptions retain their independent character, helping repeated listening explain the work's abrupt mood changes. The trade-off is a comparatively composed presentation of its eccentricity; Seckerson's reservations about greater abandon concern the accompanying symphony and should not be transferred wholesale to the concerto.",
+          "sources": [
+            {
+              "title": "Nielsen: Flute Concerto, Symphony No. 3, Pan and Syrinx",
+              "url": "https://www.gramophone.co.uk/review/nielsen-flute-concerto-symphony-no-3-pan-and-syrinx-gardner",
+              "publication": "Gramophone",
+              "critic": "Edward Seckerson",
+              "kind": "review",
+              "judgement": "Praises Walker's lyrical playing and the concerto's muscular encounters with trombone and timpani; text verified in the critic's republication."
+            },
+            {
+              "title": "Seckerson's republication of his Gramophone review",
+              "url": "https://www.edwardseckerson.biz/reviews/gramophone-review-nielsen-flute-concerto-symphony-no-3-pan-syrinx-bergen-philharmonic-gardner/",
+              "publication": "Gramophone — critic's republication of the same review",
+              "critic": "Edward Seckerson",
+              "kind": "review",
+              "judgement": "Provides the review text; this is the same professional review, not an additional publication or independent vote."
+            },
+            {
+              "title": "Classical CDs: Nymphs, magots and buckgoats",
+              "url": "https://www.theartsdesk.com/classical-music/classical-cds-nymphs-magots-and-buckgoats",
+              "publication": "The Arts Desk",
+              "critic": "Graham Rickson",
+              "kind": "review",
+              "judgement": "Finds the transitions between intricate counterpoint and pastoral music seamless, with characterful second-movement trombone playing."
+            },
+            {
+              "title": "Nielsen: Symphony No. 3 / Flute Concerto — recording details",
+              "url": "https://www.chandos.net/products/catalogue/CHSA%205312",
+              "publication": "Chandos",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms catalogue number, performers, June 2023 recording and Grieghallen venue."
+            }
+          ],
+          "completeness_risk": "Low. Both movements are present, approximately 19:18 altogether. Album singers belong to Symphony No. 3, not the Flute Concerto.",
+          "spotify_queries": [
+            "Nielsen Flute Walker Gardner",
+            "Nielsen Walker Bergen 5312",
+            "Nielsen Flute Concerto Pan Syrinx Gardner"
+          ],
+          "professional_sources": [
+            "Gramophone",
+            "The Arts Desk"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Jaime Martín",
+          "orchestra": "Royal Northern Sinfonia",
+          "soloists": [
+            "Juliette Bausor"
+          ],
+          "label": "Signum Classics",
+          "catalogue_no": "SIGCD467",
+          "recorded": "June 2015",
+          "venue": "The Sage, Gateshead, United Kingdom",
+          "release_title": "Mozart & Nielsen: Flute Concertos",
+          "why": "Jackson's professional review makes this a promising unranked alternative: she finds Bausor's flexible pacing persuasive and traces the cadenzas through sharply different emotional states. That could support attentive listening to the relationship between turbulence and tranquillity, but the available evidence does not yet justify comparing it competitively with the ranked recordings.",
+          "sources": [
+            {
+              "title": "Flute Concertos by Mozart and Nielsen performed by Juliette Bausor",
+              "url": "https://www.classical-music.com/reviews/concerto/flute-concertos-mozart-and-nielsen-performed-juliette-bausor",
+              "publication": "BBC Music Magazine",
+              "critic": "Claire Jackson",
+              "kind": "review",
+              "judgement": "Praises effective rubato, turbulent orchestral support, expressive cadenzas and a moving second movement."
+            },
+            {
+              "title": "Nielsen Flute Concerto from SIGCD467 — recording details",
+              "url": "https://www.hyperion-records.co.uk/dw.asp?dc=W15582_120467",
+              "publication": "Hyperion Records / Signum catalogue",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms performers, catalogue number, recording month, venue and complete concerto duration."
+            }
+          ],
+          "completeness_risk": "Low. Both movements are present, approximately 18:37 altogether.",
+          "spotify_queries": [
+            "Nielsen Flute Bausor Martin",
+            "Mozart Nielsen Bausor Signum",
+            "Nielsen Bausor Northern Sinfonia"
+          ],
+          "what_is_unverified": "Recording identity is verified. A January 2017 Gramophone review is quoted by retailers and the catalogue provider, but I did not verify its original review page or complete professional text; those promotional quotations are not counted as the required second publication."
+        },
+        {
+          "rank": 2,
+          "conductor": "Fabio Luisi",
+          "orchestra": "Danish National Symphony Orchestra",
+          "soloists": [
+            "Ulla Miilmann"
+          ],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "486 3487",
+          "recorded": "2023",
+          "venue": "Koncertsalen, DR Koncerthuset, Copenhagen, Denmark",
+          "release_title": "Nielsen: The Concertos",
+          "why": "This ranks below Walker/Gardner because the professional assessments divide on precisely the sustained structural flow that matters for advance listening, although Nice's enthusiastic account makes it a substantial alternative; I have not auditioned the complete recording myself. Nice hears exceptionally responsive exchanges with the trombone and fellow woodwinds in revealing sound, making this promising for following the concerto as an ensemble conversation. Vasta also appreciates Miilmann's tonal definition but finds that the second movement repeatedly loses momentum, so its local colour may prove more convincing than its long trajectory.",
+          "sources": [
+            {
+              "title": "Nielsen: The Concertos",
+              "url": "https://www.classical-music.com/reviews/concerto/nielsen-the-concertos",
+              "publication": "BBC Music Magazine",
+              "critic": "David Nice",
+              "kind": "review",
+              "judgement": "Praises vivid character changes, sensitive orchestral dialogue and clear presentation of the flute, trombone and other woodwinds."
+            },
+            {
+              "title": "January 2024 Classical Record Reviews",
+              "url": "https://www.stereophile.com/content/january-2024-classical-record-reviews",
+              "publication": "Stereophile",
+              "critic": "Stephen Francis Vasta",
+              "kind": "review",
+              "judgement": "Admires Miilmann's clear tone and warm lower register but criticises the second movement's loss of momentum and continuity."
+            },
+            {
+              "title": "Nielsen: The Concertos — release identity",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/nielsen-the-concertos-13099",
+              "publication": "Deutsche Grammophon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms performers, label, release and UPC 00028948634873, corresponding to catalogue 486 3487."
+            },
+            {
+              "title": "Ulla Miilmann: recording biography",
+              "url": "https://odensesymfoni.dk/carlnielsenkonkurrencen/jury/",
+              "publication": "Odense Symphony Orchestra",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms that Miilmann recorded the Nielsen concerto for Deutsche Grammophon in 2023."
+            }
+          ],
+          "completeness_risk": "Low for the identified album: select both Flute Concerto tracks. Do not substitute a single-movement compilation or assume that a separately dated concert video is the identical album master.",
+          "spotify_queries": [
+            "Nielsen Flute Miilmann Luisi",
+            "Nielsen The Concertos Luisi",
+            "Nielsen CNW42 Miilmann"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Edward Gardner / Bergen Philharmonic Orchestra / Adam Walker / Chandos",
+        "why": "I place this above Miilmann/Luisi because Rickson and Seckerson independently describe successful handling of the concerto's contrasting personalities, whereas the next candidate attracts a specific objection about continuity; this is a synthesis of criticism, not my own complete audition. Their accounts suggest that Walker's pastoral phrasing remains expressive while the trombone, timpani and contrapuntal interruptions retain their independent character, helping repeated listening explain the work's abrupt mood changes. The trade-off is a comparatively composed presentation of its eccentricity; Seckerson's reservations about greater abandon concern the accompanying symphony and should not be transferred wholesale to the concerto.",
+        "sources": [
+          {
+            "title": "Nielsen: Flute Concerto, Symphony No. 3, Pan and Syrinx",
+            "url": "https://www.gramophone.co.uk/review/nielsen-flute-concerto-symphony-no-3-pan-and-syrinx-gardner",
+            "publication": "Gramophone",
+            "critic": "Edward Seckerson",
+            "kind": "review",
+            "judgement": "Praises Walker's lyrical playing and the concerto's muscular encounters with trombone and timpani; text verified in the critic's republication."
+          },
+          {
+            "title": "Seckerson's republication of his Gramophone review",
+            "url": "https://www.edwardseckerson.biz/reviews/gramophone-review-nielsen-flute-concerto-symphony-no-3-pan-syrinx-bergen-philharmonic-gardner/",
+            "publication": "Gramophone — critic's republication of the same review",
+            "critic": "Edward Seckerson",
+            "kind": "review",
+            "judgement": "Provides the review text; this is the same professional review, not an additional publication or independent vote."
+          },
+          {
+            "title": "Classical CDs: Nymphs, magots and buckgoats",
+            "url": "https://www.theartsdesk.com/classical-music/classical-cds-nymphs-magots-and-buckgoats",
+            "publication": "The Arts Desk",
+            "critic": "Graham Rickson",
+            "kind": "review",
+            "judgement": "Finds the transitions between intricate counterpoint and pastoral music seamless, with characterful second-movement trombone playing."
+          },
+          {
+            "title": "Nielsen: Symphony No. 3 / Flute Concerto — recording details",
+            "url": "https://www.chandos.net/products/catalogue/CHSA%205312",
+            "publication": "Chandos",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms catalogue number, performers, June 2023 recording and Grieghallen venue."
+          }
+        ],
+        "album": {
+          "id": "0XahHxvUDTy7vfHOnLY7E1",
+          "name": "Nielsen: Flute Concerto, Symphony No. 3, Pan and Syrinx",
+          "release_date": "2024-04-05",
+          "artists": [
+            "Carl Nielsen",
+            "Adam Walker",
+            "Bergen Philharmonic Orchestra",
+            "Edward Gardner"
+          ],
+          "url": "https://open.spotify.com/album/0XahHxvUDTy7vfHOnLY7E1"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:51N5D8k6SYLvgcpXiYbONq",
+            "name": "Flute Concerto, FS 119: I. Allegro moderato",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 714893,
+            "artists": [
+              "Carl Nielsen",
+              "Adam Walker",
+              "Bergen Philharmonic Orchestra",
+              "Edward Gardner"
+            ]
+          },
+          {
+            "uri": "spotify:track:0jvjTVXsZXIm7O0Pbf7rAa",
+            "name": "Flute Concerto, FS 119: II. Allegretto, un poco",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 447786,
+            "artists": [
+              "Carl Nielsen",
+              "Adam Walker",
+              "Bergen Philharmonic Orchestra",
+              "Edward Gardner"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Allegro moderato",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Allegretto, un poco",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          }
+        ],
+        "total_min": 19.4,
+        "match_reason": "The album title and all specified performers match the wanted recording. Tracks 2–3 contain both movements in order, totaling 19:21; the other works are excluded. The supplied Spotify metadata does not confirm which ending is performed.",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Edward Gardner / Bergen Philharmonic Orchestra / Adam Walker / Chandos",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null
+        }
+      ],
+      "last_try": "2026-10-14T21:16:21+00:00"
+    },
+    {
+      "order": 3,
+      "spec": {
+        "composer": "Franz Schubert",
+        "work": "Symphony No. 9 in C major, 'The Great'",
+        "key": "C major",
+        "catalogue_no": "D. 944",
+        "version": "Complete four-movement orchestral symphony; edition and repeat policy unspecified in the concert listing.",
+        "movements": [
+          "Andante – Allegro ma non troppo",
+          "Andante con moto",
+          "Scherzo: Allegro vivace – Trio",
+          "Finale: Allegro vivace"
+        ],
+        "typical_duration_min": [
+          45,
+          65
+        ],
+        "version_notes": "All four movements are required. Omission of exposition or dance-section repeats can shorten a complete traversal considerably; performances observing all repeats commonly approach or exceed one hour. Historical performances may also contain actual cuts, which must be distinguished from omitted repeats. Some catalogues call the same D. 944 Symphony No. 8 or No. 7; the Deutsch number identifies the work reliably.",
+        "sources": [
+          {
+            "title": "Schubert: Symphony in C major, D. 944",
+            "url": "https://www.berliner-philharmoniker.de/en/programme-notes/franz-schubert-symphony-no-8-in-c-major-d-944-great/",
+            "publication": "Berliner Philharmoniker",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms the work despite alternative numbering and describes its four-movement orchestral argument."
+          },
+          {
+            "title": "Schubert: The Great — Abbado recording review",
+            "url": "https://www.classical-music.com/reviews/orchestral/schubert-3-3",
+            "publication": "BBC Music Magazine",
+            "critic": "Michael Tanner",
+            "kind": "review",
+            "judgement": "Documents alternative symphony numbering and the substantial duration resulting from observing every repeat."
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Claudio Abbado",
+          "orchestra": "Orchestra Mozart",
+          "soloists": [],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "479 4652",
+          "recorded": "September 2011",
+          "venue": "Auditorium Manzoni, Bologna, and Bolzano Auditorium / Bozen Konzerthaus, Italy",
+          "release_title": "Schubert: The 'Great' C Major Symphony",
+          "why": "I rank this narrowly above Harnoncourt because the professional evidence particularly supports the listener's progression from emotional involvement to understanding: Tanner and BBC Music Magazine's comparative survey describe fresh discoveries within the repeats and exceptionally revealing inner detail, rather than excitement alone. Their accounts suggest that instrumental colour, phrase shaping and the relationship between intimacy and large climaxes remain audible across the entire span; these are critics' judgements, not my own complete audition. The trade-off is a roughly 63-minute commitment and some expressive tempo flexibility, whereas Harnoncourt offers a more compact, insistently propelled alternative.",
+          "sources": [
+            {
+              "title": "The best recordings of Schubert's Symphony No. 9",
+              "url": "https://www.classical-music.com/features/recordings/best-recordings-schuberts-symphony-no-9",
+              "publication": "BBC Music Magazine",
+              "critic": null,
+              "kind": "comparative survey",
+              "judgement": "Recommends this specific 2011 recording for changing emphasis on repeats, remarkable inner detail and expressive instrumental colouring; its overall first choice is Wand."
+            },
+            {
+              "title": "Schubert: Orchestra Mozart / Abbado",
+              "url": "https://www.classical-music.com/reviews/orchestral/schubert-3-3",
+              "publication": "BBC Music Magazine",
+              "critic": "Michael Tanner",
+              "kind": "review",
+              "judgement": "Finds extraordinary emotional force and detail, with every repeat bringing something newly revealing and engineering accommodating the climaxes."
+            },
+            {
+              "title": "Abbado's Great C major",
+              "url": "https://www.theguardian.com/music/2015/may/27/schubert-the-great-c-major-symphony-review-claudio-abbabo-orchestra-mozart",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "Praises expressive expansion, lower-string counterpoint and finale vitality."
+            },
+            {
+              "title": "Abbado conducts Schubert's Great C-major Ninth",
+              "url": "https://www.classicalsource.com/cd/claudio-abbado-conducts-schuberts-great-c-major-ninth-symphony-orchestra-mozart-deutsche-grammophon/",
+              "publication": "The Classical Source",
+              "critic": "Richard Landau",
+              "kind": "review",
+              "judgement": "Praises sustained pacing, intimate detail and beautifully recorded playing; identifies both recording venues."
+            },
+            {
+              "title": "Schubert: The Great / Abbado — release identity",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/schubert-symphony-the-great-abbado-558",
+              "publication": "Deutsche Grammophon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms Orchestra Mozart, September 2011 recording, 2015 release and UPC 00028947946526."
+            }
+          ],
+          "completeness_risk": "Low. All four movements and all score repeats are documented. Approximately 62:47 of music; distinguish this from Abbado's other recordings with the Chamber Orchestra of Europe.",
+          "spotify_queries": [
+            "Schubert Great Abbado Orchestra Mozart",
+            "Schubert D944 Abbado 2015",
+            "Schubert Abbado 4794652"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "rank": 2,
+          "conductor": "Nikolaus Harnoncourt",
+          "orchestra": "Chamber Orchestra of Europe",
+          "soloists": [],
+          "label": "ICA Classics",
+          "catalogue_no": "ICAC 5160",
+          "recorded": "July 1988",
+          "venue": "Styriarte Festival, Graz, Austria; individual hall not established by the consulted label page",
+          "release_title": "Schubert: The Symphonies",
+          "why": "Hamilton's 2024 comparative recommendation makes this a strong alternative, but I place it just below Abbado because Hodgson identifies a slight loss of continuity in the scherzo's Trio and a finale whose speed exchanges some grandeur for urgency. Hodgson nevertheless praises the opening horn phrase, the introduction-to-Allegro relationship, expressive woodwinds and carefully shaped dynamics, suggesting considerable rewards for following the symphony's structure; this assessment is criticism-based, not a complete personal audition. Its more forceful articulation and compact momentum may move some listeners more immediately, while its interpretative interventions require a little more discrimination on repeated listening.",
+          "sources": [
+            {
+              "title": "Building a Library: Schubert's Ninth, 9 March 2024",
+              "url": "https://www.bbc.co.uk/programmes/m001wzd7",
+              "publication": "BBC Radio 3",
+              "critic": "Katy Hamilton",
+              "kind": "comparative survey",
+              "judgement": "Selects the COE/Harnoncourt ICA recording."
+            },
+            {
+              "title": "Harnoncourt records Schubert's Eight Symphonies",
+              "url": "https://www.classicalsource.com/cd/chamber-orchestra-of-europe-nikolaus-harnoncourt-records-schuberts-eight-symphonies-ica-classics/",
+              "publication": "The Classical Source",
+              "critic": "Antony Hodgson",
+              "kind": "review",
+              "judgement": "Finds the Ninth convincing and well detailed, praising its opening and structural pacing while questioning the Trio's relaxation and the finale's reduced grandeur."
+            },
+            {
+              "title": "Chamber Orchestra of Europe: Schubert The Symphonies",
+              "url": "https://icaclassics.com/releases/schubert-the-symphonies",
+              "publication": "ICA Classics",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms ICAC 5160, performers and the July 1988 Styriarte recordings in Graz."
+            }
+          ],
+          "completeness_risk": "Low for movement completeness: all four movements are present. Most repeats are observed, but an exhaustive repeat-by-repeat audit was not verified; applause is retained. Do not substitute Harnoncourt's Concertgebouw or Berlin recordings.",
+          "spotify_queries": [
+            "Schubert Harnoncourt Europe ICA",
+            "Schubert Symphonies Harnoncourt 1988",
+            "Schubert D944 Harnoncourt ICAC5160"
+          ],
+          "professional_sources": [
+            "BBC Radio 3"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Radio 3); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Claudio Abbado / Orchestra Mozart / Deutsche Grammophon",
+        "why": "I rank this narrowly above Harnoncourt because the professional evidence particularly supports the listener's progression from emotional involvement to understanding: Tanner and BBC Music Magazine's comparative survey describe fresh discoveries within the repeats and exceptionally revealing inner detail, rather than excitement alone. Their accounts suggest that instrumental colour, phrase shaping and the relationship between intimacy and large climaxes remain audible across the entire span; these are critics' judgements, not my own complete audition. The trade-off is a roughly 63-minute commitment and some expressive tempo flexibility, whereas Harnoncourt offers a more compact, insistently propelled alternative.",
+        "sources": [
+          {
+            "title": "The best recordings of Schubert's Symphony No. 9",
+            "url": "https://www.classical-music.com/features/recordings/best-recordings-schuberts-symphony-no-9",
+            "publication": "BBC Music Magazine",
+            "critic": null,
+            "kind": "comparative survey",
+            "judgement": "Recommends this specific 2011 recording for changing emphasis on repeats, remarkable inner detail and expressive instrumental colouring; its overall first choice is Wand."
+          },
+          {
+            "title": "Schubert: Orchestra Mozart / Abbado",
+            "url": "https://www.classical-music.com/reviews/orchestral/schubert-3-3",
+            "publication": "BBC Music Magazine",
+            "critic": "Michael Tanner",
+            "kind": "review",
+            "judgement": "Finds extraordinary emotional force and detail, with every repeat bringing something newly revealing and engineering accommodating the climaxes."
+          },
+          {
+            "title": "Abbado's Great C major",
+            "url": "https://www.theguardian.com/music/2015/may/27/schubert-the-great-c-major-symphony-review-claudio-abbabo-orchestra-mozart",
+            "publication": "The Guardian",
+            "critic": "Andrew Clements",
+            "kind": "review",
+            "judgement": "Praises expressive expansion, lower-string counterpoint and finale vitality."
+          },
+          {
+            "title": "Abbado conducts Schubert's Great C-major Ninth",
+            "url": "https://www.classicalsource.com/cd/claudio-abbado-conducts-schuberts-great-c-major-ninth-symphony-orchestra-mozart-deutsche-grammophon/",
+            "publication": "The Classical Source",
+            "critic": "Richard Landau",
+            "kind": "review",
+            "judgement": "Praises sustained pacing, intimate detail and beautifully recorded playing; identifies both recording venues."
+          },
+          {
+            "title": "Schubert: The Great / Abbado — release identity",
+            "url": "https://www.deutschegrammophon.com/en/catalogue/products/schubert-symphony-the-great-abbado-558",
+            "publication": "Deutsche Grammophon",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms Orchestra Mozart, September 2011 recording, 2015 release and UPC 00028947946526."
+          }
+        ],
+        "album": {
+          "id": "37pGiXzZnvIONKSta7pAyn",
+          "name": "Schubert: The \"Great\" C Major Symphony, D. 944",
+          "release_date": "2015-05-29",
+          "artists": [
+            "Franz Schubert",
+            "Orchestra Mozart",
+            "Claudio Abbado"
+          ],
+          "url": "https://open.spotify.com/album/37pGiXzZnvIONKSta7pAyn"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:3TGREVYL0HbKoRcWdgq8e7",
+            "name": "Symphony No. 9 in C Major, D. 944 \"The Great\": I. Andante - Allegro ma non troppo",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 988360,
+            "artists": [
+              "Franz Schubert",
+              "Orchestra Mozart",
+              "Claudio Abbado"
+            ]
+          },
+          {
+            "uri": "spotify:track:5wMDEbdSMMSUaBiXAXmVH4",
+            "name": "Symphony No. 9 in C Major, D. 944 \"The Great\": II. Andante con moto",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 928200,
+            "artists": [
+              "Franz Schubert",
+              "Orchestra Mozart",
+              "Claudio Abbado"
+            ]
+          },
+          {
+            "uri": "spotify:track:2m6dLRz43PzBWyQcNjVB4S",
+            "name": "Symphony No. 9 in C Major, D. 944 \"The Great\": III. Scherzo. Allegro vivace",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 883040,
+            "artists": [
+              "Franz Schubert",
+              "Orchestra Mozart",
+              "Claudio Abbado"
+            ]
+          },
+          {
+            "uri": "spotify:track:26tANqldIcKzynlqb4HLyd",
+            "name": "Symphony No. 9 in C Major, D. 944 \"The Great\": IV. Finale. Allegro vivace",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 965120,
+            "artists": [
+              "Franz Schubert",
+              "Orchestra Mozart",
+              "Claudio Abbado"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Andante – Allegro ma non troppo",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Andante con moto",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Scherzo: Allegro vivace – Trio",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "section": "Finale: Allegro vivace",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          }
+        ],
+        "total_min": 62.7,
+        "match_reason": "The supplied metadata matches the wanted Abbado–Orchestra Mozart recording and its 2015 release. Tracks 1–4 contain all four movements of D. 944 in order, totaling 62:44. The Trio is included within movement III rather than listed separately.",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Claudio Abbado / Orchestra Mozart / Deutsche Grammophon",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null
+        }
+      ],
+      "last_try": "2026-10-14T21:16:52+00:00"
+    }
+  ],
+  "matched_at": "2026-10-14T21:17:31+00:00"
+}

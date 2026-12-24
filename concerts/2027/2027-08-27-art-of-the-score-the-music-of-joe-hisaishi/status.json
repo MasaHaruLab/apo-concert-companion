@@ -1,0 +1,50 @@
+{
+  "stages": {
+    "extract": {
+      "state": "done",
+      "at": "2026-10-15T13:55:53+00:00"
+    },
+    "recordings": {
+      "state": "partial",
+      "at": "2026-10-15T13:55:53+00:00"
+    },
+    "spotify": {
+      "state": "partial",
+      "at": "2026-10-16T07:20:37+00:00"
+    },
+    "research": {
+      "state": "partial",
+      "at": "2026-10-15T13:55:56+00:00"
+    },
+    "guide": {
+      "state": "partial",
+      "at": "2026-10-15T13:55:56+00:00"
+    },
+    "issue": {
+      "state": "skipped"
+    },
+    "english": {
+      "state": "done",
+      "at": "2026-10-15T20:39:56+00:00"
+    }
+  },
+  "notifications": {},
+  "partial_reviews": {
+    "recordings": {
+      "state": "awaiting_human",
+      "attempts": 1
+    },
+    "research": {
+      "state": "awaiting_human",
+      "attempts": 1
+    },
+    "guide": {
+      "state": "awaiting_human",
+      "attempts": 1
+    },
+    "spotify": {
+      "state": "programme_pending",
+      "attempts": 1
+    }
+  }
+}

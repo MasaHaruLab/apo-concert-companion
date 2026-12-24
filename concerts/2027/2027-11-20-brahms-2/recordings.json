@@ -1,0 +1,697 @@
+{
+  "researched_at": "2026-10-15T12:44:47+00:00",
+  "program_hash": "5421b160823316a4",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "Johannes Brahms",
+        "work": "Piano Concerto No. 1 in D minor, Op. 15",
+        "version": "完整三乐章钢琴与管弦乐版，按通常演出的出版谱本识别；所给节目未注明特殊版本或改编。",
+        "movements": [
+          "Maestoso",
+          "Adagio",
+          "Rondo: Allegro non troppo"
+        ],
+        "typical_duration_min": [
+          45,
+          55
+        ],
+        "version_notes": "节目资料不足以确定具体校订版或速度选择。早期双钢琴奏鸣曲、交响曲构想不作为本场演出版本；历史乐器演奏仍可演奏同一作品。完整录音之间数分钟的差别通常来自速度、停顿与乐句伸缩，不能仅凭时长判断删节。"
+      },
+      "candidates": [
+        {
+          "conductor": "András Schiff（钢琴兼指挥）",
+          "orchestra": "Orchestra of the Age of Enlightenment",
+          "soloists": [
+            "András Schiff — piano，1859 年 Blüthner"
+          ],
+          "label": "ECM New Series",
+          "catalogue_no": "ECM 2690/91；485 5770",
+          "recorded": "2019-12",
+          "venue": "Abbey Road Studios, London",
+          "release_title": "Johannes Brahms: Piano Concertos",
+          "why": "综合下列专业评论，我把它排在 Gilels 前：Northcott 对结构连贯、乐队细节与钢琴低音清晰度的具体肯定，尤其符合你从感动逐渐听懂声部关系的目标。这里值得反复追踪的是钢琴进入乐队织体的方式，以及长乐章如何保持方向；这属于依据乐评作出的适配判断，我未完整试听。取舍是 Blüthner 较细硬的音色和稍干的录音空间，未必提供 Gilels 那种厚重的情感包围感。",
+          "sources": [
+            {
+              "title": "Brahms: Piano Concertos Nos 1 & 2 (Schiff/OAE)",
+              "url": "https://www.classical-music.com/reviews/concerto/brahms-piano-concertos-nos-1-2-schiff-oae",
+              "publication": "BBC Music Magazine",
+              "critic": "Bayan Northcott",
+              "kind": "review",
+              "judgement": "认为合奏利落、长线结构有说服力，钢琴低音让通常被遮蔽的乐队细节显现；同时指出音色可能令人不适应、录音稍干。"
+            },
+            {
+              "title": "Brahms: Piano Concertos Nos 1 & 2 review",
+              "url": "https://www.theguardian.com/music/2021/jun/03/brahms-piano-concertos-nos-1-2-schiff-oae-review",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "Ranks these mature performances among the strongest recent recordings."
+            },
+            {
+              "title": "Johannes Brahms: Piano Concertos",
+              "url": "https://ecmrecords.com/product/johannes-brahms-piano-concertos-andras-schiff-orchestra-of-the-age-of-enlightenment/",
+              "publication": "ECM Records",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "仅用于身份核验：确认演奏者、目录号、2019 年 12 月 Abbey Road 录音及第一协奏曲三首完整音轨。"
+            }
+          ],
+          "completeness_risk": "低：厂牌列出全部三乐章，合计约 46:58；第二协奏曲是同套发行的另一部作品。",
+          "spotify_queries": [
+            "Brahms Piano Concerto 1 Schiff Enlightenment",
+            "Schiff Brahms ECM 2690"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        },
+        {
+          "conductor": "Eugen Jochum",
+          "orchestra": "Berliner Philharmoniker",
+          "soloists": [
+            "Emil Gilels — piano"
+          ],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "447 446-2",
+          "recorded": "1972-06",
+          "venue": "Jesus-Christus-Kirche, Berlin",
+          "release_title": "Brahms: The Piano Concertos / Fantasien, Op. 116",
+          "why": "它排在 Freire 前，主要因为专业评论对其戏剧力量与情感分寸的支持更一致：MacDonald 特别用它说明这部作品应有的戏剧性，Hi-Fi+ 则肯定首乐章的权威感与细致情绪表达。依据这些评价，我推断它特别适合反复体会巨大冲突、抒情退让与慢乐章内省之间的关系；我未完整试听。相较第一名，取舍是约 52 分钟的宽阔尺度和更厚重的声音重心，细部辨识的直接性不是本轮证据最强的一项。",
+          "sources": [
+            {
+              "title": "Brahms: Piano Concerto No. 1; Piano Concerto No. 2",
+              "url": "https://www.classical-music.com/miscellaneous/brahms-247",
+              "publication": "BBC Music Magazine",
+              "critic": "Calum MacDonald",
+              "kind": "review",
+              "judgement": "在评价 Freire／Chailly 时，明确以 Gilels／Jochum 的经典录音作为充分体现协奏曲戏剧性的对照。"
+            },
+            {
+              "title": "Brahms: Piano Concertos Nos 1 and 2 – review",
+              "url": "https://www.theguardian.com/music/2013/dec/04/brahms-piano-concertos-1-and-2-review",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "Clements considers the Gilels/Jochum performances unsurpassed."
+            },
+            {
+              "title": "Music Review Classical — Brahms: The Two Piano Concertos / Fantasien Op. 116",
+              "url": "https://worldradiohistory.com/UK/Hi-Fi%2B/Hi-Fi%2BIssue-002-1999-08.pdf",
+              "publication": "Hi-Fi+",
+              "critic": "JMH（刊物署名缩写）",
+              "kind": "review",
+              "judgement": "肯定第一协奏曲的分量、权威感和情绪细节，认为乐队投入强烈，录音仍配得上演奏。"
+            },
+            {
+              "title": "Deutsche Grammophon: The Originals — booklet, volumes 11–12",
+              "url": "https://static.qobuz.com/goodies/90/000060709.pdf",
+              "publication": "Deutsche Grammophon；Qobuz 托管原厂册页",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "仅用于身份核验：确认 Gilels、Jochum、柏林爱乐及 1972 年 6 月 Jesus-Christus-Kirche 录音。"
+            },
+            {
+              "title": "The Piano Concertos / Fantasien, Op. 116 — release",
+              "url": "https://musicbrainz.org/release/a453ca78-c052-3efe-9d07-00afafab63c1",
+              "publication": "MusicBrainz",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "仅用于发行核验：确认 DG 447 446-2 这套再版与对应演奏者。"
+            }
+          ],
+          "completeness_risk": "低：三乐章约 51:43；Op. 116 幻想曲及第二协奏曲是附加曲目，不计入本曲长度。",
+          "spotify_queries": [
+            "Brahms Piano Concerto 1 Gilels Jochum",
+            "Gilels Jochum Brahms 4474462"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        },
+        {
+          "conductor": "Riccardo Chailly",
+          "orchestra": "Gewandhausorchester Leipzig",
+          "soloists": [
+            "Nelson Freire — piano"
+          ],
+          "label": "Decca",
+          "catalogue_no": "475 7637",
+          "recorded": "2006-02-13 至 2006-02-18",
+          "venue": "Gewandhaus, Leipzig",
+          "release_title": "Brahms: Piano Concertos 1 and 2",
+          "why": "Harriet Smith 在 Building a Library 比较中选择此版，MacDonald 也具体肯定其乐段塑形与清楚织体，因此它仍是值得认真反复听的候选。我的排序保留了评论分歧：MacDonald 认为第一协奏曲欠缺危险感，这使它落在前两版之后，而不是因获奖便自动居首。依据这些评论、并非完整试听，我建议用它观察抒情长线如何连接钢琴与乐队；取舍是宏大冲突可能显得较从容。",
+          "sources": [
+            {
+              "title": "Building a Library recommendations, 1999–2016 — Brahms Piano Concerto No. 1, 2 November 2013",
+              "url": "https://downloads.bbc.co.uk/radio3/building_a_library/baL_factsheet_1999-2016.pdf",
+              "publication": "BBC Radio 3",
+              "critic": "Harriet Smith",
+              "kind": "comparative survey",
+              "judgement": "官方推荐汇编记录其 2013 年 11 月 2 日对第一协奏曲的选择为 Freire／Chailly，Decca 475 7637；汇编未保留详细比较理由。"
+            },
+            {
+              "title": "Brahms: Piano Concerto No. 1; Piano Concerto No. 2",
+              "url": "https://www.classical-music.com/miscellaneous/brahms-247",
+              "publication": "BBC Music Magazine",
+              "critic": "Calum MacDonald",
+              "kind": "review",
+              "judgement": "赞赏思考深入、乐段塑形和清晰织体，但认为尤其第一协奏曲缺少危险感，整体稍显安适。"
+            },
+            {
+              "title": "Brahms: Piano Concertos Nos 1 & 2, Freire/Leipzig Gewandhaus O/Chailly",
+              "url": "https://www.theguardian.com/music/2006/jun/16/classicalmusicandopera.shopping",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "Praises orchestral detail, colour and Freire’s imaginative interpretation."
+            },
+            {
+              "title": "Brahms Piano Concertos 1 and 2 — Nelson Freire",
+              "url": "https://www.deccaclassics.com/en/catalogue/products/brahms-piano-concertos-1-and-2-nelson-freire-6161",
+              "publication": "Decca Classics",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "仅用于发行核验：确认演奏者、厂牌及 UPC 028947576372，对应 475 7637。"
+            },
+            {
+              "title": "Brahms Piano Concertos — Decca 4757637",
+              "url": "https://musicweb-international.com/classrev/2006/Aug06/Brahms_Freire_4757637.htm",
+              "publication": "MusicWeb International",
+              "critic": "Tony Haywood",
+              "kind": "identity",
+              "judgement": "仅取录音资料：第一协奏曲录于 2006 年 2 月 13–18 日 Leipzig Gewandhaus；不计入专业乐评门槛。"
+            }
+          ],
+          "completeness_risk": "低：完整三乐章，约 45:56；同套第二协奏曲录于 2005 年，不能把整套录音年份统一写成 2005。",
+          "spotify_queries": [
+            "Brahms Piano Concerto 1 Freire Chailly",
+            "Freire Brahms Gewandhaus 4757637"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "BBC Radio 3",
+            "The Guardian"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "George Szell",
+          "orchestra": "London Symphony Orchestra",
+          "soloists": [
+            "Clifford Curzon — piano"
+          ],
+          "label": "Decca",
+          "catalogue_no": "466 376-2",
+          "recorded": "1962-05-30 至 1962-06-01",
+          "venue": "Kingsway Hall, London",
+          "release_title": "Brahms: Piano Concerto No. 1 / Franck: Symphonic Variations / Litolff: Scherzo",
+          "why": "Tim Parry 对同一录音的再版给予高度评价，值得继续核查其强烈戏剧性与诗意如何兼容。这里不排名：身份已核实，但本轮未取得第二家符合你标准、可充分核验的专业刊物评价。",
+          "sources": [
+            {
+              "title": "Brahms: Piano Concertos Nos 1 & 2",
+              "url": "https://www.classical-music.com/reviews/orchestral/brahms-piano-concertos-nos-1-2",
+              "publication": "BBC Music Magazine",
+              "critic": "Tim Parry",
+              "kind": "review",
+              "judgement": "评价另一目录号再版中的同一场 1962 年录音，认为其高贵、富戏剧性且有诗意，仍属此曲最佳录音之列。"
+            },
+            {
+              "title": "LSO Discography — January 2025, entry 0505",
+              "url": "https://londonso-assets.s3.amazonaws.com/uploads/2025/01/LSO-Discography-January-2025.pdf",
+              "publication": "London Symphony Orchestra",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认录音日期、Kingsway Hall、Curzon／Szell，以及 466 376-2 和乐评所用 478 1386 均对应同一录音。"
+            },
+            {
+              "title": "Brahms Piano Concerto No. 1 — Clifford Curzon",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/brahms-piano-concerto-no-1-clifford-curzon-6792",
+              "publication": "Universal Music / Decca catalogue",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "仅用于发行核验：确认 Curzon、LSO、Szell、Decca 及 UPC 028946637623。"
+            }
+          ],
+          "completeness_risk": "低：对应完整三乐章录音；检索时须区别 Curzon 与 van Beinum、Jordá 合作的其他录音。",
+          "spotify_queries": [
+            "Brahms Piano Concerto 1 Curzon Szell",
+            "Curzon Szell Brahms Decca 1962"
+          ],
+          "what_is_unverified": "第二家合格专业刊物的具体评价尚未充分核验；这不表示第二篇评价不存在。"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "András Schiff（钢琴兼指挥） / Orchestra of the Age of Enlightenment / András Schiff — piano，1859 年 Blüthner / ECM New Series",
+        "why": "综合下列专业评论，我把它排在 Gilels 前：Northcott 对结构连贯、乐队细节与钢琴低音清晰度的具体肯定，尤其符合你从感动逐渐听懂声部关系的目标。这里值得反复追踪的是钢琴进入乐队织体的方式，以及长乐章如何保持方向；这属于依据乐评作出的适配判断，我未完整试听。取舍是 Blüthner 较细硬的音色和稍干的录音空间，未必提供 Gilels 那种厚重的情感包围感。",
+        "sources": [
+          {
+            "title": "Brahms: Piano Concertos Nos 1 & 2 (Schiff/OAE)",
+            "url": "https://www.classical-music.com/reviews/concerto/brahms-piano-concertos-nos-1-2-schiff-oae",
+            "publication": "BBC Music Magazine",
+            "critic": "Bayan Northcott",
+            "kind": "review",
+            "judgement": "认为合奏利落、长线结构有说服力，钢琴低音让通常被遮蔽的乐队细节显现；同时指出音色可能令人不适应、录音稍干。"
+          },
+          {
+            "title": "Brahms: Piano Concertos Nos 1 & 2 review",
+            "url": "https://www.theguardian.com/music/2021/jun/03/brahms-piano-concertos-nos-1-2-schiff-oae-review",
+            "publication": "The Guardian",
+            "critic": "Andrew Clements",
+            "kind": "review",
+            "judgement": "Ranks these mature performances among the strongest recent recordings."
+          },
+          {
+            "title": "Johannes Brahms: Piano Concertos",
+            "url": "https://ecmrecords.com/product/johannes-brahms-piano-concertos-andras-schiff-orchestra-of-the-age-of-enlightenment/",
+            "publication": "ECM Records",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "仅用于身份核验：确认演奏者、目录号、2019 年 12 月 Abbey Road 录音及第一协奏曲三首完整音轨。"
+          }
+        ],
+        "album": {
+          "id": "2egGFfaZ4wBSDgl7gGST67",
+          "name": "Brahms: Piano Concertos",
+          "release_date": "2021-06-04",
+          "artists": [
+            "Johannes Brahms",
+            "András Schiff",
+            "Orchestra of the Age of Enlightenment"
+          ],
+          "url": "https://open.spotify.com/album/2egGFfaZ4wBSDgl7gGST67"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:01SLsEo9zVl2vWAktaHybw",
+            "name": "Piano Concerto No. 1 in D Minor, Op. 15: I. Maestoso",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 1326000,
+            "artists": [
+              "Johannes Brahms",
+              "András Schiff",
+              "Orchestra of the Age of Enlightenment"
+            ]
+          },
+          {
+            "uri": "spotify:track:4fjdeEuAa7tWWdY7XB0SWf",
+            "name": "Piano Concerto No. 1 in D Minor, Op. 15: II. Adagio",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 717000,
+            "artists": [
+              "Johannes Brahms",
+              "András Schiff",
+              "Orchestra of the Age of Enlightenment"
+            ]
+          },
+          {
+            "uri": "spotify:track:066xX6gRlDgFNjSjtHPBaN",
+            "name": "Piano Concerto No. 1 in D Minor, Op. 15: III. Rondo. Allegro non troppo",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 775000,
+            "artists": [
+              "Johannes Brahms",
+              "András Schiff",
+              "Orchestra of the Age of Enlightenment"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Maestoso",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Adagio",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Rondo: Allegro non troppo",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          }
+        ],
+        "total_min": 47.0,
+        "match_reason": "该专辑与指定录音的独奏者、乐团及发行信息相符。候选列表未单独标示 Schiff 的指挥身份或所用钢琴。前三轨依次构成第一协奏曲完整三乐章，合计46:58；第4至7轨属于第二协奏曲，排除。Adagio 单曲发行仅含第二乐章，不选。",
+        "warnings": [
+          "not shown in Spotify metadata: ['András Schiff — piano，1859 年 Blüthner']"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "所给 Spotify 发行的标题、演奏者、发行日期及三首曲目与 ECM 2690/91 相符；厂牌确认录于 2019 年 12 月伦敦 Abbey Road Studios。ECM 明确注明 Schiff 使用约 1859 年制造的 Blüthner 钢琴，页面所引评论亦确认他从键盘指挥，补足 Spotify 缺失的乐器信息。官方第一协奏曲依次为 Maestoso 22:06、Adagio 11:57、Rondo: Allegro non troppo 12:55，合计 46:58，与所选三轨的分钟近似值相符，三乐章完整且顺序正确。资料支持这是通常的 Op.15 钢琴与管弦乐三乐章作品；历史乐器和速度处理不构成另一个改编或修订版本，未发现版本冲突。",
+          "sources": [
+            {
+              "title": "Johannes Brahms: Piano Concertos — ECM Records（官方录音资料及曲目时长）",
+              "url": "https://ecmrecords.com/product/johannes-brahms-piano-concertos-andras-schiff-orchestra-of-the-age-of-enlightenment/"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "András Schiff（钢琴兼指挥） / Orchestra of the Age of Enlightenment / András Schiff — piano，1859 年 Blüthner / ECM New Series",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "not shown in Spotify metadata: ['András Schiff — piano，1859 年 Blüthner']"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "所给 Spotify 发行的标题、演奏者、发行日期及三首曲目与 ECM 2690/91 相符；厂牌确认录于 2019 年 12 月伦敦 Abbey Road Studios。ECM 明确注明 Schiff 使用约 1859 年制造的 Blüthner 钢琴，页面所引评论亦确认他从键盘指挥，补足 Spotify 缺失的乐器信息。官方第一协奏曲依次为 Maestoso 22:06、Adagio 11:57、Rondo: Allegro non troppo 12:55，合计 46:58，与所选三轨的分钟近似值相符，三乐章完整且顺序正确。资料支持这是通常的 Op.15 钢琴与管弦乐三乐章作品；历史乐器和速度处理不构成另一个改编或修订版本，未发现版本冲突。",
+            "sources": [
+              {
+                "title": "Johannes Brahms: Piano Concertos — ECM Records（官方录音资料及曲目时长）",
+                "url": "https://ecmrecords.com/product/johannes-brahms-piano-concertos-andras-schiff-orchestra-of-the-age-of-enlightenment/"
+              }
+            ]
+          },
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-10-15T12:44:47+00:00"
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Johannes Brahms",
+        "work": "Symphony No. 2 in D major, Op. 73",
+        "version": "完整四乐章原管弦乐版；所给节目未注明特殊版本或改编。",
+        "movements": [
+          "Allegro non troppo",
+          "Adagio non troppo",
+          "Allegretto grazioso (quasi andantino)",
+          "Allegro con spirito"
+        ],
+        "typical_duration_min": [
+          38,
+          47
+        ],
+        "version_notes": "最显著的长度变量是第一乐章呈示部反复：有些演奏省略，通常相差数分钟；四乐章齐全但较短，不必然表示缺失乐章。节目未说明 Bellincampi 是否执行反复，也未说明所用校订版；不能据此指定另一修订版本。"
+      },
+      "candidates": [
+        {
+          "conductor": "Vladimir Jurowski",
+          "orchestra": "London Philharmonic Orchestra",
+          "soloists": [],
+          "label": "London Philharmonic Orchestra",
+          "catalogue_no": "LPO-0043",
+          "recorded": "2008-09-27",
+          "venue": "Royal Festival Hall, Southbank Centre, London",
+          "release_title": "Brahms: Symphonies Nos. 1 & 2",
+          "why": "它排在 Chailly 前，是因为 Johnson 与 Rickson 对这部第二交响曲的具体评价互相印证：长线歌唱、内在阴影和终乐章释放均被清楚讨论，特别符合你要听懂情绪转变的目标。依据评论、而非我的完整试听，可以重点追踪第一乐章铜管冲突如何打断田园气息，以及中间乐章的轻重对比如何准备结尾。取舍是它较舒展、保留现场性；Chailly 的紧凑推进可作为另一种结构参照，且 2013 年 BBC 比较早于 Chailly 这套唱片发行，并非两版直接对决。",
+          "sources": [
+            {
+              "title": "Building a Library recommendations, 1999–2016 — Brahms Symphony No. 2, 1 June 2013",
+              "url": "https://downloads.bbc.co.uk/radio3/building_a_library/baL_factsheet_1999-2016.pdf",
+              "publication": "BBC Radio 3",
+              "critic": "Stephen Johnson",
+              "kind": "comparative survey",
+              "judgement": "官方推荐汇编记录其 2013 年 6 月 1 日第二交响曲选择为 Jurowski 与伦敦爱乐。"
+            },
+            {
+              "title": "Brahms — Symphonies Nos. 1 & 2",
+              "url": "https://www.classical-music.com/reviews/orchestral/brahms-symphonies-nos-1-2",
+              "publication": "BBC Music Magazine",
+              "critic": "Stephen Johnson",
+              "kind": "review",
+              "judgement": "赞赏第二交响曲的长线、节奏活力与中间乐章对比，并认为终乐章的活泼具有充分洞察；此文与广播比较出自同一评论家，不算独立第三意见。"
+            },
+            {
+              "title": "Classical Music CDs Round-up 5",
+              "url": "https://theartsdesk.com/classical-music/classical-music-cds-round-5",
+              "publication": "The Arts Desk",
+              "critic": "Graham Rickson",
+              "kind": "review",
+              "judgement": "特别肯定第一乐章的阴暗区域、令人不安的铜管层次及逐渐明朗的进程，认为终乐章激动而不肤浅，现场声音温暖、清楚且聚焦。"
+            },
+            {
+              "title": "Brahms: Symphonies Nos. 1 & 2",
+              "url": "https://lpo.org.uk/recording/brahms-symphonies-nos-1-2/",
+              "publication": "London Philharmonic Orchestra",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "仅用于身份核验：确认 LPO-0043；第二交响曲录于 2008 年 9 月 27 日 Royal Festival Hall，2010 年发行。"
+            }
+          ],
+          "completeness_risk": "低：四乐章齐全，约 41:28；Rickson 明确说明执行第一乐章呈示部反复。第一交响曲另录于 2008 年 5 月，不能混用日期。",
+          "spotify_queries": [
+            "Brahms Symphony 2 Jurowski London Philharmonic",
+            "Jurowski Brahms LPO 0043"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "BBC Radio 3",
+            "The Arts Desk"
+          ]
+        },
+        {
+          "conductor": "Riccardo Chailly",
+          "orchestra": "Gewandhausorchester Leipzig",
+          "soloists": [],
+          "label": "Decca",
+          "catalogue_no": "478 5344",
+          "recorded": "2012-10-18 至 2012-10-19",
+          "venue": "Gewandhaus, Leipzig",
+          "release_title": "Brahms: The Symphonies / Orchestral Works",
+          "why": "作为第二选择，它提供更紧凑的结构参照：MacDonald 肯定节奏敏锐、戏剧性与建筑感，Gill 也赞赏其克制额外感伤的处理，但这些评价主要针对整套全集，作品专属证据不及 Jurowski 细致。依据这些评论、并非我的完整试听，我建议用它追踪持续脉动如何贯穿抒情段落，并与第一名比较同一结构可以怎样获得不同重量。取舍是速度与方向感较突出，想在情绪转折处多停留时，Jurowski 的评论证据更贴近你的需要；全集获奖仅作佐证。",
+          "sources": [
+            {
+              "title": "Brahms — The Symphonies",
+              "url": "https://www.classical-music.com/articles/brahms-0",
+              "publication": "BBC Music Magazine",
+              "critic": "Calum MacDonald",
+              "kind": "review",
+              "judgement": "评价整套全集为直接、富动力和戏剧性，节奏敏锐，始终保持结构感；页面配有第二交响曲慢乐章示例。"
+            },
+            {
+              "title": "Album review: Riccardo Chailly, Gewandhausorchester, Brahms: The Symphonies",
+              "url": "https://www.the-independent.com/arts-entertainment/music/reviews/album-review-riccardo-chailly-gewandhausorchester-brahms-the-symphonies-decca-8887394.html",
+              "publication": "The Independent",
+              "critic": "Andy Gill",
+              "kind": "review",
+              "judgement": "肯定全集对谱面指示的细致处理，以及减少额外悲情和过重分量的结果；未单独展开评价第二交响曲。"
+            },
+            {
+              "title": "Gramophone Classical Music Awards 2014",
+              "url": "https://www.gramophone.co.uk/awards/gramophone-classical-music-awards-2014",
+              "publication": "Gramophone",
+              "critic": "Gramophone Awards",
+              "kind": "award",
+              "judgement": "将这套 Brahms 交响曲全集评为 2014 年度录音；这是全集奖项，不是第二交响曲单独获奖。"
+            },
+            {
+              "title": "Brahms: The Symphonies — bibliographic record",
+              "url": "https://ci.nii.ac.jp/ncid/BB15614390?l=en",
+              "publication": "CiNii Books",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "仅用于身份核验：确认 478 5344、演奏者及分曲录音日期，第二交响曲为 2012 年 10 月 18–19 日。"
+            },
+            {
+              "title": "Brahms: The Symphonies — Riccardo Chailly",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/brahms-the-symphonies-riccardo-chailly-11682",
+              "publication": "Universal Music / Decca catalogue",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "仅用于核验演奏者、Decca 厂牌与 2013 年发行；该官方页面显示另一发行格式的 UPC 028947853459。"
+            }
+          ],
+          "completeness_risk": "低：第二交响曲四乐章约 40:13，执行第一乐章呈示部反复。全集另外收录第一交响曲早期慢乐章和第四交响曲替代开头，均不是第二交响曲的变体。",
+          "spotify_queries": [
+            "Brahms Symphony 2 Chailly Gewandhaus",
+            "Chailly Brahms Symphonies 2013 Decca"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "Gramophone"
+          ]
+        }
+      ],
+      "leads": [],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Vladimir Jurowski / London Philharmonic Orchestra / London Philharmonic Orchestra",
+        "why": "它排在 Chailly 前，是因为 Johnson 与 Rickson 对这部第二交响曲的具体评价互相印证：长线歌唱、内在阴影和终乐章释放均被清楚讨论，特别符合你要听懂情绪转变的目标。依据评论、而非我的完整试听，可以重点追踪第一乐章铜管冲突如何打断田园气息，以及中间乐章的轻重对比如何准备结尾。取舍是它较舒展、保留现场性；Chailly 的紧凑推进可作为另一种结构参照，且 2013 年 BBC 比较早于 Chailly 这套唱片发行，并非两版直接对决。",
+        "sources": [
+          {
+            "title": "Building a Library recommendations, 1999–2016 — Brahms Symphony No. 2, 1 June 2013",
+            "url": "https://downloads.bbc.co.uk/radio3/building_a_library/baL_factsheet_1999-2016.pdf",
+            "publication": "BBC Radio 3",
+            "critic": "Stephen Johnson",
+            "kind": "comparative survey",
+            "judgement": "官方推荐汇编记录其 2013 年 6 月 1 日第二交响曲选择为 Jurowski 与伦敦爱乐。"
+          },
+          {
+            "title": "Brahms — Symphonies Nos. 1 & 2",
+            "url": "https://www.classical-music.com/reviews/orchestral/brahms-symphonies-nos-1-2",
+            "publication": "BBC Music Magazine",
+            "critic": "Stephen Johnson",
+            "kind": "review",
+            "judgement": "赞赏第二交响曲的长线、节奏活力与中间乐章对比，并认为终乐章的活泼具有充分洞察；此文与广播比较出自同一评论家，不算独立第三意见。"
+          },
+          {
+            "title": "Classical Music CDs Round-up 5",
+            "url": "https://theartsdesk.com/classical-music/classical-music-cds-round-5",
+            "publication": "The Arts Desk",
+            "critic": "Graham Rickson",
+            "kind": "review",
+            "judgement": "特别肯定第一乐章的阴暗区域、令人不安的铜管层次及逐渐明朗的进程，认为终乐章激动而不肤浅，现场声音温暖、清楚且聚焦。"
+          },
+          {
+            "title": "Brahms: Symphonies Nos. 1 & 2",
+            "url": "https://lpo.org.uk/recording/brahms-symphonies-nos-1-2/",
+            "publication": "London Philharmonic Orchestra",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "仅用于身份核验：确认 LPO-0043；第二交响曲录于 2008 年 9 月 27 日 Royal Festival Hall，2010 年发行。"
+          }
+        ],
+        "album": {
+          "id": "1e5zIqKcoHuRvXQwGFggRv",
+          "name": "Brahms: Symphonies Nos. 1 & 2",
+          "release_date": "2010-02-01",
+          "artists": [
+            "Johannes Brahms",
+            "London Philharmonic Orchestra",
+            "Vladimir Jurowski"
+          ],
+          "url": "https://open.spotify.com/album/1e5zIqKcoHuRvXQwGFggRv"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:1idVldv5dvoDbZxqEP1d8f",
+            "name": "Symphony No. 2 in D Major, Op. 73: I. Allegro non troppo",
+            "disc": 2,
+            "track": 1,
+            "duration_ms": 1113361,
+            "artists": [
+              "Johannes Brahms",
+              "Vladimir Jurowski",
+              "London Philharmonic Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:1V4ZCZ2hQM5WCyWhijCxz8",
+            "name": "Symphony No. 2 in D Major, Op. 73: II. Adagio non troppo",
+            "disc": 2,
+            "track": 2,
+            "duration_ms": 541419,
+            "artists": [
+              "Johannes Brahms",
+              "Vladimir Jurowski",
+              "London Philharmonic Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:2M6iHjko3x0xMzBvwDpVa1",
+            "name": "Symphony No. 2 in D Major, Op. 73: III. Allegretto grazioso (quasi andantino)",
+            "disc": 2,
+            "track": 3,
+            "duration_ms": 294265,
+            "artists": [
+              "Johannes Brahms",
+              "Vladimir Jurowski",
+              "London Philharmonic Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:6ADOVpLAMonWQ9ZmPxkbAQ",
+            "name": "Symphony No. 2 in D Major, Op. 73: IV. Allegro con spirito",
+            "disc": 2,
+            "track": 4,
+            "duration_ms": 540621,
+            "artists": [
+              "Johannes Brahms",
+              "Vladimir Jurowski",
+              "London Philharmonic Orchestra"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Allegro non troppo",
+            "tracks": [
+              [
+                2,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Adagio non troppo",
+            "tracks": [
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Allegretto grazioso (quasi andantino)",
+            "tracks": [
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          {
+            "section": "Allegro con spirito",
+            "tracks": [
+              [
+                2,
+                4
+              ]
+            ]
+          }
+        ],
+        "total_min": 41.5,
+        "match_reason": "所给候选中，本专辑标题、指挥、乐团、发行日期及四乐章时长均与目标录音吻合；第二碟第1至4轨构成完整第二交响曲，合计41:28。候选2NNc59uQJzdUmYfiOAmYaO显示相同曲目与演出信息，此处选择一个发行条目。候选资料未直接显示厂牌、目录号或录音日期。",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Vladimir Jurowski / London Philharmonic Orchestra / London Philharmonic Orchestra",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null,
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-10-15T12:46:47+00:00"
+    }
+  ],
+  "matched_at": "2026-10-15T12:47:41+00:00"
+}

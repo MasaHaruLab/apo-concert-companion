@@ -1,0 +1,71 @@
+{
+  "url": "https://aucklandphil.nz/concert/brahms-1/",
+  "title": "Brahms 1",
+  "title_zh": "勃拉姆斯第一交响曲",
+  "series": "Classic Series",
+  "series_evidence": "Classic Series",
+  "performances": [
+    {
+      "date": "2027-11-18",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "venue_zh": "奥克兰市政厅大礼堂"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Giordano Bellincampi",
+      "role": "Conductor",
+      "name_zh": "乔尔达诺·贝林坎皮",
+      "role_zh": "指挥"
+    }
+  ],
+  "program": [
+    {
+      "order": 1,
+      "composer": "Brahms",
+      "composer_zh": "勃拉姆斯",
+      "work": "Tragic Overture",
+      "work_zh": "《悲剧序曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "Overture, presumably complete; the page does not specify a version."
+    },
+    {
+      "order": 2,
+      "composer": "Brahms",
+      "composer_zh": "勃拉姆斯",
+      "work": "Variations on a Theme by Haydn",
+      "work_zh": "《海顿主题变奏曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "Variations, presumably complete; the page does not specify instrumentation or a version."
+    },
+    {
+      "order": 3,
+      "composer": "Brahms",
+      "composer_zh": "勃拉姆斯",
+      "work": "Symphony No.1",
+      "work_zh": "《第一交响曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "Symphony, presumably complete; the page does not specify a version."
+    }
+  ],
+  "pre_concert_talk": null,
+  "notes": [
+    "页面另注明本场音乐会亦属于 BrahmsFest。",
+    "讲座页面摘录未列出本场音乐会，故未将通用讲座时间与场地归入本场。",
+    "演出时间为新西兰当地时间；页面重复出现的同一场演出仅记录一次。"
+  ],
+  "source": {
+    "fetched_at": "2026-10-14T09:13:14+00:00",
+    "text_hash": "76f25acd38c74b44e494f8e76a0ba78f374cadaaa2b50eef93b03881c32a5a1f"
+  },
+  "history": [
+    {
+      "at": "2026-10-14T09:13:14+00:00",
+      "change": "created"
+    }
+  ]
+}

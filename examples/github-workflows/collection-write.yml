@@ -1,0 +1,87 @@
+# The web endpoint dispatches this fixed workflow with a validated JSON array of concert ids.
+# Concert-master only prepares the material; the commands in [writing] write, check and send the draft.
+name: 合集写作 · Collection write
+run-name: collection:${{ inputs.request_id }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      concert_ids:
+        description: Validated JSON array of selected concert ids
+        required: true
+        type: string
+      request_id:
+        description: Server generated request id
+        required: true
+        type: string
+
+concurrency:
+  group: concert-master-content
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  collection-write:
+    # Only the owner's own account may start work on the Mac runner (model and Spotify quota).
+    if: github.actor == github.repository_owner
+    runs-on: [self-hosted, macOS, concert-master]
+    timeout-minutes: 90
+    steps:
+      - name: Update the isolated workflow workspace
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH"
+          export CM_GIT_REMOTE="git@github.com:${GITHUB_REPOSITORY}.git"
+          export CM_GIT_BRANCH="$GITHUB_REF_NAME"
+          workspace="$HOME/actions-runner/concert-workspace"
+          if [ ! -f "$workspace/.git" ]; then
+            git -C "$HOME/concert-master" fetch "$CM_GIT_REMOTE" "$GITHUB_REF_NAME"
+            git -C "$HOME/concert-master" worktree add --detach "$workspace" FETCH_HEAD
+          fi
+          [ -e "$workspace/config.toml" ] || ln -s "$HOME/concert-master/config.toml" "$workspace/config.toml"
+          [ -e "$workspace/.venv" ] || ln -s "$HOME/concert-master/.venv" "$workspace/.venv"
+          [ -e "$workspace/local" ] || ln -s "$HOME/concert-master/local" "$workspace/local"
+          cd "$workspace"
+          python3 - <<'PYLOCK'
+          import fcntl, os, pathlib, subprocess
+          with pathlib.Path("local/daily.lock").open("a") as lock:
+              try:
+                  fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+              except BlockingIOError:
+                  raise SystemExit("another content task holds daily.lock")
+              subprocess.run(["git", "pull", "--no-rebase", "--ff-only",
+                              os.environ["CM_GIT_REMOTE"], os.environ["CM_GIT_BRANCH"]], check=True)
+          PYLOCK
+      - name: Hand the selected concerts to the existing article workflow
+        shell: bash
+        env:
+          CONCERT_IDS: ${{ inputs.concert_ids }}
+          CM_COLLECTION_REQUEST_ID: ${{ inputs.request_id }}
+        run: |
+          set -euo pipefail
+          export PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH"
+          workspace="$HOME/actions-runner/concert-workspace"
+          cd "$workspace"
+          export PYTHONPATH="$workspace/src"
+          export CM_GIT_REMOTE="git@github.com:${GITHUB_REPOSITORY}.git"
+          export CM_GIT_BRANCH="$GITHUB_REF_NAME"
+          validated_ids="$(python3 - "$CONCERT_IDS" <<'PY'
+          import json, re, sys
+          ids = json.loads(sys.argv[1])
+          valid = re.compile(r"^\d{4}-\d{2}-\d{2}-[a-z0-9][a-z0-9-]{1,100}$")
+          if not isinstance(ids, list) or not ids or len(ids) > 12 or len(set(ids)) != len(ids) or any(not isinstance(x, str) or not valid.fullmatch(x) for x in ids):
+              raise SystemExit("invalid concert selection")
+          with open("concerts/index.json") as f:
+              known = {row["id"] for row in json.load(f).get("concerts", [])}
+          if any(item not in known for item in ids):
+              raise SystemExit("concert is no longer in the current catalog")
+          print("\n".join(ids))
+          PY
+          )"
+          ids=()
+          while IFS= read -r id; do ids+=("$id"); done <<< "$validated_ids"
+          .venv/bin/cm collection "${ids[@]}" --draft

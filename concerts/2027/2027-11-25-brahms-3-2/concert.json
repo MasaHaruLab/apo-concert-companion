@@ -1,0 +1,67 @@
+{
+  "url": "https://aucklandphil.nz/concert/brahms-3-2/",
+  "title": "Brahms 3",
+  "title_zh": "勃拉姆斯第三交响曲",
+  "series": "The New Zealand Herald Premier Series",
+  "series_evidence": "The New Zealand Herald Premier Series",
+  "performances": [
+    {
+      "date": "2027-11-25",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "venue_zh": "奥克兰市政厅大礼堂"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Giordano Bellincampi",
+      "role": "Conductor",
+      "name_zh": "乔尔达诺·贝林坎皮",
+      "role_zh": "指挥"
+    },
+    {
+      "name": "Alexander Gavrylyuk",
+      "role": "Piano",
+      "name_zh": "亚历山大·加夫里柳克",
+      "role_zh": "钢琴"
+    }
+  ],
+  "program": [
+    {
+      "order": 1,
+      "composer": "Brahms",
+      "composer_zh": "勃拉姆斯",
+      "work": "Symphony No.3",
+      "work_zh": "《第三交响曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；推定为完整交响曲。"
+    },
+    {
+      "order": 2,
+      "composer": "Brahms",
+      "composer_zh": "勃拉姆斯",
+      "work": "Piano Concerto No.2",
+      "work_zh": "《第二钢琴协奏曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；推定为完整协奏曲。"
+    }
+  ],
+  "pre_concert_talk": null,
+  "notes": [
+    "曲目顺序按页面列出顺序记录；页面未另行明确实际演出顺序。",
+    "演前讲座摘录未列出本场音乐会，无法确认本场讲座的讲者、时间或场地。",
+    "日期和时间为新西兰当地时间。"
+  ],
+  "source": {
+    "fetched_at": "2026-10-14T09:14:27+00:00",
+    "text_hash": "6328237f6e6eabfc2bb0055c5763603d44b989df97e1b4c4a6fbb475567890e1"
+  },
+  "history": [
+    {
+      "at": "2026-10-14T09:14:27+00:00",
+      "change": "created"
+    }
+  ]
+}

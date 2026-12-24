@@ -1,0 +1,121 @@
+{
+  "url": "https://aucklandphil.nz/concert/beethovens-piano-no-4/",
+  "title": "Beethoven's Piano No.4",
+  "series": "The New Zealand Herald Premier Series",
+  "series_evidence": "The New Zealand Herald Premier Series",
+  "performances": [
+    {
+      "date": "2026-10-15",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "venue_zh": "奥克兰市政厅大礼堂"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Karl-Heinz Steffens",
+      "role": "Conductor",
+      "name_zh": "卡尔-海因茨·施特芬斯",
+      "role_zh": "指挥"
+    },
+    {
+      "name": "Sophia Liu",
+      "role": "Piano",
+      "name_zh": "索菲亚·刘",
+      "role_zh": "钢琴"
+    }
+  ],
+  "program": [
+    {
+      "order": 1,
+      "composer": "Beethoven",
+      "work": "Piano Concerto No.4",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "concerto, presumably complete",
+      "composer_zh": "贝多芬",
+      "work_zh": "第四钢琴协奏曲"
+    },
+    {
+      "order": 2,
+      "composer": "Bartók",
+      "work": "The Wooden Prince",
+      "orchestrator_or_arranger": null,
+      "version": "complete ballet",
+      "version_note": null,
+      "composer_zh": "巴托克",
+      "work_zh": "《木刻王子》（完整芭蕾）"
+    }
+  ],
+  "pre_concert_talk": {
+    "speaker": "Robert Johnson",
+    "time": "18:45",
+    "venue": "Concert Chamber",
+    "evidence": "Pre-concert talks page lists 'Beethoven's Piano No. 4, Thu 15 October, Robert Johnson' under New Zealand Herald Premier Series; page states 'All pre-concert talks will start at 6.45pm' in the Concert Chamber",
+    "speaker_zh": "罗伯特·约翰逊",
+    "venue_zh": "市政厅室内音乐厅"
+  },
+  "notes": [
+    "With musicians from the Australian National Academy of Music (ANAM)",
+    "Sophia Liu described as 'brilliant 17-year-old Canadian pianist' making 'Australasian debut'"
+  ],
+  "source": {
+    "fetched_at": "2026-10-06T08:58:25+00:00",
+    "text_hash": "97e103b71b9321e7cd2758844382a8ace4835d1e3b5d31fd14cd6b9aa67b96de"
+  },
+  "history": [
+    {
+      "at": "2026-10-06T07:19:20+00:00",
+      "change": "created"
+    },
+    {
+      "at": "2026-10-06T08:58:25+00:00",
+      "change": "updated: artists, program, pre_concert_talk",
+      "before": {
+        "artists": [
+          {
+            "name": "Karl-Heinz Steffens",
+            "role": "Conductor"
+          },
+          {
+            "name": "Sophia Liu",
+            "role": "Piano"
+          },
+          {
+            "name": "Australian National Academy of Music (ANAM) musicians",
+            "role": "Side-by-side ensemble"
+          }
+        ],
+        "program": [
+          {
+            "order": 1,
+            "composer": "Ludwig van Beethoven",
+            "work": "Piano Concerto No. 4 in G major, Op. 58",
+            "orchestrator_or_arranger": null,
+            "version": "complete",
+            "version_note": "full concerto, three movements"
+          },
+          {
+            "order": 2,
+            "composer": "Béla Bartók",
+            "work": "The Wooden Prince, Op. 13, Sz. 60",
+            "orchestrator_or_arranger": null,
+            "version": "complete ballet",
+            "version_note": "complete ballet, not the suite"
+          }
+        ],
+        "pre_concert_talk": {
+          "speaker": "Robert Johnson",
+          "time": "18:45",
+          "venue": "Concert Chamber",
+          "evidence": "listed from an earlier announcement; confirm on talks page"
+        }
+      }
+    },
+    {
+      "at": "2026-10-09T12:20:59+00:00",
+      "change": "restored accepted snapshot after season check misclassified existing ANAM note as a performer change; no repertoire/version/soloist change"
+    }
+  ],
+  "title_zh": "贝多芬第四钢琴协奏曲"
+}

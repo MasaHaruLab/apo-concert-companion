@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.example.concert-master.serve</string>
+  <!-- The viewer at http://127.0.0.1:8787: starts at login and is restarted by launchd whenever it exits. -->
+  <key>ProgramArguments</key>
+  <array>
+    <string>__ROOT__/.venv/bin/cm</string>
+    <string>serve</string>
+  </array>
+  <key>WorkingDirectory</key><string>__ROOT__</string>
+  <key>EnvironmentVariables</key>
+  <dict><key>PATH</key><string>__PATH__</string></dict>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>ThrottleInterval</key><integer>5</integer>
+  <key>StandardOutPath</key><string>__ROOT__/local/logs/serve.out.log</string>
+  <key>StandardErrorPath</key><string>__ROOT__/local/logs/serve.err.log</string>
+</dict>
+</plist>

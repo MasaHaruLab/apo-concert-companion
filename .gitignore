@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv
+*.egg-info/
+.pytest_cache/
+config.toml
+secrets.env
+.env
+.cache/
+local
+*.mp3
+*.m4a
+*.wav
+*.mp4
+*.mov
+.vercel
+.env*

@@ -1,0 +1,76 @@
+{
+  "url": "https://aucklandphil.nz/concert/lugansky-plays-rach-2/",
+  "title": "Lugansky Plays Rach 2",
+  "title_zh": "卢甘斯基演奏拉赫玛尼诺夫《第二钢琴协奏曲》",
+  "series": "The New Zealand Herald Premier Series",
+  "series_evidence": "The New Zealand Herald Premier Series",
+  "performances": [
+    {
+      "date": "2027-09-02",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "venue_zh": "奥克兰市政厅大礼堂"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Pierre Bleuse",
+      "role": "Conductor",
+      "name_zh": "皮埃尔·布勒兹",
+      "role_zh": "指挥"
+    },
+    {
+      "name": "Nikolai Lugansky",
+      "role": "Piano",
+      "name_zh": "尼古拉·卢甘斯基",
+      "role_zh": "钢琴"
+    }
+  ],
+  "program": [
+    {
+      "order": 1,
+      "composer": "Barber",
+      "composer_zh": "巴伯",
+      "work": "Essay No.2",
+      "work_zh": "《第二管弦乐随想曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；推测为完整作品。"
+    },
+    {
+      "order": 2,
+      "composer": "Rachmaninov",
+      "composer_zh": "拉赫玛尼诺夫",
+      "work": "Piano Concerto No.2",
+      "work_zh": "《第二钢琴协奏曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；协奏曲，推测为完整演奏。"
+    },
+    {
+      "order": 3,
+      "composer": "Ives",
+      "composer_zh": "艾夫斯",
+      "work": "Symphony No.2",
+      "work_zh": "《第二交响曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；交响曲，推测为完整演奏。"
+    }
+  ],
+  "pre_concert_talk": null,
+  "notes": [
+    "讲座页摘录未列出本场音乐会，无法确认本场讲者、时间或场地；通用的18:45及Concert Chamber未作为本场信息填写。",
+    "Pierre Bleuse的中文名采用音译。"
+  ],
+  "source": {
+    "fetched_at": "2026-10-14T09:27:49+00:00",
+    "text_hash": "270683732be1fedb3be982962b663b882948f0c99496205d2ef592af9174a8fa"
+  },
+  "history": [
+    {
+      "at": "2026-10-14T09:27:49+00:00",
+      "change": "created"
+    }
+  ]
+}

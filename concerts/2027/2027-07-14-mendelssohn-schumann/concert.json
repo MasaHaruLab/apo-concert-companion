@@ -1,0 +1,77 @@
+{
+  "url": "https://aucklandphil.nz/concert/mendelssohn-schumann/",
+  "title": "Mendelssohn & Schumann",
+  "title_zh": "门德尔松与舒曼",
+  "series": "Classic Series",
+  "series_evidence": "Classic Series",
+  "performances": [
+    {
+      "date": "2027-07-14",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "venue_zh": "奥克兰市政厅大礼堂"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Giordano Bellincampi",
+      "role": "Conductor",
+      "name_zh": "乔尔达诺·贝林坎皮",
+      "role_zh": "指挥"
+    },
+    {
+      "name": "Inmo Yang",
+      "role": "Violin",
+      "name_zh": "杨仁模",
+      "role_zh": "小提琴"
+    }
+  ],
+  "program": [
+    {
+      "order": 1,
+      "composer": "Mendelssohn",
+      "composer_zh": "门德尔松",
+      "work": "Calm Sea and Prosperous Voyage",
+      "work_zh": "《平静的海面与幸福的航行》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；推定演奏完整作品。"
+    },
+    {
+      "order": 2,
+      "composer": "Bruch",
+      "composer_zh": "布鲁赫",
+      "work": "Violin Concerto No.1",
+      "work_zh": "《第一小提琴协奏曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；推定演奏完整协奏曲。"
+    },
+    {
+      "order": 3,
+      "composer": "Schumann",
+      "composer_zh": "舒曼",
+      "work": "Symphony No.4",
+      "work_zh": "《第四交响曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；推定演奏完整交响曲，原版或修订版未说明。"
+    }
+  ],
+  "pre_concert_talk": null,
+  "notes": [
+    "日期与时间均为新西兰当地时间；页面特别提醒本场在星期三晚上举行。",
+    "讲座摘录没有对应本场的条目，不能将通用讲座时间与地点或其他音乐会的讲者归给本场。",
+    "Giordano Bellincampi 的中文姓名采用音译。"
+  ],
+  "source": {
+    "fetched_at": "2026-10-14T09:31:38+00:00",
+    "text_hash": "a44b6e42f65220d48bf4b74f0248134671922e30866a6f0d039e59fbd458feec"
+  },
+  "history": [
+    {
+      "at": "2026-10-14T09:31:38+00:00",
+      "change": "created"
+    }
+  ]
+}

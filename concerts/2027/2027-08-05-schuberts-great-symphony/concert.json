@@ -1,0 +1,76 @@
+{
+  "url": "https://aucklandphil.nz/concert/schuberts-great-symphony/",
+  "title": "Schubert’s Great Symphony",
+  "title_zh": "舒伯特“伟大”交响曲",
+  "series": "The New Zealand Herald Premier Series",
+  "series_evidence": "The New Zealand Herald Premier Series",
+  "performances": [
+    {
+      "date": "2027-08-05",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "venue_zh": "奥克兰市政厅大音乐厅"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Giordano Bellincampi",
+      "role": "Conductor",
+      "name_zh": "乔尔达诺·贝林坎皮",
+      "role_zh": "指挥"
+    },
+    {
+      "name": "Melanie Lançon",
+      "role": "Flute",
+      "name_zh": "梅拉妮·朗松",
+      "role_zh": "长笛"
+    }
+  ],
+  "program": [
+    {
+      "order": 1,
+      "composer": "Mozart",
+      "composer_zh": "莫扎特",
+      "work": "Symphony No.32",
+      "work_zh": "《第三十二交响曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；按曲名推定为完整交响曲。"
+    },
+    {
+      "order": 2,
+      "composer": "Nielsen",
+      "composer_zh": "尼尔森",
+      "work": "Flute Concerto",
+      "work_zh": "《长笛协奏曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；按曲名推定为完整协奏曲。"
+    },
+    {
+      "order": 3,
+      "composer": "Schubert",
+      "composer_zh": "舒伯特",
+      "work": "Symphony No.9 ‘The Great’",
+      "work_zh": "《第九交响曲“伟大”》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；按曲名推定为完整交响曲。"
+    }
+  ],
+  "pre_concert_talk": null,
+  "notes": [
+    "导赏页面节选未列出本场音乐会；其中通用的18:45开始时间及Concert Chamber地点不作为本场导赏的确认信息。",
+    "音乐家中文名采用音译。"
+  ],
+  "source": {
+    "fetched_at": "2026-10-14T09:41:50+00:00",
+    "text_hash": "5860b464178e252abb8f9e123aa02966a8480fc29691480bed770f5e45b8876e"
+  },
+  "history": [
+    {
+      "at": "2026-10-14T09:41:50+00:00",
+      "change": "created"
+    }
+  ]
+}

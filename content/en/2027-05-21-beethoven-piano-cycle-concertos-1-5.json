@@ -1,0 +1,294 @@
+{
+  "concert_id": "2027-05-21-beethoven-piano-cycle-concertos-1-5",
+  "files": {
+    "research.md": {
+      "source_sha256": "7b19eb6be5000ffe7f8b32fb0acce25a28f5b8d9d19deedf310d693c1dbd72bf",
+      "blocks": [
+        {
+          "source_sha256": "a8816d687233452f1bf2efa614eac9210330e50c9c5a7b32a3ae29c1ee5af297",
+          "source": "## 1. 贝多芬《第一钢琴协奏曲》 · Ludwig van Beethoven — Piano Concerto No. 1 in C major，Op. 15",
+          "text": "## 1. Ludwig van Beethoven — Piano Concerto No.1 in C major, Op.15"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "7a0a7b621ddd92435b02dc2563fecc49021bd04904ad91b0ea7556836117e4ed",
+          "source": "1792年，二十二岁的路德维希·凡·贝多芬（Ludwig van Beethoven，1770—1827）从波恩来到维也纳。这座城市刚刚失去莫扎特（Wolfgang Amadeus Mozart），海顿（Joseph Haydn）仍是音乐生活中的巨人。贝多芬向海顿学习，却也要靠自己的双手赢得位置：坐到钢琴前，演奏、即兴，把满座听众的注意力握在指间。他最早在维也纳建立的名声，正是一位令人惊异的钢琴家。[[1]](https://www.henle.de/us/Piano-Concerto-no.-1-C-major-op.-15/HN-433)",
+          "text": "In 1792, twenty-two-year-old Ludwig van Beethoven (1770–1827) came from Bonn to Vienna. The city had just lost Wolfgang Amadeus Mozart, while Joseph Haydn remained a giant of musical life. Beethoven studied with Haydn but also needed to earn his place with his hands: sitting at the piano, performing and improvising, holding a room’s attention at his fingertips. His earliest Viennese reputation was as an astonishing pianist.[[1]](https://www.henle.de/us/Piano-Concerto-no.-1-C-major-op.-15/HN-433)"
+        },
+        {
+          "source_sha256": "a992fa21218d35cebb2333e96945afa3e750f36486067223e145756c81e4505d",
+          "source": "《第一钢琴协奏曲》属于这个正在打开局面的年轻人。古典协奏曲的秩序依然清晰，但句子的长度、突然加重的语气、向陌生调性迈出的步子，已经显出他的性格。听这首作品，可以留意一个有趣的过程：贝多芬怎样在熟悉的形式里，让听众开始无法完全预测下一句话。[[2]](https://www.laphil.com/works/piano-concerto-no-1-in-c-major-op-15)",
+          "text": "The First Piano Concerto belongs to this young man opening his way. Classical concerto order remains clear, yet phrase lengths, sudden emphases and steps into unfamiliar keys already reveal his personality. Listen for the fascinating process by which Beethoven makes the next sentence less entirely predictable within a familiar form.[[2]](https://www.laphil.com/works/piano-concerto-no-1-in-c-major-op-15)"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "64a109e6ea6ffa3416c2d298a21a6acb2a856958ad0c85214da77101d502f5a8",
+          "source": "十八世纪末的协奏曲，也是钢琴家的公开名片。作曲家亲自演奏自己的作品，既能展示技艺，也能获得收入、学生和赞助。贝多芬为自己打造的这首Ｃ大调协奏曲，因此有一种面向大厅的开阔感：钢琴要让远处的人听见，乐队的号角与定音鼓也要把整间屋子的空气推起来。[[3]](https://www.aspenmusicfestival.com/program_notes/view/piano-concerto-no.-1-in-c-major-op.-15)",
+          "text": "At the end of the eighteenth century a concerto was also a pianist’s public calling card. Playing their own works let composers demonstrate skill and attract income, students and patronage. Beethoven’s C-major concerto, made for himself, therefore has an openness directed towards the hall: the piano must reach distant listeners, and orchestral brass and timpani must stir the whole room’s air.[[3]](https://www.aspenmusicfestival.com/program_notes/view/piano-concerto-no.-1-in-c-major-op.-15)"
+        },
+        {
+          "source_sha256": "2199119db907fffe7bcaec73bf31e8c404faf89f4daccec5061744e494584c65",
+          "source": "它的“第一”指向出版顺序。《第二钢琴协奏曲》（Piano Concerto No. 2）开始得更早；Ｃ大调这首经过演出与修改，先在1801年出版，便排到了前面。1800年，贝多芬还为自己的维也纳音乐会修订它，随后进一步重写独奏声部。如今听到的作品，凝结了一个钢琴家反复登台之后的判断：哪些地方需要更有力，哪些地方可以更灵活。[[4]](https://www.henle.de/media/4e/72/6c/1697725835/0433-1697725835-sync.pdf)",
+          "text": "“First” refers to publication order. Piano Concerto No.2 was begun earlier; this C-major work, performed and revised, appeared first in 1801 and took the earlier number. Beethoven revised it for his Viennese concert in 1800, then rewrote the solo part further. The music we hear embodies a pianist’s judgement after repeated performances: where greater force is needed, and where greater flexibility is possible.[[4]](https://www.henle.de/media/4e/72/6c/1697725835/0433-1697725835-sync.pdf)"
+        },
+        {
+          "source_sha256": "d23c9cc9835630cb0107ec7c2309bb02dd4413463ec3fd2361b6f6b8df4363ec",
+          "source": "出版时，作品献给他的钢琴学生安娜·路易丝·芭芭拉·奥德斯卡尔基公主（Anna Luise Barbara，Princess of Erba-Odescalchi，婚前姓 Keglevich）。钢琴家的职业生活，就在这样的联系中展开：公开音乐会、贵族家庭的课堂，以及把音乐带往更远地方的印刷乐谱。[[5]](https://www.wssymphony.org/program-notes/beethoven-piano-concerto-no-1/)",
+          "text": "On publication it was dedicated to his piano pupil Anna Luise Barbara, Princess of Erba-Odescalchi, née Keglevich. A pianist’s professional life developed through these connections: public concerts, lessons in aristocratic homes and printed scores carrying music farther afield.[[5]](https://www.wssymphony.org/program-notes/beethoven-piano-concerto-no-1/)"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "e779521f96822efff48eb6ff8bf0317ecd6e9a2c989bd2b50d9ea120c323284a",
+          "source": "1798年，贝多芬在布拉格演奏这首协奏曲。年轻的作曲家瓦茨拉夫·扬·托马舍克（Václav Jan Tomášek）听后，记住了他强劲、辉煌的演奏，也对那些大胆转向感到不安：旋律之间的转换有时太突然，听众仿佛被从原来的思路里猛然叫醒。[[2]](https://www.laphil.com/works/piano-concerto-no-1-in-c-major-op-15)",
+          "text": "In 1798 Beethoven performed the concerto in Prague. The young composer Václav Jan Tomášek remembered his powerful, brilliant playing but felt uneasy about the bold turns: transitions between melodies could be so abrupt that listeners seemed suddenly jolted from their train of thought.[[2]](https://www.laphil.com/works/piano-concerto-no-1-in-c-major-op-15)"
+        },
+        {
+          "source_sha256": "330a0fef36234d02cfcbaa691b8d404bac07ad2f256261defff9b6424ec1422c",
+          "source": "这份带着保留的赞叹，让年轻贝多芬显得格外鲜活。今天听来明亮、亲切的音乐，在当时也曾让熟悉古典秩序的耳朵觉得棱角分明。那些突如其来的重音与转弯，可以听作一个年轻人的说话方式：他懂礼仪，也急着让自己的想法被听见。",
+          "text": "This qualified admiration makes the young Beethoven vivid. Music now heard as bright and friendly once sounded angular to ears accustomed to Classical order. Sudden accents and turns can be heard as a young man’s speaking manner: he understands etiquette and is eager to have his ideas heard."
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical features and how to listen"
+        },
+        {
+          "source_sha256": "baa8a1a566d438470a12caaf563ef9b1ce906fcd4373ab68d83d29395143dce4",
+          "source": "第一乐章“有活力的快板”（Allegro con brio），先让乐队铺开舞台。开头的主题轻声出现，随后才显出昂首阔步的力量。较柔和的第二主题却绕了一段路：它先在出人意料的降Ｅ大调露面，经过色彩变化，才走向通常期待的Ｇ大调。即使不辨认调名，也能听见明亮的大厅里忽然换了光线。[[2]](https://www.laphil.com/works/piano-concerto-no-1-in-c-major-op-15)",
+          "text": "In the first movement, Allegro con brio, the orchestra first sets the stage. The opening theme appears softly before revealing its proud stride. The gentler second theme takes a detour: it first appears in unexpected E-flat major and changes colour before reaching the usual G major. Even without naming keys, you can hear the lighting suddenly change inside the bright hall.[[2]](https://www.laphil.com/works/piano-concerto-no-1-in-c-major-op-15)"
+        },
+        {
+          "source_sha256": "374a872f9ac95745e4a1e6b8475c62471468ab1d49119ab0f3439b07f93b099b",
+          "source": "乐队走过一百零六小节，钢琴的第一个独奏段落才出现。这个等待很值得感受：听众已经认识了乐队的步伐，钢琴却带来更轻巧、更私人的语气。之后的快速音阶与装饰，不断把先前的材料重新说一遍。可以追踪同一个念头交到不同演奏者手上时，轮廓怎样变得柔软、锐利或俏皮。[[5]](https://www.wssymphony.org/program-notes/beethoven-piano-concerto-no-1/)",
+          "text": "Only after 106 orchestral bars does the first piano solo appear. Feel that wait: listeners know the orchestra’s tread already, but the piano brings a lighter, more personal manner. Subsequent fast scales and ornaments repeatedly restate earlier material. Follow one idea as different performers make its outline softer, sharper or more playful.[[5]](https://www.wssymphony.org/program-notes/beethoven-piano-concerto-no-1/)"
+        },
+        {
+          "source_sha256": "99b55c5f5ab0ce213998469c26c961141dcd5a6a35ac9c07604c1b7a647a343f",
+          "source": "接近乐章末尾，乐队停下来，留下华彩段（cadenza）的位置，钢琴暂时独自展开。贝多芬留下的三段第一乐章华彩，是多年后写下的；作品中因此还潜藏着一种时间交叠：早期协奏曲的主题，可以遇见更成熟的贝多芬。[[4]](https://www.henle.de/media/4e/72/6c/1697725835/0433-1697725835-sync.pdf)",
+          "text": "Near the movement’s end the orchestra pauses, leaving room for the cadenza, where piano unfolds alone. Beethoven’s three surviving first-movement cadenzas were written years later; the work thus conceals overlapping times, as early concerto themes encounter a more mature Beethoven.[[4]](https://www.henle.de/media/4e/72/6c/1697725835/0433-1697725835-sync.pdf)"
+        },
+        {
+          "source_sha256": "1d714814f91d0fa72283530214adf1e5e641bcb3dc97a5002ebb146703958505",
+          "source": "第二乐章“广板”（Largo）进入降Ａ大调。小号、定音鼓退出，连长笛与双簧管也沉默了，留下弦乐、单簧管、巴松管和圆号构成较温厚的音色。尤其留意单簧管（clarinet）：它与钢琴之间的接话，能让宏大的协奏曲暂时缩成一场近距离交谈。[[2]](https://www.laphil.com/works/piano-concerto-no-1-in-c-major-op-15) 钢琴家菲利普·布什（Phillip Bush）谈这段音乐时，也特别指出了这种近乎室内乐的交流。听钢琴装饰旋律时，可以同时寻找旁边那条持续呼吸的管乐线。[[6]](https://www.southcarolinapublicradio.org/show/sonatas-and-soundscapes/2020-02-17/beethovens-first-piano-concerto-with-phillip-bush)",
+          "text": "The second movement, Largo, enters A-flat major. Trumpets and timpani withdraw, even flute and oboes fall silent, leaving strings, clarinets, bassoons and horns in warmer colours. Notice the clarinet: its exchanges with piano briefly reduce a grand concerto to close conversation.[[2]](https://www.laphil.com/works/piano-concerto-no-1-in-c-major-op-15) Pianist Phillip Bush also particularly notes this almost chamber-like interaction. As the piano ornaments the melody, seek the continuously breathing wind line beside it.[[6]](https://www.southcarolinapublicradio.org/show/sonatas-and-soundscapes/2020-02-17/beethovens-first-piano-concerto-with-phillip-bush)"
+        },
+        {
+          "source_sha256": "1cb85e7e9b05d287325baada794a92555a3656f1dbbc7ec8267d5589f0aa0b5a",
+          "source": "第三乐章的回旋曲（Rondo），让钢琴先抛出蹦跳的主题。回旋曲的乐趣，在于熟悉的旋律不断回来，而中间每次出走都换一种情境。终曲快结束时，贝多芬还把脚步放慢：钢琴轻轻盘桓，独奏双簧管悠悠应答。就在耳朵开始适应这份安静时，乐队恢复原速，干脆利落地收尾。年轻人的幽默，藏在这最后一次改变预期里。[[5]](https://www.wssymphony.org/program-notes/beethoven-piano-concerto-no-1/)",
+          "text": "The third-movement Rondo lets the piano introduce a bouncing theme. A rondo’s pleasure lies in a familiar melody’s repeated returns, each intervening excursion changing its surroundings. Near the finale’s end Beethoven slows the steps: piano lingers softly and a solo oboe answers leisurely. Just as the ear adjusts to quiet, the orchestra restores the tempo and finishes crisply. Youthful humour hides in this final change of expectation.[[5]](https://www.wssymphony.org/program-notes/beethoven-piano-concerto-no-1/)"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Connections with this concert"
+        },
+        {
+          "source_sha256": "7f1458b3b975c163e7e85cee736122bbbe2404b3af55f56f8746cafb4c4c755f",
+          "source": "哈维尔·佩里亚内斯（Javier Perianes）与这首作品的联系，也包括从钢琴旁带领乐队的学习。2011年，他参加巴黎室内乐团的相关研习，指定作品就是《第一钢琴协奏曲》。后来他谈这种演奏方式，强调的是让音乐家彼此协调，像进行一场扩大的室内乐合作。[[7]](https://elpais.com/cultura/2026-05-11/javier-perianes-beethoven-y-el-arte-del-play-conducting.html)",
+          "text": "Javier Perianes’s connection with this work includes learning to lead an orchestra from the piano. In 2011 he attended a workshop with the Orchestre de chambre de Paris whose set work was the First Concerto. Later, discussing this approach, he stressed coordination among musicians, like an enlarged chamber collaboration.[[7]](https://elpais.com/cultura/2026-05-11/javier-perianes-beethoven-y-el-arte-del-play-conducting.html)"
+        },
+        {
+          "source_sha256": "605925bc884a05828247e30a98738bc1a711af219443553332b43e8277faa0cf",
+          "source": "2027年5月21日，奥克兰爱乐乐团（Auckland Philharmonia）的 Classic Series 将由他兼任钢琴独奏与带领乐队，在奥克兰市政厅依次演出第一与第五协奏曲。[[8]](https://aucklandphil.nz/concert/beethoven-piano-cycle-concertos-1-5/) 第一首里的等待、接话与玩笑，会让你先认识贝多芬怎样与乐队相处；稍后，《第五钢琴协奏曲“皇帝”》将把这种关系推向更大的空间。",
+          "text": "On 21 May 2027 he serves as pianist and orchestral leader in Auckland Philharmonia’s Classic Series at Auckland Town Hall, performing the First and Fifth Concertos in succession.[[8]](https://aucklandphil.nz/concert/beethoven-piano-cycle-concertos-1-5/) The First’s waiting, exchanges and jokes introduce Beethoven’s way of relating to an orchestra; the Fifth, Emperor, then takes that relationship into a larger space."
+        },
+        {
+          "source_sha256": "342c77ebbae437f65067a861102ab40aacd1ba8d05228b5e92bc26d03e39f4e2",
+          "source": "## 2. 贝多芬《第五钢琴协奏曲“皇帝”》 · Ludwig van Beethoven — Piano Concerto No. 5 in E-flat major，Op. 73，“Emperor”",
+          "text": "## 2. Ludwig van Beethoven — Piano Concerto No.5 in E-flat major, Op.73, Emperor"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "cea2650b1c6faa953e1e8c3fbc40e3858b4361dea2a6e6aaac4206435e5cf146",
+          "source": "到了1809年，贝多芬已经写出《第三交响曲“英雄”》（Symphony No. 3，“Eroica”）、《第五交响曲》（Symphony No. 5）与《第六交响曲“田园”》（Symphony No. 6）。他能让一个短小动机推动巨大的结构，也能把最安静的片刻放在力量的中心。然而，听力衰退正逐渐夺去他的钢琴家生涯。《第五钢琴协奏曲“皇帝”》成为他最后完成的钢琴协奏曲，首次演出的独奏任务也交到了别人手中。[[9]](https://www.bso.org/works/piano-concerto-no-5-emperor)",
+          "text": "By 1809 Beethoven had written Symphony No.3, Eroica, Symphony No.5 and Symphony No.6, Pastoral. He could make a short motif drive an immense structure and place the quietest moments at the centre of strength. Yet deteriorating hearing was gradually taking away his career as a pianist. The Fifth, Emperor, became his last completed piano concerto, with its first performances entrusted to other soloists.[[9]](https://www.bso.org/works/piano-concerto-no-5-emperor)"
+        },
+        {
+          "source_sha256": "b1e12bd4b2f040e24acd80714674df43e9dad2fd919662efc70c4a38c4252d7b",
+          "source": "这使作品开头那种毫不犹豫的登场格外动人。写作它的人，正在失去亲自把音乐送进大厅的能力；写出的钢琴声部，却拥有惊人的行动力、广阔的音域，以及近乎无所畏惧的姿态。",
+          "text": "This makes its unhesitating opening entrance especially moving. Its creator was losing the ability to deliver music personally into a hall, yet the piano part has astonishing mobility, wide range and an almost fearless bearing."
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "05d69b05e7a24dcba1d80f9ae12654058e564f7f0f42c44ada76a09b19ee2bdc",
+          "source": "作品的主要写作发生在1809年。那年春天，鲁道夫大公（Archduke Rudolph）与另外两位贵族共同向贝多芬提供年金，希望他留在维也纳。鲁道夫既是赞助人，也是学习钢琴与作曲的学生，这首协奏曲便献给了他。[[10]](https://www.henle.de/media/9e/52/80/1690886042/0637-1690886042-sync.pdf)",
+          "text": "The main composition took place in 1809. That spring Archduke Rudolph and two other aristocrats provided an annuity to keep Beethoven in Vienna. Rudolph was both patron and pupil in piano and composition, and the concerto was dedicated to him.[[10]](https://www.henle.de/media/9e/52/80/1690886042/0637-1690886042-sync.pdf)"
+        },
+        {
+          "source_sha256": "484bff475257ac21474b76d4fe6de063b0e592ac5da691b413fd69137ff94918",
+          "source": "不久，战争来到城门。五月，拿破仑（Napoleon Bonaparte）的军队炮击并占领维也纳，鲁道夫随皇室离城。占领带来供给困难与额外负担。贝多芬写给出版商的信里，抱怨开销倍增；到了次年初，甚至说连可以好好吃的面包都没有了。同一时期的《告别》奏鸣曲（Piano Sonata，“Les Adieux”，Op. 81a），也与这位学生的离去和归来相连。[[11]](https://www.beethoven.de/de/work/view/ag9iZWV0aG92ZW4tdml1cjNyEQsSBHdvcmsYgICArO2tlQoM/)",
+          "text": "War soon reached the gates. In May, Napoleon Bonaparte’s army bombarded and occupied Vienna; Rudolph left with the imperial family. Occupation brought supply shortages and extra burdens. Beethoven complained to his publisher of doubled expenses; by early the following year he said there was not even decent bread to eat. The contemporaneous Piano Sonata Les Adieux, Op.81a, also relates to this pupil’s departure and return.[[11]](https://www.beethoven.de/de/work/view/ag9iZWV0aG92ZW4tdml1cjNyEQsSBHdvcmsYgICArO2tlQoM/)"
+        },
+        {
+          "source_sha256": "5bea95da0b24bcb2cf08b2d30e9ccf899804ef2aa0dd3c8855a06020e4b708b0",
+          "source": "“皇帝”这个后来流行的称呼，并非贝多芬所取。[[12]](https://slso.org/beethovens-emperor-concerto-march-27-28-2026/) 在手稿里，他对拿破仑的态度十分直接：慢乐章开头的页边，写着希望奥地利向拿破仑讨还的愤怒话语。音乐的光辉，因此也有一个被战争压迫的现实背景。[[11]](https://www.beethoven.de/de/work/view/ag9iZWV0aG92ZW4tdml1cjNyEQsSBHdvcmsYgICArO2tlQoM/)",
+          "text": "The later popular title Emperor was not Beethoven’s.[[12]](https://slso.org/beethovens-emperor-concerto-march-27-28-2026/) His attitude towards Napoleon is explicit in the manuscript: beside the slow movement’s opening he wrote angry words hoping Austria would make Napoleon pay. The musical brilliance thus also has a background of life oppressed by war.[[11]](https://www.beethoven.de/de/work/view/ag9iZWV0aG92ZW4tdml1cjNyEQsSBHdvcmsYgICArO2tlQoM/)"
+        },
+        {
+          "source_sha256": "af342dca3dd120e8c30a3aebe16b9e1352046c806223f7f0c913964d6ec901ab",
+          "source": "1811年11月28日，弗里德里希·施奈德（Friedrich Schneider）在莱比锡布商大厦音乐厅担任公开首演的独奏。次年二月，贝多芬的学生卡尔·车尔尼（Carl Czerny）又将作品带到维也纳。[[9]](https://www.bso.org/works/piano-concerto-no-5-emperor) 莱比锡听众反应热烈，维也纳的接受却较冷淡；这首今天如此熟悉的作品，也经历过听众学习如何理解它的过程。[[13]](https://www.konzerthaus.de/media/filer_public/7e/fb/7efb80b9-9502-4bd5-aba4-8c380070bf74/g19_020406_12_2108web.pdf)",
+          "text": "Friedrich Schneider played the public premiere at Leipzig’s Gewandhaus on 28 November 1811. The next February Beethoven’s pupil Carl Czerny brought it to Vienna.[[9]](https://www.bso.org/works/piano-concerto-no-5-emperor) Leipzig listeners were enthusiastic, Vienna’s reception cooler; even this familiar work passed through a period of audiences learning how to understand it.[[13]](https://www.konzerthaus.de/media/filer_public/7e/fb/7efb80b9-9502-4bd5-aba4-8c380070bf74/g19_020406_12_2108web.pdf)"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "78ec5cfb21433ba943ee8cb6000ca2cb0496b6b98187159cb21ab5a215a98d28",
+          "source": "炮击维也纳时，贝多芬躲进弟弟家的地下室，用枕头护住头部，试图保护对巨响格外敏感的耳朵。[[14]](https://www.berliner-philharmoniker.de/en/programme-notes/ludwig-van-beethoven-concerto-for-piano-and-orchestra-in-e-flat-major-op-73/) 把这个蜷缩在地下室里的身影，与协奏曲中舒展、明亮的钢琴放在一起，作品便多了一种令人难忘的距离：现实中的身体需要躲避，音乐里的动作却不断向外打开。",
+          "text": "During the bombardment Beethoven sheltered in his brother’s cellar, covering his head with pillows to protect ears especially sensitive to loud noise.[[14]](https://www.berliner-philharmoniker.de/en/programme-notes/ludwig-van-beethoven-concerto-for-piano-and-orchestra-in-e-flat-major-op-73/) Set that crouching figure beside the concerto’s expansive, bright piano, and an unforgettable distance emerges: the body must hide while musical gestures keep opening outwards."
+        },
+        {
+          "source_sha256": "ba635a66ba8d79c40bab6743415de9a1558895c19600480c2c8282e2b9f510a2",
+          "source": "手稿还保存着另一幅较安静的画面。贝多芬把这份协奏曲当作教授鲁道夫作曲的材料，在乐队段落中写入帮助理解和声与句法的标记。一部足以撑起音乐厅的作品，也曾摆在师生面前，供他们逐句讨论。慢乐章的钢琴入口旁，他写下“暮色渐起”（dämmernd）。这个词给演奏者留下的想象，与开场的辉煌相距很远。[[10]](https://www.henle.de/media/9e/52/80/1690886042/0637-1690886042-sync.pdf)",
+          "text": "The manuscript preserves a quieter image too. Beethoven used the concerto to teach Rudolph composition, marking orchestral passages to explain harmony and phrasing. A work capable of sustaining a concert hall also lay before teacher and pupil for phrase-by-phrase discussion. Beside the slow movement’s piano entrance he wrote dämmernd, “twilight gathering”. The image it offers performers is far removed from the opening brilliance.[[10]](https://www.henle.de/media/9e/52/80/1690886042/0637-1690886042-sync.pdf)"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical features and how to listen"
+        },
+        {
+          "source_sha256": "6427e8c72ea2788e31356c13b77011db6db806c04f52450721f2f0ee57eb2f27",
+          "source": "第一乐章“快板”（Allegro）一开始，乐队奏出三个间隔开来的强大和弦，钢琴每次都以奔涌的音阶、琶音和颤音回应。正式的乐队呈示随后才展开。这样的安排，让独奏者先展示了自己的活动范围，再进入有条理的主题对话。[[12]](https://slso.org/beethovens-emperor-concerto-march-27-28-2026/)",
+          "text": "The first movement, Allegro, begins with three separated, powerful orchestral chords, each answered by rushing piano scales, arpeggios and trills. Only afterwards does the formal orchestral exposition unfold. The soloist first displays a range of action before entering an orderly thematic conversation.[[12]](https://slso.org/beethovens-emperor-concerto-march-27-28-2026/)"
+        },
+        {
+          "source_sha256": "dcc8c3518d18081a47c0a11f2c751c3c179c7674a74a4b6d18b40e06641b7fff",
+          "source": "记住开头的气势之后，可以特别寻找音乐怎样收小。第二主题先以小调、轻声的形态出现，随后才转为较平顺的大调版本；接近再现部时，织体又缩减到钢琴的轻柔分解和弦与中提琴的坚持。宏大感正是在这些音量退下、空间露出来的时刻，获得了深度。[[14]](https://www.berliner-philharmoniker.de/en/programme-notes/ludwig-van-beethoven-concerto-for-piano-and-orchestra-in-e-flat-major-op-73/)",
+          "text": "Once you remember the opening grandeur, listen especially for contraction. The second theme first appears softly in minor, then changes to a smoother major version; near the recapitulation the texture shrinks to soft piano arpeggios and persistent viola. Grandeur gains depth precisely when volume retreats and space opens.[[14]](https://www.berliner-philharmoniker.de/en/programme-notes/ludwig-van-beethoven-concerto-for-piano-and-orchestra-in-e-flat-major-op-73/)"
+        },
+        {
+          "source_sha256": "b93e7c264ef5a8ddd37b842e66925f89fdf5d0c06805ebae895f74bb20eb09f9",
+          "source": "临近乐章末尾，到了传统上可以自行发挥华彩的位置，贝多芬要求独奏者直接接着演奏写定的音乐。听起来仍然自由、辉煌，但这些独奏段落已经与全曲的结构紧紧相连。开场让人惊异的钢琴动作，在这里获得了回应。[[12]](https://slso.org/beethovens-emperor-concerto-march-27-28-2026/)",
+          "text": "Near the end, where a soloist could traditionally improvise a cadenza, Beethoven requires direct continuation into written music. It still sounds free and brilliant, but these solo passages are tightly bound to the whole structure, answering the surprising piano gestures at the opening.[[12]](https://slso.org/beethovens-emperor-concerto-march-27-28-2026/)"
+        },
+        {
+          "source_sha256": "941c8f79e3bf1d2702fb0caed238c4e5e2047b026a11eea72e1e383e65ca10a5",
+          "source": "第二乐章“稍有流动的柔板”（Adagio un poco moto）来到遥远的Ｂ大调。加了弱音器的弦乐先唱出安静的旋律，钢琴随后以细密、轻柔的音型进入。可以听旋律怎样从弦乐转到钢琴，再由管乐接续；钢琴有时走到前面，有时退到旁边，为别人的歌声留下位置。[[14]](https://www.berliner-philharmoniker.de/en/programme-notes/ludwig-van-beethoven-concerto-for-piano-and-orchestra-in-e-flat-major-op-73/)[[13]](https://www.konzerthaus.de/media/filer_public/7e/fb/7efb80b9-9502-4bd5-aba4-8c380070bf74/g19_020406_12_2108web.pdf)",
+          "text": "The second movement, Adagio un poco moto, reaches distant B major. Muted strings first sing a quiet melody; piano enters in fine, gentle figures. Hear the melody move from strings to piano and then winds: piano sometimes leads, sometimes steps aside to leave room for another voice’s song.[[14]](https://www.berliner-philharmoniker.de/en/programme-notes/ludwig-van-beethoven-concerto-for-piano-and-orchestra-in-e-flat-major-op-73/)[[13]](https://www.konzerthaus.de/media/filer_public/7e/fb/7efb80b9-9502-4bd5-aba4-8c380070bf74/g19_020406_12_2108web.pdf)"
+        },
+        {
+          "source_sha256": "3c2e8a60e73833ca13e88fa7498b640499f4603ce12dbd61a152f260b34a87db",
+          "source": "最值得屏息等待的是慢乐章末尾。声音渐渐静下来，Ｂ音降低半音成为降Ｂ。只移动这么一点，音乐便找到了返回降Ｅ大调的门。钢琴仍用慢速试探一个新轮廓，随即把它化为终乐章鲜活的回旋主题。两个乐章连续相接，你能亲耳听见一个念头由轻声摸索，变成全身投入的舞蹈。[[15]](https://benaroyahall.org/en/beyond-the-stage/program-notes-beethoven-emperor-strauss-ein-heldenleben)",
+          "text": "The slow movement’s ending is worth waiting for with held breath. Sound quietens and B falls a semitone to B-flat. That tiny movement finds the door back to E-flat major. Piano slowly tries a new contour, then transforms it into the finale’s lively rondo theme. The movements join continuously: you can hear an idea move from quiet exploration into wholehearted dance.[[15]](https://benaroyahall.org/en/beyond-the-stage/program-notes-beethoven-emperor-strauss-ein-heldenleben)"
+        },
+        {
+          "source_sha256": "8fff19d4dd674368fb916b1fef160c0f85999538dc8f8955e9b7bdaad44d429c",
+          "source": "终曲接近结束时，再留意一次退潮：乐队收敛，钢琴与定音鼓（timpani）轻声相伴。定音鼓也可以如此亲密，像在远处保留着舞蹈的脉搏。随后钢琴重新涌出快速音群，把乐队带回最后的明亮收束。[[14]](https://www.berliner-philharmoniker.de/en/programme-notes/ludwig-van-beethoven-concerto-for-piano-and-orchestra-in-e-flat-major-op-73/)",
+          "text": "Near the finale’s end, notice another ebb: the orchestra contracts, leaving piano and timpani in quiet company. Even timpani can be intimate, keeping a distant dance pulse. Rapid piano figures then surge again, bringing the orchestra back for the final bright close.[[14]](https://www.berliner-philharmoniker.de/en/programme-notes/ludwig-van-beethoven-concerto-for-piano-and-orchestra-in-e-flat-major-op-73/)"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Connections with this concert"
+        },
+        {
+          "source_sha256": "24a1feffc02c8e4210791fece8865ca2066edb733877829a2e84f26acbc1e941",
+          "source": "佩里亚内斯在2025年曾于马德里一天内演奏并带领乐队完成贝多芬五首钢琴协奏曲；2026年，他又以同样从键盘带领乐队的方式，与瓦伦西亚自治区乐团（Orquestra de la Comunitat Valenciana）录制全集。他形容这种合作的重点，是互相倾听与自然流动的对话。[[16]](https://www.javierperianes.com/en/news/beethoven-piano-concertos-les-arts)",
+          "text": "In Madrid in 2025 Perianes performed and led all five Beethoven piano concertos in one day; in 2026 he recorded the complete cycle with the Orquestra de la Comunitat Valenciana, again leading from the keyboard. He describes mutual listening and naturally flowing dialogue as the core of this collaboration.[[16]](https://www.javierperianes.com/en/news/beethoven-piano-concertos-les-arts)"
+        },
+        {
+          "source_sha256": "b08433c0eb2709026399eb45e036bbfb6d9d1bc45779f0e8d42cd88fb1d98a00",
+          "source": "这场音乐会把第一与第五放在同一晚，也让两个开场直接照面：前者先让乐队说话，钢琴随后进入；后者一开始便让双方共同塑造气势。而到了慢乐章与结尾，两首作品又都愿意把大厅缩小，让几位音乐家轻声交流。贝多芬改变了协奏曲的尺度，那种人与人接话的亲密，却始终留在音乐里面。",
+          "text": "Placing First and Fifth together makes their openings face each other directly: the former lets the orchestra speak before piano enters; the latter lets both shape the grandeur from the start. In their slow movements and endings, both also willingly shrink the hall for a few musicians’ quiet conversation. Beethoven changed the concerto’s scale while preserving the intimacy of one person answering another."
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "a1618dfca311af3595a240177d34eb0189fce35b84cb9f0f784b3e30a8336eb6",
+          "source": "1. G. Henle Verlag：贝多芬生平与《第一钢琴协奏曲》介绍 — [原文](https://www.henle.de/us/Piano-Concerto-no.-1-C-major-op.-15/HN-433)\n2. Howard Glass：Piano Concerto No. 1 in C major，Op. 15，洛杉矶爱乐乐团作品导赏 — [原文](https://www.laphil.com/works/piano-concerto-no-1-in-c-major-op-15)\n3. Aspen Music Festival：Piano Concerto No. 1 in C major，Op. 15 — [原文](https://www.aspenmusicfestival.com/program_notes/view/piano-concerto-no.-1-in-c-major-op.-15)\n4. Hans-Werner Küthen：《第一钢琴协奏曲》原典版前言，G. Henle Verlag — [PDF](https://www.henle.de/media/4e/72/6c/1697725835/0433-1697725835-sync.pdf)\n5. David B. Levy：Beethoven Piano Concerto No. 1，Winston-Salem Symphony — [原文](https://www.wssymphony.org/program-notes/beethoven-piano-concerto-no-1/)\n6. South Carolina Public Radio：Beethoven’s First Piano Concerto with Phillip Bush，演奏者访谈 — [原文](https://www.southcarolinapublicradio.org/show/sonatas-and-soundscapes/2020-02-17/beethovens-first-piano-concerto-with-phillip-bush)\n7. Pablo L. Rodríguez：Javier Perianes，Beethoven y el arte del “play-conducting”，《国家报》访谈与录音现场报道 — [原文](https://elpais.com/cultura/2026-05-11/javier-perianes-beethoven-y-el-arte-del-play-conducting.html)\n8. Auckland Philharmonia：Beethoven Piano Concertos 1 & 5，演出信息 — [原文](https://aucklandphil.nz/concert/beethoven-piano-cycle-concertos-1-5/)\n9. Jan Swafford：Piano Concerto No. 5 in E-flat，Opus 73，Emperor，波士顿交响乐团 — [原文](https://www.bso.org/works/piano-concerto-no-5-emperor)\n10. Hans-Werner Küthen：《第五钢琴协奏曲》原典版前言，G. Henle Verlag — [PDF](https://www.henle.de/media/9e/52/80/1690886042/0637-1690886042-sync.pdf)\n11. Beethoven-Haus Bonn：《第五钢琴协奏曲》作品档案与书信背景 — [原文](https://www.beethoven.de/de/work/view/ag9iZWV0aG92ZW4tdml1cjNyEQsSBHdvcmsYgICArO2tlQoM/)\n12. St. Louis Symphony Orchestra：Beethoven’s “Emperor” Concerto — [原文](https://slso.org/beethovens-emperor-concerto-march-27-28-2026/)\n13. Konzerthaus Berlin：Beethovens Klavierkonzerte，2018年音乐会节目册 — [PDF](https://www.konzerthaus.de/media/filer_public/7e/fb/7efb80b9-9502-4bd5-aba4-8c380070bf74/g19_020406_12_2108web.pdf)\n14. Anselm Cybinski：《第五钢琴协奏曲》导赏，柏林爱乐乐团 — [原文](https://www.berliner-philharmoniker.de/en/programme-notes/ludwig-van-beethoven-concerto-for-piano-and-orchestra-in-e-flat-major-op-73/)\n15. Seattle Symphony／Benaroya Hall：Program Notes：Beethoven Emperor Concerto — [原文](https://benaroyahall.org/en/beyond-the-stage/program-notes-beethoven-emperor-strauss-ein-heldenleben)\n16. Javier Perianes：Javier Perianes records the complete Beethoven piano concertos — [原文](https://www.javierperianes.com/en/news/beethoven-piano-concertos-les-arts)\n17. Javier Perianes：官方生平 — [原文](https://www.javierperianes.com/en/about)\n18. Orchestre de chambre de Paris：Javier Perianes，演奏者简介 — [原文](https://www.orchestredechambredeparis.com/en/personne/javier-perianes/)",
+          "text": "1. G. Henle Verlag: Beethoven biography and introduction to the First Piano Concerto — [original](https://www.henle.de/us/Piano-Concerto-no.-1-C-major-op.-15/HN-433)\n2. Howard Glass: Piano Concerto No.1 in C major, Op.15, Los Angeles Philharmonic programme notes — [original](https://www.laphil.com/works/piano-concerto-no-1-in-c-major-op-15)\n3. Aspen Music Festival: Piano Concerto No.1 in C major, Op.15 — [original](https://www.aspenmusicfestival.com/program_notes/view/piano-concerto-no.-1-in-c-major-op.-15)\n4. Hans-Werner Küthen: First Piano Concerto Urtext preface, G. Henle Verlag — [PDF](https://www.henle.de/media/4e/72/6c/1697725835/0433-1697725835-sync.pdf)\n5. David B. Levy: Beethoven Piano Concerto No.1, Winston-Salem Symphony — [original](https://www.wssymphony.org/program-notes/beethoven-piano-concerto-no-1/)\n6. South Carolina Public Radio: Beethoven’s First Piano Concerto with Phillip Bush, performer interview — [original](https://www.southcarolinapublicradio.org/show/sonatas-and-soundscapes/2020-02-17/beethovens-first-piano-concerto-with-phillip-bush)\n7. Pablo L. Rodríguez: Javier Perianes, Beethoven y el arte del “play-conducting” (Javier Perianes, Beethoven and the Art of “Play-Conducting”), El País interview and recording-session report — [original](https://elpais.com/cultura/2026-05-11/javier-perianes-beethoven-y-el-arte-del-play-conducting.html)\n8. Auckland Philharmonia: Beethoven Piano Concertos 1 & 5, concert information — [original](https://aucklandphil.nz/concert/beethoven-piano-cycle-concertos-1-5/)\n9. Jan Swafford: Piano Concerto No.5 in E-flat, Opus 73, Emperor, Boston Symphony Orchestra — [original](https://www.bso.org/works/piano-concerto-no-5-emperor)\n10. Hans-Werner Küthen: Fifth Piano Concerto Urtext preface, G. Henle Verlag — [PDF](https://www.henle.de/media/9e/52/80/1690886042/0637-1690886042-sync.pdf)\n11. Beethoven-Haus Bonn: Fifth Piano Concerto archive and correspondence background — [original](https://www.beethoven.de/de/work/view/ag9iZWV0aG92ZW4tdml1cjNyEQsSBHdvcmsYgICArO2tlQoM/)\n12. St. Louis Symphony Orchestra: Beethoven’s “Emperor” Concerto — [original](https://slso.org/beethovens-emperor-concerto-march-27-28-2026/)\n13. Konzerthaus Berlin: Beethovens Klavierkonzerte (Beethoven’s Piano Concertos), 2018 concert programme — [PDF](https://www.konzerthaus.de/media/filer_public/7e/fb/7efb80b9-9502-4bd5-aba4-8c380070bf74/g19_020406_12_2108web.pdf)\n14. Anselm Cybinski: Fifth Piano Concerto programme notes, Berliner Philharmoniker — [original](https://www.berliner-philharmoniker.de/en/programme-notes/ludwig-van-beethoven-concerto-for-piano-and-orchestra-in-e-flat-major-op-73/)\n15. Seattle Symphony / Benaroya Hall: Program Notes: Beethoven Emperor Concerto — [original](https://benaroyahall.org/en/beyond-the-stage/program-notes-beethoven-emperor-strauss-ein-heldenleben)\n16. Javier Perianes: Javier Perianes records the complete Beethoven piano concertos — [original](https://www.javierperianes.com/en/news/beethoven-piano-concertos-les-arts)\n17. Javier Perianes: official biography — [original](https://www.javierperianes.com/en/about)\n18. Orchestre de chambre de Paris: Javier Perianes, performer biography — [original](https://www.orchestredechambredeparis.com/en/personne/javier-perianes/)"
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "8c88649f28055659156b7011bb3553af03e8d4d520e72a69d5937af5012cad8b",
+      "origin": "adopted_legacy_pair"
+    },
+    "listening-guide.md": {
+      "source_sha256": "9f89406a73f5ef52d414c265832a006af2e2e1abfad14fd1191ba23617091010",
+      "blocks": [
+        {
+          "source_sha256": "c6d142015721feefbcf9e657b0b4c970a0f25cb5ca17527b54b67b4aa26c0c39",
+          "source": "## 1. 贝多芬《第一钢琴协奏曲》",
+          "text": "## 1. Beethoven: Piano Concerto No.1"
+        },
+        {
+          "source_sha256": "675a75d27076b49e6b36fb76ad3290977f68768bcb7ba63ab75eb645308262a9",
+          "source": "对应版本：Leif Ove Andsnes（piano，兼从键盘带领乐队）与 Mahler Chamber Orchestra，Sony Classical，2012年；时间从各曲目开头计算。[1]",
+          "text": "Reference recording: Leif Ove Andsnes (piano, also leading from the keyboard) and Mahler Chamber Orchestra, Sony Classical, 2012; timings begin at the start of each track.[1]"
+        },
+        {
+          "source_sha256": "18c126ad1ce5e99f29394fe22a95e9437926e21cc4910ca9e8a95b395c58c1ac",
+          "source": "- **曲目 1 · 0:00** Allegro con brio 从弦乐轻声、整齐的短句开始。记住这几下近似敲门的节奏，随后乐队把它放大，小号与 timpani 加入，轻巧的步子变得昂首阔步。[2]\n- **曲目 1 · 约 1:15** 小提琴带出较柔和的第二主题，旋律舒展开来，和声却先转到降Ｅ大调。听木管怎样插进句子，让这段歌唱几次改变方向，才逐渐走向Ｇ大调。[2]\n- **曲目 1 · 约 2:40** 等待已久的钢琴独奏登场。它先说出一个轻柔的新句子，再用快速音阶打开音域；可以比较钢琴的灵活语气与此前乐队整齐的步伐。[3]\n- **曲目 1 · 约 6:00** 留意乐队与钢琴怎样把熟悉的材料拆成短句，在不同音区间传递。旋律不再安稳地唱完，接话、重复与转调逐渐增加了悬念。\n- **曲目 1 · 约 11:30** 接近 cadenza，乐队的推进停住，钢琴独自展开。听熟悉的主题怎样被压缩、装饰，变成奔跑的音群；最后的 trill 像一个悬着的信号，等待乐队回来收束。[3]\n- **曲目 2 · 0:00** Largo 由钢琴先唱出宽缓的旋律，弦乐轻轻托住。留意每句话末尾的停留，音乐的呼吸明显拉长了。[3]\n- **曲目 2 · 约 1:20** 把注意力移向 clarinet。它的圆润长句与钢琴较清晰的起音形成对照，双方轮流接话，协奏曲听起来像一场近距离的室内乐交谈。[2][3]\n- **曲目 2 · 约 8:50** 进入尾声的安静地带，听钢琴的装饰音与 clarinet 的长线条怎样彼此穿过。低音维持着稳定的支点，旋律在上方慢慢放下。[3]\n- **曲目 3 · 0:00** Rondo. Allegro scherzando 由钢琴独自抛出蹦跳的主题，乐队随即接过。记住句子里轻快的停顿与重音，后面每次听到它回来，都像认出一个熟悉的笑脸。[3]\n- **曲目 3 · 约 2:05** 开头的 Rondo 主题再次出现。先听钢琴，再听乐队怎样回应；经历中间的出走之后，同一个节奏又把音乐带回熟悉的位置。\n- **曲目 3 · 约 2:45** 中央插段转入较阴暗的小调色彩。钢琴仍然敏捷，但重音与短句的追逐更紧迫；留意这种变化怎样让下一次主题回归显得格外明亮。\n- **曲目 3 · 约 8:00** 临近终点，钢琴忽然放慢脚步，oboe 悠悠接话。让耳朵跟着这段安静稍作停留，随后乐队恢复原速，用有力的和弦结束这场玩笑。[3]",
+          "text": "- **Track 1 · 0:00** Allegro con brio begins with soft, orderly short string phrases. Remember this knocking-like rhythm; the orchestra enlarges it, trumpets and timpani joining as light steps become a proud stride.[2]\n- **Track 1 · Approx. 1:15** Violins introduce a gentler second theme, the melody opening out while harmony first turns to E-flat major. Hear woodwinds intervene, changing the song’s direction several times before it gradually reaches G major.[2]\n- **Track 1 · Approx. 2:40** The long-awaited piano solo arrives. A gentle new phrase comes first, then rapid scales open its range; compare the piano’s flexible manner with the orchestra’s earlier orderly steps.[3]\n- **Track 1 · Approx. 6:00** Notice orchestra and piano breaking familiar material into short phrases and passing it between registers. Melodies no longer finish comfortably; exchanges, repetitions and modulations gradually build suspense.\n- **Track 1 · Approx. 11:30** Near the cadenza the orchestral drive stops and piano unfolds alone. Hear familiar themes compressed, decorated and turned into running figures; the final trill is a suspended signal awaiting the orchestra’s closing return.[3]\n- **Track 2 · 0:00** Largo opens with piano singing a broad, slow melody, gently supported by strings. Notice pauses at phrase endings: the music’s breathing has markedly lengthened.[3]\n- **Track 2 · Approx. 1:20** Turn to the clarinet. Its rounded long phrases contrast with the piano’s clearer attacks; their alternating exchanges make the concerto sound like an intimate chamber conversation.[2][3]\n- **Track 2 · Approx. 8:50** In the quiet coda, hear piano ornaments and long clarinet lines cross each other. Bass provides a steady support as the melody slowly settles above.[3]\n- **Track 3 · 0:00** Rondo. Allegro scherzando lets piano alone introduce a bouncing theme, immediately taken up by the orchestra. Remember its light pauses and accents: each return resembles recognising a familiar smiling face.[3]\n- **Track 3 · Approx. 2:05** The opening Rondo theme returns. Hear piano first, then the orchestral response: after the intervening excursion, the same rhythm brings music back to familiar ground.\n- **Track 3 · Approx. 2:45** The central episode turns to darker minor colours. Piano remains nimble, but accents and pursuing phrases become more urgent; notice how this change makes the next thematic return especially bright.\n- **Track 3 · Approx. 8:00** Near the end piano suddenly slows and oboe answers leisurely. Let the ear linger briefly in this quiet before the orchestra restores the tempo and ends the joke with strong chords.[3]"
+        },
+        {
+          "source_sha256": "160d2eb4ab9cb05e897eac31da9239681e6e070b486defe7345884ea3474a00c",
+          "source": "## 2. 贝多芬《第五钢琴协奏曲“皇帝”》",
+          "text": "## 2. Beethoven: Piano Concerto No.5, Emperor"
+        },
+        {
+          "source_sha256": "fa53221b1a83d1221d62c77b4a55215a2c4cab67ec42a157e438069f1aeb1df4",
+          "source": "对应版本：Kristian Bezuidenhout（fortepiano）、Pablo Heras-Casado 与 Freiburger Barockorchester，harmonia mundi，2017年录音；时间从各曲目开头计算。[4]",
+          "text": "Reference recording: Kristian Bezuidenhout (fortepiano), Pablo Heras-Casado and Freiburger Barockorchester, harmonia mundi, recorded in 2017; timings begin at the start of each track.[4]"
+        },
+        {
+          "source_sha256": "0d9ce89fc5f1e6f960637bcc5cbc0659cc6cfa637a39f3ab877f1b8846cec126",
+          "source": "- **曲目 1 · 0:00** Allegro 一开始，乐队的强和弦与 fortepiano 的音阶、arpeggio、trill 交替出现。听三个和弦怎样分别打开一段独奏，也留意 fortepiano 清脆的起音与迅速退去的余音。[4][5]\n- **曲目 1 · 约 1:15** 开场的独奏音群结束，乐队展开正式主题。弦乐的节奏有清楚的棱角，管乐与 timpani 扩大了它的声势；刚才自由舒展的动作，现在汇成整齐的步伐。[5]\n- **曲目 1 · 约 4:20** fortepiano 重新进入长篇对话。听它怎样用 trill、音阶和装饰重新描画乐队已经介绍的材料，也听快速音群下面仍然清楚可辨的旋律。\n- **曲目 1 · 约 17:20** 临近传统 cadenza 的位置，钢琴显得格外突出，音乐却继续沿着贝多芬写定的路线前行。留意独奏音群与重新加入的乐队怎样衔接，逐步积蓄最后的力量。[5]\n- **曲目 2 · 0:00** Adagio un poco mosso 换到Ｂ大调，加了 mute 的弦乐先唱出安静的旋律。跟随上声部的长句，听下面的和声怎样缓缓移动。[6]\n- **曲目 2 · 约 1:00** fortepiano 轻柔进入，细密的音符铺在弦乐旋律周围。可以同时听两层速度：上方的音型流动得较快，整段音乐的呼吸依然从容。[6]\n- **曲目 2 · 约 3:00** 留意最初的歌唱旋律逐渐走到钢琴手中。装饰音丰富了表面，旋律的轮廓仍然清楚；木管与弦乐在旁边接续，让歌声不断换一个说话者。\n- **曲目 2 · 约 5:50** 声音渐渐收小，Ｂ音下降半音成为降Ｂ，和声随之打开通往降Ｅ大调的门。钢琴慢慢试探终乐章主题的轮廓，听这个念头怎样在下一曲突然获得完整的动力。[7]\n- **曲目 3 · 0:00** Rondo. Allegro 紧接着开始，钢琴把刚才轻声摸索的轮廓变成充满弹性的主题。留意重音怎样横跨拍子，让旋律既有舞蹈的推进，又带着一点不肯规整落步的劲头。\n- **曲目 3 · 约 0:30** 乐队接过 Rondo 主题，声音一下铺满。把这次回应与钢琴开头比较：主题的轮廓相同，弦乐、管乐与 timpani 却赋予它更宽广的重量。\n- **曲目 3 · 约 9:15** 终曲开始收敛，钢琴与 timpani 留下轻声的对话。听鼓点怎样守住舞蹈的脉搏，而钢琴逐渐放缓；随后快速音群重新涌出，把乐队带向最后的明亮收束。[6]",
+          "text": "- **Track 1 · 0:00** Allegro begins with strong orchestral chords alternating with fortepiano scales, arpeggios and trills. Hear each of three chords open a solo span, noticing the fortepiano’s crisp attacks and quickly fading resonance.[4][5]\n- **Track 1 · Approx. 1:15** The opening solo figures finish and the orchestra unfolds the formal theme. Strings have sharply defined rhythm; winds and timpani enlarge its force. Free opening gestures now converge into orderly steps.[5]\n- **Track 1 · Approx. 4:20** Fortepiano re-enters the extended dialogue. Hear its trills, scales and ornaments redraw material already introduced by the orchestra, and the melody still clearly audible beneath rapid figures.\n- **Track 1 · Approx. 17:20** Near the traditional cadenza position, piano stands out, yet music continues along Beethoven’s written path. Notice solo figures connect with the rejoining orchestra, gradually gathering final strength.[5]\n- **Track 2 · 0:00** Adagio un poco mosso turns to B major, with muted strings singing the quiet opening melody. Follow long upper phrases and the harmony moving slowly beneath.[6]\n- **Track 2 · Approx. 1:00** Fortepiano enters gently, fine notes spread around the string melody. Hear two speeds together: upper figures flow faster while the entire passage still breathes easily.[6]\n- **Track 2 · Approx. 3:00** Notice the initial singing melody gradually pass to piano. Ornaments enrich the surface while its contour stays clear; woodwinds and strings continue alongside, constantly changing the song’s speaker.\n- **Track 2 · Approx. 5:50** Sound contracts, B drops a semitone to B-flat, and harmony opens the door to E-flat major. Piano slowly explores the finale theme’s outline; hear the idea suddenly gain full impetus in the next track.[7]\n- **Track 3 · 0:00** Rondo. Allegro starts immediately, piano turning its quiet exploration into a springy theme. Notice accents crossing the beats, giving melody dance momentum with a slight resistance to regular steps.\n- **Track 3 · Approx. 0:30** The orchestra takes up the Rondo theme, suddenly filling the space. Compare its reply with the piano opening: the same outline gains broader weight from strings, winds and timpani.\n- **Track 3 · Approx. 9:15** The finale contracts, leaving piano and timpani in quiet dialogue. Hear drumbeats preserve the dance pulse while piano slows; rapid figures then surge back, leading the orchestra to the final bright close.[6]"
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "ec08cda970d4218d67f861094a71a92b6624c99b3568dd94a6b8b0019ed00a3a",
+          "source": "1. [Leif Ove Andsnes：《The Beethoven Journey：Piano Concertos Nos. 1 & 3》录音介绍](https://leifoveandsnes.com/project/beethoven-journey-piano-concertos-nos-1-3/)。\n2. [Howard Glass：洛杉矶爱乐乐团《第一钢琴协奏曲》导赏](https://www.laphil.com/works/piano-concerto-no-1-in-c-major-op-15)。\n3. [David B. Levy：Winston-Salem Symphony《第一钢琴协奏曲》导赏](https://www.wssymphony.org/program-notes/beethoven-piano-concerto-no-1/)。\n4. [harmonia mundi：《Piano Concertos Nos. 2 & 5 “Emperor”》唱片内页](https://eclassical.textalk.se/shop/17115/art44/5050044-5fab48-3149020940426_01.pdf)。\n5. [St. Louis Symphony Orchestra：《Beethoven’s “Emperor” Concerto》导赏](https://slso.org/beethovens-emperor-concerto-march-27-28-2026/)。\n6. [Anselm Cybinski：柏林爱乐乐团《第五钢琴协奏曲》导赏](https://www.berliner-philharmoniker.de/en/programme-notes/ludwig-van-beethoven-concerto-for-piano-and-orchestra-in-e-flat-major-op-73/)。\n7. [Seattle Symphony／Benaroya Hall：《Beethoven Emperor Concerto》导赏](https://benaroyahall.org/en/beyond-the-stage/program-notes-beethoven-emperor-strauss-ein-heldenleben)。",
+          "text": "1. [Leif Ove Andsnes: The Beethoven Journey: Piano Concertos Nos.1 & 3, recording introduction](https://leifoveandsnes.com/project/beethoven-journey-piano-concertos-nos-1-3/).\n2. [Howard Glass: Los Angeles Philharmonic, First Piano Concerto programme notes](https://www.laphil.com/works/piano-concerto-no-1-in-c-major-op-15).\n3. [David B. Levy: Winston-Salem Symphony, First Piano Concerto programme notes](https://www.wssymphony.org/program-notes/beethoven-piano-concerto-no-1/).\n4. [harmonia mundi: Piano Concertos Nos.2 & 5 “Emperor”, recording booklet](https://eclassical.textalk.se/shop/17115/art44/5050044-5fab48-3149020940426_01.pdf).\n5. [St. Louis Symphony Orchestra: Beethoven’s “Emperor” Concerto, programme notes](https://slso.org/beethovens-emperor-concerto-march-27-28-2026/).\n6. [Anselm Cybinski: Berliner Philharmoniker, Fifth Piano Concerto programme notes](https://www.berliner-philharmoniker.de/en/programme-notes/ludwig-van-beethoven-concerto-for-piano-and-orchestra-in-e-flat-major-op-73/).\n7. [Seattle Symphony / Benaroya Hall: Beethoven Emperor Concerto, programme notes](https://benaroyahall.org/en/beyond-the-stage/program-notes-beethoven-emperor-strauss-ein-heldenleben)."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "ce21ed8e5c25a076831ea02248aeee709f914782506baccb4e9bf1b78d576de2",
+      "origin": "adopted_legacy_pair"
+    },
+    "selection.md": {
+      "source_sha256": "8489e2e474b889d4853d1a90b1e4744d286c01c2a25c8b3e124345b2c08ddad8",
+      "blocks": [
+        {
+          "source_sha256": "142cd17f8566e22976c232c1b88b35c81422115b99be0de923fd42688d13479a",
+          "source": "这场音乐会的选版以听清钢琴与乐队的对话为主线：第一协奏曲选 Leif Ove Andsnes 边弹边指挥 Mahler Chamber Orchestra 的《The Beethoven Journey, Vol. 1》（Sony Classical）。[The Arts Desk 的 Graham Rickson](https://theartsdesk.com/classical-music/classical-cds-weekly-beethoven-smetana-gidon-kremer)赞赏木管的鲜明性格、近乎耳语的弦乐，以及俏皮与庄严的交融，这些细节适合反复聆听，帮助听众追踪声部交接与音乐规模的变化。因此，相比 Argerich 备选，此版凭合奏互动和乐队细节略胜；取舍是构想较传统，且采用较短的第一乐章华彩，少了长版的延展探索，这也是 [BBC Music Magazine 的 Misha Donat](https://www.classical-music.com/reviews/orchestral/beethoven-journey-vol-1-dec-12)指出的特点。第五协奏曲则选 Pablo Heras-Casado、Freiburger Barockorchester 与 Kristian Bezuidenhout 的《Beethoven: Piano Concertos Nos 2 & 5》（harmonia mundi），以古钢琴较短的延音提供不同的织体视角，便于辨认发音、乐队回应与音色转换。[The Guardian 的 Erica Jeal](https://www.theguardian.com/music/2020/feb/20/bezuidenhout-beethoven-piano-concertos-2-and-5-review)与 Donat 均肯定其即兴感；相较 Freire 备选，这次更看重这种聆听角度，但接受音响威势的损失：[Donat](https://www.classical-music.com/reviews/concerto/beethoven-piano-concertos-nos-2-5)认为双八度段落力量稍欠、部分踏板偏节制，清晰而富有性格的《皇帝》因而未必处处雄浑。",
+          "text": "The recording choices follow a central thread: hearing piano-orchestra dialogue clearly. For the First Concerto, the choice is Leif Ove Andsnes playing and directing Mahler Chamber Orchestra in The Beethoven Journey, Vol.1 (Sony Classical). [Graham Rickson in The Arts Desk](https://theartsdesk.com/classical-music/classical-cds-weekly-beethoven-smetana-gidon-kremer) praises characterful woodwinds, almost whispering strings and the blend of playfulness and solemnity. These details reward repeated listening, helping listeners trace handovers between parts and changes in musical scale. Ensemble interaction and orchestral detail therefore give it a slight advantage over the Argerich alternative; the trade-off is a relatively traditional conception and the shorter first-movement cadenza, forgoing the longer version’s extended exploration, as [Misha Donat in BBC Music Magazine](https://www.classical-music.com/reviews/orchestral/beethoven-journey-vol-1-dec-12) also notes. For the Fifth, the choice is Pablo Heras-Casado, Freiburger Barockorchester and Kristian Bezuidenhout in Beethoven: Piano Concertos Nos 2 & 5 (harmonia mundi). The fortepiano’s shorter sustain offers a different textural perspective, clarifying articulation, orchestral responses and timbral shifts. [Erica Jeal in The Guardian](https://www.theguardian.com/music/2020/feb/20/bezuidenhout-beethoven-piano-concertos-2-and-5-review) and Donat both praise its improvisatory feel. This listening angle takes priority over the Freire alternative, accepting reduced sonic power: [Donat](https://www.classical-music.com/reviews/concerto/beethoven-piano-concertos-nos-2-5) finds the double-octave passages somewhat underpowered and some pedalling restrained, so this clear, characterful Emperor is not always imposing."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "ba27b83595bba1c08bd0633f271e585ff91c8f9ea55bb1c1db15a166af2b64ca",
+      "origin": "adopted_legacy_pair"
+    }
+  }
+}

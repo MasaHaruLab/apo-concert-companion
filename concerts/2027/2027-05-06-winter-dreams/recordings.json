@@ -1,0 +1,967 @@
+{
+  "researched_at": "2026-10-14T11:29:33+00:00",
+  "program_hash": "0f9044a61807bd52",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "Kaija Saariaho",
+        "work": "Ciel d’hiver (Winter Sky)",
+        "key": null,
+        "catalogue_no": null,
+        "version": "Complete standalone orchestral work: Saariaho’s 2013 rescoring of the second movement of Orion (2002).",
+        "movements": [],
+        "typical_duration_min": [
+          9,
+          12
+        ],
+        "version_notes": [
+          "The concert listing names Ciel d’hiver, which identifies the standalone 2013 arrangement; complete performance is assumed.",
+          "Orion’s original second movement, Winter Sky, uses different orchestral forces. A recording of that movement is related listening, but does not reproduce this version.",
+          "The complete three-movement Orion is a different, substantially longer work."
+        ],
+        "sources": [
+          {
+            "title": "Winter Dreams — concert programme",
+            "url": "https://aucklandphil.nz/concert/winter-dreams/",
+            "publication": "Auckland Philharmonia",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms Ciel d’hiver in the programme for 6 May 2027."
+          },
+          {
+            "title": "Ciel d’hiver (2013)",
+            "url": "https://www.wisemusicclassical.com/work/49307/",
+            "publication": "Wise Music Classical / Chester Music",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Identifies Saariaho’s arrangement of Orion’s second movement, its instrumentation and a ten-minute duration."
+          }
+        ]
+      },
+      "candidates": [],
+      "leads": [
+        {
+          "rank": 1,
+          "conductor": "Hannu Lintu",
+          "orchestra": "Finnish Radio Symphony Orchestra",
+          "soloists": [],
+          "label": "Ondine",
+          "catalogue_no": "ODE 1309-2",
+          "recorded": "May 2017",
+          "venue": "Helsinki Music Centre, Helsinki, Finland",
+          "release_title": "Saariaho: True Fire · Trans · Ciel d’hiver",
+          "why": "Anna Pulkkis in FMQ and Ekkehard Pluta in Klassik Heute independently endorse this performance, with Pulkkis describing organically moving orchestral masses and Pluta praising the performers’ ability to reveal Saariaho’s sound world. Their judgements support attentive listening to changing density, colour and the relationship between individual lines and the surrounding texture; I have not listened to the complete recording myself. This is the sole recording I verified against the two-publication requirement, so its first place does not establish superiority over an independently assessed alternative; neither review provides a detailed comparison of recording balances.",
+          "sources": [
+            {
+              "title": "True richness of invention",
+              "url": "https://www.fmq.fi/articles/true-richness-of-invention",
+              "publication": "Finnish Music Quarterly",
+              "critic": "Anna Pulkkis",
+              "kind": "review",
+              "judgement": "Praises the recording’s artistic standard and describes Ciel d’hiver’s orchestral masses as organically moving and impressive."
+            },
+            {
+              "title": "Kaija Saariaho: True Fire · Trans · Ciel d’hiver",
+              "url": "https://www.klassik-heute.de/4daction/www_medien_einzeln/22922",
+              "publication": "Klassik Heute",
+              "critic": "Ekkehard Pluta",
+              "kind": "review",
+              "judgement": "Judges Lintu and the orchestra convincing interpreters of all three works; awards 9/10 for interpretation and sound."
+            },
+            {
+              "title": "ODE 1309-2 — original release booklet",
+              "url": "https://cdn.naxosmusiclibrary.com/sharedfiles/booklets/ODE/booklet-ODE1309-2.pdf",
+              "publication": "Ondine",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms performers, catalogue number, Helsinki venue and May 2017 sessions specifically for Ciel d’hiver."
+            }
+          ],
+          "completeness_risk": "Low: the booklet identifies the standalone 2013 work as one complete 9:43 track. Finley and de Maistre perform other works on the album, not solo parts in Ciel d’hiver.",
+          "spotify_queries": [
+            "Saariaho Ciel d'hiver Lintu",
+            "Saariaho True Fire Ondine 1309"
+          ],
+          "professional_sources": [],
+          "what_is_unverified": "only 0 professional publication(s) with a working link (none); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "lead",
+        "candidate_rank": 1,
+        "recording": "Hannu Lintu / Finnish Radio Symphony Orchestra / Ondine",
+        "why": "Anna Pulkkis in FMQ and Ekkehard Pluta in Klassik Heute independently endorse this performance, with Pulkkis describing organically moving orchestral masses and Pluta praising the performers’ ability to reveal Saariaho’s sound world. Their judgements support attentive listening to changing density, colour and the relationship between individual lines and the surrounding texture; I have not listened to the complete recording myself. This is the sole recording I verified against the two-publication requirement, so its first place does not establish superiority over an independently assessed alternative; neither review provides a detailed comparison of recording balances.",
+        "sources": [
+          {
+            "title": "True richness of invention",
+            "url": "https://www.fmq.fi/articles/true-richness-of-invention",
+            "publication": "Finnish Music Quarterly",
+            "critic": "Anna Pulkkis",
+            "kind": "review",
+            "judgement": "Praises the recording’s artistic standard and describes Ciel d’hiver’s orchestral masses as organically moving and impressive."
+          },
+          {
+            "title": "Kaija Saariaho: True Fire · Trans · Ciel d’hiver",
+            "url": "https://www.klassik-heute.de/4daction/www_medien_einzeln/22922",
+            "publication": "Klassik Heute",
+            "critic": "Ekkehard Pluta",
+            "kind": "review",
+            "judgement": "Judges Lintu and the orchestra convincing interpreters of all three works; awards 9/10 for interpretation and sound."
+          },
+          {
+            "title": "ODE 1309-2 — original release booklet",
+            "url": "https://cdn.naxosmusiclibrary.com/sharedfiles/booklets/ODE/booklet-ODE1309-2.pdf",
+            "publication": "Ondine",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms performers, catalogue number, Helsinki venue and May 2017 sessions specifically for Ciel d’hiver."
+          }
+        ],
+        "album": {
+          "id": "1GI5OXpxjEAYJIkRD2WvuS",
+          "name": "Kaija Saariaho: True Fire, Ciel d'hiver & Trans (Live)",
+          "release_date": "2019-05-10",
+          "artists": [
+            "Kaija Saariaho",
+            "Gerald Finley",
+            "Xavier De Maistre",
+            "Finnish Radio Symphony Orchestra",
+            "Hannu Lintu"
+          ],
+          "url": "https://open.spotify.com/album/1GI5OXpxjEAYJIkRD2WvuS"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:6uaTs6C7wURI7intu2gQLj",
+            "name": "Ciel d'hiver (After \"Orion\" Movement II)",
+            "disc": 1,
+            "track": 7,
+            "duration_ms": 583973,
+            "artists": [
+              "Kaija Saariaho",
+              "Finnish Radio Symphony Orchestra",
+              "Hannu Lintu"
+            ]
+          }
+        ],
+        "coverage": [],
+        "total_min": 9.7,
+        "match_reason": "The album matches the specified Ondine recording and performers. Track 1-7, Ciel d'hiver (After \"Orion\" Movement II), is the complete standalone 2013 orchestral rescoring, with the booklet's matching duration of 9:43. No soloists participate in this work; Finley and de Maistre perform other works on the album. Coverage is empty because spec.movements is empty.",
+        "warnings": [
+          "no reliable section list: completeness rests on duration and the release's track list",
+          "unverified lead (only 0 professional publication(s) with a working link (none); 2 required): must be confirmed from a cited source"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "The supplied Spotify metadata matches Ondine ODE 1309-2, performed by Hannu Lintu and the Finnish Radio Symphony Orchestra. The publisher identifies Ciel d’hiver as the standalone 2013 rescoring of Orion’s second movement, and the release track list presents it as one complete 9:43 track at position 7, consistent with the supplied rounded 9.7 minutes; no additional tracks or section ordering are required. Anna Pulkkis’s FMQ review and Ekkehard Pluta’s Klassik Heute review both identify and endorse this recording, although the latter’s full text was available through search indexing while direct opening failed.",
+          "sources": [
+            {
+              "title": "Ciel d’hiver (2013) — Wise Music Classical",
+              "url": "https://www.wisemusicclassical.com/work/49307/"
+            },
+            {
+              "title": "Kaija Saariaho: True Fire, Trans & Ciel d’hiver — release details and track list",
+              "url": "https://www.prestomusic.com/classical/products/8612441--kaija-saariaho-true-fire-trans-ciel-dhiver"
+            },
+            {
+              "title": "True richness of invention — Anna Pulkkis, FMQ",
+              "url": "https://www.fmq.fi/articles/true-richness-of-invention"
+            },
+            {
+              "title": "Kaija Saariaho: True Fire · Trans · Ciel d’hiver — Ekkehard Pluta, Klassik Heute",
+              "url": "https://www.klassik-heute.de/4daction/www_medien_einzeln/22922"
+            }
+          ]
+        },
+        "accepted_under": "owner-standard-20261006"
+      },
+      "attempts": [
+        {
+          "tier": "lead",
+          "rank": 1,
+          "candidate": "Hannu Lintu / Finnish Radio Symphony Orchestra / Ondine",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "no reliable section list: completeness rests on duration and the release's track list",
+            "unverified lead (only 0 professional publication(s) with a working link (none); 2 required): must be confirmed from a cited source"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "The supplied Spotify metadata matches Ondine ODE 1309-2, performed by Hannu Lintu and the Finnish Radio Symphony Orchestra. The publisher identifies Ciel d’hiver as the standalone 2013 rescoring of Orion’s second movement, and the release track list presents it as one complete 9:43 track at position 7, consistent with the supplied rounded 9.7 minutes; no additional tracks or section ordering are required. Anna Pulkkis’s FMQ review and Ekkehard Pluta’s Klassik Heute review both identify and endorse this recording, although the latter’s full text was available through search indexing while direct opening failed.",
+            "sources": [
+              {
+                "title": "Ciel d’hiver (2013) — Wise Music Classical",
+                "url": "https://www.wisemusicclassical.com/work/49307/"
+              },
+              {
+                "title": "Kaija Saariaho: True Fire, Trans & Ciel d’hiver — release details and track list",
+                "url": "https://www.prestomusic.com/classical/products/8612441--kaija-saariaho-true-fire-trans-ciel-dhiver"
+              },
+              {
+                "title": "True richness of invention — Anna Pulkkis, FMQ",
+                "url": "https://www.fmq.fi/articles/true-richness-of-invention"
+              },
+              {
+                "title": "Kaija Saariaho: True Fire · Trans · Ciel d’hiver — Ekkehard Pluta, Klassik Heute",
+                "url": "https://www.klassik-heute.de/4daction/www_medien_einzeln/22922"
+              }
+            ]
+          }
+        }
+      ],
+      "last_try": "2026-10-14T20:45:55+00:00"
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Sergei Prokofiev",
+        "work": "Violin Concerto No. 1",
+        "key": "D major",
+        "catalogue_no": "Op. 19",
+        "version": "Complete three-movement concerto for violin and orchestra, composed in 1915–1917.",
+        "movements": [
+          "Andantino",
+          "Scherzo: Vivacissimo",
+          "Moderato"
+        ],
+        "typical_duration_min": [
+          20,
+          24
+        ],
+        "version_notes": [
+          "Complete performance in the usual orchestral version is assumed; the concert page specifies no alternative edition or cuts.",
+          "The initially planned concertino was a stage in composition, not the version normally performed under this title.",
+          "A violin-and-piano reduction or an isolated movement does not constitute the listed orchestral concerto."
+        ],
+        "sources": [
+          {
+            "title": "Winter Dreams — concert programme",
+            "url": "https://aucklandphil.nz/concert/winter-dreams/",
+            "publication": "Auckland Philharmonia",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Lists Prokofiev’s First Violin Concerto without an edition or excerpt designation."
+          },
+          {
+            "title": "James Ehnes Plays Prokofiev — original booklet",
+            "url": "https://www.chandos.net/chanimages/Booklets/CH10787.pdf",
+            "publication": "Chandos",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms Op. 19, D major and the three ordered movements."
+          },
+          {
+            "title": "Prokofiev’s First Violin Concerto is rarely performed — but the work is unique",
+            "url": "https://www.thestrad.com/playing-hub/prokofievs-first-violin-concerto-is-rarely-performed-but-the-work-is-unique/4432.article",
+            "publication": "The Strad",
+            "critic": null,
+            "kind": "comparative survey",
+            "judgement": "Public introduction to the June 2016 recording survey gives approximately 20–23 minutes; its full comparative conclusions were not accessible."
+          }
+        ]
+      },
+      "candidates": [],
+      "leads": [
+        {
+          "conductor": "Mstislav Rostropovich",
+          "orchestra": "London Symphony Orchestra",
+          "soloists": [
+            "Maxim Vengerov"
+          ],
+          "label": "Teldec",
+          "catalogue_no": "4509-92256-2",
+          "recorded": "24, 27 and 28 May 1994",
+          "venue": "Abbey Road Studio 1, London, United Kingdom",
+          "release_title": "Prokofiev & Shostakovich: Violin Concertos No. 1",
+          "why": "Erik Levi in BBC Music Magazine explicitly admires this recording’s fantasy, fluidity, aggression and playful character when comparing it with Steinbacher. Roger Nichols’s later comparison identifies the expressive cost of its extreme scherzo attack: pitch can become less secure. These recording-specific judgements suggest a valuable, strongly characterful comparison, but both come from the same publication, so I leave it unranked.",
+          "sources": [
+            {
+              "title": "Prokofiev Violin Concertos — Steinbacher/Petrenko review with Vengerov comparison",
+              "url": "https://www.classical-music.com/reviews/orchestral/prokofiev-violin-orch-feb-13",
+              "publication": "BBC Music Magazine",
+              "critic": "Erik Levi",
+              "kind": "review",
+              "judgement": "Explicitly prefers Vengerov’s fantasy and fluidity in the First and praises its combination of aggression and mischief."
+            },
+            {
+              "title": "Paris (Hilary Hahn) — comparison with Vengerov’s 1995 release",
+              "url": "https://www.classical-music.com/reviews/concerto/paris-hilary-hahn",
+              "publication": "BBC Music Magazine",
+              "critic": "Roger Nichols",
+              "kind": "review",
+              "judgement": "Describes Vengerov’s forceful bridge-playing as an extreme but feasible interpretation, sometimes endangering pitch."
+            },
+            {
+              "title": "LSO Discography, January 2025 — entry 1852",
+              "url": "https://londonso-assets.s3.amazonaws.com/uploads/2025/01/LSO-Discography-January-2025.pdf",
+              "publication": "London Symphony Orchestra",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the May 1994 sessions, Abbey Road Studio 1, performers and February 1995 Teldec catalogue number."
+            }
+          ],
+          "completeness_risk": "Low according to the identified release’s track listing; distinguish this pairing of both composers’ First Concertos from the later recording of their Second Concertos.",
+          "spotify_queries": [
+            "Vengerov Rostropovich Prokofiev Concerto 1",
+            "Vengerov Prokofiev Shostakovich First Concertos"
+          ],
+          "what_is_unverified": "A recording-specific judgement from a second professional publication was not independently verified. The accessible BBC comparisons are substantial, but two critics in one magazine do not satisfy the two-publication requirement."
+        },
+        {
+          "rank": 1,
+          "conductor": "Gianandrea Noseda",
+          "orchestra": "BBC Philharmonic",
+          "soloists": [
+            "James Ehnes"
+          ],
+          "label": "Chandos",
+          "catalogue_no": "CHAN 10787(2)",
+          "recorded": "2012–2013; the booklet lists the two concertos’ sessions jointly as 28 June 2012 and 23 February 2013.",
+          "venue": "BBC Studios, MediaCityUK, Salford, United Kingdom",
+          "release_title": "James Ehnes Plays Prokofiev: Complete Works for Violin",
+          "why": "Daniel Jaffé in BBC Music Magazine praises the lyrical beauty and natural soloist–orchestra balance, while David Denton in The Strad emphasises urgency, meticulous dynamics and exceptionally audible orchestral detail. On that combined evidence, I rank it above Hahn for the particularly persuasive conjunction of emotional continuity and sharply differentiated detail: the opening theme’s transformed returns should remain intelligible without losing the scherzo’s bite. The trade-offs are Jaffé’s wish for more mischief in the first movement and Denton’s observation that microphones reveal more detail than a concert-hall seat would; this is a criticism-based ranking, not my own complete listening assessment.",
+          "sources": [
+            {
+              "title": "Prokofiev: Complete Works for Violin",
+              "url": "https://www.classical-music.com/reviews/orchestral/prokofiev-complete-works-violin",
+              "publication": "BBC Music Magazine",
+              "critic": "Daniel Jaffé",
+              "kind": "review",
+              "judgement": "Praises beauty, orchestral balance and the opening theme’s returns; wants slightly more mischief in the first movement."
+            },
+            {
+              "title": "Prokofiev: Violin Concertos and Complete Violin Works",
+              "url": "https://www.thestrad.com/prokofiev-violin-concertos-no1-in-d-major-op19-and-no2-in-g-minor-op63-sonata-for-two-violins-in-c-major-op56-sonata-for-solo-violin-in-d-major-op115-violin-sonatas-no1-in-f-minor-op-80-and-no/4425.article",
+              "publication": "The Strad",
+              "critic": "David Denton",
+              "kind": "review",
+              "judgement": "Calls the First arguably the finest on disc, praising urgent pacing and precise dynamics while questioning the unusually abundant microphone-assisted detail."
+            },
+            {
+              "title": "CHAN 10787(2) — original release booklet",
+              "url": "https://www.chandos.net/chanimages/Booklets/CH10787.pdf",
+              "publication": "Chandos",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms performers, catalogue number, complete movement sequence, venue and joint concerto-session dates."
+            }
+          ],
+          "completeness_risk": "Low: all three movements are listed, lasting approximately 22 minutes. The January 2023 BBC Building a Library recommendation concerns Concerto No. 2 and was not used to rank this First Concerto.",
+          "spotify_queries": [
+            "Prokofiev Violin Concerto 1 Ehnes Noseda",
+            "James Ehnes Complete Works Violin Prokofiev"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        },
+        {
+          "rank": 2,
+          "conductor": "Mikko Franck",
+          "orchestra": "Orchestre Philharmonique de Radio France",
+          "soloists": [
+            "Hilary Hahn"
+          ],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "483 9847",
+          "recorded": "June 2019",
+          "venue": "Auditorium de Radio France, Paris, France",
+          "release_title": "Paris: Chausson · Prokofiev · Rautavaara",
+          "why": "Julian Haylock in The Strad specifically praises how violin and orchestra interweave, including the scherzo’s changing tonal colours, while Roger Nichols in BBC Music Magazine admires Hahn’s poise and controlled violence. Those judgements make it a strong choice for hearing the concerto as an exchange between partners; my second place reflects the stronger combined evidence for urgency and dynamic differentiation in Ehnes, rather than a judgement that Hahn is emotionally bland. The trade-off is Hahn’s less extreme treatment of the scherzo’s abrasive bridge-playing, which Nichols considers defensible but contrasts with Vengerov’s more hazardous intensity; I have not listened to the recording in full.",
+          "sources": [
+            {
+              "title": "Paris (Hilary Hahn)",
+              "url": "https://www.classical-music.com/reviews/concerto/paris-hilary-hahn",
+              "publication": "BBC Music Magazine",
+              "critic": "Roger Nichols",
+              "kind": "review",
+              "judgement": "Praises poise and silvery tone; recognises both Hahn’s controlled and Vengerov’s more extreme scherzo approaches as feasible."
+            },
+            {
+              "title": "Hilary Hahn: Paris",
+              "url": "https://www.thestrad.com/reviews/hilary-hahn-paris/12632.article",
+              "publication": "The Strad",
+              "critic": "Julian Haylock",
+              "kind": "review",
+              "judgement": "Praises audible soloist–orchestra interweaving and the scherzo’s tonal colours rather than virtuosity alone."
+            },
+            {
+              "title": "Paris — official release information",
+              "url": "https://www.universal-music.co.jp/hilary-hahn/products/uccg-45003/",
+              "publication": "Universal Music / Deutsche Grammophon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms performers, June 2019 Prokofiev sessions and international CD catalogue number 483 9847."
+            },
+            {
+              "title": "Paris: Hilary Hahn — recording details",
+              "url": "https://www.musicweb-international.com/classrev/2021/Mar/Paris-Hahn-4839847.htm",
+              "publication": "MusicWeb International",
+              "critic": "David McDade",
+              "kind": "identity",
+              "judgement": "Corroborates the Auditorium de Radio France venue; its evaluative comments are not counted as professional criticism here."
+            }
+          ],
+          "completeness_risk": "Low: the release contains all three concerto movements, approximately 22 minutes. The posthumously completed orchestration mentioned elsewhere on this album concerns Rautavaara, not Prokofiev.",
+          "spotify_queries": [
+            "Hilary Hahn Paris Prokofiev",
+            "Prokofiev Violin Concerto 1 Hahn Franck"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "lead",
+        "candidate_rank": 1,
+        "recording": "Mstislav Rostropovich / London Symphony Orchestra / Maxim Vengerov / Teldec",
+        "why": "Erik Levi in BBC Music Magazine explicitly admires this recording’s fantasy, fluidity, aggression and playful character when comparing it with Steinbacher. Roger Nichols’s later comparison identifies the expressive cost of its extreme scherzo attack: pitch can become less secure. These recording-specific judgements suggest a valuable, strongly characterful comparison, but both come from the same publication, so I leave it unranked.",
+        "sources": [
+          {
+            "title": "Prokofiev Violin Concertos — Steinbacher/Petrenko review with Vengerov comparison",
+            "url": "https://www.classical-music.com/reviews/orchestral/prokofiev-violin-orch-feb-13",
+            "publication": "BBC Music Magazine",
+            "critic": "Erik Levi",
+            "kind": "review",
+            "judgement": "Explicitly prefers Vengerov’s fantasy and fluidity in the First and praises its combination of aggression and mischief."
+          },
+          {
+            "title": "Paris (Hilary Hahn) — comparison with Vengerov’s 1995 release",
+            "url": "https://www.classical-music.com/reviews/concerto/paris-hilary-hahn",
+            "publication": "BBC Music Magazine",
+            "critic": "Roger Nichols",
+            "kind": "review",
+            "judgement": "Describes Vengerov’s forceful bridge-playing as an extreme but feasible interpretation, sometimes endangering pitch."
+          },
+          {
+            "title": "LSO Discography, January 2025 — entry 1852",
+            "url": "https://londonso-assets.s3.amazonaws.com/uploads/2025/01/LSO-Discography-January-2025.pdf",
+            "publication": "London Symphony Orchestra",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms the May 1994 sessions, Abbey Road Studio 1, performers and February 1995 Teldec catalogue number."
+          }
+        ],
+        "album": {
+          "id": "434k17nk3DeOL0uUpyYZU8",
+          "name": "Prokofiev : Violin Concerto No.1 - Shostakovich : Violin Concerto No.1",
+          "release_date": "1994-01-01",
+          "artists": [
+            "Maxim Vengerov, Mstislav Rostropovich, London Symphony Orchestra",
+            "Mstislav Rostropovich",
+            "London Symphony Orchestra"
+          ],
+          "url": "https://open.spotify.com/album/434k17nk3DeOL0uUpyYZU8"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:7tJ5jJr1egHP6V00lNsg0q",
+            "name": "Prokofiev: Violin Concerto No. 1 in D Major, Op. 19: I. Andantino",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 594666,
+            "artists": [
+              "Sergei Prokofiev",
+              "Maxim Vengerov",
+              "Mstislav Rostropovich",
+              "London Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:2dkodH8kT2vK6ZMzgKuT2V",
+            "name": "Prokofiev: Violin Concerto No. 1 in D Major, Op. 19: II. Scherzo. Vivacissimo",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 225440,
+            "artists": [
+              "Sergei Prokofiev",
+              "Maxim Vengerov",
+              "Mstislav Rostropovich",
+              "London Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:6jQr0AiwVGRGsCwYcUjsuL",
+            "name": "Prokofiev: Violin Concerto No. 1 in D Major, Op. 19: III. Moderato",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 540173,
+            "artists": [
+              "Sergei Prokofiev",
+              "Maxim Vengerov",
+              "Mstislav Rostropovich",
+              "London Symphony Orchestra"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Andantino",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Scherzo: Vivacissimo",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Moderato",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          }
+        ],
+        "total_min": 22.7,
+        "match_reason": "Matches the requested performers and original Prokofiev/Shostakovich First Concertos pairing. Tracks 1–3 contain the complete Prokofiev Op. 19 in movement order, totaling 22:39. Spotify's supplied 1994 date differs from the documented February 1995 release; the supplied metadata does not independently confirm the recording sessions or Teldec catalogue number.",
+        "warnings": [
+          "unverified lead (A recording-specific judgement from a second professional publication was not independently verified. The accessible BBC comparisons are substantial, but two critics in one magazine do not satisfy the two-publication requirement.): must be confirmed from a cited source"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "Warner Classics links directly to the exact proposed Spotify album and identifies Vengerov, Rostropovich and the London Symphony Orchestra; LSO discography entry 1852 confirms the May 1994 Abbey Road sessions and Teldec 4509-92256-2. Presto’s track list for the same performance’s documented Elatus reissue gives Andantino 9:54, Scherzo–Vivacissimo 3:45 and Moderato 9:00, totalling 22:39 and matching the selected rounded timings: the complete usual orchestral concerto is present in order. Spotify’s 1994 date matches Warner’s metadata, while the LSO dates this catalogue issue February 1995; this does not indicate a different recording. The unresolved second-publication lead is supported by Gramophone’s recording-specific assessment reproduced by Presto, praising the broad interpretation, rich tone and virtuosity of the scherzo.",
+          "sources": [
+            {
+              "title": "Warner Classics — Prokofiev & Shostakovich: Violin Concertos No.1",
+              "url": "https://www.warnerclassics.com/release/prokofiev-shostakovich-violin-concertos-no1"
+            },
+            {
+              "title": "LSO Discography, January 2025 — entry 1852",
+              "url": "https://londonso-assets.s3.amazonaws.com/uploads/2025/01/LSO-Discography-January-2025.pdf"
+            },
+            {
+              "title": "Presto Music — Elatus 0927495672: track timings and Gramophone review",
+              "url": "https://www.prestomusic.com/classical/products/7924866--prokofiev-violin-concerto-no-1-in-d-major-op-19-etc"
+            }
+          ]
+        },
+        "accepted_under": "owner-standard-20261006"
+      },
+      "attempts": [
+        {
+          "tier": "lead",
+          "rank": 1,
+          "candidate": "Mstislav Rostropovich / London Symphony Orchestra / Maxim Vengerov / Teldec",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "unverified lead (A recording-specific judgement from a second professional publication was not independently verified. The accessible BBC comparisons are substantial, but two critics in one magazine do not satisfy the two-publication requirement.): must be confirmed from a cited source"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "Warner Classics links directly to the exact proposed Spotify album and identifies Vengerov, Rostropovich and the London Symphony Orchestra; LSO discography entry 1852 confirms the May 1994 Abbey Road sessions and Teldec 4509-92256-2. Presto’s track list for the same performance’s documented Elatus reissue gives Andantino 9:54, Scherzo–Vivacissimo 3:45 and Moderato 9:00, totalling 22:39 and matching the selected rounded timings: the complete usual orchestral concerto is present in order. Spotify’s 1994 date matches Warner’s metadata, while the LSO dates this catalogue issue February 1995; this does not indicate a different recording. The unresolved second-publication lead is supported by Gramophone’s recording-specific assessment reproduced by Presto, praising the broad interpretation, rich tone and virtuosity of the scherzo.",
+            "sources": [
+              {
+                "title": "Warner Classics — Prokofiev & Shostakovich: Violin Concertos No.1",
+                "url": "https://www.warnerclassics.com/release/prokofiev-shostakovich-violin-concertos-no1"
+              },
+              {
+                "title": "LSO Discography, January 2025 — entry 1852",
+                "url": "https://londonso-assets.s3.amazonaws.com/uploads/2025/01/LSO-Discography-January-2025.pdf"
+              },
+              {
+                "title": "Presto Music — Elatus 0927495672: track timings and Gramophone review",
+                "url": "https://www.prestomusic.com/classical/products/7924866--prokofiev-violin-concerto-no-1-in-d-major-op-19-etc"
+              }
+            ]
+          }
+        }
+      ],
+      "last_try": "2026-10-14T20:47:33+00:00"
+    },
+    {
+      "order": 3,
+      "spec": {
+        "composer": "Pyotr Ilyich Tchaikovsky",
+        "work": "Symphony No. 1 ‘Winter Dreams’ / ‘Winter Daydreams’",
+        "key": "G minor",
+        "catalogue_no": "Op. 13; TH 24; ČW 21",
+        "version": "Complete four-movement symphony; the standard 1874 revised version is provisionally assumed.",
+        "movements": [
+          "Daydreams of a Winter Journey",
+          "Land of Gloom, Land of Mist",
+          "Scherzo",
+          "Finale"
+        ],
+        "typical_duration_min": [
+          40,
+          48
+        ],
+        "version_notes": [
+          "The concert page does not identify an edition, so the 1874 revision is an assumption rather than a confirmed performance specification.",
+          "The symphony underwent changes between its initial 1866 composition and the 1868 complete premiere, followed by the substantial 1874 revision.",
+          "The 1874 revision replaces the first movement’s second subject, makes cuts in the second movement and finale, and simplifies parts of the finale; earlier versions therefore differ in content as well as potential duration.",
+          "Winter Dreams and Winter Daydreams are alternative English translations of the same subtitle."
+        ],
+        "sources": [
+          {
+            "title": "Winter Dreams — concert programme",
+            "url": "https://aucklandphil.nz/concert/winter-dreams/",
+            "publication": "Auckland Philharmonia",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Lists Symphony No. 1 without specifying an edition."
+          },
+          {
+            "title": "Symphony No. 1",
+            "url": "https://en.tchaikovsky-research.net/pages/Symphony_No._1",
+            "publication": "Tchaikovsky Research",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms key, catalogue identifiers, movement order and revision history."
+          },
+          {
+            "title": "Tchaikovsky on Disc — Symphony No. 1",
+            "url": "https://www.tchaikovsky-research.net/files/tchaikovskydisc-2025-10.pdf",
+            "publication": "Tchaikovsky Research",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Details the content changes distinguishing the standard 1874 revision from earlier versions."
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 2,
+          "conductor": "Vladimir Jurowski",
+          "orchestra": "London Philharmonic Orchestra",
+          "soloists": [],
+          "label": "London Philharmonic Orchestra",
+          "catalogue_no": "LPO-0039",
+          "recorded": "22 October 2008, live",
+          "venue": "Royal Festival Hall, Southbank Centre, London, United Kingdom",
+          "release_title": "Tchaikovsky: Symphonies Nos. 1 & 6",
+          "why": "Andrew Clements praises buoyancy and recorded dynamic range, and David Breckbill independently recalls this First as committed, well played and imaginatively interpreted. Their agreement supports a vivid alternative for following expressive contrasts and the direction of phrases; I rank it above Gergiev because the available criticism makes a stronger case for interpretation without the latter’s conspicuous alterations of tempo relationships. The trade-off is a less extensive accessible comparative case than Tilson Thomas’s, and the second-publication evidence is Breckbill’s explicit retrospective assessment of this recording rather than its original full review; I have not listened to it in full.",
+          "sources": [
+            {
+              "title": "Tchaikovsky: Symphonies Nos 1 and 6",
+              "url": "https://www.theguardian.com/music/2009/sep/04/tchaikovsky-symphonies-cd-review",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "Praises buoyant playing and exceptional recorded dynamic range."
+            },
+            {
+              "title": "Tchaikovsky Symphonies 4 & 5 — retrospective assessment of the earlier First and Sixth",
+              "url": "https://www.classical-music.com/reviews/orchestral/tchaikovsky-symphony-4-5-dec-12",
+              "publication": "BBC Music Magazine",
+              "critic": "David Breckbill",
+              "kind": "review",
+              "judgement": "Explicitly recalls the earlier First/Sixth recordings as committed, well played and imaginatively interpreted."
+            },
+            {
+              "title": "Tchaikovsky: Complete Symphonies — session credits",
+              "url": "https://lpo.org.uk/recording/box-set-tchaikovsky-complete-symphonies/",
+              "publication": "London Philharmonic Orchestra",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the same First Symphony performance was recorded on 22 October 2008 at Royal Festival Hall."
+            },
+            {
+              "title": "LPO0039 — original release identification",
+              "url": "https://www.prestomusic.com/classical/products/7981613--tchaikovsky-symphonies-nos-1-6",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms catalogue number, performers, dates and the original First/Sixth coupling."
+            }
+          ],
+          "completeness_risk": "Low: the track list contains all four movements, approximately 43 minutes. Applause or different track boundaries can slightly affect displayed totals.",
+          "spotify_queries": [
+            "Tchaikovsky Symphony 1 Jurowski LPO",
+            "Jurowski Tchaikovsky Symphonies 1 6"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        },
+        {
+          "rank": 3,
+          "conductor": "Valery Gergiev",
+          "orchestra": "London Symphony Orchestra",
+          "soloists": [],
+          "label": "LSO Live",
+          "catalogue_no": "LSO0710",
+          "recorded": "18 and 23 January 2011, live",
+          "venue": "Barbican Hall, London, United Kingdom",
+          "release_title": "Tchaikovsky: Symphonies Nos. 1–3",
+          "why": "Daniel Jaffé specifically praises how the opening tempo exposes details such as pizzicato doubling, then describes the gathering drive and dramatic contrasts; Andrew Clements also endorses detailed, energetic playing. Those judgements justify retaining this strongly characterful performance as serious advance listening, especially for tracing internal string layers and transitions between repose and agitation. I place it third because its unusually pronounced tempo contrasts add an interpretative layer that may complicate learning the work’s underlying continuity; the critics’ reservations about other symphonies in the set are not transferred to this First, and I have not listened to the whole recording myself.",
+          "sources": [
+            {
+              "title": "Tchaikovsky Symphonies 1–3",
+              "url": "https://www.classical-music.com/reviews/orchestral/tchaikovsky-orchestral-jan-13",
+              "publication": "BBC Music Magazine",
+              "critic": "Daniel Jaffé",
+              "kind": "review",
+              "judgement": "Finds the First the set’s strongest performance, praising revealed scoring detail and expressive, unusually contrasted tempo relationships."
+            },
+            {
+              "title": "Tchaikovsky: Symphonies Nos 1, 2 and 3",
+              "url": "https://www.theguardian.com/music/2012/sep/05/tchaikovsky-lso-gergiev-cd-review",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "Praises the First’s detail, colour and concentrated energy."
+            },
+            {
+              "title": "LSO0710 — original release booklet",
+              "url": "https://eclassical.textalk.se/shop/17115/art96/4944196-d5af89-822231171027.pdf",
+              "publication": "LSO Live",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the 1874 revision, complete movement sequence, catalogue number and January 2011 Barbican dates specifically for Symphony No. 1."
+            }
+          ],
+          "completeness_risk": "Low: the booklet explicitly identifies the 1874 revision and all four movements, approximately 43½ minutes. The album’s Zürich sessions concern Symphony No. 3, not this First.",
+          "spotify_queries": [
+            "Tchaikovsky Symphony 1 Gergiev LSO",
+            "Gergiev Tchaikovsky Symphonies 1 3 LSO Live"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "rank": 1,
+          "conductor": "Michael Tilson Thomas",
+          "orchestra": "Boston Symphony Orchestra",
+          "soloists": [],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "463 615-2",
+          "recorded": "23 March 1970",
+          "venue": "Symphony Hall, Boston, United States",
+          "release_title": "Tchaikovsky: Symphony No. 1 ‘Winter Daydreams’ / Debussy: Images",
+          "why": "Jonathan Cross’s December 2025 BBC Building a Library survey selected this recording, while High Fidelity’s comparison with Bernstein and Hi-Fi+’s reissue review independently support its lyrical flow, translucent strings and atmosphere. On that combined criticism, I place it narrowly above Jurowski for the particularly strong case that singing phrases and orchestral blend form a coherent expressive whole; that is my inference from the reviews, not a complete personal listening assessment. The trade-off is that High Fidelity explicitly finds less prominently exposed instrumental detail than in Bernstein’s recording, so this is a spacious ensemble perspective rather than the most analytical presentation.",
+          "sources": [
+            {
+              "title": "Record Review, 20 December 2025 — Building a Library: Tchaikovsky’s First",
+              "url": "https://radio-lists.org.uk/r3/R3_2025_1220-1226_3columns_6pt_11pages.pdf",
+              "publication": "BBC Radio 3 — programme listing preserved by Radio Lists",
+              "critic": "Jonathan Cross",
+              "kind": "comparative survey",
+              "judgement": "The archived BBC listing names Tilson Thomas/Boston, DG 4636152, as the survey’s top recommendation."
+            },
+            {
+              "title": "Tchaikovsky: Symphony No. 1 — Bernstein review comparing Tilson Thomas, September 1971, page 108",
+              "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-High-Fidelity/70s/High-Fidelity-1971-09.pdf",
+              "publication": "High Fidelity",
+              "critic": "P.H. (signed initials)",
+              "kind": "review",
+              "judgement": "Praises Tilson Thomas’s lyrical, balletic approach and warm translucent strings; contrasts natural orchestral blend with Bernstein’s more exposed detail."
+            },
+            {
+              "title": "Tchaikovsky/Debussy — DG Originals reissue review, issue 7, July–August 2000",
+              "url": "https://worldradiohistory.com/UK/Hi-Fi%2B/Hi-Fi%2BIssue-007-2000-08.pdf",
+              "publication": "Hi-Fi+",
+              "critic": "JMH (signed initials)",
+              "kind": "review",
+              "judgement": "Praises the Tchaikovsky performance’s exuberance and atmosphere and the transfer’s preservation of acoustic depth; its separate detail praise concerns Debussy."
+            },
+            {
+              "title": "Tchaikovsky: Symphonies Nos. 1, 2, 4 — recording credits",
+              "url": "https://www.eloquenceclassics.com/releases-archive/tchaikovsky-symphonies-nos-1-2-4/",
+              "publication": "Deutsche Grammophon / Eloquence",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the Boston performance and Symphony Hall session on 23 March 1970."
+            },
+            {
+              "title": "DG Originals 4636152 — release and track identification",
+              "url": "https://www.prestomusic.com/classical/products/7924335--tchaikovsky-symphony-no-1-in-g-minor-op-13-winter-daydreams-etc",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms this reissue’s catalogue number, coupling and four-movement track sequence; retailer evaluations are not used."
+            }
+          ],
+          "completeness_risk": "Low: all four movements are present, totalling approximately 44 minutes. The cited criticism concerns the 1970 performance; the Hi-Fi+ review specifically assesses the 2000 CD transfer.",
+          "spotify_queries": [
+            "Tchaikovsky Winter Dreams Tilson Thomas Boston",
+            "Tilson Thomas Tchaikovsky 1 Debussy Images"
+          ],
+          "professional_sources": [],
+          "what_is_unverified": "only 0 professional publication(s) with a working link (none); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Vladimir Jurowski / London Philharmonic Orchestra / London Philharmonic Orchestra",
+        "why": "Andrew Clements praises buoyancy and recorded dynamic range, and David Breckbill independently recalls this First as committed, well played and imaginatively interpreted. Their agreement supports a vivid alternative for following expressive contrasts and the direction of phrases; I rank it above Gergiev because the available criticism makes a stronger case for interpretation without the latter’s conspicuous alterations of tempo relationships. The trade-off is a less extensive accessible comparative case than Tilson Thomas’s, and the second-publication evidence is Breckbill’s explicit retrospective assessment of this recording rather than its original full review; I have not listened to it in full.",
+        "sources": [
+          {
+            "title": "Tchaikovsky: Symphonies Nos 1 and 6",
+            "url": "https://www.theguardian.com/music/2009/sep/04/tchaikovsky-symphonies-cd-review",
+            "publication": "The Guardian",
+            "critic": "Andrew Clements",
+            "kind": "review",
+            "judgement": "Praises buoyant playing and exceptional recorded dynamic range."
+          },
+          {
+            "title": "Tchaikovsky Symphonies 4 & 5 — retrospective assessment of the earlier First and Sixth",
+            "url": "https://www.classical-music.com/reviews/orchestral/tchaikovsky-symphony-4-5-dec-12",
+            "publication": "BBC Music Magazine",
+            "critic": "David Breckbill",
+            "kind": "review",
+            "judgement": "Explicitly recalls the earlier First/Sixth recordings as committed, well played and imaginatively interpreted."
+          },
+          {
+            "title": "Tchaikovsky: Complete Symphonies — session credits",
+            "url": "https://lpo.org.uk/recording/box-set-tchaikovsky-complete-symphonies/",
+            "publication": "London Philharmonic Orchestra",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms the same First Symphony performance was recorded on 22 October 2008 at Royal Festival Hall."
+          },
+          {
+            "title": "LPO0039 — original release identification",
+            "url": "https://www.prestomusic.com/classical/products/7981613--tchaikovsky-symphonies-nos-1-6",
+            "publication": "Presto Music",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms catalogue number, performers, dates and the original First/Sixth coupling."
+          }
+        ],
+        "album": {
+          "id": "6m7zbp9lAymK9xJCbvkJ8W",
+          "name": "Tchaikovsky: Symphonies Nos. 1 & 6",
+          "release_date": "2009-09-01",
+          "artists": [
+            "Pyotr Ilyich Tchaikovsky",
+            "London Philharmonic Orchestra",
+            "Vladimir Jurowski"
+          ],
+          "url": "https://open.spotify.com/album/6m7zbp9lAymK9xJCbvkJ8W"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:3YlREttG6NFLhHosT5gzoe",
+            "name": "Symphony No. 1 in G Minor, Op. 13 \"Winter Daydreams\": I. Reveries of a Winter Journey. Allegro tranquillo",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 680119,
+            "artists": [
+              "Pyotr Ilyich Tchaikovsky",
+              "Vladimir Jurowski",
+              "London Philharmonic Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:1J1EXiACDvBUFQN8DusPBp",
+            "name": "Symphony No. 1 in G Minor, Op. 13 \"Winter Daydreams\": II. Land of Desolation, Land of Mists. Adagio cantabile ma non tanto",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 672907,
+            "artists": [
+              "Pyotr Ilyich Tchaikovsky",
+              "Vladimir Jurowski",
+              "London Philharmonic Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:2YzApEA5U37FRf01rY7Hel",
+            "name": "Symphony No. 1 in G Minor, Op. 13 \"Winter Daydreams\": III. Scherzo. Allegro scherzando giocoso",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 449402,
+            "artists": [
+              "Pyotr Ilyich Tchaikovsky",
+              "Vladimir Jurowski",
+              "London Philharmonic Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:5ZTJGMA1IOVhxj1YHNCM36",
+            "name": "Symphony No. 1 in G Minor, Op. 13 \"Winter Daydreams\": IV. Finale. Andante lugubre. Allegro maestoso",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 754438,
+            "artists": [
+              "Pyotr Ilyich Tchaikovsky",
+              "Vladimir Jurowski",
+              "London Philharmonic Orchestra"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Daydreams of a Winter Journey",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Land of Gloom, Land of Mist",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Scherzo",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "section": "Finale",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          }
+        ],
+        "total_min": 42.6,
+        "match_reason": "The supplied candidate matches the requested original release, Tchaikovsky: Symphonies Nos. 1 & 6 (2009-09-01), with the specified conductor and orchestra. Disc 1, tracks 1–4 contain the complete First Symphony in movement order, totaling 42:35; the differing English movement subtitles are equivalent translations. Disc 2 contains the Sixth Symphony and is excluded. The 1874 revision remains provisionally assumed rather than confirmed by the supplied track metadata.",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Vladimir Jurowski / London Philharmonic Orchestra / London Philharmonic Orchestra",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null
+        }
+      ],
+      "last_try": "2026-10-14T20:49:03+00:00"
+    }
+  ],
+  "matched_at": "2026-10-14T20:49:39+00:00"
+}

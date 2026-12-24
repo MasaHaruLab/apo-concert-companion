@@ -1,0 +1,43 @@
+{
+  "url": "https://aucklandphil.nz/concert/star-wars-a-new-hope-in-concert-2/",
+  "title": "Star Wars: A New Hope in Concert",
+  "title_zh": "星球大战：新希望 · 电影交响音乐会",
+  "series": "Film with Orchestra",
+  "series_evidence": "Film with Orchestra",
+  "performances": [
+    {
+      "date": "2027-09-18",
+      "time": "19:30",
+      "venue": "Kiri Te Kanawa Theatre, Aotea Centre",
+      "venue_zh": "奥蒂中心基里·特·卡纳瓦剧院"
+    }
+  ],
+  "artists": [],
+  "program": [
+    {
+      "order": 1,
+      "composer": "John Williams",
+      "composer_zh": "约翰·威廉姆斯",
+      "work": "Star Wars: A New Hope — film score",
+      "work_zh": "《星球大战：新希望》电影配乐",
+      "version": "film_with_orchestra",
+      "version_note": "官网确认乐团与电影同步演奏配乐，未公布逐段音乐清单。原声录音可作听前参考，但不能等同现场同步演出版本或虚构电影时间点。",
+      "orchestrator_or_arranger": null
+    }
+  ],
+  "pre_concert_talk": null,
+  "notes": [
+    "本档案对应官网周六场页面，2027-09-18 19:30。周五另场不重复收录。官网尚未列出演奏者。"
+  ],
+  "source": {
+    "fetched_at": "2026-10-14T21:04:05+00:00",
+    "text_hash": "6d381412572ec4d15fb651938ae08c43f0e66fdbb0cb081c8239ba95b898d68e",
+    "method": "manual_verified_official_page"
+  },
+  "history": [
+    {
+      "at": "2026-10-14T21:04:05+00:00",
+      "change": "created"
+    }
+  ]
+}

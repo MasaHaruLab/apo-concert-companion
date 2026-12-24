@@ -1,0 +1,1036 @@
+{
+  "researched_at": "2026-10-06T09:09:57+00:00",
+  "program_hash": "0fe3186c13bc3172",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "Richard Wagner",
+        "work": "Lohengrin: Prelude to Act I",
+        "key": "A major",
+        "catalogue_no": "WWV 75",
+        "version": "第一幕前奏曲（Vorspiel zum ersten Aufzug），原作管弦乐配器，完整演奏此前奏曲。",
+        "movements": [],
+        "structure": {
+          "kind": "continuous",
+          "source": {
+            "title": "Prelude to Act I from Lohengrin — Programme Notes",
+            "url": "https://www.rsno.org.uk/wp-content/uploads/2021/11/Brahms-Piano-Concerto-No1-2627-Nov-2021-SP.pdf#page=8",
+            "verified": true
+          },
+          "note": "全曲构成一个连续的拱形。圣杯主题从极高音区的小提琴开始，逐渐向低声部传递，大提琴与巴松管加深音响，铜管和定音鼓将音乐推至顶点，随后层层消退，回到开头的高空般的寂静。"
+        },
+        "typical_duration_min": [
+          8,
+          10
+        ],
+        "duration_evidence": null,
+        "duration_notes": "苏格兰皇家国家交响乐团节目册标为9分钟，新泽西交响乐团节目册标为8分钟。下列四份录音实际长度为8分18秒至9分55秒，综合取整为8至10分钟。没有单一来源明确给出整个区间。",
+        "duration_sources": [
+          {
+            "title": "Royal Scottish National Orchestra — Prelude to Act I from Lohengrin",
+            "url": "https://www.rsno.org.uk/wp-content/uploads/2021/11/Brahms-Piano-Concerto-No1-2627-Nov-2021-SP.pdf#page=8"
+          },
+          {
+            "title": "New Jersey Symphony — Program Notes: Beethoven’s Fifth Symphony",
+            "url": "https://www.njsymphony.org/program_notes/detail/program-notes---beethovens-fifth-symphony"
+          }
+        ],
+        "version_notes": "独立音乐会选曲和全剧录音的第一轨均可采用。第三幕前奏曲是另一首更短、速度更快的音乐，不能替代本曲。钢琴改编、管乐团改编及拼接其他歌剧段落的选曲不在此次范围内。不同指挥处理渐强、高潮和渐弱的速度差异可使完整演奏超过10分钟。现场节目未公布具体演出版，以下按原作完整第一幕前奏曲选择。",
+        "ranking_basis": "综合比较乐评对具体演奏的判断、录音资料及作品的配器与结构。以下听觉分析是依据这些材料作出的选听判断，未亲自完整试听各份录音。",
+        "live_version": {
+          "status": "confirmed",
+          "official_version": "excerpt"
+        },
+        "structure_required": true,
+        "selection_policy": "prelisten-identity-v2"
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Christian Thielemann",
+          "orchestra": "Orchester der Deutschen Oper Berlin",
+          "soloists": [],
+          "label": "Orfeo",
+          "catalogue_no": "C879132I",
+          "recorded": "2004-11-28",
+          "venue": "Musikverein, Vienna, Austria",
+          "release_title": "Wagner: Overtures & Preludes",
+          "duration": "9:18",
+          "why": "首选这一版，因为它最值得反复追问一个问题——这么长的一次渐强，为什么始终让人屏住呼吸？Simon Thompson 尤其推崇蒂勒曼贯穿全曲的推进感，以及高潮处铜管如圣咏般展开的效果，Michael Cookson 则赞赏高音弦乐的光泽和各声部的平衡。相较下一版，它更适合听清情绪怎样随着乐器的加入一步步改变，代价是现场广播录音有少量观众声，两位评论家对录音精细程度的评价也有差别。",
+          "sources": [
+            {
+              "title": "Wagner: Overtures & Orchestral Excerpts — Orfeo C879132I",
+              "url": "https://www.musicweb-international.com/classrev/2014/Jan14/Wagner_orchestral_C879132I.htm",
+              "publication": "MusicWeb International",
+              "critic": "Simon Thompson",
+              "kind": "review",
+              "judgement": "特别赞赏《罗恩格林》前奏曲一气呵成的推进和具有圣咏感的铜管高潮，认为广播录音良好，但与优秀录音室制作仍有距离。"
+            },
+            {
+              "title": "Wagner: Orchestral Music — Christian Thielemann, Orfeo C879132I",
+              "url": "https://www.musicweb-international.com/classrev/2013/Dec13/Wagner_orchestral_C879132I.htm",
+              "publication": "MusicWeb International",
+              "critic": "Michael Cookson",
+              "kind": "review",
+              "judgement": "认为此前奏曲格外出色，高音弦乐有超凡的光泽，录音明亮清晰、平衡优异，现场杂音轻微。"
+            },
+            {
+              "title": "Wagner, R.: Orchestral Music — Berlin Deutsche Opera Orchestra, Thielemann",
+              "url": "https://www.naxos.com/CatalogueDetail/?id=C879132I",
+              "publication": "Naxos / Orfeo",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认唱片编号、指挥、乐团及收录曲目。"
+            }
+          ],
+          "completeness_risk": "低。独立收录完整第一幕前奏曲，9分18秒。现场录音保留掌声。",
+          "spotify_queries": [
+            "Wagner Lohengrin Thielemann Deutsche Oper Berlin",
+            "Thielemann Wagner Orfeo 2004 Lohengrin",
+            "Lohengrin Prelude Act 1 Thielemann Berlin Live"
+          ],
+          "professional_sources": [
+            "MusicWeb International"
+          ]
+        },
+        {
+          "rank": 2,
+          "conductor": "Rafael Kubelík",
+          "orchestra": "Symphonieorchester des Bayerischen Rundfunks",
+          "soloists": [],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "449 591-2",
+          "recorded": "1971-04",
+          "venue": "Herkulessaal, Residenz, Munich, Germany",
+          "release_title": "Wagner: Lohengrin",
+          "duration": "8:18",
+          "why": "如果第二遍想把注意力从整个高潮移到里面流动的声部，我会换这版。Ralph Moore 在横向比较中特别指出它兼有声音纵深、清楚的细节和自然的空间残响，库贝利克的宁静又没有牺牲音乐的流动，适合追踪高音弦乐下面逐渐长出来的木管和低音线条。它比下一版更有利于分辨纵向层次，不过较紧凑的时间安排，也少了一点肯佩让人沉浸在弦乐光泽里的余裕。",
+          "sources": [
+            {
+              "title": "Wagner’s Lohengrin — A Survey of the Major Recordings",
+              "url": "https://musicwebinternational.com/wp-content/uploads/2026/01/Wagner-Lohengrin-survey.pdf",
+              "publication": "MusicWeb International",
+              "critic": "Ralph Moore",
+              "kind": "comparative survey",
+              "judgement": "赞赏录音的纵深、细节和适度残响，并将库贝利克与肯佩的宁静、流动感作为衡量其他前奏曲演绎的参照。"
+            },
+            {
+              "title": "Untouchable and Most Recommendable Opera Recordings",
+              "url": "https://www.musicweb-international.com/classrev/2019/Aug/Opera-untouchables-survey.htm",
+              "publication": "MusicWeb International",
+              "critic": "Ralph Moore",
+              "kind": "comparative survey",
+              "judgement": "与肯佩并列重点推荐，特别推崇声音细节、立体感以及指挥从容而不拖沓的处理。"
+            },
+            {
+              "title": "Wagner: Lohengrin — Deutsche Grammophon 4495912",
+              "url": "https://www.prestomusic.com/classical/products/7931016--wagner-lohengrin",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认发行编号、慕尼黑录音地点、1971年4月录音资料及第一轨8分18秒。Moore 的综述将这套全剧标作1970年，此处采用发行曲目资料的日期。"
+            }
+          ],
+          "completeness_risk": "低。全剧录音第一轨 Prelude 即完整第一幕前奏曲。注意与同一指挥1963年柏林爱乐的独立选曲录音区分。",
+          "spotify_queries": [
+            "Lohengrin Prelude Kubelik Bayerischen Rundfunks",
+            "Wagner Lohengrin Kubelik James King Janowitz",
+            "Lohengrin Act 1 Kubelik Munich"
+          ],
+          "professional_sources": [
+            "MusicWeb International"
+          ]
+        },
+        {
+          "rank": 3,
+          "conductor": "Rudolf Kempe",
+          "orchestra": "Wiener Philharmoniker",
+          "soloists": [],
+          "label": "Warner Classics (originally EMI)",
+          "catalogue_no": "4564652",
+          "recorded": "1962-11-23 to 1962-12-05 and 1963-04-01 to 1963-04-03",
+          "venue": "Theater an der Wien, Vienna, Austria",
+          "release_title": "Wagner: Lohengrin",
+          "duration": "8:33",
+          "why": "这一版特别适合听开头和结尾的关系——同样回到极轻的高音弦乐，经历过中间的辉煌之后，最后的安静为什么会让人觉得不同？Gramophone 和 Ralph Moore 都强调肯佩塑造神秘气氛、调配音色的能力，维也纳弦乐的光泽尤其动人。相较下一版，它在较短的时间里保持了更集中的叙事感，代价是模拟录音的底噪会影响最轻微的声音。",
+          "sources": [
+            {
+              "title": "Wagner’s Lohengrin — A Survey of the Major Recordings",
+              "url": "https://musicwebinternational.com/wp-content/uploads/2026/01/Wagner-Lohengrin-survey.pdf",
+              "publication": "MusicWeb International",
+              "critic": "Ralph Moore",
+              "kind": "comparative survey",
+              "judgement": "认为从前奏曲最初几小节就能感到特殊的宁静，尤其推崇维也纳弦乐的光泽，同时指出模拟底噪。"
+            },
+            {
+              "title": "Wagner: Lohengrin — Gramophone Collection Winner",
+              "url": "https://www.prestomusic.com/classical/products/7984644--wagner-lohengrin",
+              "publication": "Gramophone Magazine (review excerpt reproduced by Presto Music)",
+              "critic": null,
+              "kind": "award",
+              "judgement": "获 Gramophone Collection Winner，所附评论强调肯佩独特的神秘感与细致的音色调配。奖项针对全剧录音。"
+            },
+            {
+              "title": "Wagner: Lohengrin — Warner Classics 4564652",
+              "url": "https://www.prestomusic.com/classical/products/7984644--wagner-lohengrin",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认录音场次、维也纳剧院、发行编号及第一轨 Vorspiel (Orchester) 的8分33秒时长。"
+            }
+          ],
+          "completeness_risk": "低。全剧第一轨 Vorspiel (Orchester) 完整收录此前奏曲。不同 EMI 和 Warner 再版的封面与编号可能不同。",
+          "spotify_queries": [
+            "Lohengrin Vorspiel Kempe Wiener Philharmoniker",
+            "Wagner Lohengrin Kempe Jess Thomas 1963",
+            "Lohengrin Act I Prelude Rudolf Kempe"
+          ],
+          "professional_sources": [
+            "Presto Music"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "rank": 4,
+          "conductor": "Rafael Kubelík",
+          "orchestra": "Berliner Philharmoniker",
+          "soloists": [],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "453 290-2",
+          "recorded": "1963-02-23",
+          "venue": "Jesus-Christus-Kirche, Berlin, Germany",
+          "release_title": "Wagner: Orchestral Music",
+          "duration": "9:55",
+          "why": "这一版最有意思的听法，是与第二名同一位指挥、不同乐团的录音连着听，比较多出来的一分半钟怎样改变长句的呼吸和期待感。Lee Denham 特别赞赏柏林弦乐在开头与结尾的光辉，以及库贝利克赋予瓦格纳的温暖人情味。它排在第四，因为这种舒展很适合细听弦乐音色，却也可能让期待高潮的紧张感有所松弛。",
+          "sources": [
+            {
+              "title": "Wagner: Orchestral Music (Deutsche Grammophon)",
+              "url": "https://musicwebinternational.com/2023/04/wagner-orchestral-music-deutsche-grammophon/",
+              "publication": "MusicWeb International",
+              "critic": "Lee Denham",
+              "kind": "review",
+              "judgement": "将库贝利克与塞尔、克伦佩勒、卡拉扬比较，赞赏其温暖风格和此前奏曲首尾的弦乐光泽，同时讨论整张唱片偶有过分松弛的批评。"
+            },
+            {
+              "title": "Wagner: Orchestral Music — Deutsche Grammophon 4532902",
+              "url": "https://www.prestomusic.com/classical/products/8048952--wagner-orchestral-music",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认柏林爱乐、1963年2月23日录音、教堂地点、发行编号及此前奏曲9分55秒的长度。"
+            }
+          ],
+          "completeness_risk": "低。独立收录 Lohengrin, Act I: Prelude 全曲。检索时认准 Berliner Philharmoniker，避免与1971年巴伐利亚广播交响乐团的全剧录音混淆。",
+          "spotify_queries": [
+            "Lohengrin Prelude Kubelik Berliner Philharmoniker",
+            "Wagner Orchestral Music Kubelik 1963",
+            "Lohengrin Act I Kubelik Berlin DG"
+          ],
+          "professional_sources": [],
+          "what_is_unverified": "no review with a working link"
+        }
+      ],
+      "policy_research": {
+        "policy": "prelisten-identity-v2",
+        "at": "2026-12-24T02:35:02+00:00",
+        "outcome": "refreshed"
+      },
+      "policy_research_history": [
+        {
+          "policy": "prelisten-identity-v2",
+          "at": "2026-12-24T02:35:02+00:00",
+          "prior_research": {
+            "spec": {
+              "composer": "Richard Wagner",
+              "work": "Lohengrin (WWV 75), Prelude to Act I (A major)",
+              "version": "Concert performance of the Act I prelude only, in Wagner's original orchestration",
+              "movements": [
+                "Single continuous movement: a slow build from the high divided violins (A major) to a full-orchestra climax, then a fade back to the high strings"
+              ],
+              "typical_duration_min": [
+                8,
+                11
+              ],
+              "version_notes": "Some concert endings differ slightly in how they are tapered. Conductors' tempi account for most of the length difference: Kubelik-type broad readings run about 9-10 minutes, while brisker ones run about 8 minutes. The opera's Act III prelude is a different piece."
+            },
+            "candidates": [],
+            "leads": [
+              {
+                "conductor": "Herbert von Karajan",
+                "orchestra": "Berlin Philharmonic",
+                "soloists": [],
+                "label": "Deutsche Grammophon",
+                "catalogue_no": "Wagner: Overtures and Preludes (1994 DG compilation); exact catalogue number not confirmed",
+                "recorded": "Dec 1975 / Mar 1976 / May 1981 (per a search summary)",
+                "venue": "Berlin Philharmonie (per the same summary)",
+                "release_title": "Wagner: Overtures and Preludes",
+                "why": "Reviewers describe the Lohengrin Prelude as noble, with very finely graded string playing and a seamless central crescendo. That is the kind of detail that rewards repeated listening to how the layers build. The trade-off is Karajan's characteristically smooth legato.",
+                "what_is_unverified": "The catalogue number, which of the sessions contains the Lohengrin prelude, and the other release details. I did not open an authoritative source for any of them.",
+                "sources": [
+                  {
+                    "title": "Wagner: Preludes, etc./Karajan - Classics Today",
+                    "url": "https://www.classicstoday.com/review/review-10720/"
+                  },
+                  {
+                    "title": "Karajan Conducts Wagner, Vol. 1 - Apple Music Classical",
+                    "url": "https://classical.music.apple.com/gb/album/1846729365"
+                  }
+                ],
+                "completeness_risk": "Low: single-movement piece.",
+                "spotify_queries": [
+                  "Karajan Wagner Lohengrin Prelude Act 1 Berlin Philharmonic",
+                  "Wagner Overtures and Preludes Karajan"
+                ]
+              },
+              {
+                "conductor": "Rafael Kubelik",
+                "orchestra": "Bavarian Radio Symphony Orchestra",
+                "soloists": [],
+                "label": "Arts (first release 2003)",
+                "catalogue_no": "not confirmed",
+                "recorded": "1980 (analogue, per a search summary)",
+                "venue": "not confirmed",
+                "release_title": "not confirmed (a Wagner/Lohengrin release)",
+                "why": "Kubelik is praised for refined playing, and his Mahler 1 is recommended below, so this could be a useful link to that work. I could not confirm that the item is the prelude alone or what it is called.",
+                "what_is_unverified": "Release title, catalogue number, venue, and whether this is the complete opera or an excerpt.",
+                "sources": [
+                  {
+                    "title": "Search summary of Lohengrin recordings (Wagner recommendations)",
+                    "url": "https://www.wagneropera.net/wagner-recommendations.htm"
+                  }
+                ],
+                "completeness_risk": "Unknown.",
+                "spotify_queries": [
+                  "Kubelik Lohengrin Prelude Bavarian Radio"
+                ]
+              },
+              {
+                "conductor": "Christian Thielemann",
+                "orchestra": "Philadelphia Orchestra",
+                "soloists": [],
+                "label": "Deutsche Grammophon (assumed, not verified)",
+                "catalogue_no": "not confirmed",
+                "recorded": "1998 (per a search summary)",
+                "venue": "not confirmed",
+                "release_title": "Wagner: Preludes and Orchestral Music",
+                "why": "A modern recording with a Philadelphia string sound. I have no critical evidence on how clearly it shows the build of the prelude.",
+                "what_is_unverified": "The label, catalogue number, venue and date. I found only a Spotify track listing.",
+                "sources": [
+                  {
+                    "title": "Lohengrin Prelude to Act I - Thielemann, Philadelphia (Spotify)",
+                    "url": "https://open.spotify.com/track/0S3N4451MamSezHlJP2iZU"
+                  }
+                ],
+                "completeness_risk": "Low.",
+                "spotify_queries": [
+                  "Thielemann Philadelphia Lohengrin Prelude Act I"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "tier": "lead",
+                "rank": 1,
+                "candidate": "Herbert von Karajan / Berlin Philharmonic / Deutsche Grammophon",
+                "status": "reject",
+                "failures": [
+                  "this recording was not found among the Spotify results"
+                ],
+                "warnings": null,
+                "evidence": null
+              },
+              {
+                "tier": "lead",
+                "rank": 2,
+                "candidate": "Rafael Kubelik / Bavarian Radio Symphony Orchestra / Arts (first release 2003)",
+                "status": "reject",
+                "failures": [
+                  "this recording was not found among the Spotify results"
+                ],
+                "warnings": null,
+                "evidence": null
+              },
+              {
+                "tier": "lead",
+                "rank": 3,
+                "candidate": "Christian Thielemann / Philadelphia Orchestra / Deutsche Grammophon (assumed, not verified)",
+                "status": "reject",
+                "failures": [
+                  "this recording was not found among the Spotify results"
+                ],
+                "warnings": null,
+                "evidence": null
+              }
+            ]
+          }
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Christian Thielemann / Orchester der Deutschen Oper Berlin / Orfeo",
+        "why": "首选这一版，因为它最值得反复追问一个问题——这么长的一次渐强，为什么始终让人屏住呼吸？Simon Thompson 尤其推崇蒂勒曼贯穿全曲的推进感，以及高潮处铜管如圣咏般展开的效果，Michael Cookson 则赞赏高音弦乐的光泽和各声部的平衡。相较下一版，它更适合听清情绪怎样随着乐器的加入一步步改变，代价是现场广播录音有少量观众声，两位评论家对录音精细程度的评价也有差别。",
+        "sources": [
+          {
+            "title": "Wagner: Overtures & Orchestral Excerpts — Orfeo C879132I",
+            "url": "https://www.musicweb-international.com/classrev/2014/Jan14/Wagner_orchestral_C879132I.htm",
+            "publication": "MusicWeb International",
+            "critic": "Simon Thompson",
+            "kind": "review",
+            "judgement": "特别赞赏《罗恩格林》前奏曲一气呵成的推进和具有圣咏感的铜管高潮，认为广播录音良好，但与优秀录音室制作仍有距离。"
+          },
+          {
+            "title": "Wagner: Orchestral Music — Christian Thielemann, Orfeo C879132I",
+            "url": "https://www.musicweb-international.com/classrev/2013/Dec13/Wagner_orchestral_C879132I.htm",
+            "publication": "MusicWeb International",
+            "critic": "Michael Cookson",
+            "kind": "review",
+            "judgement": "认为此前奏曲格外出色，高音弦乐有超凡的光泽，录音明亮清晰、平衡优异，现场杂音轻微。"
+          },
+          {
+            "title": "Wagner, R.: Orchestral Music — Berlin Deutsche Opera Orchestra, Thielemann",
+            "url": "https://www.naxos.com/CatalogueDetail/?id=C879132I",
+            "publication": "Naxos / Orfeo",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认唱片编号、指挥、乐团及收录曲目。"
+          }
+        ],
+        "album": {
+          "id": "5UUBQRutYl66RWaCsy5Mhk",
+          "name": "Wagner: Orchestral Music (Live)",
+          "release_date": "2013",
+          "artists": [
+            "Richard Wagner",
+            "Orchester der Deutschen Oper Berlin",
+            "Christian Thielemann"
+          ],
+          "url": "https://open.spotify.com/album/5UUBQRutYl66RWaCsy5Mhk"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:3N6prqtGnstrqcEseWcsUE",
+            "name": "Lohengrin, WWV 75: Prelude (Live)",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 558520,
+            "artists": [
+              "Richard Wagner",
+              "Orchester der Deutschen Oper Berlin",
+              "Christian Thielemann"
+            ]
+          }
+        ],
+        "coverage": [],
+        "total_min": 9.3,
+        "match_reason": "The conductor, orchestra, live designation and exact duration of 9:18 match the requested Orfeo recording. Disc 1, track 2 contains the complete continuous Act I Prelude, WWV 75. The Spotify album title differs from the supplied release title, but the performers, programme and duration agree. No separate movements are specified.",
+        "warnings": [
+          "continuous work without a sourced duration range: confirm from a cited source that this release holds the complete work"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "Spotify 所列演奏者、曲序和时长与 Orfeo C879132I 一致，确认为蒂勒曼指挥柏林德意志歌剧院管弦乐团于2004年11月28日在维也纳音乐协会大厅的现场录音。MusicWeb International 明确将第二轨列为《罗恩格林》第一幕前奏曲，时长9分18秒，并描述了从弦乐开篇到铜管高潮的连续演奏。所选单轨完整涵盖要求的原作管弦乐前奏曲，无遗漏或顺序问题。",
+          "sources": [
+            {
+              "title": "Simon Thompson — Wagner: Overtures & Orchestral Excerpts, Orfeo C879132I — MusicWeb International",
+              "url": "https://www.musicweb-international.com/classrev/2014/Jan14/Wagner_orchestral_C879132I.htm"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Christian Thielemann / Orchester der Deutschen Oper Berlin / Orfeo",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "continuous work without a sourced duration range: confirm from a cited source that this release holds the complete work"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "Spotify 所列演奏者、曲序和时长与 Orfeo C879132I 一致，确认为蒂勒曼指挥柏林德意志歌剧院管弦乐团于2004年11月28日在维也纳音乐协会大厅的现场录音。MusicWeb International 明确将第二轨列为《罗恩格林》第一幕前奏曲，时长9分18秒，并描述了从弦乐开篇到铜管高潮的连续演奏。所选单轨完整涵盖要求的原作管弦乐前奏曲，无遗漏或顺序问题。",
+            "sources": [
+              {
+                "title": "Simon Thompson — Wagner: Overtures & Orchestral Excerpts, Orfeo C879132I — MusicWeb International",
+                "url": "https://www.musicweb-international.com/classrev/2014/Jan14/Wagner_orchestral_C879132I.htm"
+              }
+            ]
+          },
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-12-24T02:35:07+00:00"
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Alban Berg",
+        "work": "Violin Concerto ('To the memory of an angel'), 1935",
+        "version": "Complete concerto in the original scoring for solo violin and large orchestra",
+        "movements": [
+          "Part I: Andante – Allegretto",
+          "Part II: Allegro (ma sempre rubato) – Adagio"
+        ],
+        "typical_duration_min": [
+          24,
+          31
+        ],
+        "version_notes": "There is one standard version. Differences in length come from tempo, especially in the closing Adagio. The Bach chorale 'Es ist genug' quoted near the end is part of the work. A chamber-orchestra arrangement exists but is rarely played."
+      },
+      "candidates": [
+        {
+          "conductor": "Claudio Abbado",
+          "orchestra": "Orchestra Mozart",
+          "soloists": [
+            "Isabelle Faust (violin, 1704 'Sleeping Beauty' Stradivarius)"
+          ],
+          "label": "harmonia mundi",
+          "catalogue_no": "HMC 902105",
+          "recorded": "November 2010",
+          "venue": "Auditorio Manzoni, Bologna",
+          "release_title": "Berg & Beethoven: Violin Concertos",
+          "why": "It ranks first because critics (their judgement; I have not heard the whole recording) describe a limpid solo line woven through the orchestra, with tentative wonder at the opening. That should let the listener hear the soloist and orchestra answering each other, and how the quotations and the chorale emerge. One review calls it possibly the finest recording yet. The trade-off is that it is less raw and anguished than Kremer's.",
+          "sources": [
+            {
+              "title": "Beethoven & Berg: Violin Concertos - Presto, HMC902105",
+              "url": "https://www.prestomusic.com/classical/products/8005072--beethoven-berg-violin-concertos"
+            },
+            {
+              "title": "Classical Candor review",
+              "url": "https://classicalcandor.blogspot.com/2012/04/berg-beethoven-violin-concertos-cd.html"
+            },
+            {
+              "title": "Irish Times review",
+              "url": "https://www.irishtimes.com/culture/music/album-reviews/berg-violin-concerto-beethoven-violin-concerto-1.469557"
+            }
+          ],
+          "completeness_risk": "Low: complete concerto, with the Beethoven concerto as the coupling.",
+          "spotify_queries": [
+            "Isabelle Faust Abbado Berg Violin Concerto",
+            "Faust Orchestra Mozart Berg"
+          ]
+        },
+        {
+          "conductor": "Sir Colin Davis",
+          "orchestra": "Bavarian Radio Symphony Orchestra (Symphonie-Orchester des Bayerischen Rundfunks)",
+          "soloists": [
+            "Gidon Kremer (violin)"
+          ],
+          "label": "Philips",
+          "catalogue_no": "412 523-2 (later reissued by Newton Classics)",
+          "recorded": "March 1984 (the Three Orchestral Pieces were recorded December 1983)",
+          "venue": "Herkulessaal, Munich",
+          "release_title": "Berg: Violin Concerto; Three Orchestral Pieces",
+          "why": "It ranks second because it is more intense and narrative-driven than Faust, and so it is a strong choice if emotional drama is the priority. Reviewers (their judgement) praise Kremer's multi-layered expressiveness and Davis's sensitive accompaniment. The trade-off is a 1984 digital sound that is less open than newer recordings, and a more urgent, heated approach.",
+          "sources": [
+            {
+              "title": "MusicWeb International review (Kremer, Arthaus DVD)",
+              "url": "http://www.musicweb-international.com/classrev/2010/Oct10/Berg_Kremer_8802018.htm"
+            },
+            {
+              "title": "Discogs - Philips 412 523-2",
+              "url": "https://www.discogs.com/Alban-Berg-Gidon-Kremer-Symphonie-Orchester-Des-Bayerischen-Rundfunks-Sir-Colin-Davis-Violin-Concert/release/3210112"
+            },
+            {
+              "title": "Presto - Philips 4125232",
+              "url": "https://www.prestomusic.com/classical/products/8050105--berg-violin-concerto-three-orchestral-pieces"
+            }
+          ],
+          "completeness_risk": "Low: complete concerto, coupled with Three Orchestral Pieces. There is also a Kremer/Davis DVD, which is a different release.",
+          "spotify_queries": [
+            "Kremer Colin Davis Berg Violin Concerto",
+            "Gidon Kremer Berg Violin Concerto Bavarian Radio"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "James Levine",
+          "orchestra": "Chicago Symphony Orchestra",
+          "soloists": [
+            "Anne-Sophie Mutter"
+          ],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "not confirmed",
+          "recorded": "not confirmed",
+          "venue": "not confirmed",
+          "release_title": "not confirmed",
+          "why": "Search results call it a classic version.",
+          "what_is_unverified": "Catalogue number, date and venue. I only saw a forum-level mention.",
+          "sources": [
+            {
+              "title": "Berg Violin Concerto thread (TalkClassical)",
+              "url": "https://www.talkclassical.com/threads/berg-violin-concerto.64244/"
+            }
+          ],
+          "completeness_risk": "Low.",
+          "spotify_queries": [
+            "Mutter Levine Berg Violin Concerto"
+          ]
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "candidate_rank": 1,
+        "recording": "Claudio Abbado / Orchestra Mozart / Isabelle Faust (violin, 1704 'Sleeping Beauty' Stradivarius) / harmonia mundi",
+        "why": "It ranks first because critics (their judgement; I have not heard the whole recording) describe a limpid solo line woven through the orchestra, with tentative wonder at the opening. That should let the listener hear the soloist and orchestra answering each other, and how the quotations and the chorale emerge. One review calls it possibly the finest recording yet. The trade-off is that it is less raw and anguished than Kremer's.",
+        "sources": [
+          {
+            "title": "Beethoven & Berg: Violin Concertos - Presto, HMC902105",
+            "url": "https://www.prestomusic.com/classical/products/8005072--beethoven-berg-violin-concertos"
+          },
+          {
+            "title": "Classical Candor review",
+            "url": "https://classicalcandor.blogspot.com/2012/04/berg-beethoven-violin-concertos-cd.html"
+          },
+          {
+            "title": "Irish Times review",
+            "url": "https://www.irishtimes.com/culture/music/album-reviews/berg-violin-concerto-beethoven-violin-concerto-1.469557"
+          }
+        ],
+        "album": {
+          "id": "6bXNeq2BcmEhl0eavmb38W",
+          "name": "Berg & Beethoven: Violin Concertos",
+          "release_date": "2012-02-21",
+          "artists": [
+            "Isabelle Faust",
+            "Orchestra Mozart",
+            "Claudio Abbado"
+          ],
+          "url": "https://open.spotify.com/album/6bXNeq2BcmEhl0eavmb38W"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:3yWdhoDCsqpqTbI6Br9aJw",
+            "name": "Violin Concerto \"To the Memory of an Angel\": I. Andante - Allegretto",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 711186,
+            "artists": [
+              "Alban Berg",
+              "Isabelle Faust",
+              "Orchestra Mozart",
+              "Claudio Abbado"
+            ]
+          },
+          {
+            "uri": "spotify:track:5lQn4F4gvAFBJZJD6kupHL",
+            "name": "Violin Concerto \"To the Memory of an Angel\": II. Allegro - Adagio",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 973506,
+            "artists": [
+              "Alban Berg",
+              "Isabelle Faust",
+              "Orchestra Mozart",
+              "Claudio Abbado"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Part I: Andante – Allegretto",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Part II: Allegro (ma sempre rubato) – Adagio",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          }
+        ],
+        "total_min": 28.1,
+        "match_reason": "This album matches the wanted recording exactly: same soloists (Isabelle Faust), conductor (Claudio Abbado), and orchestra (Orchestra Mozart); same release title (Berg & Beethoven: Violin Concertos); released 2012-02-21. The two Berg Violin Concerto movements are complete and consecutive as tracks 1-1 (11:51) and 1-2 (16:13), totaling ~28 minutes—consistent with typical Berg Violin Concerto performance durations. Beethoven Violin Concerto (tracks 1-3 to 1-5) is the coupling, as specified.",
+        "warnings": [
+          "not shown in Spotify metadata: [\"Isabelle Faust (violin, 1704 'Sleeping Beauty' Stradivarius)\"]",
+          "matcher: performers not shown on release: ['Instrument specifications (1704 Stradivarius details)']"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "The Spotify release \"Berg & Beethoven: Violin Concertos\" credits Isabelle Faust, Orchestra Mozart and Claudio Abbado, and matches harmonia mundi HMC 902105. The two Berg tracks run 11.9 and 16.2 min (28.1 min total). Search-result timings for the album are 11:51 and 16:07, which agree within rounding and fall inside the typical 24–31 min range. The two movements are Part I (Andante – Allegretto) and Part II (Allegro – Adagio), in order, so this is the complete standard version with no sign of a different version. The two open questions are not conflicts. The Stradivarius detail is only a metadata gap, and the Presto page returned 403, so the recording date and venue were not checked.",
+          "sources": [
+            {
+              "title": "Beethoven & Berg: Violin Concertos - Presto, HMC902105",
+              "url": "https://www.prestomusic.com/classical/products/8005072--beethoven-berg-violin-concertos"
+            },
+            {
+              "title": "Harmonia Mundi: Berg & Beethoven Violin Concertos",
+              "url": "https://store.harmoniamundi.com/release/190065-isabelle-faust-orchestra-mozart-and-claudio-abbado-berg-beethoven-violin-concertos"
+            },
+            {
+              "title": "Classical Candor review",
+              "url": "https://classicalcandor.blogspot.com/2012/04/berg-beethoven-violin-concertos-cd.html"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "rank": 1,
+          "candidate": "Claudio Abbado / Orchestra Mozart / Isabelle Faust (violin, 1704 'Sleeping Beauty' Stradivarius) / harmonia mundi",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "not shown in Spotify metadata: [\"Isabelle Faust (violin, 1704 'Sleeping Beauty' Stradivarius)\"]",
+            "matcher: performers not shown on release: ['Instrument specifications (1704 Stradivarius details)']"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "The Spotify release \"Berg & Beethoven: Violin Concertos\" credits Isabelle Faust, Orchestra Mozart and Claudio Abbado, and matches harmonia mundi HMC 902105. The two Berg tracks run 11.9 and 16.2 min (28.1 min total). Search-result timings for the album are 11:51 and 16:07, which agree within rounding and fall inside the typical 24–31 min range. The two movements are Part I (Andante – Allegretto) and Part II (Allegro – Adagio), in order, so this is the complete standard version with no sign of a different version. The two open questions are not conflicts. The Stradivarius detail is only a metadata gap, and the Presto page returned 403, so the recording date and venue were not checked.",
+            "sources": [
+              {
+                "title": "Beethoven & Berg: Violin Concertos - Presto, HMC902105",
+                "url": "https://www.prestomusic.com/classical/products/8005072--beethoven-berg-violin-concertos"
+              },
+              {
+                "title": "Harmonia Mundi: Berg & Beethoven Violin Concertos",
+                "url": "https://store.harmoniamundi.com/release/190065-isabelle-faust-orchestra-mozart-and-claudio-abbado-berg-beethoven-violin-concertos"
+              },
+              {
+                "title": "Classical Candor review",
+                "url": "https://classicalcandor.blogspot.com/2012/04/berg-beethoven-violin-concertos-cd.html"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "spec": {
+        "composer": "Gustav Mahler",
+        "work": "Symphony No. 1 in D major ('Titan')",
+        "version": "Final four-movement revised version (as published, without 'Blumine'); the programme says 'complete symphony'",
+        "movements": [
+          "I. Langsam, schleppend – Immer sehr gemächlich (Wie ein Naturlaut)",
+          "II. Kräftig bewegt, doch nicht zu schnell (Scherzo, with Trio)",
+          "III. Feierlich und gemessen, ohne zu schleppen (funeral march in the 'Bruder Jakob' canon)",
+          "IV. Stürmisch bewegt"
+        ],
+        "typical_duration_min": [
+          50,
+          60
+        ],
+        "version_notes": "The 1893 Hamburg five-movement 'Titan' version includes the 'Blumine' andante, which adds about 6-8 minutes. A concert listed as 'Titan' may or may not include it, so check the programme. MusicWeb's survey argues that Mahler discarded both the title and Blumine. Ole Kristian Ruud's Simax recording (PSC 1150) presents the Hamburg version with Blumine. Standard recordings are the 4-movement version: Kubelik 1979 is 51:33 and Bernstein 1987 is 56:06."
+      },
+      "candidates": [
+        {
+          "conductor": "Rafael Kubelik",
+          "orchestra": "Bavarian Radio Symphony Orchestra (Symphonie-Orchester des BR)",
+          "soloists": [],
+          "label": "audite",
+          "catalogue_no": "95.467",
+          "recorded": "2 November 1979 (live)",
+          "venue": "Herkulessaal, Munich Residenz",
+          "release_title": "Mahler: Symphony No. 1",
+          "why": "It ranks first because MusicWeb's Tony Duggan (critic's judgement) prefers it to Kubelik's own DG studio version, with balanced, realistic sound and a more mature, certain reading. It should keep the folk-like, poetic and dramatic passages clearly distinguished and suspenseful, which suits repeated listening to structure and mood changes. The trade-off is that it is less flamboyant than Bernstein and the playing is live, so it is not flawless.",
+          "sources": [
+            {
+              "title": "audite product page",
+              "url": "https://audite.de/en/product/CD/95467-g_mahler_symphony_no_1.html"
+            },
+            {
+              "title": "MusicWeb International: Mahler 1 comparative review",
+              "url": "http://www.musicweb-international.com/Mahler/Mahler1.htm"
+            },
+            {
+              "title": "MusicWeb review of audite 95.467",
+              "url": "http://www.musicweb-international.com/classrev/2004/jan04/Mahler1_kubelik.htm"
+            }
+          ],
+          "completeness_risk": "Low: four movements, 51:33.",
+          "spotify_queries": [
+            "Kubelik Mahler Symphony 1 Bavarian Radio audite",
+            "Mahler 1 Kubelik 1979"
+          ]
+        },
+        {
+          "conductor": "Leonard Bernstein",
+          "orchestra": "Royal Concertgebouw Orchestra",
+          "soloists": [],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "427 303-2",
+          "recorded": "October 1987 (live)",
+          "venue": "Concertgebouw, Amsterdam",
+          "release_title": "Mahler: Symphony No. 1",
+          "why": "It ranks second because it offers a high-tension, strongly characterful reading, and MusicWeb (critic's judgement) calls its first movement among the finest, with the Concertgebouw sound giving good orchestral layering. Some tempo manipulation in other movements is criticised there as spoiling it, so it rewards close listening but is more personal than Kubelik. The trade-off is that its liberties can make the structure harder to follow on first hearing.",
+          "sources": [
+            {
+              "title": "MusicWeb International: Mahler 1 comparative review",
+              "url": "http://www.musicweb-international.com/Mahler/Mahler1.htm"
+            },
+            {
+              "title": "Discogs: DG 427 303-2",
+              "url": "https://www.discogs.com/release/2576324-Mahler-Royal-Concertgebouw-Orchestra-Leonard-Bernstein-Symphony-No-1"
+            }
+          ],
+          "completeness_risk": "Low: four movements, 56:06.",
+          "spotify_queries": [
+            "Bernstein Concertgebouw Mahler Symphony 1",
+            "Mahler 1 Bernstein 1987"
+          ]
+        },
+        {
+          "conductor": "Bruno Walter",
+          "orchestra": "Columbia Symphony Orchestra",
+          "soloists": [],
+          "label": "Sony Classical",
+          "catalogue_no": "SM2K 64447 (per MusicWeb)",
+          "recorded": "1961 (stereo)",
+          "venue": "not confirmed from sources",
+          "release_title": "Walter conducts Mahler (Sony set)",
+          "why": "It ranks third because MusicWeb (critic's judgement) praises its warmth, flexibility and penetration, which helps the listener follow phrasing and lyrical shaping. The trade-off is 1961 studio sound with less inner detail, and a studio orchestra rather than a Mahler specialist ensemble.",
+          "sources": [
+            {
+              "title": "MusicWeb International: Mahler 1 comparative review",
+              "url": "http://www.musicweb-international.com/Mahler/Mahler1.htm"
+            }
+          ],
+          "completeness_risk": "Low, but check that the set contains the four-movement version.",
+          "spotify_queries": [
+            "Bruno Walter Mahler Symphony 1 Columbia Symphony",
+            "Walter Mahler 1 1961"
+          ]
+        },
+        {
+          "conductor": "Jascha Horenstein",
+          "orchestra": "London Symphony Orchestra",
+          "soloists": [],
+          "label": "Unicorn-Kanchana",
+          "catalogue_no": "UKCD 2012 (per MusicWeb)",
+          "recorded": "1970",
+          "venue": "not confirmed from sources",
+          "release_title": "Mahler: Symphony No. 1",
+          "why": "It ranks fourth because MusicWeb (critic's judgement) calls it very special, with structural mastery and an acute ear for the Mahler orchestra. It is a fine choice for understanding how the symphony is built. The trade-off is that the label is small and the reissue is hard to track down, so check which release you are getting.",
+          "sources": [
+            {
+              "title": "MusicWeb International: Mahler 1 comparative review",
+              "url": "http://www.musicweb-international.com/Mahler/Mahler1.htm"
+            }
+          ],
+          "completeness_risk": "Low.",
+          "spotify_queries": [
+            "Horenstein Mahler Symphony 1 London Symphony",
+            "Horenstein Mahler 1 1970"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Sir John Barbirolli",
+          "orchestra": "Hallé Orchestra",
+          "soloists": [],
+          "label": "Dutton",
+          "catalogue_no": "CDSJB 1015 (per MusicWeb)",
+          "recorded": "1957",
+          "venue": "not confirmed",
+          "release_title": "not confirmed",
+          "why": "MusicWeb (critic's judgement) notes woodwind detail and a folk-like character, but the orchestra lacks the weight of the international ensembles.",
+          "what_is_unverified": "Venue, release title, and sound quality.",
+          "sources": [
+            {
+              "title": "MusicWeb International: Mahler 1 comparative review",
+              "url": "http://www.musicweb-international.com/Mahler/Mahler1.htm"
+            }
+          ],
+          "completeness_risk": "Unknown.",
+          "spotify_queries": [
+            "Barbirolli Hallé Mahler Symphony 1"
+          ]
+        },
+        {
+          "conductor": "Claudio Abbado",
+          "orchestra": "Chicago Symphony Orchestra",
+          "soloists": [],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "not confirmed",
+          "recorded": "early 1980s",
+          "venue": "not confirmed",
+          "release_title": "not confirmed",
+          "why": "Rated highly by a search summary of critics, who call it quicksilver and rank it above Abbado's later Berlin remake.",
+          "what_is_unverified": "All the identifying details.",
+          "sources": [
+            {
+              "title": "Search summary of Mahler 1 surveys (TalkClassical)",
+              "url": "https://www.talkclassical.com/threads/you-best-and-worst-mahler-symphony-no-1-recording.73446/"
+            }
+          ],
+          "completeness_risk": "Low.",
+          "spotify_queries": [
+            "Abbado Chicago Mahler Symphony 1"
+          ]
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "candidate_rank": 1,
+        "recording": "Rafael Kubelik / Bavarian Radio Symphony Orchestra (Symphonie-Orchester des BR) / audite",
+        "why": "It ranks first because MusicWeb's Tony Duggan (critic's judgement) prefers it to Kubelik's own DG studio version, with balanced, realistic sound and a more mature, certain reading. It should keep the folk-like, poetic and dramatic passages clearly distinguished and suspenseful, which suits repeated listening to structure and mood changes. The trade-off is that it is less flamboyant than Bernstein and the playing is live, so it is not flawless.",
+        "sources": [
+          {
+            "title": "audite product page",
+            "url": "https://audite.de/en/product/CD/95467-g_mahler_symphony_no_1.html"
+          },
+          {
+            "title": "MusicWeb International: Mahler 1 comparative review",
+            "url": "http://www.musicweb-international.com/Mahler/Mahler1.htm"
+          },
+          {
+            "title": "MusicWeb review of audite 95.467",
+            "url": "http://www.musicweb-international.com/classrev/2004/jan04/Mahler1_kubelik.htm"
+          }
+        ],
+        "album": {
+          "id": "7554B4w4yRFO4jeuJ8S94h",
+          "name": "Gustav Mahler: Symphony No. 1",
+          "release_date": "2000-01-01",
+          "artists": [
+            "Gustav Mahler",
+            "Rafael Kubelík",
+            "Bavarian Radio Symphony Orchestra"
+          ],
+          "url": "https://open.spotify.com/album/7554B4w4yRFO4jeuJ8S94h"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:6aQnTsaUGBCXmfNrx4OXx0",
+            "name": "Symphony No. 1: I. Langsam: Schleppend. Wie ein Naturlaut - Im Anfang sehr Gemächlich - Live",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 799226,
+            "artists": [
+              "Gustav Mahler",
+              "Bavarian Radio Symphony Orchestra",
+              "Rafael Kubelík"
+            ]
+          },
+          {
+            "uri": "spotify:track:7k1iXbTzBjrGU26c0dD5ar",
+            "name": "Symphony No. 1: II. Kräftig bewegt, doch nicht zu Schnell - Live",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 435773,
+            "artists": [
+              "Gustav Mahler",
+              "Rafael Kubelík",
+              "Bavarian Radio Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:4ANbfYP3fNrtaEGLDs0xPG",
+            "name": "Symphony No. 1: III. Feierlich und gemessen, ohne zu Schleppen - Live",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 697560,
+            "artists": [
+              "Gustav Mahler",
+              "Rafael Kubelík",
+              "Bavarian Radio Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:2rv30WEs5nXFuxe79PKFBZ",
+            "name": "Symphony No. 1: IV. Stürmisch Bewegt - Live",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 1159000,
+            "artists": [
+              "Gustav Mahler",
+              "Rafael Kubelík",
+              "Bavarian Radio Symphony Orchestra"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "I. Langsam, schleppend – Immer sehr gemächlich (Wie ein Naturlaut)",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "II. Kräftig bewegt, doch nicht zu schnell (Scherzo, with Trio)",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "III. Feierlich und gemessen, ohne zu schleppen (funeral march in the 'Bruder Jakob' canon)",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "section": "IV. Stürmisch bewegt",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          }
+        ],
+        "total_min": 51.5,
+        "match_reason": "Four-movement Mahler 1 with Kubelik/BR-SFO; live performance marked on all tracks; total duration 51:30 matches audite 95.467; 1979 recording first released 2000.",
+        "warnings": [
+          "not shown in Spotify metadata: ['Bavarian Radio Symphony Orchestra (Symphonie-Orchester des BR)']"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "The Spotify album has four tracks, all labelled \"Live\", in the correct order, and they match the audite 95.467 track list. Spotify rounds them to 13.3, 7.3, 11.6 and 19.3 minutes, about 51.5 in total. audite lists 13:19, 7:15, 11:37 and 19:19, totalling 51:30, for Kubelik and the Symphonieorchester des BR, recorded live on 2 November 1979 in the Herkulessaal. That is the four-movement version without Blumine, so it fits the wanted version and nothing is missing. The Spotify metadata names the Bavarian Radio Symphony Orchestra, which is the same ensemble under its English name, so the automatic check's open question is only a naming difference. The 2000 release date on Spotify looks odd but does not affect identification.",
+          "sources": [
+            {
+              "title": "audite product page",
+              "url": "https://audite.de/en/product/CD/95467-g_mahler_symphony_no_1.html"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "rank": 1,
+          "candidate": "Rafael Kubelik / Bavarian Radio Symphony Orchestra (Symphonie-Orchester des BR) / audite",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "not shown in Spotify metadata: ['Bavarian Radio Symphony Orchestra (Symphonie-Orchester des BR)']"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "The Spotify album has four tracks, all labelled \"Live\", in the correct order, and they match the audite 95.467 track list. Spotify rounds them to 13.3, 7.3, 11.6 and 19.3 minutes, about 51.5 in total. audite lists 13:19, 7:15, 11:37 and 19:19, totalling 51:30, for Kubelik and the Symphonieorchester des BR, recorded live on 2 November 1979 in the Herkulessaal. That is the four-movement version without Blumine, so it fits the wanted version and nothing is missing. The Spotify metadata names the Bavarian Radio Symphony Orchestra, which is the same ensemble under its English name, so the automatic check's open question is only a naming difference. The 2000 release date on Spotify looks odd but does not affect identification.",
+            "sources": [
+              {
+                "title": "audite product page",
+                "url": "https://audite.de/en/product/CD/95467-g_mahler_symphony_no_1.html"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "matched_at": "2026-12-24T02:36:13+00:00"
+}

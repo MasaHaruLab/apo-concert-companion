@@ -1,0 +1,60 @@
+{
+  "url": "https://aucklandphil.nz/concert/beethoven-piano-cycle-concertos-1-5/",
+  "title": "Beethoven Piano Concertos 1 & 5",
+  "title_zh": "贝多芬第一与第五钢琴协奏曲",
+  "series": "Classic Series",
+  "series_evidence": "Classic Series",
+  "performances": [
+    {
+      "date": "2027-05-21",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "venue_zh": "奥克兰市政厅大礼堂"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Javier Perianes",
+      "role": "Piano/Director",
+      "name_zh": "哈维尔·佩里亚内斯",
+      "role_zh": "钢琴／指挥"
+    }
+  ],
+  "program": [
+    {
+      "order": 1,
+      "composer": "Beethoven",
+      "composer_zh": "贝多芬",
+      "work": "Piano Concerto No.1",
+      "work_zh": "《第一钢琴协奏曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "Concerto, presumably complete; the page does not explicitly specify a version."
+    },
+    {
+      "order": 2,
+      "composer": "Beethoven",
+      "composer_zh": "贝多芬",
+      "work": "Piano Concerto No.5 ‘Emperor’",
+      "work_zh": "《第五钢琴协奏曲“皇帝”》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "Concerto, presumably complete; the page does not explicitly specify a version."
+    }
+  ],
+  "pre_concert_talk": null,
+  "notes": [
+    "Times are New Zealand local time.",
+    "The pre-concert talks excerpt does not list this concert. Its general talk time and venue do not confirm arrangements for this performance."
+  ],
+  "source": {
+    "fetched_at": "2026-10-14T09:10:00+00:00",
+    "text_hash": "edc992a0de2f11c497b08c759a5c4c2217017dd4676dfc55bb4aae1c78ca1b3c"
+  },
+  "history": [
+    {
+      "at": "2026-10-14T09:10:00+00:00",
+      "change": "created"
+    }
+  ]
+}

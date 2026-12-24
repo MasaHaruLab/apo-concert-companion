@@ -1,0 +1,16 @@
+{
+  "tagline_en": "Mozart’s theatrical spark and Nielsen’s playful flute conversations open the way to Schubert’s vast, singing symphonic journey.",
+  "tagline_zh": "莫扎特的戏剧火花与尼尔森俏皮的长笛对话，为舒伯特辽阔而歌唱的交响旅程打开道路。",
+  "people": [
+    {
+      "name": "Giordano Bellincampi",
+      "bio_zh": "乔尔达诺·贝林坎皮是出生于意大利、成长于哥本哈根的指挥家。他的职业生涯起步于丹麦皇家管弦乐团的长号席，1994年首次以职业指挥身份登台。他曾担任杜伊斯堡爱乐乐团与克里斯蒂安桑交响乐团的首席指挥。他担任奥克兰爱乐乐团音乐总监，并在哥本哈根的丹麦皇家音乐学院任教。",
+      "bio_en": "Born in Italy and raised in Copenhagen, Giordano Bellincampi began his career as a trombonist in the Royal Danish Orchestra and made his professional conducting debut in 1994. He has held chief conducting positions with the Duisburg Philharmonic and Kristiansand Symphony Orchestra. He is Music Director of the Auckland Philharmonia and teaches at the Royal Danish Academy of Music in Copenhagen."
+    },
+    {
+      "name": "Melanie Lançon",
+      "bio_zh": "梅拉妮·朗松是来自美国路易斯安那州的长笛演奏家。她曾在莱斯大学师从莱昂内·比尤斯，自2018年起担任奥克兰爱乐乐团长笛首席。她也活跃于室内乐舞台，曾与双簧管演奏家贝德·汉利及钢琴家斯蒂芬·德·普莱奇合作，参加新西兰室内乐协会的全国巡演。",
+      "bio_en": "Melanie Lançon is a flutist from Louisiana, United States. She studied with Leone Buyse at Rice University and has been Principal Flute of the Auckland Philharmonia since 2018. An active chamber musician, she has toured nationally for Chamber Music New Zealand with oboist Bede Hanley and pianist Stephen de Pledge."
+    }
+  ]
+}

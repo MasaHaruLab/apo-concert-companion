@@ -1,0 +1,2038 @@
+{
+  "researched_at": "2026-10-14T11:02:30+00:00",
+  "program_hash": "d1431333b6dd8220",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "Johann Strauss II",
+        "work": "Die Fledermaus: Overture",
+        "version": "Complete overture for orchestra, extracted from the operetta; no separate arrangement specified.",
+        "movements": [
+          "Overture"
+        ],
+        "typical_duration_min": [
+          7,
+          10
+        ],
+        "version_notes": [
+          "The concert listing identifies the overture as the excerpt from the operetta. It does not establish that the overture itself will be shortened.",
+          "The recordings below contain the complete overture as a separate opening track. Their full operetta albums have different dialogue, ballet and gala insertions; those differences do not explain the overture's duration.",
+          "Tempo and rubato account for substantial timing differences. Historical abridgements and arrangements also exist, so duration alone cannot establish completeness.",
+          "The concert's performing edition and any unpublished alterations remain unverified; these recommendations identify recordings of the named orchestral work, without claiming exact equivalence to the live materials."
+        ],
+        "duration_evidence": null,
+        "duration_evidence_note": "The practical 7–10-minute interval synthesizes separate published estimates; neither source explicitly states that interval as a range.",
+        "sources": [
+          {
+            "title": "Die Fledermaus — orchestral overture, RV 503-OU",
+            "url": "https://www.schott-music.com/en/die-fledermaus-no328415.html",
+            "note": "Publisher identification of the orchestral overture and catalogue designation."
+          },
+          {
+            "title": "Die Fledermaus — Urtext overture",
+            "url": "https://www.breitkopf.com/work/20608/die-fledermaus",
+            "note": "Publisher gives a duration of 7 minutes."
+          },
+          {
+            "title": "Overture to Die Fledermaus",
+            "url": "https://www.clevelandorchestra.com/works/overture-to-die-fledermaus",
+            "note": "Orchestra gives an approximate duration of 10 minutes."
+          }
+        ],
+        "assessment_note": "I have not listened to these recordings in full. The ranking is my synthesis of professional criticism; most reviews assess the complete operetta, so listening benefits inferred specifically for the overture are identified as inferences. Attributed professional excerpts are distinguished from retailer copy.",
+        "live_version": {
+          "status": "confirmed",
+          "official_version": "excerpt"
+        },
+        "structure": {
+          "kind": "sectioned"
+        },
+        "structure_required": true,
+        "selection_policy": "prelisten-identity-v1"
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Carlos Kleiber",
+          "orchestra": "Bayerisches Staatsorchester (Bavarian State Orchestra)",
+          "soloists": [],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "457 765-2",
+          "recorded": "October 1975",
+          "venue": "Herkulessaal, Residenz, Munich",
+          "release_title": "Johann Strauss II: Die Fledermaus — The Originals",
+          "why": "I rank this above Karajan's 1955 account because Gramophone explicitly connects interpretative freshness with attention to nuance and exceptional ensemble precision, while BBC Music Magazine's Christopher Cook independently selects it as the studio benchmark. My inference is that this combination best serves repeated listening to the overture's lyrical interruptions, instrumental exchanges and returning dance themes as elements of a developing dramatic argument. The trade-off is its concentrated 7:40 trajectory; agreement is not universal, since the Guardian's Andrew Clements prefers Kleiber's live Munich alternative.",
+          "sources": [
+            {
+              "title": "Die Fledermaus — Gramophone Classical Music Guide 2010 assessment, reproduced by Presto",
+              "url": "https://www.prestomusic.com/classical/products/7930726--strauss-j-ii-die-fledermaus",
+              "publication": "Gramophone Classical Music Guide",
+              "critic": null,
+              "kind": "review",
+              "judgement": "Praises freshness, discovery of detail and highly precise instrumental ensemble; also praises the remastering."
+            },
+            {
+              "title": "J Strauss: Die Fledermaus (live and studio performances)",
+              "url": "https://www.classical-music.com/reviews/opera/j-strauss-1",
+              "publication": "BBC Music Magazine",
+              "critic": "Christopher Cook",
+              "kind": "review",
+              "judgement": "In comparison with another studio production, identifies Kleiber with Varady and Prey as the studio choice."
+            },
+            {
+              "title": "Kleiber: Complete Recordings on Deutsche Grammophon",
+              "url": "https://www.theguardian.com/music/2010/jul/29/kleiber-deutsche-grammophon",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "Finds the studio Fledermaus surpassed by Kleiber's live Munich performance on DVD."
+            },
+            {
+              "title": "Strauss II: Die Fledermaus / Kleiber",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/strauss-ii-die-fledermaus-kleiber-9574",
+              "publication": "Deutsche Grammophon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the release, conductor, orchestra and catalogue identity."
+            },
+            {
+              "title": "Die Fledermaus — session and track metadata",
+              "url": "https://www.prestomusic.com/classical/products/7930726--strauss-j-ii-die-fledermaus",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Identifies the 1975 Herkulessaal sessions and the separate 7:40 overture."
+            }
+          ],
+          "completeness_risk": "Low for the requested overture: select the opening 7:40 track. This is the studio recording, distinct from Kleiber's Munich stage film and Vienna New Year's Concert recordings. Criticism of Ivan Rebroff's Orlofsky concerns the vocal operetta, not this instrumental track.",
+          "spotify_queries": [
+            "Kleiber Fledermaus Overture Bavarian State",
+            "Kleiber Varady Popp Die Fledermaus",
+            "Die Fledermaus Kleiber 457765"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Willi Boskovsky",
+          "orchestra": "Wiener Philharmoniker (Vienna Philharmonic)",
+          "soloists": [],
+          "label": "Decca Eloquence",
+          "catalogue_no": "480 7219",
+          "recorded": "1968; the label groups the relevant sessions as 25 and 28 June and 22–24 September",
+          "venue": "Sofiensaal, Vienna",
+          "release_title": "Romantic Overtures, Vol. 4: Overtures of Old Vienna",
+          "why": "This is a clearly identifiable standalone orchestral alternative worth further investigation. I cannot establish its suitability from the professional evidence located: the favourable review excerpts attached to the reissue concern other overtures and cannot be transferred to its Fledermaus track.",
+          "sources": [
+            {
+              "title": "Romantic Overtures: Vol. 4",
+              "url": "https://www.eloquenceclassics.com/releases-archive/romantic-overtures-vol-4-overtures-of-old-vienna/",
+              "publication": "Decca Eloquence",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms catalogue, conductor, orchestra, inclusion of the overture, venue and grouped 1968 session dates; no label-hosted criticism is used."
+            }
+          ],
+          "completeness_risk": "The release identifies the overture, but score-level completeness has not been independently checked. Do not confuse this Vienna Philharmonic recording with Boskovsky's Vienna Symphony complete-operetta recording.",
+          "spotify_queries": [
+            "Boskovsky Romantic Overtures Volume 4",
+            "Boskovsky Vienna Philharmonic Fledermaus Overture",
+            "Boskovsky 4807219"
+          ],
+          "what_is_unverified": "Two qualifying professional publications assessing this particular Fledermaus performance were not verified. The exact recording day within the label's grouped sessions is also unspecified."
+        },
+        {
+          "rank": 2,
+          "conductor": "Herbert von Karajan",
+          "orchestra": "Philharmonia Orchestra",
+          "soloists": [],
+          "label": "EMI Classics",
+          "catalogue_no": "5 67074-2",
+          "recorded": "26–30 April 1955",
+          "venue": "Kingsway Hall, London",
+          "release_title": "Johann Strauss II: Die Fledermaus — Great Recordings of the Century",
+          "why": "This ranks above Karajan's 1960 remake because BBC Music Magazine explicitly prefers its Viennese style, and Gramophone's Edward Greenfield praises exuberance together with unusually precise shaping of rubato by the Philharmonia players. My inference is that it offers a particularly useful way to understand how tiny adjustments of timing give the overture's dance phrases character without dissolving their continuity. The trade-off is the monaural presentation, while Kleiber retains first place because the critical evidence more explicitly addresses discovery of detail and ensemble precision.",
+          "sources": [
+            {
+              "title": "Die Fledermaus — Edward Greenfield review, reprinted in Gramophone's July 2014 Karajan special, page 29",
+              "url": "https://www.scribd.com/doc/282370804/KARAJAN-CD-REVIEWS-GRAMOPHONE-2014",
+              "publication": "Gramophone",
+              "critic": "Edward Greenfield",
+              "kind": "review",
+              "judgement": "Praises polished exuberance and precision in Viennese rubato from singers and orchestra; this is a reproduced professional review."
+            },
+            {
+              "title": "Debussy, Johann Strauss II, Mozart, Strauss, Verdi, Wagner",
+              "url": "https://www.classical-music.com/reviews/opera/debussy-johann-strauss-ii-mozart-strauss-verdi-wagner",
+              "publication": "BBC Music Magazine",
+              "critic": null,
+              "kind": "review",
+              "judgement": "Commends the 1955 Fledermaus's Viennese character and considers the later Decca remake overblown."
+            },
+            {
+              "title": "Johann Strauss II: Die Fledermaus",
+              "url": "https://www.hifinews.com/content/johann-strauss-ii-die-fledermaus",
+              "publication": "Hi-Fi News",
+              "critic": "Peter Quantrill",
+              "kind": "comparative survey",
+              "judgement": "Finds the 1955 interpretation stylistically secure, while judging the 1960 remake more heavily upholstered."
+            },
+            {
+              "title": "Strauss, Johann Jr.: Die Fledermaus — recording and reissue identification",
+              "url": "https://musicwebinternational.com/2023/12/strauss-johann-jr-die-fledermaus-warner-classics/",
+              "publication": "MusicWeb International",
+              "critic": "Robert McKechnie",
+              "kind": "identity",
+              "judgement": "Confirms the 1955 Kingsway Hall performance, original reviewed EMI catalogue 5670742 and subsequent Warner reissue; not counted as professional criticism."
+            },
+            {
+              "title": "Strauss: Die Fledermaus — original review's session information",
+              "url": "https://www.musicweb-international.com/classrev/2001/dec01/strauss_fledermaus.htm",
+              "publication": "MusicWeb International",
+              "critic": "Robert McKechnie",
+              "kind": "identity",
+              "judgement": "Supplies the recording dates, 26–30 April 1955; used for identity only."
+            }
+          ],
+          "completeness_risk": "Low for the opening overture, approximately 7:50. Identify the Philharmonia performance with Schwarzkopf, Gedda and Streich; Karajan made several different recordings. The cited Gramophone assessment concerns EMI's remastering, so its transfer-specific praise should not automatically be applied to unrelated public-domain editions.",
+          "spotify_queries": [
+            "Karajan Philharmonia Fledermaus Overture",
+            "Schwarzkopf Gedda Streich Die Fledermaus Karajan",
+            "Karajan Fledermaus 1955"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        },
+        {
+          "rank": 3,
+          "conductor": "Herbert von Karajan",
+          "orchestra": "Wiener Philharmoniker (Vienna Philharmonic)",
+          "soloists": [],
+          "label": "Decca",
+          "catalogue_no": "475 8319",
+          "recorded": "12–20 June 1960",
+          "venue": "Sofiensaal, Vienna",
+          "release_title": "Johann Strauss: Die Fledermaus — With Gala Sequence",
+          "why": "This remains a serious alternative, but ranks below the first two because professional judgments conflict: BBC Music Magazine's 2007 review celebrates its effervescence, whereas another BBC review finds it overblown and Peter Quantrill's comparative survey questions the production's thickness. My inference is that comparing its more luxuriant presentation with Karajan's 1955 performance can illuminate differences in phrase weight and orchestral colour, but the evidence is less reassuring for your priority of hearing fine relationships inside the orchestra. The trade-off is sumptuous theatrical atmosphere against the possibility that the recorded richness draws attention away from those relationships.",
+          "sources": [
+            {
+              "title": "Die Fledermaus — BBC Music Magazine, May 2007, excerpt reproduced by Presto",
+              "url": "https://www.prestomusic.com/classical/products/7954212--strauss-j-ii-die-fledermaus",
+              "publication": "BBC Music Magazine",
+              "critic": null,
+              "kind": "review",
+              "judgement": "Awards five stars and praises the Vienna Philharmonic's effervescence and the performance's luxuriant Viennese character."
+            },
+            {
+              "title": "Debussy, Johann Strauss II, Mozart, Strauss, Verdi, Wagner",
+              "url": "https://www.classical-music.com/reviews/opera/debussy-johann-strauss-ii-mozart-strauss-verdi-wagner",
+              "publication": "BBC Music Magazine",
+              "critic": null,
+              "kind": "review",
+              "judgement": "In contrast to the magazine's 2007 assessment, regards the Decca remake as overblown beside Karajan's 1955 performance."
+            },
+            {
+              "title": "Johann Strauss II: Die Fledermaus",
+              "url": "https://www.hifinews.com/content/johann-strauss-ii-die-fledermaus",
+              "publication": "Hi-Fi News",
+              "critic": "Peter Quantrill",
+              "kind": "comparative survey",
+              "judgement": "Attributes the remake's heavier Viennese coating partly to Decca's spectacular engineering."
+            },
+            {
+              "title": "J. Strauss: Die Fledermaus — With Gala Sequence",
+              "url": "https://www.deccaclassics.com/de/katalog/produkte/j-strauss-die-fledermaus-karajan-8379",
+              "publication": "Decca Classics",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the Decca release, Vienna Philharmonic, conductor and catalogue identity."
+            },
+            {
+              "title": "Karajan: Die Fledermaus — original session documentation",
+              "url": "https://s3-eu-west-1.amazonaws.com/pristine-classical-storage/covers/PACO068.pdf",
+              "publication": "Pristine Classical",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Documents the original recording dates and Sofiensaal venue; used only to identify the underlying 1960 performance."
+            }
+          ],
+          "completeness_risk": "Low for the separate 8:01 overture. Select the Decca studio performance, not Karajan's different 1960 Vienna State Opera live recording. The Gala Sequence changes the full album's length, not the overture; later remasters can also differ slightly in track timing.",
+          "spotify_queries": [
+            "Karajan Vienna Fledermaus Gala Decca",
+            "Gueden Kmentt Resnik Die Fledermaus Karajan",
+            "Die Fledermaus Karajan 4758319"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        }
+      ],
+      "policy_research": {
+        "policy": "prelisten-identity-v1",
+        "at": "2026-10-15T21:35:12+00:00",
+        "outcome": "refreshed"
+      },
+      "policy_research_history": [
+        {
+          "policy": "prelisten-identity-v1",
+          "at": "2026-10-15T21:35:12+00:00",
+          "prior_research": {
+            "spec": {
+              "composer": "Johann Strauss II",
+              "work": "Die Fledermaus: Overture",
+              "key": "A major",
+              "catalogue_no": "RV 503，序曲",
+              "version": "轻歌剧《蝙蝠》的完整序曲；节目未注明编配者或所用版本，原管弦乐版仅作为预听工作假设。",
+              "movements": [],
+              "typical_duration_min": [
+                7,
+                10
+              ],
+              "version_notes": [
+                "这里的完整性指完整序曲，不指整部轻歌剧。",
+                "序曲是连续乐段，没有必须逐项列出的独立乐章。",
+                "钢琴、铜管及管乐团改编不能直接视为本场版本；整张歌剧专辑的时长也不能用于判断序曲是否完整。",
+                "现场配器版本尚未确认。"
+              ],
+              "sources": [
+                {
+                  "title": "Chloe Chua & Korngold",
+                  "url": "https://aucklandphil.nz/concert/chloe-chua-korngold/",
+                  "publication": "Auckland Philharmonia",
+                  "critic": null,
+                  "kind": "identity",
+                  "judgement": "确认节目列的是 Die Fledermaus: Overture，未说明改编版本。"
+                },
+                {
+                  "title": "Overtures, waltzes & polkas：作品编目",
+                  "url": "https://catalogue.bnf.fr/ark%3A/12148/cb383801258",
+                  "publication": "Bibliothèque nationale de France",
+                  "critic": null,
+                  "kind": "identity",
+                  "judgement": "将《蝙蝠》序曲编为 Die Fledermaus, RV 503, Ouvertüre。"
+                }
+              ]
+            },
+            "candidates": [
+              {
+                "rank": 1,
+                "conductor": "Carlos Kleiber",
+                "orchestra": "Bayerisches Staatsorchester",
+                "soloists": [],
+                "label": "Deutsche Grammophon",
+                "catalogue_no": "457 765-2",
+                "recorded": "1975-10",
+                "venue": "Herkulessaal, Residenz, Munich",
+                "release_title": "Johann Strauss II: Die Fledermaus — The Originals",
+                "why": "Christopher Cook 在比较录音时明确首选这套录音室版本，Alan Blyth 也肯定同一 CD 演绎的活力；它是本项唯一达到两家专业刊物评价门槛的入围录音。依据这些判断，我建议用其中的序曲追踪舞曲主题的转换、乐句收放和戏剧节奏，但两篇评价主要针对整套轻歌剧，不能据此声称序曲的每层内声部都已得到专业交叉验证。取舍是评论针对性较弱；我未完整试听该录音，听觉细节仍需实际复听验证。",
+                "sources": [
+                  {
+                    "title": "J Strauss: Die Fledermaus (live and studio performances)",
+                    "url": "https://www.classical-music.com/reviews/opera/j-strauss-1",
+                    "publication": "BBC Music Magazine",
+                    "critic": "Christopher Cook",
+                    "kind": "review",
+                    "judgement": "比较其他录音后，明确把 Kleiber、Várady、Prey 的版本列为录音室首选；评价对象是全剧。"
+                  },
+                  {
+                    "title": "Carlos Kleiber：讣文中的录音评价",
+                    "url": "https://www.theguardian.com/news/2004/jul/21/guardianobituaries.artsobituaries",
+                    "publication": "The Guardian",
+                    "critic": "Alan Blyth",
+                    "kind": "review",
+                    "judgement": "在讣文中肯定其《蝙蝠》CD 的活力；并非序曲专项评论。"
+                  },
+                  {
+                    "title": "Strauss II: Die Fledermaus / Kleiber",
+                    "url": "https://www.deutschegrammophon.com/en/catalogue/products/strauss-ii-die-fledermaus-kleiber-9574",
+                    "publication": "Deutsche Grammophon",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "确认演出者、The Originals 发行及对应 457 765-2 的商品身份。"
+                  },
+                  {
+                    "title": "Strauss — Die Fledermaus：录音资料",
+                    "url": "https://operacollectie.nl/fc3e6300.htm",
+                    "publication": "Opera Collectie",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "列明 1975 年 10 月、慕尼黑 Herkulessaal 的录音资料；不作为专业评价计数。"
+                  }
+                ],
+                "completeness_risk": "低：选取开头的 Overture 单轨，约 7 分 40 秒；其余声乐曲目不属于本场所列作品。勿与 Kleiber 的维也纳新年音乐会或其他现场录音混淆。",
+                "spotify_queries": [
+                  "Strauss Fledermaus Kleiber Bayerisches",
+                  "Die Fledermaus Overture Kleiber 1975"
+                ],
+                "professional_sources": [
+                  "BBC Music Magazine",
+                  "The Guardian"
+                ]
+              }
+            ],
+            "leads": [],
+            "attempts": [
+              {
+                "tier": "candidate",
+                "rank": 1,
+                "candidate": "Carlos Kleiber / Bayerisches Staatsorchester / Deutsche Grammophon",
+                "status": "insufficient",
+                "failures": [],
+                "warnings": [
+                  "no reliable section list: completeness rests on duration and the release's track list",
+                  "not shown in Spotify metadata: ['Bayerisches Staatsorchester']"
+                ],
+                "evidence": {
+                  "verdict": "unknown",
+                  "findings": "DG 官方页确认 457 765-2／The Originals 的演出者为 Carlos Kleiber 与 Bayerisches Staatsorchester；环球官方曲目表使用英文名 Bavarian State Orchestra，因此乐团名称差异不构成冲突。环球将序曲单列为第 1 轨，时长 7:38，与所选曲目的约 7.7 分钟相符，支持选中了目标录音的序曲。单轨选择没有跨轨排序问题，也无需加入全剧声乐曲目，但曲目表与时长不足以独立证明内部完全无删节。奥克兰爱乐节目页仅注明《蝙蝠》序曲，未说明所用版本或编配，因此尚不能确认录音与现场版本完全一致。",
+                  "sources": [
+                    {
+                      "title": "STRAUSS II Die Fledermaus / Kleiber — Deutsche Grammophon",
+                      "url": "https://www.deutschegrammophon.com/en/catalogue/products/strauss-ii-die-fledermaus-kleiber-9574"
+                    },
+                    {
+                      "title": "J. Strauss II: Die Fledermaus — Universal Music Italia 官方曲目表",
+                      "url": "https://www.universalmusic.it/musica-classica/album/j-strauss-ii-die-fledermaus_31891467534/"
+                    },
+                    {
+                      "title": "Chloe Chua & Korngold — Auckland Philharmonia",
+                      "url": "https://aucklandphil.nz/concert/chloe-chua-korngold/"
+                    }
+                  ]
+                },
+                "search_expanded": false
+              }
+            ]
+          }
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Carlos Kleiber / Bayerisches Staatsorchester (Bavarian State Orchestra) / Deutsche Grammophon",
+        "why": "I rank this above Karajan's 1955 account because Gramophone explicitly connects interpretative freshness with attention to nuance and exceptional ensemble precision, while BBC Music Magazine's Christopher Cook independently selects it as the studio benchmark. My inference is that this combination best serves repeated listening to the overture's lyrical interruptions, instrumental exchanges and returning dance themes as elements of a developing dramatic argument. The trade-off is its concentrated 7:40 trajectory; agreement is not universal, since the Guardian's Andrew Clements prefers Kleiber's live Munich alternative.",
+        "sources": [
+          {
+            "title": "Die Fledermaus — Gramophone Classical Music Guide 2010 assessment, reproduced by Presto",
+            "url": "https://www.prestomusic.com/classical/products/7930726--strauss-j-ii-die-fledermaus",
+            "publication": "Gramophone Classical Music Guide",
+            "critic": null,
+            "kind": "review",
+            "judgement": "Praises freshness, discovery of detail and highly precise instrumental ensemble; also praises the remastering."
+          },
+          {
+            "title": "J Strauss: Die Fledermaus (live and studio performances)",
+            "url": "https://www.classical-music.com/reviews/opera/j-strauss-1",
+            "publication": "BBC Music Magazine",
+            "critic": "Christopher Cook",
+            "kind": "review",
+            "judgement": "In comparison with another studio production, identifies Kleiber with Varady and Prey as the studio choice."
+          },
+          {
+            "title": "Kleiber: Complete Recordings on Deutsche Grammophon",
+            "url": "https://www.theguardian.com/music/2010/jul/29/kleiber-deutsche-grammophon",
+            "publication": "The Guardian",
+            "critic": "Andrew Clements",
+            "kind": "review",
+            "judgement": "Finds the studio Fledermaus surpassed by Kleiber's live Munich performance on DVD."
+          },
+          {
+            "title": "Strauss II: Die Fledermaus / Kleiber",
+            "url": "https://www.deutschegrammophon.com/en/catalogue/products/strauss-ii-die-fledermaus-kleiber-9574",
+            "publication": "Deutsche Grammophon",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms the release, conductor, orchestra and catalogue identity."
+          },
+          {
+            "title": "Die Fledermaus — session and track metadata",
+            "url": "https://www.prestomusic.com/classical/products/7930726--strauss-j-ii-die-fledermaus",
+            "publication": "Presto Music",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Identifies the 1975 Herkulessaal sessions and the separate 7:40 overture."
+          }
+        ],
+        "album": {
+          "id": "2g12QZ0wXFoyOyDo8nUUsM",
+          "name": "Strauss: Die Fledermaus",
+          "release_date": "1976-01-01",
+          "artists": [
+            "Johann Strauss II",
+            "Bavarian State Orchestra",
+            "Carlos Kleiber"
+          ],
+          "url": "https://open.spotify.com/album/2g12QZ0wXFoyOyDo8nUUsM"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:6FbPeP7zBqDfWUFSotbmUq",
+            "name": "Die Fledermaus: Overture",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 460000,
+            "artists": [
+              "Johann Strauss II",
+              "Bavarian State Orchestra",
+              "Carlos Kleiber"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Overture",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        ],
+        "total_min": 7.7,
+        "match_reason": "Matches the specified Kleiber/Bavarian State Orchestra studio recording and its 7:40 opening overture. Disc 1, track 1 contains the complete requested work; all subsequent operetta tracks are excluded. The supplied Spotify metadata does not display catalogue number 457 765-2 or The Originals branding.",
+        "warnings": [
+          "not shown in Spotify metadata: ['Bayerisches Staatsorchester (Bavarian State Orchestra)']"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "The supplied Spotify metadata matches Kleiber’s DG studio recording: Bayerisches Staatsorchester and Bavarian State Orchestra name the same orchestra, as the discography explicitly confirms. DG identifies the Originals release corresponding to catalogue 457 765-2, while Presto documents the October 1975 Herkulessaal recording and its opening 7:40 overture, consistent with the selected track’s rounded 7.7 minutes. The single selected track contains the complete orchestral overture, satisfying the sole required section in order; its identification rests on recording and track-list evidence, not duration alone. Selecting that overture from the operetta matches the specified excerpt, without establishing equivalence to unpublished concert alterations.",
+          "sources": [
+            {
+              "title": "Deutsche Grammophon — STRAUSS II Die Fledermaus / Kleiber",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/strauss-ii-die-fledermaus-kleiber-9574"
+            },
+            {
+              "title": "Presto Music — Strauss, J, II: Die Fledermaus, E4577652",
+              "url": "https://www.prestomusic.com/classical/products/7930726--strauss-j-ii-die-fledermaus"
+            },
+            {
+              "title": "MusicBrainz — Die Fledermaus: recording credits and track list",
+              "url": "https://musicbrainz.org/release/2ad1717c-bb90-4952-a759-a97c970d510a"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Carlos Kleiber / Bayerisches Staatsorchester (Bavarian State Orchestra) / Deutsche Grammophon",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "not shown in Spotify metadata: ['Bayerisches Staatsorchester (Bavarian State Orchestra)']"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "The supplied Spotify metadata matches Kleiber’s DG studio recording: Bayerisches Staatsorchester and Bavarian State Orchestra name the same orchestra, as the discography explicitly confirms. DG identifies the Originals release corresponding to catalogue 457 765-2, while Presto documents the October 1975 Herkulessaal recording and its opening 7:40 overture, consistent with the selected track’s rounded 7.7 minutes. The single selected track contains the complete orchestral overture, satisfying the sole required section in order; its identification rests on recording and track-list evidence, not duration alone. Selecting that overture from the operetta matches the specified excerpt, without establishing equivalence to unpublished concert alterations.",
+            "sources": [
+              {
+                "title": "Deutsche Grammophon — STRAUSS II Die Fledermaus / Kleiber",
+                "url": "https://www.deutschegrammophon.com/en/catalogue/products/strauss-ii-die-fledermaus-kleiber-9574"
+              },
+              {
+                "title": "Presto Music — Strauss, J, II: Die Fledermaus, E4577652",
+                "url": "https://www.prestomusic.com/classical/products/7930726--strauss-j-ii-die-fledermaus"
+              },
+              {
+                "title": "MusicBrainz — Die Fledermaus: recording credits and track list",
+                "url": "https://musicbrainz.org/release/2ad1717c-bb90-4952-a759-a97c970d510a"
+              }
+            ]
+          },
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-10-15T21:35:19+00:00"
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Erich Wolfgang Korngold",
+        "work": "Violin Concerto in D major",
+        "key": "D major",
+        "catalogue_no": "Op. 35",
+        "version": "通常演奏的 1945 年定稿、1947 年首演版本，完整三乐章；本场未明确确认完整性或版本。",
+        "movements": [
+          "Moderato nobile",
+          "Romanze: Andante",
+          "Finale: Allegro assai vivace"
+        ],
+        "typical_duration_min": [
+          22,
+          29
+        ],
+        "version_notes": [
+          "早期构思始于 1937 年，1945 年重新整理完成；不能把早期构思当作本场宣布演奏的另一个版本。",
+          "常规商业录音使用完整三乐章定稿，速度差异本身不表示删节。",
+          "下列候选均核到三乐章；专辑中搭配的其他协奏曲或六重奏不计入本作品时长。"
+        ],
+        "sources": [
+          {
+            "title": "Chloe Chua & Korngold",
+            "url": "https://aucklandphil.nz/concert/chloe-chua-korngold/",
+            "publication": "Auckland Philharmonia",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "只列 Violin Concerto，没有宣布节选、修订版或删节。"
+          },
+          {
+            "title": "Korngold: Violin Concerto — String Sextet",
+            "url": "https://www.chandos.net/products/catalogue/CHAN_20135",
+            "publication": "Chandos",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认 D 大调、Op.35、三乐章及 1937 年构思、1945 年修订完成的作品身份。"
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 3,
+          "conductor": "James Gaffigan",
+          "orchestra": "Frankfurt Radio Symphony Orchestra / hr-Sinfonieorchester",
+          "soloists": [
+            "Vilde Frang"
+          ],
+          "label": "Warner Classics",
+          "catalogue_no": "2564600921",
+          "recorded": "2015",
+          "venue": "hr-Sendesaal, Frankfurt",
+          "release_title": "Korngold & Britten: Violin Concertos",
+          "why": "Molleson 肯定其脆弱感，Duchen 却批评独奏开头过度抒情，因此我把它放在 Ehnes 之后。Duchen 同时高度赞赏 Gaffigan 控制的透明织体与起伏，说明它仍值得用来听乐队层次和情绪变化；取舍是你需要判断独奏的强烈措辞是否让结构更清楚。这里保留专业意见的分歧，我未完整试听该录音。",
+          "sources": [
+            {
+              "title": "Vilde Frang and the Frankfurt Radio Symphony play Britten and Korngold",
+              "url": "https://www.classical-music.com/reviews/concerto/vilde-frang-and-frankfurt-radio-symphony-play-britten-and-korngold",
+              "publication": "BBC Music Magazine",
+              "critic": "Jessica Duchen",
+              "kind": "review",
+              "judgement": "批评 Korngold 独奏开头的表达过度，却高度肯定乐队起伏、透明度及细致控制；评分三星。"
+            },
+            {
+              "title": "Britten/Korngold: Violin Concertos CD review — phrases that pour with urgency",
+              "url": "https://www.theguardian.com/music/2016/jan/28/brittenkorngold-violin-concertos-cd-review-vilde-frang-frankfurt-radio-symphony",
+              "publication": "The Guardian",
+              "critic": "Kate Molleson",
+              "kind": "review",
+              "judgement": "肯定疑虑与脆弱感，认为伴奏稍欠灵气。"
+            },
+            {
+              "title": "Benjamin Britten / Erich Wolfgang Korngold: Violinkonzerte",
+              "url": "https://www.hr-sinfonieorchester.de/media/cds/benjamin-britten--erich-wolfgang-korngold-violinkonzerte%2Ccd-britten_korngold_violinkonzerte-100.html",
+              "publication": "hr-Sinfonieorchester",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认演出者、2015 年夏录音与 Warner 发行条码 0825646009213。"
+            },
+            {
+              "title": "Korngold & Britten: Violin Concertos",
+              "url": "https://www.warnerclassics.com/release/korngold-britten-violin-concertos",
+              "publication": "Warner Classics",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认专辑身份、2016 年发行及对应条码。"
+            },
+            {
+              "title": "Violin Concertos：唱片内页资料转录",
+              "url": "https://www.musik-sammler.de/release/erich-wolfgang-korngold-benjamin-britten-violin-concertos-split-cd-1602525/",
+              "publication": "Musik-Sammler",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "转录内页所列 Frankfurt hr-Sendesaal；仅用于地点核对，不作为专业评论。"
+            }
+          ],
+          "completeness_risk": "低：Korngold 为三个乐章，约 25 分 44 秒。不要把同碟 Britten 的三乐章加入播放队列。",
+          "spotify_queries": [
+            "Korngold Frang Gaffigan",
+            "Frang Korngold Britten",
+            "Korngold Frankfurt Frang"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "rank": 1,
+          "conductor": "John Wilson",
+          "orchestra": "RTÉ Concert Orchestra",
+          "soloists": [
+            "Andrew Haveron"
+          ],
+          "label": "Chandos",
+          "catalogue_no": "CHAN 20135",
+          "recorded": "2015-12-16至2015-12-17",
+          "venue": "RTÉ Studio 1, Dublin",
+          "release_title": "Korngold: Violin Concerto — String Sextet",
+          "why": "Richard Bratby 的比较文章赞赏它的清晰与精致，Graham Rickson 则认为 Haveron 的温暖表达自然、不夸张；我据此把它排在 Ehnes 之前，优先满足你从旋律感动逐步听懂细节的目标。它值得用于追踪独奏乐句如何交给乐队，以及浪漫旋律下方的伴奏怎样改变情绪；取舍是较少强调英雄式的大幅度姿态。两位评论家的判断相互支持，我未完整试听该录音。",
+          "sources": [
+            {
+              "title": "From bad joke to 21st-century classic: the best recordings of Korngold’s Violin Concerto",
+              "url": "https://spectator.com/article/from-bad-joke-to-21st-century-classic-the-best-recordings-of-korngold-s-violin-concerto/",
+              "publication": "The Spectator",
+              "critic": "Richard Bratby",
+              "kind": "comparative survey",
+              "judgement": "在比较 Heifetz、Shaham、Mutter、Juillet、Ehnes 等录音时，肯定 Haveron／Wilson 的清晰、精致与风格理解。"
+            },
+            {
+              "title": "Classical CDs Weekly: Korngold, Gabriel Prokofiev, Barbara Hannigan",
+              "url": "https://www.theartsdesk.com/classical-music/classical-cds-weekly-korngold-gabriel-prokofiev-barbara-hannigan",
+              "publication": "The Arts Desk",
+              "critic": "Graham Rickson",
+              "kind": "review",
+              "judgement": "赞赏丰富而不夸大的独奏音色、慢乐章开头的措辞、温暖伴奏和精彩终乐章。"
+            },
+            {
+              "title": "Korngold: Violin Concerto — String Sextet",
+              "url": "https://www.chandos.net/products/catalogue/CHAN_20135",
+              "publication": "Chandos",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认 CHAN 20135；协奏曲录于 2015 年 12 月的 Dublin RTÉ Studio 1，约 24 分 48 秒。"
+            }
+          ],
+          "completeness_risk": "低：协奏曲是前三轨，三乐章齐全。专辑 2020 年发行；同碟六重奏录于 2019 年，不能把那个日期或 Sinfonia of London Chamber Ensemble 套用于协奏曲。",
+          "spotify_queries": [
+            "Korngold Haveron Wilson",
+            "Korngold Violin Concerto RTE Wilson",
+            "Korngold Haveron String Sextet"
+          ],
+          "professional_sources": [
+            "The Arts Desk"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (The Arts Desk); 2 required"
+        },
+        {
+          "rank": 2,
+          "conductor": "Bramwell Tovey",
+          "orchestra": "Vancouver Symphony Orchestra",
+          "soloists": [
+            "James Ehnes"
+          ],
+          "label": "Onyx",
+          "catalogue_no": "ONYX 4016",
+          "recorded": "2006-02-22至2006-02-23",
+          "venue": "Orpheum Theatre, Vancouver",
+          "release_title": "Barber, Korngold, Walton: Violin Concertos",
+          "why": "Tim Homfray 明确赞赏 Ehnes 在抒情中保持推进、让各乐章结构清楚，并能与乐队形成对话；Bratby 的比较文章也肯定其宽广而高贵的表达，因此我把它排在评论分歧较大的 Frang 之前。它尤其适合听懂长旋律怎样保持方向，以及独奏怎样既突出又融入乐队；相对首选 Haveron，取舍是更偏宽广、英雄性的整体气质。以上是评论判断与我的适配排序，我未完整试听该录音。",
+          "sources": [
+            {
+              "title": "Barber: Violin Concerto op.14. Korngold: Violin Concerto op.35. Walton: Violin Concerto",
+              "url": "https://www.thestrad.com/barber-violin-concerto-op14-korngold-violin-concerto-op35-walton-violin-concerto/712.article",
+              "publication": "The Strad",
+              "critic": "Tim Homfray",
+              "kind": "review",
+              "judgement": "认为旋律表达与结构推进兼备，乐队对话清楚，录音既丰富又能保持独奏与乐队的关系。"
+            },
+            {
+              "title": "From bad joke to 21st-century classic: the best recordings of Korngold’s Violin Concerto",
+              "url": "https://spectator.com/article/from-bad-joke-to-21st-century-classic-the-best-recordings-of-korngold-s-violin-concerto/",
+              "publication": "The Spectator",
+              "critic": "Richard Bratby",
+              "kind": "comparative survey",
+              "judgement": "将 Ehnes 的版本理解为具有古典协奏曲传统的雄辩、尊严与宽广。"
+            },
+            {
+              "title": "ONYX 4016：官方唱片内页",
+              "url": "https://onyxclassics.com/pressroom/ONYX4016.pdf",
+              "publication": "Onyx",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认演出者、三乐章和 Orpheum Theatre 的 2006 年 2 月 22—23 日协奏曲录音。"
+            }
+          ],
+          "completeness_risk": "低：Korngold 实际位于专辑前三轨，约 24 分 52 秒，尽管封面把 Barber 写在前面；同碟 Barber、Walton 的录音日期不同。",
+          "spotify_queries": [
+            "Korngold Ehnes Tovey",
+            "Ehnes Barber Korngold Walton",
+            "Korngold Vancouver Ehnes"
+          ],
+          "professional_sources": [],
+          "what_is_unverified": "only 0 professional publication(s) with a working link (none); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "James Gaffigan / Frankfurt Radio Symphony Orchestra / hr-Sinfonieorchester / Vilde Frang / Warner Classics",
+        "why": "Molleson 肯定其脆弱感，Duchen 却批评独奏开头过度抒情，因此我把它放在 Ehnes 之后。Duchen 同时高度赞赏 Gaffigan 控制的透明织体与起伏，说明它仍值得用来听乐队层次和情绪变化；取舍是你需要判断独奏的强烈措辞是否让结构更清楚。这里保留专业意见的分歧，我未完整试听该录音。",
+        "sources": [
+          {
+            "title": "Vilde Frang and the Frankfurt Radio Symphony play Britten and Korngold",
+            "url": "https://www.classical-music.com/reviews/concerto/vilde-frang-and-frankfurt-radio-symphony-play-britten-and-korngold",
+            "publication": "BBC Music Magazine",
+            "critic": "Jessica Duchen",
+            "kind": "review",
+            "judgement": "批评 Korngold 独奏开头的表达过度，却高度肯定乐队起伏、透明度及细致控制；评分三星。"
+          },
+          {
+            "title": "Britten/Korngold: Violin Concertos CD review — phrases that pour with urgency",
+            "url": "https://www.theguardian.com/music/2016/jan/28/brittenkorngold-violin-concertos-cd-review-vilde-frang-frankfurt-radio-symphony",
+            "publication": "The Guardian",
+            "critic": "Kate Molleson",
+            "kind": "review",
+            "judgement": "肯定疑虑与脆弱感，认为伴奏稍欠灵气。"
+          },
+          {
+            "title": "Benjamin Britten / Erich Wolfgang Korngold: Violinkonzerte",
+            "url": "https://www.hr-sinfonieorchester.de/media/cds/benjamin-britten--erich-wolfgang-korngold-violinkonzerte%2Ccd-britten_korngold_violinkonzerte-100.html",
+            "publication": "hr-Sinfonieorchester",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认演出者、2015 年夏录音与 Warner 发行条码 0825646009213。"
+          },
+          {
+            "title": "Korngold & Britten: Violin Concertos",
+            "url": "https://www.warnerclassics.com/release/korngold-britten-violin-concertos",
+            "publication": "Warner Classics",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认专辑身份、2016 年发行及对应条码。"
+          },
+          {
+            "title": "Violin Concertos：唱片内页资料转录",
+            "url": "https://www.musik-sammler.de/release/erich-wolfgang-korngold-benjamin-britten-violin-concertos-split-cd-1602525/",
+            "publication": "Musik-Sammler",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "转录内页所列 Frankfurt hr-Sendesaal；仅用于地点核对，不作为专业评论。"
+          }
+        ],
+        "album": {
+          "id": "7HveGaa5g0Et3UN77xBUo3",
+          "name": "Korngold & Britten: Violin Concertos",
+          "release_date": "2016-02-05",
+          "artists": [
+            "Vilde Frang",
+            "Jonathan Cohen",
+            "Frankfurt Radio Symphony Orchestra"
+          ],
+          "url": "https://open.spotify.com/album/7HveGaa5g0Et3UN77xBUo3"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:4p5S3E8iuXLnpXr4TstIOL",
+            "name": "Korngold: Violin Concerto in D Major, Op. 35: I. Moderato nobile",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 563533,
+            "artists": [
+              "Erich Wolfgang Korngold",
+              "Vilde Frang",
+              "James Gaffigan",
+              "Hr-sinfonieorchester"
+            ]
+          },
+          {
+            "uri": "spotify:track:2pUO0ZMcOFx3mrW3cG9roi",
+            "name": "Korngold: Violin Concerto in D Major, Op. 35: II. Romanze",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 530840,
+            "artists": [
+              "Erich Wolfgang Korngold",
+              "Vilde Frang",
+              "James Gaffigan",
+              "Hr-sinfonieorchester"
+            ]
+          },
+          {
+            "uri": "spotify:track:3ycBid8kw8ugDGI7Omw4Sc",
+            "name": "Korngold: Violin Concerto in D Major, Op. 35: III. Allegro assai vivace",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 451746,
+            "artists": [
+              "Erich Wolfgang Korngold",
+              "Vilde Frang",
+              "James Gaffigan",
+              "Hr-sinfonieorchester"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Moderato nobile",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Romanze: Andante",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Finale: Allegro assai vivace",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          }
+        ],
+        "total_min": 25.8,
+        "match_reason": "专辑标题及发行日期吻合；三条 Korngold 曲目的署名均为 Frang、Gaffigan 与 hr-Sinfonieorchester，匹配指定录音。专辑层级另列 Jonathan Cohen，但所选曲目明确列 Gaffigan。曲目 1–3 覆盖完整三乐章，共 25:44；曲目 4–6 属于 Britten，不纳入。",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "James Gaffigan / Frankfurt Radio Symphony Orchestra / hr-Sinfonieorchester / Vilde Frang / Warner Classics",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null
+        }
+      ],
+      "last_try": "2026-10-14T20:35:18+00:00"
+    },
+    {
+      "order": 3,
+      "spec": {
+        "composer": "Richard Wagner",
+        "work": "Parsifal: Good Friday Music / Karfreitagszauber",
+        "version": "独立的无声乐管弦乐音乐会节选；不含第一幕前奏曲，不要求播放整部歌剧或其他《帕西法尔》组曲段落。现场具体改编及配器版本未注明，以下录音不宣称与现场版本完全相同。",
+        "movements": [],
+        "structure": {
+          "kind": "continuous",
+          "source": {
+            "title": "Wagner: Charfreitags-Zauber aus Parsifal，音乐会管弦乐总谱，Schott 23605，Sibley Music Library",
+            "url": "https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=70259&itemId=21725",
+            "verified": true
+          },
+          "note": "依据独立音乐会总谱所呈现的连续乐段，而非从空数组推断；内部没有必须逐项列出的固定乐章。"
+        },
+        "typical_duration_min": [
+          9,
+          13
+        ],
+        "duration_evidence": {
+          "range_min": 9,
+          "range_max": 9,
+          "source": {
+            "title": "Schott: Wagner—Performance Materials and Versions，管弦乐节选目录",
+            "url": "https://schott-production.s3.eu-central-1.amazonaws.com/public_content/element/315026/dl/Wagner_-_Performance_Materials_and_Versions.pdf",
+            "verified": true
+          },
+          "note": "这里的9分钟是出版社标示的约时，不是演奏时长上下限。typical_duration_min为结合该约时及下列完整节选录音时长作出的实用估计，不是来源直接公布的统计范围。",
+          "recording_examples": [
+            {
+              "performers": "Hallé / Mark Elder",
+              "duration": "10:23",
+              "source": {
+                "title": "Wagner—Orchestral Works，CDHLL7517",
+                "url": "https://www.prestomusic.com/classical/products/7954126--wagner-orchestral-works"
+              }
+            },
+            {
+              "performers": "Philadelphia Orchestra / Christian Thielemann",
+              "duration": "12:39",
+              "source": {
+                "title": "Wagner: Orchestral Works，4791120",
+                "url": "https://www.prestomusic.com/classical/products/8026693--wagner-orchestral-works"
+              }
+            }
+          ]
+        },
+        "version_notes": [
+          "Schott分别列有纯管弦乐版及男高音、男低音与乐队版，约时分别为9分钟及11分钟；二者不能仅凭名称视为相同录音身份。",
+          "不同音乐会编排可能改变起止位置、声乐旋律的处理及结尾；Hutschenruyter等人的改编也应另行辨认，不能仅凭时长判断删节。",
+          "Abbado、Gourlay、de Vlieger等较长组曲中的同名音轨可能只是组曲的一部分，不可自动当作完整独立音乐会节选。",
+          "9至13分钟只是常见完整独立节选的检索范围，较慢或采用不同边界的版本可能超出；三四分钟的同名音轨尤其需要核对内容。"
+        ],
+        "spec_sources": [
+          {
+            "title": "Schott: Wagner—Performance Materials and Versions",
+            "url": "https://schott-production.s3.eu-central-1.amazonaws.com/public_content/element/315026/dl/Wagner_-_Performance_Materials_and_Versions.pdf",
+            "supports": "管弦乐版与声乐版的区分、配器及出版社约时。"
+          },
+          {
+            "title": "The Passion of the Passacaille: Ravel, Wagner, Parsifal",
+            "url": "https://www.cambridge.org/core/journals/cambridge-opera-journal/article/abs/passion-of-the-passacaille-ravel-wagner-parsifal/0F25DCDD2DEBF3424349748FC791C3B3",
+            "supports": "圣星期五音乐涉及B大调及D大调，不能简单概括为全段只有一个调。"
+          }
+        ],
+        "critical_basis": {
+          "note": "先检索了比较综述，但未找到能够直接核验、专门比较这个独立管弦乐节选的专业综述。因此以下是交叉阅读具体唱片评论后的排序，不冒称专业综述的获胜名单；全剧推荐也没有移用于另一次节选录音。",
+          "survey_checked": {
+            "title": "Gramophone: Wagner Parsifal",
+            "url": "https://www.gramophone.co.uk/features/article/wagner-parsifal",
+            "limitation": "页面标明是全剧录音综述；正文受订阅限制，未用其中未读到的结论支持任何候选。"
+          },
+          "listening_disclosure": "以下演奏及音质描述来自署名评论家的判断；我没有完整试听这些录音。"
+        },
+        "live_version": {
+          "status": "confirmed",
+          "official_version": "excerpt"
+        },
+        "structure_required": true,
+        "selection_policy": "prelisten-identity-v1"
+      },
+      "candidates": [],
+      "leads": [
+        {
+          "conductor": "James Levine",
+          "orchestra": "The MET Orchestra",
+          "soloists": [],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "447 764-2",
+          "recorded": "1995年5月",
+          "venue": "Manhattan Center, New York",
+          "release_title": "Wagner: Orchestral Music",
+          "why": "Christopher Fifield特别赞赏圣星期五音乐的双簧管，认为其具有令人难忘的魔力，因此值得继续核验作为理解木管抒情角色的选择。他同时指出录音非常靠前；这份评论支持其吸引力，却不足以单独证明整体声部关系优于正式候选。",
+          "sources": [
+            {
+              "title": "Wagner: Operatic preludes & excerpts",
+              "url": "https://www.classical-music.com/reviews/orchestral/wagner-27",
+              "publication": "BBC Music Magazine",
+              "critic": "Christopher Fifield",
+              "kind": "review",
+              "judgement": "赞赏圣星期五音乐中双簧管的感染力与魔力，并指出DG录音位置非常靠前。"
+            },
+            {
+              "title": "WAGNER Orchestermusik Levine",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/wagner-orchestermusik-levine-7170",
+              "publication": "Deutsche Grammophon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "核对原始发行、演奏者及包含Karfreitagszauber的曲目。"
+            },
+            {
+              "title": "Wagner: Orchestral Music—recording information",
+              "url": "https://www.eloquenceclassics.com/releases-archive/wagner-orchestral-music/",
+              "publication": "Eloquence Classics",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "仅采用录音资料：本曲录于1995年5月纽约Manhattan Center，原始目录号447 764-2。"
+            }
+          ],
+          "completeness_risk": "中：身份及独立节选曲目已确认；具体编订者未确认，且不得与Levine的全剧录音或1991年的另一张管弦乐专辑混用评论。",
+          "spotify_queries": [
+            "Wagner Good Friday Music Levine MET",
+            "Levine Wagner 4477642",
+            "MET Orchestra Wagner Karfreitagszauber"
+          ],
+          "what_is_unverified": "尚缺第二家不同专业刊物对这次1995年录音的可核验评价。Eloquence页面所引1993年Gramophone评论早于本次录音，不能作为本候选的第二份专业支持；因此不排名。"
+        },
+        {
+          "rank": 1,
+          "conductor": "Mark Elder",
+          "orchestra": "Hallé",
+          "soloists": [],
+          "label": "Hallé",
+          "catalogue_no": "CD HLL 7517",
+          "recorded": "2007；专辑录音场次为1月23日及2月2、4日，本曲具体对应场次未单独核实",
+          "venue": "专辑使用BBC Studio 7、New Broadcasting House及Bridgewater Hall，Manchester；本曲具体使用哪个场地未单独核实",
+          "release_title": "Wagner Opera Preludes / Wagner: Orchestral Works",
+          "target_track": "Good Friday Music, Act III",
+          "why": "列在Thielemann之前，主要依据Colin Anderson对本曲深入而内省的处理，以及录音清晰、具实体感和纵深的评价；这比第二名所获评论中高音弦乐偏硬的音质保留更符合你的听辨要求。我的选曲推论是，它适合反复追踪木管与弦乐如何把仪式性的庄重逐渐转成舒展的抒情，而不只沉浸于整体气氛。代价是Anderson认为它与前一轨前奏曲衔接时有些相似感，因此预习本曲宜直接完整播放这一轨。",
+          "sources": [
+            {
+              "title": "CD Review: Hallé Wagner",
+              "url": "https://www.classicalsource.com/cd/halle-wagner/",
+              "publication": "The Classical Source",
+              "critic": "Colin Anderson",
+              "kind": "review",
+              "judgement": "赞赏录音的清晰与纵深，以及圣星期五音乐深入、内省的表达；指出与前奏曲连续播放时略有相似感。"
+            },
+            {
+              "title": "Wagner: Extracts from Parsifal; Der Fliegende Holländer; Die Meistersinger; Tristan und Isolde",
+              "url": "https://www.theguardian.com/music/2007/may/25/classicalmusicandopera.shopping2",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "Praises pacing, playing and the distinctive Parsifal atmosphere; questions album sequencing."
+            },
+            {
+              "title": "Wagner Opera Preludes",
+              "url": "https://the-halle.myshopify.com/collections/richard-wagner/products/wagner-opera-preludes",
+              "publication": "Hallé官方商店",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "核对专辑、指挥及目录号；专辑中的Anja Kampe演唱其他曲目，不是本节选的独唱者。"
+            }
+          ],
+          "completeness_risk": "低至中：发行曲目表单列完整Good Friday Music，约10分23秒；但唱片未在已核验资料中明确标出本轨采用的音乐会编订者，不能据此确认与2027年现场相同。",
+          "spotify_queries": [
+            "Wagner Good Friday Music Elder Halle",
+            "Elder Wagner HLL 7517",
+            "Halle Wagner Opera Preludes"
+          ],
+          "professional_sources": [
+            "The Guardian"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (The Guardian); 2 required"
+        },
+        {
+          "rank": 2,
+          "conductor": "Christian Thielemann",
+          "orchestra": "The Philadelphia Orchestra",
+          "soloists": [],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "453 485-2；同录音再版479 1120",
+          "recorded": "1997年4月",
+          "venue": "Giandomenico Studios, Collingswood, New Jersey",
+          "release_title": "Wagner: Preludes and Orchestral Music",
+          "target_track": "Parsifal, Act III: Karfreitagszauber",
+          "why": "这是适合认真比较的强烈个性版本：Barry Millington认为圣星期五音乐中极度拉长的乐句与悬宕具有压倒性的表现力；据此，它有助于听出延迟解决、呼吸及速度伸缩如何积累情绪。David Nice也肯定内声部色彩与乐队表现，却批评部分处理追求效果，并指出高音弦乐偏硬、偶有紧缩感。两人的分歧使它成为有价值的第二选择，但就你特别重视的细微弦乐层次和音色变化而言，证据不足以让它超过Elder。",
+          "sources": [
+            {
+              "title": "Wagner: Operatic preludes and excerpts",
+              "url": "https://www.classical-music.com/reviews/orchestral/wagner-28",
+              "publication": "BBC Music Magazine",
+              "critic": "Barry Millington",
+              "kind": "review",
+              "judgement": "高度赞赏富有弹性的宏阔处理，尤其认为圣星期五音乐的极端延展具有强烈而可信的情感效果。"
+            },
+            {
+              "title": "Wagner: Preludes—Philadelphia Orchestra/Thielemann，September 1998",
+              "url": "https://device.report/m/523b49867398fe7db0105606d6a4833b8fc300598ced5c368c5da4d22bc42960",
+              "publication": "Hi-Fi News & Record Review",
+              "critic": "David Nice",
+              "kind": "review",
+              "judgement": "肯定内声部色彩、部分自然高贵的布局及乐队演奏，同时批评部分效果化处理与偏硬、紧缩的高音弦乐录音。"
+            },
+            {
+              "title": "WAGNER Orchestral Music / Thielemann",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/wagner-orchestral-music-thielemann-2777",
+              "publication": "Deutsche Grammophon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "核对原版发行、Philadelphia Orchestra、指挥及包含Karfreitagszauber的曲目。"
+            },
+            {
+              "title": "WAGNER Preludes and Orchestral Music Thielemann",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/wagner-preludes-and-orchestral-music-thielemann-1091",
+              "publication": "Deutsche Grammophon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认2013年再版使用1997年与Philadelphia Orchestra录制的同一批录音。"
+            },
+            {
+              "title": "Wagner: Orchestral Works",
+              "url": "https://www.prestomusic.com/classical/products/8026693--wagner-orchestral-works",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "仅核对录音场地及本轨12分39秒时长，不采用零售评价作为排名依据。"
+            }
+          ],
+          "completeness_risk": "低至中：独立完整音轨12分39秒；较长时长与评论所述宽阔速度一致，不能仅凭长度认定采用扩展版。具体音乐会编订者及与现场的对应关系仍未确认。",
+          "spotify_queries": [
+            "Wagner Karfreitagszauber Thielemann Philadelphia",
+            "Thielemann Wagner 4534852",
+            "Thielemann Wagner Preludes 1997"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        }
+      ],
+      "policy_research": {
+        "policy": "prelisten-identity-v1",
+        "at": "2026-10-15T21:42:41+00:00",
+        "outcome": "refreshed"
+      },
+      "policy_research_history": [
+        {
+          "policy": "prelisten-identity-v1",
+          "at": "2026-10-15T21:42:41+00:00",
+          "prior_research": {
+            "spec": {
+              "composer": "Richard Wagner",
+              "work": "Parsifal: Good Friday Music / Karfreitagszauber",
+              "key": null,
+              "catalogue_no": "WWV 111，第三幕摘录",
+              "version": "《帕西法尔》第三幕的圣星期五音乐摘录；具体音乐会剪接、编配者及起止位置未公布，不能确认精确版本。",
+              "movements": [],
+              "typical_duration_min": [
+                9,
+                13
+              ],
+              "version_notes": [
+                "时长范围针对常见无声乐、管弦乐音乐会摘录，是预听工作假设，不是已经确认的现场版本。",
+                "完整歌剧中的对应场景含声乐，不能直接当作同一无声乐版本。",
+                "有版本另接第一幕或第三幕前奏曲、转场音乐；这些会显著增加内容与长度。",
+                "另有缩编、管乐改编及较长的 Parsifal Suite；名称相近不代表内容相同。",
+                "本摘录不以单一调性作为常规作品标题。"
+              ],
+              "sources": [
+                {
+                  "title": "Chloe Chua & Korngold",
+                  "url": "https://aucklandphil.nz/concert/chloe-chua-korngold/",
+                  "publication": "Auckland Philharmonia",
+                  "critic": null,
+                  "kind": "identity",
+                  "judgement": "只列 Parsifal: Good Friday Music，没有公布编配者或起止位置。"
+                },
+                {
+                  "title": "Wagner — Good Friday Spell from Parsifal, arr. Hutschenruyter",
+                  "url": "https://usuo.org/explore/2016/03/wagner-good-friday-spell-from-parsifal-arr-hutschenruyter/",
+                  "publication": "Utah Symphony",
+                  "critic": null,
+                  "kind": "identity",
+                  "judgement": "证明音乐会实际可能使用具名改编版；不能替本场推定改编者。"
+                }
+              ]
+            },
+            "candidates": [],
+            "leads": [
+              {
+                "conductor": "Christian Thielemann",
+                "orchestra": "The Philadelphia Orchestra",
+                "soloists": [],
+                "label": "Deutsche Grammophon",
+                "catalogue_no": "453 485-2",
+                "recorded": "1997，具体日期未核到官方内页",
+                "venue": null,
+                "release_title": "Wagner: Preludes and Orchestral Music",
+                "why": "Barry Millington 认为它极具说服力，并明确赞赏圣星期五音乐中伸展的乐句、悬停和情感效果，值得作为强烈个性的对照版本。取舍是自由而有时极端的速度伸缩；这可能帮助你听懂张力，也可能使连续脉搏较难把握，需实际复听判断，我未完整试听。",
+                "sources": [
+                  {
+                    "title": "Wagner: Operatic preludes and excerpts",
+                    "url": "https://www.classical-music.com/reviews/orchestral/wagner-28",
+                    "publication": "BBC Music Magazine",
+                    "critic": "Barry Millington",
+                    "kind": "review",
+                    "judgement": "五星；肯定 Good Friday Music 的宽广乐句、自由伸缩及强烈情感，同时承认处理非常个人化。"
+                  },
+                  {
+                    "title": "Wagner: Preludes and Orchestral Music — Thielemann",
+                    "url": "https://www.deutschegrammophon.com/en/catalogue/products/wagner-preludes-and-orchestral-music-thielemann-1091",
+                    "publication": "Deutsche Grammophon",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "确认 Philadelphia／Thielemann 的专辑身份；不用唱片公司宣传作评价依据。"
+                  }
+                ],
+                "completeness_risk": "中：必须单选 Good Friday Music；专辑还含 Parsifal 前奏曲。与现场编配的一致性未确认。",
+                "spotify_queries": [
+                  "Wagner Good Friday Thielemann Philadelphia",
+                  "Parsifal Thielemann Philadelphia",
+                  "Thielemann Wagner Preludes"
+                ],
+                "what_is_unverified": [
+                  "尚未核实第二家专业刊物对同一录音的可用完整评价，故不排名。",
+                  "确切录音日期和场地未从官方内页核实。",
+                  "现场与唱片的剪接版本是否一致未确认。"
+                ]
+              },
+              {
+                "rank": 1,
+                "conductor": "James Levine",
+                "orchestra": "The MET Orchestra",
+                "soloists": [],
+                "label": "Deutsche Grammophon",
+                "catalogue_no": "447 764-2；同一录音另收入 Eloquence 484 0636",
+                "recorded": "1995-05",
+                "venue": "Manhattan Center, New York",
+                "release_title": "Wagner: Orchestral Music",
+                "why": "Christopher Fifield 特别赞赏这段圣星期五音乐的双簧管表现，Scherzo 则肯定同一专辑清楚、宽阔的录音和经过规划的戏剧推进，二者共同支持情感与可辨细节的结合。由这些判断推断，它适合反复追踪木管旋律与弦乐背景的关系；取舍是 BBC 评论认为录音较前置，而 Scherzo 仍希望某些段落有更多精细变化和对比。它是本项唯一达到两家专业刊物门槛的入围录音，我未完整试听，也未确认它与现场采用完全相同的剪接。",
+                "sources": [
+                  {
+                    "title": "Wagner: Operatic preludes & excerpts",
+                    "url": "https://www.classical-music.com/reviews/orchestral/wagner-27",
+                    "publication": "BBC Music Magazine",
+                    "critic": "Christopher Fifield",
+                    "kind": "review",
+                    "judgement": "对 DG 447 764-2 给予五星，专门肯定 Good Friday Music 的双簧管，同时说明录音较前置。"
+                  },
+                  {
+                    "title": "El Wagner de los noventa — Scherzo 第118期，第89页",
+                    "url": "https://scherzo.es/wp-content/uploads/1997/10/1997-10-118.pdf",
+                    "publication": "Scherzo",
+                    "critic": "E.P.A.，原文署名缩写",
+                    "kind": "review",
+                    "judgement": "评价同一 DG 447 764-2：演奏鲜活、清楚而华丽，录音清晰宽阔；部分段落仍可增加精致度和对比。"
+                  },
+                  {
+                    "title": "Wagner: Orchestral Music — 录音资料",
+                    "url": "https://www.eloquenceclassics.com/releases-archive/wagner-orchestral-music/",
+                    "publication": "Eloquence Classics",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "确认 Good Friday Spell 来自 1995 年 5 月 Manhattan Center 的 MET 录音，并对应原版 447 764-2。"
+                  }
+                ],
+                "completeness_risk": "中：专辑中的 Karfreitagszauber 是无声乐摘录，但现场未公布剪接版本。只选该轨；不要误选 Levine 的全剧录音，或把其他歌剧片段并入本作品。",
+                "spotify_queries": [
+                  "Wagner Good Friday Levine MET",
+                  "Parsifal Karfreitagszauber Levine",
+                  "Levine Wagner Orchestral Music"
+                ],
+                "professional_sources": [
+                  "BBC Music Magazine"
+                ],
+                "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+              }
+            ],
+            "attempts": [
+              {
+                "tier": "lead",
+                "rank": 1,
+                "candidate": "Christian Thielemann / The Philadelphia Orchestra / Deutsche Grammophon",
+                "status": "insufficient",
+                "failures": [],
+                "warnings": [
+                  "no reliable section list: completeness rests on duration and the release's track list",
+                  "unverified lead (['尚未核实第二家专业刊物对同一录音的可用完整评价，故不排名。', '确切录音日期和场地未从官方内页核实。', '现场与唱片的剪接版本是否一致未确认。']): must be confirmed from a cited source"
+                ],
+                "evidence": {
+                  "verdict": "unknown",
+                  "findings": "DG 的原版目录确认 Philadelphia Orchestra／Christian Thielemann、编号 453 485-2 的唱片身份，与所给 Spotify 信息相符。Qobuz 曲目表将第 5 轨列为第三幕 Karfreitagszauber，时长 12:43，与所选约 12.7 分钟一致；Parsifal 前奏曲另列第 4 轨，因此没有证据要求将它加入本次选择。BBC Music Magazine 的 Barry Millington 乐评也确实对应同一编号，并赞赏圣星期五音乐的宽广乐句与自由速度处理。然而 Auckland Philharmonia 演出页未注明编配者、剪接或起止位置，故无法确认录音与现场版本完全一致，也无法据时长证明现场所需各段完整且顺序一致。",
+                  "sources": [
+                    {
+                      "title": "WAGNER Orchestral Music / Thielemann — Deutsche Grammophon",
+                      "url": "https://www.deutschegrammophon.com/en/catalogue/products/wagner-orchestral-music-thielemann-2777"
+                    },
+                    {
+                      "title": "Wagner: Preludes and Orchestral Music — Qobuz 曲目表",
+                      "url": "https://www.qobuz.com/us-en/album/wagner-preludes-and-orchestral-music-philadelphia-orchestra-christian-thielemann/0002894534852"
+                    },
+                    {
+                      "title": "Wagner: Operatic preludes and excerpts — BBC Music Magazine",
+                      "url": "https://www.classical-music.com/reviews/orchestral/wagner-28"
+                    },
+                    {
+                      "title": "Chloe Chua & Korngold — Auckland Philharmonia",
+                      "url": "https://aucklandphil.nz/concert/chloe-chua-korngold/"
+                    }
+                  ]
+                },
+                "search_expanded": false
+              },
+              {
+                "tier": "lead",
+                "rank": 2,
+                "candidate": "James Levine / The MET Orchestra / Deutsche Grammophon",
+                "status": "insufficient",
+                "failures": [],
+                "warnings": [
+                  "no reliable section list: completeness rests on duration and the release's track list",
+                  "not shown in Spotify metadata: ['The MET Orchestra']",
+                  "unverified lead (only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required): must be confirmed from a cited source"
+                ],
+                "evidence": {
+                  "verdict": "unknown",
+                  "findings": "Eloquence 的录音资料将该曲对应至 DG 447 764-2、Levine／The MET Orchestra、1995 年 5 月纽约 Manhattan Center，支持所选发行的录音身份；STAGE+ 使用 Metropolitan Opera Orchestra 名称，列第 7 轨 Karfreitagszauber 为 9:55，与所给 Spotify 9.9 分钟相符。官方曲目表将本摘录列为单轨，选择第 7 轨符合发行的完整曲轨安排，没有需要另接或排序的同作品曲轨。Auckland Philharmonia 仅公布 Good Friday Music，未说明编配或起止位置，因此不能确认与现场版本完全相同，也不能仅凭时长证明现场所需内容全部齐备。BBC 的 Fifield 评论已核实，但所给 Scherzo PDF 未能成功打开，两家专业刊物的门槛仍未核实。",
+                  "sources": [
+                    {
+                      "title": "Eloquence Classics — Wagner: Orchestral Music：录音资料及原版编号",
+                      "url": "https://www.eloquenceclassics.com/releases-archive/wagner-orchestral-music/"
+                    },
+                    {
+                      "title": "STAGE+ — Wagner: Orchestral Music：第7轨 Karfreitagszauber，09:55",
+                      "url": "https://www.stage-plus.com/audio/album_85M64TBDBSOJGC1L6O"
+                    },
+                    {
+                      "title": "Auckland Philharmonia — Chloe Chua & Korngold",
+                      "url": "https://aucklandphil.nz/concert/chloe-chua-korngold/"
+                    },
+                    {
+                      "title": "BBC Music Magazine — Wagner: Operatic preludes & excerpts",
+                      "url": "https://www.classical-music.com/reviews/orchestral/wagner-27"
+                    }
+                  ]
+                },
+                "search_expanded": false
+              }
+            ]
+          }
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "lead",
+        "candidate_rank": 3,
+        "recording": "Christian Thielemann / The Philadelphia Orchestra / Deutsche Grammophon",
+        "why": "这是适合认真比较的强烈个性版本：Barry Millington认为圣星期五音乐中极度拉长的乐句与悬宕具有压倒性的表现力；据此，它有助于听出延迟解决、呼吸及速度伸缩如何积累情绪。David Nice也肯定内声部色彩与乐队表现，却批评部分处理追求效果，并指出高音弦乐偏硬、偶有紧缩感。两人的分歧使它成为有价值的第二选择，但就你特别重视的细微弦乐层次和音色变化而言，证据不足以让它超过Elder。",
+        "sources": [
+          {
+            "title": "Wagner: Operatic preludes and excerpts",
+            "url": "https://www.classical-music.com/reviews/orchestral/wagner-28",
+            "publication": "BBC Music Magazine",
+            "critic": "Barry Millington",
+            "kind": "review",
+            "judgement": "高度赞赏富有弹性的宏阔处理，尤其认为圣星期五音乐的极端延展具有强烈而可信的情感效果。"
+          },
+          {
+            "title": "Wagner: Preludes—Philadelphia Orchestra/Thielemann，September 1998",
+            "url": "https://device.report/m/523b49867398fe7db0105606d6a4833b8fc300598ced5c368c5da4d22bc42960",
+            "publication": "Hi-Fi News & Record Review",
+            "critic": "David Nice",
+            "kind": "review",
+            "judgement": "肯定内声部色彩、部分自然高贵的布局及乐队演奏，同时批评部分效果化处理与偏硬、紧缩的高音弦乐录音。"
+          },
+          {
+            "title": "WAGNER Orchestral Music / Thielemann",
+            "url": "https://www.deutschegrammophon.com/en/catalogue/products/wagner-orchestral-music-thielemann-2777",
+            "publication": "Deutsche Grammophon",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "核对原版发行、Philadelphia Orchestra、指挥及包含Karfreitagszauber的曲目。"
+          },
+          {
+            "title": "WAGNER Preludes and Orchestral Music Thielemann",
+            "url": "https://www.deutschegrammophon.com/en/catalogue/products/wagner-preludes-and-orchestral-music-thielemann-1091",
+            "publication": "Deutsche Grammophon",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认2013年再版使用1997年与Philadelphia Orchestra录制的同一批录音。"
+          },
+          {
+            "title": "Wagner: Orchestral Works",
+            "url": "https://www.prestomusic.com/classical/products/8026693--wagner-orchestral-works",
+            "publication": "Presto Music",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "仅核对录音场地及本轨12分39秒时长，不采用零售评价作为排名依据。"
+          }
+        ],
+        "album": {
+          "id": "0g8sn4RGvSf6sqMcusVjFh",
+          "name": "Wagner: Preludes and Orchestral Music",
+          "release_date": "1998-01-01",
+          "artists": [
+            "Richard Wagner",
+            "Philadelphia Orchestra",
+            "Christian Thielemann"
+          ],
+          "url": "https://open.spotify.com/album/0g8sn4RGvSf6sqMcusVjFh"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:4EI8oXgU6LzghJSD0c8VMm",
+            "name": "Parsifal / Act III: Karfreitagszauber",
+            "disc": 1,
+            "track": 5,
+            "duration_ms": 763000,
+            "artists": [
+              "Richard Wagner",
+              "Philadelphia Orchestra",
+              "Christian Thielemann"
+            ]
+          }
+        ],
+        "coverage": [],
+        "total_min": 12.7,
+        "match_reason": "该专辑对应指定的费城管弦乐团／蒂勒曼录音及发行。第1碟第5轨「Parsifal / Act III: Karfreitagszauber」（12:43）完整承载所需的独立管弦乐节选；不包含第4轨第一幕前奏曲。作品为连续乐段，spec.movements为空，因此coverage为空。",
+        "warnings": [
+          "total 12.7 min outside typical 9-9 min: check version and official track list",
+          "unverified lead (only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required): must be confirmed from a cited source"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "DG原版453 485-2及再版479 1120的官方资料确认，这是Thielemann与费城管弦乐团1997年的目标录音。官方STAGE+曲目表将第5轨Karfreitagszauber独立列为12:43，仅署乐团与指挥；所选音轨对应完整的无声乐管弦乐节选，第4轨第一幕前奏曲另列，无须加入，单一连续段落也无顺序或缺段问题。12.7分钟与该数字发行时长相符；自动检查将出版社约时9分钟误作硬性范围，12:39的再版标时差异本身不证明版本冲突，具体编订者仍未注明。已实际打开Barry Millington的BBC Music Magazine评论及David Nice在1998年9月Hi-Fi News & Record Review的评论扫描文本，补足两家专业刊物的证据。",
+          "sources": [
+            {
+              "title": "Deutsche Grammophon：WAGNER Orchestral Music / Thielemann，453 485-2",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/wagner-orchestral-music-thielemann-2777"
+            },
+            {
+              "title": "Deutsche Grammophon：WAGNER Preludes and Orchestral Music，479 1120再版",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/wagner-preludes-and-orchestral-music-thielemann-1091"
+            },
+            {
+              "title": "STAGE+：Wagner: Preludes and Orchestral Music，官方完整曲目及计时",
+              "url": "https://www.stage-plus.com/audio/album_85M64TBDBSP34D8"
+            },
+            {
+              "title": "BBC Music Magazine：Wagner: Operatic preludes and excerpts，Barry Millington",
+              "url": "https://www.classical-music.com/reviews/orchestral/wagner-28"
+            },
+            {
+              "title": "Hi-Fi News & Record Review，September 1998：Wagner Preludes，David Nice",
+              "url": "https://device.report/m/523b49867398fe7db0105606d6a4833b8fc300598ced5c368c5da4d22bc42960"
+            }
+          ]
+        },
+        "accepted_under": "owner-standard-20261006"
+      },
+      "attempts": [
+        {
+          "tier": "lead",
+          "rank": 1,
+          "candidate": "James Levine / The MET Orchestra / Deutsche Grammophon",
+          "status": "reject",
+          "failures": [
+            "this recording was not found among the expanded Spotify results"
+          ],
+          "warnings": null,
+          "evidence": null,
+          "search_expanded": true
+        },
+        {
+          "tier": "lead",
+          "rank": 2,
+          "candidate": "Mark Elder / Hallé / Hallé",
+          "status": "reject",
+          "failures": [
+            "this recording was not found among the expanded Spotify results"
+          ],
+          "warnings": null,
+          "evidence": null,
+          "search_expanded": true
+        },
+        {
+          "tier": "lead",
+          "rank": 3,
+          "candidate": "Christian Thielemann / The Philadelphia Orchestra / Deutsche Grammophon",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "total 12.7 min outside typical 9-9 min: check version and official track list",
+            "unverified lead (only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required): must be confirmed from a cited source"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "DG原版453 485-2及再版479 1120的官方资料确认，这是Thielemann与费城管弦乐团1997年的目标录音。官方STAGE+曲目表将第5轨Karfreitagszauber独立列为12:43，仅署乐团与指挥；所选音轨对应完整的无声乐管弦乐节选，第4轨第一幕前奏曲另列，无须加入，单一连续段落也无顺序或缺段问题。12.7分钟与该数字发行时长相符；自动检查将出版社约时9分钟误作硬性范围，12:39的再版标时差异本身不证明版本冲突，具体编订者仍未注明。已实际打开Barry Millington的BBC Music Magazine评论及David Nice在1998年9月Hi-Fi News & Record Review的评论扫描文本，补足两家专业刊物的证据。",
+            "sources": [
+              {
+                "title": "Deutsche Grammophon：WAGNER Orchestral Music / Thielemann，453 485-2",
+                "url": "https://www.deutschegrammophon.com/en/catalogue/products/wagner-orchestral-music-thielemann-2777"
+              },
+              {
+                "title": "Deutsche Grammophon：WAGNER Preludes and Orchestral Music，479 1120再版",
+                "url": "https://www.deutschegrammophon.com/en/catalogue/products/wagner-preludes-and-orchestral-music-thielemann-1091"
+              },
+              {
+                "title": "STAGE+：Wagner: Preludes and Orchestral Music，官方完整曲目及计时",
+                "url": "https://www.stage-plus.com/audio/album_85M64TBDBSP34D8"
+              },
+              {
+                "title": "BBC Music Magazine：Wagner: Operatic preludes and excerpts，Barry Millington",
+                "url": "https://www.classical-music.com/reviews/orchestral/wagner-28"
+              },
+              {
+                "title": "Hi-Fi News & Record Review，September 1998：Wagner Preludes，David Nice",
+                "url": "https://device.report/m/523b49867398fe7db0105606d6a4833b8fc300598ced5c368c5da4d22bc42960"
+              }
+            ]
+          },
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-10-15T21:42:52+00:00"
+    },
+    {
+      "order": 4,
+      "spec": {
+        "composer": "Mieczysław Karłowicz",
+        "work": "Eternal Songs / Odwieczne pieśni",
+        "key": null,
+        "catalogue_no": "Op. 10",
+        "version": "原管弦乐交响三联画／音诗，完整三部分；本场完整演奏按通常做法推定，节目没有明确确认。",
+        "movements": [
+          "Song of Everlasting Yearning",
+          "Song of Love and Death",
+          "Song of Eternal Being"
+        ],
+        "typical_duration_min": [
+          24,
+          29
+        ],
+        "version_notes": [
+          "作品为纯管弦乐，不含歌唱独奏；Songs 不是声乐曲目。",
+          "三部分名称另译 Eternal Longing、Eternity 或 Song of the Universe，译名变化不表示内容改变。",
+          "未核到本场采用修订版或删节的证据；较快的完整演出也可能短于上述常见范围，不能单凭时长判定删节。",
+          "不要把其他 Karłowicz 音诗的 Fitelberg 补全信息套用于已经完成的 Op.10。",
+          "没有通常附在作品标题中的单一调性。"
+        ],
+        "sources": [
+          {
+            "title": "Chloe Chua & Korngold",
+            "url": "https://aucklandphil.nz/concert/chloe-chua-korngold/",
+            "publication": "Auckland Philharmonia",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "列 Eternal Songs，没有宣布节选或另行编配。"
+          },
+          {
+            "title": "Eternal Songs, Op.10：出版资料",
+            "url": "https://pwm.com.pl/en/wypozyczenia/utwory-wg-kategorii/publikacja/eternal-songs%2Cmieczyslaw-karlowicz%2C18930%2Chirelibrary.htm",
+            "publication": "PWM Edition",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认 Op.10 是管弦乐三联画。"
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Yan Pascal Tortelier",
+          "orchestra": "BBC Philharmonic",
+          "soloists": [],
+          "label": "Chandos",
+          "catalogue_no": "CHAN 9986",
+          "recorded": "2001-12-13至2001-12-14",
+          "venue": "Studio 7, New Broadcasting House, Manchester, UK",
+          "release_title": "Karłowicz: Eternal Songs; Stanisław and Anna Oświecim; Lithuanian Rhapsody",
+          "why": "我把它放在Maksymiuk之前，关键是John Quinn明确称赞Tortelier在浓密配器中维持织体清晰，Rob Barnett也肯定其乐句塑形、平衡与诗意：这些特点最有助于你反复追踪弦乐与管乐怎样积累情绪、高潮之后怎样回落。Gramophone的评论偏爱它胜过Salwarowski，而William Kreindler更重视后者的整体张力；我按你的要求，将清楚而有感情的层次呈现放在首位。取舍是Barnett也认为Tortelier少一些炽烈锋芒，其感染力更偏向内在发光。",
+          "sources": [
+            {
+              "title": "Karłowicz: Three Symphonic Poems",
+              "url": "https://musicwebinternational.com/2024/09/karlowicz-symphonic-poems-chandos/",
+              "publication": "MusicWeb International",
+              "critic": "John Quinn",
+              "kind": "review",
+              "judgement": "赞赏演奏与录音，特别指出指挥善于平衡厚重配器、保持织体清晰；原评发表于2002年。"
+            },
+            {
+              "title": "Karłowicz: Three Symphonic Poems",
+              "url": "https://www.musicweb-international.com/classrev/2002/oct02/karlowicz_chandos.htm",
+              "publication": "MusicWeb International",
+              "critic": "Rob Barnett",
+              "kind": "review",
+              "judgement": "肯定细致平衡、敏感性、诗意与乐句塑形，同时指出其气质较少火烈与凌厉。"
+            },
+            {
+              "title": "Gramophone Classical Music Guide 2010 review, reproduced by Presto",
+              "url": "https://www.prestomusic.com/classical/products/7923013--karlowicz-symphonic-poems",
+              "publication": "Gramophone Classical Music Guide",
+              "critic": null,
+              "kind": "review",
+              "judgement": "明确认为BBC Philharmonic与Tortelier在演奏及录音方面胜过Salwarowski的Silesian Philharmonic版本。"
+            },
+            {
+              "title": "Karłowicz: Symphonic Poems — comparison of Salwarowski, Wit and Chandos",
+              "url": "https://www.musicweb-international.com/classRev/2009/Mar09/Karlowicz_poems_dux0132.htm",
+              "publication": "MusicWeb International",
+              "critic": "William Kreindler",
+              "kind": "review",
+              "judgement": "比较各套录音后更偏爱Salwarowski的构思统一与持续张力，同时承认现代录音的声音优势。"
+            },
+            {
+              "title": "CHAN 9986 — official recording details",
+              "url": "https://www.chandos.net/products/catalogue/CHAN%209986",
+              "publication": "Chandos",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认厂牌编号、乐团、指挥、2001年12月录音日期、场地及完整三部分分轨。"
+            }
+          ],
+          "completeness_risk": "低：前三轨构成完整作品。厂牌与流媒体所列总时长约27分钟，秒数差异不表示缺失乐章。",
+          "spotify_queries": [
+            "Karlowicz Eternal Songs Tortelier",
+            "Karlowicz BBC Philharmonic CHAN 9986"
+          ],
+          "professional_sources": [
+            "MusicWeb International",
+            "Presto Music"
+          ]
+        },
+        {
+          "rank": 3,
+          "conductor": "Jerzy Salwarowski",
+          "orchestra": "Silesian Philharmonic Symphony Orchestra",
+          "soloists": [],
+          "label": "DUX",
+          "catalogue_no": "DUX 0132/0133",
+          "recorded": "1981、1983（套装录音期）",
+          "venue": "Concert Hall of the Polish National Radio Symphony Orchestra, Katowice, Poland",
+          "release_title": "Karłowicz: The Complete Symphonic Poems",
+          "why": "我把它放在Wit之前，是采纳Kreindler比较各套版本后特别重视的长处：乐句有方向，张力能贯穿整篇；Jonathan Woolf对《Eternal Songs》的评论又具体赞赏铜管与弦乐应答，以及第二部分的层层展开。这样的高张力有助于你理解三个标题为何组成一段连续的精神历程，而不是三个各自煽情的片段。代价是乐团偶有粗糙、旧录音的细节分辨力也逊于前两版，所以它更适合作为强烈的第二视角。",
+          "sources": [
+            {
+              "title": "Karłowicz: Symphonic Poems",
+              "url": "https://www.musicweb-international.com/classRev/2009/Mar09/Karlowicz_poems_dux0132.htm",
+              "publication": "MusicWeb International",
+              "critic": "William Kreindler",
+              "kind": "review",
+              "judgement": "比较Wit及Chandos录音后推荐Salwarowski的统一构思、乐句和持续张力，同时指出乐团偶有粗糙及旧录音限制。"
+            },
+            {
+              "title": "Karłowicz: The Complete Symphonic Poems",
+              "url": "https://www.musicweb-international.com/classrev/2003/Dec03/Karlowicz_poems.htm",
+              "publication": "MusicWeb International",
+              "critic": "Jonathan Woolf",
+              "kind": "review",
+              "judgement": "称赞《Eternal Songs》的戏剧力量、第二部分的展开，以及铜管与弦乐之间的呼应。"
+            },
+            {
+              "title": "Karłowicz: Violin Concerto and Symphonic Poems — comparative discussion",
+              "url": "https://www.musicweb-international.com/classrev/2003/Oct03/Karlowicz_accord.htm",
+              "publication": "MusicWeb International",
+              "critic": "Rob Barnett",
+              "kind": "review",
+              "judgement": "认为Salwarowski生动有活力，但声音不够精细；比较中更肯定Tortelier的录音表现。"
+            }
+          ],
+          "completeness_risk": "低：CD1收录完整三部分，约25:42至25:44；这是1980年代录音的再版，不是2008年新录音。",
+          "spotify_queries": [
+            "Karlowicz Eternal Songs Salwarowski",
+            "Karlowicz Symphonic Poems Silesian DUX"
+          ],
+          "professional_sources": [
+            "MusicWeb International"
+          ]
+        },
+        {
+          "rank": 4,
+          "conductor": "Antoni Wit",
+          "orchestra": "New Zealand Symphony Orchestra",
+          "soloists": [],
+          "label": "Naxos",
+          "catalogue_no": "8.570295",
+          "recorded": "2006-07-11至2006-07-13",
+          "venue": "Wellington Town Hall, Wellington, New Zealand",
+          "release_title": "Karłowicz: Symphonic Poems, Volume 2",
+          "why": "相较最后的Kord，我更看重这版对细微弦乐变化的呈现：Uncle Dave Lewis特别赞赏第二部分结尾弦乐渐渐升起、消隐的效果，Rob Maynard也肯定演奏和Tim Handley的录音。它因此很适合你细听《爱与死之歌》怎样从激情走向释然，BBC Music Magazine又特别肯定终曲的完成感。取舍是Kord所获评论更强调躁动与阴影，而Salwarowski在比较评论中更突出长线张力；Wit在此主要提供宽广而细致的补充。",
+          "sources": [
+            {
+              "title": "Karłowicz: Symphonic Poems, Volume 2",
+              "url": "https://www.allmusic.com/album/mieczyslaw-karlowicz-symphonic-poems-vol-2-mw0001862739",
+              "publication": "AllMusic",
+              "critic": "Uncle Dave Lewis",
+              "kind": "review",
+              "judgement": "高度肯定演奏与录音，特别描写《爱与死之歌》结尾弦乐上升、闪烁并消失的效果。"
+            },
+            {
+              "title": "Karłowicz: Symphonic Poems, Volume 2",
+              "url": "https://musicweb-international.com/classrev/2008/Dec08/Karlowicz_8570295.htm",
+              "publication": "MusicWeb International",
+              "critic": "Rob Maynard",
+              "kind": "review",
+              "judgement": "认为Wit与NZSO充分表现作品，特别肯定Tim Handley的录音工程。"
+            },
+            {
+              "title": "BBC Music Magazine March 2009 review excerpt, reproduced by Presto",
+              "url": "https://www.prestomusic.com/classical/products/7976591--karlowicz-symphonic-poems-volume-2",
+              "publication": "BBC Music Magazine",
+              "critic": null,
+              "kind": "review",
+              "judgement": "四星评论特别赞赏指挥与乐团在《永恒存在之歌》中实现宏伟而乐观的结尾。"
+            },
+            {
+              "title": "Karłowicz: Symphonic Poems, Volume 2",
+              "url": "https://www.musicweb-international.com/classrev/2008/Nov08/Karlowicz_8570295.htm",
+              "publication": "MusicWeb International",
+              "critic": "Ian Lace",
+              "kind": "review",
+              "judgement": "确认录音日期、场地与完整三部分；对作品持续阴郁的性格有所保留，同时肯定其抒情与高潮。"
+            }
+          ],
+          "completeness_risk": "低：应选8.570295中的完整三轨，约27:46至28:01；部分NZSO精选集只收终曲。不要混同Wit指挥Warsaw Philharmonic的第一卷。",
+          "spotify_queries": [
+            "Karlowicz Eternal Songs Wit New Zealand",
+            "Karlowicz Symphonic Poems Vol 2 8.570295"
+          ],
+          "professional_sources": [
+            "MusicWeb International",
+            "Presto Music"
+          ]
+        },
+        {
+          "rank": 5,
+          "conductor": "Kazimierz Kord",
+          "orchestra": "Warsaw Philharmonic Orchestra",
+          "soloists": [],
+          "label": "CD Accord",
+          "catalogue_no": "ACD 071-2",
+          "recorded": "1999-11",
+          "venue": "Warsaw Philharmonic Concert Hall, Warsaw, Poland",
+          "release_title": "Karłowicz: Violin Concerto; Eternal Songs; Stanisław and Anna Oświecim",
+          "why": "这版值得保留作更阴暗、躁动的对照：Barnett在比较数个《Eternal Songs》录音时，特别肯定Kord的不安感与圆号表现。依他的判断，它能帮助你留意宏伟姿态内部的焦虑，以及铜管怎样改变情绪方向。列在Wit之后，是因为这份鲜明性格要付出一些声音透明度的代价，Barnett也明确认为Tortelier在录音呈现上更胜一筹。",
+          "sources": [
+            {
+              "title": "Karłowicz: Violin Concerto; Eternal Songs; Stanisław and Anna Oświecim",
+              "url": "https://www.musicweb-international.com/classrev/2003/Oct03/Karlowicz_accord.htm",
+              "publication": "MusicWeb International",
+              "critic": "Rob Barnett",
+              "kind": "review",
+              "judgement": "直接比较Kord、Salwarowski、Wisłocki与Tortelier，肯定Kord的躁动、阴暗气质和圆号，同时认为Chandos的录音更佳。"
+            },
+            {
+              "title": "Odwieczne pieśni in F Minor, Op. 10 — Kord recording",
+              "url": "https://classical.music.apple.com/ca/recording/mieczyslaw-karlowicz-1876-pp6-368993228",
+              "publication": "Apple Music Classical",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认Kord、Warsaw Philharmonic及完整三部分分轨，分别约10:51、9:52、5:34。"
+            }
+          ],
+          "completeness_risk": "低：三部分约26:17；MusicWeb评论页标题区所列36:09与完整分轨及专辑总长不符，不应据此推断另有加长版本。Konstanty Kulka只演奏同专辑的协奏曲。",
+          "spotify_queries": [
+            "Karlowicz Eternal Songs Kord",
+            "Karlowicz Warsaw Philharmonic ACD 071"
+          ],
+          "professional_sources": [
+            "MusicWeb International"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "rank": 2,
+          "conductor": "Jerzy Maksymiuk",
+          "orchestra": "Sinfonia Varsovia",
+          "soloists": [],
+          "label": "BeArTon",
+          "catalogue_no": "CDB043",
+          "recorded": "2008-10",
+          "venue": "Witold Lutosławski Concert Studio, Polish Radio, Warsaw, Poland",
+          "release_title": "Mieczysław Karłowicz: Violin Concerto, Eternal Songs — The Pearls of Polish Music",
+          "why": "相较下一位Salwarowski，这版最吸引你的地方，是强烈投入与管弦乐细节兼得：Peter Joelson称赞演出的浓厚织体和全情投入，也认为温暖声学仍容得下丰富细节；Kaśka Paluch则特别指出暗色乐团与高音管乐的对照，以及极弱到极强的巨大跨度。依这些评论判断，它适合让你听懂情绪如何由音色和力度逐层形成，而不只记住几个壮丽高潮。取舍是其浓郁、宽阔的表达更强调沉浸感，我仍将Quinn具体赞赏声部平衡的Tortelier列作主听版本。",
+          "sources": [
+            {
+              "title": "Mieczysław Karłowicz: Violin Concerto; Eternal Songs — Szymczewska, Maksymiuk",
+              "url": "https://www.audaud.com/mieczyslaw-karlowicz-violin-concerto-in-a-major-op-8-eternal-songs-op-10-agata-szymczewskaviolin-sinfonia-varsovia-jerzy-maksymiuk-bearton/",
+              "publication": "Audiophile Audition",
+              "critic": "Peter Joelson",
+              "kind": "review",
+              "judgement": "高度肯定《Eternal Songs》的投入、丰厚织体，以及温暖而能保留管弦乐细节的录音。"
+            },
+            {
+              "title": "Agata Szymczewska/Sinfonia Varsovia — Mieczysław Karłowicz: Violin Concerto, Eternal Songs",
+              "url": "https://kultura.onet.pl/muzyka/gatunki/klasyka/agata-szymczewskasinfonia-varsovia-mieczyslaw-karlowicz-violin-concerto-eternal-songs/x61z430",
+              "publication": "Onet Kultura",
+              "critic": "Kaśka Paluch",
+              "kind": "review",
+              "judgement": "赞赏指挥的气魄、乐团的精准、音色对比与巨大动态范围。"
+            },
+            {
+              "title": "Mieczysław Karłowicz: Violin Concerto, Eternal Songs",
+              "url": "https://www.bearton.pl/en/mieczyslaw-karlowicz-violin-concerto-eternal-songs/",
+              "publication": "BeArTon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认正确编号CDB043、演出者及《Eternal Songs》完整三轨，合计约27分钟。"
+            },
+            {
+              "title": "Mieczysław Karłowicz: Violin Concerto, Eternal Songs — orchestra discography",
+              "url": "https://www.sinfoniavarsovia.org/en/dyskografia/mieczyslaw-karlowicz-violin-concerto-eternal-songs/",
+              "publication": "Sinfonia Varsovia",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认BeArTon CDB043及2008年发行身份。"
+            },
+            {
+              "title": "BeArTon catalogue — CDB043 recording information",
+              "url": "https://diskunion.net/label/97558",
+              "publication": "Disk Union / Tokyo M-Plus",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "发行商资料列明2008年10月于华沙波兰广播电台Lutosławski录音室录制。"
+            }
+          ],
+          "completeness_risk": "低：专辑第4至6轨为完整作品；Agata Szymczewska只演奏同专辑的小提琴协奏曲，不参与本曲。",
+          "spotify_queries": [
+            "Karlowicz Eternal Songs Maksymiuk",
+            "Karlowicz Pearls Polish Music Sinfonia Varsovia"
+          ],
+          "professional_sources": [],
+          "what_is_unverified": "no review with a working link"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Yan Pascal Tortelier / BBC Philharmonic / Chandos",
+        "why": "我把它放在Maksymiuk之前，关键是John Quinn明确称赞Tortelier在浓密配器中维持织体清晰，Rob Barnett也肯定其乐句塑形、平衡与诗意：这些特点最有助于你反复追踪弦乐与管乐怎样积累情绪、高潮之后怎样回落。Gramophone的评论偏爱它胜过Salwarowski，而William Kreindler更重视后者的整体张力；我按你的要求，将清楚而有感情的层次呈现放在首位。取舍是Barnett也认为Tortelier少一些炽烈锋芒，其感染力更偏向内在发光。",
+        "sources": [
+          {
+            "title": "Karłowicz: Three Symphonic Poems",
+            "url": "https://musicwebinternational.com/2024/09/karlowicz-symphonic-poems-chandos/",
+            "publication": "MusicWeb International",
+            "critic": "John Quinn",
+            "kind": "review",
+            "judgement": "赞赏演奏与录音，特别指出指挥善于平衡厚重配器、保持织体清晰；原评发表于2002年。"
+          },
+          {
+            "title": "Karłowicz: Three Symphonic Poems",
+            "url": "https://www.musicweb-international.com/classrev/2002/oct02/karlowicz_chandos.htm",
+            "publication": "MusicWeb International",
+            "critic": "Rob Barnett",
+            "kind": "review",
+            "judgement": "肯定细致平衡、敏感性、诗意与乐句塑形，同时指出其气质较少火烈与凌厉。"
+          },
+          {
+            "title": "Gramophone Classical Music Guide 2010 review, reproduced by Presto",
+            "url": "https://www.prestomusic.com/classical/products/7923013--karlowicz-symphonic-poems",
+            "publication": "Gramophone Classical Music Guide",
+            "critic": null,
+            "kind": "review",
+            "judgement": "明确认为BBC Philharmonic与Tortelier在演奏及录音方面胜过Salwarowski的Silesian Philharmonic版本。"
+          },
+          {
+            "title": "Karłowicz: Symphonic Poems — comparison of Salwarowski, Wit and Chandos",
+            "url": "https://www.musicweb-international.com/classRev/2009/Mar09/Karlowicz_poems_dux0132.htm",
+            "publication": "MusicWeb International",
+            "critic": "William Kreindler",
+            "kind": "review",
+            "judgement": "比较各套录音后更偏爱Salwarowski的构思统一与持续张力，同时承认现代录音的声音优势。"
+          },
+          {
+            "title": "CHAN 9986 — official recording details",
+            "url": "https://www.chandos.net/products/catalogue/CHAN%209986",
+            "publication": "Chandos",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认厂牌编号、乐团、指挥、2001年12月录音日期、场地及完整三部分分轨。"
+          }
+        ],
+        "accepted_under": "owner-standard-20261006",
+        "album": {
+          "id": "29QW18AmYbdxK0Q5L3M5ZK",
+          "name": "Karłowicz: Stanislaw Anna Oswiecim, Lithuanian Rhapsody & Eternal Songs",
+          "release_date": "2002-06-01",
+          "artists": [
+            "Mieczysław Karłowicz",
+            "Yan Pascal Tortelier",
+            "BBC Philharmonic",
+            "BBC Philharmonic Orchestra"
+          ],
+          "url": "https://open.spotify.com/album/29QW18AmYbdxK0Q5L3M5ZK"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:0g9ZIhSIaI4h48Na80dmcT",
+            "name": "Odwieczne piesni (Eternal Songs), Op. 10: I. Song of Everlasting Yearning",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 646106,
+            "artists": [
+              "Mieczysław Karłowicz",
+              "Yan Pascal Tortelier",
+              "BBC Philharmonic Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:0hNdhDE1s8FpcvLGaS0uEa",
+            "name": "Odwieczne piesni (Eternal Songs), Op. 10: II. Song of Love and Death",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 642000,
+            "artists": [
+              "Mieczysław Karłowicz",
+              "Yan Pascal Tortelier",
+              "BBC Philharmonic Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:0ZzG3NTrpmCLhDfe7yUyut",
+            "name": "Odwieczne piesni (Eternal Songs), Op. 10: III. Song of Eternal Being",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 342200,
+            "artists": [
+              "Mieczysław Karłowicz",
+              "Yan Pascal Tortelier",
+              "BBC Philharmonic Orchestra"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Song of Everlasting Yearning",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Song of Love and Death",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Song of Eternal Being",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          }
+        ],
+        "total_min": 27.2,
+        "match_reason": "The conductor, orchestra, album programme and movement timings match the requested Chandos CHAN 9986 recording. Tracks 1–3 contain the complete Op. 10 in order, totalling 27:10; tracks 4–5 are other works and are excluded.",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "lead",
+          "rank": 1,
+          "candidate": "Yan Pascal Tortelier / BBC Philharmonic / Chandos",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "unverified lead (['有 Gramophone、BBC Music Magazine 好评线索，但尚未取得两篇可直接核对的专业原评；唱片公司的转载赞语不计入资格。', '因此身份已核实，但适合度没有达到本次可排名的证据门槛。']): must be confirmed from a cited source"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "所给 Spotify 发行的标题、演出者及发行月份与 Chandos CHAN 9986 相符，官方确认由 Tortelier／BBC Philharmonic 于2001年12月13—14日录制。所选第1—3轨完整对应 Op.10 的三个部分，顺序正确；官方逐轨时长为10:34、10:36、5:36，与所给 Spotify 近似时长略有差异，但不足以证明换版或删节。它符合所给原管弦乐完整三部分的版本规格，不过本场完整演奏仍是节目未明确确认的推定。Gramophone、BBC Music Magazine 的赞语确见于唱片公司页面，但本次未核到两篇专业原评，因此确认录音身份与曲目完整性，不代表满足评论排名门槛。",
+            "sources": [
+              {
+                "title": "Chandos：Karłowicz — CHAN 9986 官方录音资料及曲目表",
+                "url": "https://www.chandos.net/products/catalogue/CHAN%209986"
+              },
+              {
+                "title": "John Quinn：Karłowicz: Three Symphonic Poems",
+                "url": "https://musicwebinternational.com/2024/09/karlowicz-symphonic-poems-chandos/"
+              },
+              {
+                "title": "Auckland Philharmonia：Chloe Chua & Korngold",
+                "url": "https://aucklandphil.nz/concert/chloe-chua-korngold/"
+              }
+            ]
+          }
+        }
+      ],
+      "last_try": "2026-10-14T20:39:09+00:00",
+      "recompare": {
+        "standard": "owner-standard-20261006",
+        "at": "2026-10-21T03:52:01+00:00",
+        "previous": {
+          "recording": "Yan Pascal Tortelier / BBC Philharmonic / Chandos",
+          "album": "29QW18AmYbdxK0Q5L3M5ZK",
+          "why": "John Quinn 认为 Tortelier 在浓厚配器中保持清楚的平衡，演出投入而录音细致，这使它成为适合你追踪三部分情绪发展的线索。取舍是目前可逐项核对的细节评价主要来自你明确不计入专业门槛的 MusicWeb，不能据此排名；我未完整试听该录音。"
+        },
+        "attempts": [
+          {
+            "rank": 1,
+            "candidate": "Yan Pascal Tortelier / BBC Philharmonic / Chandos",
+            "status": "pass",
+            "failures": [],
+            "warnings": []
+          }
+        ],
+        "outcome": "confirmed"
+      }
+    }
+  ],
+  "matched_at": "2026-10-15T21:46:47+00:00"
+}

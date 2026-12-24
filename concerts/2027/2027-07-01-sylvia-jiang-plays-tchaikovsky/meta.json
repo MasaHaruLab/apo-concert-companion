@@ -1,0 +1,16 @@
+{
+  "tagline_en": "From Lilburn’s forest to Tchaikovsky’s soaring piano and two gripping Czech tales, hear landscapes become voices and voices become destiny.",
+  "tagline_zh": "从利尔本的森林，到柴可夫斯基飞扬的钢琴与两段扣人心弦的捷克故事，听风景变成人声，人声变成命运。",
+  "people": [
+    {
+      "name": "Elena Schwarz",
+      "bio_zh": "伊莲娜·施瓦茨是一位具有瑞士与澳大利亚背景的指挥家，最初学习大提琴与音乐学，随后转向指挥。她在日内瓦音乐学院完成指挥硕士，并在卢加诺进一步研习当代音乐。她于２０１４年赢得挪威阿斯特丽德公主指挥比赛，２０１８—２０１９乐季参加洛杉矶爱乐的杜达梅尔奖学金项目。她活跃于交响乐、歌剧与当代音乐舞台，曾在里昂歌剧院指挥雅纳切克《卡佳·卡巴诺娃》。",
+      "bio_en": "Swiss-Australian conductor Elena Schwarz initially studied cello and musicology before completing a conducting master’s degree in Geneva and further contemporary-music studies in Lugano. She won Norway’s Princess Astrid Competition in 2014 and was a Los Angeles Philharmonic Dudamel Fellow in 2018–19. Active in symphonic music, opera and contemporary repertoire, she has conducted Janáček’s Káťa Kabanová at Opéra de Lyon."
+    },
+    {
+      "name": "Sylvia Jiang",
+      "bio_zh": "姜芊慧出生于中国，四岁随家人移居新西兰，在奥克兰长大。她毕业于茱莉亚音乐学院，并在皮博迪音乐学院获得艺术家文凭。她于２０２３年入选 Astral Artists，曾与英国皇家爱乐、昆士兰交响乐团及奥克兰爱乐合作。她关注跨艺术领域的合作，并曾以“家”为主题策划新西兰全国独奏巡演。",
+      "bio_en": "Born in China and raised in Auckland after moving to New Zealand at four, Sylvia Jiang graduated from The Juilliard School and earned an Artist Diploma at Peabody Conservatory. A 2023 Astral Artists winner, she has performed with the Royal Philharmonic, Queensland Symphony and Auckland Philharmonia. She is interested in interdisciplinary collaboration and built her debut national solo tour of New Zealand around the idea of home."
+    }
+  ]
+}

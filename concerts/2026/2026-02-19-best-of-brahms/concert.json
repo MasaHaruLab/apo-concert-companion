@@ -1,0 +1,66 @@
+{
+  "url": "https://aucklandphil.nz/concert/best-of-brahms/",
+  "title": "Best of Brahms",
+  "title_zh": "勃拉姆斯专场",
+  "series": "Classic Series",
+  "performances": [
+    {
+      "date": "2026-02-19",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "venue_zh": "奥克兰市政厅大礼堂"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Giordano Bellincampi",
+      "role": "Conductor",
+      "name_zh": "乔尔达诺·贝林坎皮",
+      "role_zh": "指挥"
+    },
+    {
+      "name": "Andrew Beer",
+      "role": "Violin",
+      "name_zh": "安德鲁·比尔",
+      "role_zh": "小提琴"
+    },
+    {
+      "name": "Ashley Brown",
+      "role": "Cello",
+      "name_zh": "阿什利·布朗",
+      "role_zh": "大提琴"
+    }
+  ],
+  "program": [
+    {
+      "order": 1,
+      "composer": "Brahms",
+      "work": "Academic Festival Overture",
+      "composer_zh": "勃拉姆斯",
+      "work_zh": "大学庆典序曲",
+      "version": "as_listed"
+    },
+    {
+      "order": 2,
+      "composer": "Brahms",
+      "work": "Double Concerto for Violin and Cello",
+      "composer_zh": "勃拉姆斯",
+      "work_zh": "小提琴与大提琴双重协奏曲",
+      "version": "as_listed"
+    },
+    {
+      "order": 3,
+      "composer": "Brahms",
+      "work": "Symphony No.4",
+      "composer_zh": "勃拉姆斯",
+      "work_zh": "第四交响曲",
+      "version": "as_listed"
+    }
+  ],
+  "pre_concert_talk": {
+    "time": "18:45",
+    "venue": "Concert Chamber",
+    "venue_zh": "音乐厅"
+  },
+  "source_note": "Programme from the APO concert page."
+}

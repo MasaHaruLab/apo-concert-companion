@@ -1,0 +1,21 @@
+{
+  "tagline_en": "From Nielsen’s sunrise to Grieg’s soaring piano and Strauss’s theatrical wit, discover an evening of radiance, intimacy and delight.",
+  "tagline_zh": "从尼尔森的日出，到格里格昂扬的钢琴与施特劳斯的戏剧机锋，走进一个明亮、亲密而充满趣味的音乐之夜。",
+  "people": [
+    {
+      "name": "Giordano Bellincampi",
+      "bio_zh": "乔尔达诺·贝林坎皮１９６５年出生于罗马，是意大利出生的丹麦指挥家。他在丹麦皇家音乐学院学习长号与指挥，曾任丹麦皇家管弦乐团长号演奏员。他曾领导哥本哈根爱乐乐团与丹麦国家歌剧院，并拥有广泛的交响乐与歌剧演出经历。本场由他执棒奥克兰爱乐乐团。",
+      "bio_en": "Born in Rome in 1965, Giordano Bellincampi is an Italian-born Danish conductor who studied trombone and conducting at the Royal Danish Academy of Music and played in the Royal Danish Orchestra. He has led the Copenhagen Philharmonic and Danish National Opera, building an extensive career in symphonic music and opera. He conducts the Auckland Philharmonia in this concert."
+    },
+    {
+      "name": "Christian Ihle Hadland",
+      "bio_zh": "克里斯蒂安·伊勒·哈德兰１９８３年出生于挪威斯塔万格，八岁开始学习钢琴。他十五岁时与挪威广播交响乐团完成职业协奏曲首演，２０１１年入选英国广播公司新生代艺术家计划。他活跃于独奏与室内乐舞台，自２０１０年起担任斯塔万格国际室内乐音乐节艺术总监。他曾与卑尔根爱乐乐团演奏格里格钢琴协奏曲，也录制过格里格的室内乐作品。",
+      "bio_en": "Born in Stavanger in 1983, Christian Ihle Hadland began piano lessons at eight, made his professional concerto debut with the Norwegian Radio Orchestra at fifteen, and joined the BBC New Generation Artists scheme in 2011. Active as both a soloist and chamber musician, he has been Artistic Director of the Stavanger International Chamber Music Festival since 2010. He has performed Grieg’s Piano Concerto with the Bergen Philharmonic and recorded Grieg’s chamber music."
+    },
+    {
+      "name": "Dr Gregory Camp",
+      "bio_zh": "格雷戈里·坎普博士是奥克兰大学音乐学高级讲师，教授音乐史与音乐理论。他于２０１２年在牛津大学获得音乐学博士学位，研究蒙特威尔第歌剧的现代舞台演出史。他的研究涵盖歌剧、２０世纪中期电影音乐、迪士尼音乐及歌唱中的语言学，并担任奥克兰大学歌剧工作坊艺术总监。本场演前讲座由他主讲。",
+      "bio_en": "Dr Gregory Camp is Senior Lecturer in Musicology at the University of Auckland, teaching music history and theory; he earned his Oxford DPhil in 2012 with research on the modern performance history of Monteverdi’s operas. His work spans opera, mid-century film music, Disney music and linguistics for singers, and he is Artistic Director of the university’s Opera Workshop. He presents the pre-concert talk for this programme."
+    }
+  ]
+}

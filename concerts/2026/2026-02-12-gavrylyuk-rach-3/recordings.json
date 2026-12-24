@@ -1,0 +1,771 @@
+{
+  "researched_at": "2026-12-24T02:14:21+00:00",
+  "program_hash": "e3e688dd6a5a4917",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "Sergei Rachmaninov",
+        "work": "Piano Concerto No. 3 in D minor, Op. 30",
+        "version": "Complete concerto for piano and orchestra (1909), with either of the composer's alternative first-movement cadenzas",
+        "movements": [
+          "I. Allegro ma non tanto",
+          "II. Intermezzo: Adagio",
+          "III. Finale: Alla breve"
+        ],
+        "typical_duration_min": [
+          38,
+          45
+        ],
+        "version_notes": "The first movement has two authentic cadenzas. The longer ossia is massive and chordal, while the shorter alternative is more agile and transparent. Either constitutes a complete performance. Historical recordings sometimes contain substantial cuts, including Rachmaninov's own recording with Ormandy. The Intermezzo leads directly into the finale. The concert listing does not establish Gavrylyuk's cadenza choice or whether he used any cuts.",
+        "duration_evidence": {
+          "range_min": 38.28,
+          "range_max": 43.02,
+          "source": {
+            "title": "Hyperion recording details for Hough's 38:17 performance",
+            "url": "https://www.hyperion-records.co.uk/dw.asp?dc=W5493_67501",
+            "verified": true
+          },
+          "additional_source": {
+            "title": "MusicWeb International recording details for Trifonov's 43:01 performance",
+            "url": "https://www.musicweb-international.com/classrev/2021/Feb/Rachmaninov-Arrrival-4836617.htm"
+          },
+          "note": "Observed timings of contrasting complete recordings. The typical range is an approximate listening guide."
+        },
+        "live_version": {
+          "status": "unknown",
+          "reason": "official programme does not state an exact live version"
+        },
+        "structure": {
+          "kind": "sectioned"
+        },
+        "structure_required": true,
+        "selection_policy": "prelisten-identity-v2"
+      },
+      "candidates": [
+        {
+          "conductor": "Vasily Petrenko",
+          "orchestra": "Royal Liverpool Philharmonic Orchestra",
+          "soloists": [
+            "Simon Trpčeski (piano)"
+          ],
+          "label": "Avie",
+          "catalogue_no": "AV2192",
+          "recorded": "2009-04-08/09 and 2009-08-01 (album sessions)",
+          "venue": "Philharmonic Hall, Liverpool, UK",
+          "release_title": "Rachmaninov: Piano Concertos Nos. 2 & 3",
+          "why": "My first choice for discovering how the concerto holds together emotionally. Erik Levi particularly admires the way Petrenko changes the orchestral texture to match the piano, beginning with the almost furtive accompaniment to the opening melody, while John Quinn finds the pacing more rewarding on repeated listening than Hough's. The piano is rather prominent in the recording, but the combination of tenderness, brooding intensity and the enormous ossia cadenza gives this interpretation an emotional range that puts it just ahead of Sudbin.",
+          "sources": [
+            {
+              "title": "Rachmaninov – Piano Concertos Nos 2 & 3",
+              "url": "https://www.classical-music.com/reviews/orchestral/rachmaninov-piano-concertos-nos-2-3",
+              "publication": "BBC Music Magazine",
+              "critic": "Erik Levi",
+              "kind": "review",
+              "judgement": "Praises the remarkably responsive orchestral colouring and control of the Third's structure, while acknowledging Argerich's greater intensity."
+            },
+            {
+              "title": "Rachmaninov Piano Concertos 2 & 3 – Trpčeski, Petrenko",
+              "url": "https://www.musicweb-international.com/classrev/2010/Apr10/Rachmaninov_pc23_AV2192.htm",
+              "publication": "MusicWeb International",
+              "critic": "John Quinn",
+              "kind": "review",
+              "judgement": "Directly compares Hough and Trpčeski, preferring the latter's breadth and expressive pacing for repeated listening, with reservations about the forward piano balance."
+            },
+            {
+              "title": "Rachmaninov: Piano Concertos Nos. 2 & 3",
+              "url": "https://www.avie-records.com/releases/concertos-nos-2-and-3-2/",
+              "publication": "Avie Records",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the release and performing partnership."
+            }
+          ],
+          "completeness_risk": "Low. All three movements, 41:58. The longer ossia cadenza is explicitly identified. No cuts are reported.",
+          "spotify_queries": [
+            "Rachmaninov 3 Trpceski Petrenko",
+            "Simon Trpčeski Rachmaninov Liverpool",
+            "Rachmaninov AV2192"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "MusicWeb International"
+          ]
+        },
+        {
+          "conductor": "Sakari Oramo",
+          "orchestra": "BBC Symphony Orchestra",
+          "soloists": [
+            "Yevgeny Sudbin (piano)"
+          ],
+          "label": "BIS",
+          "catalogue_no": "BIS-2338",
+          "recorded": "2017",
+          "venue": "Maida Vale Studios, London, UK",
+          "release_title": "Rachmaninov: Piano Concertos Nos. 2 & 3",
+          "why": "This is the strongest alternative for following several musical lines at once. Claire Jackson singles out Sudbin's ability to preserve the shape of long melodies as themes intertwine, with Oramo making the orchestral variety especially telling. I place it above Argerich for the clarity of those relationships, although Roy Westbrook's slight reservation about the individuality of the solo playing explains why Trpčeski remains my first choice.",
+          "sources": [
+            {
+              "title": "Rachmaninov: Piano Concertos Nos 2 & 3",
+              "url": "https://www.classical-music.com/reviews/concerto/rachmaninov-piano-concertos-nos-2-3-2",
+              "publication": "BBC Music Magazine",
+              "critic": "Claire Jackson",
+              "kind": "review",
+              "judgement": "Admires the precision of the interwoven themes, the formidable cadenza and the orchestra's expressive variety."
+            },
+            {
+              "title": "Rachmaninov Piano Concertos 2 & 3 – Sudbin, Oramo",
+              "url": "https://www.musicweb-international.com/classrev/2018/Mar/Rachmaninov_PCs_BIS2338.htm",
+              "publication": "MusicWeb International",
+              "critic": "Roy Westbrook",
+              "kind": "review",
+              "judgement": "Finds considerable dignity and orchestral virtuosity, with a slight reservation about the pianist's temperament."
+            }
+          ],
+          "completeness_risk": "Very low. All three movements, 42:45. The longer ossia cadenza and uncut finale are explicitly documented.",
+          "spotify_queries": [
+            "Rachmaninoff Sudbin Oramo 3",
+            "Yevgeny Sudbin Rachmaninov BBC Symphony",
+            "Rachmaninov BIS 2338"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "MusicWeb International"
+          ]
+        },
+        {
+          "conductor": "Riccardo Chailly",
+          "orchestra": "Radio-Symphonie-Orchester Berlin",
+          "soloists": [
+            "Martha Argerich (piano)"
+          ],
+          "label": "Philips",
+          "catalogue_no": "464 732-2",
+          "recorded": "1982-12",
+          "venue": "Sender Freies Berlin, Berlin, Germany (live)",
+          "release_title": "Rachmaninov: Piano Concerto No. 3; Suite No. 2 for Two Pianos",
+          "why": "The most revealing choice here for understanding how spontaneous phrasing can generate enormous cumulative tension. Terry Barfoot hears an exceptionally responsive partnership, particularly in the changing pressures of the finale, and Levi uses this performance as his benchmark for intensity. I rank it above Hough for its extraordinary emotional volatility, although the occasionally indistinct woodwind balance makes it less useful than the first two for studying the orchestral writing.",
+          "sources": [
+            {
+              "title": "Rachmaninov Piano Concerto No. 3 – Argerich, Chailly",
+              "url": "https://www.musicweb-international.com/classrev/2001/Aug01/Rach3Argerich.htm",
+              "publication": "MusicWeb International",
+              "critic": "Terry Barfoot",
+              "kind": "review",
+              "judgement": "Celebrates the spontaneous phrasing, flexible collaboration and exhilarating finale, but identifies balance problems in the first two movements."
+            },
+            {
+              "title": "Rachmaninov – Piano Concertos Nos 2 & 3",
+              "url": "https://www.classical-music.com/reviews/orchestral/rachmaninov-piano-concertos-nos-2-3",
+              "publication": "BBC Music Magazine",
+              "critic": "Erik Levi",
+              "kind": "review",
+              "judgement": "Uses Argerich's Philips recording as a particularly intense reference point when assessing Trpčeski."
+            },
+            {
+              "title": "Rachmaninoff: Piano Concerto No. 3 in D minor, Op. 30, etc.",
+              "url": "https://www.prestomusic.com/classical/products/7927502--rachmaninoff-piano-concerto-no-3-in-d-minor-op-30-etc",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the Philips issue, December 1982 recording and three movement timings."
+            }
+          ],
+          "completeness_risk": "Low. All three movements, 40:41. Argerich plays the shorter, more transparent cadenza. No substantial cuts are indicated.",
+          "spotify_queries": [
+            "Argerich Chailly Rachmaninov 3 Berlin",
+            "Martha Argerich Rachmaninoff 1982",
+            "Rachmaninov Argerich Freire Suite 2"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "MusicWeb International"
+          ]
+        },
+        {
+          "conductor": "Andrew Litton",
+          "orchestra": "Dallas Symphony Orchestra",
+          "soloists": [
+            "Stephen Hough (piano)"
+          ],
+          "label": "Hyperion",
+          "catalogue_no": "CDA67501/2",
+          "recorded": "2004-05",
+          "venue": "Eugene McDermott Concert Hall, Morton H. Meyerson Symphony Center, Dallas, USA",
+          "release_title": "Rachmaninov: The Piano Concertos & Paganini Rhapsody",
+          "why": "Hough offers a valuable lesson in how rhythmic momentum can connect music that often sounds episodic. Kevin Sutton admires the natural forward movement, and Quinn finds the orchestral spread particularly informative, yet Quinn also hears the opening movement as hurried and the finale as sacrificing some grandeur. Those disagreements make this a fascinating second interpretation once the concerto is familiar, especially for following the orchestra behind the piano.",
+          "sources": [
+            {
+              "title": "Rachmaninoff: Piano Concerto No. 3 in D minor, Op. 30 – Building a Library recommendations",
+              "url": "https://www.prestomusic.com/classical/works/28403--rachmaninoff-piano-concerto-no-3-in-d-minor-op-30/browse",
+              "publication": "BBC Radio 3 Record Review, recommendation indexed by Presto Music",
+              "critic": "David Owen Norris",
+              "kind": "award",
+              "judgement": "The January 2021 Building a Library comparison recommended Hough's Hyperion recording."
+            },
+            {
+              "title": "Rachmaninov Piano Concertos – Stephen Hough",
+              "url": "https://musicweb-international.com/classRev/2004/Oct04/Rachmaninov_Hough.htm",
+              "publication": "MusicWeb International",
+              "critic": "Kevin Sutton",
+              "kind": "review",
+              "judgement": "Welcomes the brisker tempos, lyrical continuity and avoidance of exaggerated expressive delays."
+            },
+            {
+              "title": "Rachmaninov Piano Concertos 2 & 3 – Trpčeski and Hough compared",
+              "url": "https://www.musicweb-international.com/classrev/2010/Apr10/Rachmaninov_pc23_AV2192.htm",
+              "publication": "MusicWeb International",
+              "critic": "John Quinn",
+              "kind": "review",
+              "judgement": "Praises the orchestral perspective and solo brilliance but questions the opening movement's haste and the finale's diminished grandeur."
+            },
+            {
+              "title": "Piano Concerto No 3 in D minor, Op 30",
+              "url": "https://www.hyperion-records.co.uk/dw.asp?dc=W5493_67501",
+              "publication": "Hyperion Records",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms recording month, venue, catalogue number and duration."
+            }
+          ],
+          "completeness_risk": "Low. 38:17, with the shorter authorised cadenza. The comparatively short timing reflects unusually flowing tempos. The same performance is available on CDA67649.",
+          "spotify_queries": [
+            "Stephen Hough Rachmaninov 3 Litton",
+            "Hough Dallas Rachmaninov Concertos",
+            "Rachmaninov Hough Hyperion"
+          ],
+          "professional_sources": [
+            "MusicWeb International",
+            "Presto Music"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Thomas Dausgaard",
+          "orchestra": "BBC Scottish Symphony Orchestra",
+          "soloists": [
+            "Alexander Gavrylyuk (piano)"
+          ],
+          "label": "BBC Proms broadcast",
+          "catalogue_no": null,
+          "recorded": "2017-08-13",
+          "venue": "Royal Albert Hall, London, UK",
+          "release_title": "BBC Proms 2017: Rachmaninov – Piano Concerto No. 3",
+          "why": "Gavrylyuk's Proms appearance is of particular interest for hearing his approach to the concerto's emotional extremes. Marc Haegeman admired his interpretation and the accompanimental sensitivity of the woodwinds and horns, while finding that the hall diminished some quieter effects. That distinction makes the sound of the actual broadcast especially important.",
+          "sources": [
+            {
+              "title": "13 August 2017 – Rachmaninoff: Piano Concerto No. 3; Symphony No. 2",
+              "url": "https://classical.net/~music/recs/reviews/haegeman/20170813-gavrylyuk-bbcscottish-dausgaard.php",
+              "publication": "Classical Net",
+              "critic": "Marc Haegeman",
+              "kind": "review",
+              "judgement": "Reviews the live concert favourably, with reservations about the projection of quieter passages in the Royal Albert Hall."
+            }
+          ],
+          "completeness_risk": "The full concert performance is documented, but the completeness and editing of circulating broadcast copies are uncertain.",
+          "spotify_queries": [
+            "Alexander Gavrylyuk Rachmaninov 3",
+            "Gavrylyuk Dausgaard BBC Proms 2017"
+          ],
+          "what_is_unverified": "A catalogued release and an independent assessment of the recorded broadcast itself. The available concert review evaluates the experience in the hall."
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Vasily Petrenko / Royal Liverpool Philharmonic Orchestra / Simon Trpčeski (piano) / Avie",
+        "why": "My first choice for discovering how the concerto holds together emotionally. Erik Levi particularly admires the way Petrenko changes the orchestral texture to match the piano, beginning with the almost furtive accompaniment to the opening melody, while John Quinn finds the pacing more rewarding on repeated listening than Hough's. The piano is rather prominent in the recording, but the combination of tenderness, brooding intensity and the enormous ossia cadenza gives this interpretation an emotional range that puts it just ahead of Sudbin.",
+        "sources": [
+          {
+            "title": "Rachmaninov – Piano Concertos Nos 2 & 3",
+            "url": "https://www.classical-music.com/reviews/orchestral/rachmaninov-piano-concertos-nos-2-3",
+            "publication": "BBC Music Magazine",
+            "critic": "Erik Levi",
+            "kind": "review",
+            "judgement": "Praises the remarkably responsive orchestral colouring and control of the Third's structure, while acknowledging Argerich's greater intensity."
+          },
+          {
+            "title": "Rachmaninov Piano Concertos 2 & 3 – Trpčeski, Petrenko",
+            "url": "https://www.musicweb-international.com/classrev/2010/Apr10/Rachmaninov_pc23_AV2192.htm",
+            "publication": "MusicWeb International",
+            "critic": "John Quinn",
+            "kind": "review",
+            "judgement": "Directly compares Hough and Trpčeski, preferring the latter's breadth and expressive pacing for repeated listening, with reservations about the forward piano balance."
+          },
+          {
+            "title": "Rachmaninov: Piano Concertos Nos. 2 & 3",
+            "url": "https://www.avie-records.com/releases/concertos-nos-2-and-3-2/",
+            "publication": "Avie Records",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms the release and performing partnership."
+          }
+        ],
+        "album": {
+          "id": "11t7Jw7H01mPMT23JcprEA",
+          "name": "Rachmaninov: Piano Concertos 2 & 3",
+          "release_date": "2010-03-29",
+          "artists": [
+            "Royal Liverpool Philharmonic, Vasily Petrenko & Simon Trpčeski"
+          ],
+          "url": "https://open.spotify.com/album/11t7Jw7H01mPMT23JcprEA"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:5amm24W7mHpk1cPdKwieHT",
+            "name": "Piano Concerto no. 3 Op. 30 in D minor I Allegro ma non tanto",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 1013586,
+            "artists": [
+              "Simon Trpčeski",
+              "Sergei Rachmaninoff",
+              "Royal Liverpool Philharmonic Orchestra",
+              "Vasily Petrenko"
+            ]
+          },
+          {
+            "uri": "spotify:track:2Bwpf21qTP7NwliDlefJsH",
+            "name": "Piano Concerto no. 3 Op. 30 in D minor II Intermezzo: Adagio",
+            "disc": 1,
+            "track": 5,
+            "duration_ms": 644720,
+            "artists": [
+              "Royal Liverpool Philharmonic Orchestra",
+              "Simon Trpčeski",
+              "Sergei Rachmaninoff",
+              "Vasily Petrenko"
+            ]
+          },
+          {
+            "uri": "spotify:track:37qN7t0KItvjcG9lKlqGFr",
+            "name": "Piano Concerto no. 3 Op. 30 in D minor III Finale: Alla breve",
+            "disc": 1,
+            "track": 6,
+            "duration_ms": 858173,
+            "artists": [
+              "Sergei Rachmaninoff",
+              "Royal Liverpool Philharmonic Orchestra",
+              "Simon Trpčeski",
+              "Vasily Petrenko"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "I. Allegro ma non tanto",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          },
+          {
+            "section": "II. Intermezzo: Adagio",
+            "tracks": [
+              [
+                1,
+                5
+              ]
+            ]
+          },
+          {
+            "section": "III. Finale: Alla breve",
+            "tracks": [
+              [
+                1,
+                6
+              ]
+            ]
+          }
+        ],
+        "total_min": 41.9,
+        "match_reason": "All three performers match the requested Avie AV2192 recording. The album title, 2010 release year and concerto pairing agree. Tracks 4–6 contain all three movements of Op. 30 in order, totaling 41:55, within three seconds of the documented 41:58. Tracks 1–3 belong to Piano Concerto No. 2 and are excluded. The other matching Spotify listing has identical movement timings but a corrupted album-level spelling of the pianist's name.",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Vasily Petrenko / Royal Liverpool Philharmonic Orchestra / Simon Trpčeski (piano) / Avie",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null,
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-12-24T02:14:21+00:00"
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Alexander von Zemlinsky",
+        "work": "Die Seejungfrau (The Mermaid), fantasy in three movements for large orchestra after Hans Christian Andersen, without opus number",
+        "key": null,
+        "catalogue_no": null,
+        "version": "Complete three-movement orchestral fantasy (1902–03). The expanded Antony Beaumont critical edition, including the sea-witch episode, is preferred for advance listening.",
+        "movements": [
+          "I. Sehr mäßig bewegt",
+          "II. Sehr bewegt, rauschend",
+          "III. Sehr gedehnt, mit schmerzvollem Ausdruck"
+        ],
+        "typical_duration_min": [
+          40,
+          49
+        ],
+        "version_notes": "Zemlinsky removed approximately four to five minutes from the second movement before the 1905 premiere, including the mermaid's encounter with the sea-witch. The later critical edition prepared by Antony Beaumont allows this music to be restored. Earlier recordings of the three-movement performing version are legitimate complete accounts of that version, generally around 40–43 minutes. Expanded recordings commonly run 46–48 minutes. The live concert listing does not establish which alternative Bellincampi performed.",
+        "duration_evidence": {
+          "range_min": 40.27,
+          "range_max": 47.5,
+          "source": {
+            "title": "Zemlinsky: Die Seejungfrau – Albrecht and Chailly compared",
+            "url": "https://www.musicweb-international.com/classrev/2020/Nov/Zemlinsky-PTC5186740.htm",
+            "verified": true
+          },
+          "note": "John Quinn documents Chailly's earlier-version performance at 40:16 and Albrecht's expanded performance at 47:30, including the substantially different second-movement timings."
+        },
+        "live_version": {
+          "status": "unknown",
+          "reason": "official programme does not state an exact live version"
+        },
+        "structure": {
+          "kind": "sectioned"
+        },
+        "structure_required": true,
+        "selection_policy": "prelisten-identity-v2"
+      },
+      "candidates": [
+        {
+          "conductor": "Vasily Petrenko",
+          "orchestra": "Royal Liverpool Philharmonic Orchestra",
+          "soloists": [],
+          "label": "Onyx",
+          "catalogue_no": "ONYX 4197",
+          "recorded": "2019-05",
+          "venue": "Philharmonic Hall, Liverpool, UK",
+          "release_title": "Zemlinsky: Die Seejungfrau; Schreker: Der Geburtstag der Infantin",
+          "why": "My first choice for hearing how the mermaid's emotional journey gives coherence to an unusually sumptuous orchestral score. Erik Levi places it at the head of the available recordings because Petrenko preserves the music's direction while allowing its colours to unfold, and Aart van der Wal also admires the engineering. Albrecht offers an especially revealing alternative for individual instrumental details, but Petrenko has the stronger critical case for making the entire drama feel inevitable.",
+          "sources": [
+            {
+              "title": "Zemlinsky: Die Seejungfrau etc",
+              "url": "https://www.classical-music.com/reviews/orchestral/zemlinsky-die-seejungfrau-etc",
+              "publication": "BBC Music Magazine",
+              "critic": "Erik Levi",
+              "kind": "review",
+              "judgement": "Ranks this account above its contemporary rivals for its vividness, sustained musical direction and nuanced orchestral colouring."
+            },
+            {
+              "title": "Zemlinsky: Die Seejungfrau – Schreker: Der Geburtstag der Infantin",
+              "url": "https://www.opusklassiek.nl/cd-recensies/cd-aw/zemlinsky01.htm",
+              "publication": "OpusKlassiek",
+              "critic": "Aart van der Wal",
+              "kind": "review",
+              "judgement": "Welcomes Petrenko's interpretation and the engineering's ability to accommodate the score's luxuriant orchestration."
+            },
+            {
+              "title": "Zemlinsky: Die Seejungfrau & Schreker: Der Geburtstag der Infantin",
+              "url": "https://www.prestomusic.com/classical/products/8906921--zemlinsky-die-seejungfrau-schreker-der-geburtstag-der-infantin",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the catalogue number, performers and 46:25 duration of Die Seejungfrau."
+            }
+          ],
+          "completeness_risk": "Very low. All three movements, 46:25. Both reviews identify the expanded edition with the restored sea-witch episode.",
+          "spotify_queries": [
+            "Zemlinsky Die Seejungfrau Petrenko",
+            "Zemlinsky Mermaid Liverpool Schreker",
+            "Vasily Petrenko ONYX 4197"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ]
+        },
+        {
+          "conductor": "Marc Albrecht",
+          "orchestra": "Netherlands Philharmonic Orchestra",
+          "soloists": [],
+          "label": "Pentatone",
+          "catalogue_no": "PTC 5186 740",
+          "recorded": "2019-11-10/12",
+          "venue": "Concertgebouw, Amsterdam, Netherlands (live)",
+          "release_title": "Zemlinsky: Die Seejungfrau",
+          "why": "The most useful recording here for listening closely to the inner orchestral writing. John Quinn draws attention to the cello melody at 11:29 in the second movement, its surrounding instrumental colours and the gradual transformation beginning around 10:34 in the finale. Malcolm Hayes finds the orchestral tone a little less lustrous than ideal, but the combination of clearly exposed detail and purposeful sweep gives it an advantage over Storgårds.",
+          "sources": [
+            {
+              "title": "Zemlinsky: Die Seejungfrau – Marc Albrecht",
+              "url": "https://www.musicweb-international.com/classrev/2020/Nov/Zemlinsky-PTC5186740.htm",
+              "publication": "MusicWeb International",
+              "critic": "John Quinn",
+              "kind": "review",
+              "judgement": "Praises the naturally audible instrumental detail, virtuosity and cumulative transformation, with a direct comparison to Chailly's earlier version."
+            },
+            {
+              "title": "Zemlinsky: Die Seejungfrau",
+              "url": "https://www.classical-music.com/reviews/orchestral/zemlinsky-die-seejungfrau",
+              "publication": "BBC Music Magazine",
+              "critic": "Malcolm Hayes",
+              "kind": "review",
+              "judgement": "Admires Albrecht's structural sweep and the players' command of intricate writing, while wishing for greater tonal lustre."
+            },
+            {
+              "title": "Zemlinsky – Die Seejungfrau",
+              "url": "https://www.pentatonemusic.com/product/zemlinsky-die-seejungfrau/",
+              "publication": "Pentatone",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the three movement titles, performers and individual timings."
+            }
+          ],
+          "completeness_risk": "Very low. Complete expanded Beaumont edition, approximately 47:30. The second movement lasts 17:06 and includes the sea-witch episode.",
+          "spotify_queries": [
+            "Zemlinsky Die Seejungfrau Marc Albrecht",
+            "Zemlinsky Netherlands Philharmonic Mermaid",
+            "Zemlinsky Albrecht Pentatone"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "MusicWeb International"
+          ]
+        },
+        {
+          "conductor": "John Storgårds",
+          "orchestra": "Helsinki Philharmonic Orchestra",
+          "soloists": [],
+          "label": "Ondine",
+          "catalogue_no": "ODE 1237-5",
+          "recorded": "2014-09-02/04",
+          "venue": "Helsinki Music Centre, Helsinki, Finland",
+          "release_title": "Zemlinsky: Die Seejungfrau; Sinfonietta",
+          "why": "An especially valuable interpretation for exploring the shift from luminous orchestral colour to the disturbing stillness of the sea-witch encounter, which begins around 7:30 in the second movement. Em Marshall-Luck admires the warm sound and unforced pacing, while Tim Ashley finds the emotional temperature too low. I favour Albrecht for the unfolding drama, but Storgårds takes precedence over Chailly for experiencing the restored scene in its full musical context.",
+          "sources": [
+            {
+              "title": "Zemlinsky: Die Seejungfrau, Sinfonietta",
+              "url": "https://www.musicweb-international.com/classrev/2017/Jul/Zemlinsky_Seejungfrau_ODE12375.htm",
+              "publication": "MusicWeb International",
+              "critic": "Em Marshall-Luck",
+              "kind": "review",
+              "judgement": "Admires the warmth of the recording, generous orchestral playing and pacing that avoids both haste and excessive indulgence."
+            },
+            {
+              "title": "Zemlinsky: Die Seejungfrau; Sinfonietta CD review – too cool for my taste",
+              "url": "https://www.theguardian.com/music/2015/mar/12/zemlinsky-die-seejungfrau-sinfonietta-cd-review-helsinki-philharmonic",
+              "publication": "The Guardian",
+              "critic": "Tim Ashley",
+              "kind": "review",
+              "judgement": "Welcomes the restored dramatic contrast but finds Storgårds's interpretation emotionally cool."
+            },
+            {
+              "title": "Alexander Zemlinsky: Die Seejungfrau – Ondine ODE 1237-5",
+              "url": "https://www.musicweb-international.com/classrev/2015/May/Zemlinsky_Seejungfrau_ODE12375.htm",
+              "publication": "MusicWeb International",
+              "critic": "Nick Barnard",
+              "kind": "review",
+              "judgement": "Compares the Ondine recording with the Chandos and Decca accounts and locates the restored passage between 7:30 and 11:36 in movement two."
+            },
+            {
+              "title": "Zemlinsky: Die Seejungfrau; Sinfonietta",
+              "url": "https://ondine.net/index.php?cid=2.2&lid=en&oid=5466",
+              "publication": "Ondine",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the first recording of the expanded critical edition and its 47:36 duration."
+            }
+          ],
+          "completeness_risk": "Very low. All three movements, 47:36. First recording of Beaumont's expanded critical edition.",
+          "spotify_queries": [
+            "Zemlinsky Die Seejungfrau Storgårds",
+            "Zemlinsky Mermaid Helsinki Philharmonic",
+            "Zemlinsky Storgards Ondine"
+          ],
+          "professional_sources": [
+            "MusicWeb International",
+            "The Guardian"
+          ]
+        },
+        {
+          "conductor": "Riccardo Chailly",
+          "orchestra": "Radio-Symphonie-Orchester Berlin",
+          "soloists": [],
+          "label": "Decca",
+          "catalogue_no": "444 969-2",
+          "recorded": "1986-03",
+          "venue": "Jesus-Christus-Kirche, Berlin-Dahlem, Germany",
+          "release_title": "Zemlinsky: Die Seejungfrau; Psalms XIII & XXIII",
+          "why": "The strongest complementary choice for understanding the more compact form in which Zemlinsky originally presented the work to audiences. BBC Music Magazine particularly values Chailly's transparency, and Quinn finds the performance and recorded sound remarkably durable decades later. Its relatively restrained warmth and the absence of the sea-witch episode make it my fourth choice, although comparing the second movement with Albrecht's is particularly enlightening.",
+          "sources": [
+            {
+              "title": "Zemlinsky: Die Seejungfrau; Psalms XIII & XXIII",
+              "url": "https://www.classical-music.com/reissues/zemlinsky-10",
+              "publication": "BBC Music Magazine",
+              "critic": null,
+              "kind": "review",
+              "judgement": "Finds exceptional transparency, while preferring some of Peskó's warmth and expansive phrasing."
+            },
+            {
+              "title": "Zemlinsky: Die Seejungfrau – Marc Albrecht",
+              "url": "https://www.musicweb-international.com/classrev/2020/Nov/Zemlinsky-PTC5186740.htm",
+              "publication": "MusicWeb International",
+              "critic": "John Quinn",
+              "kind": "review",
+              "judgement": "Considers Chailly's interpretation and sound still highly persuasive and explains the legitimacy of the earlier performing version."
+            },
+            {
+              "title": "Die Seejungfrau – Decca recording catalogue record",
+              "url": "https://kansalliskirjasto.finna.fi/Record/vaari.3005866",
+              "publication": "National Library of Finland",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Documents the Berlin recording venue and March 1986 sessions for the original Decca issue."
+            }
+          ],
+          "completeness_risk": "Edition-dependent. Complete three-movement earlier performing version, 40:16, with a 12:20 second movement. It omits the subsequently restored sea-witch episode and should not be mistaken for the expanded critical edition.",
+          "spotify_queries": [
+            "Zemlinsky Die Seejungfrau Chailly Berlin",
+            "Zemlinsky Chailly Psalms Decca",
+            "Riccardo Chailly The Mermaid"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "MusicWeb International"
+          ]
+        }
+      ],
+      "leads": [],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Vasily Petrenko / Royal Liverpool Philharmonic Orchestra / Onyx",
+        "why": "My first choice for hearing how the mermaid's emotional journey gives coherence to an unusually sumptuous orchestral score. Erik Levi places it at the head of the available recordings because Petrenko preserves the music's direction while allowing its colours to unfold, and Aart van der Wal also admires the engineering. Albrecht offers an especially revealing alternative for individual instrumental details, but Petrenko has the stronger critical case for making the entire drama feel inevitable.",
+        "sources": [
+          {
+            "title": "Zemlinsky: Die Seejungfrau etc",
+            "url": "https://www.classical-music.com/reviews/orchestral/zemlinsky-die-seejungfrau-etc",
+            "publication": "BBC Music Magazine",
+            "critic": "Erik Levi",
+            "kind": "review",
+            "judgement": "Ranks this account above its contemporary rivals for its vividness, sustained musical direction and nuanced orchestral colouring."
+          },
+          {
+            "title": "Zemlinsky: Die Seejungfrau – Schreker: Der Geburtstag der Infantin",
+            "url": "https://www.opusklassiek.nl/cd-recensies/cd-aw/zemlinsky01.htm",
+            "publication": "OpusKlassiek",
+            "critic": "Aart van der Wal",
+            "kind": "review",
+            "judgement": "Welcomes Petrenko's interpretation and the engineering's ability to accommodate the score's luxuriant orchestration."
+          },
+          {
+            "title": "Zemlinsky: Die Seejungfrau & Schreker: Der Geburtstag der Infantin",
+            "url": "https://www.prestomusic.com/classical/products/8906921--zemlinsky-die-seejungfrau-schreker-der-geburtstag-der-infantin",
+            "publication": "Presto Music",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms the catalogue number, performers and 46:25 duration of Die Seejungfrau."
+          }
+        ],
+        "album": {
+          "id": "1zlEW6JYOmMy7ZJcG2wDtF",
+          "name": "Zemlinsky: Die Seejungfrau, Schreker: Der Geburtstag der Infantin",
+          "release_date": "2021-04-30",
+          "artists": [
+            "Alexander von Zemlinsky",
+            "Franz Schreker",
+            "Royal Liverpool Philharmonic Orchestra",
+            "Vasily Petrenko"
+          ],
+          "url": "https://open.spotify.com/album/1zlEW6JYOmMy7ZJcG2wDtF"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:1DOJ4AsmTLKwACAYjeWCvg",
+            "name": "Die Seejungfrau: I.Sehr mäßig bewegt",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 934973,
+            "artists": [
+              "Alexander von Zemlinsky",
+              "Royal Liverpool Philharmonic Orchestra",
+              "Vasily Petrenko"
+            ]
+          },
+          {
+            "uri": "spotify:track:56hdBeO25MbwelnlqVy4av",
+            "name": "Die Seejungfrau: II.Sehr bewegt, rauschend",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 1029345,
+            "artists": [
+              "Alexander von Zemlinsky",
+              "Royal Liverpool Philharmonic Orchestra",
+              "Vasily Petrenko"
+            ]
+          },
+          {
+            "uri": "spotify:track:6EltYzRBO0FmOfHeOa7hW8",
+            "name": "Die Seejungfrau: III. Sehr gedehnt, mit schmerzvollem Ausdruck",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 822893,
+            "artists": [
+              "Alexander von Zemlinsky",
+              "Royal Liverpool Philharmonic Orchestra",
+              "Vasily Petrenko"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "I. Sehr mäßig bewegt",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "II. Sehr bewegt, rauschend",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "III. Sehr gedehnt, mit schmerzvollem Ausdruck",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          }
+        ],
+        "total_min": 46.5,
+        "match_reason": "Exact conductor, orchestra and album pairing match ONYX 4197. All three movements appear in order and total 46:25, matching the documented expanded edition with the restored sea-witch episode. Tracks 4–15 belong to Schreker's Der Geburtstag der Infantin and are excluded.",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Vasily Petrenko / Royal Liverpool Philharmonic Orchestra / Onyx",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null,
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-12-24T02:14:43+00:00"
+    }
+  ],
+  "matched_at": "2026-12-24T02:15:11+00:00"
+}

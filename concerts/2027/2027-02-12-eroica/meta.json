@@ -1,0 +1,16 @@
+{
+  "tagline_en": "From Clyne’s midnight rush to Gringolts’s Shostakovich and Bellincampi’s Eroica, experience an evening of solitude, struggle, and renewal.",
+  "tagline_zh": "从克莱恩的午夜奔跑，到格林戈尔茨演绎的肖斯塔科维奇与贝林坎皮执棒的《英雄》，经历一晚孤独、抗争与新生。",
+  "people": [
+    {
+      "name": "Giordano Bellincampi",
+      "bio_zh": "乔尔达诺·贝林坎皮是出生于罗马的意大利裔丹麦指挥家。他在丹麦皇家音乐学院学习长号与指挥，师从约尔马·帕努拉等人。他曾任丹麦皇家管弦乐团长号演奏员，1994年首次以指挥身份登台，并于2005至2013年领导丹麦国家歌剧院。自2016年起，他担任奥克兰爱乐乐团音乐总监，同时长期从事指挥教学。",
+      "bio_en": "Italian-Danish conductor Giordano Bellincampi was born in Rome and studied trombone and conducting at the Royal Danish Academy of Music, including with Jorma Panula. A former trombonist in the Royal Danish Orchestra, he made his conducting debut in 1994 and led the Danish National Opera from 2005 to 2013. He has been Music Director of the Auckland Philharmonia since 2016 and also teaches conducting."
+    },
+    {
+      "name": "Ilya Gringolts",
+      "bio_zh": "小提琴家伊利亚·格林戈尔茨早年在圣彼得堡学习小提琴与作曲，随后在纽约茱莉亚音乐学院师从伊扎克·帕尔曼。1998年，他赢得帕格尼尼国际小提琴比赛，成为该比赛最年轻的冠军。他的曲目兼顾经典协奏曲、当代作品与历史演奏实践，并担任格林戈尔茨四重奏第一小提琴。他在苏黎世艺术大学任教，并于2021年加入锡耶纳基吉音乐学院。",
+      "bio_en": "Violinist Ilya Gringolts studied violin and composition in St Petersburg before studying with Itzhak Perlman at the Juilliard School, and became the youngest winner of the Paganini Competition in 1998. His repertoire encompasses major concertos, contemporary music and historical performance practice, and he is first violinist of the Gringolts Quartet. He teaches at the Zurich University of the Arts and joined Siena’s Accademia Chigiana in 2021."
+    }
+  ]
+}

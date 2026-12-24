@@ -1,0 +1,1154 @@
+{
+  "files": {
+    "research.md": {
+      "source_sha256": "06c7bc8c31d5f4ff18924d008c604f68792e4243d6bb209a5717520c6f480a30",
+      "blocks": [
+        {
+          "source_sha256": "8dc4f41b91198d7d2c52bc4d39cff8bcd3b6bd9cf066ff25d599f48abc4cfe9b",
+          "source": "## 1. 利盖蒂 —《旋律》",
+          "text": "## 1. Ligeti — Melodien"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "671ded1386f3823253779dd26d918fbfee757e895813002e30e5f8078625b535",
+          "source": "想象一下，你站在一个挤满了人的房间里，每个人都在唱着不同的歌。你能循着一个人的声音听上几秒钟，或许还能同时听清两个人的声音。接着，另一个人吸引了你的注意，最初那位歌者的声音便消失在人群中。然而，整个房间的声音却自有一种美感与和谐。",
+          "text": "Imagine standing in a crowded room in which everyone is singing a different song. You can follow one voice for a few seconds, perhaps two. Then somebody else catches your attention, and the first singer disappears into the crowd. Yet the sound of the whole room has a beauty and coherence of its own."
+        },
+        {
+          "source_sha256": "420772b353fd4aeefdd12cca24f2f812455d1369e32b562fbfeee9be5374f57e",
+          "source": "捷尔吉·利盖蒂创作生涯中的大部分时间，都在探索人类听觉恰好触及这道边界时会发生什么。",
+          "text": "György Ligeti spent much of his creative life exploring what happens at precisely this boundary of human hearing."
+        },
+        {
+          "source_sha256": "a74dfdb30378c86934eb78fc57ab9bf5538f9c28172c9abed859dcec48fb6c1a",
+          "source": "1923年，利盖蒂出生于特兰西瓦尼亚的一个匈牙利犹太家庭，在多种语言和音乐传统的熏陶下长大。第二次世界大战打断了他早年的音乐教育。他在强制劳役中幸存下来，父亲和弟弟却死于集中营。战后，他在布达佩斯学习作曲，贝拉·巴托克的音乐以及匈牙利和罗马尼亚的民间音乐传统塑造了他的想象力。共产主义统治下的匈牙利，政治上的种种限制日益束缚着他在艺术上的抱负。[1]",
+          "text": "Born in 1923 into a Hungarian-Jewish family in Transylvania, Ligeti grew up among several languages and musical traditions. His early musical education was interrupted by the Second World War. He survived forced labour, but his father and younger brother died in concentration camps. After the war, he studied composition in Budapest, where the music of Béla Bartók and the folk traditions of Hungary and Romania shaped his imagination. The political restrictions of communist Hungary increasingly confined his artistic ambitions.[1]"
+        },
+        {
+          "source_sha256": "cf2a935fa25de041191394542571e888321ec4e2197b71af9727d3bf8b15c5bb",
+          "source": "1956年12月，匈牙利起义遭到镇压后，利盖蒂逃往奥地利。不久，他便来到科隆，在西德广播电台的电子音乐工作室工作，身边聚集着一群正在从根本上重新思考音乐究竟可以是什么的作曲家。[1]",
+          "text": "In December 1956, following the suppression of the Hungarian uprising, Ligeti escaped to Austria. Soon afterwards, he found himself in Cologne, working in the electronic music studio of West German Radio, surrounded by composers who were radically reconsidering what music could be.[1]"
+        },
+        {
+          "source_sha256": "eb4c21902c7415ff02e0354c06738db44b86f75a3c8cb98b605cd7937e9ed3c6",
+          "source": "他最非凡的发现之一是，一支完全由传统乐器组成的管弦乐队，也能发出几乎与电子实验室里产生的任何声音一样陌生的音响。",
+          "text": "One of his most extraordinary discoveries was that an orchestra of entirely conventional instruments could produce sounds almost as unfamiliar as anything emerging from an electronic laboratory."
+        },
+        {
+          "source_sha256": "69fe68dcf60a7d3040f7fb24c36ad8f6ef9e26bfeca011624a1bf7a803acebd3",
+          "source": "在*《大气层》*（1961年）中，数十条各自独立运动的器乐声部交织得如此密集，以至于人耳再也无法分辨它们。留下的是一个庞大而缓缓变化的音响整体。利盖蒂把这种技法称为*微复调*。[1][2]",
+          "text": "In *Atmosphères* (1961), dozens of independently moving instrumental lines become so densely intertwined that the ear loses the ability to distinguish them. What remains is an immense, slowly transforming body of sound. Ligeti called the technique *micropolyphony*.[1][2]"
+        },
+        {
+          "source_sha256": "d179d93ef97db1e5fcbf984e61452bc80aa586bc60ec941ea07ed33092fe1115",
+          "source": "到1971年创作*《旋律》*时，他开始对一种引人遐想的可能性感兴趣。如果那些独立的声音开始从人群中浮现出来，会发生什么？",
+          "text": "By the time he wrote *Melodien* in 1971, he was becoming interested in a tantalising possibility. What would happen if those individual voices began to emerge from the crowd?"
+        },
+        {
+          "source_sha256": "5424be5bea0e330b8ed90567cae03d0cdaf0f46cddaf5c861ca11d059d8a558b",
+          "source": "### 历史与创作背景",
+          "text": "### Historical and creative context"
+        },
+        {
+          "source_sha256": "90f7aafe598acc6c36b8fcc94f7c4ba4bb10cd57e36ffd5bd81a5f8de5a70537",
+          "source": "为纪念德国文艺复兴时期伟大的画家、版画家阿尔布雷希特·丢勒诞辰五百周年，纽伦堡市委约利盖蒂创作了*《旋律》*。1971年12月10日，汉斯·吉尔斯特指挥纽伦堡爱乐乐团首演了这部作品。[2][3]",
+          "text": "The city of Nuremberg commissioned *Melodien* to mark the five hundredth anniversary of the birth of Albrecht Dürer, the great German Renaissance painter and printmaker. Hans Gierster conducted the Nuremberg Philharmonic Orchestra in its first performance on 10 December 1971.[2][3]"
+        },
+        {
+          "source_sha256": "732e46b64722ade772393728db8ea8953b992740cf95d6e4d60fe07a67613204",
+          "source": "把这两位艺术家联系在一起，格外贴切。凑近细看丢勒的一幅铜版画，你会发现数量惊人的纤细线条，每一条都经过精心刻画，彼此有别。退后几步，这些线条便化作了光影、织物、肌肤与风景。",
+          "text": "There is something particularly apt about this pairing of artists. Look closely at one of Dürer's engravings and you discover an astonishing population of fine, painstakingly differentiated lines. Step back, and those lines become light, shadow, fabric, skin and landscape."
+        },
+        {
+          "source_sha256": "80b02ffb1ecdb957a9334b1f60f1fe3950378d25fcc23a024c00a2df12f75976",
+          "source": "利盖蒂所探索的，也是细节与感知之间类似的关系。",
+          "text": "Ligeti was working with a comparable relationship between detail and perception."
+        },
+        {
+          "source_sha256": "05406615d002ec21aa3fec733a496c16164758272b58c536464db1f85b0bee5b",
+          "source": "他刚刚完成了*《室内协奏曲》*，在那部作品中，不同的音乐运动形态分别占据着对比鲜明的段落。而在*《旋律》*中，他希望这些不同的力量能共存于一个连续不断的乐章里。一段近乎狂热的律动，可能就在一片更为广阔、异常静谧的音响中展开。[2][3]",
+          "text": "He had just completed his *Chamber Concerto*, in which different kinds of musical movement occupy sharply contrasting sections. In *Melodien*, he wanted those different energies to coexist within a single continuous movement. A passage of feverish activity might unfold inside a larger expanse of extraordinary stillness.[2][3]"
+        },
+        {
+          "source_sha256": "cfc3687f6b88df7f15d4139ba80fa9ec800b7f3a474e9aa9777d2b0676667a2c",
+          "source": "这部作品的德文标题意为*多条旋律*。看似简单的标题里藏着一点挑衅意味。当时，许多先锋派音乐已经摒弃了传统的旋律写法，利盖蒂却奉上了如此丰富的旋律，每一条都有自己的节奏、速度和形态。",
+          "text": "The German title means *Melodies*. Its apparent simplicity contains a small provocation. At a time when much avant-garde music had abandoned conventional melodic writing, Ligeti was offering an abundance of melodies, each with its own rhythm, speed and shape."
+        },
+        {
+          "source_sha256": "794b14ad883bbdf27f572e49902de81e606d38871b4034975bed10a44d4a7b13",
+          "source": "难就难在决定听哪一条。",
+          "text": "The difficulty was deciding which one to hear."
+        },
+        {
+          "source_sha256": "56b8e9138814a1eacd6517f32cddf38a56ad0c367259d9e6e2367355c8ab2dc4",
+          "source": "这部作品很快便传到了别处。1972年4月，距离首演仅四个月，祖宾·梅塔便将它介绍给了洛杉矶爱乐乐团的听众。此后的演出让人们逐渐意识到，作品的效果对乐队各声部之间的平衡和音乐厅的声学条件有着多么微妙的依赖。2004年，安德鲁·克莱门茨在评论伦敦小交响乐团于切尔滕纳姆的一场演出时，惋惜地指出，受场地声学条件影响，这部音乐特有的璀璨光彩几乎荡然无存。[2][4]",
+          "text": "The work travelled quickly. In April 1972, just four months after its premiere, Zubin Mehta introduced it to audiences at the Los Angeles Philharmonic. Its subsequent performances have revealed how delicately its effects depend on orchestral balance and the acoustic of the hall. Reviewing a London Sinfonietta performance in Cheltenham in 2004, Andrew Clements lamented how little of the music's characteristic brilliance had survived the venue's acoustic.[2][4]"
+        },
+        {
+          "source_sha256": "e07c30cc884e276998eec4d94987882e6181aa6765495fb16816dd8a3c9401b8",
+          "source": "### 一个值得知道的故事",
+          "text": "### A story worth knowing"
+        },
+        {
+          "source_sha256": "35165075ca3f93feb2ab9ef9663dc8ab9d3f61db66044ff83bffe06de1559a5c",
+          "source": "利盖蒂很小的时候做过一个梦，此后一生都没有忘记。",
+          "text": "As a small child, Ligeti had a dream that stayed with him for the rest of his life."
+        },
+        {
+          "source_sha256": "ba60541d95a36f49ee942db50af1322ef0c33f61dc1514f773219c8d4c4b9e82",
+          "source": "他想走到自己的床边，那里让他感到安全。可是，整个房间都被一张巨网填满了，纤细的丝线纠缠在一起，仿佛蚕吐出的丝。",
+          "text": "He wanted to reach his bed, the place where he felt safe. But the entire room had filled with an immense web of fine, tangled threads, like the material produced by silkworms."
+        },
+        {
+          "source_sha256": "4a04da4b4ae2c05b3e9c7d09571679c42547940e357fb20f57c7e16632d254ab",
+          "source": "还有别的生灵困在网里。飞蛾和甲虫挣扎着向一支烛火摇曳的蜡烛爬去。巨大而潮湿的枕头悬在丝线之间，填充物从绽开的接缝里涌了出来。",
+          "text": "Other creatures were caught in it. Moths and beetles struggled towards a flickering candle. Enormous, damp pillows hung suspended among the threads, their stuffing spilling through torn seams."
+        },
+        {
+          "source_sha256": "5c4bbe6417cbc399b6f909453220dc0c14838c16dc539b4dbe1903c128307a12",
+          "source": "每当一只昆虫动弹，整张网便随之颤动。沉重的枕头开始摇摆，在房间的其他地方引发更大的动荡。[5]",
+          "text": "Whenever an insect moved, the whole web trembled. The heavy pillows began to swing, setting off still greater disturbances elsewhere in the room.[5]"
+        },
+        {
+          "source_sha256": "5766fd2537e7d88fe31c7c18473efd097a3961fd08ad901032c1c6029b1326c9",
+          "source": "利盖蒂在文章*《状态、事件、转化》*中描述了这个梦，回忆起自己年幼时曾体验过这样一个世界，万物彼此相连，任何一处的运动都会改变整个结构。[5]",
+          "text": "Ligeti described this dream in his essay *States, Events, Transformations*, recalling an early experience of a world in which everything was connected and every local movement altered the larger structure.[5]"
+        },
+        {
+          "source_sha256": "42da82cca5dafe14b067a1cbc24ea0cb591a662513274b51ad2acd005e2a49c7",
+          "source": "带着这幅画面去听*《旋律》*，会有许多启发。",
+          "text": "It is an illuminating image to carry into *Melodien*."
+        },
+        {
+          "source_sha256": "cc35a89d5ba80847055d87302b7432e2bd4786a2f1be3f5195699ca96d631504",
+          "source": "一支长笛改变了行进方向。一把小提琴加快了速度。在它们下方的某个地方，一个持续音消失了。单独看来，每件事似乎都微不足道。合在一起，它们却改变了整个乐队音响的温度与分量。",
+          "text": "A flute changes direction. A violin accelerates. Somewhere beneath them, a sustained note disappears. Each event can seem almost inconsequential in isolation. Together, they alter the temperature and weight of the entire orchestra."
+        },
+        {
+          "source_sha256": "c991a615abcaf2fa32c6ac7c445183de7eee27220b3fe566243bfd14673566a8",
+          "source": "这幅画面里还有一种深切的人情意味。每个个体都在试图独立行动，可谁也无法在行动时不影响其他所有人。",
+          "text": "There is also something deeply human in the image. Every individual is trying to move independently, yet nobody can move without affecting everybody else."
+        },
+        {
+          "source_sha256": "c6047e4426ebc38ced66462b94495afe3608c01d567c2a5b0692b62fb57ff546",
+          "source": "### 音乐特色与聆听指南",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "0f1d641c746b31f4a7db177a78635177c9012c51c562dad0dc6f3a4e9a074336",
+          "source": "**开篇 — 众多向上攀升的声部**",
+          "text": "**The opening — a multitude of ascending voices**"
+        },
+        {
+          "source_sha256": "9d51a26b68c71429075b37b4e132006c66397479d6a2980cb83a1a309fbb1ea3",
+          "source": "先听声音行进的方向。",
+          "text": "Listen first for direction."
+        },
+        {
+          "source_sha256": "1502b6c58ea1c3998ba00cb2c2e07fcfb5f7ec0eead1f5de6666caaa89302612",
+          "source": "在开头的十个小节里，各件乐器奏出彼此重叠、向上攀升的旋律音型。它们从不同的音出发，以不同的速度行进，走的路径也略有差异。大提琴和低音提琴起初置身于这番活动之外，使得大部分律动都悬在乐队最低音区的上方。[6]",
+          "text": "In the opening ten bars, the instruments send overlapping melodic figures upwards. They begin on different notes, move at different speeds and follow slightly different paths. The cellos and double basses initially stand apart from this activity, leaving much of the movement suspended above the orchestra's deepest register.[6]"
+        },
+        {
+          "source_sha256": "ccf6f41de934ec797ba970af39c5dfd86d4d0538e9fa2b8385277678596d8e02",
+          "source": "听起来仿佛一群鸟振翅起飞，每只鸟都循着自己的轨迹飞行，整个鸟群却依然保持着清晰可辨的形态。",
+          "text": "The effect can resemble a flock of birds taking flight, each following its own trajectory while the flock retains a recognisable shape."
+        },
+        {
+          "source_sha256": "15e8749aaeb1e9ccbfe743df26adeaff4a3aabdb747b37164d99d29972069112",
+          "source": "试着追随音乐厅里最高的那个声音。然后，有意识地把注意力转向它下方正在发生的某件事。随着注意力落点的变化，你听到的音乐也会随之改变。",
+          "text": "Try following the highest sound in the room. Then deliberately shift your attention to something happening underneath it. The music changes according to where you place your attention."
+        },
+        {
+          "source_sha256": "d834a9d99dcbc5e8d5f8f057c62f2ef1edaad236622977351c18ba6738a77d64",
+          "source": "**一条旋律的浮现**",
+          "text": "**The emergence of a melody**"
+        },
+        {
+          "source_sha256": "8ae59531208d6fe58d7955f5e34910a804f45eb33278f97e7743ff64f2b07bac",
+          "source": "大约从第14小节开始，长笛、钢片琴、木琴和小提琴分阶段展开一个旋律构想。这几种音色之间的反差妙不可言。长笛可以一口气延续一个音，小提琴可以拉出绵长的线条，而木琴敲出的音几乎刚一出现便消失了。[6]",
+          "text": "From around bar 14, the flute, celesta, xylophone and violin begin to unfold a melodic idea in stages. The colours are wonderfully mismatched. The flute can sustain a breath, the violin can draw out a line, while the struck notes of the xylophone vanish almost as soon as they appear.[6]"
+        },
+        {
+          "source_sha256": "398c3295703fbe47805e38dd4f5ad6fd696c4242489c885b9c80c6fc06f2fb0e",
+          "source": "听听这些不同的乐器仿佛替彼此接续未尽之意时，所产生的那种奇妙的连贯感。",
+          "text": "Listen for the strange continuity that emerges when these different instruments seem to complete one another's thoughts."
+        },
+        {
+          "source_sha256": "8bcb7fdbfc24a2f420231e95b5bc95e97e93e7be6e68d8f42044dc9d081e716d",
+          "source": "利盖蒂格外喜爱钢片琴、钟琴和定音古钹带来的金属微光。定音古钹是一些有固定音高的小青铜圆盘，高音久久萦绕在空中。他把这些乐器带来的色彩比作薄薄撒上的一层金粉。[3]",
+          "text": "Ligeti was particularly fond of the metallic shimmer contributed by the celesta, glockenspiel and crotales, the little tuned bronze discs whose high notes hang in the air. He likened their colouring to a dusting of gold.[3]"
+        },
+        {
+          "source_sha256": "d9895f8089eb87e2a4a595fa158e8bfdd39d310ff0409e3e4d8604f7b6841440",
+          "source": "**中段 — 当整个乐队找到同一个音**",
+          "text": "**The middle — when the orchestra finds a single note**"
+        },
+        {
+          "source_sha256": "24d623cd5c12b1351417f7593b198e437359c4217478ab44fd1f91a58b763ab9",
+          "source": "这就是藏在*《旋律》*核心的秘密。",
+          "text": "This is the secret at the heart of *Melodien*."
+        },
+        {
+          "source_sha256": "80df99c297d3d4e3abb9013866c6814f520c168087bd9dade6ce1e03781e5026",
+          "source": "整部作品中，利盖蒂始终在控制不同音高之间的疏密程度。有时，它们拥挤在狭窄的空间里。有时，它们又向乐队音域的两端散开。",
+          "text": "Throughout the piece, Ligeti controls how closely the different pitches are packed together. Sometimes they crowd into a narrow space. Elsewhere they spread towards the opposite extremes of the orchestra."
+        },
+        {
+          "source_sha256": "e2162190553c48bd8f46b5f8f6c53a1869dba98f988ba966c0f0445ae347f226",
+          "source": "据利盖蒂本人所述，恰好在全曲的正中间，发生了一件令人惊叹的事。彼此冲突的音高短暂地汇聚成了同一个音，分布在几个不同的八度上。[3]",
+          "text": "At the exact midpoint, according to Ligeti's own account, something astonishing happens. The conflicting pitches briefly converge upon a single note, distributed across several octaves.[3]"
+        },
+        {
+          "source_sha256": "d1a98861f4ca7ed05258985c79ef27ed58036bed740c7653f206d0431053aa24",
+          "source": "有那么一瞬间，所有人都达成了一致。",
+          "text": "For an instant, everybody agrees."
+        },
+        {
+          "source_sha256": "f7afe0bbbd326b2c30e422a392bd8e6a6d0f0f4581415344d7adade9d9776f3b",
+          "source": "几乎就在下一刻，各个音高又开始彼此分离。",
+          "text": "Almost immediately, the pitches begin pulling apart again."
+        },
+        {
+          "source_sha256": "9865d74040af28015491999b908c70bfbeb3ae672ac30222b384325f7e178b12",
+          "source": "值得留心听听这个突然变得清晰的瞬间。在传统交响曲中，回归主调或许会带来类似的抵达感。而在这里，经历了如此纷繁复杂的分歧之后，四面八方都传来同一个音，这样简单的听觉体验竟变得极富表现力。",
+          "text": "It is worth listening for that moment of sudden clarity. In a conventional symphony, a return to the home key might bring a comparable sensation of arrival. Here, after so much intricate disagreement, the simple experience of hearing the same note everywhere becomes profoundly expressive."
+        },
+        {
+          "source_sha256": "aa7d20febf46ec9b33edf97b913bb59b1aece21cc459b2324912f281b9b702f7",
+          "source": "**重现与消失**",
+          "text": "**The return and disappearance**"
+        },
+        {
+          "source_sha256": "6ccca28f28cbdf31197f1b7d5a3c738495d07177a4ecbfa189ec389a2529a6b5",
+          "source": "大约在第113小节，开头那些向上攀升的音型再次出现。此时，耳朵对这个陌生的世界已经有了一点经验。起初听来令人困惑的东西，现在或许已经变得出奇地容易辨认。[6]",
+          "text": "Around bar 113, the rising gestures of the opening return. By now, the ear has acquired a little experience of this unfamiliar world. What initially sounded bewildering may have become surprisingly recognisable.[6]"
+        },
+        {
+          "source_sha256": "c9a5b47175546ce37ef5b717c760a41c2f8639c58f8907f236bd0ecf65915dd6",
+          "source": "随后，利盖蒂开始让乐器一件件退出。",
+          "text": "Then Ligeti begins removing instruments."
+        },
+        {
+          "source_sha256": "e62b14fec0d114e44ab8d75eda297395f250d17d5567c55386eb8fcb441b22dd",
+          "source": "临近结尾，只剩下两个小提琴声部和低音提琴，彼此在音高上相距极远。构成基础的音程依然不协和，但两个音如今相隔如此之远，那份不协和几乎失去了重量。[6]",
+          "text": "Near the end, only two violin parts and the double bass remain, separated by an enormous distance in pitch. The underlying interval is still dissonant, but its notes are now so far apart that the dissonance has become something almost weightless.[6]"
+        },
+        {
+          "source_sha256": "c16ddb60f73bdfc967aaaf3e7d0214031052444ec147dcce224d98a6cf265dcd",
+          "source": "音乐仿佛蒸发了，让听众格外清晰地意识到音乐厅里的寂静。",
+          "text": "The music seems to evaporate, leaving the listener unusually conscious of the silence in the hall."
+        },
+        {
+          "source_sha256": "6791bdbfd7d6b7cc8ff01f3d8975fb4966fd6e66fbace02091ddb5312a126891",
+          "source": "### 在本场音乐会中的位置",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "d8ab5ed090e9d5b9a6495d93c0488197258a105ffb32f7a22a05a585505c156d",
+          "source": "指挥这部开场作品的埃莱娜·施瓦茨，有着格外引人兴趣的经历。成为指挥家之前，她曾学习大提琴和音乐学。后来，她师从阿图罗·塔马约专攻当代音乐，并曾与彼得·厄特沃什、马蒂亚斯·平彻等音乐家合作。[7]",
+          "text": "Elena Schwarz brings a particularly interesting background to this opening work. Before becoming a conductor, she studied cello and musicology. She subsequently specialised in contemporary music with Arturo Tamayo and worked with musicians including Peter Eötvös and Matthias Pintscher.[7]"
+        },
+        {
+          "source_sha256": "37cbf85a6a184fbd679c2257f731ceb177227c984b279438562842bc59b00185",
+          "source": "指挥*《旋律》*，需要对个体自由与集体精确性之间的关系有极其敏锐的感知。一条旋律线既要清晰到足以吸引耳朵，又要与其他声部充分交融，成为整体音响的一部分。",
+          "text": "Conducting *Melodien* requires an extraordinary sensitivity to the relationship between individual freedom and collective precision. A line must be audible enough to attract the ear, yet sufficiently integrated to belong to the larger sound."
+        },
+        {
+          "source_sha256": "2d4a2abdce2212a4d69bc7de5b99bc8812b593d5442101c38b6a1eedfbe86206",
+          "source": "这种关系，成了整晚音乐会中反复出现的最美妙的问题之一。",
+          "text": "That relationship becomes one of the evening's most beautiful recurring questions."
+        },
+        {
+          "source_sha256": "f400e15c79e5ac487e66b26ce84584cc32ed8a52963276bd462188c513e881fc",
+          "source": "利盖蒂让我们听到一支充满独立声音的乐队，每个声音都在争夺我们的注意力。接下来，埃尔加将把一个人的声音带到我们面前，请整个乐队倾听。",
+          "text": "Ligeti gives us an orchestra full of individual voices, each competing for our attention. Elgar will shortly place a single human voice in front of us and ask an entire orchestra to listen to it."
+        },
+        {
+          "source_sha256": "99a7ac65d758a1a6dcf218dc4677c1c56ddf6bccfdd3fc1721047de714b71f45",
+          "source": "## 2. 埃尔加 —《大提琴协奏曲》",
+          "text": "## 2. Elgar — Cello Concerto"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "0579833ff3be5295c2761a028ed0c95f76d0a4bfcb7b711a5c32d24211a40c19",
+          "source": "1918年3月23日，爱德华·埃尔加做完扁桃体切除手术后回到家中。休养期间，他记下了一段轻柔起伏的9/8拍乐思。[8]",
+          "text": "On 23 March 1918, Edward Elgar returned home after an operation to remove his tonsils. During his recovery, he wrote down a gently undulating musical idea in 9/8 time.[8]"
+        },
+        {
+          "source_sha256": "eb4aaae5817b790b9b03ae6afec4a219babe0b424ba1f90cfe5a65471e366490",
+          "source": "这段乐思后来成了他《大提琴协奏曲》的主要旋律。",
+          "text": "It would become the principal melody of his Cello Concerto."
+        },
+        {
+          "source_sha256": "4fbc5e7b18d05d76686af0d2492f20f0c278cd6b688757cb52642a81ecdde490",
+          "source": "那年，埃尔加六十岁。在此前的大半生里，他常常怀疑，英格兰中部地区以外，究竟会不会有人认真看待他。",
+          "text": "Elgar was sixty years old. He had spent much of his earlier life wondering whether anyone beyond the English Midlands would ever take him seriously."
+        },
+        {
+          "source_sha256": "9c4c86b3986c83de291f5a5b254cbe69a88fe2f1718bc4fe9048edef3379047c",
+          "source": "他的父亲在伍斯特经营一家琴行，他从小就生活在乐器、乐谱和各种具体的音乐事务之中。他通过演奏、教学、指挥当地乐团和研读总谱来学习音乐。1899年，*《谜语变奏曲》*为他赢得国际声誉时，他已经四十二岁了。[8][9]",
+          "text": "The son of a Worcester music-shop proprietor, he had grown up surrounded by instruments, sheet music and the practical business of making music. He learned through playing, teaching, conducting local ensembles and studying scores. The international recognition brought by the *Enigma Variations* in 1899 came when he was already forty-two.[8][9]"
+        },
+        {
+          "source_sha256": "2c3d4e7fbd9d27179468ca60d6f26eeb1e5d8a9b5d719fbd0a11658f5fe72414",
+          "source": "此后，他以惊人的势头接连创作出一系列大型作品，包括*《杰龙修斯之梦》*、两部交响曲和《小提琴协奏曲》。埃尔加逐渐成为爱德华时代英格兰社会自信精神的象征。即便是对他知之甚少的人，也依然熟悉他那些进行曲中庄严恢宏的仪典气派。",
+          "text": "There followed an astonishing succession of large works, including *The Dream of Gerontius*, two symphonies and the Violin Concerto. Elgar became closely identified with the public confidence of Edwardian England. The ceremonial grandeur of his marches remains familiar even to people who know little else about him."
+        },
+        {
+          "source_sha256": "bb17d6227421f23619dbc3e49bf783e48de7f9e5cb08bcdb1b9a9ffdffd9ad1c",
+          "source": "然而，从一开始，他的音乐深处就涌动着一股私密的暗流，交织着孤独、柔情与不安。",
+          "text": "Yet running through his music from the beginning was a private current of loneliness, tenderness and apprehension."
+        },
+        {
+          "source_sha256": "ece07835cc07463a1cc55437d3eb50ab6fbea1ded1729727bb6b179307b3ecac",
+          "source": "到了1918年，这个属于他内心的声音越来越清晰地浮现出来。",
+          "text": "By 1918, that private voice was coming increasingly to the surface."
+        },
+        {
+          "source_sha256": "b1f2bc3616a0bcfbba0202db768a4beae892f551e1dde7f38d49abd705f1bede",
+          "source": "第一次世界大战重创了欧洲的文化世界，埃尔加曾在那里找到自己的艺术归宿。他的身体十分虚弱。那些曾经支撑着他的跨国音乐友谊，也已属于一个日渐遥远的时代。",
+          "text": "The First World War had devastated the European cultural world in which Elgar had found his artistic home. His health was fragile. The international musical friendships that had sustained him belonged to an increasingly distant era."
+        },
+        {
+          "source_sha256": "dde7bb9768b6a5347dadb946ffcf8a138c7d708e581756594008552b27c54b0f",
+          "source": "《大提琴协奏曲》成为他最后一部完成的大型管弦乐作品。[8][9]",
+          "text": "The Cello Concerto would be his last completed major orchestral work.[8][9]"
+        },
+        {
+          "source_sha256": "5424be5bea0e330b8ed90567cae03d0cdaf0f46cddaf5c861ca11d059d8a558b",
+          "source": "### 历史与创作背景",
+          "text": "### Historical and creative context"
+        },
+        {
+          "source_sha256": "8b234ba20442d2ed0d5cfda19ea1551a9e811c537ae227766b37c3040ccbf796",
+          "source": "1917年，埃尔加和妻子爱丽丝开始到萨塞克斯乡间一座僻静的小屋布林克韦尔斯小住。在林地的环抱中，埃尔加迎来了晚年又一次非凡的创作盛期。[8]",
+          "text": "In 1917, Elgar and his wife Alice began spending time at Brinkwells, a secluded cottage in the Sussex countryside. Surrounded by woodland, Elgar entered a remarkable late flowering of creativity.[8]"
+        },
+        {
+          "source_sha256": "18e9de7b02935468215fcc55961913fe0b1621eceb93a001b38d9edcb2818ab0",
+          "source": "在相对短暂的一段时间里，他先后创作了《小提琴奏鸣曲》《弦乐四重奏》《钢琴五重奏》和《大提琴协奏曲》。",
+          "text": "Within a relatively short period, he produced a Violin Sonata, a String Quartet, a Piano Quintet and the Cello Concerto."
+        },
+        {
+          "source_sha256": "7409a0b8e1bffa6f9ed6be5675ebdde5a263ff94a61e93a1d6dcf12a3fa560ba",
+          "source": "这个先后顺序很重要。在重新为管弦乐队写作之前，埃尔加一直沉浸在室内乐的亲密世界里。在那里，一件乐器就能改变整场对话的情感走向。",
+          "text": "The sequence matters. Before returning to the orchestra, Elgar had been living inside the intimate world of chamber music, where a single instrument can change the emotional direction of an entire conversation."
+        },
+        {
+          "source_sha256": "ed95a29549e4e58e0dfddb7a2750d07d98636921fc727c16b6ccbfad5829a090",
+          "source": "这种亲密感保留在了协奏曲的配器之中。尽管手中有一支规模可观的管弦乐队，埃尔加却一再减轻乐队音响的分量，让大提琴可以在自然的音区里说话，无须时时费力地从合奏声中突围。",
+          "text": "That intimacy survives in the concerto's orchestration. Although Elgar has a substantial orchestra at his disposal, he repeatedly reduces its weight, allowing the cello to speak in its natural register without continually having to force its way through the ensemble."
+        },
+        {
+          "source_sha256": "6511262cbb14d05b8f66bac38bab15f9a2e04941684669619d3ec37089eecdd9",
+          "source": "从爱丽丝的日记里，我们可以窥见这部音乐逐渐成形的过程。1918年9月26日，她记下自己听到了一些新写的音乐，里面似乎有树林的声音，还有一段哀歌。她想象着，那段哀歌或许可以放进一部关于战争的交响曲里。[8]",
+          "text": "Alice's diary offers a glimpse of the music taking shape. On 26 September 1918, she recorded hearing new music that seemed to contain the sounds of the woods, alongside a lament she imagined might belong in a symphony about the war.[8]"
+        },
+        {
+          "source_sha256": "e1a8af3f1c95188d7fb9367629e56438a1d1ce2c7ed7999cefff07a56db2edaf",
+          "source": "次年夏天，协奏曲即将完成之际，埃尔加本人在信中满怀喜爱地形容它是“一部真正的大作品，我觉得写得好，也有生命力”。[8]",
+          "text": "Elgar himself, writing as the concerto approached completion the following summer, described it affectionately as “a real large work & I think good & alive.”[8]"
+        },
+        {
+          "source_sha256": "bc2d26d42f60efb73f87d3898b3a61c68e99e413a096c49f2539297e7bcbf147",
+          "source": "最后这个词值得记住。*有生命力。*",
+          "text": "That last word is worth remembering. *Alive.*"
+        },
+        {
+          "source_sha256": "0319fe6ba41fee6b535993fc157143a0c1169210c4bcb383a74b4473d971593d",
+          "source": "这部协奏曲里当然有悲伤。也有急切、机智、身体的畅快振奋，以及一些甜美得几乎令人无法承受的瞬间。",
+          "text": "The concerto contains grief, certainly. It also contains impatience, wit, physical exhilaration and moments of almost unbearable sweetness."
+        },
+        {
+          "source_sha256": "2fc017a74a41e1b6ea31230f06046bf483585295d01c418efa5e953bdea556d9",
+          "source": "埃尔加于1919年8月3日完成总谱，将作品题献给好友西德尼·科尔文和弗朗西丝·科尔文。同年10月27日，作品在伦敦女王音乐厅首演，由费利克斯·萨尔蒙德担任独奏，埃尔加指挥伦敦交响乐团。[8][10]",
+          "text": "Elgar completed the score on 3 August 1919 and dedicated it to his friends Sidney and Frances Colvin. The first performance took place at Queen's Hall, London, on 27 October, with Felix Salmond as soloist and Elgar conducting the London Symphony Orchestra.[8][10]"
+        },
+        {
+          "source_sha256": "d120ca915d2a71cd94107027d1d9e4cfb83b5a8ddcaaee68870aeda1c5337e21",
+          "source": "那一晚的演出堪称灾难。",
+          "text": "It was a disastrous evening."
+        },
+        {
+          "source_sha256": "e07c30cc884e276998eec4d94987882e6181aa6765495fb16816dd8a3c9401b8",
+          "source": "### 一个值得知道的故事",
+          "text": "### A story worth knowing"
+        },
+        {
+          "source_sha256": "9a9adbaeff591ff7c58382f403071710f8f72b1a8c0487a005e0bb7746fe1892",
+          "source": "麻烦从排练时就开始了。",
+          "text": "The trouble began at rehearsal."
+        },
+        {
+          "source_sha256": "33d10db93a35f4bcd89e759c273311cab79715c2c4d1bdafb17df3727233bb7e",
+          "source": "负责指挥当晚其他曲目的阿尔伯特·科茨，占用了原本分配给埃尔加的大部分排练时间。乐队在准备不足的情况下迎来了首演。演出之后，乐手们的表现和排练准备工作遭到了严厉批评。[8][11]",
+          "text": "Albert Coates, who was conducting the other music on the programme, consumed much of the time that had been allocated to Elgar. The orchestra reached the premiere inadequately prepared. The resulting performance provoked fierce criticism of the players and their preparation.[8][11]"
+        },
+        {
+          "source_sha256": "d724a6e077800f668bd191eecfa4d6dae3452e663734521152ffc9d8a7c0ab11",
+          "source": "那天晚上，乐队的大提琴声部中坐着一位十九岁的年轻音乐家，名叫约翰·巴比罗利。[8]",
+          "text": "Somewhere among the orchestral cellists that evening sat a nineteen-year-old musician named John Barbirolli.[8]"
+        },
+        {
+          "source_sha256": "9989e4c0e20bdbc9ff91e6c14e5e5441aed1d9ed7bec3c442cef1e8d02c03a6c",
+          "source": "将近半个世纪后的1965年，巴比罗利站到了指挥台的另一侧，指挥同一支乐团，与一位名叫杰奎琳·杜普蕾的二十岁大提琴家一起录制了这部协奏曲。",
+          "text": "Nearly half a century later, in 1965, Barbirolli would stand on the other side of the conductor's desk, directing the same orchestra in a recording of the concerto with a twenty-year-old cellist named Jacqueline du Pré."
+        },
+        {
+          "source_sha256": "6f13f497281b4c3dd1861c439f341747af25243a5b6eb3ccd5e02485fe85af9f",
+          "source": "那张唱片改变了这部作品在世人音乐想象中的地位。杜普蕾的演奏有着非凡的情感感染力，直抵人心。音乐仿佛就在她当下所经历的强烈感受的推动下，一刻一刻地诞生。",
+          "text": "That recording transformed the work's presence in the musical imagination. Du Pré's playing had an extraordinary emotional immediacy. The music seemed to be coming into existence under the pressure of an experience she was having at that very moment."
+        },
+        {
+          "source_sha256": "0ff083f0cd5f5d7f360c27375f9b23090675c48348562c13accaf967789f3c85",
+          "source": "这段跨越世代的联系，还有更令人惊叹的后续。",
+          "text": "The connection across generations becomes more remarkable still."
+        },
+        {
+          "source_sha256": "ace170dab5b39ce8f66ce6a0e793d1ac7c0d76b97a2f99695e26f98ec442a9fb",
+          "source": "2019年，另一位二十岁的英国大提琴家走进艾比路录音室，与伦敦交响乐团录制埃尔加的这部协奏曲。担任指挥的是西蒙·拉特尔爵士。",
+          "text": "In 2019, another twenty-year-old British cellist entered Abbey Road Studios to record Elgar's concerto with the London Symphony Orchestra. His conductor was Sir Simon Rattle."
+        },
+        {
+          "source_sha256": "c56727888d23d785803359d07361139ac3dd9731fef4ed5cf1174297341cbbdf",
+          "source": "他的名字叫谢库·坎内-梅森。[12][13]",
+          "text": "His name was Sheku Kanneh-Mason.[12][13]"
+        },
+        {
+          "source_sha256": "6410d8076183a6d4ad61042032e6eb40fe4673e46f637f50abc1f0ba1dee9e99",
+          "source": "三位年轻的大提琴家，同一支乐团，一百年的历史。一位亲历了那场波折重重的首演。一位让这部协奏曲成为乐坛不可或缺的作品。第三位将它带到了奥克兰。",
+          "text": "Three young cellists, the same orchestra, a century of history. One had sat inside the troubled premiere. Another helped make the concerto indispensable. The third brings it to Auckland."
+        },
+        {
+          "source_sha256": "c6047e4426ebc38ced66462b94495afe3608c01d567c2a5b0692b62fb57ff546",
+          "source": "### 音乐特色与聆听指南",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "54fb12b90c1cde6fb4e5d5d88988a3d58f0589d3c170e397a0a39cdab012c7e9",
+          "source": "**I. 柔板 – 中板 — 旋律之前的声音**",
+          "text": "**I. Adagio – Moderato — the voice before the melody**"
+        },
+        {
+          "source_sha256": "edcd6522a4a7bdc57a4e0c8f2aabe749447575ce1f013c354e9d21aac1a29afc",
+          "source": "在协奏曲曲目中，这部作品的独奏开场堪称最摄人心魄的登场之一。",
+          "text": "The opening is among the most arresting entrances in the concerto repertoire."
+        },
+        {
+          "source_sha256": "99c67c0adeec18abae7bcd0568ac4dda7cfbfd2922a6ec46ae1e229bf3af4527",
+          "source": "大提琴奏出一连串宏大的和弦，沿着乐器的各个音区一路攀升。没有乐队引子让我们有所准备。独奏者仿佛一直在等着获准开口，终于再也等不下去了。",
+          "text": "The cello strikes a series of great chords, climbing through the instrument's registers. There is no orchestral introduction to prepare us. The soloist seems to have been waiting for permission to speak and finally can wait no longer."
+        },
+        {
+          "source_sha256": "d99fa4f15af1a238995e2f1f8810c6570fea839ca8690fca0b8524296d1eabad",
+          "source": "听听接下来发生了什么。",
+          "text": "Listen to what happens next."
+        },
+        {
+          "source_sha256": "568cc09007db9c0c7eb21220da2d4e1a36a84ac376ff22926d67c684be2b49b4",
+          "source": "在这番气势逼人的宣告之后，主要旋律却交给了乐队的中提琴声部，由它们单独奏出。[11]",
+          "text": "After this commanding declaration, the principal melody is entrusted to the orchestral violas, playing alone.[11]"
+        },
+        {
+          "source_sha256": "7ed9947d692889142899a2feb122e0c2021608aa46403f9e9da67f298f00078e",
+          "source": "这份克制非同寻常。大提琴已经确立了自己的主导地位，随后却退到一旁，倾听一个更轻柔的声音。等到它自己接过旋律时，独奏与乐队之间已经有了一种彼此相知的感觉。",
+          "text": "It is a remarkable act of restraint. The cello has established its authority, then steps aside to hear something quieter. When it takes up the melody itself, there is already a sense of recognition between soloist and orchestra."
+        },
+        {
+          "source_sha256": "2d09002bcc65402ee190fcdf942b1eee209704f868f7bf522bdeb37f45a5de5d",
+          "source": "曲调随着9/8拍轻轻摇曳。埃尔加在草稿本上要求声音“非常饱满、甜美而洪亮”。[8]",
+          "text": "The tune moves with the gentle rocking motion of 9/8. In his sketchbook, Elgar asked for a sound that was “very full, sweet and sonorous.”[8]"
+        },
+        {
+          "source_sha256": "9c9497eaeade5a03241aa8aad90d3c62a47cf504e717a135bbb6fc6d82b87724",
+          "source": "留意这条旋律如何一次次试图生长。乐队将它铺展成气息极为宽广的段落，音乐却总会回到一种更少遮掩、更为内省的状态。",
+          "text": "Follow its repeated attempts to grow. The orchestra expands the melody into passages of considerable breadth, yet the music keeps returning to a more exposed, inward state."
+        },
+        {
+          "source_sha256": "3f32ac66e25e4d190b908dc006634b3194c8ad5fdf847d52b5522b42632009ba",
+          "source": "这个乐章最动人之处之一，在于旋律只需发生极其细微的变化，所传达的情感便可以截然不同。",
+          "text": "One of the movement's deepest effects lies in how little the melody needs to change for its emotional meaning to change completely."
+        },
+        {
+          "source_sha256": "04fc5ae876ddfc6ad3b1bdb570848e0a9512b759b72f72c32201da9bcae89d58",
+          "source": "**II. 慢板 – 很快的快板 — 青春的突然回归**",
+          "text": "**II. Lento – Allegro molto — the sudden return of youth**"
+        },
+        {
+          "source_sha256": "750ae58d1b3fff3e9e9a71f4485f0041c9b865b214c7b01800366c3379bed189",
+          "source": "大提琴重现了开头的姿态，这一次用的是拨弦。声音干脆、亲密，还隐约透着一丝顽皮。[11]",
+          "text": "The cello recalls the opening gesture, this time plucking its strings. The sound is dry, intimate and faintly mischievous.[11]"
+        },
+        {
+          "source_sha256": "c463b8bb5c2c7731c4e6716d4fde29f7605d9a7a04e2d6fd67624aecedbf3f9d",
+          "source": "接着，快速运弓的短句一阵阵迸发出来。独奏者仿佛在试探一个念头，时奏时停，直到音乐终于纵身向前。",
+          "text": "Then come little bursts of rapid bowing. The soloist appears to be testing an idea, starting and stopping, until the music finally springs forward."
+        },
+        {
+          "source_sha256": "f1570458cae9a814f9f270113b8d492f47670c00cf56539b7b1e4cdad6ab0cf0",
+          "source": "紧随其后的谐谑曲对运弓的控制力要求极高。即使音乐的势头越来越强，快速的音符也必须保持轻盈清晰。透过炫目的技巧，留心听听那些更富歌唱性的乐句短暂浮现的瞬间。[8]",
+          "text": "The scherzo that follows demands extraordinary control of the bow. Its rapid notes must retain their lightness and clarity even as the music gathers momentum. Listen beneath the virtuosity for the brief moments when a more singing phrase emerges.[8]"
+        },
+        {
+          "source_sha256": "b675b8697dee9c5160465efe315c34f021a807bb1b53e7705b17f41fc14acc5f",
+          "source": "这部作品常常让人联想到告别，其中突然涌现的生命力格外令人动容。在那令人振奋的几分钟里，身体重新记起了快速运动是多么美妙的感觉。",
+          "text": "There is something moving about this sudden vitality in a work so often associated with farewell. For a few exhilarating minutes, the body remembers how wonderful it feels to move quickly."
+        },
+        {
+          "source_sha256": "cc89bc4175048fba4c2c3a66395f876c8a13d8151eb63eb63e30f9428d4d9db1",
+          "source": "**III. 柔板 — 内心的歌**",
+          "text": "**III. Adagio — the private song**"
+        },
+        {
+          "source_sha256": "15ebc1e1cbd164ac32744f8a514dd43cbbe5ab0462c322eda35d08236b4674cc",
+          "source": "这个慢乐章只有大约六十个小节。[11]",
+          "text": "The slow movement lasts only about sixty bars.[11]"
+        },
+        {
+          "source_sha256": "7ed5b2b4f0bc029d25f7e8beced5b598957bc8a421038b59070888c70eed4bc9",
+          "source": "埃尔加让人觉得，仿佛一首歌在一口绵长的气息中徐徐展开。乐队的伴奏极其细腻。大提琴下方的和声转换得如此温柔，哪怕只是一个音的细微变化，也像是一张熟悉的脸上神情发生了变化。",
+          "text": "Elgar creates the impression of a song unfolding in a single, sustained breath. The orchestral accompaniment is exceptionally delicate. Harmonies shift beneath the cello with such tenderness that even a small change of note can feel like a change in the expression of a familiar face."
+        },
+        {
+          "source_sha256": "232a585c04058684ffa38812c4c83a8bc6bace0515f8451987859cfcb41e28c2",
+          "source": "对大提琴家而言，情感表达在很大程度上取决于从一个音走向另一个音的过程。一个音要保持多久才转向下一个音？左手沿琴弦移动的声音，应该让人听得多清楚？琴弓又该在哪里卸去分量？",
+          "text": "For the cellist, much of the expressive responsibility lies in the journey between notes. How long should a note be held before moving? How audible should the movement of the left hand along the string be? Where should the bow release its weight?"
+        },
+        {
+          "source_sha256": "ab7bb5a528c6f909c1512cb4170943dba1588d5ba6b9bee70bfeb573d6dab641",
+          "source": "尤其要留心大提琴向乐句高点攀升的那些时刻。抵达高点本身，往往还不及向上攀升的那份努力来得重要。",
+          "text": "Listen especially for the moments when the cello rises towards the top of a phrase. The arrival often matters less than the effort of reaching it."
+        },
+        {
+          "source_sha256": "85b1001d2aee4cca5c8bdb4de86e0ba4f43720750abc580e899773ebf6cf13aa",
+          "source": "乐章结束在一个尚未解决的和声上，把未尽之意留给终乐章。[8]",
+          "text": "The movement ends on an unresolved harmony, leaving the final movement to complete the thought.[8]"
+        },
+        {
+          "source_sha256": "3b09a802aeff479519e53914d5bf872bc28bca8207146bb32785cac1e9b61e24",
+          "source": "**IV. 快板 – 中板 – 快板，但不过快 — 往昔重现**",
+          "text": "**IV. Allegro – Moderato – Allegro, ma non troppo — the past returns**"
+        },
+        {
+          "source_sha256": "b7288ac9379ccd7b2274b9b8efe951b1c78c05ca17f22e3cb1ca3a9456697dee",
+          "source": "终乐章起初流露出更多外在的自信。大提琴奏起一段方向明确、个性鲜明的节奏，乐队则以重新焕发的活力回应。",
+          "text": "The finale initially possesses a greater outward confidence. The cello takes up a purposeful, strongly characterised rhythm, and the orchestra answers with renewed energy."
+        },
+        {
+          "source_sha256": "37ccbab5f2aaae603ec550a568f6cba94b3e93822a56ad94b0f9a1a8cb846a09",
+          "source": "然而渐渐地，这股向前的势头越来越难以维持。",
+          "text": "Gradually, however, the forward movement becomes more difficult to sustain."
+        },
+        {
+          "source_sha256": "3a878ca41edae9e7297b13ea598b27d5c3fb21bbe03f9e41fd7a42fecf7935bf",
+          "source": "在总谱的最后几页，埃尔加在终乐章内部开辟出一片非同寻常的空间。速度舒缓下来。大提琴的乐句愈发激切，也愈发显露出脆弱。有那么一刻，柔板乐章的音乐又回来了。[8]",
+          "text": "In the closing pages, Elgar opens an extraordinary space within the finale. The tempo broadens. The cello's phrases become increasingly impassioned and vulnerable. For a moment, the music of the Adagio returns.[8]"
+        },
+        {
+          "source_sha256": "2c5ef69d65c5a2a2ccda029e07982ec6dd89b9880c3f89180e966094f42a39b4",
+          "source": "接着，我们听到了整部协奏曲开篇时那几个宏大的和弦。",
+          "text": "Then we hear the great chords that opened the entire concerto."
+        },
+        {
+          "source_sha256": "0d413401791878e0d88b9a617b96e1c04b25fe155345517b3287f0525d436973",
+          "source": "音符依然熟悉。自从第一次听到它们以来所发生的一切，已经改变了它们的含义。",
+          "text": "The notes are familiar. Everything that has happened since we first heard them has altered their meaning."
+        },
+        {
+          "source_sha256": "d291ad0378ed20d68ad1d7626f6c8aab8a7d2ae9ec1b387cea1fae083d1fb950",
+          "source": "开头，那些和弦宣告了一个人的存在。到了这里，听起来却像是一个人最后一次努力振作起来。",
+          "text": "At the beginning, those chords announced a presence. Here, they can sound like a final effort to gather oneself together."
+        },
+        {
+          "source_sha256": "fce4f0504c2b6ed1b675c019acd3ea5fefcfadfd0aa82454bb82ab01434ad4e9",
+          "source": "乐队迅速为全曲收尾。我们甚至来不及从认出那些和弦的震动中回过神来。",
+          "text": "The orchestra swiftly brings the work to its close. There is scarcely time to recover from the recognition."
+        },
+        {
+          "source_sha256": "6791bdbfd7d6b7cc8ff01f3d8975fb4966fd6e66fbace02091ddb5312a126891",
+          "source": "### 在本场音乐会中的位置",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "55d5d50b2c17dc99a286df1a3b2ad9d16729f1bdd5f717c0cb037addaf987fb3",
+          "source": "谢库·坎内-梅森曾谈到，埃尔加的音乐带给他一种独特的时间体验。在接受克利夫兰管弦乐团采访时，他描述了一种更为缓慢的生活节奏，让人有余裕去品味音乐中细微的美。[14]",
+          "text": "Sheku Kanneh-Mason has spoken about the particular experience of time that Elgar's music offers him. In an interview with the Cleveland Orchestra, he described a slower pace of existence in which there is room to appreciate the music's subtle beauties.[14]"
+        },
+        {
+          "source_sha256": "592e704f5670cc73eef21e0ac309848e94c77b4ca8127855f475b462cbb6a4cb",
+          "source": "这番话为理解他的演绎提供了一个很有启发的切入点。",
+          "text": "That observation offers a revealing way into his interpretation."
+        },
+        {
+          "source_sha256": "c8b3fb823686288e136bbc2cfd61adce4945147a0b1dcb3ab60b21b5b78b2819",
+          "source": "朱利安·海洛克在*《斯特拉德》*杂志评论这张唱片时，从坎内-梅森的演奏中听到了一种高贵而持久的情感张力，并将它与杜普蕾更为自由奔放的想象力相对照。海洛克也特别提到了两位独奏家与各自指挥之间不同的关系。[13]",
+          "text": "Reviewing his recording, Julian Haylock in *The Strad* heard a quality of noble, sustained intensity in Kanneh-Mason's playing, contrasting it with the freer imaginative sweep of du Pré. Haylock also drew attention to the different relationships between the two soloists and their conductors.[13]"
+        },
+        {
+          "source_sha256": "30271214625444926225abefbbe062d86abd643d5fd6ec22a42ef6ef28dd1b14",
+          "source": "这也提醒我们，不妨仔细听听坎内-梅森与施瓦茨如何彼此配合。",
+          "text": "There is an invitation here to listen closely to Kanneh-Mason and Schwarz as partners."
+        },
+        {
+          "source_sha256": "3a1862489d1a36dc6eb4d95d97d99abc1e40c94df5b57148071fba9073881d2b",
+          "source": "留意是谁先发起了速度的变化。听听乐队从哪一刻开始与大提琴一同呼吸，又或者，独奏者何时让乐队的一个乐句决定自己下一次进入时的乐句形态。",
+          "text": "Notice who initiates a change of pace. Listen for the instant when the orchestra begins to breathe with the cello, or when the soloist allows an orchestral phrase to determine the shape of his next entrance."
+        },
+        {
+          "source_sha256": "48306c5e14bb48792d638e17f357fbb2d64cd254676f23cf78fc638398b94e7c",
+          "source": "尤其是在柔板乐章中，最深切的情感表达，或许就来自这样一件细微的小事，两位音乐家一言不发，却默契地决定再多等一会儿。",
+          "text": "Especially in the Adagio, the deepest expression may emerge from something as small as two musicians agreeing, without a word, to wait a little longer."
+        },
+        {
+          "source_sha256": "63e82773d624dce355bece2954f5d9231bd92cc24f0230cab2a35d16106544ec",
+          "source": "## 3. 西贝柳斯 —《第五交响曲》",
+          "text": "## 3. Sibelius — Symphony No.5"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "cfb6f54d91d8a2a1eac85837952fe8efa92792690c17a92a6a8cbd747056fa12",
+          "source": "1915年4月21日上午，让·西贝柳斯抬起头，看见了十六只天鹅。",
+          "text": "On the morning of 21 April 1915, Jean Sibelius looked up and saw sixteen swans."
+        },
+        {
+          "source_sha256": "4ffb36287d832f603a0b81f46a4a1448886c56db895f94d5c4d92ee1e7f6be7d",
+          "source": "他在日记里记下了时间。差十分钟到十一点。",
+          "text": "He recorded the time in his diary. It was ten minutes to eleven."
+        },
+        {
+          "source_sha256": "17a4df657811ba26671759b1b7df1e53ec63f8d9b846f3ca4d6484ff27e7fd74",
+          "source": "天鹅在他头顶盘旋，最终消失在阳光里。西贝柳斯深受震撼。他试着用自己最熟悉的语言描述它们的鸣叫，把那种音色比作木管乐器、小号，以及一种少见的双簧乐器萨鲁管的声音。[15]",
+          "text": "The birds circled above him and eventually disappeared into the sunlight. Sibelius was overwhelmed. He tried to describe their calls in the language he knew best, comparing their timbre with woodwind instruments, the trumpet and the unusual double-reed instrument called the sarrusophone.[15]"
+        },
+        {
+          "source_sha256": "e9d25a9d45ea837341930344359ce3ea03040a249acd6990e4e9d6245a13cbad",
+          "source": "然后，他记下了一段音乐。",
+          "text": "Then he wrote down music."
+        },
+        {
+          "source_sha256": "754f887f1c80d29f772b91fc9ac07608e97926dbcf84cbc7d7bbab49f2c8bba3",
+          "source": "这次相遇后来融入了他《第五交响曲》中最壮丽的段落之一。[16]",
+          "text": "The encounter would find its way into one of the most magnificent passages in his Fifth Symphony.[16]"
+        },
+        {
+          "source_sha256": "0aa4afc78ec0c5d56286f8c72f96a8c81af04e3771a7fea8b1d273ecbb1dac82",
+          "source": "西贝柳斯即将迎来五十岁生日。在芬兰，他已成为一位在文化上举足轻重的人物。*《芬兰颂》*等作品，用音乐表达了日益高涨的民族认同感。",
+          "text": "Sibelius was approaching his fiftieth birthday. He had become a figure of immense cultural importance in Finland, where works such as *Finlandia* had given musical expression to a growing sense of national identity."
+        },
+        {
+          "source_sha256": "1ff57edf617f9357a26964e0803d8449c0d281d964ded0bb75dc2d27c71f879d",
+          "source": "与此同时，他的交响曲也越来越具有鲜明的个人风格。1911年完成的《第四交响曲》探索了一个冷峻、令人不安的世界，充满了不协和音响与心灵的孤独。继它之后的这部交响曲最终将走进光芒四射的降E大调，只是通往这片光明的路，他走了好几年。[16]",
+          "text": "His symphonies, meanwhile, were becoming increasingly individual. The Fourth Symphony, completed in 1911, had explored a stark, unsettling world of dissonance and psychological isolation. Its successor would eventually emerge into radiant E-flat major, although the journey towards that brightness took years.[16]"
+        },
+        {
+          "source_sha256": "c5628ffb01c9e55390da3f55495f746c4d3faeeb0a7236126d4e6cec5b10097e",
+          "source": "西贝柳斯与家人住在艾诺拉，从家中可以俯瞰图苏拉湖一带的风景。鸟儿、光线的变化、森林的声音和四季的流转，在他的内心世界里占据着非同寻常的位置。",
+          "text": "Sibelius lived with his family at Ainola, their house overlooking the landscape near Lake Tuusula. Birds, changes of light, the sounds of the forest and the movement of the seasons occupied an extraordinary place in his inner life."
+        },
+        {
+          "source_sha256": "863011ee21b91c16b21912f56e7902c76b5ae3d26ad2df993c73c95acdaf9eac",
+          "source": "他以作曲家特有的专注倾听大自然。一声鸟鸣有着某种特定的器乐音色。鸟群飞行的队形有节奏、有间距、有方向。目送某样东西渐行渐远的体验，也有着音乐的形态。",
+          "text": "He listened to nature with a composer's attention. A birdcall had a particular instrumental colour. A flight formation had rhythm, spacing and direction. The experience of watching something recede into the distance had a musical shape."
+        },
+        {
+          "source_sha256": "5424be5bea0e330b8ed90567cae03d0cdaf0f46cddaf5c861ca11d059d8a558b",
+          "source": "### 历史与创作背景",
+          "text": "### Historical and creative context"
+        },
+        {
+          "source_sha256": "72d692f859bf5b57586089c128f2122c023cb0ae31a2f4687ac7a99976560fbe",
+          "source": "芬兰政府委约西贝柳斯创作《第五交响曲》，用于1915年12月8日庆祝他五十岁生日的活动。[17]",
+          "text": "The Finnish government commissioned the Fifth Symphony for celebrations marking Sibelius's fiftieth birthday on 8 December 1915.[17]"
+        },
+        {
+          "source_sha256": "81ada1bf5449aa4867c74a3de02d9d377d28907164e90ecbfad698de1573dfdd",
+          "source": "这份公开的荣誉背后，是他个人生活中的艰难处境。",
+          "text": "Behind the public honour lay a difficult private reality."
+        },
+        {
+          "source_sha256": "ac80323c6bc7d4be6f0cfa1ea51f0d2ada6d32d7cc16aa5d8e7697600bfe3f3b",
+          "source": "第一次世界大战中断了西贝柳斯海外版税的支付。面对沉重的经济压力，他为芬兰的出版商写了大量小品来维持家计。在忙于这些迫切的谋生工作之余，他也逐渐写成了这部交响曲。[18]",
+          "text": "The First World War had interrupted the payment of Sibelius's foreign royalties. Facing serious financial pressure, he wrote numerous short pieces for Finnish publishers to support his household. The symphony developed alongside this urgent practical work.[18]"
+        },
+        {
+          "source_sha256": "6b81a652b88efdbdd4d00918cb1b5b20c17ed3d707c309c5cd52d9433f4c5f8e",
+          "source": "不过，他的书信和日记也记录下了一段段因创作而欣喜若狂的时光。",
+          "text": "Yet his letters and diaries reveal periods of creative exhilaration."
+        },
+        {
+          "source_sha256": "104870280f20826c40c97782499add0d27b8e2c68d705b79498fb3a188ff87ad",
+          "source": "1914年秋天，西贝柳斯写信给朋友兼支持者阿克塞尔·卡尔佩兰，描述了一座轮廓朦胧的山，他知道自己终将攀登这座山。有那么一刻，他仿佛看见一扇门打开，门后一支神圣的管弦乐队已经在演奏《第五交响曲》了。[16]",
+          "text": "Writing to his friend and supporter Axel Carpelan in the autumn of 1914, Sibelius described the dim outline of a mountain he knew he would climb. For a moment, he imagined a door opening onto a divine orchestra already playing the Fifth Symphony.[16]"
+        },
+        {
+          "source_sha256": "30cc46622abc412a501854a3caf54b5931d9ababe4eb6a0dfd5ac4d606af135f",
+          "source": "这个比喻道出了他创作过程中一个至关重要的特点。他常常觉得，音乐最终的形态似乎早已存在于某个他一时还触及不到的地方。他的任务，是发现各个部分究竟如何契合在一起。",
+          "text": "The metaphor captures an essential feature of his creative process. He often seemed to experience the music as something whose ultimate shape existed somewhere beyond his immediate grasp. His task was to discover how its parts belonged together."
+        },
+        {
+          "source_sha256": "6940453702b7290b99bfd4cccedcada4d718097ef8abee2f9e52b178aa85fd3b",
+          "source": "1915年生日当天，西贝柳斯在赫尔辛基指挥演出了这部交响曲的第一版。当时全曲有四个乐章。评论家奥托·科蒂莱宁盛赞这部交响曲是杰作，对终乐章中非同寻常的不协和音响和对位法迸发的活力惊叹不已。[16]",
+          "text": "Sibelius conducted the first version in Helsinki on his birthday in 1915. It had four movements. The critic Otto Kotilainen praised the symphony as a masterpiece, marvelling at the extraordinary dissonances and contrapuntal energy of its finale.[16]"
+        },
+        {
+          "source_sha256": "7d8a1bff2beaf3ffc471542f08a656a5c2cb4d614d33110e994176f13032b7d5",
+          "source": "西贝柳斯自己依然不满意。",
+          "text": "Sibelius remained dissatisfied."
+        },
+        {
+          "source_sha256": "1bb2d7724982dc95dbef6ffe097260c628994637a47473ebd15d43132ea5cd72",
+          "source": "1916年12月，第二版问世，这次演出地点在图尔库。此后，历经芬兰独立和内战的动荡，他仍在不断修改。最终定稿的三个乐章版本于1919年11月24日在赫尔辛基首演，由西贝柳斯指挥赫尔辛基市立管弦乐团。首演大获成功。[16][18][19]",
+          "text": "A second version followed in December 1916, this time at Turku. He continued revising through the upheavals of Finnish independence and civil war. The definitive three-movement version received its premiere in Helsinki on 24 November 1919, with Sibelius conducting the Helsinki City Orchestra. The reception was triumphant.[16][18][19]"
+        },
+        {
+          "source_sha256": "ba430ebabb725b2c9fe161381d79d40c680ebf1132ccb349853e3481e4369b8a",
+          "source": "就在几乎整整一个月前，埃尔加在伦敦指挥了自己《大提琴协奏曲》那场波折重重的首演。",
+          "text": "One month earlier, almost to the day, Elgar had conducted the troubled premiere of his Cello Concerto in London."
+        },
+        {
+          "source_sha256": "282288e0596a54b71b6fd806df5404b4050c49f4e17dd68970d9b53b79318c00",
+          "source": "两位作曲家从欧洲历史上同一段满目疮痍的岁月中走来，对结局却有了截然不同的想象。",
+          "text": "Two composers emerging from the same devastating period of European history had arrived at radically different ways of imagining an ending."
+        },
+        {
+          "source_sha256": "e07c30cc884e276998eec4d94987882e6181aa6765495fb16816dd8a3c9401b8",
+          "source": "### 一个值得知道的故事",
+          "text": "### A story worth knowing"
+        },
+        {
+          "source_sha256": "9c6226bc9a6bebb730fe07311996c9ad7e4244781ac94f2786adc038250f2b87",
+          "source": "人们常把那次著名的天鹅邂逅记作灵感迸发的一刻。西贝柳斯的日记让我们看到了其中更为私密动人的一面。",
+          "text": "The famous swan encounter is often remembered as a moment of spontaneous inspiration. Sibelius's diary makes it more intimate than that."
+        },
+        {
+          "source_sha256": "dd3e5e7de396e9027a125364d110345557b4efb45f264fee7f2c78d5419e2d03",
+          "source": "他久久地望着天鹅在头顶盘旋。在他的描述中，它们最后消失时，仿佛一条闪闪发亮的银色丝带，渐渐融入朦胧的日光。",
+          "text": "He watched the birds circle above him for a long time. Their eventual disappearance became, in his description, a shining silver ribbon dissolving into the haze of the sun."
+        },
+        {
+          "source_sha256": "573e106b5bf56bdf19a6f8cc5ad21b3544c41276dcff473257b94cd588e12489",
+          "source": "天鹅发出的声音令他着迷。他把它们的鸣叫与鹤鸣相比，注意到其中少了一种特有的颤动感。这篇日记以一种非同寻常的感受作结，他觉得自己仿佛在一处圣地度过了这个上午。[15]",
+          "text": "He was fascinated by the sound they made. He compared it with the calls of cranes, noticing the absence of a particular trembling quality. The entry ends with the extraordinary feeling that he had spent the morning in a sacred place.[15]"
+        },
+        {
+          "source_sha256": "3e5083d3c985aade800234414890fcef0ee8f9e21a2673f0d2838e5587ef319d",
+          "source": "这段经历经过令人惊叹的转化，留在了交响曲里。",
+          "text": "What survives in the symphony is an astonishing transformation of that experience."
+        },
+        {
+          "source_sha256": "ec44ad40245d0558e5d3376f18292a1c2a7b4a7c28667457f0fbef96cfdcb2aa",
+          "source": "终乐章中那段宏伟的圆号主题，有着双翼拍击长空般的开阔感。音符来回摆荡，彼此交错，形成一片庞大而缓缓旋转的和声。在它上方，木管乐器唱出第二条旋律，温柔得几乎令人心痛。",
+          "text": "The great horn theme of the finale has the spaciousness of wings beating against air. Its notes swing back and forth across one another, creating an immense, slowly rotating harmony. Above it, the woodwinds sing a second melody with an almost painful tenderness."
+        },
+        {
+          "source_sha256": "980a426bd5787e713271dfb352851c80a8d8652d2962b91fc2166b7a766d0ecf",
+          "source": "这段音乐让我们同时体验到两件事。一边是鸟儿飞翔时身体所展现的自信与从容，另一边是站在下方、目送它们远去的那个人心中的情感。",
+          "text": "The music allows us to experience two things simultaneously. There is the physical confidence of the birds in flight, and there is the emotion of the person standing below, watching them go."
+        },
+        {
+          "source_sha256": "bad86b1f139fd4ffed411700f506d74675b50f7525ecaf553eb4c712551ccb54",
+          "source": "故事的后半段又花了四年。",
+          "text": "The second part of the story took another four years."
+        },
+        {
+          "source_sha256": "43a606550038e37cb88d14a4304058fad1d7eb62b382e357afb24ee513f7cfe5",
+          "source": "1919年4月，西贝柳斯在日记中宣布，交响曲终于完成了。他形容这段经历如同与上帝搏斗。六天后，他又开始重新琢磨第二和第三乐章。[16]",
+          "text": "In April 1919, Sibelius announced in his diary that the symphony was finally complete. He described the experience as having struggled with God. Six days later, he was reconsidering the second and third movements yet again.[16]"
+        },
+        {
+          "source_sha256": "501f86ac6b4a0e858e3233c00ba287f02f755195426455b607a054799f399384",
+          "source": "即使是与天鹅相遇这样震撼人心的经历，也只能给出答案的开头。余下的部分，还得一笔一笔地谱写出来。",
+          "text": "Even an encounter as overwhelming as the swans could supply only the beginning of an answer. The rest had to be composed."
+        },
+        {
+          "source_sha256": "c6047e4426ebc38ced66462b94495afe3608c01d567c2a5b0692b62fb57ff546",
+          "source": "### 音乐特色与聆听指南",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "ebe5206c69bca7dbc86119eb7b5b5252293cb35a524175c805447e5a18cbe3d6",
+          "source": "**I. 甚为适中的速度 – 中庸的快板 — 风景开始流动的那一刻**",
+          "text": "**I. Tempo molto moderato – Allegro moderato — the moment a landscape begins to move**"
+        },
+        {
+          "source_sha256": "4be1624d426d6a9f64e7f27d2c25dfbbfa48c9e95cb9c0922e21b1c3d0e9245d",
+          "source": "交响曲在定音鼓轻轻的滚奏和圆号的一声呼唤中开始。",
+          "text": "The symphony opens with a quiet roll of timpani and a call from the horns."
+        },
+        {
+          "source_sha256": "6624aac18b6be7842b80421737e58608ad113bfeaeacd66824e4dc641773f8b9",
+          "source": "1915年的原版中并没有开头这声呼唤。西贝柳斯在修改过程中加上了它，赋予定稿后的作品一个极具辨识度的音乐姿态。[16]",
+          "text": "That opening call was absent from the original 1915 version. Sibelius added it during the process of revision, giving the completed work one of its most distinctive gestures.[16]"
+        },
+        {
+          "source_sha256": "ace01c0c09eb7c24aad6d417700088219a64b475b6bcd8030d5b3d53cacf5583",
+          "source": "听听声音之间的空隙。木管乐器作出回应，乐句彼此重叠，小小的旋律音型开始在乐队各声部间流转。仿佛随着光线的变化，一片辽阔的空间渐渐显现在眼前。",
+          "text": "Listen to the spaces between the sounds. The woodwinds answer, phrases overlap, and small melodic shapes begin to circulate through the orchestra. The impression is of an immense space gradually becoming visible as the light changes."
+        },
+        {
+          "source_sha256": "cefdab885fc19c30a0a8708df063b8a3c1f1dd2cb23bc33afa6c384380153b1f",
+          "source": "西贝柳斯用极为精简的素材构筑了这个乐章的大部分内容。几个音程，一种摇曳的律动，一串上行或下行的音符，随着演奏乐器的不同，呈现出不同的面貌。",
+          "text": "Sibelius builds much of the movement from remarkably economical material. A few intervals, a rocking motion, a succession of rising or falling notes acquire different identities according to the instruments playing them."
+        },
+        {
+          "source_sha256": "b41f75037039850f6427cf52d46c270e31633e1ee605ff455bcd22022c621a8b",
+          "source": "渐渐地，音乐织体暗了下来。弦乐开始奏出一段细密而低回的音乐，一支孤独的大管从中浮现，吹出一条绵长、仿佛在寻觅什么的旋律线。[20]",
+          "text": "Eventually, the texture darkens. The strings begin an intricate, subdued passage, and a solitary bassoon emerges with a long, searching line.[20]"
+        },
+        {
+          "source_sha256": "39f8ccc0781adda0cdb570fba7578e27f3be535df006f11aee5696158b37aa95",
+          "source": "这是第一乐章中最显脆弱的时刻之一。在周围一切宏大音响的映衬下，大管的声音孤单得令人心惊。",
+          "text": "This is one of the first movement's most vulnerable moments. Against the scale of everything around it, the bassoon sounds startlingly alone."
+        },
+        {
+          "source_sha256": "170511dd94af948f2e1f14ac352440ca1a38082b51226056b04c25b75bd5dc41",
+          "source": "接下来，便是这个乐章在结构上最为大胆的一次探索。",
+          "text": "Then comes the movement's great structural adventure."
+        },
+        {
+          "source_sha256": "eb00acb503a2d75f492008fbc29a198695d3790585f9c08ad166a96b53188b51",
+          "source": "在交响曲的原版中，第一乐章与随后的谐谑曲各自独立。在最终版本中，西贝柳斯把它们连在一起，让开阔的沉思逐渐化为活跃的舞动。[16][19]",
+          "text": "In the original symphony, the opening movement and the following scherzo were separate. In the final version, Sibelius joined them, creating a gradual transformation from spacious contemplation into dancing activity.[16][19]"
+        },
+        {
+          "source_sha256": "a883f504a653b59b431434dbe5701c00885c7847f0e0bbca64dadc887d81e898",
+          "source": "试着捕捉音乐究竟在哪一刻变成了谐谑曲。",
+          "text": "Try to catch the precise instant when the music becomes a scherzo."
+        },
+        {
+          "source_sha256": "e9e70b2b416f811819a4567fd9b0fadee6b872b1793b5b2fe08d78ec6b1da952",
+          "source": "这件事出奇地难。新的活力从我们已经熟悉的素材内部萌发。节奏越来越轻快有弹性，脉动逐渐加快，乐队渐渐找到了一股不可阻挡的前进势头。",
+          "text": "It is surprisingly difficult. The new energy begins inside material we already know. Rhythms become more buoyant, the pulse quickens, and the orchestra gradually discovers an irresistible forward momentum."
+        },
+        {
+          "source_sha256": "b1910a4df11ac369d60410f633d154dfb9b58b487f9a88af9f0111cdcdf882d8",
+          "source": "到了结尾，风景仿佛正从我们身边飞驰而过。",
+          "text": "By the end, the landscape seems to be rushing past us."
+        },
+        {
+          "source_sha256": "47bc461faa7260b1eb139a66f713eaabd8322dccf3bbba9ab72d1c4959d1cb50",
+          "source": "**II. 流动的行板，近似小快板 — 轻柔变奏的艺术**",
+          "text": "**II. Andante mosso, quasi allegretto — the art of gentle variation**"
+        },
+        {
+          "source_sha256": "6359926dd8561c883deeedda3a493a5650052fa0c82be23f7ba730a6eb19221f",
+          "source": "第二乐章从长笛与拨弦的弦乐声部之间的一场对话开始。[16]",
+          "text": "The second movement begins with a conversation between flutes and plucked strings.[16]"
+        },
+        {
+          "source_sha256": "7ed8d97cb1da1f85e2010a736680f9f568ec023b617d5caaa97a7d51aef6860b",
+          "source": "表面的简单可能会让人低估这段音乐。留意旋律下方那个小小的节奏型。它有一种安静的步行感，即使音乐素材不断变化，这种感觉也始终延续。",
+          "text": "Its simplicity can be deceptive. Listen for the small rhythmic pattern underneath the melody. It has a quiet, walking quality that persists even as the musical material changes."
+        },
+        {
+          "source_sha256": "d24be04f880ae2a67562e211075b767390466ddc2d6e5972c1373af52125e893",
+          "source": "英国杰出的音乐分析家唐纳德·弗朗西斯·托维曾指出，这个乐章的非凡成就，在于抓住一个节奏，让一连串不同的曲调从中生长出来。[20]",
+          "text": "The great British analyst Donald Francis Tovey observed that the movement's extraordinary achievement was to take a rhythm and allow a succession of different tunes to grow from it.[20]"
+        },
+        {
+          "source_sha256": "2989f38172cd06f0e580b0795d165c92d3dcc293ce7ebd66c018a77e0e1ae882",
+          "source": "分清这一点很有帮助。在传统的变奏曲中，我们或许会追随一条熟悉的旋律，看它如何一次次变换装束。而在这里，更可靠的向导是音符下方那种律动的模式。",
+          "text": "The distinction is useful. In a conventional set of variations, we might follow a familiar melody through successive disguises. Here, the more reliable companion is the pattern of movement beneath the notes."
+        },
+        {
+          "source_sha256": "3364a124f4f1067bd5a4addbe6297a0a2ceb449de0d0b8ecc40f5588fcb3987d",
+          "source": "弦乐的表现力越来越丰富。木管乐器也带来了自己的语气变化。有那么一刻，一片阴影掠过音乐，令人想起《第四交响曲》中那个更为幽暗的世界。",
+          "text": "The strings become increasingly expressive. The woodwinds offer their own inflections. For a moment, a shadow passes across the music, recalling the darker world of the Fourth Symphony."
+        },
+        {
+          "source_sha256": "531aabf5120c2dd04a78d56ceff77093eac8bd09de9e06b9aac7856b954ab1d2",
+          "source": "而在这些看似朴素的变奏中，不知从何处开始，那个将在终乐章占据主导地位的摇曳音型已经隐约可辨。[16]",
+          "text": "And somewhere within these apparently modest variations, the rocking figure that will dominate the finale begins to make itself felt.[16]"
+        },
+        {
+          "source_sha256": "3c9cee5c39f69f3cebcc8ff321c134e52e3085fa541d9df8c2c5420f0bffbdac",
+          "source": "西贝柳斯已经开始为天鹅的到来做铺垫了。",
+          "text": "Sibelius has already started preparing us for the swans."
+        },
+        {
+          "source_sha256": "752b583e263383bd6aa787fd3fb2bff62eabfcccbc71e05e3a79bc59e43f1f22",
+          "source": "**III. 很快的快板 — 飞翔**",
+          "text": "**III. Allegro molto — flight**"
+        },
+        {
+          "source_sha256": "fd251adbcb32db2e963ff2433f4aa48a1925e3fc5a07e3f71dbc0a5a50ed2051",
+          "source": "终乐章一开始便奔涌向前。",
+          "text": "The finale begins in a rush."
+        },
+        {
+          "source_sha256": "2a0a70eb93d74542e3bcb5d31f07ecf9d2d4d9670a774149de8dfcacf4705faa",
+          "source": "小提琴和中提琴飞速行进，活跃的木管音型也加入进来。音乐中有一种飞翔之物特有的能量，躁动不安，闪烁不定。",
+          "text": "Violins and violas move at tremendous speed, joined by animated woodwind figures. The music has the restless, flickering energy of something airborne."
+        },
+        {
+          "source_sha256": "088dc4846bdcfd2cb32722b135a5e3dc2c5a8f1475f96f476805eb46e46352d2",
+          "source": "随后，当这番律动渐渐退去，圆号奏起了那段宏伟而来回摆荡的主题。[20]",
+          "text": "Then, as that activity recedes, the horns begin their great swinging theme.[20]"
+        },
+        {
+          "source_sha256": "01da571121756dd84e73620c0218d4cbb48d8b976803ea1f918f5f9b223639f6",
+          "source": "听听与刚才的一切相比，它行进得有多么缓慢。这反差非同寻常。快速的弦乐让我们感受到空气从身边疾驰而过。此刻，圆号为时间确立了一个大得多的尺度。",
+          "text": "Listen to how slowly it moves in relation to everything we have just heard. The contrast is extraordinary. The rapid strings have given us the sensation of air rushing past. The horns now establish a much larger measure of time."
+        },
+        {
+          "source_sha256": "22a39857a6fb0d34a33b254945aee3d9efef9a7e128dab9ff8898ae47a3c1e54",
+          "source": "不久，木管乐器开始在圆号上方歌唱。",
+          "text": "Soon the woodwinds begin to sing above them."
+        },
+        {
+          "source_sha256": "fc843e9d8ef8d737ed51a2ea4b03c838e180ba254a81632016cf4454ac4cec4c",
+          "source": "到了这一段，不妨全然沉浸其中。两个乐思有着不同的节奏和情感特质，合在一起却营造出如此辽阔的空间感，仿佛整个乐队已经扩展到了音乐厅的墙壁之外。",
+          "text": "This is the passage to surrender to. The two ideas possess different rhythms and expressive characters, yet together they create a sense of space so vast that the orchestra seems to have expanded beyond the walls of the hall."
+        },
+        {
+          "source_sha256": "0ebacc5def89ed2f9875c2251295e7806b421fe6c2931ea5049f1f263387fd22",
+          "source": "奔涌的音乐变换了面貌，再次归来。天鹅音型在弦乐声部间传递，后来又由小号接过。随着乐章逼近高潮，彼此争夺重心的重音和愈发强烈的不协和音响，让最终抵达降E大调几乎成了身体本能的需要。[20]",
+          "text": "The rushing music returns, transformed. The swan figure passes through the strings, and later the trumpets take it up. As the movement approaches its climax, competing accents and increasingly intense dissonances make the final arrival in E-flat major feel almost physically necessary.[20]"
+        },
+        {
+          "source_sha256": "b8e6edf27832865dca42176d3d8b64fa630faefd5ac8356eee9bf170d50a477e",
+          "source": "**最后六击**",
+          "text": "**The last six strokes**"
+        },
+        {
+          "source_sha256": "6e0589fe070ec35037b691020107adf899e24f3b137e51c887620ff4488b3d97",
+          "source": "接着，西贝柳斯做了一件大胆的事。",
+          "text": "Then Sibelius does something audacious."
+        },
+        {
+          "source_sha256": "267ca13bde3f24590fe1735c4a81e2fea9efb1786db652cb96e084aa856ed03e",
+          "source": "他打断了音乐的连续性。",
+          "text": "He breaks the continuity of the music."
+        },
+        {
+          "source_sha256": "3e6df5d44fd381af10bdc633b34049b4c621d63dac6223c35a405aa617ee286e",
+          "source": "整个乐队发出六次声势浩大的强奏，彼此之间隔着寂静。其中四次是和弦，两次是同音齐奏。每次之间的间隔，恰好给听众留出足够的时间去期待下一个声音，又短暂地疑惑，它还会响起吗？[20]",
+          "text": "Six immense orchestral attacks stand separated by silence. Four are chords and two are unisons. Their spacing gives the listener just enough time to anticipate the next sound and to wonder, briefly, whether it will come.[20]"
+        },
+        {
+          "source_sha256": "f19fafed2687c4af42b5d8c6ef0def8f823cb3629a0e258aa5b89b28b8588f11",
+          "source": "在1915年的版本中，最后几击之间还有定音鼓相连。修改时，西贝柳斯去掉了这层连接。[16]",
+          "text": "In the 1915 version, the final strokes were still connected by the timpani. During revision, Sibelius removed that connection.[16]"
+        },
+        {
+          "source_sha256": "8b08db34813849c02f672aee4476eeab3417a29247d94508905f535ac01cd7dd",
+          "source": "想一想，拿掉那些声音之后，他发现了什么。",
+          "text": "Consider what he discovered by taking those sounds away."
+        },
+        {
+          "source_sha256": "65ab578b873837c81508c11876000425fb1baef0d57b4014c4367c54cbc20918",
+          "source": "乐队的余响在音乐厅中渐渐消散。指挥依然凝神待发。数百人的注意力共同停留在同一片空白里。",
+          "text": "The orchestra's resonance dies into the hall. The conductor remains poised. Hundreds of people hold their attention in the same empty space."
+        },
+        {
+          "source_sha256": "5d3d2c5c5d3823d043ce954df5484c6101b98dcd16879891081fe003db7cb3cf",
+          "source": "有那么几秒钟，寂静成了管弦乐队中的一件乐器。",
+          "text": "For a few seconds, silence becomes an orchestral instrument."
+        },
+        {
+          "source_sha256": "6791bdbfd7d6b7cc8ff01f3d8975fb4966fd6e66fbace02091ddb5312a126891",
+          "source": "### 在本场音乐会中的位置",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "0d54831a5fcd595537de4df5f4ca204aa4071aae31c131a0a8e70c45dc11f0d6",
+          "source": "整晚的音乐会，可以听作一场穿越三种不同时间体验的旅程。",
+          "text": "The whole evening can be heard as a journey through three different experiences of time."
+        },
+        {
+          "source_sha256": "9a73269b2f21aab4ac2635268be78444643742b87c9c1e5f75060f560943bbe7",
+          "source": "利盖蒂在一个瞬间填入如此多同时发生的事件，多到超出了我们的意识所能追随的范围。埃尔加将我们带入人类言语与记忆中那种富有弹性、亲密细腻的时间。西贝柳斯则让乐思在一个几乎如同地质年代般宏大的时间尺度上生长。",
+          "text": "Ligeti fills a single moment with more simultaneous events than we can consciously follow. Elgar draws us into the flexible, intimate time of human speech and memory. Sibelius allows musical ideas to develop on a scale that feels almost geological."
+        },
+        {
+          "source_sha256": "0a758b589cc9853d6c32d89dd073f07c3f012790f4a4c2b18f33a8fbfbefeb00",
+          "source": "两部完成于1919年的作品之间，还有一层格外美妙的联系。",
+          "text": "There is also a particularly beautiful connection between the two works completed in 1919."
+        },
+        {
+          "source_sha256": "27b80fd37637bb8bc0a7e9953ef61baaa56bc199413364a8356091d404547e8c",
+          "source": "在埃尔加的协奏曲结尾，开篇的和弦再次响起，承载着此前我们所听到的一切积累下来的情感分量。乐队让音乐戛然而止，留给我们的是对一个孤独声音的记忆。",
+          "text": "At the end of Elgar's concerto, the opening chords return, carrying the accumulated emotional weight of everything we have heard. The orchestra brings the music to an abrupt conclusion, leaving us with the memory of a solitary voice."
+        },
+        {
+          "source_sha256": "87bd78ba8d1244085b7a3458444b7582328c4dbd2e4264f29d97dfa38832abb1",
+          "source": "在西贝柳斯的交响曲结尾，整个乐队一同发声。在最后几次陈述之间，每位听众都有空间作出属于自己的内心回应。",
+          "text": "At the end of Sibelius's symphony, the entire orchestra speaks together. Between its final statements, there is room for each listener's private response."
+        },
+        {
+          "source_sha256": "e7e96f8f369c870cc2884798a9c9caa7752a577327f520b462d03c512c561c9c",
+          "source": "也许，从一开始，利盖蒂就已经在为我们听到这一刻做准备。",
+          "text": "And perhaps Ligeti has prepared us for that experience from the very beginning."
+        },
+        {
+          "source_sha256": "f14a1477567df654cec31cd581486948c27c54ab91326e7d17b5010336c057d5",
+          "source": "他笔下众多独立的旋律，曾短暂地汇聚成同一个音。西贝柳斯走过一段漫长的旅程，穿行于彼此角力的节奏、音色与力量之间，最终也抵达了一种同样非凡的一致。",
+          "text": "His multitude of independent melodies briefly converged upon a single note. Sibelius, after an immense journey through competing rhythms, colours and forces, arrives at an equally extraordinary unanimity."
+        },
+        {
+          "source_sha256": "38f5eba4cbc3a193004375d317f1e5d2dc3d197add90b2e83d02bb2ff016d172",
+          "source": "这一次，这份一致延续了下去。",
+          "text": "This time, the agreement holds."
+        },
+        {
+          "source_sha256": "95d93065e8a34be82d81b7e09fe98d491a8db7f8a206a74bedbb19ebdf2c6ecf",
+          "source": "## 参考资料",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "ea50a3ca5ab4dcb2e2092aeaba511e0f92cc0116df5e30c85a702b65919a434f",
+          "source": "1. 捷尔吉·利盖蒂 — 生平，作曲家官方网站 — [https://en.gyorgy-ligeti.com/biography](https://en.gyorgy-ligeti.com/biography)\n2. 《旋律》— 洛杉矶爱乐乐团曲目解说 — [https://www.laphil.com/works/melodien](https://www.laphil.com/works/melodien)\n3. 《旋律》— 捷尔吉·利盖蒂本人撰写的解说、乐器编制及首演历史 — [https://en.gyorgy-ligeti.com/work/melodien](https://en.gyorgy-ligeti.com/work/melodien)\n4. 伦敦小交响乐团 — 安德鲁·克莱门茨，《卫报》，2004年7月7日 — [https://www.theguardian.com/music/2004/jul/07/classicalmusicandopera](https://www.theguardian.com/music/2004/jul/07/classicalmusicandopera)\n5. 《状态、事件、转化》— 捷尔吉·利盖蒂 — [https://rohandrape.net/ut/rttcc-text/Ligeti1993a.pdf](https://rohandrape.net/ut/rttcc-text/Ligeti1993a.pdf)\n6. 《音程比例作为理解捷尔吉·利盖蒂〈旋律〉中和声织体发展的关键》— 马诺斯·帕纳约塔基斯，立陶宛音乐与戏剧学院 — [https://zurnalai.lmta.lt/wp-content/uploads/2014/Muzikos-komponavimo-principai-XIV-Panayiotakis.pdf](https://zurnalai.lmta.lt/wp-content/uploads/2014/Muzikos-komponavimo-principai-XIV-Panayiotakis.pdf)\n7. 埃莱娜·施瓦茨 — 卢塞恩音乐节艺术家简介 — [https://www.lucernefestival.ch/en/program/directory-of-artists/elena_schwarz/2378](https://www.lucernefestival.ch/en/program/directory-of-artists/elena_schwarz/2378)\n8. 埃尔加 —《大提琴协奏曲》，休·麦克唐纳，波士顿交响乐团 — [https://www.bso.org/works/elgar-cello-concerto](https://www.bso.org/works/elgar-cello-concerto)\n9. 爱德华·埃尔加 — 生平简介，埃尔加协会 — [https://www.elgar.org/2english.htm](https://www.elgar.org/2english.htm)\n10. 《大提琴协奏曲》— 作品简介，埃尔加协会 — [https://www.elgar.org/3cellcon.htm](https://www.elgar.org/3cellcon.htm)\n11. 爱德华·埃尔加，《大提琴与管弦乐队协奏曲》— 安德鲁斯大学管弦乐团曲目解说 — [https://www.andrews.edu/~mack/pnotes/2002%20Concerts/feb2302.html](https://www.andrews.edu/~mack/pnotes/2002%20Concerts/feb2302.html)\n12. 谢库·坎内-梅森 — 亚特兰大交响乐团艺术家简介 — [https://www.aso.org/artists/detail/sheku-kanneh-mason](https://www.aso.org/artists/detail/sheku-kanneh-mason)\n13. 《谢库·坎内-梅森演绎埃尔加》— 朱利安·海洛克，《斯特拉德》，2020年 — [https://www.thestrad.com/reviews/sheku-kanneh-mason-elgar/10289.article](https://www.thestrad.com/reviews/sheku-kanneh-mason-elgar/10289.article)\n14. 谢库·坎内-梅森谈埃尔加的《大提琴协奏曲》— 克利夫兰管弦乐团，艺术家访谈 — [https://www.youtube.com/watch?v=VQxtutSdnms](https://www.youtube.com/watch?v=VQxtutSdnms)\n15. 让·西贝柳斯自述 — 鸟类、自然，含1915年4月21日的日记 — [https://www.sibelius.klubi.fi/english/omin_sanoin/ominsanoin_14.htm](https://www.sibelius.klubi.fi/english/omin_sanoin/ominsanoin_14.htm)\n16. 《第五交响曲》（1915–1919年）— 让·西贝柳斯，赫尔辛基芬兰俱乐部，含书信、日记摘录及音乐分析 — [https://sibelius.klubi.fi/english/musiikki/ork_sinf_05.htm](https://sibelius.klubi.fi/english/musiikki/ork_sinf_05.htm)\n17. 西贝柳斯的《第五交响曲》— 圣路易斯交响乐团曲目解说 — [https://slso.org/sibelius-fifth-program-notes/](https://slso.org/sibelius-fifth-program-notes/)\n18. 《战争与第五交响曲，1915–1919年》— 让·西贝柳斯，赫尔辛基芬兰俱乐部 — [https://www.sibelius.klubi.fi/english/elamankaari/sib_viides_sinfonia.htm](https://www.sibelius.klubi.fi/english/elamankaari/sib_viides_sinfonia.htm)\n19. 让·西贝柳斯，《降E大调第五交响曲》，作品82号 — 布赖特科普夫与黑特尔出版社，乐谱版本及出版历史 — [https://www.breitkopf.com/work/20715/symphonie-nr.-5-es-dur-op.-82](https://www.breitkopf.com/work/20715/symphonie-nr.-5-es-dur-op.-82)\n20. 西贝柳斯 —《第五交响曲》，波士顿交响乐团曲目解说 — [https://www.bso.org/works/symphony-no-5-sibelius](https://www.bso.org/works/symphony-no-5-sibelius)\n21. 谢库演绎埃尔加 — 奥克兰爱乐乐团，音乐会信息，2026年8月13日 — [https://aucklandphil.nz/concert/sheku-plays-elgar/](https://aucklandphil.nz/concert/sheku-plays-elgar/)\n22. 音乐会前讲座 — 奥克兰爱乐乐团，主讲人与场地信息 — [https://aucklandphil.nz/experience-akl-phil/plan-your-visit/pre-concert-talks/](https://aucklandphil.nz/experience-akl-phil/plan-your-visit/pre-concert-talks/)\n23. 新西兰咏叹调比赛总则 — 新西兰咏叹调比赛，管弦乐谱资料馆及乐谱管理员信息 — [https://nzaria.org.nz/nz-aria-general-rules/](https://nzaria.org.nz/nz-aria-general-rules/)",
+          "text": "1. György Ligeti — Biography, official composer website — [https://en.gyorgy-ligeti.com/biography](https://en.gyorgy-ligeti.com/biography)\n2. Melodien — Los Angeles Philharmonic programme notes — [https://www.laphil.com/works/melodien](https://www.laphil.com/works/melodien)\n3. Melodien — György Ligeti's own commentary, instrumentation and premiere history — [https://en.gyorgy-ligeti.com/work/melodien](https://en.gyorgy-ligeti.com/work/melodien)\n4. London Sinfonietta — Andrew Clements, The Guardian, 7 July 2004 — [https://www.theguardian.com/music/2004/jul/07/classicalmusicandopera](https://www.theguardian.com/music/2004/jul/07/classicalmusicandopera)\n5. States, Events, Transformations — György Ligeti — [https://rohandrape.net/ut/rttcc-text/Ligeti1993a.pdf](https://rohandrape.net/ut/rttcc-text/Ligeti1993a.pdf)\n6. Intervallic Ratios as Keys for the Harmonic Texture Development in György Ligeti’s Melodien — Manos Panayiotakis, Lithuanian Academy of Music and Theatre — [https://zurnalai.lmta.lt/wp-content/uploads/2014/Muzikos-komponavimo-principai-XIV-Panayiotakis.pdf](https://zurnalai.lmta.lt/wp-content/uploads/2014/Muzikos-komponavimo-principai-XIV-Panayiotakis.pdf)\n7. Elena Schwarz — Lucerne Festival artist biography — [https://www.lucernefestival.ch/en/program/directory-of-artists/elena_schwarz/2378](https://www.lucernefestival.ch/en/program/directory-of-artists/elena_schwarz/2378)\n8. Elgar — Cello Concerto, Hugh Macdonald, Boston Symphony Orchestra — [https://www.bso.org/works/elgar-cello-concerto](https://www.bso.org/works/elgar-cello-concerto)\n9. Edward Elgar — A Short Biography, The Elgar Society — [https://www.elgar.org/2english.htm](https://www.elgar.org/2english.htm)\n10. Cello Concerto — Introduction, The Elgar Society — [https://www.elgar.org/3cellcon.htm](https://www.elgar.org/3cellcon.htm)\n11. Edward Elgar, Concerto for Cello and Orchestra — Andrews University Orchestra programme notes — [https://www.andrews.edu/~mack/pnotes/2002%20Concerts/feb2302.html](https://www.andrews.edu/~mack/pnotes/2002%20Concerts/feb2302.html)\n12. Sheku Kanneh-Mason — Atlanta Symphony Orchestra artist biography — [https://www.aso.org/artists/detail/sheku-kanneh-mason](https://www.aso.org/artists/detail/sheku-kanneh-mason)\n13. Sheku Kanneh-Mason: Elgar — Julian Haylock, The Strad, 2020 — [https://www.thestrad.com/reviews/sheku-kanneh-mason-elgar/10289.article](https://www.thestrad.com/reviews/sheku-kanneh-mason-elgar/10289.article)\n14. Sheku Kanneh-Mason on Elgar's Cello Concerto — The Cleveland Orchestra, artist interview — [https://www.youtube.com/watch?v=VQxtutSdnms](https://www.youtube.com/watch?v=VQxtutSdnms)\n15. Jean Sibelius in His Own Words — Birds, Nature, including the diary entry of 21 April 1915 — [https://www.sibelius.klubi.fi/english/omin_sanoin/ominsanoin_14.htm](https://www.sibelius.klubi.fi/english/omin_sanoin/ominsanoin_14.htm)\n16. Fifth Symphony (1915–1919) — Jean Sibelius, Finnish Club of Helsinki, including correspondence, diary extracts and musical analysis — [https://sibelius.klubi.fi/english/musiikki/ork_sinf_05.htm](https://sibelius.klubi.fi/english/musiikki/ork_sinf_05.htm)\n17. Sibelius' Fifth — St. Louis Symphony Orchestra programme notes — [https://slso.org/sibelius-fifth-program-notes/](https://slso.org/sibelius-fifth-program-notes/)\n18. The War and the Fifth Symphony, 1915–1919 — Jean Sibelius, Finnish Club of Helsinki — [https://www.sibelius.klubi.fi/english/elamankaari/sib_viides_sinfonia.htm](https://www.sibelius.klubi.fi/english/elamankaari/sib_viides_sinfonia.htm)\n19. Jean Sibelius, Symphonie Nr. 5 Es-dur op. 82 — Breitkopf & Härtel, score edition and publication history — [https://www.breitkopf.com/work/20715/symphonie-nr.-5-es-dur-op.-82](https://www.breitkopf.com/work/20715/symphonie-nr.-5-es-dur-op.-82)\n20. Sibelius — Symphony No. 5, Boston Symphony Orchestra programme notes — [https://www.bso.org/works/symphony-no-5-sibelius](https://www.bso.org/works/symphony-no-5-sibelius)\n21. Sheku Plays Elgar — Auckland Philharmonia, concert listing, 13 August 2026 — [https://aucklandphil.nz/concert/sheku-plays-elgar/](https://aucklandphil.nz/concert/sheku-plays-elgar/)\n22. Pre-concert Talks — Auckland Philharmonia, speaker and venue information — [https://aucklandphil.nz/experience-akl-phil/plan-your-visit/pre-concert-talks/](https://aucklandphil.nz/experience-akl-phil/plan-your-visit/pre-concert-talks/)\n23. NZ Aria General Rules — New Zealand Aria Competition, orchestral library and librarian information — [https://nzaria.org.nz/nz-aria-general-rules/](https://nzaria.org.nz/nz-aria-general-rules/)"
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "4632dccf1f7e1c4964a680896555f9282748ea6773fdc0cac42470ccc49fbe05",
+      "origin": "authored_from_english_sources"
+    },
+    "listening-guide.md": {
+      "source_sha256": "08e28b56675179cd410a49a84e753fa8377621e7281ec1d1517c0b78d463aa17",
+      "blocks": [
+        {
+          "source_sha256": "5dfba5da0f4a6ee723c17c3734e3288ce016a8ed3578b929d48d334e0701de01",
+          "source": "## 1. 杰尔吉·利盖蒂 — 管弦乐曲《旋律》（1971年）",
+          "text": "## 1. György Ligeti — Melodien for orchestra (1971)"
+        },
+        {
+          "source_sha256": "86282504f0d4679373618391c01673a340b1f8d6542d8473aebcc8588fd213af",
+          "source": "这份由 Teldec Classics 于2000年录制的录音，由莱因贝特·德·莱乌指挥勋伯格乐团演奏。[1]",
+          "text": "Reinbert de Leeuw conducts the Schönberg Ensemble in this Teldec Classics recording from 2000.[1]"
+        },
+        {
+          "source_sha256": "fd248571e85329e498752a02505dd846e6f25b5bc55f3356f6ddf863c2757e34",
+          "source": "- **第1轨 · 0:00** 留意众多向上攀升的音型。每件乐器上行的速度都略有不同，仿佛整个乐团正腾空而起。[2]\n- **第1轨 · 约 1:15** 试着分辨出长笛、钢片琴、木琴和小提琴。听听一条旋律如何在余音长短迥异的乐器之间传递。[2]\n- **第1轨 · 约 3:15** 试着跟随一件乐器的旋律线，直到另一条旋律线吸引你的注意。看似纷乱的音乐之下，每条旋律的轮廓依然格外鲜明。[3]\n- **第1轨 · 约 4:50** 留意钢片琴、钟琴和古钹闪烁的金属音色。听听这些明亮的声音如何改变周围管弦乐织体的色彩。[4]\n- **第1轨 · 约 6:31** 仔细听这个非同寻常的瞬间，彼此争鸣的各个音高汇聚成一个分布在几个八度上的同名音。几乎就在下一刻，它们又开始渐渐散开。[4]\n- **第1轨 · 约 8:10** 留意最高音与最低音之间的距离。随着音高逐渐拉开，各件乐器的音色也变得更容易分辨。[4]\n- **第1轨 · 约 10:45** 留意开头那些上行音型的再现。看看这一次你是否更容易辨认出它们共同勾勒的轮廓。[2]\n- **第1轨 · 约 12:20** 乐团的声音逐渐稀疏。听听最后剩下的两个小提琴声部与低音提琴之间巨大的音域间距，再留意最后一丝声音消失的瞬间。[2]",
+          "text": "- **Track 1 · 0:00** Listen for a multitude of rising figures. Each instrument climbs at a slightly different speed, creating the impression of a whole orchestra taking flight.[2]\n- **Track 1 · approx. 1:15** Pick out the flute, celesta, xylophone and violin. Listen to how a melody can pass between instruments whose sounds linger for very different lengths of time.[2]\n- **Track 1 · approx. 3:15** Try following a single instrumental line until another catches your attention. Beneath the apparent confusion, the individual melodies retain remarkably distinct shapes.[3]\n- **Track 1 · approx. 4:50** Listen for the metallic glints of the celesta, glockenspiel and crotales. Notice how these bright sounds change the colour of the surrounding orchestral texture.[4]\n- **Track 1 · approx. 6:31** Listen closely for the extraordinary moment when the competing pitches converge on a single note spread across several octaves. Almost immediately, they begin to drift apart again.[4]\n- **Track 1 · approx. 8:10** Follow the distance between the highest and lowest sounds. As the pitches spread apart, individual instrumental colours become easier to distinguish.[4]\n- **Track 1 · approx. 10:45** Listen for the return of the ascending gestures from the opening. See whether you can recognise their collective shape more readily this time.[2]\n- **Track 1 · approx. 12:20** The orchestra gradually empties. Listen for the enormous space between the two remaining violin parts and the double bass, and for the moment when the last trace of sound disappears.[2]"
+        },
+        {
+          "source_sha256": "7febb390d651082041b1bf4fccf6041f42dde99c59d4b70c304577ed9d68ee9e",
+          "source": "## 2. 爱德华·埃尔加 — 《E小调大提琴协奏曲》，作品85",
+          "text": "## 2. Edward Elgar — Cello Concerto in E minor, Op. 85"
+        },
+        {
+          "source_sha256": "b3e144567f5da47055f74fa62a9a68e7e1b858e5ab48d78b8fba3b21f3c89ab2",
+          "source": "这份由 Hyperion 于2016年录制的录音，由史蒂文·伊瑟利斯担任大提琴独奏，帕沃·雅尔维指挥爱乐乐团演奏。[1]",
+          "text": "Steven Isserlis plays the cello with the Philharmonia Orchestra conducted by Paavo Järvi in this Hyperion recording from 2016.[1]"
+        },
+        {
+          "source_sha256": "75b38c64bfb017a2343f0b073fd10832979bf954ee471bf50eeadbd770cf2192",
+          "source": "- **第1轨 · 0:00** 独奏大提琴以四个气势十足的和弦开场。听听伊瑟利斯如何从这些开阔有力的乐句转入一段更自由、近乎说话般的音乐。[5]\n- **第1轨 · 约 0:50** 中提琴奏出主旋律。感受它在9/8拍中轻轻摇曳的律动，再听听独奏大提琴接过旋律时，音色发生了怎样的变化。[2][5]\n- **第1轨 · 约 3:55** 跟随旋律，听乐团的声音如何在它周围逐渐铺展开来。留意同样轻柔起伏的节奏，如何既能承载私密的倾诉，又能托起气势恢宏的管弦乐陈述。[2]\n- **第1轨 · 约 6:35** 留意第一乐章较为内敛的气质再度浮现。音乐即将在几乎不易察觉间滑入第二乐章。[5]\n- **第2轨 · 0:00** 认一认协奏曲开头的那几个和弦，这一次它们以拨弦奏出。大提琴先拨动琴弦，随后试探着拉出一小串又一小串快速的弓奏音符。[5]\n- **第2轨 · 约 1:05** 甚快板逐渐蓄势。听听运弓是何等轻盈，乐团又如何在大提琴飞驰的十六分音符之间加以点染。[2]\n- **第2轨 · 约 3:30** 在飞快的音符之下，留意偶尔闪现的抒情歌声。听听大提琴刚唱出一个乐句，又能多么迅速地飞驰而去。[2]\n- **第3轨 · 0:00** 柔板以降B大调开篇。在弦乐、单簧管、大管和圆号格外轻柔的音色映衬下，跟随大提琴悠长而连绵的旋律。[5][6]\n- **第3轨 · 约 2:10** 听听大提琴如何一步步走向每一个高音。留意伊瑟利斯如何处理其间的音符，让乐句在抵达目标之前逐渐积蓄力量。[2]\n- **第4轨 · 0:00** 乐团打破了柔板营造的迷人氛围。先听乐团与独奏者之间的对答，随后大提琴便进入终乐章坚定而重音鲜明的节奏。[6]\n- **第4轨 · 约 8:20** 节奏渐趋舒展，大提琴的乐句也愈发开阔。留意慢乐章中流露的那份脆弱如何逐渐重现。[6]\n- **第4轨 · 约 10:15** 对柔板的短暂回望过后，协奏曲开头气势磅礴的和弦再次响起。比较一下这些和弦此刻与初次出现时的情感分量。乐团以充沛的力量让全曲戛然而止。[6]",
+          "text": "- **Track 1 · 0:00** The solo cello opens with four commanding chords. Listen to the way Isserlis moves from these broad gestures into a freer, almost speech-like passage.[5]\n- **Track 1 · approx. 0:50** The violas introduce the principal melody. Feel its gentle rocking motion in 9/8 time, then listen for the change in colour when the solo cello takes it up.[2][5]\n- **Track 1 · approx. 3:55** Follow the melody as the orchestra expands around it. Notice how the same gently undulating rhythm can support both an intimate confession and a sweeping orchestral statement.[2]\n- **Track 1 · approx. 6:35** Listen for the return of the opening movement's more inward character. The music prepares to slip almost imperceptibly into the second movement.[5]\n- **Track 2 · 0:00** Recognise the opening chords of the concerto, now played pizzicato. The cello plucks the strings before testing out little bursts of rapid bowing.[5]\n- **Track 2 · approx. 1:05** The Allegro molto gathers momentum. Listen for the extraordinary lightness of the bow and the way the orchestra punctuates the cello's racing semiquavers.[2]\n- **Track 2 · approx. 3:30** Listen beneath the speed for flashes of a more lyrical voice. Notice how quickly the cello can change from singing a phrase to darting away again.[2]\n- **Track 3 · 0:00** The Adagio opens in B-flat major. Follow the cello's long, sustained melody against the exceptionally soft colours of strings, clarinets, bassoons and horns.[5][6]\n- **Track 3 · approx. 2:10** Listen to the approach to each high note. Notice how Isserlis shapes the intervening notes, allowing the phrase to gather intensity before it reaches its destination.[2]\n- **Track 4 · 0:00** The orchestra breaks the spell of the Adagio. Listen to the exchange between orchestra and soloist before the cello settles into the finale's purposeful, strongly accented rhythm.[6]\n- **Track 4 · approx. 8:20** The pace broadens and the cello's phrases become increasingly expansive. Listen for the gradual return of the vulnerability heard in the slow movement.[6]\n- **Track 4 · approx. 10:15** A brief recollection of the Adagio gives way to the great chords that opened the concerto. Compare their emotional weight with their first appearance. The orchestra brings the work to an abrupt, energetic close.[6]"
+        },
+        {
+          "source_sha256": "ff5a64a2a00d567b513a25788dc8c1e748869b65fece1c0e353df59151ec1584",
+          "source": "## 3. 让·西贝柳斯 — 《降E大调第五交响曲》，作品82",
+          "text": "## 3. Jean Sibelius — Symphony No. 5 in E-flat major, Op. 82"
+        },
+        {
+          "source_sha256": "bb2be57389b413d02c9695e3f8946c9196ca54413d706420550e09cbb3ecadf3",
+          "source": "奥斯莫·万斯凯指挥拉赫蒂交响乐团演奏这部交响曲的1919年最终版本，录音由 BIS 于1997年发行。[7][8]",
+          "text": "Osmo Vänskä conducts the Lahti Symphony Orchestra in the final 1919 version of the symphony, released by BIS in 1997.[7][8]"
+        },
+        {
+          "source_sha256": "157d7d189b6bd136e9c9546c5bc11457a3c7dfd997900bef2345bd24108cfc36",
+          "source": "- **第1轨 · 0:00** 留意开场的圆号呼唤和木管乐器的回应。听听后面的音乐有多少仿佛都是从开头那个开阔乐句的音程中生长出来的。[8]\n- **第1轨 · 约 2:15** 在愈发活跃的弦乐之上，跟随木管乐器的短小音型。听听大乐句从容的步调与乐句内部躁动不安的律动之间形成的对比。[8]\n- **第1轨 · 约 5:25** 在不断变化的弦乐织体映衬下，留意清晰突出的独奏大管。它孤独的声音为这个乐章增添了几分幽暗与探寻的意味。[8][9]\n- **第1轨 · 约 8:05** 感受音乐如何开始变成一支舞曲。西贝柳斯逐渐将第一乐章转化为谐谑曲，让人很难确切指出前者在哪里结束，后者又从哪里开始。[8]\n- **第1轨 · 约 11:50** 跟随不断加快的脉动，走向最后的高潮。留意愈发突出的铜管声部，听听乐团如何将先前的音乐构思汇聚成一股奔涌的力量。[8]\n- **第2轨 · 0:00** 留意弦乐轻轻拨出的主题和长笛的回应。试着记住这支看似简单的曲调的节奏，接下来的一连串变奏都将以它为基础。[9]\n- **第2轨 · 约 2:55** 留意弦乐如何在拨弦与弓奏之间交替，从拨出的音符转向持续的拉奏。熟悉的曲调开始呈现出不同的情感色彩。[9]\n- **第2轨 · 约 5:50** 把注意力转向低音提琴和低音铜管乐器。听听旋律下方的和声进行，其中已隐约透露出终乐章的恢宏气势。[9]\n- **第3轨 · 0:00** 弦乐一开始便快速流动，发出低语般的声响。听听各个弦乐声部如何相互配合，营造出绵延不绝的流动感。[8]\n- **第3轨 · 约 1:20** 留意圆号奏出的著名的“天鹅颂歌”，灵感来自西贝柳斯亲眼目睹十六只天鹅飞翔的情景。跟随它宽广、如钟声般的音程，同时听木管乐器在上方唱出另一条旋律。[8][9]\n- **第3轨 · 约 6:25** 当音乐渐趋静止，留意细腻的木管旋律线和颤动的弦乐。铜管乐器逐渐重新接过天鹅主题，此时的主题已厚重了许多。[9]\n- **第3轨 · 约 9:05** 留意六个强劲有力的管弦乐和弦，其间隔着长得令人惊讶的静默。数一数这些和弦，体会每一次停顿如何改变你对下一个和弦何时响起的预期。[8][9]",
+          "text": "- **Track 1 · 0:00** Listen for the opening horn call and the answering woodwinds. Notice how much of the music seems to grow from the intervals of that first spacious gesture.[8]\n- **Track 1 · approx. 2:15** Follow the short woodwind figures above the increasingly active strings. Listen for the contrast between the measured pace of the larger phrases and the restless movement within them.[8]\n- **Track 1 · approx. 5:25** Listen for the exposed bassoon against the shifting string texture. Its solitary voice brings a darker, more searching quality to the movement.[8][9]\n- **Track 1 · approx. 8:05** Feel the music beginning to turn into a dance. Sibelius gradually transforms the opening movement into a scherzo, making it difficult to identify exactly where one ends and the other begins.[8]\n- **Track 1 · approx. 11:50** Follow the accelerating pulse towards the final climax. Listen for the increasingly prominent brass and the way the orchestra gathers its earlier ideas into a single rush of energy.[8]\n- **Track 2 · 0:00** Listen for the gently plucked string theme and the answering flutes. Try remembering the rhythm of this deceptively simple tune, which will support a succession of variations.[9]\n- **Track 2 · approx. 2:55** Notice how the strings alternate between pizzicato and arco, moving from plucked notes to sustained bowing. The familiar tune begins to acquire a different emotional character.[9]\n- **Track 2 · approx. 5:50** Turn your attention towards the basses and lower brass. Listen for the harmonic movement underneath the melody, which anticipates the grandeur of the finale.[9]\n- **Track 3 · 0:00** The strings launch into rapid, murmuring motion. Listen for the sensation of continuous movement created by the different string sections working together.[8]\n- **Track 3 · approx. 1:20** Listen for the famous Swan Hymn in the horns, inspired by Sibelius's sighting of sixteen swans in flight. Follow its broad, bell-like intervals while the woodwinds sing a separate melody above them.[8][9]\n- **Track 3 · approx. 6:25** As the music approaches stillness, listen for the delicate woodwind lines and trembling strings. The brass gradually reclaim the swan theme, now carrying considerably greater weight.[9]\n- **Track 3 · approx. 9:05** Listen for six emphatic orchestral chords separated by startling stretches of silence. Count them, and notice how each pause changes your expectation of when the next chord will arrive.[8][9]"
+        },
+        {
+          "source_sha256": "b2b463b9ca554a3d1c1762266766be899104ce6a4e9273787e127a93feae4730",
+          "source": "## 资料来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "4f81ce404f99feb5c8381d7d22cf867572b6afbc8f367311e259599de6b22c36",
+          "source": "[1] Spotify 上的录音、曲目时长及发行信息。标注的近似时间点按曲目时长的比例估算。",
+          "text": "[1] Recordings, track durations and release details on Spotify. Approximate timestamps are proportional estimates based on the track durations."
+        },
+        {
+          "source_sha256": "61d1bae8e52db44ac1d95aab892468c407f313df812c02b43b4aeb4f9417f294",
+          "source": "[2] 本页“音乐背景”里《旋律》和《E小调大提琴协奏曲》（作品85）两节。",
+          "text": "[2] The Musical background tab on this page: *Melodien* and *Cello Concerto in E minor, Op. 85*."
+        },
+        {
+          "source_sha256": "a06dc743a854883ca6f6d2a84e6e7bcabc0dce7442dbd7f7d78d9ff2c61d4113",
+          "source": "[3] 洛杉矶爱乐乐团，[《旋律》— 杰尔吉·利盖蒂](https://www.laphil.com/works/melodien)。",
+          "text": "[3] Los Angeles Philharmonic, [Melodien — György Ligeti](https://www.laphil.com/works/melodien)."
+        },
+        {
+          "source_sha256": "496aa2e38000831778a52e8ea4dbccc54c259fd678f760a9f350f893a9faf410",
+          "source": "[4] 杰尔吉·利盖蒂，[《旋律》— 作曲家自述](https://en.gyorgy-ligeti.com/work/melodien)。",
+          "text": "[4] György Ligeti, [Melodien — Composer's Commentary](https://en.gyorgy-ligeti.com/work/melodien)."
+        },
+        {
+          "source_sha256": "27798d12b43ce76b03614dd07e4a6b9fbd3f03b536d45a8fb3416b0dc742a08d",
+          "source": "[5] ABC 古典音乐台，[埃尔加《大提琴协奏曲》与《海景》聆听指南](https://www.abc.net.au/listen/classic/read-and-watch/listening-guide/1000-years-of-classical-music-elgar-cello-concerto/10028932)。",
+          "text": "[5] ABC Classic, [Listening Guide to Elgar's Cello Concerto and Sea Pictures](https://www.abc.net.au/listen/classic/read-and-watch/listening-guide/1000-years-of-classical-music-elgar-cello-concerto/10028932)."
+        },
+        {
+          "source_sha256": "83682ac34b72b0cea5ed50bce389e32b78bf34633a86e4cf586ef6807ba5281d",
+          "source": "[6] 波士顿交响乐团，[埃尔加 —《大提琴协奏曲》](https://www.bso.org/works/elgar-cello-concerto)。",
+          "text": "[6] Boston Symphony Orchestra, [Elgar — Cello Concerto](https://www.bso.org/works/elgar-cello-concerto)."
+        },
+        {
+          "source_sha256": "c0cb6c81d52c04d69d1e745bf5c2def5bab09f34ce9df51aaef44b6952f576d3",
+          "source": "[7] Spotify，[西贝柳斯：《第五交响曲》（初版与最终版）](https://open.spotify.com/album/1F6xHsKqR8yA6HajHTwhFD)。",
+          "text": "[7] Spotify, [Sibelius: Symphony No. 5 (Original and Final Versions)](https://open.spotify.com/album/1F6xHsKqR8yA6HajHTwhFD)."
+        },
+        {
+          "source_sha256": "abdbe5062dfc5dfb9aa3c3e2f20d026485f74a202d73bb3e5edfd634f94bd6f2",
+          "source": "[8] 波士顿交响乐团，[西贝柳斯 —《第五交响曲》](https://www.bso.org/works/symphony-no-5-sibelius)。",
+          "text": "[8] Boston Symphony Orchestra, [Sibelius — Symphony No. 5](https://www.bso.org/works/symphony-no-5-sibelius)."
+        },
+        {
+          "source_sha256": "f51d101dec80a1cbbb6eb4cd721ad26f873ca6d6bf11c2d6a6a4362558f21ebb",
+          "source": "[9] 托贝交响乐团，[西贝柳斯：《第五交响曲》— 节目册导赏](https://www.torbaysymphony.org/node/147)。",
+          "text": "[9] Torbay Symphony Orchestra, [Sibelius: Symphony No. 5 — Programme Notes](https://www.torbaysymphony.org/node/147)."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "a9cb4cef9d104fd7d0b468513dd362e2526dbb151cd8988cea3552d41456bd0f",
+      "origin": "authored_from_english_sources"
+    },
+    "selection.md": {
+      "source_sha256": "a7cc8a416dc9fddce902640fe71ef2fe88f470b5c530868a36e9fb4c7ddabbcb",
+      "blocks": [
+        {
+          "source_sha256": "a97f0e9f7344c558a7ce66bf9bb624dcdb0dc07e1afbb3449066c996dd01f6f6",
+          "source": "聆听 *《谢库演奏埃尔加》* 中的音乐，不妨从中挑出一件乐器的声部，试着一路听下去，能跟多久就跟多久。这几版录音都让人很容易听出，整部作品的走向，在多大程度上取决于这一个声部的变化。",
+          "text": "One way into the music of *Sheku Plays Elgar* is to pick out a single instrumental line and follow it for as long as you can. Each of these recordings makes it unusually easy to hear how much the course of a whole work can depend on what happens to that one voice."
+        },
+        {
+          "source_sha256": "0cd5cb362048d15cc69df2f05f01baa67df9d9576c0af849059c351faee07838",
+          "source": "先拿捷尔吉·利盖蒂的 *《管弦乐旋律》* 试试。在赖因贝特·德·莱乌与勋伯格合奏团为 Teldec 录制的版本里，各条旋律似乎各走各的路，紧张感却不断累积，仿佛所有演奏者都在朝同一个目的地进发。安德鲁·克莱门茨赞赏这版录音的清晰度和演奏的鲜明个性。托尼·海伍德尤其称道德·莱乌对各个声部的敏锐听觉，以及他让整首曲子始终向前推进的本领。彼得·厄特沃什一上来就让音乐多了几分弹跳感，而德·莱乌从容舒展的节奏，则让你有时间听清那些四处游走的旋律线如何在乐曲中段汇聚到一起。",
+          "text": "Try it first with György Ligeti’s *Melodies for Orchestra*. On Reinbert de Leeuw’s Teldec recording with the Schönberg Ensemble, the melodies seem to go their separate ways, yet the tension builds as though the players were all heading for the same destination. Andrew Clements admired the clarity of the recording and the distinctive character of the performance. Tony Haywood singled out de Leeuw’s ear for individual lines and his ability to keep the whole piece moving. Peter Eötvös brings a more immediate spring to the music, but de Leeuw’s spacious pacing gives you time to hear those wandering lines converge midway through the piece."
+        },
+        {
+          "source_sha256": "501167b05525094171f819f75b2d0b9089bd90fc7cd4691d88e0305e3d7f6a28",
+          "source": "在埃尔加的《E 小调大提琴协奏曲》里，要跟着听的声部很容易找到。史蒂文·伊瑟利斯与帕沃·雅尔维、爱乐乐团为 Hyperion 录制的这个版本，妙就妙在能听出大提琴与乐团的音响浑然一体。伊瑟利斯给乐句留足了呼吸的空间，同时又让音乐保持着向前的冲劲。留意听听慢乐章里那些悠长乐句下藏着的急切。当这段音乐在终乐章临近尾声时再度响起，你或许会开始琢磨，终乐章那股旺盛的劲头里，有多少从一开始就是不安？杰奎琳·杜普蕾演奏时的情感流露更为奔放，而这一版里独奏与乐团之间自然的平衡，让这些前后呼应之处尤其值得反复品味。",
+          "text": "In Elgar’s Cello Concerto in E minor, the voice to follow is easy to find. The pleasure of Steven Isserlis’s Hyperion recording with Paavo Järvi and the Philharmonia Orchestra lies in hearing how closely the cello belongs to the orchestral sound. Isserlis gives his phrases room to breathe while keeping the music pressing forward. Listen for the impatience beneath the long phrases of the slow movement. When that music returns near the end of the finale, you may begin to wonder how much of the finale’s energy was unease all along. Jacqueline du Pré plays with even greater expressive abandon, but the natural balance here makes those connections especially rewarding to revisit."
+        },
+        {
+          "source_sha256": "ceec2427487102bcdb212bdc6d34e3fe40e083a3bf219a8219a28e2d9cd67887",
+          "source": "在 BIS 发行的录音中，奥斯莫·万斯卡与拉赫蒂交响乐团也为让·西贝柳斯气势恢宏的《第五交响曲》带来了类似的亲切感。赫伯特·冯·卡拉扬的演绎气势更为磅礴，而扬·斯马奇尼虽然十分欣赏万斯卡演绎中的清晰与热忱，仍希望开篇能再多些向前的推力。万斯卡这一版的好处在于，你有机会听见整部交响曲如何从最细小的片段中生长出来。Classic FM 特别提到了大管演奏的细腻，以及终乐章里弦乐那股令人振奋的活力。即使那恢宏的圆号主题已经充盈双耳，也不妨继续跟着飞驰的弦乐听上一会儿。你会听出，那种令人心潮澎湃的感觉，有很大一部分就来自两者在速度上的巨大反差。",
+          "text": "Osmo Vänskä and the Lahti Symphony Orchestra bring a similar intimacy to the monumental Fifth Symphony of Jean Sibelius on BIS. Herbert von Karajan commands a grander sweep, and Jan Smaczny, for all his admiration for Vänskä’s clarity and ardour, wanted more momentum at the outset. The gain is the chance to hear the symphony growing from the smallest fragments. Classic FM drew attention to the sensitivity of the bassoon playing and the electric energy of the strings in the finale. Even as the great horn theme fills the ear, stay with those racing strings for a while. You can hear how much of the exhilaration comes from the sheer difference in speed between the two."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "a4f015feb0d534f4764af9db582b5b5ee47e1b25f3b1f6b42dbce3d67dc63841",
+      "origin": "authored_from_english_sources"
+    }
+  },
+  "concert_id": "2026-08-13-sheku-plays-elgar"
+}

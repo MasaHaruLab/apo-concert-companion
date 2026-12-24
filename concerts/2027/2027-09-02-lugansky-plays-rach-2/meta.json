@@ -1,0 +1,16 @@
+{
+  "tagline_en": "Hear Lugansky bring Rachmaninov’s voices to life, between Barber’s wartime intensity and Ives’s exuberant memories of America.",
+  "tagline_zh": "听鲁甘斯基唤活拉赫玛尼诺夫的多重声部，走过巴伯的战时激情，抵达艾夫斯热烈的美国往事。",
+  "people": [
+    {
+      "name": "Pierre Bleuse",
+      "bio_zh": "皮埃尔·布勒斯是法国指挥家，早年以小提琴家身份展开职业生涯。他随后在芬兰向约尔马·帕努拉学习指挥，并在日内瓦师从洛朗·盖伊。他于２０２３年开始担任巴黎当代乐团音乐总监，曾领导丹麦欧登塞交响乐团，并担任普拉德巴勃罗·卡萨尔斯音乐节艺术总监。他的音乐活动连接交响乐传统与当代创作。",
+      "bio_en": "French conductor Pierre Bleuse began his career as a violinist before studying conducting with Jorma Panula in Finland and Laurent Gay in Geneva. He became Music Director of the Ensemble intercontemporain in 2023, has led the Odense Symphony Orchestra, and serves as Artistic Director of the Pablo Casals Festival in Prades. His work bridges the symphonic tradition and contemporary music."
+    },
+    {
+      "name": "Nikolai Lugansky",
+      "bio_zh": "尼古拉·鲁甘斯基于１９７２年出生在莫斯科，是俄罗斯钢琴家。他先后师从塔季扬娜·凯斯特纳、塔季扬娜·尼古拉耶娃与谢尔盖·多连斯基。他以拉赫玛尼诺夫、普罗科菲耶夫、肖邦和德彪西的演奏著称，长期活跃于国际音乐厅与音乐节。２０２３年，他以系列独奏会纪念拉赫玛尼诺夫诞辰一百五十周年。",
+      "bio_en": "Born in Moscow in 1972, Russian pianist Nikolai Lugansky studied with Tatiana Kestner, Tatiana Nikolayeva and Sergei Dorensky. Renowned for his interpretations of Rachmaninov, Prokofiev, Chopin and Debussy, he performs internationally with leading orchestras and at major festivals. In 2023, he marked Rachmaninov’s 150th anniversary with dedicated recital series."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "stages": {
+    "extract": {
+      "state": "done",
+      "at": "2026-10-14T09:38:23+00:00"
+    },
+    "recordings": {
+      "state": "done",
+      "at": "2026-10-16T13:00:52+00:00"
+    },
+    "spotify": {
+      "state": "done",
+      "at": "2026-10-16T13:00:54+00:00"
+    },
+    "research": {
+      "state": "done",
+      "at": "2026-10-14T22:41:59+00:00"
+    },
+    "guide": {
+      "state": "done",
+      "at": "2026-10-16T13:06:58+00:00"
+    },
+    "issue": {
+      "state": "skipped"
+    },
+    "english": {
+      "state": "done",
+      "at": "2026-10-15T20:42:28+00:00"
+    }
+  },
+  "notifications": {},
+  "partial_reviews": {
+    "recordings": {
+      "state": "resolved",
+      "attempts": 1
+    }
+  },
+  "missing_recheck": {
+    "state": "completed",
+    "works": {
+      "Symphony No. 4 ‘Romantic’": {
+        "state": "resolved"
+      }
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "url": "https://aucklandphil.nz/concert/beethoven-piano-cycle-concertos-2-3-4/",
+  "title": "Beethoven Piano Concertos 2, 3 & 4",
+  "title_zh": "贝多芬第二、第三与第四钢琴协奏曲",
+  "series": "Classic Series",
+  "series_evidence": "Classic Series",
+  "performances": [
+    {
+      "date": "2027-05-20",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "venue_zh": "奥克兰市政厅大礼堂"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Javier Perianes",
+      "role": "Piano/Director",
+      "name_zh": "哈维尔·佩里亚内斯",
+      "role_zh": "钢琴／指挥"
+    }
+  ],
+  "program": [
+    {
+      "order": 1,
+      "composer": "Beethoven",
+      "composer_zh": "贝多芬",
+      "work": "Piano Concerto No.2",
+      "work_zh": "《第二钢琴协奏曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；推定为完整钢琴协奏曲。"
+    },
+    {
+      "order": 2,
+      "composer": "Beethoven",
+      "composer_zh": "贝多芬",
+      "work": "Piano Concerto No.3",
+      "work_zh": "《第三钢琴协奏曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；推定为完整钢琴协奏曲。"
+    },
+    {
+      "order": 3,
+      "composer": "Beethoven",
+      "composer_zh": "贝多芬",
+      "work": "Piano Concerto No.4",
+      "work_zh": "《第四钢琴协奏曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；推定为完整钢琴协奏曲。"
+    }
+  ],
+  "pre_concert_talk": null,
+  "notes": [
+    "页面重复列出的同一场演出已合并。",
+    "所给演前导赏摘录未列出本场音乐会，不能据一般说明确定本场导赏的时间与场地；其中“Beethoven's Piano No. 4”是另一场音乐会。"
+  ],
+  "source": {
+    "fetched_at": "2026-10-14T09:11:41+00:00",
+    "text_hash": "f025dc5a4ccd661c65c6e6559af6d4af8ae8ecf700216fb802c7a2595de97467"
+  },
+  "history": [
+    {
+      "at": "2026-10-14T09:11:41+00:00",
+      "change": "created"
+    }
+  ]
+}

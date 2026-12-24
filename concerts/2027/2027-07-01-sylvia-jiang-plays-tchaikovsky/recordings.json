@@ -1,0 +1,1765 @@
+{
+  "researched_at": "2026-10-14T12:20:36+00:00",
+  "program_hash": "3baa0201e45c8a21",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "Douglas Lilburn",
+        "work": "Forest — Tone Poem",
+        "version": "管弦乐交响诗全曲；以 Naxos 8.557697 所录作品为参照，未标明具体手稿或校订版本。",
+        "movements": [],
+        "structure": {
+          "kind": "unknown",
+          "source": null,
+          "note": "所查作品目录称其为管弦乐交响诗，但未找到明确说明连续结构的来源；不以单轨发行推断连续形式，也不编造分段名称。"
+        },
+        "typical_duration_min": [
+          15,
+          17
+        ],
+        "duration_note": "这是围绕约16分钟的录音时长给出的参考区间，并非有多份完整演出计时支持的统计范围。Naxos原版封底标15:54，Apple Music Classical标15:57。",
+        "duration_evidence": {
+          "range_min": 15.9,
+          "range_max": 15.9,
+          "source": {
+            "title": "Naxos 8.557697 原版封底：Forest 15:54",
+            "url": "https://www.naxos.com/Handler/GetBackcover.ashx/?file=https%3A%2F%2Fcdn.naxos.com%2FSharedFiles%2Fpdf%2Frear%2F8.557697r.pdf",
+            "verified": true
+          },
+          "note": "相同端点表示一份录音的明确计时，不代表完整演出的时长范围。"
+        },
+        "version_notes": [
+          "国家图书馆目录记载：原稿 MS-Papers-2483-007 有首演前删节，部分页面粘合；另存 MS-Papers-2483-006，为纳入这些删节的誊清稿。因此，全曲录音不必然意味着恢复最初稿的全部内容。",
+          "Naxos没有注明《Forest》采用哪份手稿，不能据此声称录音恢复了删节。",
+          "本场节目未注明版本或完整性；推荐录音用于认识作品，不宣称与2027年现场采用的演出文本完全一致。"
+        ],
+        "sources": [
+          {
+            "title": "Forest",
+            "url": "https://sounz.org.nz/works/17671",
+            "publication": "SOUNZ",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认1936年作品、管弦乐交响诗体裁及创作背景；未提供明确的连续结构说明。"
+          },
+          {
+            "title": "Forest手稿目录：MS-Papers-2483-006、007",
+            "url": "https://natlib.govt.nz/records/22621359",
+            "publication": "National Library of New Zealand",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "分别记载首演前带删节的原稿，以及将删节纳入正文的誊清稿。"
+          }
+        ],
+        "live_version": {
+          "status": "unknown",
+          "reason": "official programme does not state an exact live version"
+        },
+        "structure_required": true,
+        "selection_policy": "prelisten-identity-v2"
+      },
+      "comparison_note": "未找到专门比较《Forest》多份录音的可靠横向评选。本次找到一份有直接专业评论支持的商业录音，以及其他广播录音线索；因此只给出一个推荐，不将它表述为已经比较胜出的版本。",
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "James Judd",
+          "orchestra": "New Zealand Symphony Orchestra",
+          "soloists": [],
+          "label": "Naxos",
+          "catalogue_no": "8.557697",
+          "recorded": "2004-11-09至2004-11-11",
+          "venue": "Michael Fowler Centre, Wellington, New Zealand",
+          "release_title": "Lilburn: Orchestral Works",
+          "why": "我的推荐依据是表现力与长线组织的结合：Patrick C Waller赞许演奏的投入、精致和Judd对较长作品的结构掌握，Rob Barnett则具体指出《Forest》中号角呼唤、持续音型及约11:06的气氛转折；这些是评论者的判断，我没有亲自完整试听。据此，反复聆听可以先追踪号角如何浮出涌动的织体，再体会平静段落怎样改变此前的紧张感，把风景印象逐渐听成音乐发展的过程。取舍是优先看重整体推进和气氛转换；它的录音受到好评，但不能仅凭这些评论便断言每层弦乐内声部都格外突出。",
+          "sources": [
+            {
+              "title": "Lilburn: Orchestral Works — Patrick C Waller review",
+              "url": "https://www.musicweb-international.com/classrev/2006/Nov06/Lilburn_Orchestral_8557697.htm",
+              "publication": "MusicWeb International",
+              "critic": "Patrick C Waller",
+              "kind": "review",
+              "judgement": "肯定乐团投入而精致的演奏、Judd对较长作品的结构凝聚力及录音效果；谈及《Forest》中明显的西贝柳斯影响。"
+            },
+            {
+              "title": "Lilburn: Orchestral Works — Rob Barnett review",
+              "url": "https://www.musicweb-international.com/classrev/2006/Nov06/Lilburn_Orchestral_8557697.htm",
+              "publication": "MusicWeb International",
+              "critic": "Rob Barnett",
+              "kind": "review",
+              "judgement": "认为《Forest》富有吸引力，具体描述号角、持续音型和11:06附近的转折；同时强调其语言深受西贝柳斯影响。"
+            },
+            {
+              "title": "Lilburn: Orchestral Works — original back cover",
+              "url": "https://www.naxos.com/Handler/GetBackcover.ashx/?file=https%3A%2F%2Fcdn.naxos.com%2FSharedFiles%2Fpdf%2Frear%2F8.557697r.pdf",
+              "publication": "Naxos",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认指挥、乐团、目录号、2004年11月9至11日录音日期、场地及《Forest》15:54的计时。"
+            }
+          ],
+          "completeness_risk": "作为独立作品发行，未标注选段或额外删节；但未交代采用哪份手稿，不能确认是否包含最初稿后来删去的内容，也不能保证与本场演出文本一致。",
+          "spotify_queries": [
+            "Lilburn Forest James Judd",
+            "Lilburn Orchestral Works New Zealand Symphony Orchestra",
+            "Lilburn 8.557697"
+          ],
+          "professional_sources": [
+            "MusicWeb International"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Kenneth Young",
+          "orchestra": "New Zealand Symphony Orchestra",
+          "soloists": [],
+          "label": null,
+          "catalogue_no": null,
+          "recorded": null,
+          "venue": null,
+          "release_title": "Forest — 广播／档案录音线索",
+          "why": "它提供了另一位熟悉新西兰音乐的指挥处理同一作品的可能听法，可用于日后比较速度、织体和高潮安排。尚无直接评论支持对此录音的音乐性或声音作出判断，因此不预设其优劣。",
+          "sources": [
+            {
+              "title": "Douglas Lilburn档案关联条目：MSDL-1106",
+              "url": "https://natlib.govt.nz/records/22353765",
+              "publication": "National Library of New Zealand",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "关联数字录音条目列有Kenneth Young指挥NZSO演奏《Forest》。"
+            },
+            {
+              "title": "Forest — performance history",
+              "url": "https://sounz.org.nz/works/17671",
+              "publication": "SOUNZ",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "记载Kenneth Young与NZSO于2003年5月28日演出本作；不能仅据此认定与档案录音为同一场。"
+            }
+          ],
+          "completeness_risk": "尚不能确认档案音源是否保存全曲，以及采用的具体文本。",
+          "spotify_queries": [
+            "Lilburn Forest Kenneth Young",
+            "Forest Lilburn NZSO Young"
+          ],
+          "what_is_unverified": "未找到直接评判此录音的专业乐评；录音日期、场地、公开播放渠道和完整性尚未确定，2003年演出记录不能直接当作录音日期。"
+        }
+      ],
+      "policy_research": {
+        "policy": "prelisten-identity-v2",
+        "at": "2026-10-21T05:00:04+00:00",
+        "outcome": "refreshed"
+      },
+      "policy_research_history": [
+        {
+          "policy": "prelisten-identity-v1",
+          "at": "2026-10-15T22:01:53+00:00",
+          "prior_research": {
+            "spec": {
+              "composer": "Douglas Lilburn",
+              "work": "Forest（森林），交响诗",
+              "key": null,
+              "catalogue_no": null,
+              "version": "1936年原作，管弦乐完整作品；这是预听采用的推定，音乐会页面没有确认版本或是否删节。",
+              "movements": [],
+              "typical_duration_min": [
+                15,
+                18
+              ],
+              "version_notes": "单乐章交响诗，没有稳定的分乐章名称。本轮未核实到改变内容或长度的另一正式版本；不能据此断言不存在。Judd录音为15分54秒，时长不同本身不能证明删节。",
+              "sources": [
+                {
+                  "title": "Sylvia Jiang Plays Tchaikovsky — 官方节目",
+                  "url": "https://aucklandphil.nz/concert/sylvia-jiang-plays-tchaikovsky/"
+                },
+                {
+                  "title": "Forest — SOUNZ作品条目",
+                  "url": "https://sounz.org.nz/works/17671"
+                },
+                {
+                  "title": "Lilburn: Orchestral Works — Naxos原版封底",
+                  "url": "https://www.naxos.com/Handler/GetBackcover.ashx/?file=https%3A%2F%2Fcdn.naxos.com%2FSharedFiles%2Fpdf%2Frear%2F8.557697r.pdf"
+                }
+              ]
+            },
+            "candidates": [],
+            "leads": [
+              {
+                "conductor": "James Judd",
+                "orchestra": "New Zealand Symphony Orchestra",
+                "soloists": [],
+                "label": "Naxos",
+                "catalogue_no": "8.557697",
+                "recorded": "2004-11-09至2004-11-11",
+                "venue": "Michael Fowler Centre, Wellington, New Zealand",
+                "release_title": "Lilburn: Orchestral Works",
+                "why": "Dervan肯定演奏的信念感，MusicWeb的Waller另称Judd能维持较长作品的结构连贯，并肯定录音，但后者不计入你的专业双刊门槛。依据这些评论，它值得用于追踪森林意象中反复出现的动机、管弦乐色彩和张力变化；代价是Dervan认为作品的西贝柳斯影响过于明显。以上是评论所支持的预听方向，我未完整试听，也不将它排名。",
+                "sources": [
+                  {
+                    "title": "Classical — Lilburn: Orchestral Works",
+                    "url": "https://www.irishtimes.com/culture/classical-1.1000315",
+                    "publication": "The Irish Times",
+                    "critic": "Michael Dervan",
+                    "kind": "review",
+                    "judgement": "肯定Judd与乐团演奏得有信念，但认为作品明显带有模仿前辈的痕迹；三星。"
+                  },
+                  {
+                    "title": "Lilburn Orchestral Works — 8.557697",
+                    "url": "https://www.musicweb-international.com/classrev/2006/Nov06/Lilburn_Orchestral_8557697.htm",
+                    "publication": "MusicWeb International",
+                    "critic": "Patrick C Waller; Rob Barnett",
+                    "kind": "review",
+                    "judgement": "肯定结构凝聚、投入而精致的演奏和录音；此来源不计入专业双刊门槛。"
+                  },
+                  {
+                    "title": "Lilburn: Orchestral Works — 原版封底",
+                    "url": "https://www.naxos.com/Handler/GetBackcover.ashx/?file=https%3A%2F%2Fcdn.naxos.com%2FSharedFiles%2Fpdf%2Frear%2F8.557697r.pdf",
+                    "publication": "Naxos",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "确认目录号、演奏者、录音日期、场馆及Forest的15分54秒时长。"
+                  }
+                ],
+                "completeness_risk": "低：原版收录完整单轨Forest，15分54秒；音乐会实际使用的谱本和完整性仍未确认。",
+                "spotify_queries": [
+                  "Lilburn Forest Judd",
+                  "Lilburn Orchestral Works New Zealand Symphony"
+                ],
+                "what_is_unverified": "录音身份已核实，但本轮只核实到一家直接可查的专业评论。检索发现BBC Music Magazine及Gramophone评价的转载线索，未核实原文，故不将转载摘句作为第二家证据。"
+              }
+            ],
+            "attempts": [
+              {
+                "tier": "lead",
+                "rank": 1,
+                "candidate": "James Judd / New Zealand Symphony Orchestra / Naxos",
+                "status": "insufficient",
+                "failures": [],
+                "warnings": [
+                  "no reliable section list: completeness rests on duration and the release's track list",
+                  "unverified lead (录音身份已核实，但本轮只核实到一家直接可查的专业评论。检索发现BBC Music Magazine及Gramophone评价的转载线索，未核实原文，故不将转载摘句作为第二家证据。): must be confirmed from a cited source"
+                ],
+                "evidence": {
+                  "verdict": "unknown",
+                  "findings": "MusicWeb的曲目表确认Naxos 8.557697由James Judd指挥新西兰交响乐团，2004年11月9日至11日在惠灵顿Michael Fowler Centre录制，与目标录音及所给Spotify元数据吻合。所选第4轨《Forest》对应唱片标示的1936年作品，实体版时长15:54、Apple数字版15:57，均与约16分钟相符；曲目表没有列出其他组成轨道，但这些证据不能单独证明毫无删节。音乐会官方节目仅列《Forest》，没有确认谱本或删节情况，因此无法确认录音与实际演出版本完全一致。BBC Music Magazine和Gramophone的原始评论本轮仍未核实，不能据转载线索补足专业双刊证据。",
+                  "sources": [
+                    {
+                      "title": "MusicWeb International — Lilburn Orchestral Works, Naxos 8.557697",
+                      "url": "https://www.musicweb-international.com/classrev/2006/Nov06/Lilburn_Orchestral_8557697.htm"
+                    },
+                    {
+                      "title": "Apple Music Classical — Lilburn: Orchestral Works",
+                      "url": "https://classical.music.apple.com/us/album/187811324"
+                    },
+                    {
+                      "title": "Auckland Philharmonia — Sylvia Jiang Plays Tchaikovsky",
+                      "url": "https://aucklandphil.nz/concert/sylvia-jiang-plays-tchaikovsky/"
+                    }
+                  ]
+                },
+                "search_expanded": false
+              }
+            ]
+          }
+        },
+        {
+          "policy": "prelisten-identity-v1",
+          "at": "2026-10-16T12:36:20+00:00",
+          "prior_research": {
+            "spec": {
+              "composer": "Douglas Lilburn",
+              "work": "Forest — Tone Poem (1936)",
+              "version": "原作管弦乐交响诗，按完整作品评估；音乐会所用版本未明确。",
+              "movements": [],
+              "structure": {
+                "kind": "unknown",
+                "source": {
+                  "title": "",
+                  "url": "",
+                  "verified": false
+                },
+                "note": "未取得明确说明连续曲式的来源，因此不把单轨发行或空乐章清单当作连续曲式的证明。SOUNZ 确认其为1936年的管弦乐交响诗，但未提供具名分段清单。"
+              },
+              "typical_duration_min": [
+                15,
+                17
+              ],
+              "duration_evidence": {
+                "range_min": 15.9,
+                "range_max": 15.9,
+                "source": {
+                  "title": "Naxos 8.557697 官方唱片背面：Forest 15:54",
+                  "url": "https://www.naxos.com/Handler/GetBackcover.ashx/?file=https%3A%2F%2Fcdn.naxos.com%2FSharedFiles%2Fpdf%2Frear%2F8.557697r.pdf",
+                  "verified": true
+                }
+              },
+              "version_notes": "15—17分钟是围绕已核实完整录音15:54给出的预听估计，并非文献支持的多版本时长范围；duration_evidence仅记录这一实测标注。未核实到改变《Forest》内容的修订版、改编版或通行删节；这不证明不存在。音乐会页面未明确版本和完整性，不能声称所列录音等同于当晚演出版。",
+              "work_identity_source": {
+                "title": "Forest — SOUNZ",
+                "url": "https://sounz.org.nz/works/17671"
+              },
+              "selection_notes": "未找到可核验的《Forest》多录音比较专题。发现专业刊物的正面评论转载线索，但未取得两家刊物可直接核验的原评页面；按你的证据门槛，暂不建立正式排名。",
+              "live_version": {
+                "status": "unknown",
+                "reason": "official programme does not state an exact live version"
+              },
+              "structure_required": true,
+              "selection_policy": "prelisten-identity-v1"
+            },
+            "candidates": [],
+            "leads": [
+              {
+                "conductor": "James Judd",
+                "orchestra": "New Zealand Symphony Orchestra",
+                "soloists": [],
+                "label": "Naxos",
+                "catalogue_no": "8.557697",
+                "recorded": "2004-11-09至2004-11-11",
+                "venue": "Michael Fowler Centre, Wellington, New Zealand",
+                "release_title": "Lilburn: Orchestral Works",
+                "why": "这份录音值得继续核验：MusicWeb的Patrick C Waller认为演奏投入而精致，Judd能维持较大作品的结构连贯性；可见的Classics Today与BBC Music Magazine转载摘要也对整张专辑持正面态度，但这些并非针对《Forest》声部细节的充分交叉论证。由此只能推测它适合作为追踪段落发展、情绪转换和管弦乐织体的预听起点，不能进一步保证弦乐内声部、乐器应答及细微动态均达到你的要求。取舍是录音身份清楚且评论线索有希望，但专业原评及具体听觉证据仍不足；我未完整试听，也不将其排名。",
+                "sources": [
+                  {
+                    "title": "Naxos 8.557697 官方唱片背面",
+                    "url": "https://www.naxos.com/Handler/GetBackcover.ashx/?file=https%3A%2F%2Fcdn.naxos.com%2FSharedFiles%2Fpdf%2Frear%2F8.557697r.pdf",
+                    "publication": "Naxos",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "确认指挥、乐团、目录号、录音日期与地点；第4轨《Forest》标为15:54，无节选标记。"
+                  },
+                  {
+                    "title": "Lilburn Orchestral 8.557697 — November 2006",
+                    "url": "https://www.musicweb-international.com/classrev/2006/Nov06/Lilburn_Orchestral_8557697.htm",
+                    "publication": "MusicWeb International",
+                    "critic": "Patrick C Waller; Rob Barnett",
+                    "kind": "review",
+                    "judgement": "Waller赞演奏投入、精致及结构连贯，认为录音良好；依你的规则，不计入两家专业刊物门槛。"
+                  },
+                  {
+                    "title": "ClassicsToday 评论转载于 ArkivMusic：Lilburn — A Song of Islands, etc.",
+                    "url": "https://arkivmusic.com/products/lilburn-a-song-of-islands-etc-judd-95466",
+                    "publication": "ClassicsToday（ArkivMusic转载；原评页面未核验，不计入门槛）",
+                    "critic": "David Hurwitz",
+                    "kind": "review",
+                    "judgement": "署名转载称整张专辑振奋、演奏出色、录音良好；没有提供足以判断《Forest》声部透明度的具体描述。"
+                  },
+                  {
+                    "title": "BBC Music Magazine 2006年11月评论摘要转载于 Presto Music",
+                    "url": "https://www.prestomusic.com/classical/works/83192--lilburn-processional-fanfare/browse",
+                    "publication": "BBC Music Magazine（Presto转载摘要；原评页面未核验，不计入门槛）",
+                    "critic": null,
+                    "kind": "review",
+                    "judgement": "转载列五星及Orchestral Choice，摘要肯定音乐的自然抒情与空间感；未核实原评对《Forest》演奏和录音的具体论证。"
+                  }
+                ],
+                "completeness_risk": "较低：官方背面将《Forest》作为独立作品列出，时长15:54，未标节选；尚未逐小节对照总谱。此判断不涉及音乐会的未注明版本。",
+                "spotify_queries": [
+                  "Lilburn Forest James Judd",
+                  "Lilburn Orchestral Works New Zealand Symphony"
+                ],
+                "what_is_unverified": [
+                  "两家不同专业刊物可直接核验的原评页面；零售页面的转载摘要未用于满足正式候选门槛。",
+                  "专业评论是否具体支持《Forest》的乐器应答、弦乐内层及细微动态清晰度。",
+                  "连续曲式的明确文献依据，以及总谱对照的完整性核验。",
+                  "未核实到与Elena Schwarz有关、且同时满足录音身份与评论门槛的发行。"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "tier": "lead",
+                "rank": 1,
+                "candidate": "James Judd / New Zealand Symphony Orchestra / Naxos",
+                "status": "reject",
+                "failures": [
+                  "source-backed continuous structure is required when no reliable section list is available"
+                ],
+                "warnings": [
+                  "total 16.0 min outside typical 15.9-15.9 min: check version and official track list",
+                  "unverified lead (['两家不同专业刊物可直接核验的原评页面；零售页面的转载摘要未用于满足正式候选门槛。', '专业评论是否具体支持《Forest》的乐器应答、弦乐内层及细微动态清晰度。', '连续曲式的明确文献依据，以及总谱对照的完整性核验。', '未核实到与Elena Schwarz有关、且同时满足录音身份与评论门槛的发行。']): must be confirmed from a cited source"
+                ],
+                "evidence": null,
+                "search_expanded": false
+              }
+            ]
+          }
+        },
+        {
+          "policy": "prelisten-identity-v2",
+          "at": "2026-10-21T05:00:04+00:00",
+          "prior_research": {
+            "spec": {
+              "composer": "Douglas Lilburn",
+              "work": "Forest — Tone Poem (1936)",
+              "version": "管弦乐音诗；评估 Naxos 8.557697 所发行的整曲录音，所用手稿版本未明确。",
+              "movements": [],
+              "structure": {
+                "kind": "unknown"
+              },
+              "structure_notes": "已核实来源称其为管弦乐音诗，但未找到明确说明连续形式的来源，因此不把空分段列表解释为连续形式。",
+              "typical_duration_min": [
+                15,
+                17
+              ],
+              "duration_notes": "这是以已核实录音的约16分钟为中心给出的预估范围，并非来源明确支持的演奏时长区间；Naxos 原版背封标注15:54。",
+              "duration_evidence": null,
+              "version_notes": "国家图书馆记录了原稿在首演前的删节，以及作曲家纳入这些删节后誊写的手稿。Naxos 背封没有说明采用哪份手稿，不能将其称为未经删节的原始版本；也不能确认它与2027年音乐会采用的谱本完全一致。",
+              "sources": [
+                {
+                  "title": "Forest — SOUNZ",
+                  "url": "https://sounz.org.nz/works/17671",
+                  "supports": "作品名称、1936年创作、管弦乐音诗身份。"
+                },
+                {
+                  "title": "Symphonic poems — National Library of New Zealand",
+                  "url": "https://natlib.govt.nz/records/22621359",
+                  "supports": "列出 Forest 手稿 MS-Papers-2483-006、MS-Papers-2483-007，说明首演前删节及纳入删节的誊写本。"
+                },
+                {
+                  "title": "Lilburn: Orchestral Works — Naxos original back cover",
+                  "url": "https://www.naxos.com/Handler/GetBackcover.ashx/?file=https%3A%2F%2Fcdn.naxos.com%2FSharedFiles%2Fpdf%2Frear%2F8.557697r.pdf",
+                  "supports": "Forest 为第4轨，标注15:54；确认录音人员、日期、场地及唱片编号。"
+                }
+              ],
+              "selection_status": "本次未核实到满足两家不同专业刊物评论门槛的录音，故排名为空。未找到可核验的本曲录音比较综述；这不证明此类综述不存在。",
+              "live_version": {
+                "status": "unknown",
+                "reason": "official programme does not state an exact live version"
+              },
+              "structure_required": true,
+              "selection_policy": "prelisten-identity-v1"
+            },
+            "candidates": [],
+            "leads": [
+              {
+                "conductor": "James Judd",
+                "orchestra": "New Zealand Symphony Orchestra",
+                "soloists": [],
+                "label": "Naxos",
+                "catalogue_no": "8.557697",
+                "recorded": "2004-11-09/2004-11-11",
+                "venue": "Michael Fowler Centre, Wellington, New Zealand",
+                "release_title": "Lilburn: Orchestral Works",
+                "why": "《Irish Times》的 Michael Dervan 肯定 Judd 与乐团演奏的说服力，但认为音乐明显依赖西贝柳斯等前辈，评价较为保留。作为补充，MusicWeb 的 Patrick C Waller 赞赏较大作品的结构凝聚力、精细演奏与录音，Rob Barnett 则具体描述《Forest》的圆号呼唤、持续音型及约11:06处的情绪缓和；据此推断，这份录音值得用来追踪织体与情绪的发展，但这不是我完整试听后的判断。它仍缺少第二家已核实的合格专业刊物评论，尤其不足以确认弦乐内层、声部对话和细微动态的呈现水平，因此保留为未排名线索。",
+                "sources": [
+                  {
+                    "title": "Classical — Latest CD releases reviewed, 8 September 2006",
+                    "url": "https://www.irishtimes.com/culture/classical-1.1000315",
+                    "publication": "The Irish Times",
+                    "critic": "Michael Dervan",
+                    "kind": "review",
+                    "judgement": "三星；肯定音乐工艺及演奏的说服力，同时批评作品对前辈语言的依赖。"
+                  },
+                  {
+                    "title": "Lilburn: Orchestral Works — November 2006",
+                    "url": "https://www.musicweb-international.com/classrev/2006/Nov06/Lilburn_Orchestral_8557697.htm",
+                    "publication": "MusicWeb International",
+                    "critic": "Patrick C Waller; Rob Barnett",
+                    "kind": "review",
+                    "judgement": "肯定演奏、结构凝聚力及录音；对《Forest》提供具体听觉描述，但按你的标准不计入专业刊物数量。"
+                  },
+                  {
+                    "title": "Lilburn: Orchestral Works — Naxos original back cover",
+                    "url": "https://www.naxos.com/Handler/GetBackcover.ashx/?file=https%3A%2F%2Fcdn.naxos.com%2FSharedFiles%2Fpdf%2Frear%2F8.557697r.pdf",
+                    "publication": "Naxos",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "确认指挥、乐团、编号、录音日期和场地；Forest 单轨标注15:54。"
+                  }
+                ],
+                "completeness_risk": "发行曲目未标注为节选，但未核实所用手稿及其删节状态；不能据15:54确认原稿全部内容，也不能据此确认音乐会版本。",
+                "spotify_queries": [
+                  "Lilburn Forest Judd",
+                  "Lilburn Orchestral Works New Zealand Symphony",
+                  "Lilburn 8.557697"
+                ],
+                "what_is_unverified": [
+                  "已核实录音身份；尚未核实第二家合格专业刊物的原刊评价。",
+                  "发现署名 Classics Today、Gramophone 和 BBC Music Magazine 的评论或推荐转载线索，但未取得可核验的原刊页面，因此未计入两刊门槛。",
+                  "未核实采用原始手稿还是纳入首演前删节的手稿。",
+                  "未核实2027年音乐会采用的谱本与录音版本是否相同。"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "tier": "lead",
+                "rank": 1,
+                "candidate": "James Judd / New Zealand Symphony Orchestra / Naxos",
+                "status": "reject",
+                "failures": [
+                  "source-backed continuous structure is required when no reliable section list is available"
+                ],
+                "warnings": [
+                  "unverified lead (['已核实录音身份；尚未核实第二家合格专业刊物的原刊评价。', '发现署名 Classics Today、Gramophone 和 BBC Music Magazine 的评论或推荐转载线索，但未取得可核验的原刊页面，因此未计入两刊门槛。', '未核实采用原始手稿还是纳入首演前删节的手稿。', '未核实2027年音乐会采用的谱本与录音版本是否相同。']): must be confirmed from a cited source"
+                ],
+                "evidence": null,
+                "search_expanded": false
+              }
+            ]
+          }
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "James Judd / New Zealand Symphony Orchestra / Naxos",
+        "why": "我的推荐依据是表现力与长线组织的结合：Patrick C Waller赞许演奏的投入、精致和Judd对较长作品的结构掌握，Rob Barnett则具体指出《Forest》中号角呼唤、持续音型及约11:06的气氛转折；这些是评论者的判断，我没有亲自完整试听。据此，反复聆听可以先追踪号角如何浮出涌动的织体，再体会平静段落怎样改变此前的紧张感，把风景印象逐渐听成音乐发展的过程。取舍是优先看重整体推进和气氛转换；它的录音受到好评，但不能仅凭这些评论便断言每层弦乐内声部都格外突出。",
+        "sources": [
+          {
+            "title": "Lilburn: Orchestral Works — Patrick C Waller review",
+            "url": "https://www.musicweb-international.com/classrev/2006/Nov06/Lilburn_Orchestral_8557697.htm",
+            "publication": "MusicWeb International",
+            "critic": "Patrick C Waller",
+            "kind": "review",
+            "judgement": "肯定乐团投入而精致的演奏、Judd对较长作品的结构凝聚力及录音效果；谈及《Forest》中明显的西贝柳斯影响。"
+          },
+          {
+            "title": "Lilburn: Orchestral Works — Rob Barnett review",
+            "url": "https://www.musicweb-international.com/classrev/2006/Nov06/Lilburn_Orchestral_8557697.htm",
+            "publication": "MusicWeb International",
+            "critic": "Rob Barnett",
+            "kind": "review",
+            "judgement": "认为《Forest》富有吸引力，具体描述号角、持续音型和11:06附近的转折；同时强调其语言深受西贝柳斯影响。"
+          },
+          {
+            "title": "Lilburn: Orchestral Works — original back cover",
+            "url": "https://www.naxos.com/Handler/GetBackcover.ashx/?file=https%3A%2F%2Fcdn.naxos.com%2FSharedFiles%2Fpdf%2Frear%2F8.557697r.pdf",
+            "publication": "Naxos",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认指挥、乐团、目录号、2004年11月9至11日录音日期、场地及《Forest》15:54的计时。"
+          }
+        ],
+        "album": {
+          "id": "03qnbVYLMo0gRj8uYSNIeb",
+          "name": "Lilburn: Orchestral Works",
+          "release_date": "2006-09-26",
+          "artists": [
+            "Douglas Lilburn",
+            "New Zealand Symphony Orchestra",
+            "James Judd"
+          ],
+          "url": "https://open.spotify.com/album/03qnbVYLMo0gRj8uYSNIeb"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:2VxyIfQVgNKa4tSjgZ3TwX",
+            "name": "Forest",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 957226,
+            "artists": [
+              "Douglas Lilburn",
+              "New Zealand Symphony Orchestra",
+              "James Judd"
+            ]
+          }
+        ],
+        "coverage": [],
+        "total_min": 16.0,
+        "match_reason": "《Lilburn: Orchestral Works》的指挥、乐团及曲目编排与指定录音相符。《Forest》完整收录于第1碟第4轨，时长15:57；其余轨道均为其他作品。movements为空，因此coverage为空。候选元数据未显示厂牌、目录号或录音日期；具体手稿版本仍无法确认，也不据单轨发行推断作品结构。",
+        "warnings": [
+          "no source-backed section list or continuous structure: confirm from a cited source that this release holds the complete work",
+          "total 16.0 min outside typical 15.9-15.9 min: check version and official track list"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "MusicWeb的曲目表确认这是James Judd与New Zealand Symphony Orchestra于2004年11月9—11日在Michael Fowler Centre录制的Naxos 8.557697，与所求录音一致。所选第4轨《Forest》对应该发行收录的整部交响诗，资料未标为组曲或选段，也未列出需要另选的部分，因此选曲完整且无顺序问题；这不等于从单轨推断作品的连续结构。MusicWeb列15:54，同版Apple Music Classical列15:57，后者四舍五入至一位小数即16.0分钟，自动检查的15.9—15.9并非有效的排他时长范围。资料未说明具体手稿或恢复删节情况，而作品要求也未指定这类版本；现场版本未知，无法从官方节目单比较现场演出文本，不构成冲突。",
+          "sources": [
+            {
+              "title": "MusicWeb International — Lilburn: Orchestral Works, Naxos 8.557697",
+              "url": "https://www.musicweb-international.com/classrev/2006/Nov06/Lilburn_Orchestral_8557697.htm"
+            },
+            {
+              "title": "Apple Music Classical — Lilburn: Orchestral Works",
+              "url": "https://classical.music.apple.com/us/album/187811324"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "James Judd / New Zealand Symphony Orchestra / Naxos",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "no source-backed section list or continuous structure: confirm from a cited source that this release holds the complete work",
+            "total 16.0 min outside typical 15.9-15.9 min: check version and official track list"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "MusicWeb的曲目表确认这是James Judd与New Zealand Symphony Orchestra于2004年11月9—11日在Michael Fowler Centre录制的Naxos 8.557697，与所求录音一致。所选第4轨《Forest》对应该发行收录的整部交响诗，资料未标为组曲或选段，也未列出需要另选的部分，因此选曲完整且无顺序问题；这不等于从单轨推断作品的连续结构。MusicWeb列15:54，同版Apple Music Classical列15:57，后者四舍五入至一位小数即16.0分钟，自动检查的15.9—15.9并非有效的排他时长范围。资料未说明具体手稿或恢复删节情况，而作品要求也未指定这类版本；现场版本未知，无法从官方节目单比较现场演出文本，不构成冲突。",
+            "sources": [
+              {
+                "title": "MusicWeb International — Lilburn: Orchestral Works, Naxos 8.557697",
+                "url": "https://www.musicweb-international.com/classrev/2006/Nov06/Lilburn_Orchestral_8557697.htm"
+              },
+              {
+                "title": "Apple Music Classical — Lilburn: Orchestral Works",
+                "url": "https://classical.music.apple.com/us/album/187811324"
+              }
+            ]
+          },
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-10-21T05:00:06+00:00"
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Pyotr Ilyich Tchaikovsky",
+        "work": "Piano Concerto No. 1 in B-flat minor（降B小调第一钢琴协奏曲）",
+        "key": "B-flat minor",
+        "catalogue_no": "Op. 23; TH 55; ČW 53",
+        "version": "钢琴与管弦乐三乐章完整协奏曲；预听暂采用通行第三版，通常标为1889年版。音乐会没有确认采用1875、1879或通行第三版。",
+        "movements": [
+          "Allegro non troppo e molto maestoso – Allegro con spirito",
+          "Andantino semplice",
+          "Allegro con fuoco"
+        ],
+        "typical_duration_min": [
+          30,
+          37
+        ],
+        "version_notes": "1875初版、1879第二版及通行第三版存在钢琴织体、速度标记与终乐章内容差异。1879版开头使用分解和弦，并保留通行版终乐章删去的段落；第三版部分改动的作者归属存在学术争议，不宜简单称为全部由作曲家亲订。三乐章齐全并不意味着采用同一文本；时长也会因速度而相差数分钟。",
+        "sources": [
+          {
+            "title": "Sylvia Jiang Plays Tchaikovsky — 官方节目",
+            "url": "https://aucklandphil.nz/concert/sylvia-jiang-plays-tchaikovsky/"
+          },
+          {
+            "title": "Piano Concerto No. 1 — 作品与版本资料",
+            "url": "https://en.tchaikovsky-research.net/pages/Piano_Concerto_No._1"
+          },
+          {
+            "title": "Tchaikovsky's First Piano Concerto — 第三版真实性问题",
+            "url": "https://www.tchaikovsky-research.net/en/news/news0005.html"
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 2,
+          "conductor": "Antonio Pappano",
+          "orchestra": "Orchestra dell’Accademia Nazionale di Santa Cecilia",
+          "soloists": [
+            "Beatrice Rana"
+          ],
+          "label": "Warner Classics",
+          "catalogue_no": "2564600909; 完整商品号0825646009091",
+          "recorded": "2015-07-13至2015-07-17",
+          "venue": "Sala Santa Cecilia, Auditorium Parco della Musica, Rome, Italy",
+          "release_title": "Prokofiev: Piano Concerto No. 2; Tchaikovsky: Piano Concerto No. 1",
+          "why": "它排在Hough之前，因为Duchen既肯定强烈情绪下的审慎速度安排，也明确赞誉清楚而细致的录音；Jeal对叙事连贯的评价提供了另一家印证。按这些评论推断，它适合听出旋律如何像歌剧咏叹调般展开，以及钢琴和乐团怎样把段落引向高潮；代价是表达偏宏大、外向，不如Argerich的评论特别强调细微乐句变化。这是评论交叉判断，我未完整试听。",
+          "sources": [
+            {
+              "title": "Beatrice Rana and Santa Cecilia play Prokofiev and Tchaikovsky",
+              "url": "https://www.classical-music.com/reviews/concerto/beatrice-rana-and-orchestra-dellaccademia-nazionale-di-santa-cecilia-play-prokofiev-and",
+              "publication": "BBC Music Magazine",
+              "critic": "Jessica Duchen",
+              "kind": "review",
+              "judgement": "肯定激情与智能速度安排的结合、Pappano的叙事意识及清楚细致的录音；也指出表现更像真实主义歌剧。"
+            },
+            {
+              "title": "Beatrice Rana: Prokofiev and Tchaikovsky Concertos review",
+              "url": "https://www.theguardian.com/music/2015/dec/10/beatrice-rana-prokofiev-tchaikovsky-concertos-review",
+              "publication": "The Guardian",
+              "critic": "Erica Jeal",
+              "kind": "review",
+              "judgement": "认为叙事感使庞大结构连贯，终乐章高潮令人振奋。"
+            },
+            {
+              "title": "Prokofiev: Piano Concerto No. 2 — Tchaikovsky: Piano Concerto No. 1",
+              "url": "https://www.warnerclassics.com/release/prokofiev-piano-concerto-no-2-tchaikovsky-piano-concerto-no-1",
+              "publication": "Warner Classics",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认Rana、Pappano、Santa Cecilia乐团及该专辑身份；不采用页面营销文字评价演奏。"
+            },
+            {
+              "title": "Tchaikovsky on Disc — Rana录音条目",
+              "url": "https://www.tchaikovsky-research.net/files/tchaikovskydisc-2025-09.pdf",
+              "publication": "Tchaikovsky Research",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认录音日期、罗马场馆及Warner商品号。"
+            }
+          ],
+          "completeness_risk": "低：三乐章完整协奏曲，采用通行文本；核对Rana/Pappano的2015年录音，勿与后来的音乐会录像混同。",
+          "spotify_queries": [
+            "Rana Pappano Tchaikovsky Prokofiev",
+            "Beatrice Rana Tchaikovsky Piano Concerto 1"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        },
+        {
+          "rank": 3,
+          "conductor": "Osmo Vänskä",
+          "orchestra": "Minnesota Orchestra",
+          "soloists": [
+            "Stephen Hough"
+          ],
+          "label": "Hyperion",
+          "catalogue_no": "CDA67711/2",
+          "recorded": "2009-10-02至2009-10-03，现场",
+          "venue": "Orchestra Hall, Minneapolis, Minnesota, USA",
+          "release_title": "The Romantic Piano Concerto, Vol. 50: Tchaikovsky — The Piano Concertos; Concert Fantasia",
+          "why": "Levi与Pritchard都肯定现场推动力，而Levi还指出独奏与指挥关注建筑般的整体完整性，因此它是有解释价值的强个性备选。按评论推断，较快速度有助于追踪长段落的方向和华彩段的作用；排在Rana之后，是因为Levi也认为开头可能显得气促，庄严感有所牺牲。这是评论交叉判断，我未完整试听。",
+          "sources": [
+            {
+              "title": "Tchaikovsky: Piano Concertos Nos 1–3",
+              "url": "https://www.classical-music.com/reviews/orchestral/tchaikovsky-piano-concertos-nos-1-3",
+              "publication": "BBC Music Magazine",
+              "critic": "Erik Levi",
+              "kind": "review",
+              "judgement": "肯定整体结构意识、乐团的敏锐响应和温暖录音，但提醒第一协奏曲开头较快，可能欠缺庄严感。"
+            },
+            {
+              "title": "Tchaikovsky: The Three Piano Concertos, Concert Fantasia",
+              "url": "https://www.theguardian.com/music/2010/mar/21/tchaikovsky-piano-concertos-stephen-hough",
+              "publication": "The Observer",
+              "critic": "Stephen Pritchard",
+              "kind": "review",
+              "judgement": "肯定现场张力及Vänskä对Hough的支持。"
+            },
+            {
+              "title": "CDA67711/2 — 官方专辑页",
+              "url": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67711/2",
+              "publication": "Hyperion",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认目录号、演奏者和发行身份。"
+            },
+            {
+              "title": "CDA67711/2 — 原版说明册",
+              "url": "https://www.hyperion-records.co.uk/notes/67711-B.pdf",
+              "publication": "Hyperion",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认第一协奏曲录于2009年10月2至3日，地点为Minneapolis的Orchestra Hall。"
+            }
+          ],
+          "completeness_risk": "低：第一协奏曲为三乐章完整演奏。专辑附加的Siloti及Hough改编慢乐章属于第二协奏曲，不能据此判断第一协奏曲版本。",
+          "spotify_queries": [
+            "Hough Vanska Tchaikovsky Piano Concertos",
+            "Romantic Piano Concerto 50 Tchaikovsky"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "rank": 1,
+          "conductor": "Claudio Abbado",
+          "orchestra": "Berliner Philharmoniker",
+          "soloists": [
+            "Martha Argerich"
+          ],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "449 816-2",
+          "recorded": "1994-12-08至1994-12-10，现场",
+          "venue": "Philharmonie, Großer Saal, Berlin, Germany",
+          "release_title": "Tchaikovsky: Piano Concerto No. 1; The Nutcracker Suite",
+          "why": "我将它排在Rana之前，是因为Orga对整体结构与戏剧推进的肯定，与Hulot对细腻乐句的肯定相互补足；这比只凭炫技或激情推荐更符合反复细听的目标。依据评论，它能帮助你追踪钢琴与乐团怎样共同塑造长段落，以及猛烈高潮和慢乐章柔细表达之间的关系；取舍是它带有强烈的现场推动力，而Rana的评论对录音细节另有更明确的赞誉。这是评论交叉判断，我未完整试听。",
+          "sources": [
+            {
+              "title": "Tchaikovsky Piano Concerto No. 1: its best recordings",
+              "url": "https://www.classical-music.com/features/recordings/tchaikovsky-piano-concerto-no-1",
+              "publication": "BBC Music Magazine",
+              "critic": "Claire Jackson",
+              "kind": "comparative survey",
+              "judgement": "比较Argerich的不同录音，认为1994年Abbado版本更胜一筹，肯定慢乐章的细致与终乐章的流动。"
+            },
+            {
+              "title": "Tchaikovsky: Piano Concerto No. 1; The Nutcracker Suite",
+              "url": "https://www.classical-music.com/reviews/orchestral/tchaikovsky-78",
+              "publication": "BBC Music Magazine",
+              "critic": "Ates Orga",
+              "kind": "review",
+              "judgement": "认为比Kondrashin现场版更连贯；Abbado塑造交响性结构，Argerich兼具诗意、幻想与强烈戏剧感。"
+            },
+            {
+              "title": "Abbado et Argerich, l’échange au plus haut niveau",
+              "url": "https://www.resmusica.com/2015/01/17/abbado-et-argerich-lechange-au-plus-haut-niveau/",
+              "publication": "ResMusica",
+              "critic": "Jean-Claude Hulot",
+              "kind": "review",
+              "judgement": "明确评价盒装中的1994年同一录音，突出乐句的极细致处理，尤其慢乐章开头。"
+            },
+            {
+              "title": "Tchaikovsky on Disc — Argerich录音条目",
+              "url": "https://www.tchaikovsky-research.net/files/tchaikovskydisc-2025-09.pdf",
+              "publication": "Tchaikovsky Research",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认1994年12月8至10日柏林爱乐大厅现场录音及DG 4498162发行。"
+            }
+          ],
+          "completeness_risk": "低：指定发行含三乐章完整协奏曲，属通行文本。Nicolas Economou只参与同专辑的双钢琴《胡桃夹子》改编，不是协奏曲独奏者；避免选择只收单乐章的选集。",
+          "spotify_queries": [
+            "Argerich Abbado Tchaikovsky 1994",
+            "Tchaikovsky Argerich Abbado Nutcracker"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 2,
+        "recording": "Osmo Vänskä / Minnesota Orchestra / Stephen Hough / Hyperion",
+        "why": "Levi与Pritchard都肯定现场推动力，而Levi还指出独奏与指挥关注建筑般的整体完整性，因此它是有解释价值的强个性备选。按评论推断，较快速度有助于追踪长段落的方向和华彩段的作用；排在Rana之后，是因为Levi也认为开头可能显得气促，庄严感有所牺牲。这是评论交叉判断，我未完整试听。",
+        "sources": [
+          {
+            "title": "Tchaikovsky: Piano Concertos Nos 1–3",
+            "url": "https://www.classical-music.com/reviews/orchestral/tchaikovsky-piano-concertos-nos-1-3",
+            "publication": "BBC Music Magazine",
+            "critic": "Erik Levi",
+            "kind": "review",
+            "judgement": "肯定整体结构意识、乐团的敏锐响应和温暖录音，但提醒第一协奏曲开头较快，可能欠缺庄严感。"
+          },
+          {
+            "title": "Tchaikovsky: The Three Piano Concertos, Concert Fantasia",
+            "url": "https://www.theguardian.com/music/2010/mar/21/tchaikovsky-piano-concertos-stephen-hough",
+            "publication": "The Observer",
+            "critic": "Stephen Pritchard",
+            "kind": "review",
+            "judgement": "肯定现场张力及Vänskä对Hough的支持。"
+          },
+          {
+            "title": "CDA67711/2 — 官方专辑页",
+            "url": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67711/2",
+            "publication": "Hyperion",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认目录号、演奏者和发行身份。"
+          },
+          {
+            "title": "CDA67711/2 — 原版说明册",
+            "url": "https://www.hyperion-records.co.uk/notes/67711-B.pdf",
+            "publication": "Hyperion",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认第一协奏曲录于2009年10月2至3日，地点为Minneapolis的Orchestra Hall。"
+          }
+        ],
+        "album": {
+          "id": "4GxW6ENI50Q5KlJfa1aGKJ",
+          "name": "Tchaikovsky: Piano Concertos Nos. 1, 2 & 3 etc. (Hyperion Romantic Piano Concerto 50)",
+          "release_date": "2010-04-01",
+          "artists": [
+            "Pyotr Ilyich Tchaikovsky",
+            "Stephen Hough",
+            "Minnesota Orchestra",
+            "Osmo Vänskä"
+          ],
+          "url": "https://open.spotify.com/album/4GxW6ENI50Q5KlJfa1aGKJ"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:7qVV00RIMkRV62N0THJT03",
+            "name": "Piano Concerto No. 1 in B-Flat Minor, Op. 23: I. Allegro non troppo e molto maestoso – Allegro con spirito",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 1151440,
+            "artists": [
+              "Pyotr Ilyich Tchaikovsky",
+              "Stephen Hough",
+              "Minnesota Orchestra",
+              "Osmo Vänskä"
+            ]
+          },
+          {
+            "uri": "spotify:track:00MFSxABY6uiLKdU5aSHrD",
+            "name": "Piano Concerto No. 1 in B-Flat Minor, Op. 23: II. Andantino semplice – Prestissimo – Tempo I",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 379733,
+            "artists": [
+              "Pyotr Ilyich Tchaikovsky",
+              "Stephen Hough",
+              "Minnesota Orchestra",
+              "Osmo Vänskä"
+            ]
+          },
+          {
+            "uri": "spotify:track:7xKgYtl6gqMBvt9rcuv8t4",
+            "name": "Piano Concerto No. 1 in B-Flat Minor, Op. 23: III. Allegro con fuoco – Molto meno mosso – Allegro vivo",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 405853,
+            "artists": [
+              "Pyotr Ilyich Tchaikovsky",
+              "Stephen Hough",
+              "Minnesota Orchestra",
+              "Osmo Vänskä"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Allegro non troppo e molto maestoso – Allegro con spirito",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Andantino semplice",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Allegro con fuoco",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          }
+        ],
+        "total_min": 32.3,
+        "match_reason": "该候选的独奏、指挥、乐团及Hyperion Romantic Piano Concerto第50卷发行身份均与指定录音吻合。第一碟第1至3轨依序构成Op. 23完整三乐章，总时长32:15；其余曲目不属于本作品。候选元数据未列录音日期，也未明确标注所用版本，不能仅凭曲名与时长确认第三版。",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Antonio Pappano / Orchestra dell’Accademia Nazionale di Santa Cecilia / Beatrice Rana / Warner Classics",
+          "status": "insufficient",
+          "failures": [],
+          "warnings": [
+            "not shown in Spotify metadata: ['Orchestra dell’Accademia Nazionale di Santa Cecilia']"
+          ],
+          "evidence": {
+            "verdict": "unknown",
+            "findings": "Warner Classics 确认 Rana、Pappano、Santa Cecilia 乐团、2015-11-27 发行日期及商品号，并直接链接到所选 Spotify 专辑，因此录音身份吻合，乐团元数据警报不构成冲突。Presto 曲目表列出三乐章依次为 21:20、6:47、6:52，合计 34:59，与所选第5–7轨的四舍五入时长吻合，支持三乐章齐全且顺序正确。上述来源未明确注明录音采用哪个修订版本，乐章名称和时长也不能证明内部段落毫无删节。音乐会采用的版本尚未确认，因此无法确认录音文本与现场演出版本一致，整体判定为 unknown。",
+            "sources": [
+              {
+                "title": "Warner Classics — Prokofiev: Piano Concerto No. 2 – Tchaikovsky: Piano Concerto No. 1",
+                "url": "https://www.warnerclassics.com/release/prokofiev-piano-concerto-no-2-tchaikovsky-piano-concerto-no-1"
+              },
+              {
+                "title": "Presto Music — Prokofiev & Tchaikovsky: Piano Concertos（演出者及完整曲目时长）",
+                "url": "https://www.prestomusic.com/classical/products/8078389--prokofiev-tchaikovsky-piano-concertos"
+              }
+            ]
+          }
+        },
+        {
+          "tier": "candidate",
+          "rank": 2,
+          "candidate": "Osmo Vänskä / Minnesota Orchestra / Stephen Hough / Hyperion",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null
+        }
+      ],
+      "last_try": "2026-10-14T20:55:07+00:00"
+    },
+    {
+      "order": 3,
+      "spec": {
+        "composer": "Antonín Dvořák",
+        "work": "The Noon Witch / Polednice（正午女巫），交响诗",
+        "key": "C major",
+        "catalogue_no": "Op. 108; B. 196",
+        "version": "1896年原管弦乐完整交响诗，连续演奏；音乐会页面未明确说明完整性或谱本。",
+        "movements": [
+          "Allegretto",
+          "Andante sostenuto e molto tranquillo",
+          "Allegro",
+          "Andante – Lento – Maestoso"
+        ],
+        "typical_duration_min": [
+          13,
+          16
+        ],
+        "version_notes": "以上为连续作品的四个主要段落，并非四个需要停顿的独立乐章。发行可以合为一轨或拆为四轨，末段包含结尾Maestoso；轨数不能用于判断完整性。本轮未核实到应作为另一常用演出版本处理的重大修订。",
+        "sources": [
+          {
+            "title": "Sylvia Jiang Plays Tchaikovsky — 官方节目",
+            "url": "https://aucklandphil.nz/concert/sylvia-jiang-plays-tchaikovsky/"
+          },
+          {
+            "title": "The Noon Witch, Op. 108, B196 — 作品资料",
+            "url": "https://www.antonin-dvorak.cz/en/work/the-noon-witch/"
+          },
+          {
+            "title": "Hong Kong Philharmonic — The Noon Witch节目册及段落名称",
+            "url": "https://www.hkphil.org/f/concert/5671/j2wk14_easterneurope_web_228.pdf"
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Sir Charles Mackerras",
+          "orchestra": "Czech Philharmonic Orchestra",
+          "soloists": [],
+          "label": "Supraphon",
+          "catalogue_no": "SU 4012-2",
+          "recorded": "2008-12-11至2008-12-12，现场录音",
+          "venue": "Rudolfinum, Prague",
+          "release_title": "Dvořák: Symphonic Poems",
+          "why": "综合乐评，我把它排在 Kubelík 之前，因为它更均衡地兼顾木管的个性、弦乐歌唱性与戏剧推进，适合反复追踪日常喧闹如何转为恐惧；Jan Smaczny 尤其肯定其表达弹性和录音。Brian Reinhart 对这首作品的直接比较也指出 Mackerras 的小号更干净、弦乐更动人，但女巫登场和随后的低音单簧管不及 Kubelík 阴森。这个取舍使它成为最合适的主听版本，同时保留向第二名深入比较的理由。",
+          "sources": [
+            {
+              "title": "Dvorak: The Water Goblin",
+              "url": "https://www.classical-music.com/reviews/orchestral/dvorak-water-goblin",
+              "publication": "BBC Music Magazine",
+              "critic": "Jan Smaczny",
+              "kind": "review",
+              "judgement": "在回顾多种录音后，认为 Mackerras 的表达灵活、戏剧感自然，录音出色，整套表现领先。"
+            },
+            {
+              "title": "Dvořák: Symphonic Poems — Mackerras, SU 4012-2",
+              "url": "https://www.musicweb-international.com/classrev/2010/June10/Dvorak_Mackerras_SU40122.htm",
+              "publication": "MusicWeb International",
+              "critic": "Brian Reinhart",
+              "kind": "review",
+              "judgement": "赞扬声部平衡、细节与结尾处理；在《午间女巫》中认为小号比 Kubelík 干净，但女巫登场及低音单簧管稍逊其阴森感。"
+            },
+            {
+              "title": "Dvorák — Symphonic Poems: awards and published review excerpts",
+              "url": "https://www.prestomusic.com/classical/products/7984485--dvorak-symphonic-poems",
+              "publication": "Presto Music；转引 Gramophone、Sunday Times 等",
+              "critic": null,
+              "kind": "award",
+              "judgement": "获2010年 Gramophone 管弦乐奖；所引评论肯定透明度与活力，Sunday Times 同时认为其弱化了故事较怪诞的一面。"
+            },
+            {
+              "title": "Polednice, Op. 108, B.196 — Czech Philharmonic, Mackerras",
+              "url": "https://www.supraphonline.cz/album/648-dvorak-symfonicke-basne-vodnik-polednice-zlaty-kolovrat-holo?trackId=10018",
+              "publication": "Supraphonline / Supraphon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认发行编号、演奏者、Rudolfinum录音地点、2008年12月完成录音及13:58的完整曲目。"
+            }
+          ],
+          "completeness_risk": "低：指定发行以单轨收录全曲，13:58；选择完整作品轨即可。",
+          "spotify_queries": [
+            "Dvorak Noon Witch Mackerras Czech Philharmonic",
+            "Mackerras Polednice Symphonic Poems 2010"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "MusicWeb International",
+            "Presto Music"
+          ]
+        },
+        {
+          "rank": 2,
+          "conductor": "Rafael Kubelík",
+          "orchestra": "Symphonieorchester des Bayerischen Rundfunks",
+          "soloists": [],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "469 366-2；数字版 E4693662",
+          "recorded": "1974-06",
+          "venue": "Residenz, Herkulessaal, Munich",
+          "release_title": "Dvořák: Slavonic Dances, Overtures & Symphonic Poems",
+          "why": "我把它放在 Harnoncourt 前，主要看重女巫登场时的骤变和低音单簧管的阴暗性格：Reinhart 在直接比较中认为，这两处比 Mackerras 更有震慑力，适合细听音色怎样改变同一故事的心理重量。它因此是第一名很有价值的对照，强烈性格也提供了反复琢磨的具体内容。代价是同一评论认为 Mackerras 的小号更整洁，若你首先想分辨声部衔接与细微表情，第一名更全面。",
+          "sources": [
+            {
+              "title": "Dvořák: Symphonic Poems — Mackerras compared with Kubelík",
+              "url": "https://www.musicweb-international.com/classrev/2010/June10/Dvorak_Mackerras_SU40122.htm",
+              "publication": "MusicWeb International",
+              "critic": "Brian Reinhart",
+              "kind": "review",
+              "judgement": "具体评判 Kubelík 的《午间女巫》：女巫出场更具冲击，低音单簧管更阴郁，但小号整洁度逊于 Mackerras。"
+            },
+            {
+              "title": "Dvorak — Slavonic Dances, Overtures & Symphonic Poems",
+              "url": "https://www.prestomusic.com/classical/products/7930336--dvorak-slavonic-dances-overtures-symphonic-poems",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认《午间女巫》为13:16，录于1974年6月慕尼黑Herkulessaal，并列出指挥、乐团与数字发行编号。"
+            },
+            {
+              "title": "DVOŘÁK: Slavonic Dances, Overtures, Symphonic Poems — Kubelik",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/dvoak-slavonic-dances-overt-kubelik-2695",
+              "publication": "Deutsche Grammophon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认DG Trio再版、演奏组合及对应4693662的发行身份。"
+            }
+          ],
+          "completeness_risk": "低：指定再版以单轨收录全曲，13:16；这是巴伐利亚广播交响乐团录音。",
+          "spotify_queries": [
+            "Dvorak Noonday Witch Kubelik Bavarian",
+            "Kubelik Mittagshexe 108",
+            "Kubelik Slavonic Dances Overtures Symphonic Poems"
+          ],
+          "professional_sources": [
+            "MusicWeb International"
+          ]
+        },
+        {
+          "rank": 3,
+          "conductor": "Nikolaus Harnoncourt",
+          "orchestra": "Royal Concertgebouw Orchestra",
+          "soloists": [],
+          "label": "Warner Classics；原录音发行厂牌 Teldec",
+          "catalogue_no": "2564 60221-2",
+          "recorded": "1998-12，现场录音",
+          "venue": "Concertgebouw, Amsterdam",
+          "release_title": "Dvořák: Symphonic Poems",
+          "why": "相较第四名 Rattle，我更推荐它作为细听音色对照的选择：Colin Clarke 特别赞扬天真的木管、锐利与幽灵般的弦乐之间的反差，Michael Cookson 则肯定高潮仍保有层次与情绪变化。你可以借此听清女巫出现前后的配器怎样一步步改变气氛。两位评论的保留程度不同：Cookson 对挣扎场面十分投入，Clarke 却希望追逐段再活跃一点，所以它的戏剧张力更偏阴森压迫，推进的紧迫感略逊前两名。",
+          "sources": [
+            {
+              "title": "Dvorak: Symphonic Poems — Harnoncourt",
+              "url": "https://www.musicweb-international.com/classrev/2006/Sept06/Dvorak_SymphonicPoems_2564602212.htm",
+              "publication": "MusicWeb International",
+              "critic": "Colin Clarke",
+              "kind": "review",
+              "judgement": "赞扬《午间女巫》的木管、弦乐对照及优秀录音，但认为描写争夺孩子的谐谑性段落可以更活跃。"
+            },
+            {
+              "title": "Dvořák: Symphonic Poems — Warner 2564 60221-2",
+              "url": "https://www.musicweb-international.com/classrev/2006/May06/Dvorak_Symphonic_poems_2564602212.htm",
+              "publication": "MusicWeb International",
+              "critic": "Michael Cookson",
+              "kind": "review",
+              "judgement": "认为演奏色彩丰富、情绪转换鲜活，高潮不拥挤；特别肯定《午间女巫》的挣扎场面与女巫胜利的结尾。"
+            },
+            {
+              "title": "Dvorak — Symphonic Poems",
+              "url": "https://www.prestomusic.com/classical/products/7943052--dvorak-symphonic-poems",
+              "publication": "Presto Music；含 Gramophone 评论节录",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认Warner发行编号及《午间女巫》四段分轨；所引Gramophone评论肯定对细部配器的关注。"
+            },
+            {
+              "title": "Dvorak Symphonic Poems — Harnoncourt",
+              "url": "https://www.musicweb-international.com/classrev/2003/Aug03/Dvorak_Harnoncourt.htm",
+              "publication": "MusicWeb International",
+              "critic": "Terry Barfoot",
+              "kind": "review",
+              "judgement": "认为两首较短作品尤其有说服力，肯定Teldec录音的丰富与敏感；同时列明本曲1998年12月的录音身份。"
+            }
+          ],
+          "completeness_risk": "分轨误选风险：全曲约14:15，必须连续播放四轨；单独的Allegretto只有5:52，并非完整作品。",
+          "spotify_queries": [
+            "Dvorak Noon Witch Harnoncourt Concertgebouw",
+            "Harnoncourt Polednice Symphonic Poems"
+          ],
+          "professional_sources": [
+            "MusicWeb International"
+          ]
+        },
+        {
+          "rank": 4,
+          "conductor": "Sir Simon Rattle",
+          "orchestra": "Berliner Philharmoniker",
+          "soloists": [],
+          "label": "EMI Classics；现由Warner Classics发行",
+          "catalogue_no": "5580192；原完整编号7243 5 58019 2 0",
+          "recorded": "2004，现场录音",
+          "venue": "Philharmonie, Berlin",
+          "release_title": "Dvořák: Tone Poems",
+          "why": "它适合听德沃夏克配器的丰满程度和乐队层次：John Phillips 肯定录音丰富、细节充足，而BBC Music Magazine将整套选为管弦乐推荐。评论分歧恰好解释了它为何排第四：BBC的高度评价之外，Phillips认为厚暖音响软化了这些故事的残酷，因此我更优先推荐前三名的角色反差。若你喜欢通过丰润音色进入作品，这仍是值得反复听的另一种解释，只是声音之美可能比民间故事的棱角更先吸引注意。",
+          "sources": [
+            {
+              "title": "Dvořák: Tone Poems — Rattle",
+              "url": "https://www.musicweb-international.com/classRev/2005/Aug05/Dvorak_Tone_Poems_Rattle_5580192.htm",
+              "publication": "MusicWeb International",
+              "critic": "John Phillips",
+              "kind": "review",
+              "judgement": "比较多种录音后赞扬EMI声音丰富、细节出色，但认为柏林乐团的厚暖风格过度柔化故事的阴暗性；确认本曲13:32及录音地点。"
+            },
+            {
+              "title": "Dvorák — Tone Poems: BBC Music Magazine Orchestral Choice",
+              "url": "https://www.prestomusic.com/classical/products/7937642--dvorak-tone-poems",
+              "publication": "Presto Music；转引BBC Music Magazine",
+              "critic": null,
+              "kind": "award",
+              "judgement": "记载2005年8月BBC Music Magazine管弦乐推荐，并引述其认为整套演绎树立了新标准的评价。"
+            }
+          ],
+          "completeness_risk": "低：指定发行的《午间女巫》为13:32完整作品；专辑分为两张CD不表示本曲被分割或删节。",
+          "spotify_queries": [
+            "Dvorak Noon Witch Rattle Berlin",
+            "Rattle Dvorak Tone Poems 2005"
+          ],
+          "professional_sources": [
+            "MusicWeb International",
+            "Presto Music"
+          ]
+        }
+      ],
+      "leads": [],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 2,
+        "recording": "Rafael Kubelík / Symphonieorchester des Bayerischen Rundfunks / Deutsche Grammophon",
+        "why": "我把它放在 Harnoncourt 前，主要看重女巫登场时的骤变和低音单簧管的阴暗性格：Reinhart 在直接比较中认为，这两处比 Mackerras 更有震慑力，适合细听音色怎样改变同一故事的心理重量。它因此是第一名很有价值的对照，强烈性格也提供了反复琢磨的具体内容。代价是同一评论认为 Mackerras 的小号更整洁，若你首先想分辨声部衔接与细微表情，第一名更全面。",
+        "sources": [
+          {
+            "title": "Dvořák: Symphonic Poems — Mackerras compared with Kubelík",
+            "url": "https://www.musicweb-international.com/classrev/2010/June10/Dvorak_Mackerras_SU40122.htm",
+            "publication": "MusicWeb International",
+            "critic": "Brian Reinhart",
+            "kind": "review",
+            "judgement": "具体评判 Kubelík 的《午间女巫》：女巫出场更具冲击，低音单簧管更阴郁，但小号整洁度逊于 Mackerras。"
+          },
+          {
+            "title": "Dvorak — Slavonic Dances, Overtures & Symphonic Poems",
+            "url": "https://www.prestomusic.com/classical/products/7930336--dvorak-slavonic-dances-overtures-symphonic-poems",
+            "publication": "Presto Music",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认《午间女巫》为13:16，录于1974年6月慕尼黑Herkulessaal，并列出指挥、乐团与数字发行编号。"
+          },
+          {
+            "title": "DVOŘÁK: Slavonic Dances, Overtures, Symphonic Poems — Kubelik",
+            "url": "https://www.deutschegrammophon.com/en/catalogue/products/dvoak-slavonic-dances-overt-kubelik-2695",
+            "publication": "Deutsche Grammophon",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认DG Trio再版、演奏组合及对应4693662的发行身份。"
+          }
+        ],
+        "accepted_under": "owner-standard-20261006",
+        "album": {
+          "id": "2yZ8RL6Eqc1DyLmYRQjzkq",
+          "name": "Dvorák: Slavonic Dances op. 46 & op. 72; Overtures and Symphonic Poems",
+          "release_date": "2002-01-01",
+          "artists": [
+            "Antonín Dvořák",
+            "Bavarian Radio Symphony Orchestra",
+            "Rafael Kubelík"
+          ],
+          "url": "https://open.spotify.com/album/2yZ8RL6Eqc1DyLmYRQjzkq"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:6WZbUa3fRp6YmrcLEmJ8M9",
+            "name": "The Noonday Witch, Op. 108, B. 196",
+            "disc": 3,
+            "track": 1,
+            "duration_ms": 796000,
+            "artists": [
+              "Antonín Dvořák",
+              "Bavarian Radio Symphony Orchestra",
+              "Rafael Kubelík"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Allegretto",
+            "tracks": [
+              [
+                3,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Andante sostenuto e molto tranquillo",
+            "tracks": [
+              [
+                3,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Allegro",
+            "tracks": [
+              [
+                3,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Andante – Lento – Maestoso",
+            "tracks": [
+              [
+                3,
+                1
+              ]
+            ]
+          }
+        ],
+        "total_min": 13.3,
+        "match_reason": "依据所给资料，此专辑的标题、指挥、乐团及13:16时长均与指定再版吻合。Bavarian Radio Symphony Orchestra即Symphonieorchester des Bayerischen Rundfunks。第3碟第1轨《The Noonday Witch, Op. 108, B. 196》连续收录完整作品，涵盖四个主要段落及结尾Maestoso。候选资料未显示厂牌、录音日期或场地；2002-01-01是发行日期。",
+        "warnings": [
+          "coverage map does not account for each selected track exactly once",
+          "not shown in Spotify metadata: ['Symphonieorchester des Bayerischen Rundfunks']"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "DG发行资料与Presto曲目表共同确认，这是Kubelík指挥巴伐利亚广播交响乐团、1974年6月在慕尼黑Herkulessaal录制的版本，对应4693662／E4693662；Spotify的Bavarian Radio Symphony Orchestra是该乐团的英文名称。所选第3碟第1轨对应完整《正午女巫》Op.108、B.196，目录时长13:16，与13.3分钟的四舍五入值吻合，未见组曲、节选或删节标记。四个主要段落按原顺序连续包含于这一轨，包括末段的Maestoso结尾，因此该轨只需映射一次，自动覆盖警告不构成缺段证据。音乐会官方页面没有说明谱本或完整性，现场版本无法据此比较，但这不构成录音版本冲突。",
+          "sources": [
+            {
+              "title": "Deutsche Grammophon — DVOŘÁK Slavonic Dances Overt. Kubelik",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/dvoak-slavonic-dances-overt-kubelik-2695"
+            },
+            {
+              "title": "Presto Music — Dvorak: Slavonic Dances, Overtures & Symphonic Poems, E4693662",
+              "url": "https://www.prestomusic.com/classical/products/7930336--dvorak-slavonic-dances-overtures-symphonic-poems"
+            },
+            {
+              "title": "MusicWeb International — Dvořák: Symphonic Poems, Brian Reinhart",
+              "url": "https://www.musicweb-international.com/classrev/2010/June10/Dvorak_Mackerras_SU40122.htm"
+            },
+            {
+              "title": "Auckland Philharmonia — Sylvia Jiang Plays Tchaikovsky",
+              "url": "https://aucklandphil.nz/concert/sylvia-jiang-plays-tchaikovsky/"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "lead",
+          "rank": 1,
+          "candidate": "Nikolaus Harnoncourt / Royal Concertgebouw Orchestra / Teldec",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "unverified lead (录音身份及完整性已核实；本轮未直接核实第二家专业刊物对同一录音的评价。): must be confirmed from a cited source"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "该发行对应所需的Harnoncourt／Royal Concertgebouw Orchestra录音：官方唱片目录确认Teldec 3984244872，Warner曲目表确认1998年12月于阿姆斯特丹Concertgebouw现场录制。所选第5–8轨完整且顺序正确；同目录号数字发行列出的时长为5:52、3:38、2:07、2:38，合计14:15，与所给分钟数相符。发行资料将其列为完整的Op.108、B.196，并无另版或节选标示；末轨标题简写为“Andante”不表示删去后续结尾，四轨应连续播放。缺少第二家专业评论影响演绎评价的佐证，不影响此次录音身份与选轨核验。",
+            "sources": [
+              {
+                "title": "Nikolaus Harnoncourt官方唱片目录：Dvořák Symphony No. 8",
+                "url": "https://www.harnoncourt.info/en/dvoak-symphony-no-8-4/"
+              },
+              {
+                "title": "Warner Classics：Complete Teldec Recordings官方曲目表，CD 40",
+                "url": "https://www.warnerclassics.com/sites/default/files/2026-02/Harnoncourt%20Concertgebouw%20-%20Complete%20Teldec%2042CD%20-%20Tracklist.pdf"
+              },
+              {
+                "title": "Presto Music：3984244872数字发行及完整曲目时长",
+                "url": "https://www.prestomusic.com/classical/products/7943050--dvo-ak-symphony-no-8-in-g-major-op-88-etc"
+              }
+            ]
+          }
+        }
+      ],
+      "last_try": "2026-10-14T20:57:16+00:00",
+      "recompare": {
+        "standard": "owner-standard-20261006",
+        "at": "2026-10-21T04:09:50+00:00",
+        "previous": {
+          "recording": "Nikolaus Harnoncourt / Royal Concertgebouw Orchestra / Teldec",
+          "album": "6msnjgHQTU8duziwV6mPYC",
+          "why": "Clements肯定这次演奏的鲜明描绘，值得进一步核查其对白与叙事效果。它可作为Mackerras之外的预听线索，但目前缺少第二家专业评论的直接核验，不能建立可靠的优劣排序。我未完整试听。"
+        },
+        "attempts": [
+          {
+            "rank": 1,
+            "candidate": "Sir Charles Mackerras / Czech Philharmonic Orchestra / Supraphon",
+            "status": "reject",
+            "failures": [
+              "this recording was not found among the expanded Spotify results"
+            ],
+            "warnings": null
+          },
+          {
+            "rank": 2,
+            "candidate": "Rafael Kubelík / Symphonieorchester des Bayerischen Rundfunks / Deutsche Grammophon",
+            "status": "pass",
+            "failures": [],
+            "warnings": [
+              "coverage map does not account for each selected track exactly once",
+              "not shown in Spotify metadata: ['Symphonieorchester des Bayerischen Rundfunks']"
+            ]
+          }
+        ],
+        "outcome": "replaced"
+      }
+    },
+    {
+      "order": 4,
+      "spec": {
+        "composer": "Leoš Janáček",
+        "work": "Taras Bulba（塔拉斯·布尔巴），管弦乐狂想曲",
+        "key": null,
+        "catalogue_no": "JW VI/15",
+        "version": "三乐章完整管弦乐狂想曲；预听暂采用1918年定稿的通行演出文本。音乐会未注明所用版本或校订本。",
+        "movements": [
+          "The Death of Andrij",
+          "The Death of Ostap",
+          "The Prophecy and Death of Taras Bulba"
+        ],
+        "typical_duration_min": [
+          21,
+          26
+        ],
+        "version_notes": "1915年初稿与1918年定稿存在内容差异；Janáček基金会将1918年3月29日列为最终版本完成日。本轮无法核实现场采用的印刷校订本。三乐章必须齐全；较慢的约25分钟演奏不自动意味着另一个版本。",
+        "sources": [
+          {
+            "title": "Sylvia Jiang Plays Tchaikovsky — 官方节目",
+            "url": "https://aucklandphil.nz/concert/sylvia-jiang-plays-tchaikovsky/"
+          },
+          {
+            "title": "Taras Bulba — Janáček基金会作品资料",
+            "url": "https://janacek-nadace.cz/dilo-leose-janacka/dila/taras-bulba/"
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Rafael Kubelík",
+          "orchestra": "Symphonieorchester des Bayerischen Rundfunks",
+          "soloists": [],
+          "label": "Deutsche Grammophon / Eloquence",
+          "catalogue_no": "480 0643",
+          "recorded": "1970-05",
+          "venue": "Herkulessaal, Residenz, Munich, Germany",
+          "release_title": "Janáček: Sinfonietta; Taras Bulba; Concertino",
+          "why": "Blain的比较综述认为它在诠释上紧追Ančerl，而声音更温暖、平衡更自然；据你的细节优先原则，我因此将它排在Ančerl之前。按该评论推断，它能把爱情、暴力和末尾异象的转折连成有方向的悲剧，但取舍是Ančerl仍是Blain的整体首选。这是评论交叉后的排序，我未完整试听。",
+          "sources": [
+            {
+              "title": "Janáček's Taras Bulba: its best recordings",
+              "url": "https://www.classical-music.com/features/recordings/janacek-taras-bulba-2",
+              "publication": "BBC Music Magazine",
+              "critic": "Terry Blain",
+              "kind": "comparative survey",
+              "judgement": "认为诠释紧追Ančerl，声音更温暖自然；突出爱情音乐的悲剧意味与终曲的凶烈。"
+            },
+            {
+              "title": "More Trumpets For Janacek",
+              "url": "https://www.washingtonpost.com/archive/entertainment/books/1978/08/27/more-trumpets-for-janacek/7fbfcaeb-3080-48a8-ad28-5c6e34fc0a0f/",
+              "publication": "The Washington Post",
+              "critic": "Richard Freed",
+              "kind": "review",
+              "judgement": "认可Kubelík，但更推崇Košler。"
+            },
+            {
+              "title": "Building a Library — Taras Bulba，2005年4月9日",
+              "url": "https://downloads.bbc.co.uk/radio3/classical/cdreview/bal1214.pdf",
+              "publication": "BBC Radio 3",
+              "critic": "Jonathan Swain",
+              "kind": "comparative survey",
+              "judgement": "将同一1970年录音列为另一个推荐，首选则为Ančerl；档案未保存具体理由。"
+            },
+            {
+              "title": "Janáček: Sinfonietta; Taras Bulba; Concertino",
+              "url": "https://www.eloquenceclassics.com/releases-archive/janacek-sinfonietta-taras-bulba-concertino/",
+              "publication": "Eloquence Classics",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认4800643、指挥、乐团及曲目；不采用页面宣传或转载评论作为排名证据。"
+            },
+            {
+              "title": "Janáček — Eloquence 4800643录音资料",
+              "url": "https://www.musicweb-international.com/classrev/2009/sept09/Janacek_4800643.htm",
+              "publication": "MusicWeb International",
+              "critic": "Brian Brinkley",
+              "kind": "identity",
+              "judgement": "仅用于核对1970年5月Herkulessaal录音；BBC杂志综述所写1971年与此不同，BBC广播档案亦确认1970年。"
+            }
+          ],
+          "completeness_risk": "低：三乐章齐全，约22分30秒。Rudolf Firkušný只参与同专辑的Concertino，不是Taras Bulba独奏者；不要把1971年Concertino录音日期套用于本曲。",
+          "spotify_queries": [
+            "Janacek Taras Bulba Kubelik",
+            "Kubelik Janacek Sinfonietta Taras Bulba Concertino"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "BBC Radio 3"
+          ]
+        },
+        {
+          "rank": 2,
+          "conductor": "Karel Ančerl",
+          "orchestra": "Czech Philharmonic Orchestra",
+          "soloists": [],
+          "label": "Supraphon",
+          "catalogue_no": "SU 3667-2 911",
+          "recorded": "1961-05-22至1961-05-24",
+          "venue": "Dvořák Hall, Rudolfinum, Prague, Czech Republic",
+          "release_title": "Ančerl Gold Edition, Vol. 7: Janáček — Glagolitic Mass; Taras Bulba",
+          "why": "Blain将它视为整体首选，特别肯定持续张力和锐利节奏；它的价值在于让你追踪短动机怎样积累成不可逆的戏剧压力。它排在Kubelík之后，是因为同一综述指出声音偏干、终结高潮略尖，反复辨认声部和色彩时需要接受这一代价。这是评论交叉判断，我未完整试听。",
+          "sources": [
+            {
+              "title": "Janáček's Taras Bulba: its best recordings",
+              "url": "https://www.classical-music.com/features/recordings/janacek-taras-bulba-2",
+              "publication": "BBC Music Magazine",
+              "critic": "Terry Blain",
+              "kind": "comparative survey",
+              "judgement": "整体首选；赞扬持续张力和节奏锋芒，同时指出声音偏干、高潮略尖。"
+            },
+            {
+              "title": "More Trumpets For Janacek",
+              "url": "https://www.washingtonpost.com/archive/entertainment/books/1978/08/27/more-trumpets-for-janacek/7fbfcaeb-3080-48a8-ad28-5c6e34fc0a0f/",
+              "publication": "The Washington Post",
+              "critic": "Richard Freed",
+              "kind": "review",
+              "judgement": "认为Ančerl比Kubelík更宏伟，仍首推Košler。"
+            },
+            {
+              "title": "Building a Library — Taras Bulba，2005年4月9日",
+              "url": "https://downloads.bbc.co.uk/radio3/classical/cdreview/bal1214.pdf",
+              "publication": "BBC Radio 3",
+              "critic": "Jonathan Swain",
+              "kind": "comparative survey",
+              "judgement": "列1961年Ančerl录音为首选，明确对应SU3667-2；档案未保存具体理由。"
+            },
+            {
+              "title": "Janáček Glagolitic Mass; Taras Bulba — SU3667-2录音资料",
+              "url": "https://musicweb-international.com/classRev/2004/Mar04/glagolitic_taras.htm",
+              "publication": "MusicWeb International",
+              "critic": "Robert Hugill",
+              "kind": "identity",
+              "judgement": "仅用于核对本曲1961年5月22至24日录音、场馆与发行号；不计入专业双刊门槛。"
+            }
+          ],
+          "completeness_risk": "低：三乐章完整录音。专辑的Glagolitic Mass录于1963年，其歌手、合唱团及具名管风琴独奏者不应误填为Taras Bulba的独奏阵容。",
+          "spotify_queries": [
+            "Ancerl Taras Bulba Glagolitic Mass",
+            "Ancerl Gold Edition 7 Janacek"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "BBC Radio 3"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "José Serebrier",
+          "orchestra": "Czech State Philharmonic, Brno",
+          "soloists": [],
+          "label": "Reference Recordings",
+          "catalogue_no": "RR-2103",
+          "recorded": "1995",
+          "venue": "Brno, Czech Republic；具体录音场馆未核实",
+          "release_title": "Janáček: Orchestral Works",
+          "why": "Blain特别肯定其空间层次、内声部可闻性和终乐章各段之间的连接，因此它是与你的标准高度相关的线索。按该比较评论推断，它有助于从音色与配器听懂段落关系，代价是持续紧张感不及Ančerl。我未完整试听，也未核实第二家对本曲录音的专业评价，故不排名。",
+          "sources": [
+            {
+              "title": "Janáček's Taras Bulba: its best recordings",
+              "url": "https://www.classical-music.com/features/recordings/janacek-taras-bulba-2",
+              "publication": "BBC Music Magazine",
+              "critic": "Terry Blain",
+              "kind": "comparative survey",
+              "judgement": "赞誉录音层次与配器透明度、终曲衔接；认为持续强度仍不及Ančerl。"
+            },
+            {
+              "title": "Janáček: Orchestral Works — RR-2103",
+              "url": "https://referencerecordings.com/recording/janacek-orchestral-works/",
+              "publication": "Reference Recordings",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认RR-2103合辑、乐团与指挥身份；2001年是该合辑发行年份，不能替代本曲录音年份。"
+            }
+          ],
+          "completeness_risk": "低：指定发行含Taras Bulba三乐章；务必选全三轨。具体场馆仍未核实。",
+          "spotify_queries": [
+            "Serebrier Taras Bulba Brno",
+            "Janacek Orchestral Works Serebrier Reference"
+          ],
+          "what_is_unverified": "缺第二家针对本曲同一录音的专业评价直接核验，以及具体录音场馆；BBC综述和唱片公司页面不能合计为两家专业评论。"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 2,
+        "recording": "Karel Ančerl / Czech Philharmonic Orchestra / Supraphon",
+        "why": "Blain将它视为整体首选，特别肯定持续张力和锐利节奏；它的价值在于让你追踪短动机怎样积累成不可逆的戏剧压力。它排在Kubelík之后，是因为同一综述指出声音偏干、终结高潮略尖，反复辨认声部和色彩时需要接受这一代价。这是评论交叉判断，我未完整试听。",
+        "sources": [
+          {
+            "title": "Janáček's Taras Bulba: its best recordings",
+            "url": "https://www.classical-music.com/features/recordings/janacek-taras-bulba-2",
+            "publication": "BBC Music Magazine",
+            "critic": "Terry Blain",
+            "kind": "comparative survey",
+            "judgement": "整体首选；赞扬持续张力和节奏锋芒，同时指出声音偏干、高潮略尖。"
+          },
+          {
+            "title": "More Trumpets For Janacek",
+            "url": "https://www.washingtonpost.com/archive/entertainment/books/1978/08/27/more-trumpets-for-janacek/7fbfcaeb-3080-48a8-ad28-5c6e34fc0a0f/",
+            "publication": "The Washington Post",
+            "critic": "Richard Freed",
+            "kind": "review",
+            "judgement": "认为Ančerl比Kubelík更宏伟，仍首推Košler。"
+          },
+          {
+            "title": "Building a Library — Taras Bulba，2005年4月9日",
+            "url": "https://downloads.bbc.co.uk/radio3/classical/cdreview/bal1214.pdf",
+            "publication": "BBC Radio 3",
+            "critic": "Jonathan Swain",
+            "kind": "comparative survey",
+            "judgement": "列1961年Ančerl录音为首选，明确对应SU3667-2；档案未保存具体理由。"
+          },
+          {
+            "title": "Janáček Glagolitic Mass; Taras Bulba — SU3667-2录音资料",
+            "url": "https://musicweb-international.com/classRev/2004/Mar04/glagolitic_taras.htm",
+            "publication": "MusicWeb International",
+            "critic": "Robert Hugill",
+            "kind": "identity",
+            "judgement": "仅用于核对本曲1961年5月22至24日录音、场馆与发行号；不计入专业双刊门槛。"
+          }
+        ],
+        "album": {
+          "id": "429jHqzp9IvEX6pOuN4ZZc",
+          "name": "Ančerl Gold Edition 7. Janáček: Glagolitic Mass, Taras Bulba",
+          "release_date": "2002-09-02",
+          "artists": [
+            "Leoš Janáček",
+            "Karel Ančerl",
+            "Czech Philharmonic"
+          ],
+          "url": "https://open.spotify.com/album/429jHqzp9IvEX6pOuN4ZZc"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:0wV3yZ5qPUu9wJS5w9b90u",
+            "name": "Taras Bulba, JW VI/15: I. The Death of Andrei",
+            "disc": 1,
+            "track": 9,
+            "duration_ms": 522306,
+            "artists": [
+              "Leoš Janáček",
+              "Czech Philharmonic",
+              "Karel Ančerl"
+            ]
+          },
+          {
+            "uri": "spotify:track:1mnRj0urOtBiMbkis4hwe9",
+            "name": "Taras Bulba, JW VI/15: II. The Death of Ostap",
+            "disc": 1,
+            "track": 10,
+            "duration_ms": 308280,
+            "artists": [
+              "Leoš Janáček",
+              "Czech Philharmonic",
+              "Karel Ančerl"
+            ]
+          },
+          {
+            "uri": "spotify:track:7s0cLBsVAWzIlkVAQbCmxN",
+            "name": "Taras Bulba, JW VI/15: III. The Prophecy and Death of Taras Bulba",
+            "disc": 1,
+            "track": 11,
+            "duration_ms": 513039,
+            "artists": [
+              "Leoš Janáček",
+              "Czech Philharmonic",
+              "Karel Ančerl"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "The Death of Andrij",
+            "tracks": [
+              [
+                1,
+                9
+              ]
+            ]
+          },
+          {
+            "section": "The Death of Ostap",
+            "tracks": [
+              [
+                1,
+                10
+              ]
+            ]
+          },
+          {
+            "section": "The Prophecy and Death of Taras Bulba",
+            "tracks": [
+              [
+                1,
+                11
+              ]
+            ]
+          }
+        ],
+        "total_min": 22.4,
+        "match_reason": "Ančerl Gold Edition第7卷与指定发行相符，指挥及乐团均匹配。第9至11轨按顺序完整覆盖三乐章，总时长22:23；Andrei是Andrij的异译。2002-09-02为发行日期，不是录音日期。排除第1至8轨的Glagolitic Mass及其声乐、合唱和管风琴演出者；候选元数据未注明具体校订本。",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Rafael Kubelík / Symphonieorchester des Bayerischen Rundfunks / Deutsche Grammophon / Eloquence",
+          "status": "insufficient",
+          "failures": [],
+          "warnings": [
+            "not shown in Spotify metadata: ['Symphonieorchester des Bayerischen Rundfunks']"
+          ],
+          "evidence": {
+            "verdict": "unknown",
+            "findings": "录音身份可以确认：Spotify的Kubelík／Bavarian Radio Symphony Orchestra对应Eloquence 4800643所收1970年5月慕尼黑Herkulessaal录音，乐团官网证明英文名与Symphonieorchester des Bayerischen Rundfunks指同一乐团。所选第6–8轨依次为三个指定乐章，时长8:16、5:03、8:58，合计22:17，与同录音的发行曲目一致，支持三乐章齐全且顺序正确。MusicWeb标注作品年代为1915/1918，基金会确认1918年定稿，但这些资料未明确该录音使用的版本或校订本，时长也不能单独证明版本。因此录音身份和乐章选择已核实，与现场演出版本是否完全一致仍无法确认。",
+            "sources": [
+              {
+                "title": "Eloquence Classics — Janacek: Sinfonietta; Taras Bulba; Concertino",
+                "url": "https://www.eloquenceclassics.com/releases-archive/janacek-sinfonietta-taras-bulba-concertino/"
+              },
+              {
+                "title": "MusicWeb International — Janacek 4800643录音资料及评论",
+                "url": "https://www.musicweb-international.com/classrev/2009/Sept09/Janacek_4800643.htm"
+              },
+              {
+                "title": "Bavarian Radio Symphony Orchestra — 官方乐团简介",
+                "url": "https://www.brso.de/wp-content/uploads/sites/2/brso-biography-2025-650-words-4.pdf"
+              },
+              {
+                "title": "Apple Music Classical — Kubelík《Taras Bulba》三乐章及准确时长",
+                "url": "https://classical.music.apple.com/us/recording/leos-janacek-1854-pp35-1452331643"
+              },
+              {
+                "title": "Janáček基金会 — Taras Bulba作品资料",
+                "url": "https://janacek-nadace.cz/dilo-leose-janacka/dila/taras-bulba/"
+              }
+            ]
+          }
+        },
+        {
+          "tier": "candidate",
+          "rank": 2,
+          "candidate": "Karel Ančerl / Czech Philharmonic Orchestra / Supraphon",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null
+        }
+      ],
+      "last_try": "2026-10-14T20:58:57+00:00"
+    }
+  ],
+  "matched_at": "2026-10-21T05:02:11+00:00"
+}

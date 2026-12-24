@@ -1,0 +1,509 @@
+{
+  "concert_id": "2027-02-25-inextinguishable",
+  "files": {
+    "research.md": {
+      "source_sha256": "923820b5297ad17a9c687d332b68a04d0159984f6773ab3168af4e7a3dbaa20f",
+      "blocks": [
+        {
+          "source_sha256": "33693fe4577718cef3985d79ac0bc22f0f2fbf257516792a8d998d809d3c15e1",
+          "source": "## 1. 罗西尼《贼鹊》序曲 · Gioachino Rossini — The Thieving Magpie: Overture",
+          "text": "## 1. Gioachino Rossini — The Thieving Magpie: Overture"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "51c3af6b6b83976285af79c5ec83f6830d4a0dcce1c913741b941ab35da41539",
+          "source": "1817年的罗西尼（Gioachino Rossini），才二十五岁，却已经像一阵旋风，卷过意大利的歌剧院。前一年，他交出了《塞维利亚的理发师》（Il barbiere di Siviglia）和《奥赛罗》（Otello）；这一年，先在罗马上演《灰姑娘》（La Cenerentola），再到米兰创作《贼鹊》（La gazza ladra），随后又奔向那不勒斯。对他来说，创作与旅行、排练、歌手的声音和剧院的期限，几乎是同一件事情。[1]",
+          "text": "In 1817, Gioachino Rossini was only twenty-five, yet had already swept through Italy’s opera houses like a whirlwind. The previous year brought Il barbiere di Siviglia and Otello; this year began with La Cenerentola in Rome, followed by La gazza ladra in Milan, before he hurried on to Naples. For him, composition was almost inseparable from travel, rehearsal, singers’ voices and theatre deadlines.[1]"
+        },
+        {
+          "source_sha256": "98d5a69c1a1c4ce6c1cfa2d5287c1cb18d3cb7ceb162fb6b425c6d4b782e76de",
+          "source": "我们容易记住罗西尼的机智，记住那些越跑越快、令人忍不住微笑的音乐。但《贼鹊》诞生时，他正在拓宽自己的戏剧世界：喜剧人物仍然在场，真正的恐惧却也走了进来。他把熟练的歌唱艺术、越来越大胆的配器（orchestration），以及大型场面的组织能力，都带进了这部作品。灿烂的表面之下，已经有了更沉重的分量。[2]",
+          "text": "We readily remember Rossini’s wit and those ever-accelerating pieces that make it hard not to smile. But with La gazza ladra he was broadening his dramatic world: comic characters remained, while real fear entered too. He brought accomplished vocal writing, increasingly bold orchestration and the organisation of large scenes into the work. Beneath its brilliant surface lay a heavier weight.[2]"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and compositional background"
+        },
+        {
+          "source_sha256": "7eab682bcf46ad8dfdbd157a26077348c15fe78b9b151cd4b24ecf30020c6c89",
+          "source": "《贼鹊》是米兰斯卡拉歌剧院（Teatro alla Scala）委约的作品，1817年5月31日首演。剧作家焦万尼·盖拉尔迪尼（Giovanni Gherardini）根据法国戏剧编写脚本，故事围绕一件小得不能再小的东西展开：一把失踪的银匙。[3]",
+          "text": "Commissioned by Milan’s Teatro alla Scala, La gazza ladra premiered on 31 May 1817. Giovanni Gherardini based his libretto on a French play; the story turns on the smallest imaginable object, a missing silver spoon.[3]"
+        },
+        {
+          "source_sha256": "8cf1047f5d8007a25aa02f5c7c40fadc041d10871d3417d1cae6c6b78b8c0115",
+          "source": "女仆妮内塔（Ninetta）为了帮助逃亡的父亲，卖掉了父亲的银餐具。偏偏主人家的银匙也不见了，而两家的姓名缩写恰好相同。钱、餐具、她不能说出的秘密，迅速被拼成一份看似严密的罪证。再加上一位怀着报复之心的地方官，年轻姑娘竟被推向死刑。最后，人们在钟楼里的鸟巢中找到失物：偷东西的是喜鹊。[3]",
+          "text": "To help her fugitive father, the maid Ninetta sells his silver cutlery. Unfortunately, her employers’ silver spoon has also disappeared, and the two families share the same initials. Money, cutlery and a secret she cannot disclose are swiftly assembled into apparently watertight evidence. With a vengeful local official involved, the young woman faces execution. At last the missing objects are found in a nest in the bell tower: the thief is a magpie.[3]"
+        },
+        {
+          "source_sha256": "9cb68c83ab62ef7de5a09265b245c095055c7dda74c4c9fe9b04882b312f803a",
+          "source": "这便是半正歌剧（opera semiseria）的特殊世界：乡村生活、年轻人的爱情和诙谐人物，与牢狱、权力和死亡威胁并肩存在。故事发生在普通人身上，危险却一点也不轻。序曲（overture）里那种军队般的威严与活泼的歌唱，因此有了更深的意味：它们属于同一个世界，也可能在下一刻互相冲撞。[2][4]",
+          "text": "This is the distinctive world of opera semiseria: village life, young love and comic characters coexist with prison, authority and threatened death. Ordinary people face dangers that are anything but trivial. The overture’s military grandeur and lively singing therefore carry deeper meaning: they belong to the same world and may collide at any moment.[2][4]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "df75c7d68905bcaee41c25b215a0f02686103a45f12ea912cc0dd38031679441",
+          "source": "罗西尼后来讲过一段极有画面感的赶稿经历。《贼鹊》即将首演，序曲还没有写完，剧院管理者索性把他关进房间，安排四名舞台工看守。他写完一页，纸就从窗户递向下面等候的抄谱员，立刻变成乐队的分谱。故事最后还带着他的招牌幽默：工人接到的命令是，如果没有乐谱可扔，就把作曲家扔出去。[4]",
+          "text": "Rossini later told a vivid story of writing against the clock. As the premiere approached, the overture was still unfinished, so the theatre management locked him in a room with four stagehands guarding him. Each completed page went through the window to waiting copyists below and straight into orchestral parts. The ending carries his trademark humour: the workers’ orders were that, if there were no score to throw out, they should throw out the composer.[4]"
+        },
+        {
+          "source_sha256": "eba9c6db59f2ecb4ec115c179c61c63f7a05a1afa3ed6b1e7bee6108a01cdb15",
+          "source": "可以想见那条忙碌的路线：房间里的笔尖，楼下的抄写桌，排练厅里的谱架。一首后来独立走遍音乐厅的序曲，就这样与剧院的现实节奏紧紧相连。",
+          "text": "Picture that busy route: the pen upstairs, the copying table below, the music stands in the rehearsal room. An overture that later travelled independently through concert halls was tightly connected to the theatre’s practical rhythms."
+        },
+        {
+          "source_sha256": "fd6ff3d9c4a4c763cd2bd262a0eee07b10c1c1547b2f0442e6727cbd996ef10a",
+          "source": "首演时，观众的热情几乎成了音乐的一部分。十九世纪传记记下人们起身、鼓掌、呼喊作曲家的名字；序曲刚演完，掌声已经持续了好几分钟。那种由一个人写在纸上、最终变成整座剧院共同兴奋的力量，正是罗西尼最擅长的事情。[5]",
+          "text": "At the premiere, audience enthusiasm almost became part of the music. Nineteenth-century biographies describe people rising, applauding and calling the composer’s name; applause lasted several minutes after the overture alone. Turning one person’s notes on paper into an entire theatre’s shared excitement was precisely Rossini’s gift.[5]"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### The music and how to listen"
+        },
+        {
+          "source_sha256": "d6e38618d5c8f30cc6461ea475a8e0eb53220e935178b8e78ad77ec0e1526ebd",
+          "source": "首先，听开场的小军鼓（snare drum）。它没有藏在乐队里，而是直接把滚奏送到耳边，像有人突然敲开剧院的大门。随后出现的进行曲带着挺拔的步伐，整齐、明亮，也有几分不容商量的威严。记住这个声音，后面的轻盈便会显得更鲜明。[4]",
+          "text": "First hear the snare drum at the opening. It does not hide inside the orchestra but sends its roll straight to the ear, as though someone suddenly knocks open the theatre doors. The ensuing march has an upright tread: orderly, bright and somewhat uncompromising in authority. Remember this sound; the later lightness will stand out more clearly.[4]"
+        },
+        {
+          "source_sha256": "9c262ed2e0aba09280f888f107fb32a853a048c7f1ceb680348857bbd632b1be",
+          "source": "进入快速段落后，可以把注意力分给两类动作：弦乐（strings）怎样推动音乐向前，木管（woodwinds）怎样在上面说话。轻巧的音型让地面仿佛不断移动，旋律却能从中抬起头，唱出完整的句子。双簧管（oboe）的甜美线条与单簧管（clarinet）的回应尤其值得听：同一片乐队空间里，声音有了不同的性格。[4]",
+          "text": "In the fast section, divide attention between two actions: how strings drive forwards and how woodwinds speak above. Light figures make the ground seem continually in motion, while melodies lift their heads to sing complete phrases. The oboe’s sweet line and clarinet’s reply deserve particular attention: different personalities inhabit the same orchestral space.[4]"
+        },
+        {
+          "source_sha256": "09f67270c1ba71eee30f7e5fcd271506532d105e75f5fdc5f55c794ecfef25dd",
+          "source": "最著名的机关，是“罗西尼渐强”（Rossini crescendo）。一小段主题（theme）反复出现，音量逐渐增大，参加的乐器越来越多，织体越来越充实。旋律仍然可以认出，身体却已经开始感到压力：每一次回来，都比上一次更难坐稳。[6]",
+          "text": "The most famous device is the Rossini crescendo. A short theme repeats, gradually growing louder as more instruments join and the texture fills out. The melody remains recognisable, yet the body already feels pressure: each return makes sitting still harder than before.[6]"
+        },
+        {
+          "source_sha256": "8d91dc8065a9f77d30e0a55504686c5fabde20986e0b14881e5a98af72567830",
+          "source": "听这些段落时，可以暂时放下“接下来会有什么新旋律”的期待，改为追踪一个已经熟悉的念头如何长大。先听它最轻时的轮廓，再听新的声音从哪里加入；留意低音怎样托住脉搏，明亮的高声部怎样把空间撑开。渐强最迷人的地方，是它让我们听见兴奋正在形成，而不仅是最后得到一个响亮的结果。",
+          "text": "For these passages, set aside the expectation of a new tune and follow a familiar thought growing. Hear its outline at its quietest, then locate each new sound entering. Notice the bass supporting the pulse and bright upper parts expanding the space. The crescendo’s fascination lies in hearing excitement form, as well as arriving at a loud result."
+        },
+        {
+          "source_sha256": "d76ada82a96b885175c6974c215e1358f35fd9c571a9f15362115caa7ad6e068",
+          "source": "高潮之后，音乐会重新收拢，再次积蓄力量。那一瞬间的轻巧非常重要：罗西尼懂得让耳朵重新获得弹性，然后再把它带向下一次奔腾。整首序曲可以听成一场关于期待的游戏，威严、柔情、机敏和狂欢轮番露面，最后把剧场的热度推到眼前。",
+          "text": "After a climax, the music draws back to gather strength again. That moment of lightness matters: Rossini restores suppleness to the ear before another rush. Hear the whole overture as a game of expectation, with authority, tenderness, quick wit and carnival taking turns before the theatre’s heat is brought before us."
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "b883dbf413a47f9b0d27c20c73cb4ed0bc30b0732ca03bb7bf22ea03e453d74b",
+          "source": "2027年2月25日的“Inextinguishable”，由焦尔达诺·贝林坎皮（Giordano Bellincampi）指挥，作为《The New Zealand Herald Premier Series》的一场，在奥克兰市政厅举行。《贼鹊》序曲是这个夜晚的开门声。[8]",
+          "text": "Inextinguishable on 25 February 2027 is conducted by Giordano Bellincampi at Auckland Town Hall as part of The New Zealand Herald Premier Series. The Thieving Magpie overture opens the evening’s door.[8]"
+        },
+        {
+          "source_sha256": "92d1729d801f8c1956a491017ff479e8816e1db7356d76facb74ef7a8ab73479",
+          "source": "贝林坎皮出生于罗马，在丹麦接受音乐教育，曾于2005年至2013年执掌丹麦国家歌剧院。他的经历把意大利歌剧与北欧乐团传统连在一起，也为这场从罗西尼走向尼尔森的节目提供了一个有意味的连接。[7]",
+          "text": "Born in Rome and musically trained in Denmark, Bellincampi led Danish National Opera from 2005 to 2013. His experience connects Italian opera with Nordic orchestral traditions, a meaningful link for a programme moving from Rossini to Nielsen.[7]"
+        },
+        {
+          "source_sha256": "853ef7a1a50951f0189fce861d0084c09046d4c3eb3e67c7593105de98bf014a",
+          "source": "开场时，不妨先让自己被节奏带走。随后莫扎特会让声音靠近，尼尔森会让它承受更猛烈的冲击。等到整场结束，再回想最初的小军鼓：这个夜晚，原来从第一声起就在探索音乐怎样唤醒人。",
+          "text": "At the opening, let the rhythm carry you. Mozart will then bring sound closer, and Nielsen subject it to fiercer impacts. At the end, remember the initial snare drum: from its first sound, this evening has explored how music awakens us."
+        },
+        {
+          "source_sha256": "d6772de26b5acf60cdfabb60b16fc9a35c23e6a5e4cbf300b923216a02b5eada",
+          "source": "## 2. 莫扎特《第二十三钢琴协奏曲》 · Wolfgang Amadeus Mozart — Piano Concerto No.23",
+          "text": "## 2. Wolfgang Amadeus Mozart — Piano Concerto No. 23"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "c866dc9ce850612db26a3da4bb43737acac7919fb23fc832412edbb587e20c45",
+          "source": "写下《第二十三钢琴协奏曲》时，莫扎特（Wolfgang Amadeus Mozart）刚满三十岁。他住在维也纳多姆巷五号，那座今天仍然可以走进的公寓里。1784年至1787年，他在这里生活、工作；《费加罗的婚礼》（Le nozze di Figaro）、室内乐与钢琴协奏曲，共同占据着这一段旺盛的创作岁月。[9]",
+          "text": "Wolfgang Amadeus Mozart had just turned thirty when he wrote the Twenty-third Piano Concerto. He lived at Domgasse 5 in Vienna, the apartment still open to visitors today. His years there, 1784–1787, were a fertile period occupied by Le nozze di Figaro, chamber music and piano concertos.[9]"
+        },
+        {
+          "source_sha256": "566ec49b97838ca3e702d113969d22ff6d8b0ec14728f8686607df001623bfef",
+          "source": "把镜头停在1786年春天，会看到一个同时听见许多声音的人：歌剧人物的争执与和解，钢琴的独白，管乐之间的应答。他对人情的理解，已经能够藏进极简洁的音乐动作里。一句旋律似乎毫不费力，却可以在转弯处改变整个房间的温度。",
+          "text": "Pause the camera in spring 1786 and we see someone hearing many voices at once: operatic characters arguing and reconciling, the piano’s monologue, and exchanges between winds. His understanding of human feeling could now hide inside the simplest musical actions. A seemingly effortless tune could change a room’s temperature at a turn."
+        },
+        {
+          "source_sha256": "184944a68d0a6c2109d4706a3e9ff89b3467f44f7004004235a213988be11ab6",
+          "source": "这首A大调（A major）协奏曲，作品编号K.488，于1786年3月2日完成。它的部分构思可以追溯到1784年至1785年；经过搁置与修改，才成为我们今天听见的作品。[10]",
+          "text": "This A major concerto, K.488, was completed on 2 March 1786. Some ideas date back to 1784–1785; after being set aside and revised, it became the work we hear today.[10]"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and compositional background"
+        },
+        {
+          "source_sha256": "3301c6dad6df22189636f18aefb4b97895c5e6cac415d400e53060d232076f87",
+          "source": "协奏曲为1786年四旬期的音乐会活动完成，时间正落在《费加罗的婚礼》首演之前。歌剧与器乐在莫扎特的书桌上交错生长，也在音乐里分享着一种能力：让不同的声音拥有各自的意愿，同时又生活在同一个结构中。[10][13]",
+          "text": "The concerto was completed for the 1786 Lenten concerts, just before the premiere of Figaro. Opera and instrumental music grew together on Mozart’s desk, sharing a capacity to give different voices their own intentions while allowing them to inhabit one structure.[10][13]"
+        },
+        {
+          "source_sha256": "7cf1a73c86f1543a9154a0075e7b21ca45ddbdeb7b9e72a58dc0d4dd1a9448f3",
+          "source": "它的乐队规模相当克制：长笛、两支单簧管、两支巴松、两支圆号与弦乐，没有小号和定音鼓的华丽框架。单簧管取代双簧管，带来较柔暗、圆润的色彩，钢琴与管乐之间因此有了格外亲密的关系。[13]",
+          "text": "The orchestra is restrained: flute, two clarinets, two bassoons, two horns and strings, without a brilliant trumpet-and-timpani frame. Clarinets replace oboes, adding softer, darker, rounder colour and making the relationship between piano and winds especially intimate.[13]"
+        },
+        {
+          "source_sha256": "5b6342b3eb7d803ca55d498a3a09886c25bc7a239b5c66379ab998580373cce6",
+          "source": "这个音色选择经历过实际修改。第一乐章早期的伴奏原本使用双簧管，莫扎特后来重写相关声部，换成单簧管。我们今天感到如此自然的温润，来自他对乐器声音的具体判断。[10]",
+          "text": "That timbral choice involved actual revision. An early accompaniment for the first movement originally used oboes; Mozart rewrote the relevant parts for clarinets. The warmth that feels so natural now came from his precise judgement of instrumental sound.[10]"
+        },
+        {
+          "source_sha256": "d677442cce8842e3787b1ed0b90e50ee028860c06b71872b7980e957716fb7de",
+          "source": "到了同年8月，他向多瑙埃兴根的宫廷提供包括这首协奏曲在内的作品分谱。作品随后可以进入另一个地方的音乐生活，由另一群人接过这些旋律。[11]",
+          "text": "In August that year, he offered the court at Donaueschingen instrumental parts for several works, including this concerto. The piece could enter another place’s musical life, its melodies taken up by another group of people.[11]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "beed9e1d5760509d2ea965bbf4ceebbf3080fd16d36f193251fdd514c8b9965a",
+          "source": "在那封1786年8月8日的信里，莫扎特还认真处理了一个实际问题：如果对方的宫廷没有单簧管怎么办？他的办法是，请熟练的抄谱员把声部移到适合的调，分别交给小提琴和中提琴演奏。[11]",
+          "text": "In the letter of 8 August 1786, Mozart carefully addressed a practical question: what if the court had no clarinets? His solution was to have a skilled copyist transpose the parts into suitable keys and give them to violin and viola respectively.[11]"
+        },
+        {
+          "source_sha256": "4e0bd3cf0816f798b3b88f52b66d8168e6d7516e3345a94dbcdf3f45f4378f77",
+          "source": "这封信让人看见作曲家工作中温暖而务实的一面。他知道自己想要什么声音，也知道音乐需要在真实的乐队里活下去。乐器的条件、抄谱员的手艺、演奏者能否顺利接住，都是作品传播的一部分。",
+          "text": "The letter reveals a warm, pragmatic side of his work. He knew what sounds he wanted and that music had to live within real orchestras. Instrumental resources, copyists’ skill and players’ ability to take up the parts all formed part of its circulation."
+        },
+        {
+          "source_sha256": "a715d4cbf1afd032093b1352a71db6488b893b1f727785ccf779b8b26840ee82",
+          "source": "而终乐章那种轻松得近乎脱口而出的快乐，也经历过推敲。莫扎特留下了三个被放弃的开头构思；其中一个只写了十一小节，就停了下来。后来找到的最终主题，把钢琴一下带进了明亮、灵活的运动中。[12]",
+          "text": "Even the finale’s almost spontaneous happiness underwent reflection. Mozart left three abandoned opening ideas, one stopping after only eleven bars. The final theme he eventually found immediately launches the piano into bright, agile movement.[12]"
+        },
+        {
+          "source_sha256": "52c9e961c3456b44b4b26696d201062549bd3bc8bc3060507e7e059e1164ee23",
+          "source": "下次听到它时，可以想一想这些停住的纸页。我们听见的自在，是作曲家终于找到恰当说法之后留下的自在。",
+          "text": "The next time you hear it, think of those stopped pages. The ease we hear is what remained after the composer finally found the right way to speak."
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### The music and how to listen"
+        },
+        {
+          "source_sha256": "de6517873753f5663ada500cb0ca38c270ca8046f313f8a6620c231692ec195a",
+          "source": "第一乐章是快板（Allegro）。乐队先铺开旋律，钢琴随后进入，像加入一段已经开始的谈话。这里的奏鸣曲式（sonata form），可以通过“出发、远行、回来”的方向感把握：先认识旋律，再听它们如何离开原来的环境，最后在熟悉的调性中重新相遇。[14]",
+          "text": "The first movement is Allegro. The orchestra lays out the tunes before the piano enters, as if joining a conversation already underway. Hear sonata form through the direction of “setting out, travelling, returning”: meet the melodies, follow them away from their original surroundings, then encounter them again in a familiar key.[14]"
+        },
+        {
+          "source_sha256": "ab17b0e63760841dad686f3f5d2afdc89bab267ce96216b1b7ece41ed578ec0b",
+          "source": "尤其值得留意中部展开的安静旋律。音乐似乎刚完成一轮陈述，却又出现了新的念头；它逐渐成为钢琴与乐队共同思考的中心。听它如何在不同声音之间移动，比急着辨认每一个结构名称更有意思。[14]",
+          "text": "Notice particularly the quiet melody developed in the middle. Just when the music seems to have completed a statement, a new thought appears and gradually becomes the shared focus of piano and orchestra. Following it between voices is more rewarding than rushing to identify every structural term.[14]"
+        },
+        {
+          "source_sha256": "fc81000647d287f8110ed6f4129da43b27b134ded63697d587dc2560eecbd2fe",
+          "source": "接近结尾，乐队停下来，把空间交给钢琴的华彩段（cadenza）。莫扎特亲笔写下了自己的华彩，并将它保存在这首协奏曲的手稿中。听这个位置，可以注意钢琴如何把前面的音乐收进独奏的尺度，再把我们送回乐队。[14]",
+          "text": "Near the end, the orchestra stops and leaves space for the piano cadenza. Mozart wrote his own cadenza and preserved it in the concerto manuscript. Hear the piano draw the earlier music into a solo scale, then lead us back to the orchestra.[14]"
+        },
+        {
+          "source_sha256": "fe33e9ea4f17781a91309fd543574359d52cf56bb5f8f20391da5ffef5653f90",
+          "source": "第二乐章是柔板（Adagio），转入莫扎特极少使用的升F小调（F-sharp minor）。钢琴独自开口，旋律随着西西里舞曲（siciliana）的六拍摇曳缓缓前行。音符之间有清楚的空隙，宽阔的跳进让歌唱带上了迟疑与距离。[14]",
+          "text": "The Adagio second movement turns to F sharp minor, a key Mozart very rarely used. The piano speaks alone, its melody moving slowly with the six-beat sway of a siciliana. Clear spaces separate the notes, and wide leaps give its singing hesitation and distance.[14]"
+        },
+        {
+          "source_sha256": "209e776bc4d2ef6601351c1af1b7f5c9f5c4db13625a8d5d644e9d778aa50b86",
+          "source": "先听这段独白的呼吸，再听乐队如何回应。中段，长笛与单簧管带来一首较明亮、温柔的歌，第二单簧管的流动伴奏仿佛为它托住空气。但当开头的旋律回来，最初的孤独也重新进入视野。[15] 这个乐章最能打动人的地方，是音乐始终有秩序，情绪却没有因此变得轻易。它把痛感留在句子的重量里。",
+          "text": "Hear the monologue’s breathing first, then the orchestral response. In the middle, flute and clarinet bring a brighter, gentler song, with the second clarinet’s flowing accompaniment seeming to support the air beneath. When the opening tune returns, the initial solitude re-enters the scene.[15] The movement is especially affecting because musical order never makes the emotion easy. Pain remains within the weight of its phrases."
+        },
+        {
+          "source_sha256": "000ddc69d1a1616e651fac9a187bddd306031f4b3668501e32c00e0546bf911c",
+          "source": "终乐章是甚快板（Allegro assai），采用回旋曲（rondo）的思路：一个活泼的主要念头反复回来，途中不断遇到新的旋律和色彩。钢琴率先起步，木管加入对话；中间仍有小调的阴影，明亮也因此有了层次。[14] 可以听每一次返回时，熟悉的旋律怎样重新获得活力。经历慢乐章之后，这份快乐会多出一种令人珍惜的质感。",
+          "text": "The finale, Allegro assai, follows the idea of a rondo: a lively principal thought keeps returning, encountering new melodies and colours along the way. Piano sets off first, and woodwinds join the dialogue; intervening minor-key shadows give the brightness depth.[14] Hear the familiar melody regain life at each return. After the slow movement, its happiness has a particularly precious quality."
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "ded4f539813e2b3a35a31a7557c2e1b5772427427fbeabde89f7bbe629efcc21",
+          "source": "保罗·刘易斯（Paul Lewis）将在这场音乐会中首次与奥克兰爱乐乐团合作，担任这首协奏曲的独奏。[8] 他以贝多芬与舒伯特的演奏著称，曾随阿尔弗雷德·布伦德尔（Alfred Brendel）学习，同时也长期演奏莫扎特。[16][17]",
+          "text": "Paul Lewis makes his Auckland Philharmonia debut as soloist in this concerto.[8] Known for Beethoven and Schubert and a former pupil of Alfred Brendel, he has also performed Mozart for many years.[16][17]"
+        },
+        {
+          "source_sha256": "05a299a889efc76fb53885a85f61b19ef07cb80bbe57c9444232700fb2f287f6",
+          "source": "谈到莫扎特时，刘易斯强调音乐的透明度：结构与平衡如此清楚，情感范围却十分宽广，演奏者必须同时照顾这两件事。他形容这里几乎没有可以躲藏的地方。[16]",
+          "text": "Speaking about Mozart, Lewis stresses the music’s transparency: structure and balance are exceptionally clear, yet the emotional range is broad, and performers must attend to both. He describes it as offering almost nowhere to hide.[16]"
+        },
+        {
+          "source_sha256": "a67037348c72bebd277c88887dbc65e97b5dc8fb434c79e82a64f91d6cd413f7",
+          "source": "这给我们一个很好的聆听方向：留意钢琴怎样结束一句话，怎样为管乐的回应留下空间，怎样让简单的旋律拥有不同的重量。罗西尼刚刚点燃了整座剧场，莫扎特让我们坐近一些，听见一个声音如何向另一个声音敞开。",
+          "text": "This gives us a useful focus: how the piano ends a phrase, leaves space for a wind reply, and gives a simple tune different weights. After Rossini ignites the whole theatre, Mozart asks us to sit closer and hear one voice opening to another."
+        },
+        {
+          "source_sha256": "f2fc18acbe0c28c501cbf48e653a80fb6a7dfbcf1273a1fb0aa36533aa846e77",
+          "source": "## 3. 尼尔森《第四交响曲“不灭”》 · Carl Nielsen — Symphony No.4, ‘The Inextinguishable’",
+          "text": "## 3. Carl Nielsen — Symphony No. 4, “The Inextinguishable”"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "98a14ec355da3264f80b640b3e16474a36e831962287f41f813f943c4ffe5052",
+          "source": "卡尔·尼尔森（Carl Nielsen）生于1865年，来自丹麦菲英岛上的乡村。少年时，他曾在欧登塞的军乐队吹小号；后来进入音乐学院，又成为哥本哈根皇家剧院乐队的小提琴手。音乐对他而言，始终带着人的身体经验：吹气、拉弓、舞蹈、行进，以及一个声部怎样与另一个声部相处。[18]",
+          "text": "Carl Nielsen was born in 1865 in the countryside of Denmark’s island of Funen. As a youth he played trumpet in an Odense military band, then entered the conservatoire and became a violinist in Copenhagen’s Royal Theatre orchestra. Music always carried physical human experience for him: blowing, bowing, dancing, marching, and the way one part coexists with another.[18]"
+        },
+        {
+          "source_sha256": "b7330800da956c5b756b04010b1a87597cedce98473dad531cded6c1062b366b",
+          "source": "写《第四交响曲“不灭”》时，他已接近五十岁，正处在六部交响曲创作历程的中段。1914年，他在与剧院管理层的冲突后离开皇家剧院指挥职位；家庭生活也经历着严重危机。这位成熟作曲家面对的世界，正在从职业、私人关系和欧洲局势几个方向同时改变。[19]",
+          "text": "Writing the Fourth Symphony, The Inextinguishable, he was approaching fifty, midway through his six-symphony journey. In 1914, conflict with management led him to leave his Royal Theatre conducting post; his family life also faced a serious crisis. The mature composer’s world was changing simultaneously through work, private relationships and Europe’s political situation.[19]"
+        },
+        {
+          "source_sha256": "cd99a645fef5fb65af17a8e96dd35de3be25681a7f9752d6f838fd78ac3f172a",
+          "source": "他的音乐里常有一种惊人的韧性：旋律可以被打断，秩序可以突然失衡，但新的运动会从断裂处生长出来。《不灭》把这种力量推到了前所未有的规模。",
+          "text": "His music often has astonishing resilience: a melody can be interrupted and order suddenly unbalanced, yet new motion grows from the break. The Inextinguishable takes that force to an unprecedented scale."
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and compositional background"
+        },
+        {
+          "source_sha256": "054ccf3f83ad80242e21e8e40186a6116c0a69e9e13c00f15990475a3c805474",
+          "source": "这部交响曲写于1914年至1916年。不过，它的种子出现在第一次世界大战爆发之前。1914年5月3日，尼尔森写信给雕塑家妻子安妮·玛丽·卡尔－尼尔森（Anne Marie Carl-Nielsen），说自己想写一部没有具体故事的作品，表现一切运动着、想要活下去的东西；各种生命表现将彼此相连，汇成一股持续流动的力量。[20]",
+          "text": "The symphony was written between 1914 and 1916, but its seed predates the First World War. On 3 May 1914, Nielsen wrote to his sculptor wife, Anne Marie Carl-Nielsen, of a work without a specific story, expressing everything that moves and wants to live; manifestations of life would interconnect in a continuously flowing force.[20]"
+        },
+        {
+          "source_sha256": "1189bfcb220392e03b38ece91acba4fba027edcb39910d4c4f6a28ebe153316f",
+          "source": "几个月后，欧洲进入战争。丹麦保持中立，却处在强邻与战争的阴影之下。原本关于生命的构想，在这样的年代中获得了更迫切的回声。[21]",
+          "text": "Europe entered war a few months later. Denmark remained neutral, but under the shadow of powerful neighbours and conflict. The original idea about life gained more urgent resonance in such times.[21]"
+        },
+        {
+          "source_sha256": "d66c08db3014631b0abfe2ce6fe6a3d11d5c7e62810ddd6b1ba8e5ecd58b75c8",
+          "source": "1916年2月1日，尼尔森在哥本哈根亲自指挥首演。[18] 他为作品所作的解释，最终凝聚成一句话：“音乐就是生命，像生命一样不灭。”[19] 这个标题指向一种最基本的生存意志：当世界受到冲击，生命仍然寻找延续的方式。",
+          "text": "Nielsen conducted the premiere in Copenhagen on 1 February 1916.[18] His explanation ultimately crystallised in the words: “Music is life, and like it inextinguishable.”[19] The title points towards a fundamental will to survive: when the world is struck, life still seeks ways to continue."
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "32379a2f38af2ed78b57a99b8777735c7bbca850b9c1844603b9458e1d3d6887",
+          "source": "尼尔森在给妻子的信里，刻意把范围放得非常宽。他所想的生命，没有预先规定的大小、高低，也不专属于某一种高贵、精致的情感。他想要的是生命本身，是运动，是不同的力量在同一条流中发生关系。[20]",
+          "text": "In his letter to his wife, Nielsen deliberately cast the scope very wide. His notion of life had no prescribed scale or hierarchy, nor did it belong exclusively to noble, refined emotions. He wanted life itself, movement and the relationships between different forces within one stream.[20]"
+        },
+        {
+          "source_sha256": "6c9e71bf275e8ad5e609af6315ea5f62c4d841e7ed528338af589cc826532c53",
+          "source": "带着这个念头听交响曲，细小的木管旋律就会获得新的地位。宏大的铜管（brass）能够宣告生命，一小段轻巧、平凡、几乎像随口哼唱的音乐，也同样拥有存在的理由。生命的力量既在猛烈的抵抗里，也在暂时安静下来、继续呼吸的时刻。",
+          "text": "With this thought in mind, small woodwind tunes gain a new standing. Magnificent brass can proclaim life, but a light, ordinary passage, almost casually hummed, has an equal right to exist. Life’s force lies in fierce resistance and in moments of quiet, continuing breath."
+        },
+        {
+          "source_sha256": "b515b7ba331b58edd55f98355cfd6f02b4c823c597c283c066c55a9ccce879e7",
+          "source": "多年后的1923年英国首演，乐评家欧内斯特·纽曼（Ernest Newman）听到终曲的定音鼓（timpani），竟联想到空袭重新来临。[20] 这段反应让我们感到战争留在人耳朵里的记忆。尼尔森的鼓声具有如此强烈的现实触感，而整部交响曲又把听众带向一个更长久的问题：受到威胁之后，音乐怎样继续？",
+          "text": "At the British premiere years later, in 1923, critic Ernest Newman heard the finale’s timpani and thought of air raids returning.[20] His reaction makes us feel the war’s memory within people’s ears. Nielsen’s drums have an intense physical reality, while the entire symphony leads to a more lasting question: after being threatened, how does music continue?"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### The music and how to listen"
+        },
+        {
+          "source_sha256": "270bc46aa44b9ea824c5445f613cc5dfd5786c4fa7a9ccfc97bbababd2f949e7",
+          "source": "全曲由四个彼此衔接的部分构成。它们保留了快板、较轻快的间奏、慢板与终曲的轮廓，同时又像一条不断改变流速的河，让前面的力量流进后面的音乐。[21][22]",
+          "text": "The four sections connect continuously. They retain the outlines of an Allegro, a lighter intermezzo, a slow movement and finale, while resembling a river that keeps changing speed, letting earlier forces flow into later music.[21][22]"
+        },
+        {
+          "source_sha256": "c909a689ec44eddbab3a7b1c4b91a5a496f5d73da43c96b5f622d45b5e3830d0",
+          "source": "**第一部分，快板（Allegro）**，几乎把我们直接抛进冲突中心。开头没有舒适的准备，乐队以强烈的动作冲出，调性（tonality）也呈现碰撞。先感受它的方向与压力，随后等待一个重要变化：两支单簧管唱出较温柔、宽阔的旋律。它会成为贯穿全曲的重要线索。[23]",
+          "text": "**The first section, Allegro**, throws us almost straight into conflict. Without comfortable preparation, the orchestra rushes out in forceful gestures, with collisions of tonality too. Feel its direction and pressure first, then await a crucial change: two clarinets sing a gentler, broad melody that becomes a thread through the whole work.[23]"
+        },
+        {
+          "source_sha256": "a39f91fa854685a73223b3fb1b573facdd509af908babb3f0cff696ef4a3b96d",
+          "source": "把这条旋律记在耳朵里。它最初出现时，像激流中突然看见一块可以站立的地方；到了终曲，它将获得远大得多的规模。听见同一个念头如何改变，比把每一次冲突都解释成具体事件更能帮助我们走完整部作品。",
+          "text": "Remember this melody. Initially it is like suddenly finding firm ground amid rapids; in the finale it acquires a far greater scale. Hearing one thought change helps us complete the journey more than interpreting every conflict as a specific event."
+        },
+        {
+          "source_sha256": "131e1f5eb4b49dcd786c32322405910b42ee620aeb30efefca14d340ad62de88",
+          "source": "**第二部分，稍快的小快板（Poco allegretto）**，让木管走到前景。声音缩小，气氛变得亲近，仿佛刚才拥挤的天地里忽然空出一间房。[21] 留意各件管乐怎样接续旋律，也留意弦乐轻轻加入的方式。经历第一部分的暴烈，这段朴素的音乐会显得格外珍贵。",
+          "text": "**The second section, Poco allegretto**, brings woodwinds forward. The sound contracts and the atmosphere becomes intimate, as though a room suddenly opens within the previously crowded world.[21] Notice how the wind instruments continue the tune and how strings gently join. After the first section’s violence, this simple music feels especially precious."
+        },
+        {
+          "source_sha256": "9cc8adf7dc797b839dcceba28410f8c10261a21664dd09dd30595cdc2b696337",
+          "source": "**第三部分，稍慢板、近似行板（Poco adagio quasi andante）**，由小提琴强烈的歌唱打开，定音鼓在下面推动。旋律不断伸展，乐队中的其他力量逐渐加入，压力重新积累。接近这一部分尾声时，双簧管与高处的弦乐带来短暂、悬浮的平静。[21][22] 可以听音乐如何从沉重抵达这个几乎屏住呼吸的位置，再感受弦乐怎样把它卷向终曲。",
+          "text": "**The third section, Poco adagio quasi andante**, opens with intense violin singing, propelled by timpani below. The melody stretches, other orchestral forces gradually enter, and pressure accumulates again. Near the end, oboe and high strings offer a brief, suspended peace.[21][22] Hear the journey from heaviness to this almost breathless position, then feel strings sweep it towards the finale."
+        },
+        {
+          "source_sha256": "d556954c962366a6b711477a8a83db5043abffd3cf76cff604e156a4ed6f15ea",
+          "source": "**第四部分，快板（Allegro）**，最醒目的景象是两组定音鼓的对抗。它们被安排在乐队两侧，鼓点隔空回应，冲击从空间里扑来。尼尔森甚至要求鼓声在轻奏时也保留威胁感。[23]",
+          "text": "**The fourth section, Allegro**, is most striking for the confrontation between two timpani sets. Placed on opposite sides of the orchestra, they answer across the space, their impact coming at us spatially. Nielsen even asks them to retain menace when quiet.[23]"
+        },
+        {
+          "source_sha256": "0a56569e67eafe747a1f1288a07c03786886eec129f7fe28351374cd2fe53a1c",
+          "source": "因此，除了响度，还要听鼓声怎样使旋律的前进变得艰难。弦乐奔跑，铜管展开，定音鼓重新闯入；各种力量争夺着同一个空间。最终，早先由单簧管唱出的旋律，在明亮的E大调（E major）中得到壮阔的确认。[21]",
+          "text": "Listen beyond volume to how the drums impede the melody’s progress. Strings race, brass expand, timpani break in again; different forces contest the same space. Ultimately the earlier clarinet melody receives a magnificent affirmation in radiant E major.[21]"
+        },
+        {
+          "source_sha256": "12604307dda219d4bd47412d972ab262d0f7e401149cc2c2c6900c39763ff77e",
+          "source": "到了这里，尽量认出它。那曾经温柔、容易被风暴遮住的声音，如今承载着整支乐队。终点的力量，来自我们已经听过它怎样穿越途中。",
+          "text": "Try to recognise it here. The once-gentle voice, easily obscured by storms, now carries the entire orchestra. The ending’s force comes from our having heard how it travelled through the work."
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "eb716be6e8f475ca7a2310f4e488c5074920dfe5a22d5dab89f58b599ce9c812",
+          "source": "贝林坎皮的音乐生涯深植丹麦：他曾在皇家丹麦乐团担任长号手，1994年开始指挥生涯，此后经常指挥丹麦各主要乐团，并执掌过哥本哈根爱乐乐团与丹麦国家歌剧院。[7] 当他带领奥克兰爱乐走进尼尔森的世界，这些经历使节目中的北欧篇章拥有了切实的人物连接。",
+          "text": "Bellincampi’s musical career is deeply rooted in Denmark: he was a trombonist in the Royal Danish Orchestra, began conducting in 1994, regularly led the country’s major orchestras, and headed the Copenhagen Philharmonic and Danish National Opera.[7] Leading the Auckland Philharmonia into Nielsen’s world, he brings these experiences as a tangible personal connection to the programme’s Nordic chapter."
+        },
+        {
+          "source_sha256": "5ee6996ca0899986897cb195edead52151a098e72e14b2c824f3804c09193a6f",
+          "source": "《不灭》也让前面的两首作品产生回声。罗西尼教我们感受音乐如何积蓄能量，莫扎特教我们听见声音之间的关系；到了尼尔森，能量与关系一起接受考验。",
+          "text": "The Inextinguishable also makes the earlier works resonate again. Rossini teaches us to feel energy accumulating, Mozart to hear relationships between voices; with Nielsen, energy and relationships undergo trial together."
+        },
+        {
+          "source_sha256": "8fe06af3de4d889e017a3dd19f74eaab6ed8931f948cd47378d0ea72c7d4f73a",
+          "source": "最值得等待的，是终曲里重新认出那条温柔旋律的时刻。一路上的暴烈、轻盈、孤独和搏斗，都在这一刻进入记忆。音乐仍在向前，而我们已经听懂了一些它坚持向前的理由。",
+          "text": "Most worth awaiting is the recognition of the gentle tune in the finale. The violence, lightness, solitude and struggle along the way all enter memory at that instant. Music still moves forward, and we have understood some of its reasons for persisting."
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "71dae3cd860b388a32ef7cdc524635fa6bed7be75d597f12d1712a1a6e27dff3",
+          "source": "1. Rossini Opera Festival：Gioachino Rossini，作曲家生平年表 — [https://www.rossinioperafestival.it/en/foundation/rof-people/gioachino-rossini/](https://www.rossinioperafestival.it/en/foundation/rof-people/gioachino-rossini/)\n2. Alberto Zedda：Prefazione all’edizione critica della Gazza ladra，《贼鹊》批判版前言 — [https://www.albertozedda.com/prefazione-a-ledizione-critica-de-la-gazza-ladra](https://www.albertozedda.com/prefazione-a-ledizione-critica-de-la-gazza-ladra)\n3. Rossini Opera Festival：La gazza ladra，作品历史与剧情 — [https://www.rossinioperafestival.it/soggetti/la-gazza-ladra/](https://www.rossinioperafestival.it/soggetti/la-gazza-ladra/)\n4. Christopher Cook：La gazza ladra，巴比肯艺术中心演出节目册导赏 — [https://www.barbican.org.uk/sites/default/files/documents/2018-01/Filarmonica%20Chailly%20for%20web3.pdf](https://www.barbican.org.uk/sites/default/files/documents/2018-01/Filarmonica%20Chailly%20for%20web3.pdf)\n5. H. Sutherland Edwards：The Life of Rossini — [https://www.gutenberg.org/files/45705/45705-h/45705-h.htm](https://www.gutenberg.org/files/45705/45705-h/45705-h.htm)\n6. Hilton Head Symphony Orchestra：Overture to La gazza ladra，节目导赏 — [https://www.hhso.org/program-notes/march31/index.htm](https://www.hhso.org/program-notes/march31/index.htm)\n7. Royal Danish Academy of Music：Giordano Bellincampi，官方履历 — [https://www.dkdm.dk/en/employee/giordano-bellincampi](https://www.dkdm.dk/en/employee/giordano-bellincampi)\n8. Auckland Philharmonia：Inextinguishable，演出日期、场地、节目与演出者 — [https://aucklandphil.nz/concert/inextinguishable/](https://aucklandphil.nz/concert/inextinguishable/)\n9. Mozarthaus Vienna：Museum，莫扎特在多姆巷五号的生活与创作 — [https://www.mozarthausvienna.at/en/museum](https://www.mozarthausvienna.at/en/museum)\n10. Internationale Stiftung Mozarteum：Köchel Verzeichnis，KV 488 — Concerto in A — [https://kv.mozarteum.at/en/work/concerto-in-a-5654](https://kv.mozarteum.at/en/work/concerto-in-a-5654)\n11. Hermann Beck：Neue Mozart-Ausgabe，Piano Concertos，Volume 7，英文前言与1786年8月8日书信 — [https://dme.mozarteum.at/DME/objs/pdf/nma_157_-16_-3_eng.pdf](https://dme.mozarteum.at/DME/objs/pdf/nma_157_-16_-3_eng.pdf)\n12. Internationale Stiftung Mozarteum：Köchel Verzeichnis，KV 488d — Concerto movement in A，终乐章草稿说明 — [https://kv.mozarteum.at/en/work/concerto-movement-in-a-for-clavier-and-orchestra-5665](https://kv.mozarteum.at/en/work/concerto-movement-in-a-for-clavier-and-orchestra-5665)\n13. Los Angeles Philharmonic：Piano Concerto No. 23 in A，K. 488 — [https://www.laphil.com/works/piano-concerto-no-23-in-a-k-488](https://www.laphil.com/works/piano-concerto-no-23-in-a-k-488)\n14. Gerald Larner：Piano Concerto in A major，K.488，节目导赏档案 — [https://geraldlarner.com/work/mozart-piano-concerto-in-a-major-k-488](https://geraldlarner.com/work/mozart-piano-concerto-in-a-major-k-488)\n15. National Arts Centre：Program notes — Marvellous Mozart — [https://nac-cna.ca/en/event/notes/21708](https://nac-cna.ca/en/event/notes/21708)\n16. Geoffrey Newman：Pianist Paul Lewis in Conversation，演奏者访谈 — [https://seenandheard-international.com/2015/05/pianist-paul-lewis-in-conversation-with-geoffrey-newman/](https://seenandheard-international.com/2015/05/pianist-paul-lewis-in-conversation-with-geoffrey-newman/)\n17. Paul Lewis：Biography，演奏者官方履历 — [https://www.paullewispiano.co.uk/biography/](https://www.paullewispiano.co.uk/biography/)\n18. Carl Nielsen 150 år：Timeline，生平与作品年表 — [https://www.carlnielsen.org/en/timeline](https://www.carlnielsen.org/en/timeline)\n19. Carl Nielsen Society：Carl Nielsen Biography — [https://www.carlnielsen.dk/gb/bio/](https://www.carlnielsen.dk/gb/bio/)\n20. Raymond Knapp：Music as Life：Authority and Meaning in Nielsen’s Fourth Symphony，Carl Nielsen Studies，第五卷 — [https://tidsskrift.dk/carlnielsenstudies/article/download/27768/24447/64116](https://tidsskrift.dk/carlnielsenstudies/article/download/27768/24447/64116)\n21. Stephen Johnson：Symphony No 4 ‘The Inextinguishable’，Op 29，伦敦交响乐团录音导赏 — [https://www.hyperion-records.co.uk/dw.asp?dc=W17170_311694](https://www.hyperion-records.co.uk/dw.asp?dc=W17170_311694)\n22. Los Angeles Philharmonic：Symphony No. 4，“The Inextinguishable” — [https://www.laphil.com/works/symphony-no-4-the-inextinguishable](https://www.laphil.com/works/symphony-no-4-the-inextinguishable)\n23. Marianne Williams Tobias：Nielsen：Symphony No 4，Indianapolis Symphony Orchestra — [https://www.indianapolissymphony.org/backstage/program-notes/nielsen-symphony-no-4/](https://www.indianapolissymphony.org/backstage/program-notes/nielsen-symphony-no-4/)",
+          "text": "1. Rossini Opera Festival: Gioachino Rossini, composer’s biographical chronology — [https://www.rossinioperafestival.it/en/foundation/rof-people/gioachino-rossini/](https://www.rossinioperafestival.it/en/foundation/rof-people/gioachino-rossini/).\n2. Alberto Zedda: Prefazione all’edizione critica della Gazza ladra, critical-edition preface — [https://www.albertozedda.com/prefazione-a-ledizione-critica-de-la-gazza-ladra](https://www.albertozedda.com/prefazione-a-ledizione-critica-de-la-gazza-ladra).\n3. Rossini Opera Festival: La gazza ladra, history and synopsis — [https://www.rossinioperafestival.it/soggetti/la-gazza-ladra/](https://www.rossinioperafestival.it/soggetti/la-gazza-ladra/).\n4. Christopher Cook: La gazza ladra, Barbican concert programme guide — [https://www.barbican.org.uk/sites/default/files/documents/2018-01/Filarmonica%20Chailly%20for%20web3.pdf](https://www.barbican.org.uk/sites/default/files/documents/2018-01/Filarmonica%20Chailly%20for%20web3.pdf).\n5. H. Sutherland Edwards: The Life of Rossini — [https://www.gutenberg.org/files/45705/45705-h/45705-h.htm](https://www.gutenberg.org/files/45705/45705-h/45705-h.htm).\n6. Hilton Head Symphony Orchestra: Overture to La gazza ladra, programme guide — [https://www.hhso.org/program-notes/march31/index.htm](https://www.hhso.org/program-notes/march31/index.htm).\n7. Royal Danish Academy of Music: Giordano Bellincampi, official biography — [https://www.dkdm.dk/en/employee/giordano-bellincampi](https://www.dkdm.dk/en/employee/giordano-bellincampi).\n8. Auckland Philharmonia: Inextinguishable, date, venue, programme and performers — [https://aucklandphil.nz/concert/inextinguishable/](https://aucklandphil.nz/concert/inextinguishable/).\n9. Mozarthaus Vienna: Museum, Mozart’s life and work at Domgasse 5 — [https://www.mozarthausvienna.at/en/museum](https://www.mozarthausvienna.at/en/museum).\n10. Internationale Stiftung Mozarteum: Köchel Verzeichnis, KV 488—Concerto in A — [https://kv.mozarteum.at/en/work/concerto-in-a-5654](https://kv.mozarteum.at/en/work/concerto-in-a-5654).\n11. Hermann Beck: Neue Mozart-Ausgabe, Piano Concertos, Volume 7, English preface and letter of 8 August 1786 — [https://dme.mozarteum.at/DME/objs/pdf/nma_157_-16_-3_eng.pdf](https://dme.mozarteum.at/DME/objs/pdf/nma_157_-16_-3_eng.pdf).\n12. Internationale Stiftung Mozarteum: Köchel Verzeichnis, KV 488d—Concerto movement in A, finale draft notes — [https://kv.mozarteum.at/en/work/concerto-movement-in-a-for-clavier-and-orchestra-5665](https://kv.mozarteum.at/en/work/concerto-movement-in-a-for-clavier-and-orchestra-5665).\n13. Los Angeles Philharmonic: Piano Concerto No. 23 in A, K.488 — [https://www.laphil.com/works/piano-concerto-no-23-in-a-k-488](https://www.laphil.com/works/piano-concerto-no-23-in-a-k-488).\n14. Gerald Larner: Piano Concerto in A major, K.488, programme-note archive — [https://geraldlarner.com/work/mozart-piano-concerto-in-a-major-k-488](https://geraldlarner.com/work/mozart-piano-concerto-in-a-major-k-488).\n15. National Arts Centre: Program notes—Marvellous Mozart — [https://nac-cna.ca/en/event/notes/21708](https://nac-cna.ca/en/event/notes/21708).\n16. Geoffrey Newman: Pianist Paul Lewis in Conversation, artist interview — [https://seenandheard-international.com/2015/05/pianist-paul-lewis-in-conversation-with-geoffrey-newman/](https://seenandheard-international.com/2015/05/pianist-paul-lewis-in-conversation-with-geoffrey-newman/).\n17. Paul Lewis: Biography, official artist biography — [https://www.paullewispiano.co.uk/biography/](https://www.paullewispiano.co.uk/biography/).\n18. Carl Nielsen 150 år: Timeline, life and works chronology — [https://www.carlnielsen.org/en/timeline](https://www.carlnielsen.org/en/timeline).\n19. Carl Nielsen Society: Carl Nielsen Biography — [https://www.carlnielsen.dk/gb/bio/](https://www.carlnielsen.dk/gb/bio/).\n20. Raymond Knapp: Music as Life: Authority and Meaning in Nielsen’s Fourth Symphony, Carl Nielsen Studies, Volume Five — [https://tidsskrift.dk/carlnielsenstudies/article/download/27768/24447/64116](https://tidsskrift.dk/carlnielsenstudies/article/download/27768/24447/64116).\n21. Stephen Johnson: Symphony No. 4, The Inextinguishable, Op. 29, London Symphony Orchestra recording guide — [https://www.hyperion-records.co.uk/dw.asp?dc=W17170_311694](https://www.hyperion-records.co.uk/dw.asp?dc=W17170_311694).\n22. Los Angeles Philharmonic: Symphony No. 4, The Inextinguishable — [https://www.laphil.com/works/symphony-no-4-the-inextinguishable](https://www.laphil.com/works/symphony-no-4-the-inextinguishable).\n23. Marianne Williams Tobias: Nielsen: Symphony No. 4, Indianapolis Symphony Orchestra — [https://www.indianapolissymphony.org/backstage/program-notes/nielsen-symphony-no-4/](https://www.indianapolissymphony.org/backstage/program-notes/nielsen-symphony-no-4/)."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "f2589f0a72099e6030952a0779a04d333247fb3f69575ad534b99c2c66efc36b",
+      "origin": "adopted_legacy_pair"
+    },
+    "listening-guide.md": {
+      "source_sha256": "a07a6d5cdef9397d6861631505a94b73705f5451085e9cd4e1f88b380ee8152b",
+      "blocks": [
+        {
+          "source_sha256": "4900b97eb3fb3f5fab98c4a4a3d3f2ecdaf2a4cc73cc80af7edadbc0a5cfb030",
+          "source": "## 1. 焦阿基诺·罗西尼 — La gazza ladra（《贼鹊》）序曲",
+          "text": "## 1. Gioachino Rossini — La gazza ladra (The Thieving Magpie): Overture"
+        },
+        {
+          "source_sha256": "a17ec7bfe3331525f5bdd6432f9a61ebd076d0b292c03714cd03b68d9f58af2d",
+          "source": "里卡尔多·夏伊指挥国家爱乐乐团，录音收录于迪卡唱片公司（Decca）1981 年发行的专辑*《罗西尼：序曲集》*。",
+          "text": "Riccardo Chailly conducts the National Philharmonic Orchestra on *Rossini: Overtures*, released by Decca in 1981."
+        },
+        {
+          "source_sha256": "e807dfeeb1da8ece879e03f6aa6842e5e452817a3198492ee27c37f7a5703597",
+          "source": "- **音轨 1 · 0:00** 听听开场时毫无遮挡的小军鼓滚奏。管弦乐团还没奏出完整的曲调，那清脆、沙沙作响的鼓声就已经奠定了军乐的基调。[1]\n- **音轨 1 · 约 0:30** 进行曲迈着昂扬而稳健的步伐展开。留意铜管乐器如何赋予旋律庄严的仪式感，同时鼓声在下方维持着严整的节奏。[1]\n- **音轨 1 · 约 2:50** 快板开始，跟随弦乐快速而轻巧、音音分明的演奏。速度一变，音乐的气氛几乎立刻就变了。[2]\n- **音轨 1 · 约 3:50** 把注意力转向木管乐器。听听双簧管甜美如歌的乐句，以及单簧管回应时更为温暖的音色。[2]\n- **音轨 1 · 约 4:50** 捕捉罗西尼式渐强开始的那一刻。试着记住那个反复出现的短小音型，好在不同乐器陆续加入时仍能辨认出它。[1]\n- **音轨 1 · 约 6:00** 留意管弦乐的织体能在多短的时间里重新变得轻盈。熟悉的音乐素材再次出现，旋律下方的弦乐也恢复了灵巧的律动。[2]\n- **音轨 1 · 约 7:30** 从低音声部往上听，感受不断积聚的气势。反复出现的音型越来越有催促感，每次重现时，高音乐器都让音响更加灿烂。[1]\n- **音轨 1 · 约 8:45** 在最后的疾驰中，听听打击乐如何穿透整个乐团的齐奏。回想序曲开头那孤零零的滚鼓声，听听此刻的音响已经变得多么丰满。[1]",
+          "text": "- **Track 1 · 0:00** Listen to the exposed snare drum rolls. Their crisp, rattling sound establishes a military character before the orchestra has even settled into a tune. [1]\n- **Track 1 · approx. 0:30** The march unfolds with a proud, measured tread. Notice how the brass give the melody its ceremonial grandeur while the drums maintain discipline underneath. [1]\n- **Track 1 · approx. 2:50** As the Allegro gets underway, follow the quick, lightly articulated strings. The change of pace transforms the atmosphere almost immediately. [2]\n- **Track 1 · approx. 3:50** Turn your attention to the woodwinds. Listen for the oboe's sweet, singing phrases and the warmer colour of the clarinet's reply. [2]\n- **Track 1 · approx. 4:50** Catch the beginning of a Rossini crescendo. Try to remember the short repeated figure well enough to recognise it as successive instruments join in. [1]\n- **Track 1 · approx. 6:00** Notice how quickly the orchestral texture can become light again. Familiar material returns, with the strings recovering their nimble movement beneath the melody. [2]\n- **Track 1 · approx. 7:30** Follow the gathering momentum from the bass upwards. The repeated patterns grow more insistent, and the upper instruments add brilliance with each return. [1]\n- **Track 1 · approx. 8:45** In the final rush, listen for the percussion cutting through the full orchestra. Remember the solitary drum rolls that opened the overture and hear how completely the sound has filled out. [1]"
+        },
+        {
+          "source_sha256": "16fb650a759edbcb9baa286327673784fb9faad675fd2f3cdb2c1d7ad6c92763",
+          "source": "## 2. 沃尔夫冈·阿马德乌斯·莫扎特 — A 大调第二十三钢琴协奏曲",
+          "text": "## 2. Wolfgang Amadeus Mozart — Piano Concerto No. 23 in A major"
+        },
+        {
+          "source_sha256": "203b30a9f76748958ac57a96141f3762b83debe9375d13aedebd573da2986de2",
+          "source": "内田光子担任钢琴独奏，并在钢琴前指挥克利夫兰管弦乐团。这场演出于 2008 年在塞弗伦斯音乐厅录制，由迪卡唱片公司（Decca）于 2009 年发行。",
+          "text": "Mitsuko Uchida plays the piano and directs The Cleveland Orchestra from the keyboard in this performance recorded at Severance Hall in 2008 and released by Decca in 2009."
+        },
+        {
+          "source_sha256": "5d6f950721eefcbff163384ba585f5dfd80fafa9e9298d3ee4210916f45e9121",
+          "source": "- **音轨 1 · 0:00** 在开篇的快板中，听听弦乐如何引出主旋律，木管乐器又如何回应。单簧管让乐团的音响格外温暖醇厚。[3]\n- **音轨 1 · 约 2:10** 留意内田光子第一次奏响钢琴的时刻。钢琴接过管弦乐开场时已经听熟的音乐，赋予乐句更为亲切的语气。[3]\n- **音轨 1 · 约 5:15** 一个安静的新乐思成为展开部的核心。跟随它在钢琴与乐团之间的传递，听听不断变化的和声如何逐渐打破开头的宁静。[4]\n- **音轨 1 · 约 7:15** 当音乐逐渐回到 A 大调时，辨认出开头的旋律。听听这一次，钢琴如何参与管弦乐主题的再现。[3]\n- **音轨 1 · 约 10:10** 乐团暂歇，让位于华彩段。听听莫扎特亲自写下的这段独奏，如何将先前的乐思汇聚成一连串更为自由的快速音群、精巧的回音和音区转换。[5]\n- **音轨 2 · 0:00** 柔板以升 F 小调的钢琴独奏开始。感受 6/8 拍每小节中轻轻摇曳的两大拍，听听旋律中相隔甚远的音符之间，那些富有表现力的音程。[3]\n- **音轨 2 · 约 1:00** 听听乐团如何接过钢琴的哀歌。这段旋律最初由琴音会自然衰减的钢琴奏出，留意弦乐和管乐的持续音如何改变了它的性格。[3]\n- **音轨 2 · 约 2:40** 中段转入 A 大调，音乐豁然开朗。听听长笛与单簧管如何在流动的伴奏声部衬托下共同歌唱。[3]\n- **音轨 2 · 约 4:35** 开头的旋律以升 F 小调重现。随着乐章渐近尾声，仔细听乐句之间的留白，以及钢琴与乐团之间愈发细腻的交流。[3]\n- **音轨 3 · 0:00** 很快的快板以钢琴独奏活泼地开场。记住那句轻快而富有弹性的开场乐句。它是回旋曲的主部主题，会一次次把音乐带回原点。[4]\n- **音轨 3 · 约 3:00** 在彼此形成对比的各个插部中，留意较为暗淡的小调色彩。跟随木管乐器，听它们如何引出新的旋律乐思，把钢琴也引入对话。[3]\n- **音轨 3 · 约 6:45** 终乐章渐近尾声，在钢琴的快速音型中辨认出熟悉的主部主题。听听乐团如何轻松地接住独奏者充满活力的节奏。[4]",
+          "text": "- **Track 1 · 0:00** In the opening Allegro, listen to the strings introduce the principal melody and the woodwinds answer. The clarinets give the orchestral sound a particularly mellow warmth. [3]\n- **Track 1 · approx. 2:10** Listen for Uchida's first entrance. The piano takes up music already familiar from the orchestral opening, giving its phrases a more intimate inflection. [3]\n- **Track 1 · approx. 5:15** A quiet new idea becomes the focus of the development section. Follow it between piano and orchestra as changing harmonies gradually disturb the opening serenity. [4]\n- **Track 1 · approx. 7:15** Recognise the opening melody as the music finds its way back to A major. Listen for how the piano now participates in the return of the orchestral themes. [3]\n- **Track 1 · approx. 10:10** The orchestra pauses for the cadenza. Hear how Mozart's written-out solo passage gathers earlier ideas into a freer sequence of runs, delicate turns and changes of register. [5]\n- **Track 2 · 0:00** The Adagio begins with piano alone in F-sharp minor. Feel the two gently rocking beats within each bar of 6/8 and listen to the expressive distances between the melody's widely spaced notes. [3]\n- **Track 2 · approx. 1:00** Hear the orchestra take up the piano's lament. Notice how sustained string and wind tones change the character of a melody first heard on an instrument whose notes naturally fade. [3]\n- **Track 2 · approx. 2:40** The central episode opens into A major. Listen for the flute and clarinet singing together, supported by the flowing movement of the accompanying voices. [3]\n- **Track 2 · approx. 4:35** The opening melody returns in F-sharp minor. Listen closely to the spaces between phrases and to the increasingly delicate exchanges between piano and orchestra as the movement draws to a close. [3]\n- **Track 3 · 0:00** The Allegro assai springs into motion with the piano alone. Remember the buoyant opening phrase. It is the rondo refrain that will bring the music home repeatedly. [4]\n- **Track 3 · approx. 3:00** Listen for darker minor-key colours among the contrasting episodes. Follow the woodwinds as they introduce fresh melodic ideas and draw the piano into their conversation. [3]\n- **Track 3 · approx. 6:45** As the finale approaches its closing pages, recognise the familiar refrain among the rapid piano figures. Hear how readily the orchestra catches the soloist's rhythmic energy. [4]"
+        },
+        {
+          "source_sha256": "795d1255e48116a60dff22ec44f5952e5ad8a0b16027d32f156bdbe9ede68e79",
+          "source": "## 3. 卡尔·尼尔森 — 第四交响曲 Det uudslukkelige（《不灭》）",
+          "text": "## 3. Carl Nielsen — Symphony No. 4, Det uudslukkelige (The Inextinguishable)"
+        },
+        {
+          "source_sha256": "81d133954f1820d9cfeabd86e1260f6475c5ecce6b92abc584c614ab23082ee4",
+          "source": "科林·戴维斯爵士指挥伦敦交响乐团，录音收录于 LSO Live 于 2011 年发行的专辑*《尼尔森：第四、第五交响曲》*。",
+          "text": "Sir Colin Davis conducts the London Symphony Orchestra on *Nielsen: Symphonies Nos. 4 & 5*, released by LSO Live in 2011."
+        },
+        {
+          "source_sha256": "0608c0d21ba709bbfbed95539a39f3a1a18737d1b565a8471d0a2c75308ee70d",
+          "source": "- **音轨 1 · 0:00** 快板没有引子，一上来就猛然爆发。听听短促有力的音型如何在乐团各处来回抛接，感受不同调性相互拉扯带来的不安。[6]\n- **音轨 1 · 约 1:45** 留意两支单簧管以三度音程唱出的一段较为柔和的旋律。记住这段曲调的轮廓，尤其是两个声部一同移动的方式。它将在终乐章中发挥决定性的作用。[6]\n- **音轨 1 · 约 5:00** 跟随开头的节奏音型，听尼尔森如何将它们拆开，在不同乐器组之间传递。即使在较为安静的段落中，仍能感到一股向前推进的力量。[6]\n- **音轨 1 · 约 8:30** 当乐章接近过渡段时，留意小提琴以及下方的定音鼓声。四个乐章连续演奏，切换音轨时也请接着听下去。[6]\n- **音轨 2 · 0:00** 稍快的小快板将木管乐器推到前景。在弦乐拨奏的衬托下，各件木管乐器轮流奏出短小、轻柔而富有起伏的乐句，试着一一分辨它们。[6]\n- **音轨 2 · 约 2:15** 跟随管乐与弦乐之间不断变化的平衡。留意在这个较为轻盈的乐章中，尼尔森仅凭奏法与乐器音色的细微变化，就赋予了音乐多么丰富的个性。[6]\n- **音轨 3 · 0:00** 稍慢、近似行板的柔板，以定音鼓脉动般的鼓声上方一段激昂的小提琴旋律开场。听听小提琴把每个乐句延展得多么悠长，而鼓声又如何不断催促它们向前。[6]\n- **音轨 3 · 约 4:15** 随着乐团中更多声部加入，感受和声逐渐增添的分量。即便周围的织体变得密集，也试着在耳中始终留住那条宽广如歌的旋律线。[6]\n- **音轨 3 · 约 7:35** 听听双簧管与高音弦乐如何营造出片刻非同寻常的静谧。经过这片刻的悬停，弦乐突然席卷而来，直奔终乐章，格外令人震撼。[7]\n- **音轨 4 · 0:00** 最后的快板在疾驰的弦乐音型中释放出积蓄已久的紧张感。随着乐团气势渐盛，听听铜管乐器如何让音响变得更加开阔。[6]\n- **音轨 4 · 约 3:30** 留意分居乐团两侧的两组定音鼓之间的交锋。跟随立体声声场中左右呼应的鼓声，听它们如何一次次阻挠旋律的推进。[6][7]\n- **音轨 4 · 约 6:45** 辨认出第一乐章中那段柔和的单簧管旋律。如今，它已扩展为整个乐团在 E 大调上奏出的宏伟而坚定的宣言。听听这段曾让人获得片刻安宁的曲调，如何最终主宰了整部交响曲。[6]",
+          "text": "- **Track 1 · 0:00** The Allegro erupts without an introduction. Listen for the short, forceful figures thrown across the orchestra and the unsettling pull of competing tonalities. [6]\n- **Track 1 · approx. 1:45** Listen for two clarinets singing a gentler melody in thirds. Remember the shape of this tune, especially the way the two voices move together. It will have a decisive role in the finale. [6]\n- **Track 1 · approx. 5:00** Follow the opening rhythmic figures as Nielsen breaks them apart and passes them between instrumental groups. Even the quieter passages retain a sense of forward pressure. [6]\n- **Track 1 · approx. 8:30** Listen for the violins and the timpani beneath them as the movement approaches its transition. The four movements run continuously, so keep listening across the track boundary. [6]\n- **Track 2 · 0:00** The Poco allegretto brings the woodwinds into the foreground. Pick out individual instruments as they exchange short, gently lilting phrases over plucked strings. [6]\n- **Track 2 · approx. 2:15** Follow the changing balance between winds and strings. Notice how much character Nielsen draws from small changes of articulation and instrumental colour within this lighter movement. [6]\n- **Track 3 · 0:00** The Poco adagio quasi andante opens with an impassioned violin melody above pulsating timpani. Listen to how far the violins stretch each phrase while the drums keep urging them onwards. [6]\n- **Track 3 · approx. 4:15** As more orchestral voices enter, follow the growing weight of the harmony. Try to keep the broad singing line in your ear even when the surrounding texture becomes crowded. [6]\n- **Track 3 · approx. 7:35** Listen for the oboe and high strings creating a moment of extraordinary stillness. The sudden sweep of the strings towards the finale is all the more startling after this suspension. [7]\n- **Track 4 · 0:00** The final Allegro releases the accumulated tension in racing string figures. Listen for the brass broadening the sound as the orchestra gathers momentum. [6]\n- **Track 4 · approx. 3:30** Listen for the confrontation between two sets of timpani on opposite sides of the orchestra. Follow their answering strokes across the stereo field and hear how they repeatedly challenge the progress of the melody. [6][7]\n- **Track 4 · approx. 6:45** Recognise the gentle clarinet melody from the first movement, now expanded into a magnificent orchestral affirmation in E major. Hear how the tune that once offered a brief refuge comes to dominate the entire symphony. [6]"
+        },
+        {
+          "source_sha256": "95d93065e8a34be82d81b7e09fe98d491a8db7f8a206a74bedbb19ebdf2c6ecf",
+          "source": "## 参考资料",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "e841d0db6ada943c6aa74322c6162a939d7b87237f02219a43452fd6663aa3a3",
+          "source": "[1] 纳什维尔交响乐团，[焦阿基诺·罗西尼：《贼鹊》序曲](https://www.nashvillesymphony.org/classical-program-notes/gioachino-rossini-overture-to-la-gazza-ladra/)。",
+          "text": "[1] Nashville Symphony, [Gioachino Rossini: Overture to La gazza ladra](https://www.nashvillesymphony.org/classical-program-notes/gioachino-rossini-overture-to-la-gazza-ladra/)."
+        },
+        {
+          "source_sha256": "16c0ba29bfcd43e355ad08c24647453c3f01f57e146a775630b474aa27450c3c",
+          "source": "[2] 克里斯托弗·库克，[斯卡拉爱乐乐团与里卡尔多·夏伊，巴比肯艺术中心音乐会节目说明](https://www.barbican.org.uk/sites/default/files/documents/2018-01/Filarmonica%20Chailly%20for%20web3.pdf)。",
+          "text": "[2] Christopher Cook, [Filarmonica della Scala and Riccardo Chailly, Barbican programme notes](https://www.barbican.org.uk/sites/default/files/documents/2018-01/Filarmonica%20Chailly%20for%20web3.pdf)."
+        },
+        {
+          "source_sha256": "309215c3882433052df290cd29d6a20a4624524307d2ad85592665f17a50ab1a",
+          "source": "[3] 洛杉矶爱乐乐团，[A 大调第二十三钢琴协奏曲，K. 488](https://www.laphil.com/works/piano-concerto-no-23-in-a-k-488)。",
+          "text": "[3] Los Angeles Philharmonic, [Piano Concerto No. 23 in A, K. 488](https://www.laphil.com/works/piano-concerto-no-23-in-a-k-488)."
+        },
+        {
+          "source_sha256": "df8797ba12221019077a20a5ef2fc7c2987619461a577f85904f37c786a9f55e",
+          "source": "[4] 皮博迪音乐学院，[A 大调第二十三钢琴协奏曲，K. 488](https://peabody.contentdm.oclc.org/digital/api/collection/p16613coll31/id/6039/download#page=2)。",
+          "text": "[4] Peabody Institute, [Piano Concerto No. 23 in A major, K. 488](https://peabody.contentdm.oclc.org/digital/api/collection/p16613coll31/id/6039/download#page=2)."
+        },
+        {
+          "source_sha256": "62230de3c341458a511931f0832820b114c0fe65fbba9da6635f87a9bc8a6b15",
+          "source": "[5] 赫尔曼·贝克，[《新莫扎特全集》钢琴协奏曲第七卷，英文前言](https://dme.mozarteum.at/DME/objs/pdf/nma_157_-16_-3_eng.pdf)。",
+          "text": "[5] Hermann Beck, [Neue Mozart-Ausgabe, Piano Concertos, Volume 7, English preface](https://dme.mozarteum.at/DME/objs/pdf/nma_157_-16_-3_eng.pdf)."
+        },
+        {
+          "source_sha256": "900f77239c707483c3f38d11c418b0d0e057a31a3eb9b0b43771a1d7f9098dac",
+          "source": "[6] 洛杉矶爱乐乐团，[第四交响曲《不灭》](https://www.laphil.com/works/symphony-no-4-the-inextinguishable)。",
+          "text": "[6] Los Angeles Philharmonic, [Symphony No. 4, The Inextinguishable](https://www.laphil.com/works/symphony-no-4-the-inextinguishable)."
+        },
+        {
+          "source_sha256": "fd598d894a04430bd6c1ffdd9d75078bdff0f70a88d98e945de7862e9cf06604",
+          "source": "[7] 乔安娜·维德，国家青年管弦乐团，[《Illuminate》音乐会节目说明：尼尔森第四交响曲](https://www.nyo.org.uk/wp-content/uploads/Illuminate-programme.pdf#page=4)。",
+          "text": "[7] Joanna Wyd, National Youth Orchestra, [Illuminate, programme notes on Nielsen's Fourth Symphony](https://www.nyo.org.uk/wp-content/uploads/Illuminate-programme.pdf#page=4)."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "513993768b1b242c78afe905f02d6f85f24b1d5d5434e66a7b0afc025b9fcd8a",
+      "origin": "authored_from_english_sources"
+    },
+    "selection.md": {
+      "source_sha256": "6929ead6ebd059b366e2817b222d109fd391ef1d66b914bab461c20fe61c4a9c",
+      "blocks": [
+        {
+          "source_sha256": "683516f2585570226f7c1320b0058818c4605a785319301722cc265f0299fd1e",
+          "source": "反复聆听罗西尼的《贼鹊》序曲，乐趣之一在于发现，这首曲子之所以如此激动人心，有很大一部分要归功于乐器之间的互动。里卡尔多·夏伊与国家爱乐乐团为迪卡录制的版本，尤其适合入门。乔治·霍尔既赞赏这场演奏一往直前的气势，也称赞录音将罗西尼的配器展现得清清楚楚。两者兼备，让夏伊的版本在这里略胜皮耶罗·甘巴一筹。试着跟随一个主题，听它如何从弦乐传到木管，再听各声部如何相继加入，让渐强的乐势不断积聚。*《谐谑曲》*杂志的一篇唱片比较文章认为，夏伊的演绎在精致与辉煌程度上不及几位享有盛名的同行，但他在戏剧张力与乐队声部的清晰度之间取得了平衡，即使音乐愈发激动人心，你也能轻松跟上这些声部之间的呼应。",
+          "text": "One of the pleasures of listening to Rossini’s *The Thieving Magpie* overture more than once is discovering how much of its excitement comes from the way the instruments interact. Riccardo Chailly’s Decca recording with the National Philharmonic Orchestra makes a particularly rewarding introduction. George Hall praised both the momentum of the performance and the clarity with which the recording reveals Rossini’s orchestration. That combination gives Chailly the edge over Piero Gamba here. Follow a theme as it passes from the strings to the woodwinds, then listen for the successive entries that give a crescendo its gathering force. A comparison in *Scherzo* found Chailly less refined and brilliant than several celebrated rivals, but his balance of dramatic energy and orchestral clarity makes it easy to follow those exchanges even as the excitement mounts."
+        },
+        {
+          "source_sha256": "fed250993490f76dd487c81b118bfb5f8caccea600d2a65e4021133c3363233c",
+          "source": "在莫扎特的《A大调第二十三钢琴协奏曲》K. 488 中，乐器之间的对话多了几分亲密感。内田光子在这张迪卡录音中一边弹琴，一边指挥克利夫兰管弦乐团，*《卫报》*尤其欣赏这版演绎如室内乐般的通透感。听听钢琴与管乐如何共同塑造一个乐句，尤其留意一个声部如何接过另一个声部意犹未尽的乐思。与莱夫·奥韦·安兹涅斯相比，内田光子格外动人之处，在于她在最后两个乐章之间跨越了如此之大的情感距离。迈克尔·坦纳欣赏她在慢乐章中愿意探入悲伤的深处，也欣赏她在终乐章中尽情释放的欢欣之情。坦纳也觉得录音的声音偏软，且不够稳定，因此，对有心细辨音色差异的听众来说，安兹涅斯的版本很值得拿来对照着听。",
+          "text": "In Mozart’s Piano Concerto No. 23 in A major, K. 488, the conversation between instruments takes on a more intimate character. Mitsuko Uchida directs the Cleveland Orchestra from the piano in a Decca recording that *The Guardian* admired for its chamber-like transparency. Listen to how the piano and winds share the shaping of a phrase, particularly when one voice picks up a thought the other has left unfinished. What makes Uchida especially compelling alongside Leif Ove Andsnes is the emotional distance she travels between the last two movements. Michael Tanner admired her willingness to explore the depths of the slow movement’s sorrow and the exhilaration she lets loose in the finale. Tanner also found the recorded sound rather soft and inconsistent, making Andsnes a worthwhile companion for anyone keen to explore fine distinctions of tone colour."
+        },
+        {
+          "source_sha256": "b8d6b1b2da8264f1c2f4535584afa7db9627dc57ebacf93818bd311b2d6a9e02",
+          "source": "科林·戴维斯爵士在 LSO Live 旗下录制的尼尔森《第四交响曲》*《不灭》*，邀你跟随一个乐思，听它如何贯穿整部交响曲。斯蒂芬·约翰逊将戴维斯与奥斯莫·万斯卡、赫伯特·布隆施泰特相比较时，赞赏戴维斯既能让音乐严谨而富有张力，始终保持明确的方向感，又能展现出异常丰富的人类情感。若想听出开篇的冲突、木管的间奏和弦乐的悲剧性段落如何同属一出徐徐展开的戏剧，这份情感的广度让戴维斯的版本比法比奥·路易西的更胜一筹。急切的步调让人几乎无暇停下来细品细节，*《卫报》*还指出，录音里偶尔能听见戴维斯的哼唱声。到了终乐章，聆听的乐趣便显现出来了，先前的音乐再度响起，让你听出一路走来，它的含义已经发生了多大的变化。",
+          "text": "Sir Colin Davis’s LSO Live recording of Nielsen’s Fourth Symphony, *The Inextinguishable*, invites you to follow a musical thought across the span of an entire symphony. Comparing Davis with Osmo Vänskä and Herbert Blomstedt, Stephen Johnson admired the way Davis combined discipline, intensity and a sustained sense of direction with an unusually rich range of human feeling. That breadth gives Davis the advantage over Fabio Luisi for hearing how the opening conflict, the woodwind interlude and the tragic writing for strings all belong to one unfolding drama. The urgent pace leaves little time to linger over details, and *The Guardian* noted that Davis can occasionally be heard humming. The reward comes in the finale, when the return of earlier music lets you hear how much its meaning has changed along the way."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "941ba23c74b62fd1ab349c99028cccab15c64475c88a5544de41febe989e050c",
+      "origin": "authored_from_english_sources"
+    }
+  }
+}

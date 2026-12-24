@@ -1,0 +1,837 @@
+{
+  "researched_at": "2026-10-14T11:53:20+00:00",
+  "program_hash": "5fa51729db1a7fe1",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "Ludwig van Beethoven",
+        "work": "Piano Concerto No. 1 in C major, Op. 15",
+        "version": "Complete concerto for piano and orchestra, conventional published version; inferred from the listing, not an explicitly confirmed edition.",
+        "movements": [
+          "Allegro con brio",
+          "Largo",
+          "Rondo: Allegro scherzando"
+        ],
+        "typical_duration_min": [
+          30,
+          38
+        ],
+        "version_notes": "The concert page does not specify an edition, cuts or cadenzas. Beethoven revised the concerto before publication in 1801; the published version is the normal concert version. Different first-movement cadenzas, including Beethoven's shorter and longer alternatives or another pianist's cadenza, can appreciably change duration without making the concerto incomplete. Tempo choices also explain substantial differences.",
+        "sources": [
+          {
+            "title": "Beethoven Piano Concertos 1 & 5",
+            "url": "https://aucklandphil.nz/concert/beethoven-piano-cycle-concertos-1-5/",
+            "publication": "Auckland Philharmonia",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms the programme, date and Javier Perianes as piano/director; specifies no edition or cadenza."
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Leif Ove Andsnes, directing from the piano",
+          "orchestra": "Mahler Chamber Orchestra",
+          "soloists": [
+            "Leif Ove Andsnes — piano"
+          ],
+          "label": "Sony Classical",
+          "catalogue_no": "88725420582",
+          "recorded": "22–23 May 2012",
+          "venue": "Rudolfinum, Prague",
+          "release_title": "The Beethoven Journey: Piano Concertos Nos. 1 & 3",
+          "why": "On Donat's and Rickson's assessments, rather than my own complete audition, this narrowly leads Argerich because unusually persuasive musical interaction is supported by unusually strong evidence about audible orchestral detail. Rickson's characterful winds, whispering strings and mixture of cheekiness and grandeur suggest a performance that makes Beethoven's exchanges and changing scale intelligible through repeated listening. The trade-off is a relatively traditional conception and Beethoven's shorter first-movement cadenza, offering less extended exploration than his longest alternative.",
+          "sources": [
+            {
+              "title": "The Beethoven Journey, Vol. 1",
+              "url": "https://www.classical-music.com/reviews/orchestral/beethoven-journey-vol-1-dec-12",
+              "publication": "BBC Music Magazine",
+              "critic": "Misha Donat",
+              "kind": "review",
+              "judgement": "Praises idiomatic playing and excellent recorded sound; identifies the shorter Beethoven cadenza in No. 1."
+            },
+            {
+              "title": "Classical CDs Weekly: Beethoven, Smetana, Gidon Kremer",
+              "url": "https://theartsdesk.com/classical-music/classical-cds-weekly-beethoven-smetana-gidon-kremer",
+              "publication": "The Arts Desk",
+              "critic": "Graham Rickson",
+              "kind": "review",
+              "judgement": "Finds exceptional acoustics, characterful winds, finely shaded strings and an especially witty, lively First Concerto."
+            },
+            {
+              "title": "Sony Music España: first album of The Beethoven Journey",
+              "url": "https://www.sonymusic.es/eventos/el-pianista-leif-ove-andsnes-lanza-el-18-de-octubre-el-primer-album-de-la-serie-de-conciertos-p/",
+              "publication": "Sony Music España",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the performers and live recording at the Rudolfinum on 22–23 May 2012."
+            },
+            {
+              "title": "Beethoven: Piano Concertos Nos. 1 & 3",
+              "url": "https://www.sonyclassical.com/releases/releases-details/beethoven-piano-concertos-nos-1-3",
+              "publication": "Sony Classical",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the Sony release; catalogue number is also printed in Donat's review."
+            }
+          ],
+          "completeness_risk": "Low: all three movements are present, approximately 32:44 in total. The shorter cadenza does not indicate a cut; distinguish this audio release from separately issued concert films.",
+          "spotify_queries": [
+            "Andsnes Beethoven Journey 1 3",
+            "Andsnes Mahler Chamber Beethoven Op 15"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Arts Desk"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Javier Perianes, directing from the piano",
+          "orchestra": "Orquestra de la Comunitat Valenciana",
+          "soloists": [
+            "Javier Perianes — piano"
+          ],
+          "label": "harmonia mundi, according to the session report",
+          "catalogue_no": null,
+          "recorded": "7–9 May 2026, cycle sessions; No. 1 principally recorded on 8 May",
+          "venue": "Auditori, Palau de les Arts Reina Sofía, Valencia",
+          "release_title": null,
+          "why": "A documented recording project involving the concert's pianist/director is worth revisiting when issued. It would become a tie-breaker only if reviews of the finished release establish suitability comparable to the ranked recordings.",
+          "sources": [
+            {
+              "title": "Javier Perianes records the complete Beethoven piano concertos",
+              "url": "https://www.javierperianes.com/en/news/beethoven-piano-concertos-les-arts",
+              "publication": "Javier Perianes official website",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the May 2026 sessions, orchestra, venue and intended 2027 release."
+            },
+            {
+              "title": "Javier Perianes, Beethoven y el arte del 'play-conducting'",
+              "url": "https://elpais.com/cultura/2026-05-11/javier-perianes-beethoven-y-el-arte-del-play-conducting.html",
+              "publication": "El País",
+              "critic": "Pablo L. Rodríguez",
+              "kind": "identity",
+              "judgement": "Reports the harmonia mundi project and the session schedule; this is not a review of the finished album."
+            }
+          ],
+          "completeness_risk": "Unverified for the eventual release: complete concertos were recorded, but final contents and streaming tracks are not established.",
+          "spotify_queries": [
+            "Perianes Beethoven Piano Concerto 1",
+            "Perianes Comunitat Valenciana Beethoven"
+          ],
+          "what_is_unverified": "Official release title, catalogue number, precise release date and two professional publications judging the finished recording; announcement specifies 2027."
+        },
+        {
+          "rank": 2,
+          "conductor": "Seiji Ozawa",
+          "orchestra": "Mito Chamber Orchestra",
+          "soloists": [
+            "Martha Argerich — piano"
+          ],
+          "label": "Decca",
+          "catalogue_no": "4832566",
+          "recorded": "May 2017",
+          "venue": "Art Tower Mito, Mito City, Ibaraki, Japan",
+          "release_title": "Beethoven: Symphony No. 1; Piano Concerto No. 1",
+          "why": "Franks's review and the professional France Musique comparison—not my own complete audition—support placing this above Hough for the way expressive risks illuminate phrasing and mood changes. They describe spontaneous interaction, revealing articulation and contrasts that give the concerto's humour and lyrical warmth particular immediacy. It trails Andsnes narrowly because the evidence for consistently transparent orchestral layers is stronger there; its freer rubato also offers a less steady reference for following the formal argument.",
+          "sources": [
+            {
+              "title": "Concerto pour piano n°1 de Ludwig van Beethoven dans les oreilles de la Tribune",
+              "url": "https://www.radiofrance.fr/francemusique/podcasts/la-tribune-des-critiques-de-disques/concerto-pour-piano-n01-de-ludwig-van-beethoven-dans-les-oreilles-de-la-tribune-8218557",
+              "publication": "France Musique",
+              "critic": "Valérie Chevalier, Mélissa Khong and Christian Merlin; summary by Jérémie Rousseau",
+              "kind": "comparative survey",
+              "judgement": "First among six recent recordings; praises contrasting details, momentum, imaginative rubato and interplay."
+            },
+            {
+              "title": "Beethoven: Symphony No. 1; Piano Concerto No. 1",
+              "url": "https://www.classical-music.com/reviews/concerto/beethoven-symphony-no-1-piano-concerto-no-1",
+              "publication": "BBC Music Magazine",
+              "critic": "Rebecca Franks",
+              "kind": "review",
+              "judgement": "Praises illuminating phrasing, mutual responsiveness, lyrical warmth and sympathetic engineering; reservations mainly concern the accompanying symphony."
+            },
+            {
+              "title": "Beethoven Piano Concerto No. 1 — Argerich, Ozawa",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/beethoven-piano-conc-1-argerich-ozawa-4870",
+              "publication": "Universal Music / Decca",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms Decca, performers, coupling and UPC 00028948325665, corresponding to catalogue 4832566."
+            },
+            {
+              "title": "Ozawa et Argerich, affiche prestigieuse au service d'un Beethoven traditionnel",
+              "url": "https://www.resmusica.com/2018/03/21/ozawa-et-argerich-affiche-prestigieuse-au-service-dun-beethoven-traditionnel/",
+              "publication": "ResMusica",
+              "critic": "Jean-Claude Hulot",
+              "kind": "review",
+              "judgement": "Confirms the 2017 Mito recordings but finds the interpretation more traditional and less original than the other critics do."
+            }
+          ],
+          "completeness_risk": "Low: complete three-movement concerto, approximately 33:25, within an album also containing Symphony No. 1. Select the three concerto tracks; live applause can affect displayed duration.",
+          "spotify_queries": [
+            "Argerich Ozawa Mito Beethoven 1",
+            "Beethoven Argerich Ozawa 4832566"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        },
+        {
+          "rank": 3,
+          "conductor": "Hannu Lintu",
+          "orchestra": "Finnish Radio Symphony Orchestra",
+          "soloists": [
+            "Stephen Hough — piano"
+          ],
+          "label": "Hyperion",
+          "catalogue_no": "CDA68291/3",
+          "recorded": "June 2019",
+          "venue": "Helsinki Music Centre, Finland",
+          "release_title": "Beethoven: The Piano Concertos",
+          "why": "Northcott and Quinn, rather than my own complete audition, support this as a third complementary choice combining individual phrasing with a clearly maintained Classical framework. Their assessments suggest that attentive repetition can reveal how articulation, pedalling and orchestral texture shape the argument without sacrificing feeling. It ranks below the first two because their work-specific evidence for conversational immediacy is stronger, while Northcott notes a somewhat forward piano balance.",
+          "sources": [
+            {
+              "title": "Beethoven: Piano Concertos Nos 1–5",
+              "url": "https://www.classical-music.com/reviews/concerto/beethoven-piano-concertos-nos-1-5-2",
+              "publication": "BBC Music Magazine",
+              "critic": "Bayan Northcott",
+              "kind": "review",
+              "judgement": "Praises fresh phrasing, subtle pedalling and bright orchestral textures; notes the piano is recorded closer than the orchestra."
+            },
+            {
+              "title": "Beethoven: The Piano Concertos (Stephen Hough)",
+              "url": "https://limelight-arts.com.au/reviews/beethoven-the-piano-concertos-stephen-hough/",
+              "publication": "Limelight",
+              "critic": "Michael Quinn",
+              "kind": "review",
+              "judgement": "Finds interpretative individuality, emotional depth and revealing treatment of Beethoven's development across the cycle."
+            },
+            {
+              "title": "Beethoven: The Piano Concertos — CDA68291/3",
+              "url": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA68291/3",
+              "publication": "Hyperion",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms catalogue, performers, June 2019 Helsinki sessions and use of Beethoven's shorter completed cadenza in No. 1."
+            }
+          ],
+          "completeness_risk": "Low: all three movements, approximately 33:18. The shorter Beethoven cadenza accounts for part of the duration difference from longer performances.",
+          "spotify_queries": [
+            "Hough Lintu Beethoven Piano Concertos",
+            "Stephen Hough Beethoven Op 15"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Leif Ove Andsnes, directing from the piano / Mahler Chamber Orchestra / Leif Ove Andsnes — piano / Sony Classical",
+        "why": "On Donat's and Rickson's assessments, rather than my own complete audition, this narrowly leads Argerich because unusually persuasive musical interaction is supported by unusually strong evidence about audible orchestral detail. Rickson's characterful winds, whispering strings and mixture of cheekiness and grandeur suggest a performance that makes Beethoven's exchanges and changing scale intelligible through repeated listening. The trade-off is a relatively traditional conception and Beethoven's shorter first-movement cadenza, offering less extended exploration than his longest alternative.",
+        "sources": [
+          {
+            "title": "The Beethoven Journey, Vol. 1",
+            "url": "https://www.classical-music.com/reviews/orchestral/beethoven-journey-vol-1-dec-12",
+            "publication": "BBC Music Magazine",
+            "critic": "Misha Donat",
+            "kind": "review",
+            "judgement": "Praises idiomatic playing and excellent recorded sound; identifies the shorter Beethoven cadenza in No. 1."
+          },
+          {
+            "title": "Classical CDs Weekly: Beethoven, Smetana, Gidon Kremer",
+            "url": "https://theartsdesk.com/classical-music/classical-cds-weekly-beethoven-smetana-gidon-kremer",
+            "publication": "The Arts Desk",
+            "critic": "Graham Rickson",
+            "kind": "review",
+            "judgement": "Finds exceptional acoustics, characterful winds, finely shaded strings and an especially witty, lively First Concerto."
+          },
+          {
+            "title": "Sony Music España: first album of The Beethoven Journey",
+            "url": "https://www.sonymusic.es/eventos/el-pianista-leif-ove-andsnes-lanza-el-18-de-octubre-el-primer-album-de-la-serie-de-conciertos-p/",
+            "publication": "Sony Music España",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms the performers and live recording at the Rudolfinum on 22–23 May 2012."
+          },
+          {
+            "title": "Beethoven: Piano Concertos Nos. 1 & 3",
+            "url": "https://www.sonyclassical.com/releases/releases-details/beethoven-piano-concertos-nos-1-3",
+            "publication": "Sony Classical",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms the Sony release; catalogue number is also printed in Donat's review."
+          }
+        ],
+        "album": {
+          "id": "4Ylk4JpLyjIv99MbO9tvrj",
+          "name": "The Beethoven Journey: Piano Concertos Nos. 1 & 3",
+          "release_date": "2012-09-11",
+          "artists": [
+            "Ludwig van Beethoven",
+            "Leif Ove Andsnes"
+          ],
+          "url": "https://open.spotify.com/album/4Ylk4JpLyjIv99MbO9tvrj"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:4MhLxotYfra73grLRMMkCy",
+            "name": "Piano Concerto No. 1 in C Major, Op. 15: I. Allegro con brio",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 829812,
+            "artists": [
+              "Ludwig van Beethoven",
+              "Leif Ove Andsnes",
+              "Mahler Chamber Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:6D3leT4IIpouAyJ0bRj9D5",
+            "name": "Piano Concerto No. 1 in C Major, Op. 15: II. Largo",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 626931,
+            "artists": [
+              "Ludwig van Beethoven",
+              "Leif Ove Andsnes",
+              "Mahler Chamber Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:1NjTJ2VU4tLVDCEiWCn8a0",
+            "name": "Piano Concerto No. 1 in C Major, Op. 15: III. Rondo. Allegro scherzando",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 509533,
+            "artists": [
+              "Ludwig van Beethoven",
+              "Leif Ove Andsnes",
+              "Mahler Chamber Orchestra"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Allegro con brio",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Largo",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Rondo: Allegro scherzando",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          }
+        ],
+        "total_min": 32.8,
+        "match_reason": "Matches the requested original release title and performers. Andsnes is named, although his directing role is not separately stated in the supplied listing. Tracks 1–3 contain the complete concerto in movement order, totaling 32:44; tracks 4–6 belong to Concerto No. 3 and are excluded.",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Leif Ove Andsnes, directing from the piano / Mahler Chamber Orchestra / Leif Ove Andsnes — piano / Sony Classical",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null
+        }
+      ],
+      "last_try": "2026-10-14T11:53:20+00:00"
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Ludwig van Beethoven",
+        "work": "Piano Concerto No. 5 in E-flat major, Op. 73, 'Emperor'",
+        "version": "Complete concerto for piano and orchestra, standard published version; inferred from the listing, not an explicitly confirmed edition.",
+        "movements": [
+          "Allegro",
+          "Adagio un poco mosso",
+          "Rondo: Allegro"
+        ],
+        "typical_duration_min": [
+          36,
+          42
+        ],
+        "version_notes": "The concert page specifies no cuts, arrangement or edition. Beethoven supplies the cadenza-like passages and explicitly excludes an improvised first-movement cadenza at the customary location. The second movement leads directly into the finale; separate streaming tracks do not imply a musical break. Differences in tempo, instruments, ornamentation or continuo practice ordinarily represent interpretative choices rather than a different complete version.",
+        "sources": [
+          {
+            "title": "Beethoven Piano Concertos 1 & 5",
+            "url": "https://aucklandphil.nz/concert/beethoven-piano-cycle-concertos-1-5/",
+            "publication": "Auckland Philharmonia",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms the Emperor Concerto in the programme without specifying an alternative version."
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 3,
+          "conductor": "Pablo Heras-Casado",
+          "orchestra": "Freiburger Barockorchester",
+          "soloists": [
+            "Kristian Bezuidenhout — fortepiano"
+          ],
+          "label": "harmonia mundi",
+          "catalogue_no": "HMM902411",
+          "recorded": "December 2017",
+          "venue": "Ensemblehaus Freiburg, Germany",
+          "release_title": "Beethoven: Piano Concertos Nos. 2 & 5 'Emperor'",
+          "why": "The two critics agree on spontaneity; my ranking derives from their reviews, not a complete personal audition. This ranks above Freire as a contrasting way to follow articulation, orchestral responses and changing instrumental colours, with the fortepiano's shorter sustain offering another perspective on the texture. The trade-off is substantial: Donat questions power in the double-octave passage and some pedalling, so the clear, characterful approach does not deliver uniformly imposing sonority.",
+          "sources": [
+            {
+              "title": "Beethoven: Piano Concertos Nos 2 & 5",
+              "url": "https://www.classical-music.com/reviews/concerto/beethoven-piano-concertos-nos-2-5",
+              "publication": "BBC Music Magazine",
+              "critic": "Misha Donat",
+              "kind": "review",
+              "judgement": "Praises exciting virtuosity and improvisatory opening flourishes; questions double-octave power and insufficient sustaining pedal."
+            },
+            {
+              "title": "Bezuidenhout: Beethoven Piano Concertos 2 and 5 review — boisterous and charming",
+              "url": "https://www.theguardian.com/music/2020/feb/20/bezuidenhout-beethoven-piano-concertos-2-and-5-review",
+              "publication": "The Guardian",
+              "critic": "Erica Jeal",
+              "kind": "review",
+              "judgement": "Jeal praises reflective depth and dancing interplay, while finding occasional fussiness."
+            },
+            {
+              "title": "Beethoven: Piano Concertos Nos. 2 & 5 — original harmonia mundi booklet",
+              "url": "https://eclassical.textalk.se/shop/17115/art44/5050044-5fab48-3149020940426_01.pdf",
+              "publication": "harmonia mundi",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms catalogue, December 2017 Freiburg sessions and a Rodney Regier copy of an 1824 Conrad Graf fortepiano."
+            }
+          ],
+          "completeness_risk": "Low: all three Emperor movements are listed, approximately 36:26. The Robert Levin cadenza credited elsewhere on this album belongs to Concerto No. 2, not the Emperor.",
+          "spotify_queries": [
+            "Bezuidenhout Heras Casado Beethoven Emperor",
+            "Bezuidenhout Beethoven 2 5 HMM902411"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Javier Perianes, directing from the piano",
+          "orchestra": "Orquestra de la Comunitat Valenciana",
+          "soloists": [
+            "Javier Perianes — piano"
+          ],
+          "label": "harmonia mundi, according to the session report",
+          "catalogue_no": null,
+          "recorded": "7–9 May 2026, cycle sessions; Emperor principally recorded on 8 May",
+          "venue": "Auditori, Palau de les Arts Reina Sofía, Valencia",
+          "release_title": null,
+          "why": "The concert's pianist/director has recorded this concerto within an announced complete cycle. Its eventual release could help establish familiarity with his musical voice, but only after finished-recording criticism supports equal suitability with the ranked choices.",
+          "sources": [
+            {
+              "title": "Javier Perianes records the complete Beethoven piano concertos",
+              "url": "https://www.javierperianes.com/en/news/beethoven-piano-concertos-les-arts",
+              "publication": "Javier Perianes official website",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the cycle sessions and a planned release in 2027."
+            },
+            {
+              "title": "Javier Perianes, Beethoven y el arte del 'play-conducting'",
+              "url": "https://elpais.com/cultura/2026-05-11/javier-perianes-beethoven-y-el-arte-del-play-conducting.html",
+              "publication": "El País",
+              "critic": "Pablo L. Rodríguez",
+              "kind": "identity",
+              "judgement": "Documents the Emperor session on 8 May and identifies harmonia mundi; does not assess a finished commercial release."
+            }
+          ],
+          "completeness_risk": "Unverified for the eventual issue: final contents, editing and track availability remain unconfirmed.",
+          "spotify_queries": [
+            "Perianes Beethoven Emperor",
+            "Perianes Comunitat Valenciana Beethoven 5"
+          ],
+          "what_is_unverified": "Release title, catalogue number, exact publication date and two professional reviews of the finished recording; announced for 2027."
+        },
+        {
+          "rank": 1,
+          "conductor": "Hannu Lintu",
+          "orchestra": "Finnish Radio Symphony Orchestra",
+          "soloists": [
+            "Stephen Hough — piano"
+          ],
+          "label": "Hyperion",
+          "catalogue_no": "CDA68291/3",
+          "recorded": "June 2019",
+          "venue": "Helsinki Music Centre, Finland",
+          "release_title": "Beethoven: The Piano Concertos",
+          "why": "My review-based ranking, without a complete personal audition, places Hough narrowly above Helmchen for the combination of imaginative detail, formal proportion and sustained expressive dialogue. Northcott's assessment and the 2024 comparative panel suggest an Emperor whose grandeur, reflective middle movement and playful finale remain parts of one intelligible argument. The trade-off is the forward piano balance and occasional questionable upper-register tuning reported by Northcott.",
+          "sources": [
+            {
+              "title": "Le concerto pour piano n°5 'L'Empereur' de Beethoven dans les oreilles de la Tribune",
+              "url": "https://www.radiofrance.fr/francemusique/podcasts/la-tribune-des-critiques-de-disques/troisieme-concerto-pour-piano-de-ludwig-van-beethoven-3298117",
+              "publication": "France Musique",
+              "critic": "Bertrand Boissard, Elsa Fottorino and Sarah Nemtanu; summary by Jérémie Rousseau",
+              "kind": "comparative survey",
+              "judgement": "First among six recent recordings; praises thoughtful individuality, intimate dialogue, rhythmic character and excellent recording."
+            },
+            {
+              "title": "Beethoven: Piano Concertos Nos 1–5",
+              "url": "https://www.classical-music.com/reviews/concerto/beethoven-piano-concertos-nos-1-5-2",
+              "publication": "BBC Music Magazine",
+              "critic": "Bayan Northcott",
+              "kind": "review",
+              "judgement": "Finds grandeur without inflation and crisp textures; qualifies praise with piano perspective and upper-register tuning reservations."
+            },
+            {
+              "title": "Beethoven: The Piano Concertos (Stephen Hough)",
+              "url": "https://limelight-arts.com.au/reviews/beethoven-the-piano-concertos-stephen-hough/",
+              "publication": "Limelight",
+              "critic": "Michael Quinn",
+              "kind": "review",
+              "judgement": "Praises the cycle's probing individuality, emotional range and ability to reveal familiar music afresh."
+            },
+            {
+              "title": "Beethoven: The Piano Concertos — CDA68291/3",
+              "url": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA68291/3",
+              "publication": "Hyperion",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms performers, catalogue number, recording month and venue."
+            }
+          ],
+          "completeness_risk": "Low: complete three-movement Emperor, approximately 38:53. Select the Op. 73 tracks from the five-concerto album.",
+          "spotify_queries": [
+            "Hough Lintu Beethoven Emperor",
+            "Stephen Hough Beethoven Op 73"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        },
+        {
+          "rank": 2,
+          "conductor": "Andrew Manze",
+          "orchestra": "Deutsches Symphonie-Orchester Berlin",
+          "soloists": [
+            "Martin Helmchen — piano"
+          ],
+          "label": "Alpha Classics",
+          "catalogue_no": "ALPHA555",
+          "recorded": "May 2019",
+          "venue": "Berliner Philharmonie, Berlin",
+          "release_title": "Beethoven: Piano Concertos 2 & 5 'Emperor'",
+          "why": "Whitehouse's assessment and the comparative panel—not my own full audition—place this above Bezuidenhout for its particularly well-supported balance between piano and orchestra, alongside substantial dramatic force. Their descriptions make it promising for following the first movement's dialogue, the anticipatory transition into the finale and the final piano–timpani exchanges. It trails Hough because the 2024 panel found the slow movement somewhat overemphatic, while Wladika also hears occasional haste.",
+          "sources": [
+            {
+              "title": "Beethoven 250 Award",
+              "url": "https://www.gramophone.co.uk/awards/gramophone-classical-music-awards-2020/beethoven-250-award",
+              "publication": "Gramophone",
+              "critic": "Richard Whitehouse",
+              "kind": "award",
+              "judgement": "Praises poised dialogue, the slow-movement transition, energetic humour and exemplary piano–orchestra balance."
+            },
+            {
+              "title": "Le concerto pour piano n°5 'L'Empereur' de Beethoven dans les oreilles de la Tribune",
+              "url": "https://www.radiofrance.fr/francemusique/podcasts/la-tribune-des-critiques-de-disques/troisieme-concerto-pour-piano-de-ludwig-van-beethoven-3298117",
+              "publication": "France Musique",
+              "critic": "Bertrand Boissard, Elsa Fottorino and Sarah Nemtanu; summary by Jérémie Rousseau",
+              "kind": "comparative survey",
+              "judgement": "Second among six; praises explosive freedom and a jubilant finale, with reservations about the slow movement."
+            },
+            {
+              "title": "Piano Concertos 2 und 'Emperor'",
+              "url": "https://dasorchester.de/artikel/piano-concertos-2-5-emperor/",
+              "publication": "das Orchester",
+              "critic": "Bernd Wladika",
+              "kind": "review",
+              "judgement": "Praises Helmchen's responsiveness to orchestral partners and contrasts of intimacy and heroism; notes occasional hectic turns."
+            },
+            {
+              "title": "Martin Helmchen und Andrew Manze mit Beethovens Klavierkonzerten Nr. 2 und 5",
+              "url": "https://www.dso-berlin.de/media/pdf/PM_CD_Helmchen_Manze_Beethoven_2019-10-25-1-.pdf",
+              "publication": "Deutsches Symphonie-Orchester Berlin",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms performers, coupling, Alpha Classics and catalogue Alpha 555."
+            },
+            {
+              "title": "Beethoven: Piano Concertos 2 & 5 'Emperor' — original recording metadata",
+              "url": "https://www.qobuz.com/ie-en/album/beethoven-piano-concertos-2-5-emperor-martin-helmchen-deutsches-symphonie-orchester-berlin-and-andrew-manze/uqd1j6ui9lnyb",
+              "publication": "Qobuz / Alpha-supplied metadata",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Identifies the Emperor sessions as May 2019 at the Berliner Philharmonie."
+            }
+          ],
+          "completeness_risk": "Low: three complete movements, approximately 37:36. The coupled Second Concerto was recorded separately; do not apply its October 2018 studio date to the Emperor.",
+          "spotify_queries": [
+            "Helmchen Manze Beethoven Emperor",
+            "Helmchen Beethoven 2 5 Alpha"
+          ],
+          "professional_sources": [
+            "Gramophone"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (Gramophone); 2 required"
+        },
+        {
+          "rank": 4,
+          "conductor": "Riccardo Chailly",
+          "orchestra": "Gewandhausorchester Leipzig",
+          "soloists": [
+            "Nelson Freire — piano"
+          ],
+          "label": "Decca",
+          "catalogue_no": "4786771",
+          "recorded": "5–8 March 2014",
+          "venue": "Gewandhaus, Leipzig",
+          "release_title": "Beethoven: Piano Concerto No. 5 'Emperor'; Piano Sonata No. 32",
+          "why": "These critics offer a genuinely divided case, rather than evidence of an uncontested benchmark; I have not auditioned the recording in full. Hamilton's account of Freire moving naturally between rhythmic life and lyricism supports a valuable fourth choice, and the 2017 comparative panel found the partnership exceptionally convincing. It ranks below Bezuidenhout because the 2024 panel specifically questions obscured detail and slow-movement continuity, concerns especially relevant to this listener.",
+          "sources": [
+            {
+              "title": "Beethoven: Emperor Concert (Nelson Freire, Leipzig Gewandhaus/Chailly)",
+              "url": "https://limelight-arts.com.au/reviews/beethoven-emperor-concert-nelson-freire-leipzig-gewandhauschailly/",
+              "publication": "Limelight",
+              "critic": "Gordon Hamilton",
+              "kind": "review",
+              "judgement": "Praises Freire's movement between vitality and lyricism, while finding the orchestra occasionally more muscular than the pianist."
+            },
+            {
+              "title": "Quelle est la meilleure version du Concerto pour piano 'L'Empereur' de Ludwig van Beethoven?",
+              "url": "https://www.radiofrance.fr/francemusique/quelle-est-la-meilleure-version-du-concerto-pour-piano-l-empereur-de-ludwig-van-beethoven-4780778",
+              "publication": "France Musique",
+              "critic": "Brigitte Eusebio, Alisée Hadj Larbi, Anthony Ndika and François Ritter",
+              "kind": "comparative survey",
+              "judgement": "First among six post-1997 recordings; praises partnership, restrained emotion and changing finale moods."
+            },
+            {
+              "title": "Le concerto pour piano n°5 'L'Empereur' de Beethoven dans les oreilles de la Tribune",
+              "url": "https://www.radiofrance.fr/francemusique/podcasts/la-tribune-des-critiques-de-disques/troisieme-concerto-pour-piano-de-ludwig-van-beethoven-3298117",
+              "publication": "France Musique",
+              "critic": "Bertrand Boissard, Elsa Fottorino and Sarah Nemtanu; summary by Jérémie Rousseau",
+              "kind": "comparative survey",
+              "judgement": "Third among six; admires opulence but criticises submerged detail, slow-movement fragmentation and an insufficiently involving finale."
+            },
+            {
+              "title": "Beethoven Piano Concerto No. 5 — Freire, Chailly",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/beethoven-piano-conc-5-freirechailly-11855",
+              "publication": "Universal Music / Decca",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms performers, Decca release and coupling; the current digital product has a different identifier from the original CD."
+            },
+            {
+              "title": "Beethoven: Piano Concerto No. 5 & Piano Sonata No. 32 — release metadata",
+              "url": "https://www.prestomusic.com/classical/products/8046542--beethoven-piano-concerto-no-5-piano-sonata-no-32",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Used only for identity: confirms original catalogue 4786771, 2014 recording and Gewandhaus venue."
+            }
+          ],
+          "completeness_risk": "Low: all three concerto movements, approximately 37:33. The accompanying Op. 111 sonata is a separate work and was recorded in Berlin, not at the concerto's Leipzig venue.",
+          "spotify_queries": [
+            "Freire Chailly Beethoven Emperor",
+            "Freire Beethoven Concerto 5 Sonata 111"
+          ],
+          "professional_sources": [],
+          "what_is_unverified": "only 0 professional publication(s) with a working link (none); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Pablo Heras-Casado / Freiburger Barockorchester / Kristian Bezuidenhout — fortepiano / harmonia mundi",
+        "why": "The two critics agree on spontaneity; my ranking derives from their reviews, not a complete personal audition. This ranks above Freire as a contrasting way to follow articulation, orchestral responses and changing instrumental colours, with the fortepiano's shorter sustain offering another perspective on the texture. The trade-off is substantial: Donat questions power in the double-octave passage and some pedalling, so the clear, characterful approach does not deliver uniformly imposing sonority.",
+        "sources": [
+          {
+            "title": "Beethoven: Piano Concertos Nos 2 & 5",
+            "url": "https://www.classical-music.com/reviews/concerto/beethoven-piano-concertos-nos-2-5",
+            "publication": "BBC Music Magazine",
+            "critic": "Misha Donat",
+            "kind": "review",
+            "judgement": "Praises exciting virtuosity and improvisatory opening flourishes; questions double-octave power and insufficient sustaining pedal."
+          },
+          {
+            "title": "Bezuidenhout: Beethoven Piano Concertos 2 and 5 review — boisterous and charming",
+            "url": "https://www.theguardian.com/music/2020/feb/20/bezuidenhout-beethoven-piano-concertos-2-and-5-review",
+            "publication": "The Guardian",
+            "critic": "Erica Jeal",
+            "kind": "review",
+            "judgement": "Jeal praises reflective depth and dancing interplay, while finding occasional fussiness."
+          },
+          {
+            "title": "Beethoven: Piano Concertos Nos. 2 & 5 — original harmonia mundi booklet",
+            "url": "https://eclassical.textalk.se/shop/17115/art44/5050044-5fab48-3149020940426_01.pdf",
+            "publication": "harmonia mundi",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms catalogue, December 2017 Freiburg sessions and a Rodney Regier copy of an 1824 Conrad Graf fortepiano."
+          }
+        ],
+        "album": {
+          "id": "17LGiOsMNPFHe4nhnj80Ci",
+          "name": "Beethoven: Piano Concertos Nos. 2 & 5 \"Emperor\"",
+          "release_date": "2017",
+          "artists": [
+            "Ludwig van Beethoven",
+            "Kristian Bezuidenhout",
+            "Freiburger Barockorchester",
+            "Pablo Heras-Casado"
+          ],
+          "url": "https://open.spotify.com/album/17LGiOsMNPFHe4nhnj80Ci"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:6TO4hrHOqcCoN8P5gaN6Zr",
+            "name": "Piano Concerto No. 5 in E-Flat Major, Op. 73, 'Emperor': I. Allegro",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 1180906,
+            "artists": [
+              "Ludwig van Beethoven",
+              "Kristian Bezuidenhout",
+              "Freiburger Barockorchester",
+              "Pablo Heras-Casado"
+            ]
+          },
+          {
+            "uri": "spotify:track:2zjhjJECUgi0xOEdlSb6JG",
+            "name": "Piano Concerto No. 5 in E-Flat Major, Op. 73, 'Emperor': II. Adagio un poco mosso",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 394920,
+            "artists": [
+              "Ludwig van Beethoven",
+              "Kristian Bezuidenhout",
+              "Freiburger Barockorchester",
+              "Pablo Heras-Casado"
+            ]
+          },
+          {
+            "uri": "spotify:track:44iwpQXpE0qnX1BfT45BAC",
+            "name": "Piano Concerto No. 5 in E-Flat Major, Op. 73, 'Emperor': III. Rondo. Allegro",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 612986,
+            "artists": [
+              "Ludwig van Beethoven",
+              "Kristian Bezuidenhout",
+              "Freiburger Barockorchester",
+              "Pablo Heras-Casado"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Allegro",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Adagio un poco mosso",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Rondo: Allegro",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          }
+        ],
+        "total_min": 36.5,
+        "match_reason": "The album title and all requested performers match. Tracks 1–3 contain the complete Emperor Concerto in movement order, totaling 36:26; tracks 4–6 belong to Concerto No. 2 and are excluded. The supplied Spotify listing does not independently confirm the label, catalogue number or session details.",
+        "warnings": [
+          "not shown in Spotify metadata: ['Kristian Bezuidenhout — fortepiano']"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "The supplied Spotify title, performers and timings match harmonia mundi HMM902411; the original booklet explicitly credits Kristian Bezuidenhout on fortepiano with Freiburger Barockorchester and Pablo Heras-Casado. Tracks 1–3 contain the Emperor’s three movements in the correct order, timed 19:40, 6:34 and 10:12 (36:26 total), consistent with the rounded Spotify durations and the complete standard concerto; the precise edition remains inferred. The booklet assigns Robert Levin’s cadenza only to Concerto No. 2. Spotify’s supplied 2017 release year differs from the label’s 2020 publication date, but matches the documented recording year and does not undermine the recording identification.",
+          "sources": [
+            {
+              "title": "harmonia mundi HMM902411 — official release sheet and movement timings",
+              "url": "https://www.harmoniamundi.com/wp-content/uploads/pdf/beethoven-piano-concertos-1-HMM902411-en.pdf"
+            },
+            {
+              "title": "Beethoven: Piano Concertos Nos. 2 & 5 — original harmonia mundi booklet",
+              "url": "https://eclassical.textalk.se/shop/17115/art44/5050044-5fab48-3149020940426_01.pdf"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Pablo Heras-Casado / Freiburger Barockorchester / Kristian Bezuidenhout — fortepiano / harmonia mundi",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "not shown in Spotify metadata: ['Kristian Bezuidenhout — fortepiano']"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "The supplied Spotify title, performers and timings match harmonia mundi HMM902411; the original booklet explicitly credits Kristian Bezuidenhout on fortepiano with Freiburger Barockorchester and Pablo Heras-Casado. Tracks 1–3 contain the Emperor’s three movements in the correct order, timed 19:40, 6:34 and 10:12 (36:26 total), consistent with the rounded Spotify durations and the complete standard concerto; the precise edition remains inferred. The booklet assigns Robert Levin’s cadenza only to Concerto No. 2. Spotify’s supplied 2017 release year differs from the label’s 2020 publication date, but matches the documented recording year and does not undermine the recording identification.",
+            "sources": [
+              {
+                "title": "harmonia mundi HMM902411 — official release sheet and movement timings",
+                "url": "https://www.harmoniamundi.com/wp-content/uploads/pdf/beethoven-piano-concertos-1-HMM902411-en.pdf"
+              },
+              {
+                "title": "Beethoven: Piano Concertos Nos. 2 & 5 — original harmonia mundi booklet",
+                "url": "https://eclassical.textalk.se/shop/17115/art44/5050044-5fab48-3149020940426_01.pdf"
+              }
+            ]
+          }
+        }
+      ],
+      "last_try": "2026-10-14T11:54:04+00:00"
+    }
+  ],
+  "matched_at": "2026-10-14T11:55:36+00:00"
+}

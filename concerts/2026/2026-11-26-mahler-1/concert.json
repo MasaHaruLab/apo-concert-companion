@@ -1,0 +1,108 @@
+{
+  "url": "https://aucklandphil.nz/concert/mahler-1/",
+  "title": "Mahler 1",
+  "title_zh": "马勒第一交响曲",
+  "series": "The New Zealand Herald Premier Series",
+  "series_evidence": "The New Zealand Herald Premier Series",
+  "performances": [
+    {
+      "date": "2026-11-26",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "venue_zh": "奥克兰市政厅大音乐厅"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Giordano Bellincampi",
+      "role": "Conductor",
+      "name_zh": "乔尔达诺·贝林坎皮",
+      "role_zh": "指挥"
+    },
+    {
+      "name": "Ning Feng",
+      "role": "Violin",
+      "name_zh": "宁峰",
+      "role_zh": "小提琴"
+    }
+  ],
+  "program": [
+    {
+      "order": 1,
+      "composer": "Wagner",
+      "composer_zh": "瓦格纳",
+      "work": "Lohengrin: Prelude to Act I",
+      "work_zh": "《罗恩格林》第一幕前奏曲",
+      "orchestrator_or_arranger": null,
+      "version": "excerpt",
+      "version_note": "明确列为歌剧《罗恩格林》第一幕前奏曲，非整部歌剧；页面未注明改编或其他配器版本。"
+    },
+    {
+      "order": 2,
+      "composer": "Berg",
+      "composer_zh": "贝尔格",
+      "work": "Violin Concerto",
+      "work_zh": "《小提琴协奏曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；按通常理解推定为完整协奏曲，未获页面明确确认。"
+    },
+    {
+      "order": 3,
+      "composer": "Mahler",
+      "composer_zh": "马勒",
+      "work": "Symphony No.1 ‘Titan’",
+      "work_zh": "《第一交响曲“巨人”》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；按通常理解推定为完整交响曲，具体修订版本及乐章配置未说明。"
+    }
+  ],
+  "pre_concert_talk": {
+    "speaker": "Robert Johnson",
+    "speaker_zh": "罗伯特·约翰逊",
+    "time": "18:45",
+    "venue": "Concert Chamber, Auckland Town Hall",
+    "venue_zh": "奥克兰市政厅室内音乐厅",
+    "evidence": "Mahler 1\nThu 26 November\nRobert Johnson\nJoin us in the Concert Chamber and let us set the scene for the concert to come.\nAll pre-concert talks will start at 6.45pm"
+  },
+  "notes": [
+    "日期与时间均为新西兰当地时间。",
+    "音乐会页面重复列出的同一场演出已合并。",
+    "讲座摘录未注明年份；依据音乐会名称及11月26日的对应条目关联本场演出。",
+    "页面未单独列出演出乐团，因此未在艺人列表中补入。"
+  ],
+  "source": {
+    "fetched_at": "2026-10-09T11:44:39+00:00",
+    "text_hash": "39e3c1657362f42b4c5938d47a9d6c0e4dfb85d30bc11943fe5e9fb0ab4f2c4d"
+  },
+  "history": [
+    {
+      "at": "2026-10-06T09:00:08+00:00",
+      "change": "created"
+    },
+    {
+      "at": "2026-10-09T11:44:39+00:00",
+      "change": "updated: performances, pre_concert_talk, wording",
+      "before": {
+        "performances": [
+          {
+            "date": "2026-11-26",
+            "time": "19:30",
+            "venue": "Great Hall, Auckland Town Hall",
+            "venue_zh": "奥克兰市政厅大礼堂"
+          }
+        ],
+        "pre_concert_talk": {
+          "speaker": "Robert Johnson",
+          "time": "18:45",
+          "venue": "Concert Chamber",
+          "evidence": "Pre-concert talks page lists 'Mahler 1, Thu 26 November, Robert Johnson' under New Zealand Herald Premier Series; all talks start at 6:45pm (18:45) in the Concert Chamber",
+          "speaker_zh": "罗伯特·约翰逊",
+          "venue_zh": "市政厅室内音乐厅"
+        },
+        "wording": null
+      }
+    }
+  ]
+}

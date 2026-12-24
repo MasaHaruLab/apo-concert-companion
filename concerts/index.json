@@ -1,0 +1,3421 @@
+{
+  "concerts": [
+    {
+      "id": "2026-02-12-gavrylyuk-rach-3",
+      "path": "concerts/2026/2026-02-12-gavrylyuk-rach-3",
+      "date": "2026-02-12",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Gavrylyuk & Rach 3",
+      "title_zh": "加夫里柳克与拉赫三",
+      "series": "The New Zealand Herald Premier Series",
+      "series_zh": "新西兰先驱报首席系列",
+      "url": "https://aucklandphil.nz/concert/gavrylyuk-rach-3/",
+      "venue_zh": "奥克兰市政厅大礼堂",
+      "program_items": [
+        {
+          "composer": "Rachmaninov",
+          "composer_zh": "拉赫玛尼诺夫",
+          "work": "Piano Concerto No.3",
+          "work_zh": "第三钢琴协奏曲",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Zemlinsky",
+          "composer_zh": "策姆林斯基",
+          "work": "The Mermaid",
+          "work_zh": "小美人鱼",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Giordano Bellincampi",
+          "name_zh": "乔尔达诺·贝林坎皮",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        },
+        {
+          "name": "Alexander Gavrylyuk",
+          "name_zh": "亚历山大·加夫里柳克",
+          "role": "Piano",
+          "role_zh": "钢琴"
+        }
+      ],
+      "program": [
+        "Rachmaninov — Piano Concerto No.3",
+        "Zemlinsky — The Mermaid"
+      ],
+      "artists": [
+        "Giordano Bellincampi (Conductor)",
+        "Alexander Gavrylyuk (Piano)"
+      ],
+      "pre_concert_talk": {
+        "time": "18:45",
+        "venue": "Supper Room",
+        "venue_zh": "宴会厅"
+      },
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [
+        {
+          "id": "apo-2026-opening-three",
+          "title": "APO 2026 年开年三场交响乐观后感",
+          "url": "https://mp.weixin.qq.com/s/BedX7sYNgmvDT7WpbQQKEQ",
+          "excerpt": "从“溺水”到“登塔”，最后“脚踩大地”：深海、高塔、大地，三场音乐会构成一个完整的情绪周期。",
+          "published_at": "",
+          "concert_ids": [
+            "2026-02-12-gavrylyuk-rach-3",
+            "2026-02-19-best-of-brahms",
+            "2026-02-26-mendelssohn-dvorak"
+          ],
+          "kind": "season-roundup"
+        }
+      ],
+      "playlist": null,
+      "user_linked_playlist": {
+        "url": "https://open.spotify.com/playlist/4e6gO8myAGaY8iLKiAmC3i",
+        "source": "user_provided",
+        "verified": false
+      },
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {},
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "done",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json"
+      ]
+    },
+    {
+      "id": "2026-02-19-best-of-brahms",
+      "path": "concerts/2026/2026-02-19-best-of-brahms",
+      "date": "2026-02-19",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Best of Brahms",
+      "title_zh": "勃拉姆斯专场",
+      "series": "Classic Series",
+      "series_zh": "经典系列",
+      "url": "https://aucklandphil.nz/concert/best-of-brahms/",
+      "venue_zh": "奥克兰市政厅大礼堂",
+      "program_items": [
+        {
+          "composer": "Brahms",
+          "composer_zh": "勃拉姆斯",
+          "work": "Academic Festival Overture",
+          "work_zh": "大学庆典序曲",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Brahms",
+          "composer_zh": "勃拉姆斯",
+          "work": "Double Concerto for Violin and Cello",
+          "work_zh": "小提琴与大提琴双重协奏曲",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Brahms",
+          "composer_zh": "勃拉姆斯",
+          "work": "Symphony No.4",
+          "work_zh": "第四交响曲",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Giordano Bellincampi",
+          "name_zh": "乔尔达诺·贝林坎皮",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        },
+        {
+          "name": "Andrew Beer",
+          "name_zh": "安德鲁·比尔",
+          "role": "Violin",
+          "role_zh": "小提琴"
+        },
+        {
+          "name": "Ashley Brown",
+          "name_zh": "阿什利·布朗",
+          "role": "Cello",
+          "role_zh": "大提琴"
+        }
+      ],
+      "program": [
+        "Brahms — Academic Festival Overture",
+        "Brahms — Double Concerto for Violin and Cello",
+        "Brahms — Symphony No.4"
+      ],
+      "artists": [
+        "Giordano Bellincampi (Conductor)",
+        "Andrew Beer (Violin)",
+        "Ashley Brown (Cello)"
+      ],
+      "pre_concert_talk": {
+        "time": "18:45",
+        "venue": "Concert Chamber",
+        "venue_zh": "音乐厅"
+      },
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [
+        {
+          "id": "apo-2026-opening-three",
+          "title": "APO 2026 年开年三场交响乐观后感",
+          "url": "https://mp.weixin.qq.com/s/BedX7sYNgmvDT7WpbQQKEQ",
+          "excerpt": "从“溺水”到“登塔”，最后“脚踩大地”：深海、高塔、大地，三场音乐会构成一个完整的情绪周期。",
+          "published_at": "",
+          "concert_ids": [
+            "2026-02-12-gavrylyuk-rach-3",
+            "2026-02-19-best-of-brahms",
+            "2026-02-26-mendelssohn-dvorak"
+          ],
+          "kind": "season-roundup"
+        }
+      ],
+      "playlist": null,
+      "user_linked_playlist": {
+        "url": "https://open.spotify.com/playlist/3Upnd22F5NIT3Qre18jDXo",
+        "source": "user_provided",
+        "verified": false,
+        "missing": [
+          {
+            "zh": "勃拉姆斯第四交响曲的第三乐章",
+            "en": "Brahms, Symphony No. 4, third movement"
+          }
+        ]
+      },
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {},
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "partial",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json"
+      ]
+    },
+    {
+      "id": "2026-02-26-mendelssohn-dvorak",
+      "path": "concerts/2026/2026-02-26-mendelssohn-dvorak",
+      "date": "2026-02-26",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Mendelssohn & Dvořák",
+      "title_zh": "门德尔松与德沃夏克",
+      "series": "The New Zealand Herald Premier Series",
+      "series_zh": "新西兰先驱报首席系列",
+      "url": "https://aucklandphil.nz/concert/mendelssohn-dvorak/",
+      "venue_zh": "奥克兰市政厅大礼堂",
+      "program_items": [
+        {
+          "composer": "Maria Grenfell",
+          "composer_zh": "玛丽亚·格伦费尔",
+          "work": "Hinemoa",
+          "work_zh": "希内莫阿",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Mendelssohn",
+          "composer_zh": "门德尔松",
+          "work": "Piano Concerto No.1",
+          "work_zh": "第一钢琴协奏曲",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Dvořák",
+          "composer_zh": "德沃夏克",
+          "work": "Symphony No.8",
+          "work_zh": "第八交响曲",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Giordano Bellincampi",
+          "name_zh": "乔尔达诺·贝林坎皮",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        },
+        {
+          "name": "Andrea Lam",
+          "name_zh": "安德里亚·林",
+          "role": "Piano",
+          "role_zh": "钢琴"
+        }
+      ],
+      "program": [
+        "Maria Grenfell — Hinemoa",
+        "Mendelssohn — Piano Concerto No.1",
+        "Dvořák — Symphony No.8"
+      ],
+      "artists": [
+        "Giordano Bellincampi (Conductor)",
+        "Andrea Lam (Piano)"
+      ],
+      "pre_concert_talk": {
+        "time": "18:45",
+        "venue": "Concert Chamber",
+        "venue_zh": "音乐厅"
+      },
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [
+        {
+          "id": "apo-2026-opening-three",
+          "title": "APO 2026 年开年三场交响乐观后感",
+          "url": "https://mp.weixin.qq.com/s/BedX7sYNgmvDT7WpbQQKEQ",
+          "excerpt": "从“溺水”到“登塔”，最后“脚踩大地”：深海、高塔、大地，三场音乐会构成一个完整的情绪周期。",
+          "published_at": "",
+          "concert_ids": [
+            "2026-02-12-gavrylyuk-rach-3",
+            "2026-02-19-best-of-brahms",
+            "2026-02-26-mendelssohn-dvorak"
+          ],
+          "kind": "season-roundup"
+        }
+      ],
+      "playlist": null,
+      "user_linked_playlist": {
+        "url": "https://open.spotify.com/playlist/38ZgMwHkyuUatIuj79pQIg",
+        "source": "user_provided",
+        "verified": false,
+        "missing": [
+          {
+            "zh": "格伦费尔《Hinemoa》",
+            "en": "Maria Grenfell, Hinemoa"
+          }
+        ]
+      },
+      "recording_gaps": [
+        {
+          "composer": "Maria Grenfell",
+          "work": "Hinemoa",
+          "listen_elsewhere": {
+            "name": "RNZ Concert",
+            "url": "https://www.rnz.co.nz/concert/programmes/sounz-recordings/audio/2018689684/maria-grenfell-hinemoa"
+          }
+        }
+      ],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {
+        "recordings": {
+          "state": "awaiting_human",
+          "attempts": 1
+        }
+      },
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "partial",
+        "spotify": "partial",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json"
+      ]
+    },
+    {
+      "id": "2026-08-13-sheku-plays-elgar",
+      "path": "concerts/2026/2026-08-13-sheku-plays-elgar",
+      "date": "2026-08-13",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Sheku Plays Elgar",
+      "title_zh": "谢库演奏埃尔加",
+      "series": "The New Zealand Herald Premier Series",
+      "series_zh": "新西兰先驱报首席系列",
+      "url": "https://aucklandphil.nz/concert/sheku-plays-elgar/",
+      "venue_zh": "奥克兰市政厅大礼堂",
+      "program_items": [
+        {
+          "composer": "Ligeti",
+          "composer_zh": "利盖蒂",
+          "work": "Melodien",
+          "work_zh": "《旋律》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Elgar",
+          "composer_zh": "埃尔加",
+          "work": "Cello Concerto",
+          "work_zh": "大提琴协奏曲",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Sibelius",
+          "composer_zh": "西贝柳斯",
+          "work": "Symphony No.5",
+          "work_zh": "第五交响曲",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Elena Schwarz",
+          "name_zh": "埃莱娜·施瓦茨",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        },
+        {
+          "name": "Sheku Kanneh-Mason",
+          "name_zh": "谢库·卡内-梅森",
+          "role": "Cello",
+          "role_zh": "大提琴"
+        }
+      ],
+      "program": [
+        "Ligeti — Melodien",
+        "Elgar — Cello Concerto",
+        "Sibelius — Symphony No.5"
+      ],
+      "artists": [
+        "Elena Schwarz (Conductor)",
+        "Sheku Kanneh-Mason (Cello)"
+      ],
+      "pre_concert_talk": {
+        "speaker": "Robert Johnson",
+        "time": "18:45",
+        "venue": "Concert Chamber",
+        "evidence": "Pre-concert talks page: 'Sheku Plays Elgar | Thu 13 August | Robert Johnson'; general instructions state 'All pre-concert talks will start at 6.45pm' and 'Join us in the Concert Chamber'",
+        "speaker_zh": "罗伯特·约翰逊",
+        "venue_zh": "市政厅室内音乐厅"
+      },
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": null,
+      "user_linked_playlist": {
+        "url": "https://open.spotify.com/playlist/7BlLouP8zUK8Ec9KHjasuj",
+        "source": "user_provided",
+        "verified": false
+      },
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {},
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "done",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json"
+      ]
+    },
+    {
+      "id": "2026-10-01-haydn-shostakovich",
+      "path": "concerts/2026/2026-10-01-haydn-shostakovich",
+      "date": "2026-10-01",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Haydn & Shostakovich",
+      "title_zh": "海顿与肖斯塔科维奇",
+      "series": "Classic Series",
+      "series_zh": "经典系列",
+      "url": "https://aucklandphil.nz/concert/haydn-shostakovich/",
+      "venue_zh": "奥克兰市政厅大礼堂",
+      "program_items": [
+        {
+          "composer": "Grieg",
+          "composer_zh": "格里格",
+          "work": "Peer Gynt",
+          "work_zh": "《培尔·金特》第一组曲",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Shostakovich",
+          "composer_zh": "肖斯塔科维奇",
+          "work": "Cello Concerto No.1",
+          "work_zh": "第一大提琴协奏曲",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Haydn",
+          "composer_zh": "海顿",
+          "work": "Symphony No.97",
+          "work_zh": "第97号交响曲",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Karl-Heinz Steffens",
+          "name_zh": "卡尔-海因茨·施特芬斯",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        },
+        {
+          "name": "Anastasia Kobekina",
+          "name_zh": "阿纳斯塔西娅·科贝金娜",
+          "role": "Cello",
+          "role_zh": "大提琴"
+        }
+      ],
+      "program": [
+        "Grieg — Peer Gynt",
+        "Shostakovich — Cello Concerto No.1",
+        "Haydn — Symphony No.97"
+      ],
+      "artists": [
+        "Karl-Heinz Steffens (Conductor)",
+        "Anastasia Kobekina (Cello)"
+      ],
+      "pre_concert_talk": {
+        "speaker": "Dr Gregory Camp",
+        "time": "18:45",
+        "venue": "Concert Chamber, Auckland Town Hall",
+        "evidence": "Pre-concert talks page lists 'Haydn & Shostakovich | Thu 1 October | Dr Gregory Camp' under Classic Series; page states 'All pre-concert talks will start at 6.45pm' in 'Concert Chamber'",
+        "speaker_zh": "格雷戈里·坎普博士",
+        "venue_zh": "奥克兰市政厅室内音乐厅"
+      },
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": null,
+      "user_linked_playlist": {
+        "url": "https://open.spotify.com/playlist/12ZtcdAfHxzeoYB6xXYLdB",
+        "source": "user_provided",
+        "verified": false
+      },
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {
+        "recordings": {
+          "state": "resolved",
+          "attempts": 1
+        }
+      },
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "done",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json"
+      ]
+    },
+    {
+      "id": "2026-10-15-beethovens-piano-no-4",
+      "path": "concerts/2026/2026-10-15-beethovens-piano-no-4",
+      "date": "2026-10-15",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Beethoven's Piano No.4",
+      "title_zh": "贝多芬第四钢琴协奏曲",
+      "series": "The New Zealand Herald Premier Series",
+      "series_zh": "新西兰先驱报首席系列",
+      "url": "https://aucklandphil.nz/concert/beethovens-piano-no-4/",
+      "venue_zh": "奥克兰市政厅大礼堂",
+      "program_items": [
+        {
+          "composer": "Beethoven",
+          "composer_zh": "贝多芬",
+          "work": "Piano Concerto No.4",
+          "work_zh": "第四钢琴协奏曲",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Bartók",
+          "composer_zh": "巴托克",
+          "work": "The Wooden Prince",
+          "work_zh": "《木刻王子》（完整芭蕾）",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Karl-Heinz Steffens",
+          "name_zh": "卡尔-海因茨·施特芬斯",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        },
+        {
+          "name": "Sophia Liu",
+          "name_zh": "索菲亚·刘",
+          "role": "Piano",
+          "role_zh": "钢琴"
+        }
+      ],
+      "program": [
+        "Beethoven — Piano Concerto No.4",
+        "Bartók — The Wooden Prince"
+      ],
+      "artists": [
+        "Karl-Heinz Steffens (Conductor)",
+        "Sophia Liu (Piano)"
+      ],
+      "pre_concert_talk": {
+        "speaker": "Robert Johnson",
+        "time": "18:45",
+        "venue": "Concert Chamber",
+        "evidence": "Pre-concert talks page lists 'Beethoven's Piano No. 4, Thu 15 October, Robert Johnson' under New Zealand Herald Premier Series; page states 'All pre-concert talks will start at 6.45pm' in the Concert Chamber",
+        "speaker_zh": "罗伯特·约翰逊",
+        "venue_zh": "市政厅室内音乐厅"
+      },
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": {
+        "name": "2026.10.15 Beethoven's Piano No.4",
+        "url": "https://open.spotify.com/playlist/3kByKojM3ev5KgMiFWPsGk",
+        "verified": true,
+        "api_snapshot_pending": null,
+        "missing_works": [],
+        "unavailable_works": [],
+        "missing_items": [],
+        "unavailable_items": []
+      },
+      "user_linked_playlist": null,
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {},
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "done",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json",
+        "playlist.json"
+      ]
+    },
+    {
+      "id": "2026-11-05-pictures-at-an-exhibition-2",
+      "path": "concerts/2026/2026-11-05-pictures-at-an-exhibition-2",
+      "date": "2026-11-05",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Pictures at an Exhibition",
+      "title_zh": "图画展览会",
+      "series": "Classic Series",
+      "series_zh": "经典系列",
+      "url": "https://aucklandphil.nz/concert/pictures-at-an-exhibition-2/",
+      "venue_zh": "奥克兰市政厅大礼堂",
+      "program_items": [
+        {
+          "composer": "Martinů",
+          "composer_zh": "马蒂努",
+          "work": "The Frescoes of Piero della Francesca",
+          "work_zh": "《皮耶罗·德拉·弗朗切斯卡的壁画》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Haydn",
+          "composer_zh": "海顿",
+          "work": "Trumpet Concerto",
+          "work_zh": "小号协奏曲",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Mussorgsky",
+          "composer_zh": "穆索尔斯基",
+          "work": "Pictures at an Exhibition",
+          "work_zh": "《图画展览会》（拉威尔配器）",
+          "orchestrator_or_arranger": "Ravel"
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Tomáš Netopil",
+          "name_zh": "托马什·内托皮尔",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        },
+        {
+          "name": "Selina Ott",
+          "name_zh": "塞琳娜·奥特",
+          "role": "Trumpet",
+          "role_zh": "小号"
+        }
+      ],
+      "program": [
+        "Martinů — The Frescoes of Piero della Francesca",
+        "Haydn — Trumpet Concerto",
+        "Mussorgsky — Pictures at an Exhibition (orch. Ravel)"
+      ],
+      "artists": [
+        "Tomáš Netopil (Conductor)",
+        "Selina Ott (Trumpet)"
+      ],
+      "pre_concert_talk": {
+        "speaker": "Madison Vienna",
+        "time": "18:45",
+        "venue": "Concert Chamber, Auckland Town Hall",
+        "evidence": "Pre-concert talks page lists 'Pictures At An Exhibition, Thu 5 November, Madison Vienna' under Classic Series; general text states 'All pre-concert talks will start at 6.45pm' in 'the Concert Chamber'",
+        "speaker_zh": "麦迪逊·维也纳",
+        "venue_zh": "奥克兰市政厅室内音乐厅"
+      },
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": null,
+      "user_linked_playlist": {
+        "url": "https://open.spotify.com/playlist/5HvXOIGIUCmP7uicDCWvKf",
+        "source": "user_provided",
+        "verified": false
+      },
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {},
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "done",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json"
+      ]
+    },
+    {
+      "id": "2026-11-19-griegs-piano-concerto",
+      "path": "concerts/2026/2026-11-19-griegs-piano-concerto",
+      "date": "2026-11-19",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Grieg’s Piano Concerto",
+      "title_zh": "格里格《钢琴协奏曲》",
+      "series": "The New Zealand Herald Premier Series",
+      "series_zh": "新西兰先驱报首席系列",
+      "url": "https://aucklandphil.nz/concert/griegs-piano-concerto/",
+      "venue_zh": "奥克兰市政厅大礼堂",
+      "program_items": [
+        {
+          "composer": "Nielsen",
+          "composer_zh": "尼尔森",
+          "work": "Helios Overture",
+          "work_zh": "《赫利俄斯序曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Grieg",
+          "composer_zh": "格里格",
+          "work": "Piano Concerto",
+          "work_zh": "《钢琴协奏曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "R. Strauss",
+          "composer_zh": "理查德·施特劳斯",
+          "work": "Le Bourgeois Gentilhomme:\nSuite",
+          "work_zh": "《贵人迷》组曲",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Giordano Bellincampi",
+          "name_zh": "乔尔达诺·贝林坎皮",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        },
+        {
+          "name": "Christian Ihle Hadland",
+          "name_zh": "克里斯蒂安·伊勒·哈德兰",
+          "role": "Piano",
+          "role_zh": "钢琴"
+        }
+      ],
+      "program": [
+        "Nielsen — Helios Overture",
+        "Grieg — Piano Concerto",
+        "R. Strauss — Le Bourgeois Gentilhomme:\nSuite"
+      ],
+      "artists": [
+        "Giordano Bellincampi (Conductor)",
+        "Christian Ihle Hadland (Piano)"
+      ],
+      "pre_concert_talk": {
+        "speaker": "Dr Gregory Camp",
+        "speaker_zh": "格雷戈里·坎普博士",
+        "time": "18:45",
+        "venue": "Concert Chamber, Auckland Town Hall",
+        "venue_zh": "奥克兰市政厅音乐厅",
+        "evidence": "Grieg's Piano Concerto\nThu 19 November\nDr Gregory Camp\n\nAll pre-concert talks will start at 6.45pm\n\nJoin us in the Concert Chamber and let us set the scene for the concert to come."
+      },
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": null,
+      "user_linked_playlist": {
+        "url": "https://open.spotify.com/playlist/5osTfP3fYTNUNxKl9ib3PE",
+        "source": "user_provided",
+        "verified": false
+      },
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {},
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "done",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json"
+      ]
+    },
+    {
+      "id": "2026-11-26-mahler-1",
+      "path": "concerts/2026/2026-11-26-mahler-1",
+      "date": "2026-11-26",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Mahler 1",
+      "title_zh": "马勒第一交响曲",
+      "series": "The New Zealand Herald Premier Series",
+      "series_zh": "新西兰先驱报首席系列",
+      "url": "https://aucklandphil.nz/concert/mahler-1/",
+      "venue_zh": "奥克兰市政厅大音乐厅",
+      "program_items": [
+        {
+          "composer": "Wagner",
+          "composer_zh": "瓦格纳",
+          "work": "Lohengrin: Prelude to Act I",
+          "work_zh": "《罗恩格林》第一幕前奏曲",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Berg",
+          "composer_zh": "贝尔格",
+          "work": "Violin Concerto",
+          "work_zh": "《小提琴协奏曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Mahler",
+          "composer_zh": "马勒",
+          "work": "Symphony No.1 ‘Titan’",
+          "work_zh": "《第一交响曲“巨人”》",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Giordano Bellincampi",
+          "name_zh": "乔尔达诺·贝林坎皮",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        },
+        {
+          "name": "Ning Feng",
+          "name_zh": "宁峰",
+          "role": "Violin",
+          "role_zh": "小提琴"
+        }
+      ],
+      "program": [
+        "Wagner — Lohengrin: Prelude to Act I",
+        "Berg — Violin Concerto",
+        "Mahler — Symphony No.1 ‘Titan’"
+      ],
+      "artists": [
+        "Giordano Bellincampi (Conductor)",
+        "Ning Feng (Violin)"
+      ],
+      "pre_concert_talk": {
+        "speaker": "Robert Johnson",
+        "speaker_zh": "罗伯特·约翰逊",
+        "time": "18:45",
+        "venue": "Concert Chamber, Auckland Town Hall",
+        "venue_zh": "奥克兰市政厅室内音乐厅",
+        "evidence": "Mahler 1\nThu 26 November\nRobert Johnson\nJoin us in the Concert Chamber and let us set the scene for the concert to come.\nAll pre-concert talks will start at 6.45pm"
+      },
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": null,
+      "user_linked_playlist": {
+        "url": "https://open.spotify.com/playlist/1SbZV04ibCw1FtBvfyUQar",
+        "source": "user_provided",
+        "verified": false
+      },
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {
+        "recordings": {
+          "state": "resolved",
+          "attempts": 1
+        }
+      },
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "done",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json"
+      ]
+    },
+    {
+      "id": "2027-02-12-eroica",
+      "path": "concerts/2027/2027-02-12-eroica",
+      "date": "2027-02-12",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Eroica",
+      "title_zh": "英雄",
+      "series": "The New Zealand Herald Premier Series",
+      "series_zh": "新西兰先驱报首席系列",
+      "url": "https://aucklandphil.nz/concert/eroica/",
+      "venue_zh": "奥克兰市政厅大礼堂",
+      "program_items": [
+        {
+          "composer": "Anna Clyne",
+          "composer_zh": "安娜·克莱恩",
+          "work": "This Midnight Hour",
+          "work_zh": "《午夜时分》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Shostakovich",
+          "composer_zh": "肖斯塔科维奇",
+          "work": "Violin Concerto No.1",
+          "work_zh": "《第一小提琴协奏曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Beethoven",
+          "composer_zh": "贝多芬",
+          "work": "Symphony No.3 ‘Eroica’",
+          "work_zh": "《第三交响曲“英雄”》",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Giordano Bellincampi",
+          "name_zh": "乔尔达诺·贝林坎皮",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        },
+        {
+          "name": "Ilya Gringolts",
+          "name_zh": "伊利亚·格林戈尔茨",
+          "role": "Violin",
+          "role_zh": "小提琴"
+        }
+      ],
+      "program": [
+        "Anna Clyne — This Midnight Hour",
+        "Shostakovich — Violin Concerto No.1",
+        "Beethoven — Symphony No.3 ‘Eroica’"
+      ],
+      "artists": [
+        "Giordano Bellincampi (Conductor)",
+        "Ilya Gringolts (Violin)"
+      ],
+      "pre_concert_talk": null,
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": {
+        "name": "2027.02.12 Eroica No.01",
+        "url": "https://open.spotify.com/playlist/4QYjaK12jxl8QCnd8llcoQ",
+        "verified": true,
+        "api_snapshot_pending": null,
+        "missing_works": [],
+        "unavailable_works": [],
+        "missing_items": [],
+        "unavailable_items": []
+      },
+      "user_linked_playlist": null,
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {
+        "recordings": {
+          "state": "resolved",
+          "attempts": 1
+        }
+      },
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "done",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json",
+        "playlist.json"
+      ]
+    },
+    {
+      "id": "2027-02-18-mahler-4",
+      "path": "concerts/2027/2027-02-18-mahler-4",
+      "date": "2027-02-18",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Mahler 4",
+      "title_zh": "马勒第四交响曲",
+      "series": "Classic Series",
+      "series_zh": "经典系列",
+      "url": "https://aucklandphil.nz/concert/mahler-4/",
+      "venue_zh": "奥克兰市政厅大礼堂",
+      "program_items": [
+        {
+          "composer": "Schubert",
+          "composer_zh": "舒伯特",
+          "work": "Symphony No.3",
+          "work_zh": "《第三交响曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Schubert",
+          "composer_zh": "舒伯特",
+          "work": "Night and Dreams",
+          "work_zh": "《夜与梦》",
+          "orchestrator_or_arranger": "Reger"
+        },
+        {
+          "composer": "Schubert",
+          "composer_zh": "舒伯特",
+          "work": "The Trout",
+          "work_zh": "《鳟鱼》",
+          "orchestrator_or_arranger": "Britten"
+        },
+        {
+          "composer": "Schubert",
+          "composer_zh": "舒伯特",
+          "work": "Gretchen at the Spinning Wheel",
+          "work_zh": "《纺车旁的格蕾琴》",
+          "orchestrator_or_arranger": "Reger"
+        },
+        {
+          "composer": "Mahler",
+          "composer_zh": "马勒",
+          "work": "Symphony No.4",
+          "work_zh": "《第四交响曲》",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Giordano Bellincampi",
+          "name_zh": "乔尔达诺·贝林坎皮",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        },
+        {
+          "name": "Louise McClelland Jacobsen",
+          "name_zh": "路易丝·麦克莱兰·雅各布森",
+          "role": "Soprano",
+          "role_zh": "女高音"
+        }
+      ],
+      "program": [
+        "Schubert — Symphony No.3",
+        "Schubert — Night and Dreams (orch. Reger)",
+        "Schubert — The Trout (orch. Britten)",
+        "Schubert — Gretchen at the Spinning Wheel (orch. Reger)",
+        "Mahler — Symphony No.4"
+      ],
+      "artists": [
+        "Giordano Bellincampi (Conductor)",
+        "Louise McClelland Jacobsen (Soprano)"
+      ],
+      "pre_concert_talk": null,
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": {
+        "name": "2027.02.18 Mahler 4 No.02",
+        "url": "https://open.spotify.com/playlist/33y4tVWiM0hhaQ3cq7r5HV",
+        "verified": true,
+        "api_snapshot_pending": null,
+        "missing_works": [],
+        "unavailable_works": [],
+        "missing_items": [],
+        "unavailable_items": []
+      },
+      "user_linked_playlist": null,
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {
+        "recordings": {
+          "state": "resolved",
+          "attempts": 1
+        }
+      },
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "done",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json",
+        "playlist.json"
+      ]
+    },
+    {
+      "id": "2027-02-25-inextinguishable",
+      "path": "concerts/2027/2027-02-25-inextinguishable",
+      "date": "2027-02-25",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Inextinguishable",
+      "title_zh": "不灭",
+      "series": "The New Zealand Herald Premier Series",
+      "series_zh": "新西兰先驱报首席系列",
+      "url": "https://aucklandphil.nz/concert/inextinguishable/",
+      "venue_zh": "奥克兰市政厅大礼堂",
+      "program_items": [
+        {
+          "composer": "Rossini",
+          "composer_zh": "罗西尼",
+          "work": "The Thieving Magpie: Overture",
+          "work_zh": "《贼鹊》序曲",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Mozart",
+          "composer_zh": "莫扎特",
+          "work": "Piano Concerto No.23",
+          "work_zh": "《第二十三钢琴协奏曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Nielsen",
+          "composer_zh": "尼尔森",
+          "work": "Symphony No.4, ‘The Inextinguishable’",
+          "work_zh": "《第四交响曲“不灭”》",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Giordano Bellincampi",
+          "name_zh": "乔尔达诺·贝林坎皮",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        },
+        {
+          "name": "Paul Lewis",
+          "name_zh": "保罗·刘易斯",
+          "role": "Piano",
+          "role_zh": "钢琴"
+        }
+      ],
+      "program": [
+        "Rossini — The Thieving Magpie: Overture",
+        "Mozart — Piano Concerto No.23",
+        "Nielsen — Symphony No.4, ‘The Inextinguishable’"
+      ],
+      "artists": [
+        "Giordano Bellincampi (Conductor)",
+        "Paul Lewis (Piano)"
+      ],
+      "pre_concert_talk": null,
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": {
+        "name": "2027.02.25 Inextinguishable No.03",
+        "url": "https://open.spotify.com/playlist/1uH6dYovU8jCyDWX9Jp2BN",
+        "verified": true,
+        "api_snapshot_pending": null,
+        "missing_works": [],
+        "unavailable_works": [],
+        "missing_items": [],
+        "unavailable_items": []
+      },
+      "user_linked_playlist": null,
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {},
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "done",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json",
+        "playlist.json"
+      ]
+    },
+    {
+      "id": "2027-03-25-chloe-chua-korngold",
+      "path": "concerts/2027/2027-03-25-chloe-chua-korngold",
+      "date": "2027-03-25",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Chloe Chua & Korngold",
+      "title_zh": "蔡珂宜与科恩戈尔德",
+      "series": "The New Zealand Herald Premier Series",
+      "series_zh": "新西兰先驱报首席系列",
+      "url": "https://aucklandphil.nz/concert/chloe-chua-korngold/",
+      "venue_zh": "奥克兰市政厅大礼堂",
+      "program_items": [
+        {
+          "composer": "J Strauss II",
+          "composer_zh": "小约翰·施特劳斯",
+          "work": "Die Fledermaus: Overture",
+          "work_zh": "《蝙蝠》序曲",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Korngold",
+          "composer_zh": "科恩戈尔德",
+          "work": "Violin Concerto",
+          "work_zh": "《小提琴协奏曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Wagner",
+          "composer_zh": "瓦格纳",
+          "work": "Parsifal: Good Friday Music",
+          "work_zh": "《帕西法尔》：圣星期五音乐",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Karłowicz",
+          "composer_zh": "卡尔沃维奇",
+          "work": "Eternal Songs",
+          "work_zh": "《永恒之歌》",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Anna Sułkowska-Migoń",
+          "name_zh": "安娜·苏乌科夫斯卡-米贡",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        },
+        {
+          "name": "Chloe Chua",
+          "name_zh": "蔡珂宜",
+          "role": "Violin",
+          "role_zh": "小提琴"
+        }
+      ],
+      "program": [
+        "J Strauss II — Die Fledermaus: Overture",
+        "Korngold — Violin Concerto",
+        "Wagner — Parsifal: Good Friday Music",
+        "Karłowicz — Eternal Songs"
+      ],
+      "artists": [
+        "Anna Sułkowska-Migoń (Conductor)",
+        "Chloe Chua (Violin)"
+      ],
+      "pre_concert_talk": null,
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": {
+        "name": "2027.03.25 Chloe Chua & Korngold No.04",
+        "url": "https://open.spotify.com/playlist/3wR5ZynYzQSPd7ce01ZpR3",
+        "verified": true,
+        "api_snapshot_pending": null,
+        "missing_works": [],
+        "unavailable_works": [],
+        "missing_items": [],
+        "unavailable_items": []
+      },
+      "user_linked_playlist": null,
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {
+        "recordings": {
+          "state": "resolved",
+          "attempts": 1
+        }
+      },
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "done",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json",
+        "playlist.json"
+      ]
+    },
+    {
+      "id": "2027-04-15-saint-saens-cello",
+      "path": "concerts/2027/2027-04-15-saint-saens-cello",
+      "date": "2027-04-15",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Saint-Saëns’ Cello",
+      "title_zh": "圣-桑的大提琴",
+      "series": "The New Zealand Herald Premier Series",
+      "series_zh": "新西兰先驱报首席系列",
+      "url": "https://aucklandphil.nz/concert/saint-saens-cello/",
+      "venue_zh": "奥克兰市政厅大礼堂",
+      "program_items": [
+        {
+          "composer": "Gao Ping",
+          "composer_zh": "高平",
+          "work": "The Mountain",
+          "work_zh": "《山》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Saint-Saëns",
+          "composer_zh": "圣-桑",
+          "work": "Cello Concerto No.1",
+          "work_zh": "《第一大提琴协奏曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Sibelius",
+          "composer_zh": "西贝柳斯",
+          "work": "Symphony No.1",
+          "work_zh": "《第一交响曲》",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Samy Rachid",
+          "name_zh": "萨米·拉希德",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        },
+        {
+          "name": "Li-Wei Qin",
+          "name_zh": "秦立巍",
+          "role": "Cello",
+          "role_zh": "大提琴"
+        },
+        {
+          "name": "Auckland Phil",
+          "name_zh": "奥克兰爱乐乐团",
+          "role": null,
+          "role_zh": null
+        }
+      ],
+      "program": [
+        "Gao Ping — The Mountain",
+        "Saint-Saëns — Cello Concerto No.1",
+        "Sibelius — Symphony No.1"
+      ],
+      "artists": [
+        "Samy Rachid (Conductor)",
+        "Li-Wei Qin (Cello)",
+        "Auckland Phil (None)"
+      ],
+      "pre_concert_talk": null,
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": {
+        "name": "2027.04.15 Saint-Saëns’ Cello No.05",
+        "url": "https://open.spotify.com/playlist/7JxqFgT5GncQ1rqLBMTmPR",
+        "verified": true,
+        "api_snapshot_pending": null,
+        "missing_works": [],
+        "unavailable_works": [],
+        "missing_items": [],
+        "unavailable_items": []
+      },
+      "user_linked_playlist": null,
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {
+        "recordings": {
+          "state": "accepted_by_human",
+          "attempts": 1,
+          "reviewed_at": "2026-10-15T21:58:20+00:00",
+          "accepted_at": "2026-10-16T09:39:48+00:00"
+        },
+        "spotify": {
+          "state": "accepted_by_human",
+          "attempts": 1,
+          "reviewed_at": "2026-10-15T21:58:21+00:00",
+          "accepted_at": "2026-10-16T09:39:50+00:00"
+        }
+      },
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "done",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json",
+        "playlist.json"
+      ]
+    },
+    {
+      "id": "2027-05-06-winter-dreams",
+      "path": "concerts/2027/2027-05-06-winter-dreams",
+      "date": "2027-05-06",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Winter Dreams",
+      "title_zh": "冬日之梦",
+      "series": "The New Zealand Herald Premier Series",
+      "series_zh": "新西兰先驱报首席系列",
+      "url": "https://aucklandphil.nz/concert/winter-dreams/",
+      "venue_zh": "奥克兰市政厅大礼堂",
+      "program_items": [
+        {
+          "composer": "Saariaho",
+          "composer_zh": "萨里阿霍",
+          "work": "Ciel d’hiver (Winter Sky)",
+          "work_zh": "《冬日天空》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Prokofiev",
+          "composer_zh": "普罗科菲耶夫",
+          "work": "Violin Concerto No.1",
+          "work_zh": "《第一小提琴协奏曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Tchaikovsky",
+          "composer_zh": "柴可夫斯基",
+          "work": "Symphony No.1 ‘Winter Dreams’",
+          "work_zh": "《第一交响曲“冬日之梦”》",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Samy Rachid",
+          "name_zh": "萨米·拉希德",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        },
+        {
+          "name": "Beatrice Colombis",
+          "name_zh": "贝阿特丽切·科隆比斯",
+          "role": "Violin",
+          "role_zh": "小提琴"
+        }
+      ],
+      "program": [
+        "Saariaho — Ciel d’hiver (Winter Sky)",
+        "Prokofiev — Violin Concerto No.1",
+        "Tchaikovsky — Symphony No.1 ‘Winter Dreams’"
+      ],
+      "artists": [
+        "Samy Rachid (Conductor)",
+        "Beatrice Colombis (Violin)"
+      ],
+      "pre_concert_talk": null,
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": {
+        "name": "2027.05.06 Winter Dreams No.06",
+        "url": "https://open.spotify.com/playlist/5uOBkRJElM0mcgk11yt70S",
+        "verified": true,
+        "api_snapshot_pending": null,
+        "missing_works": [],
+        "unavailable_works": [],
+        "missing_items": [],
+        "unavailable_items": []
+      },
+      "user_linked_playlist": null,
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {},
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "done",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json",
+        "playlist.json"
+      ]
+    },
+    {
+      "id": "2027-05-20-beethoven-piano-cycle-concertos-2-3-4",
+      "path": "concerts/2027/2027-05-20-beethoven-piano-cycle-concertos-2-3-4",
+      "date": "2027-05-20",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Beethoven Piano Concertos 2, 3 & 4",
+      "title_zh": "贝多芬第二、第三与第四钢琴协奏曲",
+      "series": "Classic Series",
+      "series_zh": "经典系列",
+      "url": "https://aucklandphil.nz/concert/beethoven-piano-cycle-concertos-2-3-4/",
+      "venue_zh": "奥克兰市政厅大礼堂",
+      "program_items": [
+        {
+          "composer": "Beethoven",
+          "composer_zh": "贝多芬",
+          "work": "Piano Concerto No.2",
+          "work_zh": "《第二钢琴协奏曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Beethoven",
+          "composer_zh": "贝多芬",
+          "work": "Piano Concerto No.3",
+          "work_zh": "《第三钢琴协奏曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Beethoven",
+          "composer_zh": "贝多芬",
+          "work": "Piano Concerto No.4",
+          "work_zh": "《第四钢琴协奏曲》",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Javier Perianes",
+          "name_zh": "哈维尔·佩里亚内斯",
+          "role": "Piano/Director",
+          "role_zh": "钢琴／指挥"
+        }
+      ],
+      "program": [
+        "Beethoven — Piano Concerto No.2",
+        "Beethoven — Piano Concerto No.3",
+        "Beethoven — Piano Concerto No.4"
+      ],
+      "artists": [
+        "Javier Perianes (Piano/Director)"
+      ],
+      "pre_concert_talk": null,
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": {
+        "name": "2027.05.20 Beethoven Piano Concertos 2, 3 & 4 No.07",
+        "url": "https://open.spotify.com/playlist/3mASr77z3BVZDnCa47EjW4",
+        "verified": true,
+        "api_snapshot_pending": null,
+        "missing_works": [],
+        "unavailable_works": [],
+        "missing_items": [],
+        "unavailable_items": []
+      },
+      "user_linked_playlist": null,
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {},
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "done",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json",
+        "playlist.json"
+      ]
+    },
+    {
+      "id": "2027-05-21-beethoven-piano-cycle-concertos-1-5",
+      "path": "concerts/2027/2027-05-21-beethoven-piano-cycle-concertos-1-5",
+      "date": "2027-05-21",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Beethoven Piano Concertos 1 & 5",
+      "title_zh": "贝多芬第一与第五钢琴协奏曲",
+      "series": "Classic Series",
+      "series_zh": "经典系列",
+      "url": "https://aucklandphil.nz/concert/beethoven-piano-cycle-concertos-1-5/",
+      "venue_zh": "奥克兰市政厅大礼堂",
+      "program_items": [
+        {
+          "composer": "Beethoven",
+          "composer_zh": "贝多芬",
+          "work": "Piano Concerto No.1",
+          "work_zh": "《第一钢琴协奏曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Beethoven",
+          "composer_zh": "贝多芬",
+          "work": "Piano Concerto No.5 ‘Emperor’",
+          "work_zh": "《第五钢琴协奏曲“皇帝”》",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Javier Perianes",
+          "name_zh": "哈维尔·佩里亚内斯",
+          "role": "Piano/Director",
+          "role_zh": "钢琴／指挥"
+        }
+      ],
+      "program": [
+        "Beethoven — Piano Concerto No.1",
+        "Beethoven — Piano Concerto No.5 ‘Emperor’"
+      ],
+      "artists": [
+        "Javier Perianes (Piano/Director)"
+      ],
+      "pre_concert_talk": null,
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": {
+        "name": "2027.05.21 Beethoven Piano Concertos 1 & 5 No.08",
+        "url": "https://open.spotify.com/playlist/1FixkpnjchU8p7gGrICP0r",
+        "verified": true,
+        "api_snapshot_pending": null,
+        "missing_works": [],
+        "unavailable_works": [],
+        "missing_items": [],
+        "unavailable_items": []
+      },
+      "user_linked_playlist": null,
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {},
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "done",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json",
+        "playlist.json"
+      ]
+    },
+    {
+      "id": "2027-07-01-sylvia-jiang-plays-tchaikovsky",
+      "path": "concerts/2027/2027-07-01-sylvia-jiang-plays-tchaikovsky",
+      "date": "2027-07-01",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Sylvia Jiang Plays Tchaikovsky",
+      "title_zh": "西尔维娅·江演奏柴可夫斯基",
+      "series": "The New Zealand Herald Premier Series",
+      "series_zh": "新西兰先驱报首席系列",
+      "url": "https://aucklandphil.nz/concert/sylvia-jiang-plays-tchaikovsky/",
+      "venue_zh": "奥克兰市政厅大礼堂",
+      "program_items": [
+        {
+          "composer": "Lilburn",
+          "composer_zh": "道格拉斯·利尔本",
+          "work": "Forest",
+          "work_zh": "《森林》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Tchaikovsky",
+          "composer_zh": "柴可夫斯基",
+          "work": "Piano Concerto No.1",
+          "work_zh": "《第一钢琴协奏曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Dvořák",
+          "composer_zh": "德沃夏克",
+          "work": "Noon Witch",
+          "work_zh": "《午间女巫》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Janáček",
+          "composer_zh": "雅纳切克",
+          "work": "Taras Bulba",
+          "work_zh": "《塔拉斯·布尔巴》",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Elena Schwarz",
+          "name_zh": "埃莱娜·施瓦茨",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        },
+        {
+          "name": "Sylvia Jiang",
+          "name_zh": "西尔维娅·江（音译）",
+          "role": "Piano",
+          "role_zh": "钢琴"
+        }
+      ],
+      "program": [
+        "Lilburn — Forest",
+        "Tchaikovsky — Piano Concerto No.1",
+        "Dvořák — Noon Witch",
+        "Janáček — Taras Bulba"
+      ],
+      "artists": [
+        "Elena Schwarz (Conductor)",
+        "Sylvia Jiang (Piano)"
+      ],
+      "pre_concert_talk": null,
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": {
+        "name": "2027.07.01 Sylvia Jiang Plays Tchaikovsky No.09",
+        "url": "https://open.spotify.com/playlist/7AkEEQ6lyXNLc57YXac6px",
+        "verified": true,
+        "api_snapshot_pending": null,
+        "missing_works": [],
+        "unavailable_works": [],
+        "missing_items": [],
+        "unavailable_items": [],
+        "missing_works_rechecked": [],
+        "missing_works_rechecked_indexes": []
+      },
+      "user_linked_playlist": null,
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {
+        "recordings": {
+          "state": "resolved",
+          "attempts": 1
+        }
+      },
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "done",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json",
+        "playlist.json"
+      ]
+    },
+    {
+      "id": "2027-07-14-mendelssohn-schumann",
+      "path": "concerts/2027/2027-07-14-mendelssohn-schumann",
+      "date": "2027-07-14",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Mendelssohn & Schumann",
+      "title_zh": "门德尔松与舒曼",
+      "series": "Classic Series",
+      "series_zh": "经典系列",
+      "url": "https://aucklandphil.nz/concert/mendelssohn-schumann/",
+      "venue_zh": "奥克兰市政厅大礼堂",
+      "program_items": [
+        {
+          "composer": "Mendelssohn",
+          "composer_zh": "门德尔松",
+          "work": "Calm Sea and Prosperous Voyage",
+          "work_zh": "《平静的海面与幸福的航行》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Bruch",
+          "composer_zh": "布鲁赫",
+          "work": "Violin Concerto No.1",
+          "work_zh": "《第一小提琴协奏曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Schumann",
+          "composer_zh": "舒曼",
+          "work": "Symphony No.4",
+          "work_zh": "《第四交响曲》",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Giordano Bellincampi",
+          "name_zh": "乔尔达诺·贝林坎皮",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        },
+        {
+          "name": "Inmo Yang",
+          "name_zh": "杨仁模",
+          "role": "Violin",
+          "role_zh": "小提琴"
+        }
+      ],
+      "program": [
+        "Mendelssohn — Calm Sea and Prosperous Voyage",
+        "Bruch — Violin Concerto No.1",
+        "Schumann — Symphony No.4"
+      ],
+      "artists": [
+        "Giordano Bellincampi (Conductor)",
+        "Inmo Yang (Violin)"
+      ],
+      "pre_concert_talk": null,
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": {
+        "name": "2027.07.14 Mendelssohn & Schumann No.10",
+        "url": "https://open.spotify.com/playlist/6jn8hHeq9yJ8WU0VCfaUAq",
+        "verified": true,
+        "api_snapshot_pending": null,
+        "missing_works": [],
+        "unavailable_works": [],
+        "missing_items": [],
+        "unavailable_items": []
+      },
+      "user_linked_playlist": null,
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {
+        "recordings": {
+          "state": "resolved",
+          "attempts": 1,
+          "reviewed_at": "2026-10-15T11:54:09+00:00"
+        }
+      },
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "done",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json",
+        "playlist.json"
+      ]
+    },
+    {
+      "id": "2027-08-05-schuberts-great-symphony",
+      "path": "concerts/2027/2027-08-05-schuberts-great-symphony",
+      "date": "2027-08-05",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Schubert’s Great Symphony",
+      "title_zh": "舒伯特“伟大”交响曲",
+      "series": "The New Zealand Herald Premier Series",
+      "series_zh": "新西兰先驱报首席系列",
+      "url": "https://aucklandphil.nz/concert/schuberts-great-symphony/",
+      "venue_zh": "奥克兰市政厅大音乐厅",
+      "program_items": [
+        {
+          "composer": "Mozart",
+          "composer_zh": "莫扎特",
+          "work": "Symphony No.32",
+          "work_zh": "《第三十二交响曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Nielsen",
+          "composer_zh": "尼尔森",
+          "work": "Flute Concerto",
+          "work_zh": "《长笛协奏曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Schubert",
+          "composer_zh": "舒伯特",
+          "work": "Symphony No.9 ‘The Great’",
+          "work_zh": "《第九交响曲“伟大”》",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Giordano Bellincampi",
+          "name_zh": "乔尔达诺·贝林坎皮",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        },
+        {
+          "name": "Melanie Lançon",
+          "name_zh": "梅拉妮·朗松",
+          "role": "Flute",
+          "role_zh": "长笛"
+        }
+      ],
+      "program": [
+        "Mozart — Symphony No.32",
+        "Nielsen — Flute Concerto",
+        "Schubert — Symphony No.9 ‘The Great’"
+      ],
+      "artists": [
+        "Giordano Bellincampi (Conductor)",
+        "Melanie Lançon (Flute)"
+      ],
+      "pre_concert_talk": null,
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": {
+        "name": "2027.08.05 Schubert’s Great Symphony No.11",
+        "url": "https://open.spotify.com/playlist/5XkThsEnt0oZcR2T7zIRwh",
+        "verified": true,
+        "api_snapshot_pending": null,
+        "missing_works": [],
+        "unavailable_works": [],
+        "missing_items": [],
+        "unavailable_items": []
+      },
+      "user_linked_playlist": null,
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {},
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "done",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json",
+        "playlist.json"
+      ]
+    },
+    {
+      "id": "2027-08-19-haydn-prokofiev",
+      "path": "concerts/2027/2027-08-19-haydn-prokofiev",
+      "date": "2027-08-19",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Haydn & Prokofiev",
+      "title_zh": "海顿与普罗科菲耶夫",
+      "series": "Classic Series",
+      "series_zh": "经典系列",
+      "url": "https://aucklandphil.nz/concert/haydn-prokofiev/",
+      "venue_zh": "奥克兰市政厅大礼堂",
+      "program_items": [
+        {
+          "composer": "Smetana",
+          "composer_zh": "斯美塔那",
+          "work": "The Moldau",
+          "work_zh": "《沃尔塔瓦河》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Haydn",
+          "composer_zh": "海顿",
+          "work": "Symphony No.80",
+          "work_zh": "《第八十交响曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Prokofiev",
+          "composer_zh": "普罗科菲耶夫",
+          "work": "Sinfonia concertante",
+          "work_zh": "《交响协奏曲》",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Katharina Wincor",
+          "name_zh": "卡塔琳娜·温科尔",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        },
+        {
+          "name": "Jean-Guihen Queyras",
+          "name_zh": "让-吉安·凯拉斯",
+          "role": "Cello",
+          "role_zh": "大提琴"
+        }
+      ],
+      "program": [
+        "Smetana — The Moldau",
+        "Haydn — Symphony No.80",
+        "Prokofiev — Sinfonia concertante"
+      ],
+      "artists": [
+        "Katharina Wincor (Conductor)",
+        "Jean-Guihen Queyras (Cello)"
+      ],
+      "pre_concert_talk": null,
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": {
+        "name": "2027.08.19 Haydn & Prokofiev No.12",
+        "url": "https://open.spotify.com/playlist/6bfot4vR5ANp7TLWWazN2f",
+        "verified": true,
+        "api_snapshot_pending": null,
+        "missing_works": [],
+        "unavailable_works": [],
+        "missing_items": [],
+        "unavailable_items": []
+      },
+      "user_linked_playlist": null,
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {
+        "recordings": {
+          "state": "resolved",
+          "attempts": 1
+        }
+      },
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "done",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json",
+        "playlist.json"
+      ]
+    },
+    {
+      "id": "2027-08-27-art-of-the-score-the-music-of-joe-hisaishi",
+      "path": "concerts/2027/2027-08-27-art-of-the-score-the-music-of-joe-hisaishi",
+      "date": "2027-08-27",
+      "time": "19:30",
+      "venue": "Kiri Te Kanawa Theatre, Aotea Centre",
+      "title": "Art of the Score: The Music of Joe Hisaishi",
+      "title_zh": "乐谱的艺术：久石让的音乐",
+      "series": "Film with Orchestra",
+      "series_zh": null,
+      "url": "https://aucklandphil.nz/concert/art-of-the-score-the-music-of-joe-hisaishi/",
+      "venue_zh": "基里·特·卡纳瓦剧院，奥特亚中心",
+      "program_items": [],
+      "artist_items": [
+        {
+          "name": "Nicholas Buc",
+          "name_zh": "尼古拉斯·巴克",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        },
+        {
+          "name": "Aura Go",
+          "name_zh": "奥拉·戈",
+          "role": "Piano",
+          "role_zh": "钢琴"
+        },
+        {
+          "name": "Andrew Pogson",
+          "name_zh": "安德鲁·波格森",
+          "role": "Presenter",
+          "role_zh": "主持人"
+        },
+        {
+          "name": "Dan Golding",
+          "name_zh": "丹·戈尔丁",
+          "role": "Presenter",
+          "role_zh": "主持人"
+        }
+      ],
+      "program": [],
+      "artists": [
+        "Nicholas Buc (Conductor)",
+        "Aura Go (Piano)",
+        "Andrew Pogson (Presenter)",
+        "Dan Golding (Presenter)"
+      ],
+      "pre_concert_talk": null,
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": null,
+      "user_linked_playlist": null,
+      "recording_gaps": [],
+      "prelistening_playlist": {
+        "url": "https://open.spotify.com/playlist/6YTNAKQAaLxWYcPElpIA4H",
+        "name": "久石讓 in 武道館",
+        "verified": false,
+        "items_state": "not_requested_for_prelistening",
+        "reference_only": true,
+        "label": "human_confirmed_prelistening"
+      },
+      "prelistening_pending": null,
+      "partial_reviews": {
+        "recordings": {
+          "state": "awaiting_human",
+          "attempts": 1,
+          "reason": "programme_pending"
+        },
+        "research": {
+          "state": "awaiting_human",
+          "attempts": 1,
+          "reason": "programme_pending"
+        },
+        "guide": {
+          "state": "awaiting_human",
+          "attempts": 1,
+          "reason": "programme_pending"
+        },
+        "spotify": {
+          "state": "programme_pending",
+          "attempts": 1,
+          "reason": "programme_pending"
+        }
+      },
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "partial",
+        "spotify": "partial",
+        "research": "partial",
+        "guide": "partial",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json"
+      ]
+    },
+    {
+      "id": "2027-09-02-lugansky-plays-rach-2",
+      "path": "concerts/2027/2027-09-02-lugansky-plays-rach-2",
+      "date": "2027-09-02",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Lugansky Plays Rach 2",
+      "title_zh": "卢甘斯基演奏拉赫玛尼诺夫《第二钢琴协奏曲》",
+      "series": "The New Zealand Herald Premier Series",
+      "series_zh": "新西兰先驱报首席系列",
+      "url": "https://aucklandphil.nz/concert/lugansky-plays-rach-2/",
+      "venue_zh": "奥克兰市政厅大礼堂",
+      "program_items": [
+        {
+          "composer": "Barber",
+          "composer_zh": "巴伯",
+          "work": "Essay No.2",
+          "work_zh": "《第二管弦乐随想曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Rachmaninov",
+          "composer_zh": "拉赫玛尼诺夫",
+          "work": "Piano Concerto No.2",
+          "work_zh": "《第二钢琴协奏曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Ives",
+          "composer_zh": "艾夫斯",
+          "work": "Symphony No.2",
+          "work_zh": "《第二交响曲》",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Pierre Bleuse",
+          "name_zh": "皮埃尔·布勒兹",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        },
+        {
+          "name": "Nikolai Lugansky",
+          "name_zh": "尼古拉·卢甘斯基",
+          "role": "Piano",
+          "role_zh": "钢琴"
+        }
+      ],
+      "program": [
+        "Barber — Essay No.2",
+        "Rachmaninov — Piano Concerto No.2",
+        "Ives — Symphony No.2"
+      ],
+      "artists": [
+        "Pierre Bleuse (Conductor)",
+        "Nikolai Lugansky (Piano)"
+      ],
+      "pre_concert_talk": null,
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": {
+        "name": "2027.09.02 Lugansky Plays Rach 2 No.14",
+        "url": "https://open.spotify.com/playlist/3XyqNYJNWUwI1xIx411uy8",
+        "verified": true,
+        "api_snapshot_pending": null,
+        "missing_works": [],
+        "unavailable_works": [],
+        "missing_items": [],
+        "unavailable_items": []
+      },
+      "user_linked_playlist": null,
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {
+        "recordings": {
+          "state": "resolved",
+          "attempts": 1
+        }
+      },
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "done",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json",
+        "playlist.json"
+      ]
+    },
+    {
+      "id": "2027-09-09-rite-of-spring",
+      "path": "concerts/2027/2027-09-09-rite-of-spring",
+      "date": "2027-09-09",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Rite of Spring",
+      "title_zh": "春之祭",
+      "series": "The New Zealand Herald Premier Series",
+      "series_zh": "新西兰先驱报首席系列",
+      "url": "https://aucklandphil.nz/concert/rite-of-spring/",
+      "venue_zh": "奥克兰市政厅大音乐厅",
+      "program_items": [
+        {
+          "composer": "Debussy",
+          "composer_zh": "德彪西",
+          "work": "Jeux",
+          "work_zh": "《游戏》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Salina Fisher",
+          "composer_zh": "萨莉娜·费舍尔",
+          "work": "Violin Concerto — Southern Hemisphere Premiere",
+          "work_zh": "《小提琴协奏曲》——南半球首演",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Stravinsky",
+          "composer_zh": "斯特拉文斯基",
+          "work": "The Rite of Spring",
+          "work_zh": "《春之祭》",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Pierre Bleuse",
+          "name_zh": "皮埃尔·布勒兹",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        },
+        {
+          "name": "Geneva Lewis",
+          "name_zh": "吉妮瓦·刘易斯",
+          "role": "Violin",
+          "role_zh": "小提琴"
+        },
+        {
+          "name": "Australian National Academy of Music (ANAM)",
+          "name_zh": "澳大利亚国立音乐学院（ANAM）",
+          "role": "With musicians from",
+          "role_zh": "该学院的音乐家参与演出"
+        }
+      ],
+      "program": [
+        "Debussy — Jeux",
+        "Salina Fisher — Violin Concerto — Southern Hemisphere Premiere",
+        "Stravinsky — The Rite of Spring"
+      ],
+      "artists": [
+        "Pierre Bleuse (Conductor)",
+        "Geneva Lewis (Violin)",
+        "Australian National Academy of Music (ANAM) (With musicians from)"
+      ],
+      "pre_concert_talk": null,
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": {
+        "name": "2027.09.09 Rite of Spring No.15",
+        "url": "https://open.spotify.com/playlist/64RgB6BY94iEHhOhOCl4T5",
+        "verified": true,
+        "api_snapshot_pending": null,
+        "missing_works": [],
+        "unavailable_works": [
+          "Violin Concerto"
+        ],
+        "missing_items": [],
+        "unavailable_items": [
+          {
+            "work": "Violin Concerto",
+            "composer": "Salina Fisher",
+            "position": 1,
+            "reason": "premiere"
+          }
+        ],
+        "missing_works_rechecked": [],
+        "missing_works_rechecked_indexes": []
+      },
+      "user_linked_playlist": null,
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {
+        "recordings": {
+          "state": "closed_by_human",
+          "attempts": 1
+        },
+        "spotify": {
+          "state": "closed_by_human",
+          "attempts": 1
+        }
+      },
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "partial",
+        "spotify": "partial",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json",
+        "playlist.json"
+      ]
+    },
+    {
+      "id": "2027-09-18-star-wars-a-new-hope-in-concert-2",
+      "path": "concerts/2027/2027-09-18-star-wars-a-new-hope-in-concert-2",
+      "date": "2027-09-18",
+      "time": "19:30",
+      "venue": "Kiri Te Kanawa Theatre, Aotea Centre",
+      "title": "Star Wars: A New Hope in Concert",
+      "title_zh": "星球大战：新希望 · 电影交响音乐会",
+      "series": "Film with Orchestra",
+      "series_zh": null,
+      "url": "https://aucklandphil.nz/concert/star-wars-a-new-hope-in-concert-2/",
+      "venue_zh": "奥蒂中心基里·特·卡纳瓦剧院",
+      "program_items": [
+        {
+          "composer": "John Williams",
+          "composer_zh": "约翰·威廉姆斯",
+          "work": "Star Wars: A New Hope — film score",
+          "work_zh": "《星球大战：新希望》电影配乐",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [],
+      "program": [
+        "John Williams — Star Wars: A New Hope — film score"
+      ],
+      "artists": [],
+      "pre_concert_talk": null,
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": {
+        "name": "2027.09.18 Star Wars: A New Hope in Concert No.16",
+        "url": "https://open.spotify.com/playlist/7asQzKYyob83gq6Jwcu0wH",
+        "verified": true,
+        "api_snapshot_pending": null,
+        "missing_works": [],
+        "unavailable_works": [],
+        "missing_items": [],
+        "unavailable_items": []
+      },
+      "user_linked_playlist": null,
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {
+        "recordings": {
+          "state": "resolved",
+          "attempts": 1,
+          "reviewed_at": "2026-10-15T22:59:23+00:00"
+        },
+        "spotify": {
+          "state": "resolved",
+          "attempts": 0,
+          "reviewed_at": "2026-10-15T22:59:24+00:00"
+        }
+      },
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "done",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json",
+        "playlist.json"
+      ]
+    },
+    {
+      "id": "2027-10-14-glazunov-beethoven",
+      "path": "concerts/2027/2027-10-14-glazunov-beethoven",
+      "date": "2027-10-14",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Glazunov & Beethoven",
+      "title_zh": "格拉祖诺夫与贝多芬",
+      "series": "The New Zealand Herald Premier Series",
+      "series_zh": "新西兰先驱报首席系列",
+      "url": "https://aucklandphil.nz/concert/glazunov-beethoven/",
+      "venue_zh": "奥克兰市政厅大礼堂",
+      "program_items": [
+        {
+          "composer": "Enescu",
+          "composer_zh": "埃内斯库",
+          "work": "Romanian Rhapsody No.1",
+          "work_zh": "《第一罗马尼亚狂想曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Glazunov",
+          "composer_zh": "格拉祖诺夫",
+          "work": "Violin Concerto",
+          "work_zh": "《小提琴协奏曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Beethoven",
+          "composer_zh": "贝多芬",
+          "work": "Leonore Overture No.2",
+          "work_zh": "《莱奥诺拉》第二序曲",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Kodály",
+          "composer_zh": "柯达伊",
+          "work": "Peacock Variations",
+          "work_zh": "《孔雀变奏曲》",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Gábor Káli",
+          "name_zh": "加博尔·卡利",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        },
+        {
+          "name": "Simone Lamsma",
+          "name_zh": "西蒙娜·拉姆斯玛",
+          "role": "Violin",
+          "role_zh": "小提琴"
+        }
+      ],
+      "program": [
+        "Enescu — Romanian Rhapsody No.1",
+        "Glazunov — Violin Concerto",
+        "Beethoven — Leonore Overture No.2",
+        "Kodály — Peacock Variations"
+      ],
+      "artists": [
+        "Gábor Káli (Conductor)",
+        "Simone Lamsma (Violin)"
+      ],
+      "pre_concert_talk": null,
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": {
+        "name": "2027.10.14 Glazunov & Beethoven No.17",
+        "url": "https://open.spotify.com/playlist/4fXzknX5H2jJKyKP2qxo3q",
+        "verified": true,
+        "api_snapshot_pending": null,
+        "missing_works": [],
+        "unavailable_works": [],
+        "missing_items": [],
+        "unavailable_items": []
+      },
+      "user_linked_playlist": null,
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {},
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "done",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json",
+        "playlist.json"
+      ]
+    },
+    {
+      "id": "2027-11-11-romantic-bruckner",
+      "path": "concerts/2027/2027-11-11-romantic-bruckner",
+      "date": "2027-11-11",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Romantic Bruckner",
+      "title_zh": "浪漫布鲁克纳",
+      "series": "The New Zealand Herald Premier Series",
+      "series_zh": "新西兰先驱报首席系列",
+      "url": "https://aucklandphil.nz/concert/romantic-bruckner/",
+      "venue_zh": "奥克兰市政厅大礼堂",
+      "program_items": [
+        {
+          "composer": "Wagner",
+          "composer_zh": "瓦格纳",
+          "work": "Die Meistersinger: Prelude",
+          "work_zh": "《纽伦堡的名歌手》前奏曲",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "R. Strauss",
+          "composer_zh": "理查·施特劳斯",
+          "work": "Burleske",
+          "work_zh": "《滑稽曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Bruckner",
+          "composer_zh": "布鲁克纳",
+          "work": "Symphony No.4 ‘Romantic’",
+          "work_zh": "《第四交响曲“浪漫”》",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Giordano Bellincampi",
+          "name_zh": "乔尔达诺·贝林坎皮",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        },
+        {
+          "name": "Andrea Lam",
+          "name_zh": "安德烈娅·拉姆",
+          "role": "Piano",
+          "role_zh": "钢琴"
+        }
+      ],
+      "program": [
+        "Wagner — Die Meistersinger: Prelude",
+        "R. Strauss — Burleske",
+        "Bruckner — Symphony No.4 ‘Romantic’"
+      ],
+      "artists": [
+        "Giordano Bellincampi (Conductor)",
+        "Andrea Lam (Piano)"
+      ],
+      "pre_concert_talk": null,
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": {
+        "name": "2027.11.11 Romantic Bruckner No.18",
+        "url": "https://open.spotify.com/playlist/6BpVcRdDcVL6Jvz6cEvAXE",
+        "verified": true,
+        "api_snapshot_pending": null,
+        "missing_works": [],
+        "unavailable_works": [],
+        "missing_items": [],
+        "unavailable_items": [],
+        "missing_works_rechecked": [],
+        "missing_works_rechecked_indexes": []
+      },
+      "user_linked_playlist": null,
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {
+        "recordings": {
+          "state": "resolved",
+          "attempts": 1
+        }
+      },
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "done",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json",
+        "playlist.json"
+      ]
+    },
+    {
+      "id": "2027-11-18-brahms-1",
+      "path": "concerts/2027/2027-11-18-brahms-1",
+      "date": "2027-11-18",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Brahms 1",
+      "title_zh": "勃拉姆斯第一交响曲",
+      "series": "Classic Series",
+      "series_zh": "经典系列",
+      "url": "https://aucklandphil.nz/concert/brahms-1/",
+      "venue_zh": "奥克兰市政厅大礼堂",
+      "program_items": [
+        {
+          "composer": "Brahms",
+          "composer_zh": "勃拉姆斯",
+          "work": "Tragic Overture",
+          "work_zh": "《悲剧序曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Brahms",
+          "composer_zh": "勃拉姆斯",
+          "work": "Variations on a Theme by Haydn",
+          "work_zh": "《海顿主题变奏曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Brahms",
+          "composer_zh": "勃拉姆斯",
+          "work": "Symphony No.1",
+          "work_zh": "《第一交响曲》",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Giordano Bellincampi",
+          "name_zh": "乔尔达诺·贝林坎皮",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        }
+      ],
+      "program": [
+        "Brahms — Tragic Overture",
+        "Brahms — Variations on a Theme by Haydn",
+        "Brahms — Symphony No.1"
+      ],
+      "artists": [
+        "Giordano Bellincampi (Conductor)"
+      ],
+      "pre_concert_talk": null,
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": {
+        "name": "2027.11.18 Brahms 1 No.19",
+        "url": "https://open.spotify.com/playlist/4K1VypjBKZJ9wa16NwRA2A",
+        "verified": true,
+        "api_snapshot_pending": null,
+        "missing_works": [],
+        "unavailable_works": [],
+        "missing_items": [],
+        "unavailable_items": []
+      },
+      "user_linked_playlist": null,
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {},
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "done",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json",
+        "playlist.json"
+      ]
+    },
+    {
+      "id": "2027-11-20-brahms-2",
+      "path": "concerts/2027/2027-11-20-brahms-2",
+      "date": "2027-11-20",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Brahms 2",
+      "title_zh": "勃拉姆斯第二交响曲",
+      "series": "BrahmsFest",
+      "series_zh": null,
+      "url": "https://aucklandphil.nz/concert/brahms-2/",
+      "venue_zh": "奥克兰市政厅大礼堂",
+      "program_items": [
+        {
+          "composer": "Brahms",
+          "composer_zh": "勃拉姆斯",
+          "work": "Piano Concerto No.1",
+          "work_zh": "《第一钢琴协奏曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Brahms",
+          "composer_zh": "勃拉姆斯",
+          "work": "Symphony No.2",
+          "work_zh": "《第二交响曲》",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Giordano Bellincampi",
+          "name_zh": "乔尔达诺·贝林坎皮",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        },
+        {
+          "name": "Alexander Gavrylyuk",
+          "name_zh": "亚历山大·加夫里柳克",
+          "role": "Piano",
+          "role_zh": "钢琴"
+        }
+      ],
+      "program": [
+        "Brahms — Piano Concerto No.1",
+        "Brahms — Symphony No.2"
+      ],
+      "artists": [
+        "Giordano Bellincampi (Conductor)",
+        "Alexander Gavrylyuk (Piano)"
+      ],
+      "pre_concert_talk": null,
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": {
+        "name": "2027.11.20 Brahms 2 No.20",
+        "url": "https://open.spotify.com/playlist/77sT7d13KV7DtUFevkf2dW",
+        "verified": true,
+        "api_snapshot_pending": null,
+        "missing_works": [],
+        "unavailable_works": [],
+        "missing_items": [],
+        "unavailable_items": []
+      },
+      "user_linked_playlist": null,
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {},
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "done",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json",
+        "playlist.json"
+      ]
+    },
+    {
+      "id": "2027-11-25-brahms-3-2",
+      "path": "concerts/2027/2027-11-25-brahms-3-2",
+      "date": "2027-11-25",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Brahms 3",
+      "title_zh": "勃拉姆斯第三交响曲",
+      "series": "The New Zealand Herald Premier Series",
+      "series_zh": "新西兰先驱报首席系列",
+      "url": "https://aucklandphil.nz/concert/brahms-3-2/",
+      "venue_zh": "奥克兰市政厅大礼堂",
+      "program_items": [
+        {
+          "composer": "Brahms",
+          "composer_zh": "勃拉姆斯",
+          "work": "Symphony No.3",
+          "work_zh": "《第三交响曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Brahms",
+          "composer_zh": "勃拉姆斯",
+          "work": "Piano Concerto No.2",
+          "work_zh": "《第二钢琴协奏曲》",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Giordano Bellincampi",
+          "name_zh": "乔尔达诺·贝林坎皮",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        },
+        {
+          "name": "Alexander Gavrylyuk",
+          "name_zh": "亚历山大·加夫里柳克",
+          "role": "Piano",
+          "role_zh": "钢琴"
+        }
+      ],
+      "program": [
+        "Brahms — Symphony No.3",
+        "Brahms — Piano Concerto No.2"
+      ],
+      "artists": [
+        "Giordano Bellincampi (Conductor)",
+        "Alexander Gavrylyuk (Piano)"
+      ],
+      "pre_concert_talk": null,
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": {
+        "name": "2027.11.25 Brahms 3 No.21",
+        "url": "https://open.spotify.com/playlist/2GOlRJNI7PJFGlIme4Zuzb",
+        "verified": true,
+        "api_snapshot_pending": null,
+        "missing_works": [],
+        "unavailable_works": [],
+        "missing_items": [],
+        "unavailable_items": []
+      },
+      "user_linked_playlist": null,
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {},
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "done",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json",
+        "playlist.json"
+      ]
+    },
+    {
+      "id": "2027-11-27-brahms-4",
+      "path": "concerts/2027/2027-11-27-brahms-4",
+      "date": "2027-11-27",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "title": "Brahms 4",
+      "title_zh": "勃拉姆斯第四交响曲",
+      "series": "BrahmsFest",
+      "series_zh": null,
+      "url": "https://aucklandphil.nz/concert/brahms-4/",
+      "venue_zh": "奥克兰市政厅大礼堂",
+      "program_items": [
+        {
+          "composer": "Brahms",
+          "composer_zh": "勃拉姆斯",
+          "work": "Academic Festival Overture",
+          "work_zh": "《学院节庆序曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Brahms",
+          "composer_zh": "勃拉姆斯",
+          "work": "Violin Concerto",
+          "work_zh": "《小提琴协奏曲》",
+          "orchestrator_or_arranger": null
+        },
+        {
+          "composer": "Brahms",
+          "composer_zh": "勃拉姆斯",
+          "work": "Symphony No.4",
+          "work_zh": "《第四交响曲》",
+          "orchestrator_or_arranger": null
+        }
+      ],
+      "artist_items": [
+        {
+          "name": "Giordano Bellincampi",
+          "name_zh": "乔尔达诺·贝林坎皮",
+          "role": "Conductor",
+          "role_zh": "指挥"
+        },
+        {
+          "name": "James Ehnes",
+          "name_zh": "詹姆斯·埃内斯",
+          "role": "Violin",
+          "role_zh": "小提琴"
+        }
+      ],
+      "program": [
+        "Brahms — Academic Festival Overture",
+        "Brahms — Violin Concerto",
+        "Brahms — Symphony No.4"
+      ],
+      "artists": [
+        "Giordano Bellincampi (Conductor)",
+        "James Ehnes (Violin)"
+      ],
+      "pre_concert_talk": null,
+      "reaction_quote": null,
+      "article_url": null,
+      "articles": [],
+      "playlist": {
+        "name": "2027.11.27 Brahms 4 No.22",
+        "url": "https://open.spotify.com/playlist/7IobYQiqlfZkvESmdnAjYB",
+        "verified": true,
+        "api_snapshot_pending": null,
+        "missing_works": [],
+        "unavailable_works": [],
+        "missing_items": [],
+        "unavailable_items": []
+      },
+      "user_linked_playlist": null,
+      "recording_gaps": [],
+      "prelistening_playlist": null,
+      "prelistening_pending": null,
+      "partial_reviews": {},
+      "writing_progress": {},
+      "writing_history": [],
+      "writing_sources": {
+        "research": "available",
+        "discussion": "missing"
+      },
+      "discussion_issue": null,
+      "discussion_archive": {
+        "files": 0,
+        "user": 0,
+        "assistant": 0,
+        "last_date": null
+      },
+      "stages": {
+        "extract": "done",
+        "recordings": "done",
+        "spotify": "done",
+        "research": "done",
+        "guide": "done",
+        "issue": "skipped"
+      },
+      "files": [
+        "research.md",
+        "listening-guide.md",
+        "recordings.json",
+        "playlist.json"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "apo-2026-opening-three",
+      "title": "APO 2026 年开年三场交响乐观后感",
+      "url": "https://mp.weixin.qq.com/s/BedX7sYNgmvDT7WpbQQKEQ",
+      "excerpt": "从“溺水”到“登塔”，最后“脚踩大地”：深海、高塔、大地，三场音乐会构成一个完整的情绪周期。",
+      "published_at": "",
+      "concert_ids": [
+        "2026-02-12-gavrylyuk-rach-3",
+        "2026-02-19-best-of-brahms",
+        "2026-02-26-mendelssohn-dvorak"
+      ],
+      "kind": "season-roundup"
+    }
+  ]
+}

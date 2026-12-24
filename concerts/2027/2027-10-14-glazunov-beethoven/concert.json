@@ -1,0 +1,88 @@
+{
+  "url": "https://aucklandphil.nz/concert/glazunov-beethoven/",
+  "title": "Glazunov & Beethoven",
+  "title_zh": "格拉祖诺夫与贝多芬",
+  "series": "The New Zealand Herald Premier Series",
+  "series_evidence": "The New Zealand Herald Premier Series",
+  "performances": [
+    {
+      "date": "2027-10-14",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "venue_zh": "奥克兰市政厅大礼堂"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Gábor Káli",
+      "role": "Conductor",
+      "name_zh": "加博尔·卡利",
+      "role_zh": "指挥"
+    },
+    {
+      "name": "Simone Lamsma",
+      "role": "Violin",
+      "name_zh": "西蒙娜·拉姆斯玛",
+      "role_zh": "小提琴"
+    }
+  ],
+  "program": [
+    {
+      "order": 1,
+      "composer": "Enescu",
+      "composer_zh": "埃内斯库",
+      "work": "Romanian Rhapsody No.1",
+      "work_zh": "《第一罗马尼亚狂想曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "狂想曲，推定完整演奏；页面未明确说明完整、节选或改编版本。"
+    },
+    {
+      "order": 2,
+      "composer": "Glazunov",
+      "composer_zh": "格拉祖诺夫",
+      "work": "Violin Concerto",
+      "work_zh": "《小提琴协奏曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "小提琴协奏曲，推定完整演奏；页面未明确说明完整、节选或改编版本。"
+    },
+    {
+      "order": 3,
+      "composer": "Beethoven",
+      "composer_zh": "贝多芬",
+      "work": "Leonore Overture No.2",
+      "work_zh": "《莱奥诺拉》第二序曲",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面明确列出第二序曲，推定完整演奏这首序曲；未说明节选或改编，也未列出整部歌剧的演出。"
+    },
+    {
+      "order": 4,
+      "composer": "Kodály",
+      "composer_zh": "柯达伊",
+      "work": "Peacock Variations",
+      "work_zh": "《孔雀变奏曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "变奏曲，推定完整演奏；页面未明确说明完整、节选或改编版本。"
+    }
+  ],
+  "pre_concert_talk": null,
+  "notes": [
+    "日期和时间为新西兰当地时间；页面重复出现的同一场演出已合并。",
+    "所给讲前谈话摘录未列出此场音乐会，因此未将通用的18:45开始时间和Concert Chamber场地填写为此场的安排。",
+    "Gábor Káli和Simone Lamsma的中文姓名采用音译。",
+    "version_note中的完整演奏均为假设，并非页面明确确认。"
+  ],
+  "source": {
+    "fetched_at": "2026-10-14T09:23:00+00:00",
+    "text_hash": "cd9cb086a1ba74525dbb9fb9f72cc6a0903b05af367e501669f7dd487f603d96"
+  },
+  "history": [
+    {
+      "at": "2026-10-14T09:23:00+00:00",
+      "change": "created"
+    }
+  ]
+}

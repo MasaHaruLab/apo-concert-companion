@@ -1,0 +1,993 @@
+{
+  "researched_at": "2026-12-24T02:15:26+00:00",
+  "program_hash": "e22d2a8a45c3f715",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "György Ligeti",
+        "work": "Melodien for orchestra (1971)",
+        "version": "Complete original orchestral work",
+        "movements": [],
+        "typical_duration_min": [
+          10.5,
+          13.5
+        ],
+        "version_notes": "Ligeti permits either orchestral strings or five solo strings. Both are legitimate scorings of the same continuous work. Complete recordings vary considerably in pacing. The Auckland concert listing does not specify the string complement.",
+        "structure": {
+          "kind": "continuous",
+          "source": {
+            "title": "Melodien — composer's commentary",
+            "url": "https://en.gyorgy-ligeti.com/work/melodien",
+            "verified": true
+          },
+          "note": "Ligeti explicitly describes a single movement in continuous flux. At the midpoint, the intervals converge into a unison spanning several octaves before the individual pitches begin separating again."
+        },
+        "duration_evidence": {
+          "range_min": 10.7,
+          "range_max": 13,
+          "source": {
+            "title": "Ligeti and Kurtág at Carnegie Hall — 10:42 live performance",
+            "url": "https://bmcrecords.hu/en/albums/eotvos-umze-ligeti-kurtag-at-carnegie-hall",
+            "verified": true
+          },
+          "additional_source": {
+            "title": "Melodien — composer's catalogue, 13-minute duration",
+            "url": "https://en.gyorgy-ligeti.com/work/melodien"
+          }
+        },
+        "live_version": {
+          "status": "unknown",
+          "reason": "official programme does not state an exact live version"
+        },
+        "structure_required": true,
+        "selection_policy": "prelisten-identity-v2"
+      },
+      "candidates": [
+        {
+          "conductor": "Reinbert de Leeuw",
+          "orchestra": "Schönberg Ensemble",
+          "soloists": [],
+          "label": "Teldec Classics",
+          "catalogue_no": "8573-83953-2",
+          "recorded": "2000-09",
+          "venue": "Stichting Muziekcentrum van de Omroep, Hilversum, Netherlands",
+          "release_title": "The Ligeti Project, Volume 1",
+          "why": "My first choice for hearing how apparently independent melodies create a single accumulating tension. Andrew Clements especially admired the combination of recorded clarity and interpretative character, while Tony Haywood singled out de Leeuw's ability to reveal individual lines without losing the overall trajectory. Its more spacious pacing gives you time to follow the convergence at the midpoint, although Eötvös offers a more immediately buoyant experience.",
+          "sources": [
+            {
+              "title": "Ligeti: Melodien; Chamber Concerto; Piano Concerto; Mysteries of the Macabre",
+              "url": "https://www.classical-music.com/reviews/orchestral/ligeti-1",
+              "publication": "BBC Music Magazine",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "Considered Melodien superior to previous recordings for its precision, personality and exceptionally transparent sound."
+            },
+            {
+              "title": "The Ligeti Project, Volume 1",
+              "url": "https://www.musicweb-international.com/classrev/2003/feb03/Ligeti1.htm",
+              "publication": "MusicWeb International",
+              "critic": "Tony Haywood",
+              "kind": "review",
+              "judgement": "Admired the interplay of individual strands, sustained harmonic tension, central climax and gradual withdrawal, alongside outstanding engineering."
+            },
+            {
+              "title": "The Ligeti Project, Volume 1",
+              "url": "https://www.prestomusic.com/classical/products/7927021--the-ligeti-project-volume-1",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the ensemble, conductor, catalogue number and 13:02 track."
+            }
+          ],
+          "completeness_risk": "Low. Select the single Melodien track, approximately 13:02. The other three works on the album are separate compositions.",
+          "spotify_queries": [
+            "Ligeti Melodien Reinbert de Leeuw",
+            "Ligeti Project Volume 1 Schönberg Ensemble",
+            "Melodien Ligeti Schoenberg Ensemble"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "MusicWeb International"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "David Atherton",
+          "orchestra": "London Sinfonietta",
+          "soloists": [],
+          "label": "Decca",
+          "catalogue_no": "4256232",
+          "recorded": "1975-10-23",
+          "venue": "Kingsway Hall, London, UK",
+          "release_title": "Ligeti: Melodien, Double Concerto, Chamber Concerto etc.",
+          "why": "An interesting historical comparison with de Leeuw, particularly because their overall timings are almost identical. Comparing how the two ensembles articulate the changing instrumental combinations could reveal how much the music's apparent movement depends on colour and balance.",
+          "sources": [
+            {
+              "title": "Ligeti: Melodien, Double Concerto, Chamber Concerto etc.",
+              "url": "https://www.prestomusic.com/classical/products/8050310--ligeti-melodien-double-concerto-chamber-concerto-etc",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the 1975 session, Kingsway Hall, performers and 13:02 timing."
+            }
+          ],
+          "completeness_risk": "Low. The complete work appears as a single 13:02 track.",
+          "spotify_queries": [
+            "Ligeti Melodien Atherton",
+            "London Sinfonietta Ligeti Melodien"
+          ],
+          "what_is_unverified": "The recording identity is established. I could not substantiate an independent critical assessment specifically judging Atherton's Melodien."
+        },
+        {
+          "conductor": "Péter Eötvös",
+          "orchestra": "UMZE Ensemble",
+          "soloists": [],
+          "label": "BMC Records",
+          "catalogue_no": "BMCCD162",
+          "recorded": "2009-01-31",
+          "venue": "Zankel Hall, Carnegie Hall, New York, USA",
+          "release_title": "Ligeti and Kurtág at Carnegie Hall",
+          "why": "András Csont heard extraordinary lightness and delight in the way solo lines emerge from the ensemble and flow back into it. This makes an illuminating second interpretation, particularly for discovering the playful, almost conversational quality of Ligeti's writing. At 10:42, it gives less time than de Leeuw to examine the gradual changes within densely overlapping passages.",
+          "sources": [
+            {
+              "title": "Példamutató, de nem ikerpár — Ligeti and Kurtág at Carnegie Hall",
+              "url": "https://revizoronline.com/ligeti-and-kurtag-at-carnegie-hall-bmc/",
+              "publication": "Revizor",
+              "critic": "András Csont",
+              "kind": "review",
+              "judgement": "Praised the luminous ensemble colours, effortless unfolding of melodies and exceptionally fluent movement between solo and collective playing."
+            },
+            {
+              "title": "Ligeti and Kurtág at Carnegie Hall",
+              "url": "https://bmcrecords.hu/en/albums/eotvos-umze-ligeti-kurtag-at-carnegie-hall",
+              "publication": "BMC Records",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the live recording, performers, venue, date, catalogue number and 10:42 duration."
+            }
+          ],
+          "completeness_risk": "Low. Track 1 contains the complete work. Its unusually short duration reflects the substantially faster interpretation.",
+          "spotify_queries": [
+            "Ligeti Melodien UMZE",
+            "Eötvös Ligeti Carnegie Hall",
+            "Ligeti Kurtág BMCCD162"
+          ],
+          "professional_sources": [],
+          "what_is_unverified": "no review with a working link"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Reinbert de Leeuw / Schönberg Ensemble / Teldec Classics",
+        "why": "My first choice for hearing how apparently independent melodies create a single accumulating tension. Andrew Clements especially admired the combination of recorded clarity and interpretative character, while Tony Haywood singled out de Leeuw's ability to reveal individual lines without losing the overall trajectory. Its more spacious pacing gives you time to follow the convergence at the midpoint, although Eötvös offers a more immediately buoyant experience.",
+        "sources": [
+          {
+            "title": "Ligeti: Melodien; Chamber Concerto; Piano Concerto; Mysteries of the Macabre",
+            "url": "https://www.classical-music.com/reviews/orchestral/ligeti-1",
+            "publication": "BBC Music Magazine",
+            "critic": "Andrew Clements",
+            "kind": "review",
+            "judgement": "Considered Melodien superior to previous recordings for its precision, personality and exceptionally transparent sound."
+          },
+          {
+            "title": "The Ligeti Project, Volume 1",
+            "url": "https://www.musicweb-international.com/classrev/2003/feb03/Ligeti1.htm",
+            "publication": "MusicWeb International",
+            "critic": "Tony Haywood",
+            "kind": "review",
+            "judgement": "Admired the interplay of individual strands, sustained harmonic tension, central climax and gradual withdrawal, alongside outstanding engineering."
+          },
+          {
+            "title": "The Ligeti Project, Volume 1",
+            "url": "https://www.prestomusic.com/classical/products/7927021--the-ligeti-project-volume-1",
+            "publication": "Presto Music",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms the ensemble, conductor, catalogue number and 13:02 track."
+          }
+        ],
+        "album": {
+          "id": "3GBD2UKgcOKfwKjWrcUHFJ",
+          "name": "Ligeti : Project Vol.1 - Melodien, Chamber Concerto, Piano Concerto & Mysteries of the Macabre",
+          "release_date": "2000-05-29",
+          "artists": [
+            "György Ligeti",
+            "Reinbert de Leeuw",
+            "Asko Ensemble",
+            "Schönberg Ensemble"
+          ],
+          "url": "https://open.spotify.com/album/3GBD2UKgcOKfwKjWrcUHFJ"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:4XzZTIkXK9OclpzFAPyqnq",
+            "name": "Ligeti : Melodien",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 782426,
+            "artists": [
+              "György Ligeti",
+              "Reinbert de Leeuw",
+              "Schönberg Ensemble"
+            ]
+          }
+        ],
+        "coverage": [],
+        "total_min": 13.0,
+        "match_reason": "The Ligeti Project Vol. 1 matches the requested conductor, ensemble, album programme and exact 13:02 duration. Track 1 contains the complete continuous work. Tracks 2–11 are separate compositions. Spotify's listed release date predates the supplied recording date, but all other identifying details match.",
+        "warnings": [
+          "total 13.0 min outside typical 10.7-13 min: check version and official track list"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "The selected track matches Reinbert de Leeuw and the Schönberg Ensemble on Teldec 8573-83953-2, recorded in Hilversum in September 2000. Presto and Apple Music Classical confirm a duration of 13:02, consistent with Spotify's rounded 13.0 minutes. Ligeti describes Melodien as a single continuous movement, so track 1 alone constitutes the complete original orchestral work in the correct order. The live edition cannot be compared from the official Auckland listing.",
+          "sources": [
+            {
+              "title": "Presto Music — The Ligeti Project, Volume 1",
+              "url": "https://www.prestomusic.com/classical/products/7927021--the-ligeti-project-volume-1"
+            },
+            {
+              "title": "The Classical Source — Ligeti Project",
+              "url": "https://www.classicalsource.com/cd/ligeti-project/"
+            },
+            {
+              "title": "Apple Music Classical — Ligeti: Melodien, Chamber Concerto, Piano Concerto & Mysteries of the Macabre",
+              "url": "https://classical.music.apple.com/gb/album/160985303"
+            },
+            {
+              "title": "György Ligeti — Melodien, composer's commentary",
+              "url": "https://en.gyorgy-ligeti.com/work/melodien"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Reinbert de Leeuw / Schönberg Ensemble / Teldec Classics",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "total 13.0 min outside typical 10.7-13 min: check version and official track list"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "The selected track matches Reinbert de Leeuw and the Schönberg Ensemble on Teldec 8573-83953-2, recorded in Hilversum in September 2000. Presto and Apple Music Classical confirm a duration of 13:02, consistent with Spotify's rounded 13.0 minutes. Ligeti describes Melodien as a single continuous movement, so track 1 alone constitutes the complete original orchestral work in the correct order. The live edition cannot be compared from the official Auckland listing.",
+            "sources": [
+              {
+                "title": "Presto Music — The Ligeti Project, Volume 1",
+                "url": "https://www.prestomusic.com/classical/products/7927021--the-ligeti-project-volume-1"
+              },
+              {
+                "title": "The Classical Source — Ligeti Project",
+                "url": "https://www.classicalsource.com/cd/ligeti-project/"
+              },
+              {
+                "title": "Apple Music Classical — Ligeti: Melodien, Chamber Concerto, Piano Concerto & Mysteries of the Macabre",
+                "url": "https://classical.music.apple.com/gb/album/160985303"
+              },
+              {
+                "title": "György Ligeti — Melodien, composer's commentary",
+                "url": "https://en.gyorgy-ligeti.com/work/melodien"
+              }
+            ]
+          },
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-12-24T02:15:26+00:00"
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Edward Elgar",
+        "work": "Cello Concerto in E minor, Op. 85",
+        "version": "Complete original 1919 version for solo cello and orchestra",
+        "movements": [
+          "I. Adagio – Moderato",
+          "II. Lento – Allegro molto",
+          "III. Adagio",
+          "IV. Allegro – Moderato – Allegro ma non troppo"
+        ],
+        "typical_duration_min": [
+          25,
+          30
+        ],
+        "version_notes": "The four movements form two connected pairs. Some recordings combine tracks across the transitions. Elgar's early abridged acoustic recording with Beatrice Harrison and Lionel Tertis's viola adaptation are different recording identities. A duration close to 25 minutes can represent a complete, deliberately flowing interpretation. The concert listing does not specify an edition.",
+        "duration_evidence": {
+          "range_min": 25,
+          "range_max": 30,
+          "source": {
+            "title": "Classical CDs: Mikados, marimbas and minuets",
+            "url": "https://theartsdesk.com/classical-music/classical-cds-mikados-marimbas-and-minuets",
+            "verified": true
+          }
+        },
+        "live_version": {
+          "status": "unknown",
+          "reason": "official programme does not state an exact live version"
+        },
+        "structure": {
+          "kind": "sectioned"
+        },
+        "structure_required": true,
+        "selection_policy": "prelisten-identity-v2"
+      },
+      "candidates": [
+        {
+          "conductor": "Paavo Järvi",
+          "orchestra": "Philharmonia Orchestra",
+          "soloists": [
+            "Steven Isserlis (cello)"
+          ],
+          "label": "Hyperion",
+          "catalogue_no": "CDA68077",
+          "recorded": "2014-11",
+          "venue": "Henry Wood Hall, London, UK",
+          "release_title": "Elgar & Walton: Cello Concertos",
+          "why": "I would begin here because the critics describe an unusually convincing combination of emotional intensity, structural direction and natural balance between cello and orchestra. Follow how the impatient Adagio returns near the end of the finale and changes the meaning of everything that precedes it. Du Pré offers even greater expressive abandon, but Isserlis's more integrated recorded perspective and flexible forward movement make the underlying connections especially rewarding to revisit.",
+          "sources": [
+            {
+              "title": "Steven Isserlis plays cello concertos by Elgar and Walton",
+              "url": "https://www.prestomusic.com/classical/articles/1462--recording-of-the-week-steven-isserlis-plays-cello-concertos-by-elgar-and-walton",
+              "publication": "Presto Music",
+              "critic": "Chris O'Reilly",
+              "kind": "review",
+              "judgement": "Praised the coherent structure, thrilling accelerations, delicate quiet playing and convincing integration of the cello into the orchestral acoustic."
+            },
+            {
+              "title": "Steven Isserlis: Elgar and Walton Cello Concertos CD review – angry but beautiful",
+              "url": "https://www.theguardian.com/music/2016/mar/03/steven-isserlis-elgar-and-walton-cello-concertos-philharmonia-jarvi",
+              "publication": "The Guardian",
+              "critic": "Erica Jeal",
+              "kind": "review",
+              "judgement": "Found the interpretation fierce and compelling, with focused orchestral playing and a particularly haunting return of the slow movement."
+            },
+            {
+              "title": "Cello Concerto in E minor, Op 85 — CDA68077",
+              "url": "https://www.hyperion-records.co.uk/dw.asp?dc=W16054_68077",
+              "publication": "Hyperion Records",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms recording personnel, November 2014 sessions, Henry Wood Hall and the complete duration of 28:05."
+            }
+          ],
+          "completeness_risk": "Low. Select all four Elgar movements totalling 28:05. Isserlis also made an earlier recording with different orchestral partners.",
+          "spotify_queries": [
+            "Elgar Isserlis Järvi Philharmonia",
+            "Isserlis Elgar Walton Hyperion",
+            "Elgar Cello Concerto CDA68077"
+          ],
+          "professional_sources": [
+            "Presto Music",
+            "The Guardian"
+          ]
+        },
+        {
+          "conductor": "Sir John Barbirolli",
+          "orchestra": "London Symphony Orchestra",
+          "soloists": [
+            "Jacqueline du Pré (cello)"
+          ],
+          "label": "Warner Classics",
+          "catalogue_no": "9659322",
+          "recorded": "1965-08-19",
+          "venue": "Kingsway Hall, London, UK",
+          "release_title": "Elgar: Cello Concerto & Sea Pictures",
+          "why": "Richard Morrison's comparative survey makes this recording its first choice, and Julian Haylock identifies an exceptional responsiveness between soloist and conductor. Listen particularly to how du Pré shades repeated phrases, slides between notes and withdraws into extremely quiet playing, with Barbirolli adjusting the orchestral response around her. Its expansive emotional rhetoric offers more room for these exchanges than Gerhardt's faster account, although it can make the concerto feel more dominated by the cello's personal narrative.",
+          "sources": [
+            {
+              "title": "Elegy for a vanished world: the timeless mystery of Elgar’s Cello Concerto",
+              "url": "https://www.classical-music.com/features/recordings/elgar-cello-concerto-2",
+              "publication": "BBC Music Magazine",
+              "critic": "Richard Morrison, adapted by the editorial team",
+              "kind": "comparative survey",
+              "judgement": "Selected the 1965 recording for its expressive range and Barbirolli's balancing influence, preferring it to du Pré's later performance with Barenboim."
+            },
+            {
+              "title": "Sheku Kanneh-Mason: Elgar",
+              "url": "https://www.thestrad.com/reviews/sheku-kanneh-mason-elgar/10289.article",
+              "publication": "The Strad",
+              "critic": "Julian Haylock",
+              "kind": "review",
+              "judgement": "In direct comparison with Kanneh-Mason and Rattle, found a closer interpretative partnership between du Pré and Barbirolli."
+            },
+            {
+              "title": "Elgar: Cello Concerto & Sea Pictures",
+              "url": "https://www.prestomusic.com/classical/products/7983753--elgar-cello-concerto-sea-pictures",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Identifies the 19 August 1965 Kingsway Hall recording and the four concerto movements on the Warner reissue."
+            }
+          ],
+          "completeness_risk": "Low. All four movements total 30:05 on this release. Select the LSO and Barbirolli studio account, as du Pré's other performances circulate widely under similar titles.",
+          "spotify_queries": [
+            "Elgar du Pré Barbirolli LSO",
+            "Jacqueline du Pré Elgar Sea Pictures",
+            "Elgar Cello Concerto du Pre 1965"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Strad"
+          ]
+        },
+        {
+          "conductor": "Andrew Manze",
+          "orchestra": "WDR Sinfonieorchester",
+          "soloists": [
+            "Alban Gerhardt (cello)"
+          ],
+          "label": "Hyperion",
+          "catalogue_no": "CDA68486",
+          "recorded": "2025-03",
+          "venue": "Kölner Philharmonie, Cologne, Germany",
+          "release_title": "Elgar & Dvořák: Cello Concertos",
+          "why": "This is the most illuminating contrast to du Pré among these choices. Graham Rickson and Clive Paget both found that Gerhardt's unusually swift reading retains expressive weight, making it particularly useful for following the first movement's rocking pulse and the sudden reappearance of the Adagio in the finale. It sacrifices some luxuriant lingering, but its rhythmic definition makes the concerto's changing moods easier to connect than in Kanneh-Mason's more closely recorded account.",
+          "sources": [
+            {
+              "title": "Classical CDs: Mikados, marimbas and minuets",
+              "url": "https://theartsdesk.com/classical-music/classical-cds-mikados-marimbas-and-minuets",
+              "publication": "The Arts Desk",
+              "critic": "Graham Rickson",
+              "kind": "review",
+              "judgement": "Admired the flowing first movement, sparkling scherzo and passionate return of the Adagio before the abrupt conclusion."
+            },
+            {
+              "title": "Elgar and Dvořák: Cello Concertos album review – Gerhardt’s readings are forthright, refreshing and thoughtful",
+              "url": "https://www.theguardian.com/music/2026/jun/19/elgar-and-dvorak-cello-concertos-album-review-gerhardt",
+              "publication": "The Guardian",
+              "critic": "Clive Paget",
+              "kind": "review",
+              "judgement": "Found considerable insight in Gerhardt's attention to the score and observed that the substantially faster Elgar seldom feels hurried."
+            },
+            {
+              "title": "Cello Concerto in E minor, Op 85 — CDA68486",
+              "url": "https://www.hyperion-records.co.uk/dw.asp?dc=W16054_68486",
+              "publication": "Hyperion Records",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the March 2025 Cologne recording and complete duration of 24:59."
+            }
+          ],
+          "completeness_risk": "Low. All four movements are present. The 24:59 duration is intentional and should not be mistaken for an abridgement.",
+          "spotify_queries": [
+            "Elgar Gerhardt Manze",
+            "Gerhardt Elgar Dvořák Hyperion",
+            "Elgar Cello Concerto WDR Gerhardt"
+          ],
+          "professional_sources": [
+            "The Arts Desk",
+            "The Guardian"
+          ]
+        },
+        {
+          "conductor": "Sir Simon Rattle",
+          "orchestra": "London Symphony Orchestra",
+          "soloists": [
+            "Sheku Kanneh-Mason (cello)"
+          ],
+          "label": "Decca",
+          "catalogue_no": "4850241",
+          "recorded": "2019-06-28",
+          "venue": "Studio One, Abbey Road Studios, London, UK",
+          "release_title": "Elgar",
+          "why": "Julian Haylock particularly valued Kanneh-Mason's ability to sustain an emotional argument across the concerto, making this worthwhile for following how one cellist carries a phrase through changes of register and mood. Daniel Jaffé found that the close orchestral recording obscured significant instrumental detail, which matters considerably for this listening purpose. I would use it as a supplementary study of solo phrasing after the first three recordings, with the added interest of getting to know the concert soloist's voice.",
+          "sources": [
+            {
+              "title": "Sheku Kanneh-Mason: Elgar",
+              "url": "https://www.thestrad.com/reviews/sheku-kanneh-mason-elgar/10289.article",
+              "publication": "The Strad",
+              "critic": "Julian Haylock",
+              "kind": "review",
+              "judgement": "Praised Kanneh-Mason's emotional continuity and Rattle's sensitivity, while finding less mutual interpretative responsiveness than in du Pré and Barbirolli."
+            },
+            {
+              "title": "Elgar (Sheku Kanneh-Mason)",
+              "url": "https://www.classical-music.com/reviews/concerto/elgar-sheku-kanneh-mason",
+              "publication": "BBC Music Magazine",
+              "critic": "Daniel Jaffé",
+              "kind": "review",
+              "judgement": "Found the sound constricted and the orchestra overly close, with insufficient definition of important instrumental details."
+            },
+            {
+              "title": "Elgar: Cello Concerto",
+              "url": "https://www.prestomusic.com/classical/products/8700186--elgar-cello-concerto",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms Decca 4850241, the Abbey Road session and the 29:08 concerto."
+            }
+          ],
+          "completeness_risk": "Low. Tracks 3–6 contain the complete concerto. The surrounding arrangements and shorter pieces are separate works.",
+          "spotify_queries": [
+            "Sheku Kanneh Mason Elgar Rattle",
+            "Elgar Cello Concerto Sheku LSO",
+            "Sheku Elgar Decca 2020"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Strad"
+          ]
+        }
+      ],
+      "leads": [],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Paavo Järvi / Philharmonia Orchestra / Steven Isserlis (cello) / Hyperion",
+        "why": "I would begin here because the critics describe an unusually convincing combination of emotional intensity, structural direction and natural balance between cello and orchestra. Follow how the impatient Adagio returns near the end of the finale and changes the meaning of everything that precedes it. Du Pré offers even greater expressive abandon, but Isserlis's more integrated recorded perspective and flexible forward movement make the underlying connections especially rewarding to revisit.",
+        "sources": [
+          {
+            "title": "Steven Isserlis plays cello concertos by Elgar and Walton",
+            "url": "https://www.prestomusic.com/classical/articles/1462--recording-of-the-week-steven-isserlis-plays-cello-concertos-by-elgar-and-walton",
+            "publication": "Presto Music",
+            "critic": "Chris O'Reilly",
+            "kind": "review",
+            "judgement": "Praised the coherent structure, thrilling accelerations, delicate quiet playing and convincing integration of the cello into the orchestral acoustic."
+          },
+          {
+            "title": "Steven Isserlis: Elgar and Walton Cello Concertos CD review – angry but beautiful",
+            "url": "https://www.theguardian.com/music/2016/mar/03/steven-isserlis-elgar-and-walton-cello-concertos-philharmonia-jarvi",
+            "publication": "The Guardian",
+            "critic": "Erica Jeal",
+            "kind": "review",
+            "judgement": "Found the interpretation fierce and compelling, with focused orchestral playing and a particularly haunting return of the slow movement."
+          },
+          {
+            "title": "Cello Concerto in E minor, Op 85 — CDA68077",
+            "url": "https://www.hyperion-records.co.uk/dw.asp?dc=W16054_68077",
+            "publication": "Hyperion Records",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms recording personnel, November 2014 sessions, Henry Wood Hall and the complete duration of 28:05."
+          }
+        ],
+        "album": {
+          "id": "6hTaQIU9ObWJWobLgsb2P5",
+          "name": "Elgar: Cello Concerto - Walton: Cello Concerto",
+          "release_date": "2016-02-26",
+          "artists": [
+            "Steven Isserlis",
+            "Edward Elgar",
+            "Philharmonia Orchestra",
+            "William Walton",
+            "Paavo Järvi",
+            "Imogen Holst"
+          ],
+          "url": "https://open.spotify.com/album/6hTaQIU9ObWJWobLgsb2P5"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:2opkebgyo5PbtFLdNsQrGO",
+            "name": "Cello Concerto in E Minor, Op. 85: I. Adagio – Moderato –",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 471946,
+            "artists": [
+              "Edward Elgar",
+              "Paavo Järvi",
+              "Philharmonia Orchestra",
+              "Steven Isserlis"
+            ]
+          },
+          {
+            "uri": "spotify:track:2hyEzxpH0PQxi7Ax1AbPP3",
+            "name": "Cello Concerto in E Minor, Op. 85: II. Lento – Allegro molto",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 288840,
+            "artists": [
+              "Edward Elgar",
+              "Paavo Järvi",
+              "Philharmonia Orchestra",
+              "Steven Isserlis"
+            ]
+          },
+          {
+            "uri": "spotify:track:4x2f5je1ZuRfvM7O0gWOXN",
+            "name": "Cello Concerto in E Minor, Op. 85: III. Adagio",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 257346,
+            "artists": [
+              "Edward Elgar",
+              "Paavo Järvi",
+              "Philharmonia Orchestra",
+              "Steven Isserlis"
+            ]
+          },
+          {
+            "uri": "spotify:track:4njwgNdNFBKd5580XcprHZ",
+            "name": "Cello Concerto in E Minor, Op. 85: IV. Allegro",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 666520,
+            "artists": [
+              "Edward Elgar",
+              "Paavo Järvi",
+              "Philharmonia Orchestra",
+              "Steven Isserlis"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "I. Adagio – Moderato",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "II. Lento – Allegro molto",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "III. Adagio",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "section": "IV. Allegro – Moderato – Allegro ma non troppo",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          }
+        ],
+        "total_min": 28.1,
+        "match_reason": "All three performer credits match the requested Hyperion CDA68077 recording. The 2016 release and Elgar/Walton coupling corroborate its identity. Tracks 1–4 contain all four movements in order, totalling 28:02, within three seconds of Hyperion's stated 28:05. The abbreviated finale title is consistent with the complete fourth movement. Tracks 5–13 belong to other works.",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Paavo Järvi / Philharmonia Orchestra / Steven Isserlis (cello) / Hyperion",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null,
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-12-24T02:16:25+00:00"
+    },
+    {
+      "order": 3,
+      "spec": {
+        "composer": "Jean Sibelius",
+        "work": "Symphony No. 5 in E-flat major, Op. 82",
+        "version": "Complete final revised version of 1919",
+        "movements": [
+          "I. Tempo molto moderato – Allegro moderato",
+          "II. Andante mosso, quasi allegretto",
+          "III. Allegro molto"
+        ],
+        "typical_duration_min": [
+          29,
+          33.5
+        ],
+        "version_notes": "The original 1915 version has four movements and substantially different material, particularly in the finale. An intermediate revision followed in 1916. The familiar 1919 version combines the earlier opening movements into one continuous structure and extensively revises the ending. Some releases index the two parts of its first movement separately. The concert listing does not specify a revision, so the standard 1919 score is the listening reference.",
+        "duration_evidence": {
+          "range_min": 28.95,
+          "range_max": 33.45,
+          "source": {
+            "title": "Sibelius: Symphony No. 5, Op. 82 – Best Recordings Compared",
+            "url": "https://muselta.com/en/work/sibelius-op-82",
+            "verified": true
+          }
+        },
+        "live_version": {
+          "status": "unknown",
+          "reason": "official programme does not state an exact live version"
+        },
+        "structure": {
+          "kind": "sectioned"
+        },
+        "structure_required": true,
+        "selection_policy": "prelisten-identity-v2"
+      },
+      "candidates": [
+        {
+          "conductor": "Osmo Vänskä",
+          "orchestra": "Lahti Symphony Orchestra",
+          "soloists": [],
+          "label": "BIS",
+          "catalogue_no": "BIS-CD-863",
+          "recorded": "1997-06-02 to 1997-06-04",
+          "venue": "Church of the Cross (Ristinkirkko), Lahti, Finland",
+          "release_title": "Sibelius: Symphony No. 5 – Original and Final Versions",
+          "why": "My first choice for discovering how the symphony grows from fragments into something monumental. Jan Smaczny admired its exceptional clarity and ardour, while Classic FM highlighted the sensitive bassoon and electrically active finale strings. Karajan has the more commanding sweep, and Smaczny wanted greater initial momentum here, but Vänskä makes the relationships between the instrumental lines especially rewarding to follow over successive hearings.",
+          "sources": [
+            {
+              "title": "Sibelius: Symphony No. 5 in E flat (1915 & 1919 versions)",
+              "url": "https://www.classical-music.com/reviews/orchestral/sibelius-73",
+              "publication": "BBC Music Magazine",
+              "critic": "Jan Smaczny",
+              "kind": "review",
+              "judgement": "Placed the final-version performance among the finest for its clarity, enthusiasm and sense of discovery, with a reservation about early momentum."
+            },
+            {
+              "title": "How To Buy Sibelius' Symphony No. 5",
+              "url": "https://www.classicfm.com/composers/sibelius/guides/how-buy-sibelius-symphony-no-5/",
+              "publication": "Classic FM",
+              "critic": null,
+              "kind": "comparative survey",
+              "judgement": "Strongly recommended the Lahti interpretation for its bassoon phrasing and animated finale tremolos, ultimately preferring Karajan."
+            },
+            {
+              "title": "Sibelius: Symphony No. 5 — Original 1915 and Final 1919 Versions, BIS-CD-863 booklet",
+              "url": "https://eclassical.textalk.se/shop/art41/BIS-863_booklet_x.pdf-15896d.pdf",
+              "publication": "BIS Records",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Identifies both versions, their movement sequences, recording information and the final version's 31:20 duration."
+            }
+          ],
+          "completeness_risk": "Elevated selection risk. Choose tracks 5–7, explicitly labelled Final 1919 Version, totalling approximately 31:20. Tracks 1–4 are the different 1915 score, lasting 35:16.",
+          "spotify_queries": [
+            "Sibelius Symphony 5 Vänskä Lahti 1919",
+            "Sibelius Fifth Final Version Lahti",
+            "Sibelius BIS 863 Vanska"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ]
+        },
+        {
+          "conductor": "Herbert von Karajan",
+          "orchestra": "Berliner Philharmoniker",
+          "soloists": [],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "486 0651",
+          "recorded": "1965-02-22 to 1965-02-24",
+          "venue": "Jesus-Christus-Kirche, Berlin, Germany",
+          "release_title": "Karajan – Sibelius: Complete Recordings on Deutsche Grammophon",
+          "why": "Karajan is particularly compelling for hearing how Sibelius controls large spans of time, from the suspended bassoon passage through the gathering speed of the first movement to the finale's great horn theme. Classic FM preferred this performance overall, and John Quinn admired the care given to quiet string textures as well as the cumulative momentum. The older sound has some limitations, but the sense of movement developing naturally gives it an advantage over Rattle's more consciously shaped transitions.",
+          "sources": [
+            {
+              "title": "How To Buy Sibelius' Symphony No. 5",
+              "url": "https://www.classicfm.com/composers/sibelius/guides/how-buy-sibelius-symphony-no-5/",
+              "publication": "Classic FM",
+              "critic": null,
+              "kind": "comparative survey",
+              "judgement": "Chose Karajan's Berlin account for its colour, dynamism and control of the Andante despite modest limitations in the older recording."
+            },
+            {
+              "title": "Karajan – Sibelius: Complete Recordings on Deutsche Grammophon",
+              "url": "https://www.musicweb-international.com/classrev/2022/Apr/Sibelius-karajan-4860651.htm",
+              "publication": "MusicWeb International",
+              "critic": "John Quinn",
+              "kind": "review",
+              "judgement": "Admired the 1965 Fifth's forward momentum, finely differentiated accompaniment beneath the bassoon and exceptionally managed acceleration. Reviewed the high-resolution transfer."
+            }
+          ],
+          "completeness_risk": "Moderate selection risk. This edition divides movement I into two tracks. Include both parts followed by movements II and III, totalling 31:34. Distinguish this 1965 DG recording from Karajan's 1952 and 1976 accounts.",
+          "spotify_queries": [
+            "Sibelius Symphony 5 Karajan Berlin 1965",
+            "Karajan Sibelius Fifth Deutsche Grammophon",
+            "Sibelius Karajan Berlin Tapiola 1965"
+          ],
+          "professional_sources": [
+            "MusicWeb International"
+          ]
+        },
+        {
+          "conductor": "Sir Simon Rattle",
+          "orchestra": "Berliner Philharmoniker",
+          "soloists": [],
+          "label": "Berliner Philharmoniker Recordings",
+          "catalogue_no": "BPHR150071",
+          "recorded": "2014-12 and 2015-02",
+          "venue": "Philharmonie, Berlin, Germany",
+          "release_title": "Sibelius: Symphonies Nos. 1–7",
+          "why": "The BBC's February 2026 Building a Library choice offers a particularly interesting way into the grandeur and finely graded dynamics of the outer movements. John Quinn praised the tension surrounding the bassoon solo, while David Nice questioned the naturalness of some tempo changes and Dan Morgan found the Fifth insufficiently driven. I would use it to study orchestral colour and dynamic scale after Vänskä and Karajan, whose structural momentum attracts more consistent critical support.",
+          "sources": [
+            {
+              "title": "Building a Library: Sibelius Symphony No. 5 — February 2026 Top Choice",
+              "url": "https://www.prestomusic.com/classical/products/8077591--sibelius-symphonies-nos-1-7",
+              "publication": "BBC Radio 3, result documented by Presto Music",
+              "critic": "William Mival",
+              "kind": "comparative survey",
+              "judgement": "Selected the Berlin Rattle recording as the top recommendation for Symphony No. 5 in February 2026."
+            },
+            {
+              "title": "Simon Rattle Conducts Sibelius’s Symphonies Nos 1–7",
+              "url": "https://www.classical-music.com/reviews/orchestral/simon-rattle-conducts-sibeliuss-symphonies-nos-1-7",
+              "publication": "BBC Music Magazine",
+              "critic": "David Nice",
+              "kind": "review",
+              "judgement": "Identified the Fifth's grandeur as a strength of the cycle while questioning whether its carefully managed tempo changes always arise naturally."
+            },
+            {
+              "title": "Sibelius: Symphonies 1–7",
+              "url": "https://www.musicweb-international.com/classrev/2015/Dec/Sibelius_sys_BPHR150071.htm",
+              "publication": "MusicWeb International",
+              "critic": "John Quinn",
+              "kind": "review",
+              "judgement": "Particularly valued the opening movement's hushed tension and the expressive bassoon playing against the quiet strings."
+            },
+            {
+              "title": "Sibelius: Symphonies 1–7",
+              "url": "https://www.musicweb-international.com/classrev/2016/Feb/Sibelius_sys_BPHR150071.htm",
+              "publication": "MusicWeb International",
+              "critic": "Dan Morgan",
+              "kind": "review",
+              "judgement": "Strongly dissented, finding the Fifth short of energy and conviction compared with more forceful interpretations."
+            },
+            {
+              "title": "Sibelius: Symphonies Nos. 1–7",
+              "url": "https://www.prestomusic.com/classical/products/8077591--sibelius-symphonies-nos-1-7",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms BPHR150071 and the Fifth's three tracks of 13:08, 8:17 and 9:08."
+            }
+          ],
+          "completeness_risk": "Low. Select all three movements of Symphony No. 5, totalling 30:33. Rattle's earlier Philharmonia and Birmingham recordings are separate interpretations.",
+          "spotify_queries": [
+            "Sibelius Symphony 5 Rattle Berliner Philharmoniker",
+            "Rattle Sibelius Berlin 2015",
+            "Sibelius Rattle BPHR150071"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "MusicWeb International",
+            "Presto Music"
+          ]
+        }
+      ],
+      "leads": [],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Osmo Vänskä / Lahti Symphony Orchestra / BIS",
+        "why": "My first choice for discovering how the symphony grows from fragments into something monumental. Jan Smaczny admired its exceptional clarity and ardour, while Classic FM highlighted the sensitive bassoon and electrically active finale strings. Karajan has the more commanding sweep, and Smaczny wanted greater initial momentum here, but Vänskä makes the relationships between the instrumental lines especially rewarding to follow over successive hearings.",
+        "sources": [
+          {
+            "title": "Sibelius: Symphony No. 5 in E flat (1915 & 1919 versions)",
+            "url": "https://www.classical-music.com/reviews/orchestral/sibelius-73",
+            "publication": "BBC Music Magazine",
+            "critic": "Jan Smaczny",
+            "kind": "review",
+            "judgement": "Placed the final-version performance among the finest for its clarity, enthusiasm and sense of discovery, with a reservation about early momentum."
+          },
+          {
+            "title": "How To Buy Sibelius' Symphony No. 5",
+            "url": "https://www.classicfm.com/composers/sibelius/guides/how-buy-sibelius-symphony-no-5/",
+            "publication": "Classic FM",
+            "critic": null,
+            "kind": "comparative survey",
+            "judgement": "Strongly recommended the Lahti interpretation for its bassoon phrasing and animated finale tremolos, ultimately preferring Karajan."
+          },
+          {
+            "title": "Sibelius: Symphony No. 5 — Original 1915 and Final 1919 Versions, BIS-CD-863 booklet",
+            "url": "https://eclassical.textalk.se/shop/art41/BIS-863_booklet_x.pdf-15896d.pdf",
+            "publication": "BIS Records",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Identifies both versions, their movement sequences, recording information and the final version's 31:20 duration."
+          }
+        ],
+        "album": {
+          "id": "1F6xHsKqR8yA6HajHTwhFD",
+          "name": "Sibelius: Symphony No. 5 (Original and Final Versions)",
+          "release_date": "1997-08-31",
+          "artists": [
+            "Jean Sibelius",
+            "Lahti Symphony Orchestra",
+            "Osmo Vänskä"
+          ],
+          "url": "https://open.spotify.com/album/1F6xHsKqR8yA6HajHTwhFD"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:4FHom0SxurE3fL3nf2A0RZ",
+            "name": "I. Tempo molto moderato - Allegro moderato",
+            "disc": 1,
+            "track": 5,
+            "duration_ms": 809000,
+            "artists": [
+              "Jean Sibelius",
+              "Lahti Symphony Orchestra",
+              "Osmo Vänskä"
+            ]
+          },
+          {
+            "uri": "spotify:track:4gizLapodxgzytdXDV8EFc",
+            "name": "II. Andante mosso, quasi allegretto",
+            "disc": 1,
+            "track": 6,
+            "duration_ms": 527000,
+            "artists": [
+              "Jean Sibelius",
+              "Lahti Symphony Orchestra",
+              "Osmo Vänskä"
+            ]
+          },
+          {
+            "uri": "spotify:track:35lXBfkvGyqXL0MY0QkmXL",
+            "name": "III. Allegro molto - Largamente assai",
+            "disc": 1,
+            "track": 7,
+            "duration_ms": 578333,
+            "artists": [
+              "Jean Sibelius",
+              "Lahti Symphony Orchestra",
+              "Osmo Vänskä"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "I. Tempo molto moderato – Allegro moderato",
+            "tracks": [
+              [
+                1,
+                5
+              ]
+            ]
+          },
+          {
+            "section": "II. Andante mosso, quasi allegretto",
+            "tracks": [
+              [
+                1,
+                6
+              ]
+            ]
+          },
+          {
+            "section": "III. Allegro molto",
+            "tracks": [
+              [
+                1,
+                7
+              ]
+            ]
+          }
+        ],
+        "total_min": 31.9,
+        "match_reason": "The 1997 album title, conductor, orchestra and dual-version track sequence match BIS-CD-863. Tracks 5–7 contain the complete 1919 final revision in order, totalling 31:54, within the expected duration range. Tracks 1–4 contain the original 1915 version and are excluded.",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Osmo Vänskä / Lahti Symphony Orchestra / BIS",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null,
+          "search_expanded": true
+        }
+      ],
+      "last_try": "2026-12-24T02:16:52+00:00"
+    }
+  ],
+  "matched_at": "2026-12-24T02:17:32+00:00"
+}

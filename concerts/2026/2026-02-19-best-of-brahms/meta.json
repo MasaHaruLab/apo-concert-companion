@@ -1,0 +1,27 @@
+{
+  "tagline_en": "A student song, a friendship repaired, and eight notes that carry an entire symphony towards its devastating end.",
+  "tagline_zh": "一首学生歌曲，一段重修于好的友谊，以及将整部交响曲推向震撼终局的八个音。",
+  "people": [
+    {
+      "name": "Giordano Bellincampi",
+      "bio_en": "Italian-born Danish conductor Giordano Bellincampi is Music Director of the Auckland Philharmonia. His career encompasses both symphonic music and opera, including leadership positions with the Copenhagen Philharmonic, the Duisburg Philharmonic and Danish National Opera.",
+      "bio_zh": "出生于意大利的丹麦指挥家 Giordano Bellincampi 是奥克兰爱乐乐团的音乐总监。他的职业生涯横跨交响乐与歌剧，曾在哥本哈根爱乐乐团、杜伊斯堡爱乐乐团和丹麦国家歌剧院担任领导职务。"
+    },
+    {
+      "name": "Andrew Beer",
+      "bio_en": "Canadian violinist Andrew Beer became Concertmaster of the Auckland Philharmonia in 2014. Alongside his orchestral leadership, he has appeared as a soloist and championed the work of New Zealand composers and performers.",
+      "bio_zh": "加拿大小提琴家 Andrew Beer 于2014年出任奥克兰爱乐乐团首席。除担任乐团首席外，他还以独奏家身份登台，并积极支持新西兰作曲家和演奏家的创作与演出。"
+    },
+    {
+      "name": "Ashley Brown",
+      "bio_en": "New Zealand cellist Ashley Brown is Principal Cello of the Auckland Philharmonia and a founding member of NZTrio, with whom he performed for 23 years. An award-winning soloist and chamber musician, he is a passionate advocate for new music.",
+      "bio_zh": "新西兰大提琴家 Ashley Brown 是奥克兰爱乐乐团大提琴首席，也是 NZTrio 的创始成员，与该组合共同演出了23年。他是一位屡获殊荣的独奏家和室内乐演奏家，并热衷于推广新音乐。"
+    },
+    {
+      "name": "Madison Vienna",
+      "bio_en": "Madison Vienna is the Auckland Philharmonia's music librarian and a regular presenter of its pre-concert talks. She introduces Best of Brahms at 6.45pm in the Concert Chamber of Auckland Town Hall.",
+      "bio_zh": "Madison Vienna 是奥克兰爱乐乐团的乐谱馆员，也是乐团演前讲座的常任主讲人之一。她于下午6时45分在奥克兰市政厅的音乐厅主讲 Best of Brahms 演前导赏。"
+    }
+  ],
+  "canonical_language": "en"
+}

@@ -1,0 +1,16 @@
+{
+  "tagline_en": "From youthful storms to a sunlit symphony, discover Brahms’s tenderness and power with Bellincampi and Gavrylyuk.",
+  "tagline_zh": "从青春的风暴到洒满阳光的交响曲，随贝林坎皮与加夫里柳克听见勃拉姆斯的温柔与力量。",
+  "people": [
+    {
+      "name": "Giordano Bellincampi",
+      "bio_zh": "乔尔达诺·贝林坎皮1965年出生于罗马。他在丹麦皇家音乐学院学习长号与指挥，师从约尔马·帕努拉等人。他曾任丹麦皇家管弦乐团长号演奏员，1994年与欧登塞交响乐团合作，首次以职业指挥身份登台。此后，他的演出足迹遍及欧洲、美洲与亚洲的乐团及歌剧院。",
+      "bio_en": "Born in Rome in 1965, Giordano Bellincampi studied trombone and conducting at the Royal Danish Academy of Music with teachers including Jorma Panula. Following a career as an orchestral trombonist, including with the Royal Danish Orchestra, he made his professional conducting debut with the Odense Symphony Orchestra in 1994. He has since conducted orchestras and opera companies across Europe, the Americas and Asia."
+    },
+    {
+      "name": "Alexander Gavrylyuk",
+      "bio_zh": "亚历山大·加夫里柳克1984年出生于乌克兰，拥有澳大利亚国籍。他七岁开始学习钢琴，九岁首次演奏协奏曲，十三岁移居悉尼。他于1999年获得霍洛维茨国际钢琴比赛一等奖及金奖，2000年获得滨松国际钢琴比赛一等奖。2005年，他再获阿图尔·鲁宾斯坦国际钢琴大师比赛金奖。",
+      "bio_en": "Born in Ukraine in 1984 and an Australian citizen, Alexander Gavrylyuk began studying piano at seven, gave his first concerto performance at nine and moved to Sydney at thirteen. He won First Prize and Gold Medal at the 1999 Horowitz International Piano Competition and First Prize at the 2000 Hamamatsu International Piano Competition. In 2005, he won the Gold Medal at the Arthur Rubinstein International Piano Masters Competition."
+    }
+  ]
+}

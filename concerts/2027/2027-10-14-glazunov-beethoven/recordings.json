@@ -1,0 +1,1563 @@
+{
+  "researched_at": "2026-10-14T22:04:06+00:00",
+  "program_hash": "cf6e315b8b4b6edc",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "George Enescu",
+        "work": "Romanian Rhapsody No. 1",
+        "key": "A major",
+        "catalogue_no": "Op. 11 No. 1",
+        "version": "作曲家原管弦乐版，推定完整演奏；节目单未公布所用乐谱版本或删节情况。",
+        "movements": [],
+        "typical_duration_min": [
+          11,
+          15
+        ],
+        "version_notes": [
+          "单段连续作品，没有通行的独立乐章目录。",
+          "Franz Waxman 为小提琴与乐队所作的改编大幅压缩原曲，不能代替本场所列原管弦乐作品。",
+          "速度、弹性节奏和段落之间的铺陈可显著改变时长；超出典型范围本身不能证明删节。"
+        ]
+      },
+      "candidates": [
+        {
+          "conductor": "Cristian Măcelaru",
+          "orchestra": "Orchestre National de France",
+          "soloists": [],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "486 5505",
+          "recorded": "2023-06",
+          "venue": "Auditorium de Radio France, Paris",
+          "release_title": "Enescu: Symphonies Nos. 1–3; Romanian Rhapsodies Nos. 1 & 2",
+          "why": "这是本次核齐专业交叉证据后保留的唯一候选：BBC 的 John Allison 认为第一狂想曲的舞蹈节奏焕发新意，Diapason 的 Benoît Fauchet 则肯定这组演奏对色彩与不同风格来源的平衡，我未完整试听。我的适配判断是，它适合反复追踪民间旋律如何换色、接续并逐步汇成高潮；这不是已证明胜过所有历史名演的结论。取舍也有评论依据：David A. McConnell 肯定其活力与精致的平衡，同时认为录音偶尔清楚得近乎冷峻，空间暖意可以更多。",
+          "sources": [
+            {
+              "title": "Enescu: Symphonies Nos 1–3 — Orchestral Choice, July 2024",
+              "url": "https://www.classical-music.com/reviews/orchestral/enescu-symphonies-nos-1-3",
+              "publication": "BBC Music Magazine",
+              "critic": "John Allison",
+              "kind": "review",
+              "judgement": "特别指出第一狂想曲的罗马尼亚舞蹈节奏在这里显得鲜活，并赞赏整组录音的管弦乐表现。"
+            },
+            {
+              "title": "Diapason d’or de l’année pour l’Orchestre national de France et Cristian Macelaru",
+              "url": "https://www.diapasonmag.fr/disque/diapason-dor-de-lannee-pour-lorchestre-national-de-france-et-cristian-macelaru-52505.html",
+              "publication": "Diapason",
+              "critic": "Benoît Fauchet",
+              "kind": "award",
+              "judgement": "授予包含两首狂想曲的专辑年度金音叉奖，肯定宽广浓密的色彩及对不同影响的平衡。"
+            },
+            {
+              "title": "Review: Enescu — Symphonies Nos. 1–3 & 2 Romanian Rhapsodies",
+              "url": "https://theclassicreview.com/album-reviews/review-enescu-symphonies-nos-1-3-2-romanian-rhapsodies-cristian-macelaru/",
+              "publication": "The Classic Review",
+              "critic": "David A. McConnell",
+              "kind": "review",
+              "judgement": "与 Järvi 相比，认为第一狂想曲兼得活力与精致；对声音的保留是过于清晰、略欠空间暖意。"
+            },
+            {
+              "title": "Enescu: Symphonies 1–3; Romanian Rhapsodies 1 & 2 — DG booklet",
+              "url": "https://cdn.naxosmusiclibrary.com/sharedfiles/booklets/DGG/booklet-00028948657377.pdf",
+              "publication": "Deutsche Grammophon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "原册确认第一狂想曲录于巴黎，2023年6月；本曲时长11:54。"
+            }
+          ],
+          "completeness_risk": "低：原册列完整原管弦乐作品为单轨11:54，未标删节；未进行逐小节音频核对。",
+          "spotify_queries": [
+            "Enescu Romanian Rhapsody 1 Macelaru",
+            "Enescu National de France 2024"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "Diapason"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Constantin Silvestri",
+          "orchestra": "Czech Philharmonic Orchestra",
+          "soloists": [],
+          "label": "Supraphon",
+          "catalogue_no": "SU 3514-2",
+          "recorded": "1956-02-29（官方标示的录音完成日期）",
+          "venue": "Rudolfinum, Prague",
+          "release_title": "Ravel: Rapsodie espagnole; Lalo: Cello Concerto; Enescu: Romanian Rhapsodies",
+          "why": "David Hurwitz 将这组狂想曲列为参考录音，公开页面给艺术10分、声音6分；这是保留它作为强烈个性诠释线索的理由，我未完整试听。公开评价同时提示声音存在明显取舍，但完整论证在订阅墙后，现有证据不足以判断其声部细节是否适合你的反复聆听目标。",
+          "sources": [
+            {
+              "title": "Historical Gems: Silvestri’s Ultimate Romanian Rhapsodies",
+              "url": "https://www.classicstoday.com/review/review-4735/",
+              "publication": "Classics Today",
+              "critic": "David Hurwitz",
+              "kind": "review",
+              "judgement": "列为参考录音；公开艺术评分10/10、声音评分6/10，完整评论需订阅。"
+            },
+            {
+              "title": "Romanian Rhapsody No. 1 — Silvestri / Czech Philharmonic",
+              "url": "https://www.supraphonline.cz/album/600-ravel-lalo-enescu-spanelska-rapsodie-koncert-pro-violoncello?trackId=9443",
+              "publication": "Supraphon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "官方曲目页确认指挥、乐团、目录号、1956年录音日期、Rudolfinum 场地及11:48时长。"
+            }
+          ],
+          "completeness_risk": "低：官方列本曲为11:48完整曲目；注意不要混同 Silvestri 的维也纳或 Bournemouth 录音。",
+          "spotify_queries": [
+            "Enescu Silvestri Czech Philharmonic",
+            "Silvestri Romanian Rhapsodies Supraphon"
+          ],
+          "what_is_unverified": "发行身份已核实；尚未核到第二家专业刊物对这场捷克爱乐录音的可读取评价，不能进入排名。"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Cristian Măcelaru / Orchestre National de France / Deutsche Grammophon",
+        "why": "这是本次核齐专业交叉证据后保留的唯一候选：BBC 的 John Allison 认为第一狂想曲的舞蹈节奏焕发新意，Diapason 的 Benoît Fauchet 则肯定这组演奏对色彩与不同风格来源的平衡，我未完整试听。我的适配判断是，它适合反复追踪民间旋律如何换色、接续并逐步汇成高潮；这不是已证明胜过所有历史名演的结论。取舍也有评论依据：David A. McConnell 肯定其活力与精致的平衡，同时认为录音偶尔清楚得近乎冷峻，空间暖意可以更多。",
+        "sources": [
+          {
+            "title": "Enescu: Symphonies Nos 1–3 — Orchestral Choice, July 2024",
+            "url": "https://www.classical-music.com/reviews/orchestral/enescu-symphonies-nos-1-3",
+            "publication": "BBC Music Magazine",
+            "critic": "John Allison",
+            "kind": "review",
+            "judgement": "特别指出第一狂想曲的罗马尼亚舞蹈节奏在这里显得鲜活，并赞赏整组录音的管弦乐表现。"
+          },
+          {
+            "title": "Diapason d’or de l’année pour l’Orchestre national de France et Cristian Macelaru",
+            "url": "https://www.diapasonmag.fr/disque/diapason-dor-de-lannee-pour-lorchestre-national-de-france-et-cristian-macelaru-52505.html",
+            "publication": "Diapason",
+            "critic": "Benoît Fauchet",
+            "kind": "award",
+            "judgement": "授予包含两首狂想曲的专辑年度金音叉奖，肯定宽广浓密的色彩及对不同影响的平衡。"
+          },
+          {
+            "title": "Review: Enescu — Symphonies Nos. 1–3 & 2 Romanian Rhapsodies",
+            "url": "https://theclassicreview.com/album-reviews/review-enescu-symphonies-nos-1-3-2-romanian-rhapsodies-cristian-macelaru/",
+            "publication": "The Classic Review",
+            "critic": "David A. McConnell",
+            "kind": "review",
+            "judgement": "与 Järvi 相比，认为第一狂想曲兼得活力与精致；对声音的保留是过于清晰、略欠空间暖意。"
+          },
+          {
+            "title": "Enescu: Symphonies 1–3; Romanian Rhapsodies 1 & 2 — DG booklet",
+            "url": "https://cdn.naxosmusiclibrary.com/sharedfiles/booklets/DGG/booklet-00028948657377.pdf",
+            "publication": "Deutsche Grammophon",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "原册确认第一狂想曲录于巴黎，2023年6月；本曲时长11:54。"
+          }
+        ],
+        "album": {
+          "id": "4p2thRKe2WB4mlj6hL21wM",
+          "name": "Enescu: Symphonies Nos. 1-3; 2 Romanian Rhapsodies",
+          "release_date": "2024-04-12",
+          "artists": [
+            "George Enescu",
+            "Orchestre National De France",
+            "Cristian Măcelaru"
+          ],
+          "url": "https://open.spotify.com/album/4p2thRKe2WB4mlj6hL21wM"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:3SGP5HxPiIWp9pOtmtx6Gg",
+            "name": "2 Romanian Rhapsodies, Op. 11: No. 1 in A Major",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 713546,
+            "artists": [
+              "George Enescu",
+              "Orchestre National De France",
+              "Cristian Măcelaru"
+            ]
+          }
+        ],
+        "coverage": [],
+        "total_min": 11.9,
+        "match_reason": "专辑与指定录音的指挥、乐团及发行标题一致。第1轨为《A大调第一罗马尼亚狂想曲》，Op. 11 No. 1，单轨11:53，与所给原册11:54基本一致，符合原管弦乐版完整作品的标示；未逐小节核验删节情况。作品无独立乐章，movements为空，因此coverage为空；其余曲目不属于本作。",
+        "warnings": [
+          "no reliable section list: completeness rests on duration and the release's track list"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "DG 官方页面确认指挥、乐团、2024年4月12日发行日期及对应 486 5505 的产品条码，均与候选专辑一致。DG 原册将《A大调第一罗马尼亚狂想曲，Op.11 No.1》列为单轨11:54，恰好等于所选11.9分钟，并确认录于巴黎法国广播音乐厅、2023年6月。原册呈现的是管弦乐作品，未标注改编、节选或删节；按发行曲目资料，单轨选择完整且无排序问题。此确认属于发行资料层面，未逐小节核对音频，也不能确认节目单未公布的具体乐谱版本。",
+          "sources": [
+            {
+              "title": "Deutsche Grammophon — Enescu: Symphonies Nos. 1–3 · 2 Romanian Rhapsodies / Cristian Măcelaru",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/enescu-symphonies-nos-1-3-2-romanian-rhapsodies-cristian-mcelaru-13312"
+            },
+            {
+              "title": "Deutsche Grammophon — 专辑原册：曲目、时长及录音信息",
+              "url": "https://cdn.naxosmusiclibrary.com/sharedfiles/booklets/DGG/booklet-00028948657377.pdf"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Cristian Măcelaru / Orchestre National de France / Deutsche Grammophon",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "no reliable section list: completeness rests on duration and the release's track list"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "DG 官方页面确认指挥、乐团、2024年4月12日发行日期及对应 486 5505 的产品条码，均与候选专辑一致。DG 原册将《A大调第一罗马尼亚狂想曲，Op.11 No.1》列为单轨11:54，恰好等于所选11.9分钟，并确认录于巴黎法国广播音乐厅、2023年6月。原册呈现的是管弦乐作品，未标注改编、节选或删节；按发行曲目资料，单轨选择完整且无排序问题。此确认属于发行资料层面，未逐小节核对音频，也不能确认节目单未公布的具体乐谱版本。",
+            "sources": [
+              {
+                "title": "Deutsche Grammophon — Enescu: Symphonies Nos. 1–3 · 2 Romanian Rhapsodies / Cristian Măcelaru",
+                "url": "https://www.deutschegrammophon.com/en/catalogue/products/enescu-symphonies-nos-1-3-2-romanian-rhapsodies-cristian-mcelaru-13312"
+              },
+              {
+                "title": "Deutsche Grammophon — 专辑原册：曲目、时长及录音信息",
+                "url": "https://cdn.naxosmusiclibrary.com/sharedfiles/booklets/DGG/booklet-00028948657377.pdf"
+              }
+            ]
+          }
+        }
+      ],
+      "last_try": "2026-10-14T22:04:06+00:00"
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Alexander Glazunov",
+        "work": "Violin Concerto",
+        "key": "A minor",
+        "catalogue_no": "Op. 82",
+        "version": "原作小提琴与管弦乐队版，含作曲家华彩，推定完整演奏。",
+        "movements": [
+          "Moderato",
+          "Andante sostenuto",
+          "Tempo I",
+          "Cadenza",
+          "Allegro"
+        ],
+        "typical_duration_min": [
+          18,
+          23
+        ],
+        "version_notes": [
+          "全曲连续演奏；上述为便于核完整性的主要段落，并非五个独立乐章。",
+          "慢板嵌入首段的结构之中，之后回到首段材料，再经华彩进入终段。",
+          "发行可能分为一轨、三轨或更多轨；Animando、华彩及首段回归常被并入相邻轨道，不能按轨数判断完整性。",
+          "节目单未公布特殊改编、删节或替换华彩。"
+        ]
+      },
+      "candidates": [
+        {
+          "conductor": "Kirill Karabits",
+          "orchestra": "Bournemouth Symphony Orchestra",
+          "soloists": [
+            "Nicola Benedetti"
+          ],
+          "label": "Decca",
+          "catalogue_no": "478 8758",
+          "recorded": "2015-12-14",
+          "venue": "The Lighthouse, Poole",
+          "release_title": "Shostakovich & Glazunov: Violin Concertos",
+          "why": "Guardian 的 Kate Molleson 肯定它兼顾紧迫感与阴影，The Arts Desk 的 Graham Rickson 则具体赞赏慢板木管、饱满的合奏和终段活力；这些是评论家的判断，我未完整试听。我的排序把它放在 Barton Pine 之前，因为交叉证据更具体地覆盖独奏与乐队的应答、音色转换和全曲情绪跨度，适合从旋律的吸引力进一步听到结构。取舍是它偏向饱满、外向的戏剧表达，Barton Pine 对独奏细节与华彩塑形的证据同样有吸引力；两刊没有直接比较这两个版本。",
+          "sources": [
+            {
+              "title": "Shostakovich/Glazunov: Violin Concertos — agile, commanding Benedetti",
+              "url": "https://www.theguardian.com/music/2016/jun/30/shostakovich-glazunov-violin-concertos-cd-review-nicola-benedetti-bournemouth-so-karabits-decca",
+              "publication": "The Guardian",
+              "critic": "Kate Molleson",
+              "kind": "review",
+              "judgement": "Glazunov 的明亮旋律仍有紧迫感与暗面，乐队赋予深度。"
+            },
+            {
+              "title": "Classical CDs Weekly: Glazunov, Shostakovich, Wagner, Dragon Voices",
+              "url": "https://www.theartsdesk.com/classical-music/classical-cds-weekly-glazunov-shostakovich-wagner-dragon-voices",
+              "publication": "The Arts Desk",
+              "critic": "Graham Rickson",
+              "kind": "review",
+              "judgement": "特别赞赏 Glazunov 慢板的木管独奏、丰润的合奏、终段的活力及能显出乐队水准的录音。"
+            },
+            {
+              "title": "Shostakovich 1 · Glazunov — Decca booklet",
+              "url": "https://static.qobuz.com/goodies/57/000090675.pdf",
+              "publication": "Decca",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "原册确认 Glazunov 单独录于2015年12月14日、Poole；三轨合计20:17。"
+            }
+          ],
+          "completeness_risk": "低：须连续播放 Glazunov 的三轨4:27、9:46、6:04；中间轨包含的内容超过单纯慢板，不能只选一轨。",
+          "spotify_queries": [
+            "Glazunov Benedetti Karabits",
+            "Benedetti Shostakovich Glazunov 2016"
+          ],
+          "professional_sources": [
+            "The Arts Desk",
+            "The Guardian"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Kees Bakels",
+          "orchestra": "Malaysian Philharmonic Orchestra",
+          "soloists": [
+            "Aaron Rosand"
+          ],
+          "label": "Vox",
+          "catalogue_no": "VXP 7907",
+          "recorded": null,
+          "venue": null,
+          "release_title": "Glazunov: Violin Concerto; Méditation; The Seasons",
+          "why": "BBC 的 Christopher Wood 认为 Rosand 能敏锐回应音乐的转折，Classics Today 的 David Hurwitz 则赞赏其诗意、滑音及色彩丰富而平衡的伴奏，我未完整试听。两刊的判断使它成为很值得续核的线索，尤其适合关注歌唱性与伴奏关系；目前的主要缺口是录音场次资料。",
+          "sources": [
+            {
+              "title": "Glazunov: Violin Concerto; Meditation for Violin & Orchestra; The Seasons",
+              "url": "https://www.classical-music.com/reviews/orchestral/glazunov-1",
+              "publication": "BBC Music Magazine",
+              "critic": "Christopher Wood",
+              "kind": "review",
+              "judgement": "称 Rosand 有主导力且敏感回应每次转折，认为这是一项有力的首选推荐。"
+            },
+            {
+              "title": "Glazunov: Violin Concerto and The Seasons from an Unexpected Source — review reproduced on Vox archive page",
+              "url": "https://www.classicstoday.com/recordlabel/vox/",
+              "publication": "Classics Today",
+              "critic": "David Hurwitz",
+              "kind": "review",
+              "judgement": "肯定诗意、恰当的滑音、终段技巧，以及色彩丰富且平衡良好的伴奏；刊物归档页载评论正文。"
+            }
+          ],
+          "completeness_risk": "未见协奏曲删节警示；刊物提及的轨号印刷错误涉及整张唱片，不等于音乐缺失。",
+          "spotify_queries": [
+            "Glazunov Rosand Bakels",
+            "Rosand Glazunov Malaysian Philharmonic"
+          ],
+          "what_is_unverified": "阵容、作品搭配和目录号已由评论确认；录音日期、场地尚未核实，不能把其他 Rosand/Bakels 唱片的场次移植过来。"
+        },
+        {
+          "conductor": "José Serebrier",
+          "orchestra": "Russian National Orchestra",
+          "soloists": [
+            "Rachel Barton Pine"
+          ],
+          "label": "Warner Classics",
+          "catalogue_no": "2564 67946-5",
+          "recorded": "2010-04-06/07",
+          "venue": "Svetlanov Hall, Moscow International Performing Arts Centre",
+          "release_title": "Glazunov: Complete Concertos",
+          "why": "BBC 的 Erik Levi 赞赏 Barton Pine 甜美而细致的演奏和清楚的录音，The Classical Source 的 Colin Anderson 特别肯定华彩的表达及终段形象；我未完整试听。它很适合反复研究独奏乐句怎样转向、华彩怎样承担结构连接，因此保留为第二选择。两刊评价一致正面；排在 Benedetti 之后，是因为现有评论对乐队各声部相互回应的描述较少，这是证据侧重的取舍。",
+          "sources": [
+            {
+              "title": "Glazunov: Piano Concertos Nos 1 & 2",
+              "url": "https://www.classical-music.com/reviews/orchestral/glazunov-piano-concertos-nos-1-2",
+              "publication": "BBC Music Magazine",
+              "critic": "Erik Levi",
+              "kind": "review",
+              "judgement": "文章实际评完整协奏曲集，特别赞赏 Barton Pine 的甜美音色、细腻处理及清楚的录音。"
+            },
+            {
+              "title": "Glazunov Complete Concertos — Serebrier / Russian National Orchestra",
+              "url": "https://www.classicalsource.com/cd/glazunov-complete-concertos-jose-serebrier-conducts-russian-national-orchestra-with-rachel-barton-pine-marc-chisson-alexander-romanovsky-alexey-serov-wen-sinn-yang-warner-classics/",
+              "publication": "The Classical Source",
+              "critic": "Colin Anderson",
+              "kind": "review",
+              "judgement": "肯定小提琴协奏曲的优雅、音色与弹性，尤其是富于表达的华彩；认为录音自然优秀。"
+            },
+            {
+              "title": "Glazunov Violin Concerto and Meditation — recording credits",
+              "url": "https://www.rachelbartonpine.com/discography/glazunov-violin-concerto-and-meditation",
+              "publication": "Rachel Barton Pine — official website",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "官方转载唱片资料，确认目录号、阵容，以及小提琴部分2010年4月6至7日的录音日期和场地。"
+            }
+          ],
+          "completeness_risk": "低：发行明确收录整首协奏曲；应选择 Op. 82 全部轨道，不要误选同碟 Op. 32 Méditation。",
+          "spotify_queries": [
+            "Glazunov Barton Pine Serebrier",
+            "Glazunov Complete Concertos Pine"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Kirill Karabits / Bournemouth Symphony Orchestra / Nicola Benedetti / Decca",
+        "why": "Guardian 的 Kate Molleson 肯定它兼顾紧迫感与阴影，The Arts Desk 的 Graham Rickson 则具体赞赏慢板木管、饱满的合奏和终段活力；这些是评论家的判断，我未完整试听。我的排序把它放在 Barton Pine 之前，因为交叉证据更具体地覆盖独奏与乐队的应答、音色转换和全曲情绪跨度，适合从旋律的吸引力进一步听到结构。取舍是它偏向饱满、外向的戏剧表达，Barton Pine 对独奏细节与华彩塑形的证据同样有吸引力；两刊没有直接比较这两个版本。",
+        "sources": [
+          {
+            "title": "Shostakovich/Glazunov: Violin Concertos — agile, commanding Benedetti",
+            "url": "https://www.theguardian.com/music/2016/jun/30/shostakovich-glazunov-violin-concertos-cd-review-nicola-benedetti-bournemouth-so-karabits-decca",
+            "publication": "The Guardian",
+            "critic": "Kate Molleson",
+            "kind": "review",
+            "judgement": "Glazunov 的明亮旋律仍有紧迫感与暗面，乐队赋予深度。"
+          },
+          {
+            "title": "Classical CDs Weekly: Glazunov, Shostakovich, Wagner, Dragon Voices",
+            "url": "https://www.theartsdesk.com/classical-music/classical-cds-weekly-glazunov-shostakovich-wagner-dragon-voices",
+            "publication": "The Arts Desk",
+            "critic": "Graham Rickson",
+            "kind": "review",
+            "judgement": "特别赞赏 Glazunov 慢板的木管独奏、丰润的合奏、终段的活力及能显出乐队水准的录音。"
+          },
+          {
+            "title": "Shostakovich 1 · Glazunov — Decca booklet",
+            "url": "https://static.qobuz.com/goodies/57/000090675.pdf",
+            "publication": "Decca",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "原册确认 Glazunov 单独录于2015年12月14日、Poole；三轨合计20:17。"
+          }
+        ],
+        "album": {
+          "id": "2TUcaBP0WXkA6nPISOsh1H",
+          "name": "Shostakovich: Violin Concerto No.1; Glazunov: Violin Concerto",
+          "release_date": "2016-07-01",
+          "artists": [
+            "Nicola Benedetti",
+            "Bournemouth Symphony Orchestra",
+            "Kirill Karabits"
+          ],
+          "url": "https://open.spotify.com/album/2TUcaBP0WXkA6nPISOsh1H"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:1Bfm2xGSIKMPaoZJh2pYpr",
+            "name": "Violin Concerto in A minor, Op. 82: 1. Moderato",
+            "disc": 1,
+            "track": 6,
+            "duration_ms": 260626,
+            "artists": [
+              "Alexander Glazunov",
+              "Nicola Benedetti",
+              "Bournemouth Symphony Orchestra",
+              "Kirill Karabits"
+            ]
+          },
+          {
+            "uri": "spotify:track:1J4q9AzCZNgOuaagWJQWtd",
+            "name": "Violin Concerto in A minor, Op. 82: 2. Andante",
+            "disc": 1,
+            "track": 7,
+            "duration_ms": 586080,
+            "artists": [
+              "Alexander Glazunov",
+              "Nicola Benedetti",
+              "Bournemouth Symphony Orchestra",
+              "Kirill Karabits"
+            ]
+          },
+          {
+            "uri": "spotify:track:0k3JZWWDds9mMQBTFgAQIL",
+            "name": "Violin Concerto in A minor, Op. 82: 3. Allegro",
+            "disc": 1,
+            "track": 8,
+            "duration_ms": 361413,
+            "artists": [
+              "Alexander Glazunov",
+              "Nicola Benedetti",
+              "Bournemouth Symphony Orchestra",
+              "Kirill Karabits"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Moderato",
+            "tracks": [
+              [
+                1,
+                6
+              ]
+            ]
+          },
+          {
+            "section": "Andante sostenuto",
+            "tracks": [
+              [
+                1,
+                7
+              ]
+            ]
+          },
+          {
+            "section": "Tempo I",
+            "tracks": [
+              [
+                1,
+                7
+              ]
+            ]
+          },
+          {
+            "section": "Cadenza",
+            "tracks": [
+              [
+                1,
+                7
+              ]
+            ]
+          },
+          {
+            "section": "Allegro",
+            "tracks": [
+              [
+                1,
+                8
+              ]
+            ]
+          }
+        ],
+        "total_min": 20.1,
+        "match_reason": "独奏、乐队、指挥及2016年发行信息均匹配。第6–8轨连续构成Glazunov Op. 82，所列时长合计20:07，比提供的原册时长20:17短10秒；这一差异本身不足以判定删节。Tempo I回归与华彩归入第7轨，未单独标名；覆盖位置依据所给结构及分轨推定。第1–5轨属于Shostakovich，排除。",
+        "warnings": [
+          "coverage map does not account for each selected track exactly once"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "演奏者、Decca 4788758、发行日期及原册所载2015年12月14日于The Lighthouse, Poole录音的资料均吻合，确认是目标录音。所选第6、7、8轨依次为Moderato、Andante、Allegro，数字发行时长为4:20、9:46、6:01，合计20:07，涵盖该发行的全部Glazunov曲目。原册明确描述连续演奏、慢板后回归Moderato、华彩及随后终段，因此覆盖关系应将第6轨计为开头、第7轨计为慢板及回归与华彩、第8轨计为终段，各轨只计一次，无须另找独立的Tempo I或Cadenza轨。原册印刷时长合计20:17，与数字版相差10秒，但现有证据支持所要求的原作完整版本，没有显示删节、改编或替换华彩。",
+          "sources": [
+            {
+              "title": "Decca原册：Shostakovich 1 · Glazunov",
+              "url": "https://static.qobuz.com/goodies/57/000090675.pdf"
+            },
+            {
+              "title": "Presto Music：Nicola Benedetti plays Shostakovich & Glazunov Violin Concertos，Decca 4788758",
+              "url": "https://www.prestomusic.com/classical/products/8124873--nicola-benedetti-plays-shostakovich-glazunov-violin-concertos"
+            },
+            {
+              "title": "Spotify：Shostakovich: Violin Concerto No.1; Glazunov: Violin Concerto",
+              "url": "https://open.spotify.com/album/2TUcaBP0WXkA6nPISOsh1H"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Kirill Karabits / Bournemouth Symphony Orchestra / Nicola Benedetti / Decca",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "coverage map does not account for each selected track exactly once"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "演奏者、Decca 4788758、发行日期及原册所载2015年12月14日于The Lighthouse, Poole录音的资料均吻合，确认是目标录音。所选第6、7、8轨依次为Moderato、Andante、Allegro，数字发行时长为4:20、9:46、6:01，合计20:07，涵盖该发行的全部Glazunov曲目。原册明确描述连续演奏、慢板后回归Moderato、华彩及随后终段，因此覆盖关系应将第6轨计为开头、第7轨计为慢板及回归与华彩、第8轨计为终段，各轨只计一次，无须另找独立的Tempo I或Cadenza轨。原册印刷时长合计20:17，与数字版相差10秒，但现有证据支持所要求的原作完整版本，没有显示删节、改编或替换华彩。",
+            "sources": [
+              {
+                "title": "Decca原册：Shostakovich 1 · Glazunov",
+                "url": "https://static.qobuz.com/goodies/57/000090675.pdf"
+              },
+              {
+                "title": "Presto Music：Nicola Benedetti plays Shostakovich & Glazunov Violin Concertos，Decca 4788758",
+                "url": "https://www.prestomusic.com/classical/products/8124873--nicola-benedetti-plays-shostakovich-glazunov-violin-concertos"
+              },
+              {
+                "title": "Spotify：Shostakovich: Violin Concerto No.1; Glazunov: Violin Concerto",
+                "url": "https://open.spotify.com/album/2TUcaBP0WXkA6nPISOsh1H"
+              }
+            ]
+          }
+        }
+      ],
+      "last_try": "2026-10-14T22:05:23+00:00"
+    },
+    {
+      "order": 3,
+      "spec": {
+        "composer": "Ludwig van Beethoven",
+        "work": "Leonore Overture No. 2",
+        "key": "C major",
+        "catalogue_no": "Op. 72a",
+        "version": "1805年为歌剧初版所作的第二号《莱奥诺拉》序曲，作为独立管弦乐作品完整演奏；具体校订谱未公布。",
+        "movements": [
+          "Adagio",
+          "Allegro"
+        ],
+        "typical_duration_min": [
+          12,
+          17
+        ],
+        "version_notes": [
+          "编号第二号实际上是最早写成的《莱奥诺拉》序曲。",
+          "1806年的第三号序曲是另一首经过重新构造的作品，不能作为本场第二号的替代录音。",
+          "第一号序曲及1814年的《费德里奥》序曲也不是本曲。",
+          "旧发行对 Op. 72 后缀的使用可能不一致，应优先核对 Leonore No. 2 标题；歌剧整体的删节情况也不能直接移用于独立序曲。"
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "David Zinman",
+          "orchestra": "Tonhalle-Orchester Zürich",
+          "soloists": [],
+          "label": "Arte Nova",
+          "catalogue_no": "82876 57831 2",
+          "recorded": "2004-02-09至2004-02-12",
+          "venue": "Tonhalle, Zürich, Switzerland",
+          "release_title": "Beethoven: Complete Overtures",
+          "why": "我把它排在Jacobs之前，依据是Terry Barfoot对第二序曲抒情主题、细部平衡和远处小号呼唤的具体肯定：这些特点很适合反复追踪音乐如何从压迫走向解放，而不只是感受结尾的冲力。这里的推荐依据评论而非我的完整试听；取舍是整体步伐较快、表达直接，若想在幽暗开头停留得更久，后面的Harnoncourt和Masur更值得对照。",
+          "sources": [
+            {
+              "title": "Beethoven: Complete Overtures — Zinman",
+              "url": "https://www.musicweb-international.com/classrev/2005/Feb05/Beethoven_complete_overtures.htm/t_blank",
+              "publication": "MusicWeb International",
+              "critic": "Terry Barfoot",
+              "kind": "review",
+              "judgement": "认为第二、第三序曲兼有抒情性与戏剧洞察，细部平衡出色，远处小号呼唤尤其有说服力；同时列明录音日期、地点及目录号。"
+            },
+            {
+              "title": "Beethoven: Complete Overtures, Zurich Tonhalle Orch/Zinman",
+              "url": "https://www.theguardian.com/music/2005/jan/14/classicalmusicandopera.shopping3",
+              "publication": "The Guardian",
+              "critic": "Edward Greenfield",
+              "kind": "review",
+              "judgement": "Greenfield praises transparency, articulation, sharp attacks and dynamic contrasts throughout the set."
+            }
+          ],
+          "completeness_risk": "低。CD1第6轨为完整第二序曲，12:14；专辑中的第三序曲另列。",
+          "spotify_queries": [
+            "Beethoven Leonore 2 Zinman Tonhalle",
+            "Zinman Beethoven Complete Overtures"
+          ],
+          "professional_sources": [
+            "MusicWeb International",
+            "The Guardian"
+          ]
+        },
+        {
+          "rank": 2,
+          "conductor": "René Jacobs",
+          "orchestra": "Freiburger Barockorchester",
+          "soloists": [],
+          "label": "Harmonia Mundi",
+          "catalogue_no": "HMM 902414.15",
+          "recorded": "2017-11-07",
+          "venue": "Grande salle Pierre Boulez, Philharmonie de Paris, France",
+          "release_title": "Beethoven: Leonore — 1805 Version",
+          "why": "排在Harnoncourt之前，是因为David A. McConnell的评论同时肯定了这首序曲的抓力、演奏精确度，以及录音的清晰声场和温暖音色；据此，它尤其适合听木管、圆号、定音鼓与弦乐如何共同制造戏剧，而非把古乐器仅当作特殊音效。取舍是11:51的速度十分紧凑，对漫长等待与沉重感的强调较少；我没有完整试听，这一排序综合了评论对演奏与声音的判断。",
+          "sources": [
+            {
+              "title": "Review: Beethoven — Leonore — René Jacobs",
+              "url": "https://theclassicreview.com/album-reviews/review-beethoven-leonore-rene-jacobs/",
+              "publication": "The Classic Review",
+              "critic": "David A. McConnell",
+              "kind": "review",
+              "judgement": "明确赞赏第二序曲的吸引力与精确演奏，并肯定乐器色彩、弦乐温暖度及录音清晰度；整体比较中更偏爱Jacobs而非Gardiner。"
+            },
+            {
+              "title": "Beethoven: Leonore review — crisp, convincing Fidelio origin story",
+              "url": "https://www.theguardian.com/music/2019/nov/28/beethoven-leonore-review-rene-jacobs-fidelio-harmonia-mundi-cds",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "Clements finds the generally fast tempi supported by superbly crisp orchestral playing, avoiding hecticness."
+            },
+            {
+              "title": "Beethoven: Leonore — official booklet",
+              "url": "https://www.harmoniamundi.com/wp-content/uploads/2022/11/booklets-2570.pdf",
+              "publication": "Harmonia Mundi",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认目录号、2017年11月7日巴黎现场及第一轨Leonore II的11:51时长。"
+            }
+          ],
+          "completeness_risk": "低。只需选CD1第1轨的完整序曲；全剧的对白改写及其他编辑处理不应混同为序曲删节。",
+          "spotify_queries": [
+            "Beethoven Leonore Jacobs Ouverture",
+            "Jacobs Freiburger Leonore II 2019"
+          ],
+          "professional_sources": [
+            "The Guardian"
+          ]
+        },
+        {
+          "rank": 3,
+          "conductor": "Nikolaus Harnoncourt",
+          "orchestra": "Chamber Orchestra of Europe",
+          "soloists": [],
+          "label": "Teldec",
+          "catalogue_no": "0630-13140-2",
+          "recorded": "1996-04",
+          "venue": "Megaron Concert Hall, Athens, Greece",
+          "release_title": "Beethoven: Overtures",
+          "why": "我把它排在Masur之前，主要看重BBC Music Magazine对第二序曲大规模发展过程的明确赞许：它适合把开头的碎片、停顿和后面的推进听成一个逐渐形成的戏剧整体。声音评价存在分歧——Tony Haywood称赞深度与细节，BBC评论却觉得混响稍多、影响清晰度，因此它虽然极适合细读结构，仍排在前两版之后；这些均是评论判断，并非我的完整试听结论。",
+          "sources": [
+            {
+              "title": "Beethoven: Overtures",
+              "url": "https://www.classical-music.com/reviews/orchestral/beethoven-114",
+              "publication": "BBC Music Magazine",
+              "critic": null,
+              "kind": "review",
+              "judgement": "赞赏第二序曲广阔发展过程的呈现及整体清楚的发音，但认为录音混响略多，损害总体清晰度。"
+            },
+            {
+              "title": "Beethoven Overtures — Harnoncourt",
+              "url": "https://musicweb-international.com/classrev/2005/Mar05/beethoven_harnoncourt.htm",
+              "publication": "MusicWeb International",
+              "critic": "Tony Haywood",
+              "kind": "review",
+              "judgement": "赞赏节奏生命力、自然的细微处理与累积力量，并认为录音有深度和细节；评论对象为同一录音的Warner Elatus再版2564 61779-2。"
+            },
+            {
+              "title": "Overtures — Beethoven, Chamber Orchestra of Europe, Harnoncourt",
+              "url": "https://ge.nii.ac.jp/ncid/BA49284212",
+              "publication": "CiNii Books",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "逐轨录音资料将Leonore II定位于1996年4月雅典Megaron现场；所载为同一专辑的Teldec再版3984-28144-2。"
+            }
+          ],
+          "completeness_risk": "低。原版第6轨为完整Leonore II，13:40；勿误选相邻的第一或第三序曲。",
+          "spotify_queries": [
+            "Beethoven Leonore II Harnoncourt",
+            "Harnoncourt Chamber Orchestra Europe Overtures"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "MusicWeb International"
+          ]
+        },
+        {
+          "rank": 4,
+          "conductor": "Kurt Masur",
+          "orchestra": "Gewandhausorchester Leipzig",
+          "soloists": [],
+          "label": "PentaTone",
+          "catalogue_no": "PTC 5186 148",
+          "recorded": "1974-01",
+          "venue": null,
+          "release_title": "Beethoven: The 11 Overtures",
+          "why": "排在Klemperer之前，是因为David Hurwitz特别指出两首大型《莱奥诺拉》序曲表现出色，同时木管能穿透织体、节奏鲜活，立体声又保有温暖与临场感；据此，它是兼顾厚实情感和声部应答的有力选择。取舍是录音已有年代感，Hurwitz对声音的评价低于演奏，且不认可其环绕声效果；我依据这些评论判断推荐立体声聆听，没有完整试听后另作音质断言。",
+          "sources": [
+            {
+              "title": "Beethoven: Overtures/Masur SACD",
+              "url": "https://www.classicstoday.com/review/review-15918/",
+              "publication": "Classics Today",
+              "critic": "David Hurwitz",
+              "kind": "review",
+              "judgement": "给予演奏8分、声音7分；赞赏节奏、木管穿透力及两首大型Leonore序曲，认为立体声温暖而有现场感，环绕声则不理想。"
+            },
+            {
+              "title": "Beethoven — Complete Overtures",
+              "url": "https://www.prestomusic.com/classical/products/7927368--beethoven-complete-overtures",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "同一Philips录音的4387062版逐曲资料列第二序曲为1974年1月录制、14:04；具体场地标为未知。"
+            },
+            {
+              "title": "HRAudio: Beethoven overture recordings",
+              "url": "https://www.hraudio.net/recordings.php?view=2&work=1326",
+              "publication": "HRAudio.net",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认Masur《11 Overtures》的PentaTone RQR目录号为PTC 5186 148。"
+            }
+          ],
+          "completeness_risk": "低。完整第二序曲约14:04；流媒体也可能采用Philips《Complete Overtures》的专辑封面。",
+          "spotify_queries": [
+            "Beethoven Leonore 2 Masur Gewandhaus",
+            "Masur Beethoven Complete Overtures"
+          ],
+          "professional_sources": [
+            "Classics Today"
+          ]
+        },
+        {
+          "rank": 5,
+          "conductor": "Otto Klemperer",
+          "orchestra": "Philharmonia Orchestra",
+          "soloists": [],
+          "label": "EMI Classics",
+          "catalogue_no": "CDM 5 67740 2",
+          "recorded": "1954-11",
+          "venue": "Kingsway Hall, London, United Kingdom",
+          "release_title": "Beethoven: Symphony No. 3 ‘Eroica’; Leonore Overtures Nos. 1 & 2",
+          "why": "Christopher Howell认为，这个版本能让第二序曲显示自身的完整价值，并特别赞赏木管各自鲜明却融为整体的表现；据此，它适合深入体会这首作品如何凭自身逻辑成立，而非只把它当作第三序曲的草稿。我将它放在Masur之后，是考虑到你的声部空间与音色层次需求：Howell虽高度肯定其单声道录音的存在感，单声道仍少了立体声的空间定位；这不是因年代而贬低演绎，也不是我的完整试听结论。",
+          "sources": [
+            {
+              "title": "Beethoven — Symphony No. 3; Leonore Overtures Nos. 1 & 2",
+              "url": "https://www.musicweb-international.com/classrev/2002/Aug02/Beeth3Klemperer1955.htm",
+              "publication": "MusicWeb International",
+              "critic": "Christopher Howell",
+              "kind": "review",
+              "judgement": "明确肯定第二序曲的独立说服力、木管的个性与融合，以及单声道录音的存在感；列明1954年11月Kingsway Hall录音及EMI目录号。"
+            },
+            {
+              "title": "Beethoven: Symphony No. 3 ‘Eroica’; Leonore Overtures Nos. 1 & 2",
+              "url": "https://www.allmusic.com/album/beethoven-symphony-no-3-eroica-leonore-overtures-nos-1-2-mw0001840305",
+              "publication": "AllMusic",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认Philharmonia／Klemperer、第二序曲Op. 72a及EMI Classics 5677402发行身份。"
+            }
+          ],
+          "completeness_risk": "低。须选1954年单声道录音；不要把针对它的评价套用到Klemperer后来的立体声重录。",
+          "spotify_queries": [
+            "Klemperer Leonore 2 1954",
+            "Klemperer Eroica Leonore 1 2 1955"
+          ],
+          "professional_sources": [
+            "MusicWeb International"
+          ]
+        }
+      ],
+      "leads": [],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "David Zinman / Tonhalle-Orchester Zürich / Arte Nova",
+        "why": "我把它排在Jacobs之前，依据是Terry Barfoot对第二序曲抒情主题、细部平衡和远处小号呼唤的具体肯定：这些特点很适合反复追踪音乐如何从压迫走向解放，而不只是感受结尾的冲力。这里的推荐依据评论而非我的完整试听；取舍是整体步伐较快、表达直接，若想在幽暗开头停留得更久，后面的Harnoncourt和Masur更值得对照。",
+        "sources": [
+          {
+            "title": "Beethoven: Complete Overtures — Zinman",
+            "url": "https://www.musicweb-international.com/classrev/2005/Feb05/Beethoven_complete_overtures.htm/t_blank",
+            "publication": "MusicWeb International",
+            "critic": "Terry Barfoot",
+            "kind": "review",
+            "judgement": "认为第二、第三序曲兼有抒情性与戏剧洞察，细部平衡出色，远处小号呼唤尤其有说服力；同时列明录音日期、地点及目录号。"
+          },
+          {
+            "title": "Beethoven: Complete Overtures, Zurich Tonhalle Orch/Zinman",
+            "url": "https://www.theguardian.com/music/2005/jan/14/classicalmusicandopera.shopping3",
+            "publication": "The Guardian",
+            "critic": "Edward Greenfield",
+            "kind": "review",
+            "judgement": "Greenfield praises transparency, articulation, sharp attacks and dynamic contrasts throughout the set."
+          }
+        ],
+        "accepted_under": "owner-standard-20261006",
+        "album": {
+          "id": "0F1zo2pQIoMgYcqTIqvPin",
+          "name": "David Zinman Conducts Beethoven",
+          "release_date": "1997",
+          "artists": [
+            "Ludwig van Beethoven",
+            "David Zinman"
+          ],
+          "url": "https://open.spotify.com/album/0F1zo2pQIoMgYcqTIqvPin"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:41oaAhfXzuTRmdo6ldevg8",
+            "name": "Leonore Overture No. 2 in C Major, Op. 72",
+            "disc": 6,
+            "track": 6,
+            "duration_ms": 733600,
+            "artists": [
+              "Ludwig van Beethoven",
+              "David Zinman"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Adagio",
+            "tracks": [
+              [
+                6,
+                6
+              ]
+            ]
+          },
+          {
+            "section": "Allegro",
+            "tracks": [
+              [
+                6,
+                6
+              ]
+            ]
+          }
+        ],
+        "total_min": 12.2,
+        "match_reason": "此合集第6、7碟的序曲顺序及各轨时长对应指定的 Arte Nova 录音。第6碟第6轨明确为 Leonore Overture No. 2，12:13，与原发行12:14仅差一秒；Adagio与Allegro合于这一轨，构成完整作品。该轨显示Zinman，未显示乐团；乐团归属依据原发行资料与合集曲目对应关系。标题中的Op.72后缀差异不影响识别；另列的第三号序曲不选。合集所标1997不能作为本次录音日期。",
+        "warnings": [
+          "coverage map does not account for each selected track exactly once",
+          "not shown in Spotify metadata: ['Tonhalle-Orchester Zürich']",
+          "matcher: performers not shown on release: ['Tonhalle-Orchester Zürich']"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "MusicWeb 的曲目表确认，目标 Arte Nova 82876 57831 2 收录 Zinman 与苏黎世音乐厅管弦乐团于2004年2月9日至12日在 Tonhalle 录制的第二号《莱奥诺拉》序曲，时长12:14。Qobuz 同名合辑第6碟第6轨明确列出相同指挥、乐团及第二号序曲，时长12:13，据此可确认所选 Spotify 音轨是目标录音的合辑再版。该单轨覆盖完整序曲，Adagio → Allegro 连续演奏，无须分选两轨；第三号另列，Op. 72 后缀差异、约一秒的时长差及合辑的1997年份标记均不足以构成版本或删节冲突。具体现场校订谱未公布，无法从官方节目单比较该细节，这项未知不构成冲突。",
+          "sources": [
+            {
+              "title": "MusicWeb International — Beethoven: Complete Overtures, Arte Nova 82876 57831 2",
+              "url": "https://www.musicweb-international.com/classrev/2005/Feb05/Beethoven_complete_overtures.htm/t_blank"
+            },
+            {
+              "title": "Qobuz — David Zinman Conducts Beethoven",
+              "url": "https://www.qobuz.com/us-en/album/david-zinman-conducts-beethoven-david-zinman/0886444596091"
+            },
+            {
+              "title": "Apple Music Classical — David Zinman Conducts Beethoven",
+              "url": "https://classical.music.apple.com/us/album/908680428"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "lead",
+          "rank": 1,
+          "candidate": "Nikolaus Harnoncourt / Chamber Orchestra of Europe / Teldec",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "coverage map does not account for each selected track exactly once",
+            "unverified lead (缺第二家可读取的专业刊物评价；录音日期和场地目前来自唱片资料转录，尚未直接核到厂牌原册。): must be confirmed from a cited source"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "Harnoncourt’s official discography identifies Teldec 0630-13140-2 with the Chamber Orchestra of Europe and places Leonore No. 2 at track 6, separately from Nos. 1 and 3 and Fidelio. The original-release transcription lists track 6 as the complete standalone Adagio–Allegro, so the sole selected track covers both sections once and in order. Its supplied duration of 13.8 minutes is close to the 13:40 original listing and 13:50 digital reissue listing; these differences do not establish a different version or an omission. An independently opened MusicWeb review supplies the previously missing second review and corroborates Athens, April 1996, although direct verification against the original label booklet remains outstanding.",
+            "sources": [
+              {
+                "title": "Nikolaus Harnoncourt official discography — Beethoven Overtures",
+                "url": "https://www.harnoncourt.info/en/beethoven-overtures-6/"
+              },
+              {
+                "title": "Teldec 0630-13140-2 — original-release information transcription",
+                "url": "https://www.heinrichvontrotta.eu/Harnoncourt/Teldec/1996-0630-13140-2-Beethoven-Overtures.html"
+              },
+              {
+                "title": "Beethoven Overtures — Tony Haywood, MusicWeb International",
+                "url": "https://musicweb-international.com/classrev/2005/Mar05/beethoven_harnoncourt.htm"
+              },
+              {
+                "title": "Beethoven — Overtures, Elatus digital reissue — Presto Music",
+                "url": "https://www.prestomusic.com/classical/products/7934776--beethoven-overtures"
+              }
+            ]
+          }
+        }
+      ],
+      "last_try": "2026-10-14T22:06:47+00:00",
+      "recompare": {
+        "standard": "owner-standard-20261006",
+        "at": "2026-10-21T04:35:38+00:00",
+        "previous": {
+          "recording": "Nikolaus Harnoncourt / Chamber Orchestra of Europe / Teldec",
+          "album": "4pvq0Y6qIUtREBiv8pnhHQ",
+          "why": "BBC Music Magazine 的评论直接肯定第二号序曲较大结构过程的展开，以及整张唱片对戏剧对比的敏感，我未完整试听。它因此值得继续核查，尤其适合关注发展过程；同一评论也认为混响略多、整体清晰度受损，这一取舍与你的标准直接相关。"
+        },
+        "attempts": [
+          {
+            "rank": 1,
+            "candidate": "David Zinman / Tonhalle-Orchester Zürich / Arte Nova",
+            "status": "pass",
+            "failures": [],
+            "warnings": [
+              "coverage map does not account for each selected track exactly once",
+              "not shown in Spotify metadata: ['Tonhalle-Orchester Zürich']",
+              "matcher: performers not shown on release: ['Tonhalle-Orchester Zürich']"
+            ]
+          }
+        ],
+        "outcome": "replaced"
+      }
+    },
+    {
+      "order": 4,
+      "spec": {
+        "composer": "Zoltán Kodály",
+        "work": "Variations on a Hungarian Folksong ‘The Peacock’ — Fölszállott a páva",
+        "key": null,
+        "catalogue_no": null,
+        "version": "1938–1939年原管弦乐版，完整引子与主题、十六个变奏及终曲；推定没有删节。",
+        "movements": [
+          "引子与主题",
+          "变奏 I",
+          "变奏 II",
+          "变奏 III",
+          "变奏 IV",
+          "变奏 V",
+          "变奏 VI",
+          "变奏 VII",
+          "变奏 VIII",
+          "变奏 IX",
+          "变奏 X",
+          "变奏 XI",
+          "变奏 XII",
+          "变奏 XIII",
+          "变奏 XIV",
+          "变奏 XV",
+          "变奏 XVI",
+          "终曲"
+        ],
+        "typical_duration_min": [
+          23,
+          29
+        ],
+        "version_notes": [
+          "通行出版标题不标调性或作品号；流媒体所见 K. 105 与 K. 107 存在冲突，此处不冒认其一。",
+          "出版商标示约25分钟；个别快速完整演奏可以更短，不能仅凭时长判断删节。",
+          "各变奏可以全部并为一轨，也可以逐个分轨，完整性应按主题、十六变奏和终曲核对。",
+          "同名男声合唱曲是另一作品；有些专辑把它放在管弦乐变奏曲之前，不属于本曲必须包含的部分。",
+          "另有管乐团改编，不能替代本场推定采用的原管弦乐版。"
+        ]
+      },
+      "candidates": [
+        {
+          "conductor": "JoAnn Falletta",
+          "orchestra": "Buffalo Philharmonic Orchestra",
+          "soloists": [],
+          "label": "Naxos",
+          "catalogue_no": "8.573838",
+          "recorded": "2017",
+          "venue": "Kleinhans Music Hall, Buffalo, New York",
+          "release_title": "Kodály: Concerto for Orchestra; Dances of Galánta; Dances of Marosszék; The Peacock Variations",
+          "why": "BBC 的 Jan Smaczny 肯定它在众多变奏之间保持线条与连续性，Guardian 的 Erica Jeal 同样肯定其持续推进；我未完整试听，本次仅保留这一项完成专业交叉核验的候选。我的适配判断是，逐变奏分轨与评论共同支持的连贯性，方便你反复辨认同一材料如何变换性格并走向终曲。取舍必须保留：Smaczny 指出小提琴的光泽、齐整度和整体合奏并非始终理想，两篇均为3/5评价，所以这是有明确长处和限制的选择。",
+          "sources": [
+            {
+              "title": "Falletta and Buffalo Philharmonic Orchestra perform Kodály",
+              "url": "https://www.classical-music.com/reviews/orchestral/falletta-and-buffalo-philharmonic-orchestra-perform-koda-ly",
+              "publication": "BBC Music Magazine",
+              "critic": "Jan Smaczny",
+              "kind": "review",
+              "judgement": "赞赏《孔雀变奏曲》的线条与整体连续性；指出小提琴齐整度、光泽及合奏存在不足，评分3/5。"
+            },
+            {
+              "title": "Kodály: Concerto for Orchestra, etc — lush, colourful and richly woven",
+              "url": "https://www.theguardian.com/music/2018/jan/11/kodaly-concerto-for-orchestra-etc-cd-review",
+              "publication": "The Guardian",
+              "critic": "Erica Jeal",
+              "kind": "review",
+              "judgement": "认为《孔雀变奏曲》的速度安排持续维持推进，评分3/5。"
+            },
+            {
+              "title": "Kodály: Concerto for Orchestra / Dances / The Peacock Variations",
+              "url": "https://www.naxos.com/CatalogueDetail/?id=8.573838",
+              "publication": "Naxos",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "官方确认目录号及阵容；第3至20轨依次为主题、十六变奏及终曲。"
+            },
+            {
+              "title": "Kodály Orchestral Works — Naxos 8.573838",
+              "url": "https://www.musicweb-international.com/classrev/2018/Mar/Kodaly_orchestral_8573838.htm",
+              "publication": "MusicWeb International",
+              "critic": "Richard Hanlon",
+              "kind": "identity",
+              "judgement": "仅用于核对2017年及 Kleinhans Music Hall 场次资料，不计入专业评论门槛。"
+            }
+          ],
+          "completeness_risk": "低：官方明确列出全部十八段；应播放第3至20轨。不同页面总时长略有差异，不能据此认定删节。",
+          "spotify_queries": [
+            "Kodaly Peacock Falletta Buffalo",
+            "Kodaly Orchestral Works 8.573838"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "István Kertész",
+          "orchestra": "London Symphony Orchestra",
+          "soloists": [],
+          "label": "Decca Eloquence",
+          "catalogue_no": "480 4873",
+          "recorded": "1969-07",
+          "venue": "Kingsway Hall, London",
+          "release_title": "Kodály: Peacock Variations; Háry János Suite; Dances of Galánta",
+          "why": "MusicWeb 的 Rob Barnett 描述这个演奏从容、准备充分，并特别提到融入整体织体的竖琴与长笛细节；这些只能支持保留线索，不计作你要求的专业交叉评价，我未完整试听。它值得续核的方向是浪漫的民间语气与细部层次；厂牌转载的 Gramophone 好评也不能替代独立核读原评论。",
+          "sources": [
+            {
+              "title": "Kodály: Peacock Variations; Háry János Suite; Dances of Galánta",
+              "url": "https://www.eloquenceclassics.com/releases-archive/kodaly-the-peacock-peacock-variations-hary-janos-suite-dances-of-galanta/",
+              "publication": "Decca Eloquence",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "官方确认480 4873再版及《孔雀变奏曲》1969年7月、Kingsway Hall 录音；不采用该页营销评价作排名依据。"
+            },
+            {
+              "title": "Kodály — Kertész / London Symphony Orchestra, earlier Eloquence reissue",
+              "url": "https://www.musicweb-international.com/classrev/2002/May02/kodaly_kertesz.htm",
+              "publication": "MusicWeb International",
+              "critic": "Rob Barnett",
+              "kind": "review",
+              "judgement": "赞赏从容的塑形及自然融入整体的竖琴、长笛细节；不计入专业两刊门槛。"
+            }
+          ],
+          "completeness_risk": "低：选 Peacock Variations 全曲；前置合唱曲 The Peacock 是另一作品。早期再版可能将全部变奏并为一轨。",
+          "spotify_queries": [
+            "Kodaly Peacock Variations Kertesz",
+            "Kertesz Kodaly London Symphony"
+          ],
+          "what_is_unverified": "官方发行身份、日期和场地已核实；尚未取得两家专业刊物对本录音的可核读评价，厂牌摘录与 MusicWeb 均不能补足门槛。"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "JoAnn Falletta / Buffalo Philharmonic Orchestra / Naxos",
+        "why": "BBC 的 Jan Smaczny 肯定它在众多变奏之间保持线条与连续性，Guardian 的 Erica Jeal 同样肯定其持续推进；我未完整试听，本次仅保留这一项完成专业交叉核验的候选。我的适配判断是，逐变奏分轨与评论共同支持的连贯性，方便你反复辨认同一材料如何变换性格并走向终曲。取舍必须保留：Smaczny 指出小提琴的光泽、齐整度和整体合奏并非始终理想，两篇均为3/5评价，所以这是有明确长处和限制的选择。",
+        "sources": [
+          {
+            "title": "Falletta and Buffalo Philharmonic Orchestra perform Kodály",
+            "url": "https://www.classical-music.com/reviews/orchestral/falletta-and-buffalo-philharmonic-orchestra-perform-koda-ly",
+            "publication": "BBC Music Magazine",
+            "critic": "Jan Smaczny",
+            "kind": "review",
+            "judgement": "赞赏《孔雀变奏曲》的线条与整体连续性；指出小提琴齐整度、光泽及合奏存在不足，评分3/5。"
+          },
+          {
+            "title": "Kodály: Concerto for Orchestra, etc — lush, colourful and richly woven",
+            "url": "https://www.theguardian.com/music/2018/jan/11/kodaly-concerto-for-orchestra-etc-cd-review",
+            "publication": "The Guardian",
+            "critic": "Erica Jeal",
+            "kind": "review",
+            "judgement": "认为《孔雀变奏曲》的速度安排持续维持推进，评分3/5。"
+          },
+          {
+            "title": "Kodály: Concerto for Orchestra / Dances / The Peacock Variations",
+            "url": "https://www.naxos.com/CatalogueDetail/?id=8.573838",
+            "publication": "Naxos",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "官方确认目录号及阵容；第3至20轨依次为主题、十六变奏及终曲。"
+          },
+          {
+            "title": "Kodály Orchestral Works — Naxos 8.573838",
+            "url": "https://www.musicweb-international.com/classrev/2018/Mar/Kodaly_orchestral_8573838.htm",
+            "publication": "MusicWeb International",
+            "critic": "Richard Hanlon",
+            "kind": "identity",
+            "judgement": "仅用于核对2017年及 Kleinhans Music Hall 场次资料，不计入专业评论门槛。"
+          }
+        ],
+        "album": {
+          "id": "2DNCchv5h51mxoj1H0yibh",
+          "name": "Kodály: Orchestral Works",
+          "release_date": "2018-01-12",
+          "artists": [
+            "Zoltán Kodály",
+            "Buffalo Philharmonic Orchestra",
+            "Joann Falletta"
+          ],
+          "url": "https://open.spotify.com/album/2DNCchv5h51mxoj1H0yibh"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:079ENpPOmkWPv9uXezxn5L",
+            "name": "Variations on a Hungarian Folksong \"The Peacock\": The Peacock",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 164786,
+            "artists": [
+              "Zoltán Kodály",
+              "Buffalo Philharmonic Orchestra",
+              "Joann Falletta"
+            ]
+          },
+          {
+            "uri": "spotify:track:2zBwIpGWuS3UIts6lTFDBd",
+            "name": "Variations on a Hungarian Folksong \"The Peacock\": Var. 1",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 59226,
+            "artists": [
+              "Zoltán Kodály",
+              "Buffalo Philharmonic Orchestra",
+              "Joann Falletta"
+            ]
+          },
+          {
+            "uri": "spotify:track:07NMIU2eFhiCikZMs2hnnv",
+            "name": "Variations on a Hungarian Folksong \"The Peacock\": Var. 2",
+            "disc": 1,
+            "track": 5,
+            "duration_ms": 37413,
+            "artists": [
+              "Zoltán Kodály",
+              "Buffalo Philharmonic Orchestra",
+              "Joann Falletta"
+            ]
+          },
+          {
+            "uri": "spotify:track:7FpcXF9siGoj3AY5MGulBb",
+            "name": "Variations on a Hungarian Folksong \"The Peacock\": Var. 3",
+            "disc": 1,
+            "track": 6,
+            "duration_ms": 17346,
+            "artists": [
+              "Zoltán Kodály",
+              "Buffalo Philharmonic Orchestra",
+              "Joann Falletta"
+            ]
+          },
+          {
+            "uri": "spotify:track:7pLZjzbKviKoPLn7UD4kqi",
+            "name": "Variations on a Hungarian Folksong \"The Peacock\": Var. 4",
+            "disc": 1,
+            "track": 7,
+            "duration_ms": 23746,
+            "artists": [
+              "Zoltán Kodály",
+              "Buffalo Philharmonic Orchestra",
+              "Joann Falletta"
+            ]
+          },
+          {
+            "uri": "spotify:track:7mb3y0b7np2Ppt3ObmfMjV",
+            "name": "Variations on a Hungarian Folksong \"The Peacock\": Var. 5",
+            "disc": 1,
+            "track": 8,
+            "duration_ms": 52186,
+            "artists": [
+              "Zoltán Kodály",
+              "Buffalo Philharmonic Orchestra",
+              "Joann Falletta"
+            ]
+          },
+          {
+            "uri": "spotify:track:1BXZHR3zGLCk2WJIQUso5e",
+            "name": "Variations on a Hungarian Folksong \"The Peacock\": Var. 6",
+            "disc": 1,
+            "track": 9,
+            "duration_ms": 43866,
+            "artists": [
+              "Zoltán Kodály",
+              "Buffalo Philharmonic Orchestra",
+              "Joann Falletta"
+            ]
+          },
+          {
+            "uri": "spotify:track:4N2XXdDlnfEPuAoQIgLExB",
+            "name": "Variations on a Hungarian Folksong \"The Peacock\": Var. 7",
+            "disc": 1,
+            "track": 10,
+            "duration_ms": 20826,
+            "artists": [
+              "Zoltán Kodály",
+              "Buffalo Philharmonic Orchestra",
+              "Joann Falletta"
+            ]
+          },
+          {
+            "uri": "spotify:track:42EVFyD7FQz0MLqcZnKrV4",
+            "name": "Variations on a Hungarian Folksong \"The Peacock\": Var. 8",
+            "disc": 1,
+            "track": 11,
+            "duration_ms": 42186,
+            "artists": [
+              "Zoltán Kodály",
+              "Buffalo Philharmonic Orchestra",
+              "Joann Falletta"
+            ]
+          },
+          {
+            "uri": "spotify:track:1uyGgayIkkQlxYsh3q6UqD",
+            "name": "Variations on a Hungarian Folksong \"The Peacock\": Var. 9",
+            "disc": 1,
+            "track": 12,
+            "duration_ms": 103533,
+            "artists": [
+              "Zoltán Kodály",
+              "Buffalo Philharmonic Orchestra",
+              "Joann Falletta"
+            ]
+          },
+          {
+            "uri": "spotify:track:2DvvDRr7sr3i5LVdH2omAL",
+            "name": "Variations on a Hungarian Folksong \"The Peacock\": Var. 10",
+            "disc": 1,
+            "track": 13,
+            "duration_ms": 42973,
+            "artists": [
+              "Zoltán Kodály",
+              "Buffalo Philharmonic Orchestra",
+              "Joann Falletta"
+            ]
+          },
+          {
+            "uri": "spotify:track:642vCXslN1g3zkGAyKWrqd",
+            "name": "Variations on a Hungarian Folksong \"The Peacock\": Var. 11",
+            "disc": 1,
+            "track": 14,
+            "duration_ms": 179706,
+            "artists": [
+              "Zoltán Kodály",
+              "Buffalo Philharmonic Orchestra",
+              "Joann Falletta"
+            ]
+          },
+          {
+            "uri": "spotify:track:6V3cD6zuApYvaKdON3j7Vv",
+            "name": "Variations on a Hungarian Folksong \"The Peacock\": Var. 12",
+            "disc": 1,
+            "track": 15,
+            "duration_ms": 194653,
+            "artists": [
+              "Zoltán Kodály",
+              "Buffalo Philharmonic Orchestra",
+              "Joann Falletta"
+            ]
+          },
+          {
+            "uri": "spotify:track:0j5EYPfb4cidBUbq6oEh8Q",
+            "name": "Variations on a Hungarian Folksong \"The Peacock\": Var. 13",
+            "disc": 1,
+            "track": 16,
+            "duration_ms": 100973,
+            "artists": [
+              "Zoltán Kodály",
+              "Buffalo Philharmonic Orchestra",
+              "Joann Falletta"
+            ]
+          },
+          {
+            "uri": "spotify:track:3WfS4MH4gt0ESNPyRSo99g",
+            "name": "Variations on a Hungarian Folksong \"The Peacock\": Var. 14",
+            "disc": 1,
+            "track": 17,
+            "duration_ms": 138480,
+            "artists": [
+              "Zoltán Kodály",
+              "Buffalo Philharmonic Orchestra",
+              "Joann Falletta"
+            ]
+          },
+          {
+            "uri": "spotify:track:3SFoHunOUuu6YhX5wTMwAH",
+            "name": "Variations on a Hungarian Folksong \"The Peacock\": Var. 15",
+            "disc": 1,
+            "track": 18,
+            "duration_ms": 36386,
+            "artists": [
+              "Zoltán Kodály",
+              "Buffalo Philharmonic Orchestra",
+              "Joann Falletta"
+            ]
+          },
+          {
+            "uri": "spotify:track:63sgXKn98V3arcr6URcfAV",
+            "name": "Variations on a Hungarian Folksong \"The Peacock\": Var. 16",
+            "disc": 1,
+            "track": 19,
+            "duration_ms": 85733,
+            "artists": [
+              "Zoltán Kodály",
+              "Buffalo Philharmonic Orchestra",
+              "Joann Falletta"
+            ]
+          },
+          {
+            "uri": "spotify:track:3aC83Rcah9H0E7NjCVb1Pf",
+            "name": "Variations on a Hungarian Folksong \"The Peacock\": Finale",
+            "disc": 1,
+            "track": 20,
+            "duration_ms": 259546,
+            "artists": [
+              "Zoltán Kodály",
+              "Buffalo Philharmonic Orchestra",
+              "Joann Falletta"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "引子与主题",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "section": "变奏 I",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          },
+          {
+            "section": "变奏 II",
+            "tracks": [
+              [
+                1,
+                5
+              ]
+            ]
+          },
+          {
+            "section": "变奏 III",
+            "tracks": [
+              [
+                1,
+                6
+              ]
+            ]
+          },
+          {
+            "section": "变奏 IV",
+            "tracks": [
+              [
+                1,
+                7
+              ]
+            ]
+          },
+          {
+            "section": "变奏 V",
+            "tracks": [
+              [
+                1,
+                8
+              ]
+            ]
+          },
+          {
+            "section": "变奏 VI",
+            "tracks": [
+              [
+                1,
+                9
+              ]
+            ]
+          },
+          {
+            "section": "变奏 VII",
+            "tracks": [
+              [
+                1,
+                10
+              ]
+            ]
+          },
+          {
+            "section": "变奏 VIII",
+            "tracks": [
+              [
+                1,
+                11
+              ]
+            ]
+          },
+          {
+            "section": "变奏 IX",
+            "tracks": [
+              [
+                1,
+                12
+              ]
+            ]
+          },
+          {
+            "section": "变奏 X",
+            "tracks": [
+              [
+                1,
+                13
+              ]
+            ]
+          },
+          {
+            "section": "变奏 XI",
+            "tracks": [
+              [
+                1,
+                14
+              ]
+            ]
+          },
+          {
+            "section": "变奏 XII",
+            "tracks": [
+              [
+                1,
+                15
+              ]
+            ]
+          },
+          {
+            "section": "变奏 XIII",
+            "tracks": [
+              [
+                1,
+                16
+              ]
+            ]
+          },
+          {
+            "section": "变奏 XIV",
+            "tracks": [
+              [
+                1,
+                17
+              ]
+            ]
+          },
+          {
+            "section": "变奏 XV",
+            "tracks": [
+              [
+                1,
+                18
+              ]
+            ]
+          },
+          {
+            "section": "变奏 XVI",
+            "tracks": [
+              [
+                1,
+                19
+              ]
+            ]
+          },
+          {
+            "section": "终曲",
+            "tracks": [
+              [
+                1,
+                20
+              ]
+            ]
+          }
+        ],
+        "total_min": 26.7,
+        "match_reason": "《Kodály: Orchestral Works》（2018-01-12）的指挥、乐团及曲目顺序与指定的 Naxos 8.573838 录音吻合；Spotify 将 JoAnn Falletta 写作 Joann Falletta。第3至20轨依次覆盖引子与主题、十六个变奏及终曲，完整构成本曲；排除第1、2、21轨的其他作品。所给 Spotify 元数据未显示厂牌、目录号、录音年份或场地。",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "JoAnn Falletta / Buffalo Philharmonic Orchestra / Naxos",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null
+        }
+      ],
+      "last_try": "2026-10-14T22:08:25+00:00"
+    }
+  ],
+  "matched_at": "2026-10-14T22:09:09+00:00"
+}

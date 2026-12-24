@@ -1,0 +1,46 @@
+name: Associate your existing playlists
+run-name: cm-user-playlist-${{ inputs.request_id }}
+on:
+  workflow_dispatch:
+    inputs:
+      request_id:
+        description: Request correlation ID
+        required: true
+        type: string
+      links:
+        description: Comma-separated concert-id=Spotify-playlist-id pairs
+        required: true
+        type: string
+concurrency:
+  group: concert-master-content
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  associate:
+    # Only the owner's own account may start work on the Mac runner (model and Spotify quota).
+    if: github.actor == github.repository_owner
+    runs-on: [self-hosted, macOS, concert-master]
+    steps:
+      - name: Associate and publish
+        shell: bash
+        env:
+          CM_USER_PLAYLIST_LINKS: ${{ inputs.links }}
+        run: |
+          set -euo pipefail
+          export PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH"
+          export CM_GIT_REMOTE="git@github.com:${GITHUB_REPOSITORY}.git"
+          export CM_GIT_BRANCH="$GITHUB_REF_NAME"
+          workspace="$HOME/actions-runner/concert-workspace"
+          [ -f "$workspace/.git" ] || exit 1
+          cd "$workspace"
+          export PYTHONPATH="$workspace/src"
+          git pull --ff-only --no-rebase --autostash "$CM_GIT_REMOTE" "$GITHUB_REF_NAME"
+          IFS=',' read -r -a links <<< "$CM_USER_PLAYLIST_LINKS"
+          args=()
+          for link in "${links[@]}"; do
+            [[ "$link" =~ ^20[0-9]{2}-[0-9]{2}-[0-9]{2}-[a-z0-9-]+=[A-Za-z0-9]{22}$ ]] || exit 2
+            args+=(--link "$link")
+          done
+          [ "${#args[@]}" -gt 0 ] || exit 2
+          .venv/bin/cm user-playlist --deploy "${args[@]}"

@@ -1,0 +1,659 @@
+{
+  "concert_id": "2027-10-14-glazunov-beethoven",
+  "files": {
+    "research.md": {
+      "source_sha256": "74c59f63b99133db44c30e3c655a467538bbc50112506c3fdcca7259eb7364a9",
+      "blocks": [
+        {
+          "source_sha256": "472f8aa00dbe478a0692769618a8c72a0b7d1b74ce47192ddcb7a06bc8be7ca0",
+          "source": "## 1. 埃内斯库《第一罗马尼亚狂想曲》 · Enescu — Romanian Rhapsody No.1",
+          "text": "## 1. Enescu — Romanian Rhapsody No. 1"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "029da48e99ee950b035eaf31736f93db0a610d3ca6eea5e9c94dce5e3ea3a8fc",
+          "source": "乔治·埃内斯库（George Enescu，１８８１—１９５５）的音乐人生，开始于罗马尼亚乡间。他小时候听见民间乐手合奏，便回家模仿那些声音：用木头和线做小提琴，用木棍敲出扬琴的动静，再用嘴学吹管乐器。后来，这个孩子进入维也纳和巴黎的音乐学院，成为出色的小提琴家、钢琴家、指挥与教师，但他最早认定的身份始终是作曲家。[1]",
+          "text": "George Enescu’s (1881–1955) musical life began in the Romanian countryside. As a child he heard folk ensembles, then imitated their sounds at home: making a violin from wood and string, tapping out a cimbalom with sticks, and mimicking wind instruments with his mouth. He went on to study at the Vienna and Paris conservatoires and became an outstanding violinist, pianist, conductor and teacher, but the identity he first recognised as his own remained that of composer.[1]"
+        },
+        {
+          "source_sha256": "aef3e733e58ef9c622167e6812b75dc016da329db169244b0d0860316909ac6b",
+          "source": "写作《第一罗马尼亚狂想曲》时，埃内斯库还不到二十岁，却已经完成两座音乐之都的专业训练。在巴黎，他向加布里埃尔·福雷（Gabriel Fauré）等人学习作曲；在记忆深处，故乡婚礼、节庆与乡村乐队的旋律仍然鲜活。这首作品把两种经验放在一起：欧洲音乐学院教给他的组织能力，与民间音乐无需解释便能感染人的力量。[1][2]",
+          "text": "Enescu was not yet twenty when he wrote the First Romanian Rhapsody, but had already completed professional training in two musical capitals. In Paris he studied composition with Gabriel Fauré and others, while the tunes of weddings, festivals and village bands remained vivid in his memory. The work combines these experiences: the organisational skills of a European conservatoire and folk music’s power to move people without explanation.[1][2]"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and compositional background"
+        },
+        {
+          "source_sha256": "c55222b4bbdfbc519b82b38a107bcdb353ac63ad49314757c774711fec19a78c",
+          "source": "十九世纪的欧洲音乐厅，越来越愿意听见不同地方的口音。弗朗茨·李斯特（Franz Liszt）的《匈牙利狂想曲》（Hungarian Rhapsodies）提供了一种极有吸引力的方式：把歌唱、舞蹈与炫技串联起来，让音乐听上去像当场生长，却拥有精心安排的起伏。埃内斯库继承了这种狂想曲（rhapsody）的自由感，将它交给一支色彩丰盛的交响乐队。[3]",
+          "text": "Nineteenth-century European concert halls increasingly welcomed regional accents. Franz Liszt’s Hungarian Rhapsodies offered a compelling model: linking song, dance and virtuosity so that music seemed to grow on the spot while following carefully arranged rises and falls. Enescu inherited this rhapsodic freedom and entrusted it to a richly coloured symphony orchestra.[3]"
+        },
+        {
+          "source_sha256": "84a0b9e057e55a38e32a246cf599438d0c85a9c50fd7517ceaf19c905bb26468",
+          "source": "作品写于１９０１年，献给他的巴黎同学、作曲家贝尔纳－路易·克罗塞－斯皮内利（Bernard-Louis Crocé-Spinelli）。１９０３年３月８日，两首《罗马尼亚狂想曲》在布加勒斯特的罗马尼亚雅典娜音乐厅，由埃内斯库亲自指挥首演。第一首迅速赢得听众，后来成为他的代表作。[2]",
+          "text": "Written in 1901, the work was dedicated to his Paris classmate, composer Bernard-Louis Crocé-Spinelli. Enescu conducted the premiere of both Romanian Rhapsodies at Bucharest’s Romanian Athenaeum on 8 March 1903. The First quickly won audiences and became his signature work.[2]"
+        },
+        {
+          "source_sha256": "a17ad695e71cd5b8dbe25768387df8e63155fde9bc4614eb02c3d108b67a9cc9",
+          "source": "这里的“罗马尼亚”，有非常具体的声音来源。当地的职业民间乐手称为拉乌塔里（lăutari），他们在婚礼与各种聚会中演奏，小提琴、单簧管与扬琴常在其中。埃内斯库熟悉的是这种活在人群中的音乐：旋律怎样转弯，节奏怎样让身体开始摇摆，一位乐手怎样把一句话递给另一位。[2]",
+          "text": "“Romanian” here has very specific sonic roots. Local professional folk musicians, known as lăutari, played at weddings and gatherings, often with violin, clarinet and cimbalom. Enescu knew this music as something alive among people: how a melody turns, how a rhythm starts bodies swaying, and how one musician hands a phrase to another.[2]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "be7a0de83f0b873f6d3e0e2cf45a74c32d2a7035198c22f469519b0d2854803a",
+          "source": "埃内斯库的父母曾给他一把只有三根弦的玩具小提琴。孩子觉得他们没有认真对待他的愿望，竟把玩具扔进火里。拿到真正的小提琴后，他用一根弦、一个手指，凭耳朵摸索村里听来的曲调。这个故事让人看见，他对音乐的执着早于技巧：他先有了迫切想发出的声音，才开始寻找能够承载它的乐器。[1]",
+          "text": "Enescu’s parents once gave him a toy violin with only three strings. Feeling that they had not taken his wish seriously, he threw it into the fire. When he received a real violin, he used one string and one finger to find by ear the tunes heard in the village. The story shows an attachment to music that preceded technique: he first had sounds he urgently wanted to make, then sought an instrument to carry them.[1]"
+        },
+        {
+          "source_sha256": "1659e3dfd469b2065d56d46e723d5ae6a94224578fdd365e84ce1d2d854cf463",
+          "source": "《第一罗马尼亚狂想曲》的成功，后来也形成一道耀眼的遮蔽。埃内斯库继续写作更复杂的室内乐、交响乐与歌剧，听众却总惦记这首年轻时的作品。他得到了一张通往世界的名片，也常常被这张名片代表了全部。[2][3]",
+          "text": "The First Romanian Rhapsody’s success later cast a dazzling shadow. Enescu went on to write more complex chamber music, symphonies and opera, yet listeners kept returning to this youthful work. It gave him a calling card to the world, but that card often stood for the whole man.[2][3]"
+        },
+        {
+          "source_sha256": "d59bb4d4c917d9d6aa7085636d357106652dc52b6bde5494acfffd58d41f0d4b",
+          "source": "这层关系，使作品里的欢腾多了一点温柔。今天听见它，可以想象一位年轻音乐家从巴黎回望故乡：那些旋律已被大乐队放大，记忆中的人物却仍保持着各自的声音。",
+          "text": "This relationship lends the music’s rejoicing a touch of tenderness. Hearing it today, imagine a young musician looking back towards home from Paris: a large orchestra has amplified the melodies, while the people in his memory retain their individual voices."
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### The music and how to listen"
+        },
+        {
+          "source_sha256": "dfec637105eaab0c81d22c656b24d21f441666c31214660acc2b277d74ec752b",
+          "source": "开头先听单簧管。它唱出一支与饮酒有关的民间曲调《我有一枚列伊，想拿它喝酒》（Am un leu şi vreau să-l beau），双簧管随后接话。旋律带着闲谈般的松弛，句尾留有余地。随着它再次出现，参与的乐器增加，音乐也渐渐活跃起来。[2]",
+          "text": "Listen first to the clarinet, which sings the drinking tune Am un leu şi vreau să-l beau (“I have a leu and want to drink it away”), answered by the oboe. The melody is relaxed like conversation, leaving room at phrase endings. As it returns, more instruments participate and the music gradually grows livelier.[2]"
+        },
+        {
+          "source_sha256": "b3087ab3f7de3177efb125dc04861b6407c654d3032b6f2da996551ce1284856",
+          "source": "这一刻可以先记住一个简单的听法：留意同一支旋律由谁接手。单簧管的声音圆润，双簧管带着更鲜明的鼻音；当弦乐加入，原本近距离的对话开始铺展。配器（orchestration）在这里就像镜头移动，使一个人的歌唱逐步变成人群的活动。",
+          "text": "Keep one simple listening approach in mind: notice who takes over the same tune. The clarinet is rounded; the oboe has a more pronounced nasal tone. As strings join, the close conversation begins to spread. Orchestration works like a moving camera, gradually turning one person’s song into the activity of a crowd."
+        },
+        {
+          "source_sha256": "1bf8e386ebac886151c82c4bfd4ef4d714d301ee6590e23e7aa9d8d99681ec17",
+          "source": "进入《多布里克的霍拉舞》（Hora lui Dobrică）时，小提琴向上扬起，舞蹈的轮廓立即清楚了。霍拉舞（hora）是一种围成圆圈的舞蹈；两架竖琴伴随弦乐，在交响乐队中唤起传统扬琴的清亮音色。随后出现的瑟尔巴舞（sârbă），又以带附点的节奏改变脚步；在舞曲回返之间，还能听见中提琴独奏接过旋律。[2]",
+          "text": "When Hora lui Dobrică (“Dobrică’s Hora”) arrives, violins sweep upwards and the dance immediately takes shape. A hora is a circle dance; two harps alongside the strings evoke the clear sound of the traditional cimbalom within the symphony orchestra. The following sârbă changes the steps through dotted rhythms, and between returning dances a solo viola also takes up the tune.[2]"
+        },
+        {
+          "source_sha256": "338c1519ef791fadc068cf1cea428873456ef4277fd0f1ff1f7256526219ac4e",
+          "source": "可以把这一大段听成舞池里不断更换领舞的人。曲调反复出现时，注意它的力度、音区与伴奏：熟悉的舞步仍在，周围的热度却不断改变。",
+          "text": "Hear this long stretch as a succession of different dancers leading the floor. When a tune returns, notice its dynamics, register and accompaniment: the familiar steps remain, but the surrounding heat keeps changing."
+        },
+        {
+          "source_sha256": "708ed7545dac1356a31ae317909357ee315b65396830d6a49915e68d099311ba",
+          "source": "较为阴郁的《嫩芽，小小嫩芽》（Mugur-Mugurel）短暂转移了情绪。这个停顿很有分量：欢庆中忽然有人唱起一首带忧思的歌，随后，舞蹈重新把大家拉回去。[2]",
+          "text": "The more sombre Mugur-Mugurel (“Bud, Little Bud”) briefly shifts the mood. This pause matters: someone suddenly sings a thoughtful song amid the celebrations, before the dance draws everyone back in.[2]"
+        },
+        {
+          "source_sha256": "2629628a0b84e99660aa50d605d35a51afd682a96c6017ced64759c2e36f82a6",
+          "source": "后段的《云雀》（Ciocârlia）把音乐推向另一种兴奋。木管的灵巧线条在弦乐的持续运动上方飞翔，乡村的空气仿佛一下子变得明亮。接下来，舞曲的推动越来越强，乐队朝热烈的结尾汇拢。[2]",
+          "text": "Later, Ciocârlia (“The Lark”) brings another kind of excitement. Agile woodwind lines fly above the strings’ continuous motion, as though the country air suddenly brightens. The dances then gather increasing drive and the orchestra converges on an exuberant finish.[2]"
+        },
+        {
+          "source_sha256": "539735f989ed499cd23170c5687f428280db5ae3e930f4403b368e55a6489cdd",
+          "source": "最后几段，可以将注意力从单支旋律移向整体的运动：重音怎样落下，声部怎样接力，越来越密集的声音怎样仍保持舞蹈的弹性。这样的欢腾需要全体乐手共同呼吸，才能让听众感觉到音乐正在飞奔。",
+          "text": "In the last passages, shift attention from individual tunes to overall motion: where accents fall, how parts relay one another, and how an increasingly dense sound preserves the dance’s spring. Such jubilation requires all the players to breathe together for listeners to feel the music racing."
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "dd35767573c37a9fa6aeeb85c8037383f819b418ab649ac43e23ddd5c8934672",
+          "source": "２０２７年１０月１４日，这首作品将为奥克兰爱乐乐团（Auckland Philharmonia）的“Glazunov & Beethoven”音乐会开场，由加博尔·卡利（Gábor Káli）指挥。[4]",
+          "text": "On 14 October 2027, this work opens the Auckland Philharmonia’s Glazunov & Beethoven concert, conducted by Gábor Káli.[4]"
+        },
+        {
+          "source_sha256": "0aa4eee3608f0f07fc073131f8891e30de2df22174bb3cf1936e1d447737a344",
+          "source": "它也为整晚建立了一个值得保留的聆听习惯：在宏大的乐队声音里，寻找具体的人声与地方口音。到最后的柯达伊《孔雀变奏曲》，民歌会再次出现；开场那些旋律不断邀人起舞，终场的那支歌则会带领听众走过更深的情绪。",
+          "text": "It also establishes a habit worth keeping through the evening: finding individual voices and local accents within a large orchestral sound. Folk song returns in Kodály’s concluding Peacock Variations. The opening melodies continually invite us to dance; the final song will lead us through deeper feelings."
+        },
+        {
+          "source_sha256": "39d5d982f44835f203074e495d4afbd6eb50417909c35f03e5d73417eac787bd",
+          "source": "## 2. 格拉祖诺夫《小提琴协奏曲》 · Glazunov — Violin Concerto",
+          "text": "## 2. Glazunov — Violin Concerto"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "8a1578c6d91706d701fefc586f56a466fa6db5e3b383eb907f7e50191cade52c",
+          "source": "亚历山大·格拉祖诺夫（Alexander Glazunov，１８６５—１９３６）十六岁时，第一交响曲便已获得成功。他师从尼古拉·里姆斯基－科萨科夫（Nikolai Rimsky-Korsakov），很早就进入俄罗斯最重要的音乐圈，后来又成为圣彼得堡音乐学院的教授与院长。[5]",
+          "text": "Alexander Glazunov (1865–1936) achieved success with his First Symphony at sixteen. A pupil of Nikolai Rimsky-Korsakov, he entered Russia’s leading musical circles early and later became professor and director of the St Petersburg Conservatory.[5]"
+        },
+        {
+          "source_sha256": "d2604454be86bda36c4ae65bc5855529c0e6bbfffd995942151ad3f74fda8a88",
+          "source": "他的成长连接了俄罗斯民族乐派与欧洲浪漫主义传统。鲜明的管弦乐色彩、宽广的歌唱性旋律，以及严密的写作技巧，在他手中能够自然结合。１９０４年写作《小提琴协奏曲》（Violin Concerto）时，他已是声望稳固的成熟作曲家；芭蕾舞剧与交响乐的经验，也让他懂得如何在大篇幅中安排优雅、激动与舞蹈的轻盈。[5][6]",
+          "text": "His development connected Russian nationalism with the European Romantic tradition. Vivid orchestral colour, broad singing melodies and rigorous technique combine naturally in his hands. By the Violin Concerto of 1904, he was an established, mature composer. Experience in ballet and symphonic music had taught him to arrange elegance, excitement and the lightness of dance across a large span.[5][6]"
+        },
+        {
+          "source_sha256": "6a50541b59866ed147947476e668c30c1119f6a5833ad3a14ac4267b5fbc8fab",
+          "source": "这首Ａ小调协奏曲，作品８２，集中呈现了他的长处：旋律拥有温暖而略带忧郁的色泽，独奏技巧耀眼，整体却始终流动，没有因展示技巧而失去方向。[7][8]",
+          "text": "This A minor concerto, Op. 82, concentrates his strengths: the melodies have a warm, slightly melancholy colour, the solo technique dazzles, yet the whole keeps flowing without losing direction to display.[7][8]"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and compositional background"
+        },
+        {
+          "source_sha256": "e34708409157bda158040bb47a1b7ac31ea43b727e7f0187878e3b807f7f0b1b",
+          "source": "协奏曲的一部分写于圣彼得堡，另一部分写于格拉祖诺夫在奥泽尔基的夏居。森林与湖泊环绕的环境，与作品中舒展的抒情气息颇为相称。１９０５年，作品在圣彼得堡由作曲家指挥首演，独奏者是它的受献者、小提琴家兼教育家利奥波德·奥尔（Leopold Auer）。[7]",
+          "text": "Parts of the concerto were written in St Petersburg and parts at Glazunov’s summer home in Ozerki. The surrounding forests and lakes suit its expansive lyricism. The composer conducted the premiere in St Petersburg in 1905, with its dedicatee, violinist and teacher Leopold Auer, as soloist.[7]"
+        },
+        {
+          "source_sha256": "16d9cd2b9ebd44e34ea48a95245e4dad5c25e878480698e7ff412b2dcd0ce064",
+          "source": "奥尔代表着一个极有影响力的演奏传统。他的小提琴教学后来培养出许多重要演奏家，而这首协奏曲很快也由他的学生传播出去：十四岁的米沙·埃尔曼（Mischa Elman）在首演同年把作品带到俄罗斯以外，帮助它建立国际声誉。[7]",
+          "text": "Auer represented a highly influential performing tradition. His teaching produced many important violinists, and his pupils soon spread the concerto: fourteen-year-old Mischa Elman took it beyond Russia in the year of the premiere, helping establish its international reputation.[7]"
+        },
+        {
+          "source_sha256": "b452baa0d8e79a9737150bcba94167d510f5ac49831019eee35aa5c7ddaa24b0",
+          "source": "作品诞生的时期，俄罗斯社会正在剧烈震荡。１９０５年，里姆斯基－科萨科夫因支持学生而被音乐学院解职；格拉祖诺夫也支持要求恢复其教职的行动，并在这一年承担学院领导工作。此后，他长期维护这所学校的教学与独立性。[6]",
+          "text": "Russian society was undergoing violent upheaval when the work appeared. In 1905, Rimsky-Korsakov was dismissed from the conservatory for supporting students; Glazunov backed efforts to reinstate him and took on leadership of the institution that year. He subsequently spent many years protecting its teaching and independence.[6]"
+        },
+        {
+          "source_sha256": "fb0f15bc987ffec9f489c8f84cab3380fbf58faa2b8a6b89665526e682ea7637",
+          "source": "了解这个背景，再听协奏曲的从容，会感觉其中的秩序格外珍贵：每次情绪升高，都有人接住它；每次旋律回归，都能重新找到歌唱的重心。",
+          "text": "Knowing this background makes the concerto’s composure feel especially precious: every rising emotion is held, and every returning melody rediscovers the centre of its singing."
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "54cf6db86cd262961d36cb934a35e557c2eb482dbbbe75b589b2dad2a5360d2d",
+          "source": "格拉祖诺夫的记忆力，曾帮助另一位作曲家的音乐免于失落。亚历山大·鲍罗丁（Alexander Borodin）去世后，歌剧《伊戈尔王子》（Prince Igor）留下未完成的部分。格拉祖诺夫参与整理与完成工作，并凭记忆重建了曾听鲍罗丁在钢琴上弹过的序曲。[6]",
+          "text": "Glazunov’s memory once helped save another composer’s music from loss. Alexander Borodin left parts of Prince Igor unfinished at his death. Glazunov helped organise and complete the opera, reconstructing the overture from memory after hearing Borodin play it on the piano.[6]"
+        },
+        {
+          "source_sha256": "ce76f43aff9873151da1524ff6ea313da9313135e2c5b5386fffc058f3059677",
+          "source": "这样的能力，意味着音乐在他脑中能够保持很长的生命。他不仅记得一支好听的曲调，还能记住它如何接续、展开，怎样走向结尾。听这首协奏曲时，也可以留意这种长线条的组织：不同速度与情绪之间，总有一条旋律记忆牵着听众前行。",
+          "text": "Such an ability meant music could remain alive in his mind for a long time. He remembered more than an attractive tune: how it continued, developed and reached its ending. Listen for this long-range organisation in the concerto too: a thread of melodic memory always leads us between different tempi and feelings."
+        },
+        {
+          "source_sha256": "79adfdb1e1b649783a842d70ea18535e0bed48fc8552936ecd3810c2e38f926a",
+          "source": "另一件有意思的事，是作品的华彩乐段（cadenza）由格拉祖诺夫自己写成。乐队退去，独奏者单独面对听众，但这一段仍承担着结构任务：它把此前的音乐收拢，再把通向终曲的门打开。英国音乐评论家汉斯·凯勒（Hans Keller）尤其赞赏这首协奏曲对小提琴特性的理解，认为它具有极出色的乐器写作。[7]",
+          "text": "Another interesting point is that Glazunov wrote the cadenza himself. The orchestra withdraws and the soloist faces the audience alone, yet this passage still has a structural role: gathering the preceding music and opening the door to the finale. British critic Hans Keller particularly admired the concerto’s understanding of the violin, considering its instrumental writing exceptional.[7]"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### The music and how to listen"
+        },
+        {
+          "source_sha256": "333c15f42efe9464e005fc48f949eeadf3b1beefd83102259c75e22b33124d68",
+          "source": "最容易抓住的，是三个连续相接的速度区域：中板（Moderato）、行板（Andante）与快板（Allegro）。它们之间没有供听众重新坐好的间歇；尤其前两个区域彼此嵌合，开头的主题会在慢段之后回来。[7][8]",
+          "text": "The easiest outline to grasp is three connected tempo regions: Moderato, Andante and Allegro. There are no breaks for listeners to settle themselves again; the first two regions interlock especially closely, and the opening theme returns after the slow section.[7][8]"
+        },
+        {
+          "source_sha256": "5a1041fc0317748fb10dadb86f0f8e3663c03ad551c6ee85264abf045a9a8ce2",
+          "source": "开头听小提琴如何歌唱。旋律带有半音的细微曲折，木管的重复音型在下面维持轻轻的脉搏。独奏声部既能展开宽阔的长句，又会把情绪藏进一个音的转弯里。可以留意句子的末端：音色如何收细，下一口气何时开始。[8]",
+          "text": "Hear how the violin sings at the opening. Subtle chromatic turns shape the melody, while repeated woodwind figures keep a gentle pulse beneath. The solo can unfold broad phrases or hide emotion in the turn of a single note. Notice phrase endings: how the tone narrows and when the next breath begins.[8]"
+        },
+        {
+          "source_sha256": "42367b96b322a0e53b31fc90ef71d866f5cef608d5bcf09d20dd09f4cd2928bb",
+          "source": "行板让空间渐渐打开。竖琴与圆号的加入，使音乐得到一种柔和、温润的光泽，小提琴的旋律也更为安静。这里适合暂时放下“协奏曲就是独奏者与乐队竞赛”的期待，听它们怎样共同托住一句长长的歌。[7]",
+          "text": "The Andante gradually opens the space. Harp and horns add a soft, warm glow, and the violin melody grows quieter. Set aside for a moment the expectation of a concerto as a contest between soloist and orchestra; hear how they jointly support one long song.[7]"
+        },
+        {
+          "source_sha256": "f171186b55a908bd6066a9a98269499927c6ab489d99e7c70f8606d4ee89944f",
+          "source": "慢段内部仍会出现更激动的运动，随后，开头的材料回返。这个回返值得辨认：同样的旋律，在听过中间的抒情段落后，已经带上新的情绪。音乐让人产生一种经过远行、重新看见旧景的感觉。[7][8]",
+          "text": "More agitated motion still enters the slow section, before the opening material returns. Recognise this return: after the intervening lyricism, the same tune carries new feeling. The music suggests seeing a familiar scene again after a long journey.[7][8]"
+        },
+        {
+          "source_sha256": "58857d288cfef60fa4be5a76eebc4aa3b76967c49c02f56e06300d85f971e2fa",
+          "source": "到了华彩乐段，听小提琴如何让一个声部产生丰富的层次。和弦、快速音群与旋律相互穿插，独奏者需要同时保持清晰与方向感。技巧最动人的地方，是听众仍能感觉到一句话正在继续。",
+          "text": "In the cadenza, hear how the violin makes rich layers out of a single part. Chords, fast note clusters and melody interweave; the soloist must preserve clarity and direction together. The most affecting virtuosity lets us feel that a sentence is still continuing."
+        },
+        {
+          "source_sha256": "ad177de95b2960c36f50f911338a4f86e0c6fa70704ff751fc570430593fcc7c",
+          "source": "随后，小号宣布终段的主旋律。它带着狩猎号角般的明亮轮廓，整个音乐的身体姿态都改变了：前面是歌唱，此处开始跃动。终段采用回旋曲（rondo）的方式，醒目的主题不断归来，其间穿插轻巧与更质朴的舞蹈性材料。[7][8]",
+          "text": "The trumpet then announces the final section’s principal melody. Its bright, hunting-call outline changes the music’s whole bodily posture: singing gives way to leaping. This concluding section uses rondo form, with the striking theme repeatedly returning between light and more rustic dance material.[7][8]"
+        },
+        {
+          "source_sha256": "8a1bc932d4882c783ab697c50b0c58ff3050f89307bdf8cf46e8ca4334a7ab71",
+          "source": "这里可以同时听两个层面。上面，小提琴的快速音符闪耀；下面，乐队让舞步保持稳定。越到结尾，两者的配合越重要：飞快的动作必须拥有弹性，辉煌的音响也需要保留旋律的笑意。",
+          "text": "Listen on two levels here. Above, the violin’s rapid notes glitter; below, the orchestra steadies the dance. Their coordination grows more important towards the close: fast actions need spring, and brilliant sound must retain the melody’s smile."
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "e186a92da85c984964d327bc77dd147d56465a79aa1a993536e3d4c77a3bea9f",
+          "source": "西蒙娜·拉姆斯马（Simone Lamsma）将在这场音乐会完成她与奥克兰爱乐乐团的首次合作。[4] 同一乐季，墨尔本交响乐团也安排她演奏这首协奏曲，使它成为此次大洋洲演出行程中的一个鲜明主题。[10]",
+          "text": "Simone Lamsma makes her Auckland Philharmonia debut at this concert.[4] The Melbourne Symphony Orchestra has also programmed her in the same concerto that season, making it a distinctive thread in this Australasian visit.[10]"
+        },
+        {
+          "source_sha256": "9ad6880425867d99fc2333193dcb84e5e687b4a6680dfbcff1244f48c1874b6c",
+          "source": "拉姆斯马在访谈中说过，她首先把自己看作音乐家，而小提琴是她的声音，因为它如此接近人声。[9] 这句话恰好提供了进入格拉祖诺夫的钥匙：先听独奏如何说话，再听它如何飞翔。放在埃内斯库之后，这首协奏曲让舞蹈的热度收束为一个人的歌唱，随后又在明亮的终段里重新展开。",
+          "text": "Lamsma has said in interview that she sees herself first as a musician, with the violin as her voice because it is so close to the human voice.[9] This offers an apt key to Glazunov: first hear the solo speak, then hear it fly. After Enescu, the concerto concentrates the dance’s heat into one person’s singing, before opening it out again in the bright finale."
+        },
+        {
+          "source_sha256": "6565607a8517caa89fe12aed603a0efe1800b16b5ce2451adf069f0be9d88bca",
+          "source": "## 3. 贝多芬《莱奥诺拉》第二序曲 · Beethoven — Leonore Overture No.2",
+          "text": "## 3. Beethoven — Leonore Overture No. 2"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "8e8dd20aaf578c3580a5910628e268f2ef8a748e8d47a5519125a3ff987409fc",
+          "source": "路德维希·范·贝多芬（Ludwig van Beethoven，１７７０—１８２７）写作这首序曲时，正处于创作的强劲上升期。《英雄交响曲》（Eroica）已经开启新的尺度，钢琴奏鸣曲与交响乐也不断扩大情绪和结构的边界；与此同时，日益严重的听力问题正在改变他的生活。[11][14]",
+          "text": "Ludwig van Beethoven (1770–1827) was in a powerful creative ascent when he wrote this overture. Eroica had opened a new scale, and piano sonatas and symphonies kept expanding emotional and structural boundaries; meanwhile worsening hearing was changing his life.[11][14]"
+        },
+        {
+          "source_sha256": "0e92990966e1b31b360445b08100bbcb08f90f68e28801d7dda26c16c8aa0112",
+          "source": "歌剧给了他一个特别直接的题材：一个人被不公正地关进监狱，另一个人冒险去救他。贝多芬一生只完成一部歌剧，却为它写下四首序曲。本场的《莱奥诺拉》第二序曲（Leonore Overture No.2），是其中最早写成的一首，也是１８０５年初版歌剧演出时使用的序曲。[11]",
+          "text": "Opera gave him an especially direct subject: one person unjustly imprisoned and another risking everything to save him. Beethoven completed only one opera, yet wrote four overtures for it. This concert’s Leonore Overture No. 2 was the earliest composed and accompanied the opera’s first version in 1805.[11]"
+        },
+        {
+          "source_sha256": "598afce0717a52ae7e888f703001c8fe06d5e964b9f31ca9cb534a4518b5b100",
+          "source": "这个“第二”容易令人误会。沿用至今的编号，在贝多芬去世后形成，并不代表创作顺序。听它时，我们面对的是这场音乐戏剧最初的一次重大尝试。[11]",
+          "text": "The “No. 2” can mislead. The numbering still used today arose after Beethoven’s death and does not indicate order of composition. We are hearing the first major attempt at this musical drama.[11]"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and compositional background"
+        },
+        {
+          "source_sha256": "a39c382d56e7c244701e8c8bb2a496a328467b03077c093885c8310a6c603356",
+          "source": "歌剧的故事围绕莱奥诺拉（Leonore）展开。她的丈夫弗洛雷斯坦（Florestan）遭到秘密囚禁，生命受到威胁；她化装成名叫费德里奥（Fidelio）的青年，进入监狱寻找他。作品把夫妻之间的忠诚，推向反抗暴政与拯救生命的行动。[12][13]",
+          "text": "The opera centres on Leonore. Her husband Florestan is secretly imprisoned and his life is threatened; disguised as a young man called Fidelio, she enters the prison to find him. The work turns marital fidelity into action against tyranny and in defence of life.[12][13]"
+        },
+        {
+          "source_sha256": "d00760a924f39f0d98cd78041642b7215858f15de93baad3e829656ebf948c4d",
+          "source": "剧本来自法国革命时代流行的营救题材。贝多芬完成初版后，演出先受到审查阻碍，获准上演时，维也纳又已被拿破仑军队占领。１８０５年１１月２０日的首演，面对的是一个被战争改变了的城市：不少原来的观众离开，剧院里坐着许多法国军人，作品没有取得成功。[12]",
+          "text": "The libretto draws on the rescue stories popular during the French Revolutionary era. After Beethoven completed the first version, censorship initially blocked performances. By the time permission came, Napoleon’s army had occupied Vienna. The premiere on 20 November 1805 faced a city changed by war: many usual audience members had left, and numerous French soldiers occupied the theatre. The work was unsuccessful.[12]"
+        },
+        {
+          "source_sha256": "f2061207bab28043dcd1c2b2c2f783e3c4f6f875bd71eb797661c0af3f3507f7",
+          "source": "这一处境与歌剧的主题形成尖锐的相遇。舞台上，一个被压迫的人等待获救；剧院外，现实中的权力正在重新安排城市生活。贝多芬随后继续修改歌剧，１８０６年写出《莱奥诺拉》第三序曲，１８１４年再为最终版本写作《费德里奥序曲》（Fidelio Overture）。[11][12]",
+          "text": "This situation met the opera’s subject with sharp irony. Onstage an oppressed man awaited rescue; outside, real power was rearranging city life. Beethoven continued revising the opera, writing Leonore No. 3 in 1806 and the Fidelio Overture for its final version in 1814.[11][12]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "54e86b59d3f6d2ce2168d9393050f9038af085cc8c3a3fd29f054d4bcd238e18",
+          "source": "贝多芬写第二序曲时，并没有早早交出一切。他在给剧本作者的信中表示，打算把序曲留到排练期间完成；又安慰演出负责人，不必为此担心，真有需要，翌日也能做好。信里有一种熟悉的张力：外面的人正在催促，一位作曲家却还要让音乐在头脑里继续成形。[11]",
+          "text": "Beethoven did not deliver everything early when writing the Second Overture. In a letter to his librettist he said he intended to finish it during rehearsals, reassuring the production organiser that there was no need to worry: if necessary, he could do it by the next day. The letter has a familiar tension—others urge haste while the composer still needs to let the music take shape in his head.[11]"
+        },
+        {
+          "source_sha256": "16ce7ba083ab04c5c059e0422b4887bd3ebce1c8c3a2e0bee2f39c934c2aea30",
+          "source": "第二序曲被新作替代后，在贝多芬生前没有再得到演出。直到１８４０年，费利克斯·门德尔松（Felix Mendelssohn）在莱比锡指挥三首《莱奥诺拉》序曲，它才重新响起；１８４２年，乐谱首次出版。[11]",
+          "text": "After being replaced, the Second Overture was not performed again in Beethoven’s lifetime. It sounded again only in 1840, when Felix Mendelssohn conducted all three Leonore overtures in Leipzig; the score was first published in 1842.[11]"
+        },
+        {
+          "source_sha256": "7cdb2247319b596bd1ed5ec80486d17c822e0231131886c494d1501a4daa31df",
+          "source": "这使今天的聆听多了一种亲近感。我们能听见贝多芬尚未把这场戏剧重新整理之前的强烈构想：音乐推进得急切，有些转折直接听命于故事的冲击。第二序曲保存了这种鲜明的戏剧脉搏，而第三序曲后来让同一构想获得更完整的交响性展开。[13][14]",
+          "text": "This lends today’s listening a particular intimacy. We hear Beethoven’s powerful conception before he reorganised the drama: urgent progress and turns responding directly to the story’s impact. No. 2 preserves this vivid dramatic pulse, while No. 3 later gave the same conception a fuller symphonic development.[13][14]"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### The music and how to listen"
+        },
+        {
+          "source_sha256": "27d74b4a603da100a4af596b78a173afa65c977110d52d3ac421d404133e98d4",
+          "source": "开头的慢引子，首先改变了音乐厅里的空气。下行的音型、阴暗的和声与低处的声音，把人带向监狱深处。这里值得听声音的重心怎样下降：光线仿佛被一点点收走，空间变得狭窄。[13]",
+          "text": "The slow introduction first changes the hall’s atmosphere. Descending figures, dark harmony and low sounds lead deep into the prison. Hear the sound’s centre of gravity sink: light seems gradually withdrawn, and space narrows.[13]"
+        },
+        {
+          "source_sha256": "72829fc55653a9dc1bfd521134ae68736c4919d16b039fce5541a0b488a8bfbc",
+          "source": "接着出现的旋律，来自弗洛雷斯坦的咏叹调《在我生命的春日》（In des Lebens Frühlingstagen）。歌剧中，他在囚禁与痛苦里回想往日；序曲让乐器先唱出这份记忆。即使没有歌声，也能听见旋律里向外伸展的愿望。[13]",
+          "text": "The melody that follows comes from Florestan’s aria In des Lebens Frühlingstagen (“In the springtime of my life”). In the opera he recalls the past amid imprisonment and suffering; the overture lets instruments sing that memory first. Even without a voice, the melody conveys a wish to reach outwards.[13]"
+        },
+        {
+          "source_sha256": "37eec255c4aa760c1e37c16a3a7b9a5af6954d13bb90b348a39e9407a168f14a",
+          "source": "进入快板后，弦乐的运动带来强烈的行动感。乐队不断推动、积聚，原本静止的困境变成必须突破的局面。这里可以留意贝多芬怎样利用力度的突变与节奏的坚持：音乐不只描述紧张，还让身体亲自感受到紧张。",
+          "text": "In the Allegro, string movement brings a powerful sense of action. The orchestra drives and accumulates energy, turning a static predicament into a situation that must be broken through. Notice Beethoven’s sudden changes of dynamics and persistent rhythm: the music makes the body feel tension as well as describing it."
+        },
+        {
+          "source_sha256": "0ced8e03f3ca13dfe1f9081953a8f496ec08bf0fd6238082a1c5c255f46aaa14",
+          "source": "整首序曲最关键的声音，是远处的小号信号。它在歌剧中宣布大臣到来，意味着秘密囚禁将受到揭露，杀害囚徒的计划也将被阻止。序曲保留了这两次信号，让救援从音乐空间之外进入。[12][14]",
+          "text": "The crucial sound is a distant trumpet signal. In the opera it announces the minister’s arrival: the secret imprisonment will be exposed and the plot to kill the prisoner stopped. The overture retains both signals, bringing rescue into the music from beyond its own space.[12][14]"
+        },
+        {
+          "source_sha256": "ed3a00cf7847cc13ed99afbb4acff66aac56f7ca7c3dfefca42373223b9b1c2e",
+          "source": "听到这里，可以暂时把注意力放在距离上。小号仿佛来自另一个地方，带来此刻乐队内部无法自行产生的消息。此前累积的压力因此改变性质：听众开始等待，等待那个声音是否真的能够打开局面。",
+          "text": "Focus on distance here. The trumpet seems to come from elsewhere, bringing news the orchestra cannot generate from within. The accumulated pressure changes in nature: we begin waiting to learn whether this sound really can open a way out."
+        },
+        {
+          "source_sha256": "d3d2255d68100823f6cf7c5d28df63bf90dbe3cec2c572977d4148b00d490ba4",
+          "source": "第二序曲的结构，也在这里显出它的独特性。奏鸣曲式（sonata form）通常会让开头呈示的重要材料，在发展之后较完整地回来；这首序曲却没有以那样的再现完成对称布局。两次小号信号将音乐带向过渡与尾声，戏剧的解决直接决定了后续方向。[14]",
+          "text": "The Second Overture’s distinctive structure emerges here too. Sonata form usually brings important opening material back fairly completely after development; this overture does not achieve symmetry through that kind of recapitulation. The two trumpet signals lead into transition and coda, with the dramatic resolution directly determining what follows.[14]"
+        },
+        {
+          "source_sha256": "879a315034eb7d9813a76d16a30dcf71f7810b840a4dfd5e98069b26a9bebfd1",
+          "source": "最后的加速与明亮收束，因此拥有超出“热闹结尾”的重量。可以回想开头那片低暗的空间，再听此刻的音乐如何扩展、奔涌。自由在这里有可听见的形状：身体终于能够行动，声音终于能够充分展开。",
+          "text": "The final acceleration and bright conclusion therefore carry more weight than a lively ending alone. Recall the opening’s low, dark space, then hear the music expand and surge. Freedom has an audible shape: bodies can finally act and sounds can fully unfold."
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "8f5d6184980989e29f364142b13dd4b202ecfd6ad4bdde339afbf77806be2bc0",
+          "source": "本场演奏的是第二序曲。[4] 它让听众接近１８０５年的贝多芬：一位正在为自己的第一部歌剧寻找声音、让器乐承担整场营救戏剧的作曲家。",
+          "text": "This concert performs the Second Overture.[4] It brings us close to Beethoven in 1805: a composer searching for a voice for his first opera, making instrumental music carry an entire rescue drama."
+        },
+        {
+          "source_sha256": "2f90e3ed8ee0eb40e8fc6bb45811ad4bdd6b76b8f31abd2e28d8bc080a938120",
+          "source": "卡利长期活跃于歌剧院，曾指挥莫扎特（Wolfgang Amadeus Mozart）、威尔第（Giuseppe Verdi）与巴托克（Béla Bartók）等人的舞台作品。[15] 这样的经验为这首序曲提供了值得期待的角度：如何让每一次转折都像戏剧行动，如何让远处的信号真正改变眼前的世界。随后《孔雀变奏曲》里的囚徒与自由意象，也会接续这一主题。",
+          "text": "Káli has extensive opera-house experience, conducting stage works by Wolfgang Amadeus Mozart, Giuseppe Verdi and Béla Bartók, among others.[15] That experience promises an engaging angle on this overture: making each turn a dramatic action and allowing a distant signal truly to change the world before us. Images of prisoners and freedom in the following Peacock Variations continue the theme."
+        },
+        {
+          "source_sha256": "45d3fa851f83ea9419576befda82d72bfbe2881d11bcf098c9ca6276acc77f64",
+          "source": "## 4. 柯达伊《孔雀变奏曲》 · Kodály — Peacock Variations",
+          "text": "## 4. Kodály — Peacock Variations"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "2fb737e357887f8846892203fc3da072b0d149948193ed0f8d8fe822cecbcd8a",
+          "source": "佐尔坦·柯达伊（Zoltán Kodály，１８８２—１９６７）把作曲、民歌研究与音乐教育结合成一生的工作。他在布达佩斯同时学习音乐与人文学科，１９０５年开始采集民歌，并与巴托克建立了长期的友谊与研究合作。翌年，他以匈牙利民歌的诗节结构完成博士论文。[16]",
+          "text": "Zoltán Kodály (1882–1967) combined composition, folk-song research and music education in his life’s work. He studied music and humanities in Budapest, began collecting folk songs in 1905, and formed a lasting friendship and research partnership with Bartók. The following year he completed his doctorate on the stanzaic structure of Hungarian folk song.[16]"
+        },
+        {
+          "source_sha256": "bbc3f298beb342e475ac98388e2566baf862f9a8649b5fc7e1a87e32ef4e563b",
+          "source": "这些田野工作，逐渐成为他音乐思考的基础。一首歌怎样被人记住，旋律如何随演唱者改变，语言的节奏怎样进入声音，都关系到作曲能够从哪里生长。[16][18]",
+          "text": "This fieldwork gradually became the basis of his musical thinking. How a song is remembered, how its melody changes from singer to singer, and how language’s rhythm enters sound all concern the ground from which composition grows.[16][18]"
+        },
+        {
+          "source_sha256": "9ad674f280b8b98740a2d340a22864d914ca16a35282b9a8a799e41fa38c7706",
+          "source": "写作《孔雀变奏曲》（Peacock Variations）时，柯达伊已五十多岁，是具有国际声望的成熟作曲家。他让一支古老民歌进入现代交响乐队，也让几十年的研究、歌唱经验与个人表达，在同一部作品里汇合。[16][19]",
+          "text": "By the Peacock Variations, Kodály was in his fifties and a mature composer of international standing. He brought an old folk song into the modern symphony orchestra, uniting decades of research, singing experience and personal expression in one work.[16][19]"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and compositional background"
+        },
+        {
+          "source_sha256": "2379941ed175a0b901fd1c603b81458bdcbd48d17ce499b54640ddf1a8fe9a76",
+          "source": "作品写于１９３８—１９３９年，受阿姆斯特丹皇家音乐厅管弦乐团（Concertgebouw Orchestra）委约，１９３９年１１月２３日由威廉·门格尔贝格（Willem Mengelberg）指挥首演。第二次世界大战已经爆发，这支带着自由寓意的民歌，就在这样的欧洲响起。[16][18][19]",
+          "text": "Written in 1938–1939 on commission from Amsterdam’s Concertgebouw Orchestra, it was premiered under Willem Mengelberg on 23 November 1939. The Second World War had already begun: this song carrying an image of freedom sounded in that Europe.[16][18][19]"
+        },
+        {
+          "source_sha256": "cbc1d10e811becfa605ac1264079c6e7e95501df9b276d977ff33d43e2515d6c",
+          "source": "它的主题来自《孔雀飞起来了》（Fölszállott a páva）。歌里的孔雀飞向监牢，为受苦的囚徒带来获救的希望。１９０７年，诗人安德烈·阿迪（Endre Ady）曾据此写诗，让孔雀成为变革与自由的象征；柯达伊又在１９３７年将阿迪的诗写成男声合唱，随后继续在管弦乐中发展这份构想。[17]",
+          "text": "The theme comes from Fölszállott a páva (“The Peacock Has Flown Up”). Its peacock flies towards a prison, bringing suffering prisoners hope of rescue. In 1907, Endre Ady based a poem on it, making the bird a symbol of change and freedom. Kodály set Ady’s poem for male chorus in 1937 and then developed the idea further in the orchestra.[17]"
+        },
+        {
+          "source_sha256": "5e5b90bb397ea4bcb5ec3bb045ca6fdeb1a181bda2f3741fa2c2a822ff4e6717",
+          "source": "了解这层背景，再听作品丰富的色彩，会发现其中承载着很深的情绪。那支歌可以变得轻盈，也可以变得沉重；它经过许多不同的处境，始终保存着同一个朝向。",
+          "text": "Knowing this background reveals the deep feeling borne by the rich colours. The song can grow light or heavy; passing through many circumstances, it always preserves the same direction."
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "ec337a72d22e4abb0b682f86512fcd264736c9a951908fa8febf43a8f1f500a6",
+          "source": "阿迪写诗时，这首民歌广为人知的主要是歌词，旋律后来才进入研究者的视野。它呈现了古老匈牙利民歌的典型特征：五声音阶（pentatonic scale），以及后半段把前半段旋律移低五度的结构。寥寥几个音，形成了简洁而耐人寻味的回声。[17]",
+          "text": "When Ady wrote his poem, the folk song was widely known mainly through its words; researchers encountered its melody later. It shows typical features of old Hungarian folk song: a pentatonic scale and a structure in which the second half repeats the first half’s melody a fifth lower. A handful of notes forms a simple but thought-provoking echo.[17]"
+        },
+        {
+          "source_sha256": "fa3e93e6d174cc51a6fc1da2a211930ecfa853e65386b4ef6242b46fe2c39755",
+          "source": "这份简洁，为变奏提供了广阔空间。柯达伊曾在作品前言中解释，民间音乐本身就在不断变奏：旋律从彼此生长出来，通过细微变化流传。作曲家处理民歌时，延续的正是这种生命方式。[18]",
+          "text": "That simplicity offers wide scope for variation. In his preface, Kodály explained that folk music itself continually varies: melodies grow from one another and circulate through subtle changes. Composers working with folk song continue precisely this way of living.[18]"
+        },
+        {
+          "source_sha256": "5843cae0acf9e750410384562d7f07822bb20152d1b48bcdddae86f134889b85",
+          "source": "还有一个很动人的发现：同类旋律既能以接近说话、自由伸缩的节奏演唱，也能以规整节拍成为舞曲。柯达伊在作品中反复转换这两种状态，让一支歌时而像独自诉说，时而像人群共同迈步。变化的种子，本来就藏在民歌里。[17]",
+          "text": "Another moving discovery is that related melodies can be sung in a free, speech-like rhythm or become dances in regular metre. Kodály repeatedly shifts between these states, making one song sound now like solitary speech, now like people stepping together. The seeds of change were already inside the folk song.[17]"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### The music and how to listen"
+        },
+        {
+          "source_sha256": "15dd216f7187a6ac349440e365bb1d9e8348c1eeb3304599a394a6f5913a5fc1",
+          "source": "全曲由引子、主题、十六个变奏与终曲组成。第一次听，可以先记住主题下行的轮廓，再留意它怎样改变速度、音色与重量。即使某一段难以立刻辨认原曲，也仍能追踪音乐整体的情绪走向。[17][18]",
+          "text": "The work comprises an introduction, theme, sixteen variations and finale. On first hearing, remember the theme’s descending outline, then notice its changes of tempo, timbre and weight. Even when the original tune is hard to identify immediately, the overall emotional direction remains traceable.[17][18]"
+        },
+        {
+          "source_sha256": "8859f2f708d3192f8b97efb7d52463f011526faa1639824dd5dc6bfadea6863b",
+          "source": "开头，低音弦乐先铺出幽深的背景，随后双簧管呈示民歌。旋律的五声音阶，使它带有一种开阔、古朴的气息；后半句向下移位，又像远处的人回应了前一句。可以听这份回声怎样在不同音区延续。[17]",
+          "text": "Lower strings first lay out a deep, shadowy background, then the oboe presents the folk song. Its pentatonic melody gives it an open, archaic air; the downward shift in the second phrase resembles a distant reply to the first. Hear this echo continue through different registers.[17]"
+        },
+        {
+          "source_sha256": "d84369ac0c245d6e768aa4b34a08ce3f8037e5352f1cd15d4c94405a4f8625ef",
+          "source": "随着变奏展开，旋律开始获得不同的身体。舞蹈性的段落让节拍更有弹性，抒情性的段落则允许句子舒展。这里最值得追踪的，是同一组音如何产生新的语气：重音换一个位置，伴奏改变运动，熟悉的轮廓便会显出另一种性格。[17]",
+          "text": "As the variations unfold, the melody acquires different bodies. Dance passages make the beat more springy; lyrical ones let phrases expand. Follow especially how the same notes produce a new tone of voice: a shifted accent or changed accompanying motion reveals another character in the familiar outline.[17]"
+        },
+        {
+          "source_sha256": "2f065529324a878f89ed0962cf8e6cbb5c80d90c9c97b3cafeda1347c5b56819",
+          "source": "从第十一变奏起，音乐明显向更深的情绪移动。英国管（cor anglais）的独奏带着暗哑、温厚的色泽；第十二变奏中，持续重复的不协和和弦与长号的声音加重了压力；第十三变奏转为葬礼进行曲（marcia funebre），脚步变得沉重。[18]",
+          "text": "From Variation 11, the music moves clearly towards deeper feelings. The cor anglais solo has a dark, mellow colour; in Variation 12, repeated dissonant chords and trombones increase the pressure; Variation 13 becomes a marcia funebre, with heavy steps.[18]"
+        },
+        {
+          "source_sha256": "32b6e19dc0f8d6f1c6c8e79ca870bc241b3cf2a6610d628c605d13fc4647bc49",
+          "source": "这一连串变化，让开头的民歌承受了新的重量。听到这里，可以回想它最初那份平静：同一支旋律如今被不同的和声与音色包围，仿佛终于说出了原来藏在歌里的苦难。",
+          "text": "These successive changes place new weight on the original song. Recall its first calmness: now surrounded by different harmonies and timbres, the same melody seems finally to express the suffering concealed within it."
+        },
+        {
+          "source_sha256": "531ad894fbab14dc8e15271e27afd4890e2f161c2ad27f66a7ea625721e413d4",
+          "source": "第十四变奏是一个特别值得等候的段落。弦乐形成辽阔的背景，长笛、短笛与单簧管的鸟鸣般线条先后出现，逐渐交织成近乎自由华彩的声音。细小、灵巧的音符，在此前沉重的音乐之后，带来格外鲜明的空间感。[18]",
+          "text": "Variation 14 is particularly worth awaiting. Strings form a broad background, while birdlike flute, piccolo and clarinet lines appear in succession, gradually interweaving into something almost like a free cadenza. After the heavy music, these tiny, agile notes bring an especially vivid sense of space.[18]"
+        },
+        {
+          "source_sha256": "cbb8aa63f3741250632310e69fcb1df3af602f82b7cbb5665dae7c257878cd9a",
+          "source": "这里的画面很容易留在记忆里：囚禁使人的身体无法移动，鸟却能够穿过天空。木管的轻盈因此具有情感上的分量，它让音乐重新看见远方。",
+          "text": "The image stays readily in the mind: imprisonment prevents the human body from moving, while a bird can cross the sky. The woodwinds’ lightness thus has emotional weight, allowing the music to see into the distance again."
+        },
+        {
+          "source_sha256": "2441ddf78c31d63419e397e33b4d8193f2cf1cfe6f8e9b9f24cd80299bd1b939",
+          "source": "到了终曲，主题以更光辉、强有力的面貌归来。可以听整支乐队怎样共同承担这首原本朴素的歌：先前属于双簧管的一道声音，如今拥有了集体的力量。它经过舞蹈、忧伤与沉重的行进，终于让希望充分发声。[17]",
+          "text": "In the finale, the theme returns more radiant and powerful. Hear the whole orchestra carry this originally simple song: a voice once belonging to the oboe now possesses collective strength. Having passed through dance, sadness and heavy marching, it finally allows hope to speak fully.[17]"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "b7ab5f87848372cb9963140d7fc6165bac99a05fa0f427c4993b4dada93b09a1",
+          "source": "卡利在布达佩斯李斯特音乐学院（Liszt Ferenc Academy of Music）学习钢琴与指挥，并以对巴托克作品的深入理解受到重视；他也担任德布勒森柯达伊爱乐乐团（Kodály Philharmonic Debrecen）的常任客席指挥。这些联系，让本场的匈牙利音乐拥有值得期待的演绎背景。[15][20]",
+          "text": "Káli studied piano and conducting at Budapest’s Liszt Ferenc Academy of Music and is valued for his deep understanding of Bartók. He is also Principal Guest Conductor of the Kodály Philharmonic Debrecen. These connections give the concert’s Hungarian music a promising interpretative background.[15][20]"
+        },
+        {
+          "source_sha256": "d98df82744d229594f67f4450d431042e38fa2c8cb7533bf2b7b4388ca35f83c",
+          "source": "《孔雀变奏曲》放在最后，为整晚带来一次意味深长的回望。埃内斯库开场的民间旋律让人感到故乡的欢乐；格拉祖诺夫让小提琴保持个人歌唱的温度；贝多芬让救援真正发生。此刻，一首古老民歌把这些感受汇聚起来：声音能够保存记忆，也能够让人在艰难处境中，继续想象自由。",
+          "text": "Ending with the Peacock Variations offers a meaningful backward glance over the evening. Enescu’s folk melodies bring the joy of home; Glazunov keeps the violin’s individual singing warm; Beethoven makes rescue happen. An old folk song now gathers these feelings: sound can preserve memory and let people continue imagining freedom amid hardship."
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "99f2c7d4d7be506706a68e2c22fbf28a188d48656fa66cd43a275e70d2cbbad6",
+          "source": "1. 《George Enescu－Biography and Work》 — [乔治·埃内斯库国家博物馆](https://www.georgeenescu.ro/en/georgeenescu-ro-en_doc_20_george-enescu-biography-and-work_pg_0.htm)\n2. Jean-Pascal Vachon：《Romanian Rhapsody No. 1》 — [波士顿交响乐团作品导赏](https://www.bso.org/works/romanian-rhapsody-no-1)\n3. John Glover：《Romanian Rhapsody No. 1》 — [洛杉矶爱乐乐团作品导赏](https://www.laphil.com/works/romanian-rhapsody-no-1)\n4. 《Glazunov & Beethoven》 — [Auckland Philharmonia 演出页面](https://aucklandphil.nz/concert/glazunov-beethoven/)\n5. 《Alexandre Glazounov》 — [巴黎国家歌剧院作曲家传记](https://www.operadeparis.fr/en/artists/alexandre-glazounov)\n6. Laura Stanfield Prichard：《Glazunov－Raymonda，Preface》 — [Musikproduktion Höflich 乐谱前言](https://repertoire-explorer.musikmph.de/wp-content/uploads/vorworte_prefaces/1618.html)\n7. Calum MacDonald：《Violin Concerto in A minor，Op 82》 — [Hyperion 唱片说明与乐评](https://www.hyperion-records.co.uk/dw.asp?dc=W14364_67940)\n8. Orrin Howard：《Violin Concerto》 — [洛杉矶爱乐乐团格拉祖诺夫作品导赏](https://www.laphil.com/works/violin-concerto-glazunov)\n9. Bas van Westerop：《Interview with Simone Lamsma》 — [OpusKlassiek 演奏家访谈](https://www.opusklassiek.nl/interviews/lamsma_interview.htm)\n10. 《Russian Romantics》 — [墨尔本交响乐团２０２７年演出页面](https://www.mso.com.au/performance/2027-russian-romantics)\n11. Helga Lühning：《Leonore Overture No. 2，Preface》 — [Henle 原典版前言与书信研究](https://www.henle.de/media/f0/d5/9c/1697725904/9045-1697725903-sync.pdf)\n12. 《Fidelio，Opera，Including Leonore Overtures Nos. 2–3》 — [波恩贝多芬之家作品研究](https://www.beethoven.de/en/work/view/4984496705241088/%26quot%3BFidelio%26quot%3B%2C%2Bopera%2Bin%2Btwo%2B%26%23040%3Boriginally%2Bthree%26%23041%3B%2Bacts%2C%2Bincluding%2B%26quot%3BLeonore%26quot%3B-Overtures%2Bnos.%2B2-3%2Bop.%2B72)\n13. Herbert Glass：《Leonore Overture No. 2》 — [洛杉矶爱乐乐团作品导赏](https://www.laphil.com/works/leonore-overture-no-2)\n14. 《Ouvertüre Nr. 2 zur Oper Leonore，１８０５》 — [Henle 乐谱介绍与结构说明](https://www.henle.de/de/Ouvertuere-Nr.-2-zur-Oper-Leonore-1805/HN-9045)\n15. 《Gábor Káli》 — [Weller Artists 指挥家传记](https://www.wellerartists.com/artists/g%C3%A1bor-k%C3%A1li)\n16. 《The Life of Zoltán Kodály》 — [李斯特音乐学院 KodályHUB 生平年表](https://www.kodalyhub.com/about-zoltan-kodaly/the-life-of-zoltan-kodaly)\n17. 《The Peacock Variations》 — [匈牙利国家爱乐乐团作品导赏](https://www.filharmonikusok.hu/en/muvek/felszallott-a-pava-valtozatok-egy-magyar-nepdalra/)\n18. Christopher Palmer：《Kodály－The Peacock Variations》 — [Chandos 唱片说明册](https://www.chandos.net/chanimages/Booklets/CH8877.pdf)\n19. 《Kodály－Peacock Variations，１９３８—１９３９》 — [Boosey & Hawkes 出版社作品目录](https://www.boosey.com/audiovisual/sample?composerid=2847)\n20. 《About－Management》 — [德布勒森柯达伊爱乐乐团人员介绍](https://www.kodalyfilharmonia.hu/content/11/about)\n21. 《Simone Lamsma－Biography》 — [演奏家官方网站生平介绍](https://simonelamsma.com/over/)",
+          "text": "1. George Enescu—Biography and Work, George Enescu National Museum — [Original](https://www.georgeenescu.ro/en/georgeenescu-ro-en_doc_20_george-enescu-biography-and-work_pg_0.htm).\n2. Jean-Pascal Vachon: Romanian Rhapsody No. 1, Boston Symphony Orchestra work guide — [Original](https://www.bso.org/works/romanian-rhapsody-no-1).\n3. John Glover: Romanian Rhapsody No. 1, Los Angeles Philharmonic work guide — [Original](https://www.laphil.com/works/romanian-rhapsody-no-1).\n4. Glazunov & Beethoven, Auckland Philharmonia concert page — [Original](https://aucklandphil.nz/concert/glazunov-beethoven/).\n5. Alexandre Glazounov, Paris National Opera composer biography — [Original](https://www.operadeparis.fr/en/artists/alexandre-glazounov).\n6. Laura Stanfield Prichard: Glazunov—Raymonda, Preface, Musikproduktion Höflich score preface — [Original](https://repertoire-explorer.musikmph.de/wp-content/uploads/vorworte_prefaces/1618.html).\n7. Calum MacDonald: Violin Concerto in A minor, Op. 82, Hyperion recording notes and reviews — [Original](https://www.hyperion-records.co.uk/dw.asp?dc=W14364_67940).\n8. Orrin Howard: Violin Concerto, Los Angeles Philharmonic Glazunov work guide — [Original](https://www.laphil.com/works/violin-concerto-glazunov).\n9. Bas van Westerop: Interview with Simone Lamsma, OpusKlassiek artist interview — [Original](https://www.opusklassiek.nl/interviews/lamsma_interview.htm).\n10. Russian Romantics, Melbourne Symphony Orchestra 2027 concert page — [Original](https://www.mso.com.au/performance/2027-russian-romantics).\n11. Helga Lühning: Leonore Overture No. 2, Preface, Henle Urtext preface and correspondence research — [Original](https://www.henle.de/media/f0/d5/9c/1697725904/9045-1697725903-sync.pdf).\n12. Fidelio, Opera, Including Leonore Overtures Nos. 2–3, Beethoven-Haus Bonn work research — [Original](https://www.beethoven.de/en/work/view/4984496705241088/%26quot%3BFidelio%26quot%3B%2C%2Bopera%2Bin%2Btwo%2B%26%23040%3Boriginally%2Bthree%26%23041%3B%2Bacts%2C%2Bincluding%2B%26quot%3BLeonore%26quot%3B-Overtures%2Bnos.%2B2-3%2Bop.%2B72).\n13. Herbert Glass: Leonore Overture No. 2, Los Angeles Philharmonic work guide — [Original](https://www.laphil.com/works/leonore-overture-no-2).\n14. Ouvertüre Nr. 2 zur Oper Leonore, 1805, Henle score introduction and structural notes — [Original](https://www.henle.de/de/Ouvertuere-Nr.-2-zur-Oper-Leonore-1805/HN-9045).\n15. Gábor Káli, Weller Artists conductor biography — [Original](https://www.wellerartists.com/artists/g%C3%A1bor-k%C3%A1li).\n16. The Life of Zoltán Kodály, Liszt Academy KodályHUB chronology — [Original](https://www.kodalyhub.com/about-zoltan-kodaly/the-life-of-zoltan-kodaly).\n17. The Peacock Variations, Hungarian National Philharmonic work guide — [Original](https://www.filharmonikusok.hu/en/muvek/felszallott-a-pava-valtozatok-egy-magyar-nepdalra/).\n18. Christopher Palmer: Kodály—The Peacock Variations, Chandos booklet — [Original](https://www.chandos.net/chanimages/Booklets/CH8877.pdf).\n19. Kodály—Peacock Variations, 1938–1939, Boosey & Hawkes publisher’s work catalogue — [Original](https://www.boosey.com/audiovisual/sample?composerid=2847).\n20. About—Management, Kodály Philharmonic Debrecen personnel information — [Original](https://www.kodalyfilharmonia.hu/content/11/about).\n21. Simone Lamsma—Biography, official artist website — [Original](https://simonelamsma.com/over/)."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "cd23aad1f45c44594728ad493ce08f070b6e10f97ac80f96d0228f075b3ce4fe",
+      "origin": "adopted_legacy_pair"
+    },
+    "listening-guide.md": {
+      "source_sha256": "7c4c785dcdf4e6d4b502440dd566e49a23d8f22f7c7a59cf7aeb3c0e189c9b6e",
+      "blocks": [
+        {
+          "source_sha256": "17c201f6fd20be46e9731c45682d6d58774ca7381876bbc1aaab83122fcc3198",
+          "source": "## 1. 乔治·埃内斯库 — 《第一罗马尼亚狂想曲》",
+          "text": "## 1. George Enescu — Romanian Rhapsody No. 1"
+        },
+        {
+          "source_sha256": "e0bbca035a67f84f9e32b0a00a8185700e5bc8f1ccbacfc9a83ae4f4c729635e",
+          "source": "这张由德意志留声机于2024年发行的录音，由克里斯蒂安·默切拉鲁指挥法国国家管弦乐团演奏。[1][2]",
+          "text": "Cristian Măcelaru conducts the Orchestre National de France in this Deutsche Grammophon recording, released in 2024. [1][2]"
+        },
+        {
+          "source_sha256": "da73ca6c9d4cc84629ac2b010d712b37ae668581c579f2f5bdcbf2d3a464396f",
+          "source": "这些录音供听前预习，现场演奏会有自己的处理。[1]",
+          "text": "These recordings are for listening ahead of the concert; the live performance will have its own character. [1]"
+        },
+        {
+          "source_sha256": "729a1c60874bdb77f0c19773e0b8d9aaf18a067f9f730304ba0978a974416a94",
+          "source": "- **音轨 1 · 0:00** 聆听单簧管轻松的开场歌调与双簧管的应答：同一旋律换由不同乐器演奏，便呈现出不同的性格。[3]\n- **音轨 1 · 约 1:00** 跟随开场曲调逐渐丰富的配器与不断增添的活力，感受亲密的对答如何开始化为众人的欢庆。[3]\n- **音轨 1 · 约 2:00** 留意小提琴向上奔涌、引入霍拉圆圈舞的乐句，以及两架竖琴如何增添传统扬琴般明亮的共鸣。[3]\n- **音轨 1 · 约 4:00** 留意萨尔巴舞（sârbă）的附点节奏与再度出现的霍拉舞之间的交替；尤其注意独奏中提琴如何引领音乐。[3]\n- **音轨 1 · 约 6:00** 留意舞曲间更为忧郁的歌曲《Mugur-Mugurel》：它的惆怅短暂改变了欢庆的情感色彩。[3]\n- **音轨 1 · 约 8:00** 将注意力转向弦乐流动伴奏上方、由木管奏出的《Ciocârlia》鸟鸣，再留意回归的舞曲如何吸收这股能量。[3]\n- **音轨 1 · 约 10:30** 跟随不断加速的最后一段，聆听在管弦乐音响愈加饱满时，精准协调的重音如何保持舞蹈的弹性。[3]",
+          "text": "- **Track 1 · 0:00** Listen to the clarinet’s relaxed opening song and the oboe’s answering voice: the same melody acquires a different personality as it changes instruments. [3]\n- **Track 1 · approx. 1:00** Follow the opening tune’s expanding orchestration and gathering animation, as an intimate exchange begins to become a communal celebration. [3]\n- **Track 1 · approx. 2:00** Listen for the violins’ upward sweep into the hora, a circle dance, with two harps adding the bright resonance of a traditional dulcimer. [3]\n- **Track 1 · approx. 4:00** Attend to the exchanges between the dotted rhythms of the sârbă and the returning hora; listen especially for the solo viola taking the lead. [3]\n- **Track 1 · approx. 6:00** Listen for the more sombre song, Mugur-Mugurel, amid the dances: its melancholy briefly changes the celebration’s emotional colour. [3]\n- **Track 1 · approx. 8:00** Turn towards the woodwind birdsong of Ciocârlia above the strings’ moving accompaniment, then notice how the returning dances absorb that energy. [3]\n- **Track 1 · approx. 10:30** Follow the accelerating final stretch, hearing how sharply coordinated accents preserve the dance’s spring as the orchestral sound grows fuller. [3]"
+        },
+        {
+          "source_sha256": "d4070736fe7ff28437db00df765824edd0a08a080b5d1490f057fc8046fd7b91",
+          "source": "## 2. 亚历山大·格拉祖诺夫 — 《小提琴协奏曲》",
+          "text": "## 2. Alexander Glazunov — Violin Concerto"
+        },
+        {
+          "source_sha256": "081034a7df569ede0b8b7b1fd099070b4e1a772a0789aacd26faa2881142d4d9",
+          "source": "这张由迪卡于2016年发行的录音，由尼古拉·贝内代蒂担任小提琴独奏，基里尔·卡拉比茨指挥伯恩茅斯交响乐团协奏。[1]",
+          "text": "Nicola Benedetti plays with the Bournemouth Symphony Orchestra under Kirill Karabits in this Decca recording, released in 2016. [1]"
+        },
+        {
+          "source_sha256": "c876f7d51fd937fffeabe7c30b067d0c522ca3babcf5d313b02d1afb3d19c68b",
+          "source": "- **音轨 1 · 0:00** 小提琴几乎立即进入，在木管伴奏上唱出躁动的A小调旋律；聆听细微的半音转折如何赋予旋律探寻的意味。[4]\n- **音轨 1 · 约 2:10** 留意更温暖、安宁的F大调第二主题，将它更舒展的呼吸与开场旋律不安的流动相比较。[4]\n- **音轨 2 · 0:00** 行板展开一片宽广的降D大调抒情天地：跟随小提琴绵延的歌唱性旋律，以及环绕它的柔和和声光泽。[4]\n- **音轨 2 · 约 3:15** 随着慢速段落展开，留意逐渐增强的激动情绪，以及音乐如何回到协奏曲开头的素材；音乐持续向前，乐章之间没有停顿。[4]\n- **音轨 2 · 约 6:30** 留意乐队如何退去，让位于篇幅较长的华彩段，小提琴开始独自承担旋律、和声与伴奏。[4]\n- **音轨 2 · 约 8:10** 跟随华彩段中相互交叠的音乐线条，从和弦与快速音型中听出熟悉的素材，而不要仅仅把这一段当作速度的展示。[4]\n- **音轨 3 · 0:00** 小号宣告轻快的A大调快板主题，将协奏曲内敛的歌唱转化为外向的舞蹈。[4]\n- **音轨 3 · 约 3:00** 辨认对比性插段之间反复出现的回旋曲主题，并在小提琴闪耀的快速乐句之下，聆听乐队愈加积极的配合。[4]\n- **音轨 3 · 约 5:15** 跟随不断积聚的动力走向终点，聆听独奏者与乐队如何将迅疾的对答汇入铿锵有力的结尾。[4]",
+          "text": "- **Track 1 · 0:00** The violin begins almost immediately, singing a restless A minor melody over woodwind accompaniment; hear how small chromatic turns give the line its searching character. [4]\n- **Track 1 · approx. 2:10** Listen for the warmer, more tranquil second theme in F major, and compare its broader breathing with the opening melody’s unsettled movement. [4]\n- **Track 2 · 0:00** The Andante opens a spacious lyrical region in D flat major: follow the violin’s sustained cantilena and the softer harmonic glow surrounding it. [4]\n- **Track 2 · approx. 3:15** As the slow section unfolds, listen for increasing agitation and the route back towards the concerto’s opening material; the music continues without a movement break. [4]\n- **Track 2 · approx. 6:30** Listen for the orchestra’s withdrawal into the extended cadenza, where the violin begins supplying melody, harmony and accompaniment by itself. [4]\n- **Track 2 · approx. 8:10** Follow the cadenza’s overlapping musical strands, hearing familiar material through chords and rapid figuration rather than treating the passage simply as a display of speed. [4]\n- **Track 3 · 0:00** The trumpet announces the buoyant Allegro theme in A major, transforming the concerto’s inward singing into an outgoing dance. [4]\n- **Track 3 · approx. 3:00** Recognise the recurring rondo theme between contrasting episodes, and listen beneath the violin’s glittering passagework for the orchestra’s increasingly active partnership. [4]\n- **Track 3 · approx. 5:15** Follow the mounting momentum towards the finish, with soloist and orchestra drawing their rapid exchanges into an emphatic conclusion. [4]"
+        },
+        {
+          "source_sha256": "fdc7d9a901aa2b0852b0d8eff5d4b32987239fc5db04a147fc7d2ce7e8961dfc",
+          "source": "## 3. 路德维希·范·贝多芬 — 《莱奥诺拉第二序曲》",
+          "text": "## 3. Ludwig van Beethoven — Leonore Overture No. 2"
+        },
+        {
+          "source_sha256": "8d95f6f465e6cac56102b30137207180b2d83da46e5768f4e90fa39aad7ad212",
+          "source": "所选Arte Nova版《大卫·津曼指挥贝多芬》标注年份为1997年，由大卫·津曼指挥苏黎世音乐厅管弦乐团演奏。[1]",
+          "text": "David Zinman conducts the Tonhalle-Orchester Zürich in the selected Arte Nova edition of David Zinman Conducts Beethoven, dated 1997. [1]"
+        },
+        {
+          "source_sha256": "4c41e9e3be408e311f8ad821ed1534884955d5ec1562d6495421712ddad60b87",
+          "source": "- **音轨 1 · 0:00** 聆听引子中下行的音势与阴暗、厚重的管弦乐音响，仿佛走入弗洛雷斯坦的牢狱，感受序曲随后将要挣脱的禁锢。[5]\n- **音轨 1 · 约 1:30** 留意器乐对弗洛雷斯坦咏叹调《在生命的春日里》（In des Lebens Frühlingstagen）的回忆：阴郁的氛围中浮现出一条如人声般歌唱的旋律。[5]\n- **音轨 1 · 约 3:00** 跟随通向快板的过渡，活跃的弦乐声部将引子中悬而未解的苦难转化为迫切向前的运动。[5]\n- **音轨 1 · 约 5:30** 聆听富有推动力的节奏能量与更宽广的旋律姿态之间的对比，突如其来的力度变化使戏剧性的抗争感更加鲜明。[5]\n- **音轨 1 · 约 8:00** 留意远处的小号信号如何打断音乐的进程：在歌剧中，它宣告大臣到来，而大臣的到来使营救弗洛雷斯坦成为可能。[5]\n- **音轨 1 · 约 9:30** 留意小号插段前后氛围的变化，尤其是远方信号、乐队停顿与重新出现的抒情表达之间的关系。[5]\n- **音轨 1 · 约 11:00** 跟随愈加辉煌的音乐走向结尾；当乐队将积蓄的能量释放为胜利时，回想开头的黑暗。[5]",
+          "text": "- **Track 1 · 0:00** Hear the introduction’s downward motion and dark orchestral weight as an entrance into Florestan’s prison, establishing the confinement from which the overture will emerge. [5]\n- **Track 1 · approx. 1:30** Listen for the instrumental recollection of Florestan’s aria, In des Lebens Frühlingstagen: a human singing line emerges within the sombre atmosphere. [5]\n- **Track 1 · approx. 3:00** Follow the transition towards the Allegro, where active string writing turns the introduction’s suspended suffering into urgent forward movement. [5]\n- **Track 1 · approx. 5:30** Listen to the contrast between driving rhythmic energy and broader melodic gestures, with sudden dynamic changes sharpening the sense of dramatic struggle. [5]\n- **Track 1 · approx. 8:00** Listen for the distant trumpet signal interrupting the action: in the opera, it announces the minister whose arrival makes Florestan’s rescue possible. [5]\n- **Track 1 · approx. 9:30** Attend to the changed atmosphere around the trumpet episode, especially the relationship between the remote signal, orchestral pauses and returning lyrical expression. [5]\n- **Track 1 · approx. 11:00** Follow the gathering brilliance towards the conclusion, remembering the opening’s darkness as the orchestra releases its accumulated energy into victory. [5]"
+        },
+        {
+          "source_sha256": "74fb659b17c89ab5762601c6f83dd2d82d92f25927f073003bbc93e9aeac3792",
+          "source": "## 4. 佐尔坦·柯达伊 — 匈牙利民歌《孔雀》变奏曲 — Fölszállott a páva",
+          "text": "## 4. Zoltán Kodály — Variations on a Hungarian Folksong ‘The Peacock’ — Fölszállott a páva"
+        },
+        {
+          "source_sha256": "52393b48994780d072cf0e8eee17768501200d8b2358dd9ef50dedd4abb91db1",
+          "source": "这张由拿索斯于2018年发行的录音，由乔安·法莱塔指挥布法罗爱乐乐团演奏。[1][6]",
+          "text": "JoAnn Falletta conducts the Buffalo Philharmonic Orchestra in this Naxos recording, released in 2018. [1][6]"
+        },
+        {
+          "source_sha256": "42f5c8c67cba5115b4ec4d6eab5c8b99404ec4efb21fcfe25242bea04ad24b40",
+          "source": "- **音轨 1 · 0:00** 低音弦乐先铺陈氛围，随后双簧管呈示民歌；记住它下行的旋律轮廓，以及低五度的应答乐句。[7]\n- **音轨 2 · 0:00** 第一变奏开启变化：聆听主题紧凑的音型如何获得节奏活力，再跟随它们在接下来几个短小变奏中不断变化的奏法。[8]\n- **音轨 6 · 0:00** 第五变奏以热情洋溢（Appassionato）的性格强化情感表达；留意随后较平静的第六变奏带来的舒缓。[8]\n- **音轨 10 · 0:00** 第九变奏舒展为抒情段落，在此前的快速舞曲之后，单簧管的音色帮助旋律翱翔。[8]\n- **音轨 11 · 0:00** 第十变奏再次改变织体：弦乐拨奏与灵巧的管乐声部，让熟悉的素材听来轻盈而轮廓鲜明。[8]\n- **音轨 12 · 0:00** 第十一变奏带来英国管与弦乐暗沉而温暖的音色；让富于表情的旋律在更长的篇幅中徐徐展开。[8]\n- **音轨 13 · 0:00** 第十二变奏将缓慢的音乐深化为悠长的哀歌，与早先舞蹈性变奏之间的情感距离进一步拉大。[9]\n- **音轨 14 · 0:00** 第十三变奏化为葬礼进行曲：跟随它沉稳的步伐，聆听节奏如何赋予民歌素材一种公共仪式般的庄严。[9]\n- **音轨 15 · 0:00** 第十四变奏展开更自由、更具田园气息的空间；留意令人联想到牧笛的长笛声部，尤其是其中如华彩段般的自由。[9]\n- **音轨 16 · 0:00** 第十五变奏以诙谐快板（Allegro giocoso）的活力恢复嬉戏般的律动，在此前几个缓慢变奏之后骤然改变情绪。[8]\n- **音轨 17 · 0:00** 第十六变奏呈现庄严（Maestoso）的气度：将它的厚重与宽广，同前一变奏轻快灵巧的嬉戏感相比较。[8]\n- **音轨 18 · 0:00** 在终曲中，跟随重新焕发的舞蹈活力，留意民歌主题舒展的回归，在焕然一新的管弦乐环境中辨认这首歌曲。[7][9]",
+          "text": "- **Track 1 · 0:00** Low strings prepare the atmosphere before the oboe presents the folk song; remember its descending outline and the answering phrase a fifth lower. [7]\n- **Track 2 · 0:00** Variation 1 begins the transformation: listen for the theme’s compact shapes acquiring rhythmic energy, then follow their changing articulation through the next short variations. [8]\n- **Track 6 · 0:00** Variation 5 intensifies the expression with an Appassionato character; notice the release when the calmer sixth variation follows. [8]\n- **Track 10 · 0:00** Variation 9 broadens into lyricism, with clarinet colour helping the melody soar after the preceding quick dances. [8]\n- **Track 11 · 0:00** Variation 10 changes the texture again: plucked strings and nimble wind writing make the familiar material sound light and sharply outlined. [8]\n- **Track 12 · 0:00** Variation 11 brings the darker warmth of the cor anglais and strings; let the expressive melody unfold across its longer span. [8]\n- **Track 13 · 0:00** Variation 12 deepens the slow music into an extended lament, enlarging the emotional distance from the early dancing variations. [9]\n- **Track 14 · 0:00** Variation 13 becomes a funeral march: follow its measured tread and hear how rhythm gives the folk material a public, ceremonial gravity. [9]\n- **Track 15 · 0:00** Variation 14 opens a freer, pastoral space; listen for flute writing that recalls a shepherd’s pipe, especially its cadenza-like freedom. [9]\n- **Track 16 · 0:00** Variation 15 restores playful movement with Allegro giocoso energy, abruptly changing the mood after the preceding slow variations. [8]\n- **Track 17 · 0:00** Variation 16 adopts a Maestoso bearing: compare its weight and spaciousness with the preceding variation’s quick-footed playfulness. [8]\n- **Track 18 · 0:00** In the finale, follow the renewed dancing energy and listen for the folk theme’s expansive return, recognising the song beneath its transformed orchestral surroundings. [7][9]"
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "a606a402e3dcb6af7e8886d1251060f62124a0e1723448c7d397d885592b95a4",
+          "source": "[1] Spotify 上格拉祖诺夫与贝多芬作品的录音、版本信息与时长；每部作品的音轨编号均重新开始，曲中标有“约”的时间点是按比例估算的聆听位置。",
+          "text": "[1] Recordings, edition details and durations on Spotify for the Glazunov and Beethoven works; track numbering restarts within each work, and interior timestamps marked “approx.” are proportional listening estimates."
+        },
+        {
+          "source_sha256": "64c25807b2f833fe37144a1053c33855bd100443f6855b97a7e40526eb87f69a",
+          "source": "[2] [德意志留声机：克里斯蒂安·默切拉鲁演绎的埃内斯库录音](https://www.deutschegrammophon.com/en/catalogue/products/enescu-symphonies-nos-1-3-2-romanian-rhapsodies-cristian-mcelaru-13312)。",
+          "text": "[2] [Deutsche Grammophon: Enescu recording with Cristian Măcelaru](https://www.deutschegrammophon.com/en/catalogue/products/enescu-symphonies-nos-1-3-2-romanian-rhapsodies-cristian-mcelaru-13312)."
+        },
+        {
+          "source_sha256": "48e322ef3223ce21e4a42ff5710bbb75ce02c122cc2f1720b3df18dc4c37b6ac",
+          "source": "[3] [波士顿交响乐团：让-帕斯卡尔·瓦雄撰写的埃内斯库节目说明](https://dgpuo8cwvztoe.cloudfront.net/uploads/Program-Notes/20220814.pdf)。",
+          "text": "[3] [Boston Symphony Orchestra: Enescu programme note by Jean-Pascal Vachon](https://dgpuo8cwvztoe.cloudfront.net/uploads/Program-Notes/20220814.pdf)."
+        },
+        {
+          "source_sha256": "46342f409314cd9cccde1252cba083f7adef97fec50133fa6d13cf87da79764b",
+          "source": "[4] [伯恩茅斯交响乐团：格拉祖诺夫节目说明](https://bsolive.com/wp-content/uploads/2022/10/BSO-Concert-Programme-19-October-Livestream.pdf)；[Musikproduktion Höflich：格拉祖诺夫乐谱前言](https://repertoire-explorer.musikmph.de/product/glazunov-alexander-17/)。",
+          "text": "[4] [Bournemouth Symphony Orchestra: Glazunov programme note](https://bsolive.com/wp-content/uploads/2022/10/BSO-Concert-Programme-19-October-Livestream.pdf); [Musikproduktion Höflich: Glazunov score preface](https://repertoire-explorer.musikmph.de/product/glazunov-alexander-17/)."
+        },
+        {
+          "source_sha256": "e5a5b09e7be26698f16e6fefe20082fc937903d25d8a791b7e9d73b545b5f579",
+          "source": "[5] [波士顿交响乐团：《莱奥诺拉第二序曲》](https://www.bso.org/works/beethoven-leonore-overture-no-2)。",
+          "text": "[5] [Boston Symphony Orchestra: Leonore Overture No. 2](https://www.bso.org/works/beethoven-leonore-overture-no-2)."
+        },
+        {
+          "source_sha256": "03b833d5cac92dfa2efbe7d640dc35d1da7f7faeac5fb851bd7fcd1f4916a881",
+          "source": "[6] [拿索斯：柯达伊录音，目录编号8.573838](https://www.naxos.com/Handler/GetBackcover.ashx/?file=https%3A%2F%2Fcdn.naxos.com%2FSharedFiles%2Fpdf%2Frear%2F8.573838r.pdf)。",
+          "text": "[6] [Naxos: Kodály recording, catalogue 8.573838](https://www.naxos.com/Handler/GetBackcover.ashx/?file=https%3A%2F%2Fcdn.naxos.com%2FSharedFiles%2Fpdf%2Frear%2F8.573838r.pdf)."
+        },
+        {
+          "source_sha256": "ec3b2d867d1a2a2eee82b306aaf307babf09f30908e7e65c726f91f7c1d3f5b5",
+          "source": "[7] [匈牙利国家爱乐乐团：《孔雀变奏曲》](https://www.filharmonikusok.hu/en/muvek/felszallott-a-pava-valtozatok-egy-magyar-nepdalra/)。",
+          "text": "[7] [Hungarian National Philharmonic: The Peacock Variations](https://www.filharmonikusok.hu/en/muvek/felszallott-a-pava-valtozatok-egy-magyar-nepdalra/)."
+        },
+        {
+          "source_sha256": "a17cacaa0aefd02cbee2c617b92f24c9be6cc777588a7ff62b0acab931809af8",
+          "source": "[8] [Sheet Music X：《孔雀变奏曲》音乐概述](https://www.sheetmusicx.com/kodaly-peacock-variations/)。",
+          "text": "[8] [Sheet Music X: Peacock Variations, musical overview](https://www.sheetmusicx.com/kodaly-peacock-variations/)."
+        },
+        {
+          "source_sha256": "e1bb73cd7e85e37350dcc7af4297cb72b67ba1629c36b272df440adca53159f9",
+          "source": "[9] [BMC Records：安娜·达洛什撰写的柯达伊唱片册文章](https://bmcrecords.hu/en/albums/zoltan-kodaly-hary-janos-summer-eevening-peacock)。",
+          "text": "[9] [BMC Records: Kodály booklet essay by Anna Dalos](https://bmcrecords.hu/en/albums/zoltan-kodaly-hary-janos-summer-eevening-peacock)."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "330d645db5304083d6f3a38569064a587169cb773dd451d6a80a37dbb49ddcb7",
+      "origin": "authored_from_english_sources"
+    },
+    "selection.md": {
+      "source_sha256": "73f182feba5ef21a2a146bd5a7dd5685642611485995efae0e6f46b073546dc7",
+      "blocks": [
+        {
+          "source_sha256": "a4736b7aac776716c7a380ed23468b5659f59af94d08dcc743dfce455d28f879",
+          "source": "这些录音提供了走近本场曲目的互补路径：追随旋律音色的变化，聆听独奏者与乐队之间的对话，以及体会作品如何构筑整体的情感脉络。克里斯蒂安·默切拉鲁与法国国家管弦乐团在德意志留声机录制的埃内斯库《第一罗马尼亚狂想曲》，因兼具节奏活力与管弦乐色彩而入选。《BBC音乐杂志》的约翰·艾利森赞赏其舞蹈节奏的新鲜感，《音叉》的伯努瓦·福歇则欣赏其音色与不同风格影响之间的平衡。这个版本引人入胜，便于聆听者追随民间旋律如何在不同乐器之间传递，逐步汇聚成高潮。取舍之处在于录音的温暖感：戴维·A. 麦康奈尔赞赏其活力与精致之间的平衡，但认为录音的清晰度偶尔显得冷峻。追求更具包围感音响的聆听者，或许会偏爱更温暖的其他版本。",
+          "text": "These recordings offer complementary ways into the programme: following melodies as they change colour, hearing the dialogue between soloist and orchestra, and recognising how a work builds its larger emotional arc. Cristian Măcelaru and the Orchestre National de France’s Deutsche Grammophon recording of Enescu’s Romanian Rhapsody No. 1 was chosen for its combination of rhythmic life and orchestral colour. BBC Music Magazine’s John Allison praised the freshness of its dance rhythms, while Diapason’s Benoît Fauchet admired the balance of colours and stylistic influences. It provides an inviting way to follow folk melodies as they pass between instruments and gather into a climax. The trade-off is acoustic warmth: David A. McConnell praised the balance of energy and refinement but found the recorded clarity occasionally austere. Listeners seeking a more enveloping sound may prefer a warmer alternative."
+        },
+        {
+          "source_sha256": "be204c3faf2cf320306a848d5b59192824f4cd4a05fca14f40f0cfa16b68bfdb",
+          "source": "妮古拉·贝内代蒂与基里尔·卡拉比茨指挥的伯恩茅斯交响乐团在迪卡录制的格拉祖诺夫《小提琴协奏曲》，将独奏者的抒情性融入鲜活的管弦乐背景。《卫报》的凯特·莫利森着重指出其中的迫切感与阴翳，格雷厄姆·里克森则在 The Arts Desk 赞赏慢段中的木管、饱满的乐队音响与终曲的活力。这些特点有助于聆听者听清，协奏曲中动人的旋律如何在情绪变化与乐器交互之间彼此衔接。正是这种宽广的戏剧视野，使它优先于巴顿·派恩的版本入选；派恩的版本在独奏细节与华彩段的塑造上，仍是颇具吸引力的另一选择。这一取舍偏重宏阔的戏剧性，并不意味着上述任何一位乐评人曾直接比较这两个版本。",
+          "text": "Nicola Benedetti’s Decca recording of Glazunov’s Violin Concerto, with Kirill Karabits and the Bournemouth Symphony Orchestra, brings the soloist’s lyricism into a vivid orchestral setting. The Guardian’s Kate Molleson highlighted its urgency and shadow, while Graham Rickson in The Arts Desk praised the slow section’s woodwind, the full ensemble sound and the finale’s vitality. Those qualities make it useful for hearing how the concerto’s appealing melodies connect across changing moods and instrumental exchanges. It was preferred to Barton Pine’s account for that broad dramatic perspective; Pine remains an attractive alternative for attention to solo detail and the shaping of the cadenza. The choice favours expansive drama, without implying that either critic directly compared the two."
+        },
+        {
+          "source_sha256": "051d83ecc385fb066b55fc6811778cacdcce59e9aac7917fcfa5222f6e43ec81",
+          "source": "戴维·津曼与苏黎世音乐厅管弦乐团在 Arte Nova 录制的贝多芬《莱奥诺拉第二序曲》，将注意力引向从囚禁走向自由的历程。特里·巴富特对其抒情主题、细致的声部平衡与远处传来的小号呼唤的赞赏，使这个版本成为聆听这一转变各个阶段的有力选择，让人听到的不只是结尾段落的激动人心。这些长处解释了它为何优先于勒内·雅各布斯的版本入选。津曼明快而直接的处理推动音乐的展开；对于希望在开篇的黑暗中多作停留的聆听者，哈农库特或马祖尔的版本则提供了不同的选择。",
+          "text": "David Zinman and the Tonhalle-Orchester Zürich’s Arte Nova recording of Beethoven’s Leonore Overture No. 2 directs attention to the journey from confinement towards freedom. Terry Barfoot’s praise of the lyrical themes, detailed balance and distant trumpet call makes this a compelling choice for hearing the stages of that transformation, beyond the excitement of the closing pages. These strengths explain its selection ahead of René Jacobs. Zinman’s brisk, direct approach keeps the argument moving; Harnoncourt or Masur offers a contrasting possibility for listeners who want to linger longer in the opening darkness."
+        },
+        {
+          "source_sha256": "bc74a2759e4064e28119d67d40d64f456212da7280dcce223b9c3468d1c9bf57",
+          "source": "乔安·法莱塔与布法罗爱乐乐团在拿索斯录制的柯达伊《“孔雀”变奏曲》，以音乐的连贯性为这份录音选单收尾。《BBC音乐杂志》的扬·斯马奇尼与《卫报》的埃里卡·杰尔都肯定了其向前推进的动力，这有助于聆听者追随同一首民间曲调，看它如何历经性格上的接连变化，最终走向终曲。各段变奏独立分轨，也便于反复聆听其中每一次变化。妥协之处在于乐队演奏的精细程度：斯马奇尼认为小提琴的音色光泽、精准度与合奏整齐度表现不一，而两篇评论都给出了五星中的三星。这个版本的吸引力在于贯穿始终的音乐线索；对于追求无瑕合奏的聆听者而言，其精细程度的稳定性可能未尽理想。",
+          "text": "JoAnn Falletta and the Buffalo Philharmonic’s Naxos recording of Kodály’s “The Peacock” Variations completes the selection through continuity. BBC Music Magazine’s Jan Smaczny and The Guardian’s Erica Jeal both recognised its forward movement, helping the listener follow one folk tune through successive changes of character towards the finale. Separate tracks for the variations also make individual transformations easy to revisit. The compromise is orchestral finish: Smaczny found the violins’ sheen, precision and ensemble uneven, and both reviews awarded three stars out of five. Its appeal lies in the sustained musical thread, with less consistent polish than listeners seeking immaculate ensemble might want."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "ea5289992b81f60919a5e6c93a536498ff9523e7a2741cff537ce6db3aab14be",
+      "origin": "authored_from_english_sources"
+    }
+  }
+}

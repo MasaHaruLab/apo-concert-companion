@@ -1,0 +1,529 @@
+{
+  "concert_id": "2027-04-15-saint-saens-cello",
+  "files": {
+    "research.md": {
+      "source_sha256": "39940890dd0640e7f3ed5da1a45cc9950da3676d7b7cf0d565f292560bc8cf4f",
+      "blocks": [
+        {
+          "source_sha256": "5d2a05c314e1f50037fd74fb5372e64802473cf27f47203cae379dc1e243913d",
+          "source": "## 1. 高平《山》 · Gao Ping — The Mountain",
+          "text": "## 1. Gao Ping — The Mountain"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "253c14ee0f2aefc4374210b0bfa54c347386e711c535bd724377d0947fcd95a9",
+          "source": "离开故乡以后，有些声音反而听得更清楚。街头一句话的尾音，山路上行走的节奏，远处一座庙宇带来的安静，都可能在多年后重新进入音乐。",
+          "text": "Some sounds become clearer after leaving home. The tail of a spoken sentence in the street, the rhythm of walking a mountain path or the quiet of a distant temple may return to music many years later."
+        },
+        {
+          "source_sha256": "a04cd2cfef27d5b17a030a042d3439573c8b84fb2a637f29900a6a78146453aa",
+          "source": "高平（Gao Ping，１９７０年生于成都）兼具作曲家与钢琴家的身份。他在四川成长，１９９０年代赴美国学习，后来在新西兰生活、任教，与这里的演奏家和室内乐团建立了长久的联系。他的创作跨越钢琴、室内乐与管弦乐；亲自演奏的经验，也使他格外关心声音如何在指尖、呼吸与身体之间发生。[1]",
+          "text": "Gao Ping, born in Chengdu in 1970, is both composer and pianist. Raised in Sichuan, he went to study in America in the 1990s, later living and teaching in New Zealand and forming lasting connections with its performers and chamber ensembles. His work spans piano, chamber and orchestral music; his performing experience also makes him especially attentive to how sound happens between fingertips, breath and body.[1]"
+        },
+        {
+          "source_sha256": "0fbe86e63183e0335b470a096e0518a313368ac7eff657929a2352c3466b943c",
+          "source": "《山》的诞生恰好横跨两片土地：动笔时，他身在美国辛辛那提；２００４年１０月完成双钢琴原作时，他已到了新西兰基督城。远行中的作曲家，写下了一座由故乡记忆构成的山。[2]",
+          "text": "The Mountain’s creation spans two lands: he began it in Cincinnati, America, and had reached Christchurch, New Zealand, when he completed the two-piano original in October 2004. A travelling composer wrote a mountain made from memories of home.[2]"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "b3a55032c0ea25f11aa28d02ef55e1c9c813ab249c411760815b76ed072412f1",
+          "source": "２００３年夏天，作曲家兼钢琴家弗雷德里克·热夫斯基（Frederic Rzewski）与钢琴家厄休拉·奥彭斯（Ursula Oppens）请高平为他们的双钢琴合作写一部作品。高平把《山》献给两人，并与热夫斯基在辛辛那提的２００５年音乐节上首演了双钢琴版本。经过几次演出，他逐渐意识到，这部作品内部蕴藏着交响性的构想，于是又把它写成管弦乐作品。[2][3]",
+          "text": "In summer 2003, composer-pianist Frederic Rzewski and pianist Ursula Oppens asked Gao to write for their two-piano partnership. He dedicated The Mountain to them and premiered the two-piano version with Rzewski at a Cincinnati festival in 2005. After several performances he gradually recognised the work’s underlying symphonic conception and made an orchestral version.[2][3]"
+        },
+        {
+          "source_sha256": "f876973ceb10fd8733e1d6dc5582283386eca84ebb32812668445003dd14248d",
+          "source": "创作期间，他重读了高行健（Gao Xingjian）的小说《灵山》（Soul Mountain）。书中的民间故事、仪式与意识流叙述，唤起了埋藏已久的记忆。文学在这里打开了一扇门：门后是四川的地方语言，是人们生活的姿态，也是离乡之后重新感受到的土地。[2]",
+          "text": "During composition he reread Gao Xingjian’s novel Soul Mountain. Its folk tales, rituals and stream-of-consciousness narrative awakened long-buried memories. Literature opened a door onto Sichuan’s local speech, people’s ways of living and a land felt anew after departure.[2]"
+        },
+        {
+          "source_sha256": "b92c9d8945fae179a63c02e21ec46afff003a63551918739b30c802200990d52",
+          "source": "因此，《山》的怀旧有着具体的声音来源。高平说，四川话是他的母语，它的抑扬充满表现力和幽默；这部作品的旋律风格，与那种说话的语调有内在联系。[3]",
+          "text": "The Mountain’s nostalgia therefore has specific sonic origins. Gao says Sichuan dialect is his mother tongue, its inflections full of expression and humour; the work’s melodic style has an inner connection with those speech patterns.[3]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "e72f2e6cd2c2c7d18bfd792182634c6963f1482b8b087776f21958e395af09bc",
+          "source": "最令人难忘的画面，出现在山路上。",
+          "text": "The most unforgettable image appears on a mountain path."
+        },
+        {
+          "source_sha256": "5c2fcdea78366c37353cc754ac4b5240d4d60cc2244cb9c167bb5aea81cb203d",
+          "source": "高平记得，农民挑着沉重的米和蔬菜，沿陡峭的小径向上走。这幅画面进入了作品中央的帕萨卡利亚与赋格段落（Passacaglia／Fugue）。一部以《山》为名的音乐，在它的中心放进了人的劳动：肩上的重量，脚下重复的步伐，曲折而漫长的路。[3]",
+          "text": "Gao remembers farmers carrying heavy loads of rice and vegetables up steep trails. This image entered the central Passacaglia / Fugue. At the heart of music named The Mountain lies human labour: weight on shoulders, repeated steps underfoot, a long, winding road.[3]"
+        },
+        {
+          "source_sha256": "9e3cc98637edb580f4e33a372e738eb8c3e95347de826c4dd2915bab6a302227",
+          "source": "记住这个画面，会让聆听多出一层温度。反复出现的音乐，可以令人想到一步一步的坚持；声部逐渐交叠，又像不同的人沿着同一条山路前行。宏大的风景里，有真实而细小的人生。",
+          "text": "Remembering this adds warmth to listening. Recurrent music can suggest step-by-step persistence; gradually overlapping parts resemble different people travelling the same mountain path. Within a vast landscape lie real, small human lives."
+        },
+        {
+          "source_sha256": "a6723c718d272770df41fe641fe947ebc69b8afc6374153d4feb545dbe7cd0fd",
+          "source": "这座山也一直留在高平心中。多年以后，为新西兰三重奏（NZTrio）创作《寻山》（Searching for the Mountain）时，他回忆，自２００４年的《山》以来，山的意象几乎已与自己的音乐思考不可分离。一次四川甘孜之行中，他与朋友沿悬崖盘旋而上，抵达山顶，第二天又在黎明前出发，看阳光逐渐照亮群峰。山，成为他不断返回的一种精神经验。[4]",
+          "text": "The mountain also remained in Gao’s mind. Years later, composing Searching for the Mountain for NZTrio, he recalled that since The Mountain in 2004, mountain imagery had become almost inseparable from his musical thinking. On a trip to Garzê in Sichuan, he and friends wound upwards along cliffs to a summit, setting out again before dawn the following day to watch sunlight gradually illuminate the peaks. The mountain became a spiritual experience to which he kept returning.[4]"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "5a011cdefdf8f10225a1b738ebd5233c85d8409d45358d47fd866ffd49f2904a",
+          "source": "可以先抓住三条线索：旋律的语气、中央段落的重复，以及乐队声音的远近。",
+          "text": "Begin with three threads: melodic inflection, repetition in the central section, and orchestral distance."
+        },
+        {
+          "source_sha256": "eab06eea8a451bc954980b67037ab2efb962cc4695c467ca9b7882b511f9ead2",
+          "source": "首先，把旋律当作有人正在说话来听。四川方言给予高平的启发，涉及音调如何扬起、停顿、转弯。听到一个短句时，留意它最后落在哪里：是舒展开来，还是留下一个欲言又止的尾音？这样的听法，能让旋律从一串音符变成有性格的表达。[2]",
+          "text": "First hear melody as someone speaking. Gao’s inspiration from Sichuan dialect concerns the way a pitch rises, pauses and turns. When a short phrase appears, notice where its ending lands: does it expand or leave an unfinished inflection? This turns melody from a string of notes into expression with character.[2]"
+        },
+        {
+          "source_sha256": "3c8c99fa90f10ce1cf9aa104dcc7ded26a4a8cafedbfe9a925d7642d0a282bfc",
+          "source": "到了作品中央，注意音乐怎样建立一种持续的秩序。帕萨卡利亚通常让一个反复的基础承托不断变化的上层声部；赋格则让同一主题在不同声部间先后进入、彼此追随。可以先认出那个不断回来、像脚步一样的骨架，再听它周围如何添上新的线条。即使没有逐一分辨声部，也能感到“反复”与“变化”同时发生。",
+          "text": "At the centre, notice how the music establishes continuing order. A passacaglia usually places changing upper parts over a repeating foundation; a fugue has the same theme enter successively in different voices and follow itself. First identify the recurring, footstep-like skeleton, then hear new lines added around it. Even without distinguishing every part, you can feel repetition and change happening together."
+        },
+        {
+          "source_sha256": "62c8a718bf58d578b80263a7cc9843df16960d949ec21f1fd8014a8383e2ea54",
+          "source": "这里很值得听的是积累。一个音乐动作再次出现时，周围的声音可能已经变了，它承受的重量也随之改变。带着挑担人的记忆去听，形式便有了身体感：相似的步伐，走过不同的坡度。",
+          "text": "Listen especially for accumulation. When a musical gesture reappears, the surrounding sounds may have changed, altering the weight it bears. With the load-carriers’ image in mind, form acquires a bodily feeling: similar steps crossing different slopes."
+        },
+        {
+          "source_sha256": "66d1538a5b4f3243045aa7c67c8a8ed51c8bccf10c0f86fb839f0f230b7f9212",
+          "source": "管弦乐写作的另一特点，是室内乐般的细致与整个乐队的共鸣交替出现。高平把这两种尺度，联系到四川山中的道观与大自然的辽阔。[3] 聆听时，可以想象镜头的距离：近处，少数声部之间的关系清晰可辨；随后视野打开，声音充满空间。细处需要耳朵靠近，大处则让身体感受它的展开。",
+          "text": "Another feature of the orchestration is its alternation between chamber-like detail and the resonance of the full orchestra. Gao connects these two scales with Taoist temples in Sichuan’s mountains and nature’s vastness.[3] Imagine the camera’s distance: close up, relations among a few parts are clearly discernible; then the view opens and sound fills the space. Detail asks the ear to lean closer, while grandeur lets the body feel its expansion."
+        },
+        {
+          "source_sha256": "4838458b7f62bc4a8f25324ea190cfcf5cd47985a44d44cd3a2071c57d0d9e05",
+          "source": "这也使《山》的戏剧性具有呼吸。幽静的段落让声音之间的空隙变得重要，饱满的段落又重新改变空间。听完整首之后，值得回想的，可能是一句旋律的语气，也可能是音乐忽然变得宽阔的那个瞬间。",
+          "text": "This also gives The Mountain’s drama room to breathe. Quiet passages make the gaps between sounds important; full passages transform the space again. Afterwards, what remains may be a melody’s inflection or the instant the music suddenly grew broad."
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "daa4fb993afb926739a802df34c265956fdf7fcfabb0efceead9e2fc39864050",
+          "source": "２０２７年４月１５日，奥克兰爱乐（Auckland Phil）的“The New Zealand Herald Premier Series”以《山》开场，随后是圣-桑《第一大提琴协奏曲》与西贝柳斯《第一交响曲》。[5]",
+          "text": "On 15 April 2027, Auckland Phil’s The New Zealand Herald Premier Series opens with The Mountain, followed by Saint-Saëns’s First Cello Concerto and Sibelius’s First Symphony.[5]"
+        },
+        {
+          "source_sha256": "5ddf6cbaee0dd9290ee9dd52e6b77ea7809fe7d1725214e6e1d5485326afce67",
+          "source": "这个顺序提供了一条很美的聆听路径。《山》先让整个乐队承载一个人的记忆；圣-桑随后把镜头推近，聚焦大提琴的歌唱；西贝柳斯再把个人声音放进更大的交响空间。高平与新西兰音乐生活的长期联系，也使这首开场作品带着熟悉的地域回声。[1]",
+          "text": "The order offers a beautiful listening path. The Mountain first lets the whole orchestra carry one person’s memories; Saint-Saëns then brings the camera closer to the cello’s song; Sibelius places the individual voice within a larger symphonic space. Gao’s long connection with New Zealand’s musical life also gives the opener familiar local echoes.[1]"
+        },
+        {
+          "source_sha256": "ec1f34ea9d7b7f0cc55d15514e7bb9c3a9f129b6ec3119687df47461d8816bfe",
+          "source": "从四川山路开始，这一晚将不断改变我们与声音之间的距离。",
+          "text": "Beginning on a Sichuan mountain path, the evening keeps changing the distance between us and sound."
+        },
+        {
+          "source_sha256": "fdc646d136ee4bd566289b09e54ffd90c93aa5abeac94eb6536f289a4bdd6fd1",
+          "source": "## 2. 圣-桑《第一大提琴协奏曲》 · Saint-Saëns — Cello Concerto No.1",
+          "text": "## 2. Saint-Saëns — Cello Concerto No.1"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "53e5fe64f9f2751f584ffa431b4cc404be8c5b87f92cd2a74f5d40987ccf5631",
+          "source": "乐队击出一个和弦，大提琴立刻冲入。没有漫长的等待，独奏者在第一口气里就把自己的性格交给听众。",
+          "text": "The orchestra strikes a chord and the cello instantly rushes in. With no long wait, the soloist gives the audience its character in the first breath."
+        },
+        {
+          "source_sha256": "0f9eed0d544330e6600f80901bb5d81fb6b0db567b7307f809c9f54286f2eb01",
+          "source": "卡米耶·圣-桑（Camille Saint-Saëns，１８３５—１９２１）拥有惊人的音乐才华：钢琴家、管风琴家、作曲家，也是兴趣广泛的作者与旅行者。巴洛克音乐的秩序、古典音乐的清晰，以及浪漫主义的表达，都进入了他的视野。[6]",
+          "text": "Camille Saint-Saëns (1835–1921) possessed extraordinary musical gifts: pianist, organist and composer, he was also a writer and traveller with wide interests. Baroque order, Classical clarity and Romantic expression all entered his field of vision.[6]"
+        },
+        {
+          "source_sha256": "896d85c6fc661f0138b071dcad663701bd345d19a63794f15de12b0e8e6168af",
+          "source": "写《第一大提琴协奏曲》时，他三十七岁，正集中探索大提琴的表现力。《第一大提琴奏鸣曲》（Cello Sonata No.1）也在１８７２年秋冬间诞生。协奏曲手稿末页留下了“１８７２年１１月”的完成日期。[7]",
+          "text": "He was 37 when he wrote the First Cello Concerto, concentrating on the cello’s expressive possibilities. The First Cello Sonata also emerged in autumn and winter 1872. The concerto manuscript’s final page bears the completion date “November 1872”.[7]"
+        },
+        {
+          "source_sha256": "2401b23525ec84efe989490082b9c8d705b1a4492733490148129df925793818",
+          "source": "今天听来如此自然的一部名作，来自一个仍在争取认可的创作阶段。",
+          "text": "This masterpiece, sounding so natural today, came from a creative period in which he was still seeking recognition."
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "c482d71018012cf689e00ae301c1d50f0c60ef34134a0c4cb0a4df9300161155",
+          "source": "圣-桑已经以演奏家的身份闻名，作曲家的道路却并不顺畅。１８７１年，他参与创立法国民族音乐协会（Société Nationale de Musique），为法国作曲家的作品争取演出空间。新的音乐需要舞台，也需要愿意站到它面前的演奏者。[6]",
+          "text": "Saint-Saëns was already famous as a performer, but his path as a composer was difficult. In 1871 he helped found the Société Nationale de Musique to secure performance opportunities for French composers. New music needed a stage and performers willing to stand before it.[6]"
+        },
+        {
+          "source_sha256": "18800174fc2e8a8492bfb0e3fcd7e5f2246b8c9449935c974af70d9903c8dd12",
+          "source": "这部协奏曲题献给大提琴家奥古斯特·托尔贝克（Auguste Tolbecque）。１８７３年１月１９日，托尔贝克在巴黎音乐学院音乐会协会的演出中担任独奏，爱德华·德尔德韦兹（Édouard Deldevez）指挥。作品总体获得认可，为圣-桑此前经历的一连串挫折带来转机。[6][7]",
+          "text": "The concerto is dedicated to cellist Auguste Tolbecque. On 19 January 1873 he played the solo at a concert of the Société des Concerts du Conservatoire in Paris, conducted by Édouard Deldevez. Generally well received, the work brought a change of fortune after Saint-Saëns’s series of setbacks.[6][7]"
+        },
+        {
+          "source_sha256": "9e507dd68b8241ba42525215b116cd5728b201bef635115057bb3b574f329e4a",
+          "source": "它后来成为大提琴曲目中的常青树，靠的是一种难得的平衡：独奏部分充分展示乐器，整部音乐又始终保持紧凑、清楚的方向。",
+          "text": "It became an enduring cello favourite through a rare balance: the solo part fully displays the instrument while the whole work retains compactness and clear direction."
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "7f5128f5486e782c19ed38d729f8c82f36573a65440544333a234e03243122d0",
+          "source": "首演者托尔贝克也很值得认识。他除了演奏大提琴，还演奏维奥尔琴（viola da gamba），研究早期音乐，收藏古乐器。他甚至尝试复兴一种能够自动即兴演奏的机械装置“Componium”。这位把古老声音与奇巧发明同时放在心上的音乐家，成为新协奏曲的第一位讲述者。[6]",
+          "text": "Tolbecque himself deserves acquaintance. Besides cello he played viola da gamba, studied early music and collected old instruments. He even attempted to revive the Componium, a mechanical device capable of improvising automatically. This musician, equally interested in old sounds and ingenious inventions, became the new concerto’s first storyteller.[6]"
+        },
+        {
+          "source_sha256": "ec28ba166891dbec30ab4e82674a7bcb99bf720afab1e1a296fdd1872909c196",
+          "source": "作品流传数年后，评论家理查德·波尔（Richard Pohl）概括了它的魅力：形式简练而优雅，细节鲜活，独奏部分效果出色。[7] 这几句话仍很适合带进音乐厅。",
+          "text": "Several years after the work began circulating, critic Richard Pohl summarised its appeal: concise, elegant form, vivid detail and an effective solo part.[7] These observations still travel well into the concert hall."
+        },
+        {
+          "source_sha256": "56d80a2dfd260ed4a543620258260f63042ab46582752860b6f4be769a25c7bc",
+          "source": "圣-桑懂得，惊人的技巧要有去处。大提琴可以飞奔，也可以低声说话；真正动人的时刻，常常发生在这两种状态互相转换的时候。",
+          "text": "Saint-Saëns knew dazzling technique needed a destination. A cello can race or speak softly; the most moving moments often lie in transitions between those states."
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "479cf6268234935a3291668dd1c3bc3c9a9c12b82ea1150b5c56ce7ab7339f2d",
+          "source": "整部协奏曲是一个连续的乐章，内部包含三个主要段落。可以把它听成一场不断换景的戏：冲动的开场，轻盈的舞步，重新积聚力量的结尾。开头的主题多次回来，使这些不同性格紧密相连。[7]",
+          "text": "The concerto is one continuous movement with three main sections. Hear it as a drama of changing scenes: an impetuous opening, light dance steps and an ending gathering renewed force. Repeated returns of the opening theme connect these different characters closely.[7]"
+        },
+        {
+          "source_sha256": "a8d42185ef0b7b4d2ed55aecb74df26d442112cf94ab7c49f2f7f05b7b92a18e",
+          "source": "**第一段，“不太快的快板”（Allegro non troppo）：先听那股向前的力量。** 大提琴的三连音（triplets）急速涌出，构成全曲最容易辨认的标记。三连音把一个节拍均分为三份，因此带着连续滚动的感觉。随后出现的抒情主题，由弦乐和声托住，独奏的线条舒展起来。[8]",
+          "text": "**First section, Allegro non troppo: hear the forward energy first.** Rapid cello triplets surge out as the work’s most recognisable signature. Triplets divide a beat equally into three, giving a continuously rolling feel. A lyrical theme follows over string harmonies, the solo line expanding.[8]"
+        },
+        {
+          "source_sha256": "444cfce4e44660bf550fe6e6f0165f608d41b05df1feaca7b671721bdb4232ec",
+          "source": "这里可以留意弓子的两种说话方式：快速音型需要清晰的轮廓，长旋律需要连贯的呼吸。尤其值得听的是它们之间的转接。急促的音符怎样让出空间，一句歌又怎样重新获得动力，决定了这一段是否像一个活生生的人在表达。",
+          "text": "Notice the bow’s two ways of speaking: fast figures need clear outlines, long melodies continuous breathing. Listen particularly to the transitions. How urgent notes make space, and how a song regains momentum, determines whether this section feels like a living person expressing something."
+        },
+        {
+          "source_sha256": "af854e8e2593cfcda2dc7f5d6a2fcd3649b26afbc1be5a422b6f873593739f89",
+          "source": "**中央段落，“流动的小快板”（Allegretto con moto）：留意舞步的轻重。** 弦乐戴上弱音器（mute），奏出带有小步舞曲（minuet）气质的音乐，大提琴在上方织入柔和的旋律。[6][8] 弱音器使音色收敛，像灯光忽然柔下来，原本耀眼的舞台变成了近距离的交谈。",
+          "text": "**Central section, Allegretto con moto: notice the weight of the dance steps.** Muted strings play minuet-like music, the cello weaving a gentle melody above.[6][8] A mute restrains the timbre, like suddenly softened light turning a dazzling stage into close conversation."
+        },
+        {
+          "source_sha256": "d52924d8fd46fbe4445ef355ec9c5e0f7edc9422b73b4b28fc5e41fc9370d6d4",
+          "source": "这段音乐的美，很大程度藏在克制之中。听弦乐的短句怎样留出空隙，独奏又怎样顺着它的节奏行走。旋律可以十分温柔，舞蹈的脉搏仍要活着；当两者同时存在，音乐便有了轻盈的身体。",
+          "text": "Much of this music’s beauty lies in restraint. Hear short string phrases leave gaps and the solo walk with their rhythm. A melody may be very tender, but the dance pulse must stay alive; together they give the music a light body."
+        },
+        {
+          "source_sha256": "2663fda5ec36fc3649a1f62529b573b9043fd36041139b5c95834c0acee47894",
+          "source": "**最后的大段落：听熟悉的主题怎样带来新的方向。** 开场的三连音重新出现，随后独奏引出带有切分节奏（syncopation）的主题，又展示低音区浓厚的歌唱。技巧逐渐更加辉煌，最初的三连音最后一次归来，将音乐推向尾声。[8]",
+          "text": "**Final large section: hear familiar themes bring new direction.** Opening triplets return, followed by a syncopated solo theme and rich singing in the low register. Technique grows more brilliant until the original triplets return for the last time, driving towards the coda.[8]"
+        },
+        {
+          "source_sha256": "f9f52653152eadb0ac435f187a5a47818ee2d9c213d2825467fe9332f81636c9",
+          "source": "听到熟悉的音型时，可以回想它第一次出现的样子。它仍有同样鲜明的轮廓，却已经走过了温柔、舞蹈与沉思。结尾转入明亮的大调，带来的满足，也来自这段完整的旅程。[6]",
+          "text": "When the familiar figures appear, recall their first arrival. Their outline remains vivid, but they have passed through tenderness, dance and contemplation. The ending’s bright major key brings satisfaction partly through this complete journey.[6]"
+        },
+        {
+          "source_sha256": "d65e8dd06bbfa9abf3fde3b1aa0bdab413d2be1299659e12c79848f2f7a1ef0f",
+          "source": "整首作品尤其适合听独奏与乐队如何交换主动权。大提琴的声音时而突出，时而融入；乐队的回应会改变它下一句话的分量。协奏曲的戏剧，就在这种彼此影响之中。",
+          "text": "The work is especially suited to hearing soloist and orchestra exchange initiative. The cello sometimes stands out and sometimes blends in; orchestral responses change the weight of its next phrase. The concerto’s drama lies in this mutual influence."
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "a25778a5a3818d6e06af4afb426bd455baff55fcf0f84ff376dd768366d6407f",
+          "source": "这一晚，独奏由秦立巍（Li-Wei Qin）担任，指挥是萨米·拉希德（Samy Rachid）。[5] 拉希德原本也是大提琴家，曾在阿罗德四重奏（Arod Quartet）中演奏；他的音乐经历包含长期的室内乐合作。[11]",
+          "text": "Tonight’s soloist is Li-Wei Qin, with Samy Rachid conducting.[5] Rachid was himself a cellist in the Arod Quartet, with extensive chamber collaboration in his musical background.[11]"
+        },
+        {
+          "source_sha256": "8650a5c72903c6b390f155f9d50b512c79798eb7390eec3ce2c43e1c59f4af71",
+          "source": "拉希德对圣-桑也有直接的演出联系：他在波士顿交响乐团订阅音乐会的指挥首秀中，选择了《第三交响曲“管风琴”》（Symphony No.3，“Organ”）。谈到这一选择时，他联系到法国音乐传统，以及自己喜爱的夏尔·明希（Charles Munch）录音。[10]",
+          "text": "Rachid also has a direct performance connection with Saint-Saëns: for his Boston Symphony Orchestra subscription-concert conducting debut, he chose the Third Symphony, “Organ”. Discussing it, he connected the choice with French musical tradition and Charles Munch’s recordings, which he loves.[10]"
+        },
+        {
+          "source_sha256": "9105dcc0f7c2da0b1b5487f6d24ea5a66fca2be3b432f9f5a90f568366c100e1",
+          "source": "秦立巍在谈论海顿（Joseph Haydn）的协奏曲时，说自己随着年龄增长，更关心音色、语气与音乐的呼吸，也希望熟悉的作品不断带来新的发现。[9] 带着这样的想法听圣-桑，最值得期待的便是细节：飞奔之后的一次停顿，一句旋律的转色，以及独奏与乐队共同完成的那口气。",
+          "text": "Speaking about Joseph Haydn’s concertos, Qin said that with age he cares more about timbre, inflection and musical breath, hoping familiar works continually yield discoveries.[9] With this in mind, the most enticing aspects of Saint-Saëns are details: a pause after racing, a melody changing colour and a breath completed together by soloist and orchestra."
+        },
+        {
+          "source_sha256": "bff176af3d5055728f9c7d907154c0b28e6b9ce762fc7c2d465e2d8a2ce8a3a0",
+          "source": "## 3. 西贝柳斯《第一交响曲》 · Sibelius — Symphony No.1",
+          "text": "## 3. Sibelius — Symphony No.1"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "d9c7636981b5690afc961c3b554bd54be51d25ccfa72cc79e4e39b59cb8d09b4",
+          "source": "一个单簧管的声音，浮在极轻的定音鼓滚奏之上。四周像是空的，但那片空旷正在等待整个乐队进入。",
+          "text": "A clarinet floats above a very quiet timpani roll. The surroundings seem empty, but that expanse is waiting for the full orchestra to enter."
+        },
+        {
+          "source_sha256": "8cb6e5a6d9c535dbc78e13ee6d3035f6cfa9af25ec34d43f21da5fed06277c0b",
+          "source": "让·西贝柳斯（Jean Sibelius，１８６５—１９５７）完成《第一交响曲》初稿时，三十三岁。他已经通过《库勒沃》（Kullervo）与《莱明凯宁组曲》（Lemminkäinen Suite），深入探索芬兰史诗、神话和管弦乐的关系。编号“第一”，标志着他进入新的交响创作阶段。[12]",
+          "text": "Jean Sibelius (1865–1957) was 33 when he completed the First Symphony’s initial version. Through Kullervo and the Lemminkäinen Suite he had already deeply explored relations between Finnish epic, myth and orchestra. The number “First” marks a new stage in his symphonic composition.[12]"
+        },
+        {
+          "source_sha256": "ed757620ebd538327da337b2d79b910897eacfbe496cd0311739231f64ee93a4",
+          "source": "此前，他曾被理查德·瓦格纳（Richard Wagner）的音乐剧深深震动，也曾在书信中把自己理解为声音的画家与诗人。经历交响诗（symphonic poem）的探索后，他开始把那些鲜明的音色、情绪与想象，放进一部四乐章交响曲的结构里。[12]",
+          "text": "Earlier he had been profoundly shaken by Richard Wagner’s music dramas and described himself in letters as a painter and poet in sound. After exploring the symphonic poem, he began placing vivid timbres, emotions and imagination inside a four-movement symphonic structure.[12]"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "4454c85245b4b4d8faaf14b92e9ce2b9ef78461a7c31cec7a6e2f3fe782f6056",
+          "source": "１８９９年的芬兰仍是俄罗斯帝国治下的大公国。沙皇的“二月宣言”（February Manifesto）限制芬兰自治，社会情绪骤然紧绷。就在这一年的４月２６日，西贝柳斯指挥赫尔辛基爱乐协会乐团，首演《第一交响曲》。同场首演的《雅典人之歌》（The Song of the Athenians），激起了强烈的爱国热情。[13][14]",
+          "text": "In 1899 Finland remained a grand duchy under the Russian Empire. The Tsar’s February Manifesto restricted its autonomy, abruptly heightening social tension. On 26 April that year Sibelius conducted the Helsinki Philharmonic Society Orchestra in the First Symphony’s premiere. The Song of the Athenians, also premiered, aroused strong patriotic feeling.[13][14]"
+        },
+        {
+          "source_sha256": "171901e1f2ac18e23458568e3094976b566a62b0978a42beef842cd908fce34d",
+          "source": "听众也把时代的抗争听进了交响曲。然而，作品的生命力同样来自它对交响传统的回应：主题如何生长，音色如何塑造结构，情绪怎样在四个乐章间延续。",
+          "text": "Listeners heard the era’s resistance within the symphony too. Yet the work’s vitality also comes from its response to symphonic tradition: growing themes, timbre shaping structure and emotion continuing across four movements."
+        },
+        {
+          "source_sha256": "9bbd547265f26b292f7a81554d4b85a35f9b32cbbd48796ffe0678f4ab050c0f",
+          "source": "１９００年，为罗伯特·卡亚努斯（Robert Kajanus）带领乐团的欧洲巡演，西贝柳斯修订了作品。这次巡演帮助交响曲走向国际，也让更多听众认识到一位充满力量的新作曲家。[13]",
+          "text": "Sibelius revised the work in 1900 for the orchestra’s European tour under Robert Kajanus. The tour helped carry it internationally and introduced more listeners to a powerful new composer.[13]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "26558fd1771f9ec4a69c50f6b593c5ba730a9ce616578d7b2945df7135061fc0",
+          "source": "在最早的构想中，西贝柳斯曾考虑给交响曲安排文学性的内容：海上吹来的冷风，北方的松树梦见南方的棕榈，还有冬日故事。这个计划最终被放下，成曲让音乐自身承担了叙述。[13]",
+          "text": "In his earliest conception Sibelius considered literary content for the symphony: a cold sea wind, a northern pine dreaming of a southern palm, and a winter’s tale. He eventually abandoned the plan, allowing the completed music to carry its own narrative.[13]"
+        },
+        {
+          "source_sha256": "5fd7aeacbb6e3883924f6545df9f00a76b8f1feb5b30dd9215ff5e384c8bc487",
+          "source": "这段创作过程与他在书信中寻找自我的经历遥相呼应。一个曾被瓦格纳震慑、努力辨认自己方向的年轻人，如今开始相信，单簧管的一句话、弦乐的一次涌动，就能建立自己的世界。",
+          "text": "This process echoes his search for identity in his letters. A young man once overwhelmed by Wagner, trying to identify his own direction, now began trusting that a clarinet phrase or a surge of strings could establish a world of his own."
+        },
+        {
+          "source_sha256": "4b3f89676d88362b754f3165509c997660fadd61d4b6b94ded1b0e5c2676465b",
+          "source": "修订期间，他的家庭又经历了悲痛：幼女克尔斯蒂（Kirsti）因病去世，妻子艾诺（Aino）深受打击。[13] 这段人生处境让我们更接近当时的西贝柳斯，也让作品中温柔与激烈的相邻显得格外触人。",
+          "text": "During revisions his family also suffered grief: his youngest daughter Kirsti died of illness, devastating his wife Aino.[13] This brings us closer to Sibelius’s circumstances and makes the adjacency of tenderness and intensity especially touching."
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "ffbcfe80409c4a6ef65745a9b7b8c3723fc2f9ce3ef19b1c2cc469ae3f0d977a",
+          "source": "**第一乐章：把开头的单簧管记在心里。** 慢引子标作“不太慢的行板”（Andante ma non troppo），只有独奏单簧管与定音鼓。这个开头的旋律包含了后续主题的种子；进入“有力的快板”（Allegro energico）后，弦乐骤然带来运动，刚才的孤独声音开始生长为交响的力量。[12]",
+          "text": "**First movement: remember the opening clarinet.** The slow introduction, Andante ma non troppo, has only solo clarinet and timpani. This opening melody contains seeds of later themes; in the Allegro energico, strings suddenly bring movement and the solitary voice begins growing into symphonic force.[12]"
+        },
+        {
+          "source_sha256": "fc36813d09032175036aa393f8a0df0b304262e7fe9922cf0d7ef909f41c7ad8",
+          "source": "可以先听两种状态的相遇：独奏的自由呼吸，与乐队涌入后的共同脉搏。主题片段不断换到新的声音里，仿佛同一个想法被不同的人接过。第一乐章最后，以两个弦乐拨奏（pizzicato）和弦收住；它们留下的空白，值得在心里停留一下。[13]",
+          "text": "Hear two states meet: the solo’s free breathing and the shared pulse after the orchestra surges in. Thematic fragments continually pass into new sounds, as though different people took up the same idea. The movement ends with two pizzicato string chords; let their ensuing blank space linger inwardly.[13]"
+        },
+        {
+          "source_sha256": "b19f00e6bdccd5a24fdbebee0c5771948e2518ea095b0a4f8d1972ab09c8c4c0",
+          "source": "**第二乐章：“行板，但不要太慢”（Andante ma non troppo lento）。** 竖琴的拨弦承托着加弱音器的小提琴与大提琴，旋律显得柔和而亲密。[15] 可以留意长音下面的支撑：上方的线条移动，下方的声音让空间保持稳定。西贝柳斯很善于使这种静止的底部与流动的表面同时存在。[14]",
+          "text": "**Second movement, Andante ma non troppo lento.** Plucked harp supports muted violins and cellos, making the melody gentle and intimate.[15] Notice support beneath the long notes: an upper line moves while lower sounds stabilise the space. Sibelius is especially skilled at combining a still foundation with a flowing surface.[14]"
+        },
+        {
+          "source_sha256": "b3822e4f3994438c7ca198b6bc76dadc8d20e395403c9280ad7d668faae9a1e0",
+          "source": "随后，音乐逐渐变得激烈，慢乐章内部掀起一场风暴。[13] 听它怎样从安静走向不安，尤其能感到这首交响曲的情绪变化：一段温柔的旋律，也可能包含尚未说出的力量。当平静回来时，耳朵已经经历了不同的事情。",
+          "text": "The music then grows more intense, raising a storm within the slow movement.[13] Hearing quiet turn to unease reveals the symphony’s emotional changes particularly strongly: a tender melody may contain unspoken force. When calm returns, the ear has undergone something different."
+        },
+        {
+          "source_sha256": "f65491f0b9aa456ba249905b33052c56f41ef4cb18d70585579afb9b442cf3a8",
+          "source": "**第三乐章：“谐谑曲，快板”（Scherzo：Allegro）。** 弦乐拨奏与定音鼓把节奏推到前景，声音短促，动作鲜明。听到定音鼓的主题被乐队接过去时，会发现打击乐直接参与了音乐的论述。[15]",
+          "text": "**Third movement, Scherzo: Allegro.** Pizzicato strings and timpani bring rhythm to the foreground, with short sounds and vivid gestures. When the orchestra takes up the timpani theme, hear percussion participating directly in the musical argument.[15]"
+        },
+        {
+          "source_sha256": "64212f9375a5cb27a40f5b121f6b99a7362c9ebf05537c52aaf088850a8f1e51",
+          "source": "中间的三声中部（Trio）由圆号与长笛带来较舒展的色彩。[12] 可以把注意力从节奏转向音色：此前紧凑的动作放松了，声音之间有了更大的距离。快速段落回来，身体便重新感到那股弹跳和推动。",
+          "text": "In the central Trio, horns and flute bring more expansive colours.[12] Shift attention from rhythm to timbre: tight gestures relax and greater distance opens between sounds. When the fast section returns, the body again feels its bounce and drive."
+        },
+        {
+          "source_sha256": "2ee4909ac24e488f7ef828d32653c00d95a62d9b16388b80fc76d9b696bbbb56",
+          "source": "**第四乐章：“终曲，近似幻想曲”（Finale，Quasi una fantasia）。** 最值得等待的，是开场单簧管旋律的归来。现在，它由弦乐带着强烈情感奏出，原先孤独的声音成为集体的呼喊。[14]",
+          "text": "**Fourth movement, Finale, Quasi una fantasia.** Wait especially for the return of the opening clarinet melody. Now strings play it intensely, the previously solitary voice becoming a collective cry.[14]"
+        },
+        {
+          "source_sha256": "457339384f1b71fdb1f9b354abf96bf6e2f9c5a4f356bb0c34b93856a5c16375",
+          "source": "接下来，急速的音乐与宽广的歌唱交替发展。这里可以听见浪漫主义的丰沛，也能听见西贝柳斯自己的方式：音乐一边奔涌，一边被长音、停顿与反复的材料牵住。高潮之后，全曲最终也以两个拨奏和弦结束，遥遥回应第一乐章。[13]",
+          "text": "Fast music and broad song then develop alternately. Romantic abundance is audible, and also Sibelius’s own way: surging music held by long notes, pauses and repeated material. After the climax, the whole work ends with two plucked chords, remotely answering the first movement.[13]"
+        },
+        {
+          "source_sha256": "0f16351f4fa34a616089cbd1a3acac23586e1b0c606e36ac8ae7581cc387b16d",
+          "source": "最后的安静因此很有分量。那些庞大的情绪已经经过，留下两个清楚、简短的声音。",
+          "text": "The final quiet thus has great weight. Vast emotions have passed, leaving two clear, brief sounds."
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "b31ff35ad090f1874710b8c5638f1d363e50567bbad7dc892bdd4f09a188c7c0",
+          "source": "《第一交响曲》为这场音乐会收尾，使前两首作品中“个人声音与更大空间”的关系，得到最充分的展开。[5]",
+          "text": "The First Symphony closes the concert, fully unfolding the relationship between an individual voice and larger space heard in the first two works.[5]"
+        },
+        {
+          "source_sha256": "ad370ed2e0821cb024c54a950100a01b761b56365860dfbf95780525ec7b6d3c",
+          "source": "高平从母语与山路记忆出发，圣-桑让大提琴成为一位鲜明的讲述者，西贝柳斯则把一个单簧管的声音发展成整部交响曲。听到终乐章的旋律归来时，整晚的聆听也会多出一层回望。",
+          "text": "Gao begins with native speech and mountain-path memories; Saint-Saëns makes the cello a vivid storyteller; Sibelius develops one clarinet voice into an entire symphony. When its melody returns in the finale, the whole evening’s listening gains another backward glance."
+        },
+        {
+          "source_sha256": "39842121c4cfcb76cd7dba3565bf1353a651807d6db365803be461da213dd03f",
+          "source": "芬兰指挥家奥斯莫·万斯凯（Osmo Vänskä）谈及录制西贝柳斯时，特别强调乐队共同呼吸、音色融合的重要性。[16] 在现场，也可以沿着这条线索听：木管之间怎样传递短句，圆号如何改变空间，弦乐怎样让零散的动作汇成一次涌动。最值得等待的，正是许多人的呼吸，终于成为同一个声音。",
+          "text": "Discussing Sibelius recordings, Finnish conductor Osmo Vänskä particularly stresses the importance of the orchestra breathing together and blending timbres.[16] Follow this clue live too: woodwind passing short phrases, horns changing space, strings combining scattered gestures into a surge. Above all, await many people’s breaths finally becoming one voice."
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "d5bdd8af48aa48ab373121563a68440a2d162ac69c86e524a53873c83b0ba979",
+          "source": "1. Gao Ping，作曲家生平与作品目录 — [SOUNZ 作曲家档案](https://sounz.org.nz/contributors/1687)。\n2. Gao Ping：《The Mountain》双钢琴原作说明，２００９年音乐节节目册 — [Folkwang 音乐节节目册](https://www.folkwang-uni.de/uploads/tx_fwtermine/NovMusic_web2_02.pdf?L=0)。\n3. The Mountain，高平的管弦乐作品说明 — [SOUNZ 作品档案](https://sounz.org.nz/works/21075)。\n4. Gao，Ping：《寻山》等作品的作曲家说明 — [NZTrio 节目说明](https://nztrio.com/gao-ping/)。\n5. Saint-Saëns’ Cello，２０２７年４月１５日演出信息 — [Auckland Philharmonia 音乐会页面](https://aucklandphil.nz/concert/saint-saens-cello/)。\n6. Hugh Macdonald：Saint-Saëns，Cello Concerto No.1 — [Boston Symphony Orchestra 作品导赏](https://www.bso.org/works/saint-saens-cello-concerto-no-1)。\n7. Peter Jost：Saint-Saëns，Violoncello Concerto No.1，原典版前言 — [G. Henle Verlag 乐谱前言](https://www.henle.de/media/b1/8d/cc/1690886057/0711-1690886057-sync.pdf)。\n8. Program Notes：Camille Saint-Saens Cello Concert No.1 — [Des Moines Symphony 作品导赏](https://www.dmsymphony.org/about/news/program-notes-camille-saint-saens-cello-concert-no-1/)。\n9. 秦立巍：在音乐里寻找“新的蓝色” — [SBS 中文专访](https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/qin-liwei-exploring-the-new-blue/ldmlfawxj)。\n10. Rachid Conducts Berlioz，Gandolfi，and Saint-Saëns at Symphony Hall — [WCRB 演出介绍与指挥访谈](https://www.classicalwcrb.org/show/the-boston-symphony-orchestra/2024-08-16/rachid-conducts-berlioz-gandolfi-and-saint-saens-at-symphony-hall)。\n11. Samy Rachid，官方生平 — [Samy Rachid 官方网站](https://www.samyrachid.com/)。\n12. Ilkka Oramo：Symphony No.1 — [Konserthuset Stockholm 作品导赏](https://www.konserthuset.se/en/about-us/our-operation/festivals/grande-finale/liner-notes-and-curious-facts/the-symphonies/symphony-no.-1)。\n13. First Symphony，Op.39（１８９９—１９００） — [Sibelius 专题网站的创作史与分析](https://www.sibelius.klubi.fi/english/musiikki/ork_sinf_01.htm)。\n14. Andrew Mellor：Symphony No.1 in E Minor，Op.39 — [London Symphony Orchestra，２０２４年９月１１日节目册](https://londonso-assets.s3.amazonaws.com/uploads/2024/09/11-09-Season-Opening-Programme-web-1.pdf)。\n15. Program Notes：Sibelius Symphony No.1 — [Seattle Symphony 作品导赏](https://www.seattlesymphony.org/en/beyond-the-stage/program-notes-sibelius-1)。\n16. Julie Amacher：New Classical Tracks，Music of Questions and Few Answers — [YourClassical，万斯凯访谈与录音评述](https://www.yourclassical.org/episode/2013/03/12/new-classical-tracks-music-of-questions-and-few-answers)。\n17. Li-Wei Qin，２００１年大提琴比赛获奖者档案 — [Walter W. Naumburg Foundation 演奏家生平](https://www.naumburg.org/naumburg-winners/li-wei-qin)。\n18. Faculty，Strings & Harp — [新加坡国立大学杨秀桃音乐学院教师名录](https://www.ystmusic.nus.edu.sg/faculty-strings-harp/)。",
+          "text": "1. Gao Ping, composer biography and catalogue — [SOUNZ composer profile](https://sounz.org.nz/contributors/1687)。\n2. Gao Ping: The Mountain, notes on the two-piano original, 2009 festival programme — [Folkwang festival programme](https://www.folkwang-uni.de/uploads/tx_fwtermine/NovMusic_web2_02.pdf?L=0)。\n3. The Mountain, Gao Ping’s orchestral work note — [SOUNZ work profile](https://sounz.org.nz/works/21075)。\n4. Gao, Ping: composer’s notes on Searching for the Mountain and other works — [NZTrio programme notes](https://nztrio.com/gao-ping/)。\n5. Saint-Saëns’ Cello, concert information for 15 April 2027 — [Auckland Philharmonia concert page](https://aucklandphil.nz/concert/saint-saens-cello/)。\n6. Hugh Macdonald: Saint-Saëns, Cello Concerto No.1 — [Boston Symphony Orchestra work guide](https://www.bso.org/works/saint-saens-cello-concerto-no-1)。\n7. Peter Jost: Saint-Saëns, Violoncello Concerto No.1, Urtext edition preface — [G. Henle Verlag score preface](https://www.henle.de/media/b1/8d/cc/1690886057/0711-1690886057-sync.pdf)。\n8. Program Notes: Camille Saint-Saens Cello Concert No.1 — [Des Moines Symphony work guide](https://www.dmsymphony.org/about/news/program-notes-camille-saint-saens-cello-concert-no-1/)。\n9. Li-Wei Qin: finding “new blue” in music — [SBS Chinese interview](https://www.sbs.com.au/language/chinese/zh-hans/podcast-episode/qin-liwei-exploring-the-new-blue/ldmlfawxj)。\n10. Rachid Conducts Berlioz, Gandolfi, and Saint-Saëns at Symphony Hall — [WCRB concert introduction and conductor interview](https://www.classicalwcrb.org/show/the-boston-symphony-orchestra/2024-08-16/rachid-conducts-berlioz-gandolfi-and-saint-saens-at-symphony-hall)。\n11. Samy Rachid, official biography — [Samy Rachid official website](https://www.samyrachid.com/)。\n12. Ilkka Oramo: Symphony No.1 — [Konserthuset Stockholm work guide](https://www.konserthuset.se/en/about-us/our-operation/festivals/grande-finale/liner-notes-and-curious-facts/the-symphonies/symphony-no.-1)。\n13. First Symphony, Op.39 (1899–1900) — [Sibelius website composition history and analysis](https://www.sibelius.klubi.fi/english/musiikki/ork_sinf_01.htm)。\n14. Andrew Mellor: Symphony No.1 in E Minor, Op.39 — [London Symphony Orchestra, 11 September 2024 programme](https://londonso-assets.s3.amazonaws.com/uploads/2024/09/11-09-Season-Opening-Programme-web-1.pdf)。\n15. Program Notes: Sibelius Symphony No.1 — [Seattle Symphony work guide](https://www.seattlesymphony.org/en/beyond-the-stage/program-notes-sibelius-1)。\n16. Julie Amacher: New Classical Tracks, Music of Questions and Few Answers — [YourClassical, Vänskä interview and recording discussion](https://www.yourclassical.org/episode/2013/03/12/new-classical-tracks-music-of-questions-and-few-answers)。\n17. Li-Wei Qin, 2001 cello competition winner profile — [Walter W. Naumburg Foundation artist biography](https://www.naumburg.org/naumburg-winners/li-wei-qin)。\n18. Faculty, Strings & Harp — [National University of Singapore Yong Siew Toh Conservatory of Music faculty directory](https://www.ystmusic.nus.edu.sg/faculty-strings-harp/)。"
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "4c9789abf49f9e0205de631c28460d85f25ea864f0a44a6321ff7b8cc3b66cae",
+      "origin": "adopted_legacy_pair"
+    },
+    "listening-guide.md": {
+      "source_sha256": "969cb3ef72ac8d16176d54e3e81e254e4fe6abfcb5ef524ddfef58dee805bb65",
+      "blocks": [
+        {
+          "source_sha256": "b73812f59a6de4bbbd8fa29fea92d6c173f9659382f376d74112efeaf6b5d734",
+          "source": "## 1. 高平《山》",
+          "text": "## 1. Gao Ping — The Mountain"
+        },
+        {
+          "source_sha256": "d1da0a7697092253892d45950cd12349ebca984209c35f9d31e79befd9648e9f",
+          "source": "现场聆听：管弦乐版，沿着旋律、重复与空间变化，寻找下面六个入口。",
+          "text": "Live listening: in the orchestral version, follow melody, repetition and changing space through these six entry points."
+        },
+        {
+          "source_sha256": "4ee58a4b32f2a3a09f7c281b48fdb5f485c9c1963c0fb074eb9ee7d73b386f25",
+          "source": "- **旋律出现时** 把短句当作说话来听：音调怎样扬起，在哪里停顿，句尾怎样转弯。高平将四川话的抑扬与幽默带进了旋律。[1]\n- **声音变得细小时** 留意少数乐器之间的回应。一条线说完，另一条线怎样接上；声音之间的空隙，也参与了表达。[1]\n- **中央的 Passacaglia 开始时** 找到反复回来的基础音型，再听上方的音乐怎样变化。可以想起挑着米和蔬菜、沿四川山路向上走的人：脚步重复，肩上的重量始终在。[1]\n- **Fugue 的声部陆续进入时** 跟住同一个主题怎样换到不同声部。新的线条加入以后，先前的线条仍继续前行，音乐的密度逐渐增加。[1]\n- **整个乐队展开时** 感受声音的尺度：刚才还能分辨的细小对话，怎样汇成充满空间的共鸣。作曲家把这两种尺度联系到山中的道观与自然的辽阔。[1]\n- **饱满的声音重新收细时** 留意耳朵怎样重新靠近单独的线条。每次从宏大的共鸣回到细致的交谈，都让同一座山显出另一种距离。[1]",
+          "text": "- **When a melody appears** Hear short phrases as speech: how pitches rise, where they pause and how phrase endings turn. Gao brings Sichuan dialect’s inflections and humour into melody.[1]\n- **When the sound becomes delicate** Notice responses among a few instruments. When one line finishes, how does another join? Gaps between sounds also contribute to expression.[1]\n- **When the central Passacaglia begins** Find the recurring foundational figure, then hear changes above it. Think of people carrying rice and vegetables up Sichuan’s mountain paths: steps repeat, weight remains on shoulders.[1]\n- **As the Fugue’s parts enter** Follow the same theme changing parts. When new lines join, earlier ones keep moving and musical density gradually increases.[1]\n- **When the full orchestra opens out** Feel the sound’s scale: tiny, previously distinct conversations merge into resonance filling the space. The composer connects these scales with mountain Taoist temples and nature’s vastness.[1]\n- **When full sounds become delicate again** Notice your ears drawing close to individual lines. Each return from grand resonance to detailed conversation reveals the same mountain at another distance.[1]"
+        },
+        {
+          "source_sha256": "ee9dd238df003ee89afbf0f3bfdd52ee5d2bfd78340a77bf752f6a0ad38c877a",
+          "source": "## 2. 圣-桑《第一大提琴协奏曲》",
+          "text": "## 2. Saint-Saëns — Cello Concerto No.1"
+        },
+        {
+          "source_sha256": "750750b33a7cbe541d4b2c943c54443535333374c30ee141a842450ca01a9d5c",
+          "source": "对应版本：Truls Mørk 大提琴，Neeme Järvi 指挥 Bergen Philharmonic Orchestra（Chandos，２０１６年）；每条曲目从 0:00 重新计时，标有“约”的位置为估算的聆听入口。[2]",
+          "text": "Reference recording: Truls Mørk, cello; Neeme Järvi conducting the Bergen Philharmonic Orchestra (Chandos, 2016); each track restarts at 0:00, with positions marked “approx.” estimating listening entry points.[2]"
+        },
+        {
+          "source_sha256": "11a63139df7f464e7f3db9b37061a5bb27999339093be426f57d772dcae514bd",
+          "source": "- **曲目 1 · 0:00** 乐队击出一个和弦，大提琴立即进入，triplets 连续翻滚。记住这股向前冲的劲头，它会贯穿整首协奏曲。[3]\n- **曲目 1 · 约 1:10** 留意快速音型怎样让位给大提琴的长旋律。弦乐以较平稳的和弦托住独奏，听弓子的动作怎样从清晰的颗粒变成长线的呼吸。[3]\n- **曲目 1 · 约 5:00** 抒情线条再次成为中心，音乐逐渐收拢。听独奏怎样放缓语气，为接下来的轻盈舞步留出空间；三条曲目共同组成一段连续的音乐。[3][4]\n- **曲目 2 · 0:00** Allegretto con moto 换了光线：加上 mute 的弦乐奏出小巧的 minuet。声音收敛，节拍仍轻轻向前，像踮着脚尖行走。[4]\n- **曲目 2 · 约 1:00** 把耳朵分成两层：下面是乐队规整的舞步，上面是大提琴较自由的歌唱。听独奏怎样越过短句之间的空隙，又与舞蹈的脉搏相接。[4]\n- **曲目 3 · 0:00** Tempo I 把开场的运动带回来。熟悉的 triplets 再度卷起，听独奏与乐队怎样重新交换主动权，温柔的中央段落由此转向更有力的推进。[3]\n- **曲目 3 · 约 1:00** 注意随后出现的 syncopation：旋律的重音像稍稍错开脚步，让一句话带着轻微的摇摆。大提琴开始展开新的主题，歌唱与推动同时存在。[3][4]\n- **曲目 3 · 约 8:00** 进入最后一轮加速与收束，寻找开场音型的归来。快速音符、独奏的明亮音区与乐队的回应共同推向 coda，最后在 A major 中结束。[3][4]",
+          "text": "- **Track 1 · 0:00** The orchestra strikes a chord and cello enters immediately, triplets rolling continuously. Remember this forward rush; it runs through the whole concerto.[3]\n- **Track 1 · approx. 1:10** Notice fast figures yielding to the cello’s long melody. Steadier string chords support the solo; hear the bow’s clear grains turn into long-breathed lines.[3]\n- **Track 1 · approx. 5:00** The lyrical line becomes central again and the music gradually draws inward. Hear the solo soften its manner, making space for lighter dance steps to come; the three tracks together form continuous music.[3][4]\n- **Track 2 · 0:00** Allegretto con moto changes the light: muted strings play a miniature minuet. The sound is restrained, the beat still gently moving forward as though on tiptoe.[4]\n- **Track 2 · approx. 1:00** Divide your hearing into two layers: the orchestra’s regular dance below, the cello’s freer song above. Hear the solo cross gaps between short phrases and reconnect with the dance pulse.[4]\n- **Track 3 · 0:00** Tempo I restores the opening motion. Familiar triplets roll up again; hear soloist and orchestra exchange initiative anew, tenderness turning to stronger propulsion.[3]\n- **Track 3 · approx. 1:00** Notice subsequent syncopation: melodic accents seem slightly out of step, giving phrases a gentle sway. Cello unfolds a new theme, combining song and drive.[3][4]\n- **Track 3 · approx. 8:00** In the final acceleration and closing stretch, seek the opening figures’ return. Fast notes, the solo’s bright register and orchestral answers together drive towards the coda, ending in A major.[3][4]"
+        },
+        {
+          "source_sha256": "2b94e3ec10f005386ecf933149630da52a5ae1b00bd4e4b7f0f8fe0fca75b673",
+          "source": "## 3. 西贝柳斯《第一交响曲》",
+          "text": "## 3. Sibelius — Symphony No.1"
+        },
+        {
+          "source_sha256": "0b9d5620c22a2bf274210054ecabb8d62b377b22ba04141fb7a686cf353d3d28",
+          "source": "对应版本：Santtu-Matias Rouvali 指挥 Gothenburg Symphony Orchestra（Alpha Classics，２０１９年）；每条曲目从 0:00 重新计时，标有“约”的中途位置按乐章时长比例换算。[5][6]",
+          "text": "Reference recording: Santtu-Matias Rouvali conducting the Gothenburg Symphony Orchestra (Alpha Classics, 2019); each track restarts at 0:00, and intermediate positions marked “approx.” are converted in proportion to movement durations.[5][6]"
+        },
+        {
+          "source_sha256": "3c7e672455fc1b92b2280d1adf08252b356e7a8000f12b99eb74575feac7d8e1",
+          "source": "- **曲目 1 · 0:00** Andante ma non troppo：独奏单簧管浮在极轻的定音鼓滚奏上。先记住它的语气，尤其是长音之后怎样继续说下去；终乐章会重新接过这句话。[5]\n- **曲目 1 · 约 1:30** 单簧管的独白结束，弦乐开始涌动，Allegro energico 的共同脉搏建立起来。听声音怎样从一个人的呼吸，迅速变成整个乐队的运动。[5]\n- **曲目 1 · 约 11:10** 留意最后的收束：大幅度的乐队动作退去，弦乐以两个 pizzicato 和弦结束。两个短音之后留下的空白，是这个乐章鲜明的句号。[7]\n- **曲目 2 · 0:00** Andante：加上 mute 的弦乐唱出柔和旋律，竖琴的拨弦轻轻托住它。听上方的线条缓缓移动，低处持续的声音怎样让空间保持稳定。[5][8]\n- **曲目 2 · 约 5:15** 留意慢乐章内部的风暴：短小动机越来越急切，声部接力，乐队逐渐加厚。听安静的歌唱怎样积累出强烈的推动力。[6][7]\n- **曲目 2 · 约 7:30** 开头的主题重新回来。此时可以比较同一条旋律的分量：经过刚才的激烈段落，较轻的声音与句间停顿听起来更深。[6][7]\n- **曲目 3 · 0:00** Scherzo：弦乐 pizzicato 与定音鼓把节奏推到前景。定音鼓直接说出主题，乐队随后接过；注意短音之间的弹跳与撞击感。[7]\n- **曲目 3 · 约 2:00** Trio 放宽了步伐，圆号与长笛带来较舒展的线条。把注意力从强烈的节奏转向音色，听长音怎样打开刚才紧凑的空间。[6][7]\n- **曲目 3 · 约 4:10** Scherzo 的材料回来，短促动作重新聚拢。听定音鼓与弦乐怎样把身体的紧张感拉回来，并一路推向结尾。[6][7]\n- **曲目 4 · 0:00** Finale，Quasi una fantasia：第一乐章的单簧管旋律由弦乐强烈奏出。认出熟悉的轮廓，再听它怎样从孤独的独白变成集体的呼喊。[5]\n- **曲目 4 · 约 5:10** Andante assai 的宽广歌唱展开，弦乐与竖琴让旋律获得更大的空间。留意长旋律下面持续的低音：表面在流动，底部却牢牢托住整片声音。[6]\n- **曲目 4 · 约 13:05** 最后的高潮走向收束，等待两个 pizzicato 和弦。它们遥遥回应第一乐章的结尾：庞大的乐队声音退去，全曲留下两个简短、清楚的落点。[5][7]",
+          "text": "- **Track 1 · 0:00** Andante ma non troppo: solo clarinet floats over a very soft timpani roll. Remember its manner, especially how it continues after long notes; the finale will take up this sentence again.[5]\n- **Track 1 · approx. 1:30** The clarinet soliloquy ends, strings surge and the Allegro energico establishes a shared pulse. Hear one person’s breath rapidly become the full orchestra’s movement.[5]\n- **Track 1 · approx. 11:10** Notice the ending: large orchestral gestures withdraw and strings close with two pizzicato chords. The blank space after these short sounds is the movement’s distinctive full stop.[7]\n- **Track 2 · 0:00** Andante: muted strings sing a gentle melody supported by plucked harp. Hear the upper line move slowly and sustained lower sounds stabilise the space.[5][8]\n- **Track 2 · approx. 5:15** Notice the storm within the slow movement: short motifs grow urgent, parts relay one another and the orchestra thickens. Hear quiet song accumulate intense propulsion.[6][7]\n- **Track 2 · approx. 7:30** The opening theme returns. Compare its weight: after the intense passage, lighter sounds and pauses between phrases seem deeper.[6][7]\n- **Track 3 · 0:00** Scherzo: pizzicato strings and timpani bring rhythm forward. Timpani state the theme directly, the orchestra taking it up; notice bounce and impact between short notes.[7]\n- **Track 3 · approx. 2:00** The Trio broadens the pace, horns and flute offering more expansive lines. Shift attention from forceful rhythm to timbre, hearing long notes open the previously tight space.[6][7]\n- **Track 3 · approx. 4:10** Scherzo material returns and short gestures regroup. Hear timpani and strings restore bodily tension and drive all the way to the ending.[6][7]\n- **Track 4 · 0:00** Finale, Quasi una fantasia: strings intensely state the first movement’s clarinet melody. Recognise its outline, then hear the solitary monologue become a collective cry.[5]\n- **Track 4 · approx. 5:10** Broad Andante assai song unfolds, strings and harp giving the melody larger space. Notice sustained bass beneath the long line: the surface flows while the foundation firmly supports the whole sound.[6]\n- **Track 4 · approx. 13:05** The final climax moves towards closure; wait for two pizzicato chords. They remotely answer the first movement’s ending: immense orchestral sound withdraws, leaving two brief, clear landing points.[5][7]"
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "9c8d287911c970bb2bf031b6f5d01b4eefd252ec37e161ff1be0e66f53d9a3f0",
+          "source": "[1] 高平：《山》管弦乐版作品说明，[SOUNZ](https://sounz.org.nz/works/21075)。",
+          "text": "[1] Gao Ping: The Mountain, orchestral work note, [SOUNZ](https://sounz.org.nz/works/21075)."
+        },
+        {
+          "source_sha256": "807a60f895c07e61652ac2e9dce132f67db28e38a2cac657c3e9df8711b2b159",
+          "source": "[2] Chandos：《Saint-Saëns：Cello Concertos，Etc.》录音与曲目说明，[专辑册](https://www.chandos.net/chanimages/Booklets/CHSA5162.pdf)。",
+          "text": "[2] Chandos: Saint-Saëns: Cello Concertos, Etc., recording and track notes, [album booklet](https://www.chandos.net/chanimages/Booklets/CHSA5162.pdf)."
+        },
+        {
+          "source_sha256": "cefed2d8e8abe6b2b332488e845d6eebc1bff1f8897d054a6e3ba6d9c5cdf371",
+          "source": "[3] Des Moines Symphony：圣-桑《第一大提琴协奏曲》导赏，[Program Notes](https://www.dmsymphony.org/about/news/program-notes-camille-saint-saens-cello-concert-no-1/)。",
+          "text": "[3] Des Moines Symphony: Saint-Saëns First Cello Concerto guide, [Program Notes](https://www.dmsymphony.org/about/news/program-notes-camille-saint-saens-cello-concert-no-1/)."
+        },
+        {
+          "source_sha256": "ed312c5b4879aa65bcac4eebff57509cd1cb0547ff5005d10e8f1fb5ce2d5211",
+          "source": "[4] Hugh Macdonald：圣-桑《第一大提琴协奏曲》导赏，[Boston Symphony Orchestra](https://www.bso.org/works/saint-saens-cello-concerto-no-1)。",
+          "text": "[4] Hugh Macdonald: Saint-Saëns First Cello Concerto guide, [Boston Symphony Orchestra](https://www.bso.org/works/saint-saens-cello-concerto-no-1)."
+        },
+        {
+          "source_sha256": "530f39634348850c817a9147b35c44b7803fdbf84e4dce82edf2e30e154b7ae2",
+          "source": "[5] Andrew Mellor：《Sibelius：Symphony No. 1 ＆ En Saga》录音说明，[Alpha Classics 专辑册](https://www.eclassical.com/shop/17115/art89/5114689-edc48f-3760014194405_01.pdf)。",
+          "text": "[5] Andrew Mellor: Sibelius: Symphony No. 1 & En Saga recording notes, [Alpha Classics album booklet](https://www.eclassical.com/shop/17115/art89/5114689-edc48f-3760014194405_01.pdf)."
+        },
+        {
+          "source_sha256": "003504f8bc41b3945e9c64871bf6550861b4a84d7e77a28c85ddd8d20abd66de",
+          "source": "[6] Brian Hogwood：西贝柳斯《第一交响曲》分段聆听指南，中途时间位置的比例换算参照，[Arcana](https://arcana.fm/2015/02/14/rattle-conducts-sibelius-symphony-no-1/)。",
+          "text": "[6] Brian Hogwood: Sibelius First Symphony sectional listening guide, reference for proportional conversion of intermediate times, [Arcana](https://arcana.fm/2015/02/14/rattle-conducts-sibelius-symphony-no-1/)."
+        },
+        {
+          "source_sha256": "d040d35eb1a008141bcdf5cfe271d379ade393a9f1b8b48cb7f9e0a93638b61b",
+          "source": "[7] 西贝柳斯《第一交响曲》创作史与音乐分析，[Sibelius 专题网站](https://www.sibelius.klubi.fi/english/musiikki/ork_sinf_01.htm)。",
+          "text": "[7] Sibelius First Symphony composition history and musical analysis, [Sibelius website](https://www.sibelius.klubi.fi/english/musiikki/ork_sinf_01.htm)."
+        },
+        {
+          "source_sha256": "7d5813d5a5d46446238714c6252f25ca09081ea13b28273da6ae2766ea32c451",
+          "source": "[8] Seattle Symphony：西贝柳斯《第一交响曲》导赏，[Program Notes](https://www.seattlesymphony.org/en/beyond-the-stage/program-notes-sibelius-1)。",
+          "text": "[8] Seattle Symphony: Sibelius First Symphony guide, [Program Notes](https://www.seattlesymphony.org/en/beyond-the-stage/program-notes-sibelius-1)."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "816e1db151402e01c7ddc182f21c0c182c579dffba90d3eb77ee9f0fe3cd7a47",
+      "origin": "adopted_legacy_pair"
+    },
+    "selection.md": {
+      "source_sha256": "52e7b965691bcf6b89f0941e5f4454dfdbabd144157eec24c8d65ed21107c675",
+      "blocks": [
+        {
+          "source_sha256": "ac83b85c4e95db3b4b8b93db628965459b92f13accd26e8dec0333ea708acfbc",
+          "source": "Saint-Saëns 第一大提琴协奏曲选用 Neeme Järvi / Bergen Philharmonic Orchestra / Truls Mørk — cello / Chandos，看重的是奔涌、收束与克制抒情之间的变化。BBC Music Magazine 的 Helen Wallace 对能量塑形的分析，能帮助听众追踪独奏如何进入乐队段落、情绪为何转向；Guardian 的 Erica Jeal 也肯定其表达。相较 Clein 的轻盈活力，这版更突出情绪与结构的关联，取舍是乐队精确度仍有余地。Sibelius 第一交响曲则选 Santtu-Matias Rouvali / Gothenburg Symphony Orchestra / Alpha Classics：Gramophone 的 Edward Seckerson 将它列为首选，强调戏剧性与清晰度；BBC Music Magazine 的 Bayan Northcott 肯定多数速度衔接，尤其指出低声部丰满而清楚，有助于听见弦乐底层如何支撑并推动发展。相较 Vänskä，这里优先保留更大的情绪幅度，同时让发展脉络清楚可循；代价是第一、第四乐章结尾的拨弦明显放慢，高弦与小号也偶有锋利感。",
+          "text": "For Saint-Saëns’s First Cello Concerto, the choice is Neeme Järvi / Bergen Philharmonic Orchestra / Truls Mørk — cello / Chandos, valuing the changes between surging momentum, restraint and controlled lyricism. BBC Music Magazine’s Helen Wallace analyses the shaping of energy, helping listeners follow how the solo enters orchestral passages and why moods turn; The Guardian’s Erica Jeal also endorses its expression. Compared with Clein’s light vitality, this version highlights the relationship between emotion and structure, with room for greater orchestral precision as its trade-off. For Sibelius’s First Symphony, the choice is Santtu-Matias Rouvali / Gothenburg Symphony Orchestra / Alpha Classics: Gramophone’s Edward Seckerson names it his first choice, emphasising drama and clarity; BBC Music Magazine’s Bayan Northcott endorses most tempo transitions and particularly notes the full yet clear lower voices, helping reveal how lower strings support and propel development. Compared with Vänskä, this selection prioritises a larger emotional range while keeping the developmental path clear; the cost is noticeably slowed pizzicatos at the ends of the first and fourth movements, and occasional sharpness in high strings and trumpets."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "fc04dedba55d9cc65f472aef59e26c55c0d0942b514a7a6acd4a0b0ec3a2a6fb",
+      "origin": "adopted_legacy_pair"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "url": "https://aucklandphil.nz/concert/haydn-prokofiev/",
+  "title": "Haydn & Prokofiev",
+  "title_zh": "海顿与普罗科菲耶夫",
+  "series": "Classic Series",
+  "series_evidence": "Classic Series",
+  "performances": [
+    {
+      "date": "2027-08-19",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "venue_zh": "奥克兰市政厅大礼堂"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Katharina Wincor",
+      "role": "Conductor",
+      "name_zh": "卡塔琳娜·温科尔",
+      "role_zh": "指挥"
+    },
+    {
+      "name": "Jean-Guihen Queyras",
+      "role": "Cello",
+      "name_zh": "让-吉安·凯拉斯",
+      "role_zh": "大提琴"
+    }
+  ],
+  "program": [
+    {
+      "order": 1,
+      "composer": "Smetana",
+      "composer_zh": "斯美塔那",
+      "work": "The Moldau",
+      "work_zh": "《沃尔塔瓦河》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面称其为交响诗，未注明具体版本；推定演奏该交响诗全曲。"
+    },
+    {
+      "order": 2,
+      "composer": "Haydn",
+      "composer_zh": "海顿",
+      "work": "Symphony No.80",
+      "work_zh": "《第八十交响曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明具体版本或节选；推定演奏交响曲全曲。"
+    },
+    {
+      "order": 3,
+      "composer": "Prokofiev",
+      "composer_zh": "普罗科菲耶夫",
+      "work": "Sinfonia concertante",
+      "work_zh": "《交响协奏曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面明确为大提琴与管弦乐队作品，未注明具体版本或节选；推定演奏全曲。"
+    }
+  ],
+  "pre_concert_talk": null,
+  "notes": [
+    "Classic Series 出现在本场音乐会的类别标题中。",
+    "所给讲座摘录未列出本场音乐会；通用的18:45开讲时间及Concert Chamber场地未确认为本场安排。"
+  ],
+  "source": {
+    "fetched_at": "2026-10-14T09:24:41+00:00",
+    "text_hash": "6c4cffb835a08f32b7ef566fe241f260b88b894629838358d04b731baa3a5d19"
+  },
+  "history": [
+    {
+      "at": "2026-10-14T09:24:41+00:00",
+      "change": "created"
+    }
+  ]
+}

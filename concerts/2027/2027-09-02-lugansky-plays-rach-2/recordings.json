@@ -1,0 +1,1099 @@
+{
+  "researched_at": "2026-10-14T13:03:14+00:00",
+  "program_hash": "9ed62a10a4cf3c0f",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "Samuel Barber",
+        "work": "Second Essay for Orchestra, Op. 17",
+        "key": null,
+        "catalogue_no": "Op. 17",
+        "version": "Complete original orchestral work (1942); inferred from the programme listing.",
+        "movements": [],
+        "typical_duration_min": [
+          10,
+          12
+        ],
+        "version_notes": "A continuous single movement. A band arrangement also exists, but the concert listing gives no indication that it is intended. No alternative orchestral revision or cuts are announced.",
+        "sources": [
+          {
+            "title": "Lugansky Plays Rach 2",
+            "url": "https://aucklandphil.nz/concert/lugansky-plays-rach-2/"
+          },
+          {
+            "title": "Second Essay (for orchestra)",
+            "url": "https://www.wisemusicclassical.com/work/26059/Second-Essay-for-orchestra--Samuel-Barber/"
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "David Zinman",
+          "orchestra": "Baltimore Symphony Orchestra",
+          "soloists": [],
+          "label": "Argo / Decca",
+          "catalogue_no": "436 288-2; digital reissue E4362882",
+          "recorded": "1991",
+          "venue": "Joseph Meyerhoff Symphony Hall, Baltimore",
+          "release_title": "Barber: Adagio for Strings; Symphony No. 1; The School for Scandal; Essays",
+          "why": "Zinman takes first place by a narrow margin over Slatkin because David Hall's assessment combines dramatic vitality and warmth with exceptionally detailed orchestral textures, while BBC Music Magazine's David Michaels also strongly endorses the performances and engineering. That combination particularly suits following the opening woodwind exchanges into denser counterpoint and hearing how accumulated energy produces the final affirmation. The trade-off is a more direct, forceful presentation than the subtle expressive inflections praised in Slatkin.",
+          "sources": [
+            {
+              "title": "Barber: Symphony No. 1; Adagio; Essays — review",
+              "url": "https://www.classical-music.com/reviews/orchestral/barber-8",
+              "publication": "BBC Music Magazine",
+              "critic": "David Michaels",
+              "kind": "review",
+              "judgement": "Strongly endorses Zinman's performances and the recording's ability to convey orchestral sonority and impact."
+            },
+            {
+              "title": "Barber orchestral works — Stereo Review, May 1993, p. 96",
+              "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-HiFI-Stereo/90s/Stereo-Review-1993-05.pdf",
+              "publication": "Stereo Review",
+              "critic": "David Hall",
+              "kind": "review",
+              "judgement": "Praises warmth, dramatic vitality and finely detailed textures; finds the Second Essay especially powerful."
+            },
+            {
+              "title": "Barber: Adagio for Strings — official release",
+              "url": "https://www.deccaclassics.com/en/catalogue/products/barber-adagio-for-strings-7819",
+              "publication": "Decca Classics",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the performers and release corresponding to catalogue 4362882."
+            },
+            {
+              "title": "Barber: Adagio for Strings, Op. 11, etc.",
+              "url": "https://www.prestomusic.com/classical/products/7923569--barber-adagio-for-strings-op-11-etc",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms catalogue, 1991 recording, venue and the complete Second Essay track at approximately 10:27."
+            }
+          ],
+          "completeness_risk": "Low: the release contains the complete Second Essay as one track, approximately 10½ minutes.",
+          "spotify_queries": [
+            "Barber Second Essay Zinman Baltimore",
+            "Barber Adagio Symphony Essays Zinman"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ]
+        },
+        {
+          "rank": 3,
+          "conductor": "Thomas Schippers",
+          "orchestra": "New York Philharmonic",
+          "soloists": [],
+          "label": "Sony Classical",
+          "catalogue_no": "MHK 62837; digital reissue G010001222330F",
+          "recorded": "1965-02-02",
+          "venue": "Manhattan Center, New York City",
+          "release_title": "Thomas Schippers Conducts Barber, Menotti, Berg & D'Indy",
+          "why": "Schippers ranks above Alsop for the passionate force that Steve Schwartz finds inseparable from the work's unfolding transformations, rather than for excitement alone; his comparison with Järvi specifically favours Schippers's emotional impact. This offers a compelling route from the questioning opening to the fugue and concluding chorale as one developing emotional argument. The reservation is real disagreement: Martin Cotton hears a tentative opening and prefers Slatkin, whereas another BBC Music Magazine assessment calls Schippers's Second Essay strong.",
+          "sources": [
+            {
+              "title": "American Orchestral Classics: Ives and Barber",
+              "url": "https://www.classical.net/music/recs/reviews/c/cha09053a.php",
+              "publication": "Classical Net",
+              "critic": "Steve Schwartz",
+              "kind": "review",
+              "judgement": "Directly compares Schippers and Järvi in the Second Essay, preferring Schippers's passionate impact."
+            },
+            {
+              "title": "Barber, Menotti, Berg, D'Indy",
+              "url": "https://www.classical-music.com/reissues/barber-menotti-berg-doindy",
+              "publication": "BBC Music Magazine",
+              "critic": "Martin Cotton",
+              "kind": "review",
+              "judgement": "Finds the Second Essay's opening tentative and recommends Slatkin instead."
+            },
+            {
+              "title": "Barber: Violin Concerto, Piano Concerto & Adagio for Strings — review excerpt",
+              "url": "https://www.prestomusic.com/classical/products/7980464--barber-violin-concerto-piano-concerto-adagio-for-strings",
+              "publication": "BBC Music Magazine, Christmas 2009, reproduced by Presto Music",
+              "critic": null,
+              "kind": "review",
+              "judgement": "Praises Schippers's Second Essay as a strong performance on a later anthology."
+            },
+            {
+              "title": "Thomas Schippers Conducts Barber, Menotti, Berg & D'Indy",
+              "url": "https://www.prestomusic.com/classical/products/8129661--thomas-schippers-conducts-barber-menotti-berg-dindy",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the Sony digital release and complete New York Philharmonic performance."
+            },
+            {
+              "title": "Barber concertos and orchestral works — recording catalogue",
+              "url": "https://epl.bibliocommons.com/v2/record/S5C1495912",
+              "publication": "Edmonton Public Library",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Identifies the Second Essay session as 2 February 1965 at Manhattan Center, conducted by Schippers."
+            }
+          ],
+          "completeness_risk": "Low: complete performance; reissues list approximately 10:41–10:43. Select the Second Essay track, since the anthology mixes orchestras and conductors.",
+          "spotify_queries": [
+            "Barber Second Essay Schippers New York",
+            "Thomas Schippers Conducts Barber Menotti"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "Presto Music"
+          ]
+        },
+        {
+          "rank": 4,
+          "conductor": "Marin Alsop",
+          "orchestra": "Royal Scottish National Orchestra",
+          "soloists": [],
+          "label": "Naxos",
+          "catalogue_no": "8.559134",
+          "recorded": "1999-05-03",
+          "venue": "Henry Wood Hall, Glasgow",
+          "release_title": "Barber: Orchestral Works, Volume 5",
+          "why": "Alsop narrowly precedes Järvi because Gramophone praises the Second Essay's sustained momentum through its climaxes, and Walter Simmons hears carefully shaped phrasing in rich yet transparent sound. That combination should help connect the lyrical opening, answering orchestral voices and increasingly concentrated development without treating the climaxes as isolated events. The trade-off is disputed dramatic bite: Rad Bennett finds the lyricism persuasive but the hard edges softened and the recording perspective distant.",
+          "sources": [
+            {
+              "title": "Barber: Orchestral Works Volume 5 — Gramophone review excerpt",
+              "url": "https://www.prestomusic.com/classical/products/7928650--barber-orchestral-works-volume-5",
+              "publication": "Gramophone Classical Music Guide 2010, reproduced by Presto Music",
+              "critic": null,
+              "kind": "review",
+              "judgement": "Praises the Second Essay's coherent momentum, avoidance of stretched climaxes and effective recorded impact."
+            },
+            {
+              "title": "Barber: Knoxville; Toccata Festiva; Essays Nos. 2 and 3",
+              "url": "https://walter-simmons.com/writings/1219",
+              "publication": "Fanfare, reprinted on Walter Simmons's website",
+              "critic": "Walter Simmons",
+              "kind": "review",
+              "judgement": "Praises transparent sound, meticulous phrasing and beautiful performances of both Essays, while retaining Slatkin as his preference."
+            },
+            {
+              "title": "Samuel Barber: Knoxville; Second and Third Essays; Toccata Festiva",
+              "url": "https://www.soundstagenetwork.com/music/reviews/rev605.htm",
+              "publication": "SoundStage!",
+              "critic": "Rad Bennett",
+              "kind": "review",
+              "judgement": "Admires the lyricism and brass sonority but finds insufficient dramatic edge and a distant, insufficiently focused recording."
+            },
+            {
+              "title": "Barber: Orchestral Works Volume 5 — official back cover",
+              "url": "https://www.naxos.com/Handler/GetBackcover.ashx/?file=https%3A%2F%2Fcdn.naxos.com%2FSharedFiles%2Fpdf%2Frear%2F8.559134r.pdf",
+              "publication": "Naxos",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms catalogue, performers, the Second Essay's 1999 session and Henry Wood Hall venue."
+            }
+          ],
+          "completeness_risk": "Low: complete single-track performance, approximately eleven minutes. Gauvin and Trotter appear in other works on the album, not in the Second Essay.",
+          "spotify_queries": [
+            "Barber Second Essay Alsop Royal Scottish",
+            "Barber Orchestral Works Volume 5 Alsop"
+          ],
+          "professional_sources": [
+            "Presto Music"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "rank": 2,
+          "conductor": "Leonard Slatkin",
+          "orchestra": "Saint Louis Symphony Orchestra",
+          "soloists": [],
+          "label": "EMI / Angel",
+          "catalogue_no": "CDC 7 49463 2; digital reissue 7494635",
+          "recorded": "1988-05-03",
+          "venue": "Powell Hall, Saint Louis, Missouri",
+          "release_title": "Music of Samuel Barber",
+          "why": "Slatkin ranks above Schippers for the balance between expressive shaping and orchestral refinement: Walter Simmons explicitly preferred this release's playing and sound, while K. Robert Schwarz admired its finely varied dynamics and tempo inflections. Those qualities make it a particularly rewarding companion for tracing how a phrase changes character as Barber passes it through the orchestra. The trade-off is that Schippers's advocates hear a more searing emotional urgency in his account.",
+          "sources": [
+            {
+              "title": "Samuel Barber: A Once-Suppressed Symphony, Three Essays, and Other Orchestral Works",
+              "url": "https://walter-simmons.com/writings/794",
+              "publication": "Fanfare, reprinted on Walter Simmons's website",
+              "critic": "Walter Simmons",
+              "kind": "review",
+              "judgement": "Finds Slatkin's Essays superb and prefers the orchestral playing and recording to the earlier Schippers release."
+            },
+            {
+              "title": "Barber: Orchestral Works — High Fidelity, June 1989, pp. 62–63",
+              "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-High-Fidelity/80s/High-Fidelity-1989-06.pdf",
+              "publication": "High Fidelity",
+              "critic": "K. Robert Schwarz",
+              "kind": "review",
+              "judgement": "Praises Slatkin's subtle expressive inflections and preservation of proportion without sentimental excess."
+            },
+            {
+              "title": "Barber: Adagio for Strings & 3 Essays for Orchestra",
+              "url": "https://www.prestomusic.com/classical/products/8630976--barber-adagio-for-strings-3-essays-for-orchestra",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the session date, Powell Hall, performers and complete Second Essay at 10:59."
+            }
+          ],
+          "completeness_risk": "Low: complete single-track performance, 10:59.",
+          "spotify_queries": [
+            "Barber Second Essay Slatkin Saint Louis",
+            "Music of Samuel Barber Slatkin"
+          ],
+          "professional_sources": [],
+          "what_is_unverified": "no review with a working link"
+        },
+        {
+          "rank": 5,
+          "conductor": "Neeme Järvi",
+          "orchestra": "Detroit Symphony Orchestra",
+          "soloists": [],
+          "label": "Chandos",
+          "catalogue_no": "CHAN 9908; originally CHAN 9053",
+          "recorded": "1991-11-08 to 1991-11-09",
+          "venue": "Detroit Symphony Orchestra Hall",
+          "release_title": "Barber: Three Essays for Orchestra; Excerpts from Vanessa; Music for a Scene from Shelley; Medea's Meditation and Dance of Vengeance",
+          "why": "Järvi remains a valuable alternative for the elegant, concentrated account that Steve Schwartz places among the work's best recordings, particularly as a contrast to the broader readings above. For repeated listening, that emphasis offers a way into the work's economy and transformations rather than only its climactic weight. It stays fifth because Schwartz finds Schippers more emotionally overwhelming, while David Hall's assessment of the original release raises a reservation about diffuse recorded sound.",
+          "sources": [
+            {
+              "title": "American Orchestral Classics: Ives and Barber",
+              "url": "https://www.classical.net/music/recs/reviews/c/cha09053a.php",
+              "publication": "Classical Net",
+              "critic": "Steve Schwartz",
+              "kind": "review",
+              "judgement": "Ranks Järvi's Second Essay highly for its elegance, but finds Schippers more emotionally powerful."
+            },
+            {
+              "title": "Ives: Symphony No. 1; Barber: Three Essays — Stereo Review, August 1992, p. 78",
+              "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-HiFI-Stereo/90s/Stereo-Review-1992-08.pdf",
+              "publication": "Stereo Review",
+              "critic": "David Hall",
+              "kind": "review",
+              "judgement": "Finds the Second Essay the strongest Barber performance on the disc, but describes the recording as somewhat diffuse."
+            },
+            {
+              "title": "Barber: Orchestral Works — official booklet",
+              "url": "https://www.chandos.net/chanimages/Booklets/CH9908.pdf",
+              "publication": "Chandos",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms catalogue, performers, venue, November 1991 sessions and the complete Second Essay at 9:35."
+            }
+          ],
+          "completeness_risk": "Low: complete performance, approximately 9:35. Its shorter duration reflects a compact interpretation, not an identified cut.",
+          "spotify_queries": [
+            "Barber Second Essay Jarvi Detroit",
+            "Barber Three Essays Jarvi Chandos"
+          ],
+          "professional_sources": [],
+          "what_is_unverified": "no review with a working link"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "David Zinman / Baltimore Symphony Orchestra / Argo / Decca",
+        "why": "Zinman takes first place by a narrow margin over Slatkin because David Hall's assessment combines dramatic vitality and warmth with exceptionally detailed orchestral textures, while BBC Music Magazine's David Michaels also strongly endorses the performances and engineering. That combination particularly suits following the opening woodwind exchanges into denser counterpoint and hearing how accumulated energy produces the final affirmation. The trade-off is a more direct, forceful presentation than the subtle expressive inflections praised in Slatkin.",
+        "sources": [
+          {
+            "title": "Barber: Symphony No. 1; Adagio; Essays — review",
+            "url": "https://www.classical-music.com/reviews/orchestral/barber-8",
+            "publication": "BBC Music Magazine",
+            "critic": "David Michaels",
+            "kind": "review",
+            "judgement": "Strongly endorses Zinman's performances and the recording's ability to convey orchestral sonority and impact."
+          },
+          {
+            "title": "Barber orchestral works — Stereo Review, May 1993, p. 96",
+            "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-HiFI-Stereo/90s/Stereo-Review-1993-05.pdf",
+            "publication": "Stereo Review",
+            "critic": "David Hall",
+            "kind": "review",
+            "judgement": "Praises warmth, dramatic vitality and finely detailed textures; finds the Second Essay especially powerful."
+          },
+          {
+            "title": "Barber: Adagio for Strings — official release",
+            "url": "https://www.deccaclassics.com/en/catalogue/products/barber-adagio-for-strings-7819",
+            "publication": "Decca Classics",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms the performers and release corresponding to catalogue 4362882."
+          },
+          {
+            "title": "Barber: Adagio for Strings, Op. 11, etc.",
+            "url": "https://www.prestomusic.com/classical/products/7923569--barber-adagio-for-strings-op-11-etc",
+            "publication": "Presto Music",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms catalogue, 1991 recording, venue and the complete Second Essay track at approximately 10:27."
+          }
+        ],
+        "accepted_under": "owner-standard-20261006",
+        "album": {
+          "id": "7249bJ6IvQb7FmM9S3WSPS",
+          "name": "Barber: Adagio; Symphony No.1 etc.",
+          "release_date": "1992-01-01",
+          "artists": [
+            "Samuel Barber",
+            "Baltimore Symphony Orchestra",
+            "David Zinman"
+          ],
+          "url": "https://open.spotify.com/album/7249bJ6IvQb7FmM9S3WSPS"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:2xnbmkEhyZmSooNbr1CNfR",
+            "name": "Second Essay for Orchestra, Op. 17",
+            "disc": 1,
+            "track": 5,
+            "duration_ms": 633333,
+            "artists": [
+              "Samuel Barber",
+              "Baltimore Symphony Orchestra",
+              "David Zinman"
+            ]
+          }
+        ],
+        "coverage": [],
+        "total_min": 10.6,
+        "match_reason": "Barber: Adagio; Symphony No.1 etc. matches the requested Zinman/Baltimore recording. Disc 1, track 5, Second Essay for Orchestra, Op. 17 (10:33), contains the complete continuous orchestral work.",
+        "warnings": [
+          "no reliable section list: completeness rests on duration and the release's track list"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "The selection matches David Zinman and the Baltimore Symphony Orchestra’s Argo/Decca recording, catalogue 4362882/E4362882; Presto identifies the October 1991 sessions at Joseph Meyerhoff Symphony Hall. Qobuz’s corresponding release lists the complete Second Essay, Op. 17 as track 5 at 10:33, consistent with the supplied rounded 10.6 minutes, while Presto lists 10:27. The selected single track covers the continuous original orchestral work, with no evidence of an arrangement, excerpt, cut or missing section, and no ordering issue. Auckland Philharmonia’s listing names only Essay No. 2, so the live edition cannot be compared more specifically from that official listing; this is not a conflict.",
+          "sources": [
+            {
+              "title": "Decca Classics — BARBER Adagio for Strings",
+              "url": "https://www.deccaclassics.com/en/catalogue/products/barber-adagio-for-strings-7819"
+            },
+            {
+              "title": "Presto Music — Barber: Adagio for Strings, Op. 11, etc., E4362882",
+              "url": "https://www.prestomusic.com/classical/products/7923569--barber-adagio-for-strings-op-11-etc"
+            },
+            {
+              "title": "Qobuz — Barber: Adagio; Symphony No.1 etc.",
+              "url": "https://www.qobuz.com/us-en/album/barber-adagio-symphony-no1-etc-baltimore-symphony-orchestra-david-zinman/0002894362882"
+            },
+            {
+              "title": "Wise Music Classical — Second Essay (for orchestra) (1942)",
+              "url": "https://www.wisemusicclassical.com/work/26059/Second-Essay-for-orchestra--Samuel-Barber/"
+            },
+            {
+              "title": "Auckland Philharmonia — Lugansky Plays Rach 2",
+              "url": "https://aucklandphil.nz/concert/lugansky-plays-rach-2/"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "lead",
+          "rank": 1,
+          "candidate": "Thomas Schippers / New York Philharmonic / Sony Classical / Sony Heritage",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "no reliable section list: completeness rests on duration and the release's track list",
+            "unverified lead (A second different professional publication's original review has not been verified. Work-specific recording date and venue have not been established; the anthology spans several sessions.): must be confirmed from a cited source"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "The matching Sony digital release lists track 3 as Second Essay for Orchestra, Op. 17, performed by Thomas Schippers and the New York Philharmonic, lasting 10:42—exactly the supplied 10.7 minutes. This supports selection of the complete continuous orchestral work: its duration matches the publisher’s approximately 10-minute 1942 score, and no arrangement, excerpt or alternative version is identified. Walter Simmons’s original 1997 Fanfare review, preserved on his website, connects MHK 62837 to Schippers’s Columbia recordings and supplies the previously unverified second professional publication. The exact recording date and venue remain unestablished, but the release credits and track listing support recording identity, completeness and order.",
+            "sources": [
+              {
+                "title": "Qobuz: Barber — Adagio et pièces diverses",
+                "url": "https://www.qobuz.com/be-fr/album/barber-adagio-et-pieces-diverses-thomas-schippers-new-york-philharmonic-columbia-symphony-orchestra/5099750817025"
+              },
+              {
+                "title": "Wise Music Classical: Second Essay (for orchestra) (1942)",
+                "url": "https://www.wisemusicclassical.com/work/26059/Second-Essay-for-orchestra--Samuel-Barber/"
+              },
+              {
+                "title": "Walter Simmons: Fanfare review of Sony Masterworks Heritage MHK 62837 (1997)",
+                "url": "https://walter-simmons.com/writings/455"
+              }
+            ]
+          },
+          "search_expanded": true
+        }
+      ],
+      "last_try": "2026-10-15T11:57:11+00:00",
+      "recompare": {
+        "standard": "owner-standard-20261006",
+        "at": "2026-10-21T04:29:14+00:00",
+        "previous": {
+          "recording": "Thomas Schippers / New York Philharmonic / Sony Classical / Sony Heritage",
+          "album": "1UBj51dcrvFx5jSTWduskn",
+          "why": "BBC Music Magazine's assessments differ: one praises this Second Essay's strength, while Martin Cotton finds its opening tentative on the Schippers anthology. That disagreement makes it worth investigating as a characterful alternative, but it prevents treating its reputation as sufficient evidence of uniformly revealing execution; I have not listened through it myself."
+        },
+        "attempts": [
+          {
+            "rank": 1,
+            "candidate": "David Zinman / Baltimore Symphony Orchestra / Argo / Decca",
+            "status": "pass",
+            "failures": [],
+            "warnings": [
+              "no reliable section list: completeness rests on duration and the release's track list"
+            ]
+          }
+        ],
+        "outcome": "replaced"
+      }
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Sergei Rachmaninov",
+        "work": "Piano Concerto No. 2 in C minor, Op. 18",
+        "key": "C minor",
+        "catalogue_no": "Op. 18",
+        "version": "Complete published concerto for piano and orchestra (1901); inferred from the programme listing.",
+        "movements": [
+          "Moderato",
+          "Adagio sostenuto",
+          "Allegro scherzando"
+        ],
+        "typical_duration_min": [
+          31,
+          38
+        ],
+        "version_notes": "No major original-versus-revised version choice comparable to Concertos Nos. 1 or 4 applies. Historical performances can contain cuts; all three movements alone do not prove that every passage is present. The concert announces no cuts or arrangement.",
+        "sources": [
+          {
+            "title": "Lugansky Plays Rach 2",
+            "url": "https://aucklandphil.nz/concert/lugansky-plays-rach-2/"
+          },
+          {
+            "title": "Rachmaninov: The Piano Concertos",
+            "url": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67501/2"
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "conductor": "Andrew Litton",
+          "orchestra": "Dallas Symphony Orchestra",
+          "soloists": [
+            "Stephen Hough"
+          ],
+          "label": "Hyperion",
+          "catalogue_no": "CDA67501/2",
+          "recorded": "2004",
+          "venue": "Eugene McDermott Concert Hall, Morton H. Meyerson Symphony Center, Dallas",
+          "release_title": "Rachmaninov: The Piano Concertos; Paganini Rhapsody",
+          "why": "I rank this above Richter because Jed Distler's BBC review particularly supports its rigorous symphonic direction, while Andrew Clements praises reciprocal ensemble support. My inference is that its momentum makes the relationship between accompaniment, melody and larger structural movement especially useful to follow repeatedly. The trade-off is substantial: Bryce Morrison considers Hough's opening too brisk, so this is a strongly disputed interpretive choice, not a neutral benchmark; these are critics' judgments, not my own complete listening assessment.",
+          "sources": [
+            {
+              "title": "Rachmaninov: Piano Concertos Nos. 1–4; Rhapsody on a Theme of Paganini",
+              "url": "https://www.classical-music.com/reviews/orchestral/rachmaninov-81",
+              "publication": "BBC Music Magazine",
+              "critic": "Jed Distler",
+              "kind": "review",
+              "judgement": "Finds the Second brisk and rigorous, with Litton emphasizing its symphonic character and anchoring Hough's playing."
+            },
+            {
+              "title": "Rachmaninov: Piano Concertos Nos. 1–4; Paganini Rhapsody — Hough/Dallas/Litton",
+              "url": "https://www.theguardian.com/music/2004/oct/22/classicalmusicandopera.shopping",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "Praises controlled ebb and flow and reciprocal piano–orchestra support."
+            },
+            {
+              "title": "Rachmaninov the pianist",
+              "url": "https://www.gramophone.co.uk/international-piano/features/article/rachmaninov-the-pianist",
+              "publication": "International Piano",
+              "critic": "Bryce Morrison",
+              "kind": "review",
+              "judgement": "In a retrospective comparison, criticizes Hough's Second Concerto opening as excessively brisk."
+            },
+            {
+              "title": "Rachmaninov: The Piano Concertos — CDA67501/2",
+              "url": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67501/2",
+              "publication": "Hyperion Records",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the release, performers, catalogue number, recording year and Dallas venue."
+            }
+          ],
+          "completeness_risk": "Low: all three movements are included, approximately 32 minutes. Its shorter duration reflects brisk interpretation; no cuts are identified in the verified reviews.",
+          "spotify_queries": [
+            "Rachmaninov Concerto 2 Hough Litton",
+            "Hough Rachmaninov Piano Concertos Hyperion"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "Gramophone",
+            "The Guardian"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Sakari Oramo",
+          "orchestra": "City of Birmingham Symphony Orchestra",
+          "soloists": [
+            "Nikolai Lugansky"
+          ],
+          "label": "Warner Classics",
+          "catalogue_no": "2564 61946-2",
+          "recorded": "2005",
+          "venue": "Symphony Hall, Birmingham",
+          "release_title": "Rachmaninov: Piano Concertos Nos. 2 & 4",
+          "why": "Tim Ashley finds Lugansky's Second brooding and dramatically weighty. MusicWeb's Peter J. Lawson, which does not count toward the professional-review threshold here, praises clarity but questions rubato that disrupts orchestral continuity. That makes this a relevant alternative for investigating musical dialogue, with tonight's pianist providing only a potential tie-breaker; I have not listened through it myself.",
+          "sources": [
+            {
+              "title": "Rachmaninov: Piano Concertos 2 & 4 — Lugansky/CBSO/Oramo",
+              "url": "https://www.theguardian.com/music/2005/apr/08/classicalmusicandopera.shopping4",
+              "publication": "The Guardian",
+              "critic": "Tim Ashley",
+              "kind": "review",
+              "judgement": "Finds the Second introspective and weighty, with substantial dramatic rewards."
+            },
+            {
+              "title": "Rachmaninov: Piano Concertos 2 & 4",
+              "url": "https://musicwebinternational.com/2024/06/rachmaninov-piano-concertos-2-4-warner-classics/",
+              "publication": "MusicWeb International — excluded from qualifying professional count",
+              "critic": "Peter J. Lawson",
+              "kind": "review",
+              "judgement": "Praises incisive playing and detailed sound, but questions rubato's effect on accompaniment and continuity."
+            },
+            {
+              "title": "Rachmaninov: Piano Concertos Nos. 2 & 4",
+              "url": "https://www.warnerclassics.com/release/rachmaninov-piano-concertos-nos-2-4",
+              "publication": "Warner Classics",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms performers, release identity and CD barcode corresponding to 2564 61946-2."
+            }
+          ],
+          "completeness_risk": "Low: this is the complete concerto, not the isolated slow movement found on some compilations.",
+          "spotify_queries": [
+            "Lugansky Rachmaninov 2 Oramo",
+            "Lugansky Piano Concertos 2 4"
+          ],
+          "what_is_unverified": "A second different qualifying professional publication's judgment of this recording has not been verified. Session year and venue are corroborated by MusicWeb metadata, rather than the label's public release page."
+        },
+        {
+          "conductor": "Stanisław Wiśłocki",
+          "orchestra": "Warsaw Philharmonic Orchestra",
+          "soloists": [
+            "Sviatoslav Richter"
+          ],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "447 420-2",
+          "recorded": "1959",
+          "venue": "Philharmonic Hall, Warsaw",
+          "release_title": "Rachmaninov: Piano Concerto No. 2; Tchaikovsky: Piano Concerto No. 1",
+          "why": "BBC Music Magazine's comparative selection favors Richter's emotional and pianistic intensity, while Scherzo admires the performance's majesty but finds Wiśłocki's accompaniment comparatively coarse. I therefore place it below Hough for this listener's ensemble-detail priority, while retaining it as a compelling way to study cumulative tension, melodic inflection and the first movement's decisive return. The orchestral reservation matters more here than the recording's age; I have not independently listened through the performance.",
+          "sources": [
+            {
+              "title": "The best recordings of Rachmaninov's Piano Concerto No. 2",
+              "url": "https://www.classical-music.com/features/recordings/best-recordings-rachmaninovs-piano-concerto-no-2",
+              "publication": "BBC Music Magazine",
+              "critic": "Michael Beek (web byline)",
+              "kind": "comparative survey",
+              "judgement": "Selects Richter/Wiśłocki as the leading recording, emphasizing incandescent power, tenderness and brooding expression."
+            },
+            {
+              "title": "Sviatoslav Richter III — Scherzo, October 1999",
+              "url": "https://scherzo.es/wp-content/uploads/1999/10/1999-10-138.pdf",
+              "publication": "Scherzo",
+              "critic": null,
+              "kind": "review",
+              "judgement": "The indexed DG anthology review admires the Second's imposing majesty but considers Wiśłocki rougher than Sanderling."
+            },
+            {
+              "title": "Rachmaninov, Tchaikovsky Piano Concertos / Richter",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/rachmaninov-tchaikovsky-piano-concertos-richter-4901",
+              "publication": "Deutsche Grammophon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms Richter, Wiśłocki, Warsaw Philharmonic and release 4474202; Karajan conducts the Tchaikovsky coupling."
+            },
+            {
+              "title": "Prokofiev: Piano Concerto No. 5 & Rachmaninov: Piano Concerto No. 2",
+              "url": "https://www.prestomusic.com/classical/products/7941253--prokofiev-piano-concerto-no-5-rachmaninov-piano-concerto-no-2",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Track metadata for another issue of the same recording confirms Warsaw venue, 1959 recording and all three movements; no retailer opinion is used."
+            }
+          ],
+          "completeness_risk": "Low: the complete three-movement recording lasts approximately 34–35 minutes. Avoid confusing it with Richter/Sanderling recordings or attributing this Rachmaninov performance to Karajan.",
+          "spotify_queries": [
+            "Rachmaninov Concerto 2 Richter Wislocki",
+            "Richter Rachmaninov Tchaikovsky 447420"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Andrew Litton / Dallas Symphony Orchestra / Stephen Hough / Hyperion",
+        "why": "I rank this above Richter because Jed Distler's BBC review particularly supports its rigorous symphonic direction, while Andrew Clements praises reciprocal ensemble support. My inference is that its momentum makes the relationship between accompaniment, melody and larger structural movement especially useful to follow repeatedly. The trade-off is substantial: Bryce Morrison considers Hough's opening too brisk, so this is a strongly disputed interpretive choice, not a neutral benchmark; these are critics' judgments, not my own complete listening assessment.",
+        "sources": [
+          {
+            "title": "Rachmaninov: Piano Concertos Nos. 1–4; Rhapsody on a Theme of Paganini",
+            "url": "https://www.classical-music.com/reviews/orchestral/rachmaninov-81",
+            "publication": "BBC Music Magazine",
+            "critic": "Jed Distler",
+            "kind": "review",
+            "judgement": "Finds the Second brisk and rigorous, with Litton emphasizing its symphonic character and anchoring Hough's playing."
+          },
+          {
+            "title": "Rachmaninov: Piano Concertos Nos. 1–4; Paganini Rhapsody — Hough/Dallas/Litton",
+            "url": "https://www.theguardian.com/music/2004/oct/22/classicalmusicandopera.shopping",
+            "publication": "The Guardian",
+            "critic": "Andrew Clements",
+            "kind": "review",
+            "judgement": "Praises controlled ebb and flow and reciprocal piano–orchestra support."
+          },
+          {
+            "title": "Rachmaninov the pianist",
+            "url": "https://www.gramophone.co.uk/international-piano/features/article/rachmaninov-the-pianist",
+            "publication": "International Piano",
+            "critic": "Bryce Morrison",
+            "kind": "review",
+            "judgement": "In a retrospective comparison, criticizes Hough's Second Concerto opening as excessively brisk."
+          },
+          {
+            "title": "Rachmaninov: The Piano Concertos — CDA67501/2",
+            "url": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67501/2",
+            "publication": "Hyperion Records",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms the release, performers, catalogue number, recording year and Dallas venue."
+          }
+        ],
+        "album": {
+          "id": "6LC6CJTFAcfCNnan4AncdY",
+          "name": "Rachmaninoff: Piano Concertos 1-4; Paganini Rhapsody",
+          "release_date": "2004-10-01",
+          "artists": [
+            "Sergei Rachmaninoff",
+            "Stephen Hough",
+            "Dallas Symphony Orchestra",
+            "Andrew Litton"
+          ],
+          "url": "https://open.spotify.com/album/6LC6CJTFAcfCNnan4AncdY"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:0uMugl8KPh62uw7jqN3QsV",
+            "name": "Piano Concerto No. 2 in C Minor, Op. 18: I. Moderato",
+            "disc": 2,
+            "track": 1,
+            "duration_ms": 599160,
+            "artists": [
+              "Sergei Rachmaninoff",
+              "Stephen Hough",
+              "Dallas Symphony Orchestra",
+              "Andrew Litton"
+            ]
+          },
+          {
+            "uri": "spotify:track:0F7oZjMuBKFVkM45zTHmif",
+            "name": "Piano Concerto No. 2 in C Minor, Op. 18: II. Adagio sostenuto",
+            "disc": 2,
+            "track": 2,
+            "duration_ms": 662586,
+            "artists": [
+              "Sergei Rachmaninoff",
+              "Stephen Hough",
+              "Dallas Symphony Orchestra",
+              "Andrew Litton"
+            ]
+          },
+          {
+            "uri": "spotify:track:7mAssBLCrb555XIqsVz5cN",
+            "name": "Piano Concerto No. 2 in C Minor, Op. 18: III. Allegro scherzando",
+            "disc": 2,
+            "track": 3,
+            "duration_ms": 693133,
+            "artists": [
+              "Sergei Rachmaninoff",
+              "Stephen Hough",
+              "Dallas Symphony Orchestra",
+              "Andrew Litton"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Moderato",
+            "tracks": [
+              [
+                2,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Adagio sostenuto",
+            "tracks": [
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Allegro scherzando",
+            "tracks": [
+              [
+                2,
+                3
+              ]
+            ]
+          }
+        ],
+        "total_min": 32.6,
+        "match_reason": "The supplied metadata matches the requested Hough/Litton/Dallas recording and the 2004 complete-concertos release. Disc 2, tracks 1–3 contain all three movements of Piano Concerto No. 2, Op. 18, in order, totaling 32:34. No other works are included in the selection; movement coverage alone does not independently establish the absence of cuts.",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Andrew Litton / Dallas Symphony Orchestra / Stephen Hough / Hyperion",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null
+        }
+      ],
+      "last_try": "2026-10-14T21:30:47+00:00"
+    },
+    {
+      "order": 3,
+      "spec": {
+        "composer": "Charles Ives",
+        "work": "Symphony No. 2, S. 2",
+        "key": null,
+        "catalogue_no": "S. 2",
+        "version": "Complete five-movement symphony for orchestra; the concert's performing edition is unspecified.",
+        "movements": [
+          "Andante moderato",
+          "Allegro",
+          "Adagio cantabile",
+          "Lento maestoso",
+          "Allegro molto vivace"
+        ],
+        "typical_duration_min": [
+          35,
+          43
+        ],
+        "version_notes": "The programme cannot establish whether Bleuse will use the earlier published performing text or Jonathan Elkus's critical edition. Source differences include a second-movement repeat omitted from the 1951 publication, corrected notes and orchestration, and alternative details; Bernstein also made a 16-bar finale cut and prolonged the final discord. Repeat choices can change duration appreciably, while prolonging the final chord changes its effect rather than the overall length substantially.",
+        "sources": [
+          {
+            "title": "Lugansky Plays Rach 2",
+            "url": "https://aucklandphil.nz/concert/lugansky-plays-rach-2/"
+          },
+          {
+            "title": "Orchestra catalogue",
+            "url": "https://charlesives.org/catalogue/orchestra"
+          },
+          {
+            "title": "Symphony No. 2, S. 2 — Selected Critical Commentary",
+            "url": "https://live-charles-ives-society.pantheonsite.io/sites/default/files/2026-08/Sym2-Selected-Crit-Comm-2025.pdf"
+          },
+          {
+            "title": "American Classics — Ives Symphony No. 2: reproduced Gramophone edition comparison",
+            "url": "https://www.prestomusic.com/classical/products/7950647--american-classics-ives-symphony-no-2"
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "conductor": "Gustavo Dudamel",
+          "orchestra": "Los Angeles Philharmonic",
+          "soloists": [],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "483 9505; current label streaming issue UPC 028948610013",
+          "recorded": "February 2020",
+          "venue": "Walt Disney Concert Hall, Los Angeles",
+          "release_title": "Charles Ives: Complete Symphonies",
+          "why": "The sole ranked candidate: Geoff Brown's BBC review particularly supports the combination of warmth, rhythmic character and intelligible musical layers, making it a strong fit for hearing how familiar tunes become interacting symphonic material. My inference is that this can reward repeated listening to both the emotional flow and the counterpoint; the ranking reflects verified criticism, not my own complete audition. The trade-off is specific: Edward Seckerson's Gramophone review finds some disruptive trumpet detail insufficiently audible and notes an elongated final chord, so the performance's beauty does not make it a literal score reference.",
+          "sources": [
+            {
+              "title": "Ives: Symphonies Nos. 1–4",
+              "url": "https://www.classical-music.com/reviews/orchestral/ives-symphonies-nos-1-4",
+              "publication": "BBC Music Magazine",
+              "critic": "Geoff Brown",
+              "kind": "review",
+              "judgement": "Praises warm playing, sharply characterized rhythms, detailed textures and enthusiasm across the cycle."
+            },
+            {
+              "title": "Ives: Complete Symphonies review — Dudamel captures the rapture of an iconoclast",
+              "url": "https://www.theguardian.com/music/2020/aug/27/charles-ives-complete-symphonies-dudamel-laphil-review",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "Praises the Second's clearly disentangled contrapuntal quotations."
+            },
+            {
+              "title": "Gramophone Review: Ives Complete Symphonies — Los Angeles Philharmonic/Dudamel",
+              "url": "https://www.edwardseckerson.biz/reviews/gramophone-review-ives-complete-symphonies-los-angeles-philharmonic-orchestra-dudamel/",
+              "publication": "Gramophone — professional review republished by its critic",
+              "critic": "Edward Seckerson",
+              "kind": "review",
+              "judgement": "Admires contrapuntal characterization and lyrical exchanges, but criticizes recessed disruptive trumpets and records the lengthened final chord."
+            },
+            {
+              "title": "Ives Complete Symphonies / Dudamel",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/ives-complete-symphonies-dudamel-12060",
+              "publication": "Deutsche Grammophon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms Dudamel, Los Angeles Philharmonic and the current streaming release identity."
+            }
+          ],
+          "completeness_risk": "All five movements are present, approximately 36 minutes. Exact edition and second-movement repeat compliance are unverified; Seckerson confirms prolongation of the final discord. The release title covers the four numbered symphonies, not every symphonic work by Ives.",
+          "spotify_queries": [
+            "Ives Symphony 2 Dudamel",
+            "Ives Complete Symphonies Los Angeles"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Andrew Litton",
+          "orchestra": "Dallas Symphony Orchestra",
+          "soloists": [],
+          "label": "Hyperion",
+          "catalogue_no": "CDA67525",
+          "recorded": "2006",
+          "venue": "Eugene McDermott Concert Hall, Morton H. Meyerson Symphony Center, Dallas",
+          "release_title": "Ives: Symphonies Nos. 2 & 3; General William Booth Enters into Heaven",
+          "why": "Clements finds Litton's Second highly successful. This is a promising alternative to audition, but its position against Dudamel remains unresolved because a second original professional review could not be verified directly. I have not independently listened through it.",
+          "sources": [
+            {
+              "title": "Ives: Symphonies Nos. 2 and 3; General William Booth Enters into Heaven",
+              "url": "https://www.theguardian.com/music/2006/oct/06/classicalmusicandopera.shopping",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "Praises the Second's success on its own musical terms."
+            },
+            {
+              "title": "Ives: Symphonies Nos. 2 & 3 — CDA67525",
+              "url": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67525",
+              "publication": "Hyperion Records",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms performers, catalogue number, Dallas venue and complete five-movement inclusion."
+            },
+            {
+              "title": "Ives Symphonies — CDA67540 and CDA67525",
+              "url": "https://www.musicweb-international.com/classrev/2006/Oct06/Ives_CDA67540_67525.htm",
+              "publication": "MusicWeb International — excluded from qualifying professional count",
+              "critic": "Tony Haywood",
+              "kind": "identity",
+              "judgement": "Supplies the Second's January 2006 session year and approximately 40-minute duration; not used as qualifying criticism."
+            }
+          ],
+          "completeness_risk": "All five movements are included. Performing edition, repeat choices and final-chord treatment remain unverified.",
+          "spotify_queries": [
+            "Ives Symphony 2 Litton Dallas",
+            "Ives Litton Hyperion 67525"
+          ],
+          "what_is_unverified": "Only one original qualifying publication's review was directly verified. Hyperion reproduces other professional endorsements, but those label-hosted quotations were not counted; exact session dates and edition details remain unverified."
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Gustavo Dudamel / Los Angeles Philharmonic / Deutsche Grammophon",
+        "why": "The sole ranked candidate: Geoff Brown's BBC review particularly supports the combination of warmth, rhythmic character and intelligible musical layers, making it a strong fit for hearing how familiar tunes become interacting symphonic material. My inference is that this can reward repeated listening to both the emotional flow and the counterpoint; the ranking reflects verified criticism, not my own complete audition. The trade-off is specific: Edward Seckerson's Gramophone review finds some disruptive trumpet detail insufficiently audible and notes an elongated final chord, so the performance's beauty does not make it a literal score reference.",
+        "sources": [
+          {
+            "title": "Ives: Symphonies Nos. 1–4",
+            "url": "https://www.classical-music.com/reviews/orchestral/ives-symphonies-nos-1-4",
+            "publication": "BBC Music Magazine",
+            "critic": "Geoff Brown",
+            "kind": "review",
+            "judgement": "Praises warm playing, sharply characterized rhythms, detailed textures and enthusiasm across the cycle."
+          },
+          {
+            "title": "Ives: Complete Symphonies review — Dudamel captures the rapture of an iconoclast",
+            "url": "https://www.theguardian.com/music/2020/aug/27/charles-ives-complete-symphonies-dudamel-laphil-review",
+            "publication": "The Guardian",
+            "critic": "Andrew Clements",
+            "kind": "review",
+            "judgement": "Praises the Second's clearly disentangled contrapuntal quotations."
+          },
+          {
+            "title": "Gramophone Review: Ives Complete Symphonies — Los Angeles Philharmonic/Dudamel",
+            "url": "https://www.edwardseckerson.biz/reviews/gramophone-review-ives-complete-symphonies-los-angeles-philharmonic-orchestra-dudamel/",
+            "publication": "Gramophone — professional review republished by its critic",
+            "critic": "Edward Seckerson",
+            "kind": "review",
+            "judgement": "Admires contrapuntal characterization and lyrical exchanges, but criticizes recessed disruptive trumpets and records the lengthened final chord."
+          },
+          {
+            "title": "Ives Complete Symphonies / Dudamel",
+            "url": "https://www.deutschegrammophon.com/en/catalogue/products/ives-complete-symphonies-dudamel-12060",
+            "publication": "Deutsche Grammophon",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms Dudamel, Los Angeles Philharmonic and the current streaming release identity."
+          }
+        ],
+        "album": {
+          "id": "7mL2VhLxtdi8vDuznvnG1j",
+          "name": "Charles Ives: Complete Symphonies",
+          "release_date": "2020-08-28",
+          "artists": [
+            "Charles Ives",
+            "Los Angeles Philharmonic",
+            "Gustavo Dudamel"
+          ],
+          "url": "https://open.spotify.com/album/7mL2VhLxtdi8vDuznvnG1j"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:6FS8gSEJ1WgrlZwMyTGHmR",
+            "name": "Symphony No. 2: I. Andante moderato",
+            "disc": 1,
+            "track": 5,
+            "duration_ms": 352520,
+            "artists": [
+              "Charles Ives",
+              "Los Angeles Philharmonic",
+              "Gustavo Dudamel"
+            ]
+          },
+          {
+            "uri": "spotify:track:5NyxIhiGh8ACW9t6z2p6sI",
+            "name": "Symphony No. 2: II. Allegro",
+            "disc": 1,
+            "track": 6,
+            "duration_ms": 584200,
+            "artists": [
+              "Charles Ives",
+              "Los Angeles Philharmonic",
+              "Gustavo Dudamel"
+            ]
+          },
+          {
+            "uri": "spotify:track:4RyTrfSUf6rUriPnZ6neuR",
+            "name": "Symphony No. 2: III. Adagio cantabile",
+            "disc": 1,
+            "track": 7,
+            "duration_ms": 518240,
+            "artists": [
+              "Charles Ives",
+              "Los Angeles Philharmonic",
+              "Gustavo Dudamel"
+            ]
+          },
+          {
+            "uri": "spotify:track:5TIjbYFWUGGzxi4dno4FCk",
+            "name": "Symphony No. 2: IV. Lento maestoso",
+            "disc": 1,
+            "track": 8,
+            "duration_ms": 131613,
+            "artists": [
+              "Charles Ives",
+              "Los Angeles Philharmonic",
+              "Gustavo Dudamel"
+            ]
+          },
+          {
+            "uri": "spotify:track:02shpitdo0TTuTh4BbBeR7",
+            "name": "Symphony No. 2: V. Allegro molto vivace",
+            "disc": 1,
+            "track": 9,
+            "duration_ms": 565960,
+            "artists": [
+              "Charles Ives",
+              "Los Angeles Philharmonic",
+              "Gustavo Dudamel"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Andante moderato",
+            "tracks": [
+              [
+                1,
+                5
+              ]
+            ]
+          },
+          {
+            "section": "Allegro",
+            "tracks": [
+              [
+                1,
+                6
+              ]
+            ]
+          },
+          {
+            "section": "Adagio cantabile",
+            "tracks": [
+              [
+                1,
+                7
+              ]
+            ]
+          },
+          {
+            "section": "Lento maestoso",
+            "tracks": [
+              [
+                1,
+                8
+              ]
+            ]
+          },
+          {
+            "section": "Allegro molto vivace",
+            "tracks": [
+              [
+                1,
+                9
+              ]
+            ]
+          }
+        ],
+        "total_min": 35.9,
+        "match_reason": "Charles Ives: Complete Symphonies, released 2020-08-28, matches the requested Dudamel/Los Angeles Philharmonic recording. Tracks 5–9 contain all five movements of Symphony No. 2 in order, totaling 35:50. Exact performing edition and repeat compliance remain unverified.",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Gustavo Dudamel / Los Angeles Philharmonic / Deutsche Grammophon",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null
+        }
+      ],
+      "last_try": "2026-10-14T21:31:23+00:00"
+    }
+  ],
+  "matched_at": "2026-10-15T11:59:46+00:00"
+}

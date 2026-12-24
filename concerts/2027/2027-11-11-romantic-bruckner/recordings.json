@@ -1,0 +1,1610 @@
+{
+  "researched_at": "2026-10-14T22:30:02+00:00",
+  "program_hash": "9baa7064404a8d7d",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "Richard Wagner",
+        "work": "Die Meistersinger von Nürnberg: Prelude to Act I",
+        "key": "C major",
+        "catalogue_no": "WWV 96",
+        "version": "管弦乐前奏曲选段；依据官网所称的 Prelude／overture，解释为第一幕前奏曲，未公布其他改编。",
+        "movements": [
+          "Vorspiel (Act I)"
+        ],
+        "typical_duration_min": [
+          9,
+          11
+        ],
+        "version_notes": "这里只需完整的第一幕前奏曲，不是整部歌剧。第三幕前奏曲是另一段音乐；附带的学徒舞曲、名歌手入场等也不属于本次必需内容。",
+        "sources": [
+          {
+            "title": "Romantic Bruckner",
+            "url": "https://aucklandphil.nz/concert/romantic-bruckner/",
+            "publication": "Auckland Philharmonia",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认日期、演出者及前奏曲选段；未注明其他改编。"
+          },
+          {
+            "title": "Wagner: Overtures and Preludes — booklet",
+            "url": "https://cdn.naxosmusiclibrary.com/sharedfiles/booklets/CHA/booklet-CHSA5126.pdf",
+            "publication": "Chandos",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认作品编号及前奏曲的C大调中心。"
+          }
+        ]
+      },
+      "candidates": [],
+      "leads": [
+        {
+          "conductor": "Iván Fischer",
+          "orchestra": "Budapest Festival Orchestra",
+          "soloists": [],
+          "label": "Channel Classics",
+          "catalogue_no": "CCS SA 32713",
+          "recorded": "January 2012",
+          "venue": "Palace of Arts, Budapest",
+          "release_title": "Wagner: Götterdämmerung; Die Meistersinger von Nürnberg; Siegfried-Idyll",
+          "why": "BBC Music Magazine赞赏这段前奏曲轻快而稳妥、温暖且演奏精确；Gramophone也将同一发行列入编辑之选，两者对演奏水准的肯定一致。依据这些评价，我把它放在Karajan之前，作为反复追踪庄严主题、抒情旋律与活泼声部如何逐渐交织的首选，而不只听最后的辉煌效果。取舍是其轻盈流动的性格可能不如Karajan雄壮；这项排序是评论与聆听目标的匹配判断，我未完整试听该录音。",
+          "sources": [
+            {
+              "title": "Wagner",
+              "url": "https://www.classical-music.com/reviews/orchestral/wagner-fischer-orch-aug-13",
+              "publication": "BBC Music Magazine",
+              "critic": "Michael Scott Rohan",
+              "kind": "review",
+              "judgement": "具体称Meistersinger轻快、稳妥而温暖，并赞赏乐团新鲜、精确的演奏。"
+            },
+            {
+              "title": "Gramophone Choice — August 2013, reproduced in Concerto, printed page 66",
+              "url": "https://www.concerto.com.br/sites/default/files/Agosto-2013_site.pdf#page=69",
+              "publication": "Gramophone（编辑之选，由Concerto转载）",
+              "critic": null,
+              "kind": "award",
+              "judgement": "选中CCSSA32713，并将Fischer的指挥列为瓦格纳周年发行中的突出成果；此处可核的是编辑评选摘要。"
+            },
+            {
+              "title": "CCS SA 32713 — original booklet",
+              "url": "https://media.nativedsd.com/storage/nativedsd.com/wp-content/uploads/2020/07/02161016/32713.pdf",
+              "publication": "Channel Classics",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "原版内页确认演出者、编号、2012年1月及布达佩斯录音地点。"
+            }
+          ],
+          "completeness_risk": "低：第一轨是完整第一幕前奏曲，约9:59。Petra Lang只参与专辑中的其他选段；本曲没有声乐独唱。",
+          "spotify_queries": [
+            "Wagner Meistersinger Fischer Budapest",
+            "Fischer Wagner 32713"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        },
+        {
+          "conductor": "Herbert von Karajan",
+          "orchestra": "Berliner Philharmoniker",
+          "soloists": [],
+          "label": "EMI Classics",
+          "catalogue_no": "7243 5 62756 2 1",
+          "recorded": "1974",
+          "venue": "Philharmonie, Berlin",
+          "release_title": "Wagner: Orchestral Music",
+          "why": "BBC Music Magazine的Ates Orga赞赏精确的时机、锋利力度及高贵气势，Charles Osborne则认为这段Meistersinger的兴奋程度难以超越，但对整套诠释的个性保留意见。它适合听主题叠加如何累积力量、抒情段落如何转换成公共庆典，且有超出单纯音响展示的节奏控制。列在Fischer之后，是因为两位评论对其演奏能力的一致赞赏，同时伴随Osborne对诠释辨识度的疑问；我未完整试听该录音。",
+          "sources": [
+            {
+              "title": "Wagner: Preludes & Overtures",
+              "url": "https://www.classical-music.com/reissues/wagner-50",
+              "publication": "BBC Music Magazine",
+              "critic": "Ates Orga",
+              "kind": "review",
+              "judgement": "将Meistersinger列为经典演出，赞赏精确时机、锋利力度及强烈抒情能力。"
+            },
+            {
+              "title": "Karajan Conducts Wagner, Vol. 2 — April 1976, page 119",
+              "url": "https://manuals.plus/m/c1c96d5e0baac212f1e5d0f7f918ee87a9ada5cb4d5c7bd1900a718562c8cf9e.pdf",
+              "publication": "Hi-Fi News & Record Review（原刊扫描）",
+              "critic": "Charles Osborne",
+              "kind": "review",
+              "judgement": "高度赞赏Meistersinger的兴奋感与乐团技巧，但认为整套诠释有些缺乏个性。"
+            },
+            {
+              "title": "Karajan Conducts Wagner",
+              "url": "https://www.warnerclassics.com/de/release/karajan-conducts-wagner-0",
+              "publication": "Warner Classics",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认这组包括Meistersinger的柏林录音摄于1974年Philharmonie。"
+            },
+            {
+              "title": "Wagner: Orchestral Music — EMI 5627562",
+              "url": "https://musicweb-international.com/classRev/2004/Apr04/Wagner_Karajan.htm",
+              "publication": "MusicWeb International",
+              "critic": "Göran Forsling",
+              "kind": "identity",
+              "judgement": "此处仅用于核对所列CD编号、曲目及1974年录音身份，不计入专业评论门槛。"
+            }
+          ],
+          "completeness_risk": "低：选择1974年柏林的完整第一幕前奏曲，避免与1951年或1970年整部歌剧、以及后来的DG重录混淆。专业评论涉及同一组演出母带，但不同再版的转录音质不必完全相同。",
+          "spotify_queries": [
+            "Karajan Wagner Orchestral Music 1974",
+            "Meistersinger Karajan Berlin EMI",
+            "Wagner Karajan 5627562"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "lead",
+        "candidate_rank": 1,
+        "recording": "Iván Fischer / Budapest Festival Orchestra / Channel Classics",
+        "why": "BBC Music Magazine赞赏这段前奏曲轻快而稳妥、温暖且演奏精确；Gramophone也将同一发行列入编辑之选，两者对演奏水准的肯定一致。依据这些评价，我把它放在Karajan之前，作为反复追踪庄严主题、抒情旋律与活泼声部如何逐渐交织的首选，而不只听最后的辉煌效果。取舍是其轻盈流动的性格可能不如Karajan雄壮；这项排序是评论与聆听目标的匹配判断，我未完整试听该录音。",
+        "sources": [
+          {
+            "title": "Wagner",
+            "url": "https://www.classical-music.com/reviews/orchestral/wagner-fischer-orch-aug-13",
+            "publication": "BBC Music Magazine",
+            "critic": "Michael Scott Rohan",
+            "kind": "review",
+            "judgement": "具体称Meistersinger轻快、稳妥而温暖，并赞赏乐团新鲜、精确的演奏。"
+          },
+          {
+            "title": "Gramophone Choice — August 2013, reproduced in Concerto, printed page 66",
+            "url": "https://www.concerto.com.br/sites/default/files/Agosto-2013_site.pdf#page=69",
+            "publication": "Gramophone（编辑之选，由Concerto转载）",
+            "critic": null,
+            "kind": "award",
+            "judgement": "选中CCSSA32713，并将Fischer的指挥列为瓦格纳周年发行中的突出成果；此处可核的是编辑评选摘要。"
+          },
+          {
+            "title": "CCS SA 32713 — original booklet",
+            "url": "https://media.nativedsd.com/storage/nativedsd.com/wp-content/uploads/2020/07/02161016/32713.pdf",
+            "publication": "Channel Classics",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "原版内页确认演出者、编号、2012年1月及布达佩斯录音地点。"
+          }
+        ],
+        "album": {
+          "id": "7LZY9kMtvdoZSEXmNdJUX2",
+          "name": "Wagner: Götterdämmerung, Meistersinger von Nürnberg (excerpts), Siegfried - Idyll",
+          "release_date": "2013-01-01",
+          "artists": [
+            "Richard Wagner",
+            "Iván Fischer",
+            "Budapest Festival Orchestra"
+          ],
+          "url": "https://open.spotify.com/album/7LZY9kMtvdoZSEXmNdJUX2"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:5kE97FqiQw9bP8iL58vuI7",
+            "name": "Die Meistersinger von Nürnberg, WWV 96, Act I: Vorspiel (Sehr mässig bewegt)",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 599533,
+            "artists": [
+              "Richard Wagner",
+              "Iván Fischer",
+              "Budapest Festival Orchestra"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Vorspiel (Act I)",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        ],
+        "total_min": 10.0,
+        "match_reason": "指挥与乐团均吻合指定录音；第1碟第1轨为完整第一幕前奏曲（9:59），曲名、时长及专辑曲目编排均与目标发行一致。本曲无声乐独唱，Petra Lang参与的其他选段不纳入。",
+        "warnings": [
+          "unverified lead (only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required): must be confirmed from a cited source"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "演出者、专辑名称及曲目配置与Channel Classics CCS SA 32713吻合，原版内页确认录于2012年1月布达佩斯艺术宫。所选第一轨是《纽伦堡的名歌手》第一幕前奏曲，单轨包含本次所需全部内容，顺序正确，无需加入第三幕前奏曲或其他歌剧选段。NativeDSD列时长9:59，与Spotify约10分钟一致；内页印作9:50，属于来源间的时长记载差异，没有证据显示删节或采用其他改编。Concerto转载的2013年8月Gramophone Choice明确列出CCSSA32713并肯定Fischer的指挥，可补足BBC Music Magazine之外的第二家专业刊物依据，但它是评选摘要。",
+          "sources": [
+            {
+              "title": "Channel Classics CCS SA 32713 — 原版内页及曲目表",
+              "url": "https://media.nativedsd.com/storage/nativedsd.com/wp-content/uploads/2020/07/02161016/32713.pdf"
+            },
+            {
+              "title": "NativeDSD — Wagner: Die Meistersinger, Götterdämmerung",
+              "url": "https://www.nativedsd.com/product/32713-wagner/"
+            },
+            {
+              "title": "Gramophone Choice — August 2013，Concerto转载，印刷页66",
+              "url": "https://www.concerto.com.br/sites/default/files/Agosto-2013_site.pdf#page=69"
+            }
+          ]
+        },
+        "accepted_under": "owner-standard-20261006"
+      },
+      "attempts": [
+        {
+          "tier": "lead",
+          "rank": 1,
+          "candidate": "Iván Fischer / Budapest Festival Orchestra / Channel Classics",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "unverified lead (only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required): must be confirmed from a cited source"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "演出者、专辑名称及曲目配置与Channel Classics CCS SA 32713吻合，原版内页确认录于2012年1月布达佩斯艺术宫。所选第一轨是《纽伦堡的名歌手》第一幕前奏曲，单轨包含本次所需全部内容，顺序正确，无需加入第三幕前奏曲或其他歌剧选段。NativeDSD列时长9:59，与Spotify约10分钟一致；内页印作9:50，属于来源间的时长记载差异，没有证据显示删节或采用其他改编。Concerto转载的2013年8月Gramophone Choice明确列出CCSSA32713并肯定Fischer的指挥，可补足BBC Music Magazine之外的第二家专业刊物依据，但它是评选摘要。",
+            "sources": [
+              {
+                "title": "Channel Classics CCS SA 32713 — 原版内页及曲目表",
+                "url": "https://media.nativedsd.com/storage/nativedsd.com/wp-content/uploads/2020/07/02161016/32713.pdf"
+              },
+              {
+                "title": "NativeDSD — Wagner: Die Meistersinger, Götterdämmerung",
+                "url": "https://www.nativedsd.com/product/32713-wagner/"
+              },
+              {
+                "title": "Gramophone Choice — August 2013，Concerto转载，印刷页66",
+                "url": "https://www.concerto.com.br/sites/default/files/Agosto-2013_site.pdf#page=69"
+              }
+            ]
+          }
+        }
+      ],
+      "last_try": "2026-10-14T22:30:02+00:00"
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Richard Strauss",
+        "work": "Burleske for Piano and Orchestra",
+        "key": "D minor",
+        "catalogue_no": "TrV 145; AV 85",
+        "version": "钢琴与管弦乐全曲，按通常出版演出形态理解；官网未指定特殊稿本或改编。",
+        "movements": [
+          "Allegro vivace"
+        ],
+        "typical_duration_min": [
+          18,
+          23
+        ],
+        "version_notes": "这是连续的单乐章作品，内部含多次速度转换和华彩段；某些发行把它拆成数轨，不能只播放第一轨。作品最初称Scherzo，后以Burleske首演及出版；官网没有指定早期稿。AV 85不是Op.85，作品没有正式作品号；约26分钟的演出也可能是较宽的速度处理，而非不同版本。",
+        "sources": [
+          {
+            "title": "Romantic Bruckner",
+            "url": "https://aucklandphil.nz/concert/romantic-bruckner/",
+            "publication": "Auckland Philharmonia",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认Andrea Lam演奏Burleske，未指定特殊版本。"
+          },
+          {
+            "title": "Strauss: Concertante Works — booklet",
+            "url": "https://www.chandos.net/chanimages/Booklets/CH20034.pdf",
+            "publication": "Chandos",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认TrV 145及单乐章Allegro vivace的作品身份。"
+          }
+        ]
+      },
+      "candidates": [],
+      "leads": [
+        {
+          "conductor": "Mariss Jansons",
+          "orchestra": "Symphonieorchester des Bayerischen Rundfunks",
+          "soloists": [
+            "Daniil Trifonov"
+          ],
+          "label": "BR-Klassik",
+          "catalogue_no": "900182",
+          "recorded": "12–13 October 2017",
+          "venue": "Herkulessaal der Residenz, Munich",
+          "release_title": "Strauss: Also sprach Zarathustra; Burleske",
+          "why": "Simon Thompson认为这次演奏不只有技巧，还把结构与情感结合得很有说服力，因此是值得继续核查的线索。这里不排名：MusicWeb不计入你规定的专业评论数量，而BBC Music Magazine与Fanfare目前只核到零售页摘引；我未完整试听该录音。",
+          "sources": [
+            {
+              "title": "Strauss: Also sprach Zarathustra/Burleske — 900182",
+              "url": "https://www.br-shop.de/strauss-also-sprach-zarathustra/burleske.html",
+              "publication": "BR-Klassik / BR Shop",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认编号、演出者、2017年10月12至13日及Herkulessaal录音身份。"
+            },
+            {
+              "title": "Strauss: Also sprach Zarathustra; Burleske",
+              "url": "https://www.musicweb-international.com/classrev/2020/Mar/Strauss_Zarathustra_900182.htm",
+              "publication": "MusicWeb International（不计入专业评论门槛）",
+              "critic": "Simon Thompson",
+              "kind": "review",
+              "judgement": "赞赏Burleske的结构完整性、情感吸引力及Trifonov的技巧。"
+            }
+          ],
+          "completeness_risk": "低：官方列出的Burleske单轨约25:55，属于明显较宽的演出时长；不能仅凭约26分钟认定为另一版本。",
+          "spotify_queries": [
+            "Strauss Burleske Trifonov Jansons",
+            "Trifonov Strauss 900182"
+          ],
+          "what_is_unverified": "录音身份已核实；尚未直接核得BBC Music Magazine与Fanfare两篇原刊评论全文及署名，零售页摘引不用于满足排名门槛。"
+        },
+        {
+          "conductor": "Ilan Volkov",
+          "orchestra": "Rundfunk-Sinfonieorchester Berlin",
+          "soloists": [
+            "Marc-André Hamelin"
+          ],
+          "label": "Hyperion",
+          "catalogue_no": "CDA67635",
+          "recorded": "March 2010",
+          "venue": "Haus des Rundfunks, Berlin",
+          "release_title": "The Romantic Piano Concerto, Vol. 53 — Reger & Richard Strauss",
+          "why": "Calum MacDonald赞赏Hamelin的优雅、机智和圆舞曲段落的温暖，Michael Dervan也肯定其从容技巧；Stephen Estep则觉得前半略显认真、用力，后半的浪漫与幽默更成功。这种既有歌唱性又能清楚改变角色的演奏，适合反复理解炫技、戏谑与抒情怎样共处，我因此把它排在Chamayou之前。取舍是音响并非最宽阔奢华，前半也未必最松弛，但Estep认为较少的丰厚感有助避免混浊；我未完整试听该录音。",
+          "sources": [
+            {
+              "title": "Reger: Piano Concerto; R Strauss: Burleske in D minor",
+              "url": "https://www.classical-music.com/reviews/orchestral/reger-piano-concerto-r-strauss-burleske-d-minor",
+              "publication": "BBC Music Magazine",
+              "critic": "Calum MacDonald",
+              "kind": "review",
+              "judgement": "赞赏Burleske的优雅、圆舞曲抒情性和机智，并将该发行与Barry Douglas版本比较。"
+            },
+            {
+              "title": "Reger: Piano Concerto; Strauss: Burleske",
+              "url": "https://www.irishtimes.com/culture/music/album-reviews/reger-piano-concerto-strauss-burleske-1.567063",
+              "publication": "The Irish Times",
+              "critic": "Michael Dervan",
+              "kind": "review",
+              "judgement": "认为Hamelin以轻松自如的辉煌技巧演奏Burleske。"
+            },
+            {
+              "title": "Reger: Piano Concerto; Strauss: Burleske",
+              "url": "https://www.theabsolutesound.com/articles/reger-piano-concerto-strauss-burleske/",
+              "publication": "The Absolute Sound",
+              "critic": "Stephen Estep",
+              "kind": "review",
+              "judgement": "前半略显认真、用力，后半浪漫且幽默；声音稍受限制，但避免了混浊。"
+            },
+            {
+              "title": "Reger & Strauss: Piano Concertos — CDA67635",
+              "url": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67635",
+              "publication": "Hyperion",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认演出者、编号、2010年3月及Haus des Rundfunks录音地点。"
+            }
+          ],
+          "completeness_risk": "低：专辑同时包含三乐章Reger协奏曲；应选择Strauss的完整Burleske，不能把Reger的乐章当作本曲组成部分。",
+          "spotify_queries": [
+            "Strauss Burleske Hamelin Volkov",
+            "Hamelin Reger Strauss CDA67635"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        },
+        {
+          "conductor": "Antonio Pappano",
+          "orchestra": "Orchestra dell'Accademia Nazionale di Santa Cecilia",
+          "soloists": [
+            "Bertrand Chamayou"
+          ],
+          "label": "Warner Classics",
+          "catalogue_no": "9029502845",
+          "recorded": "October 2020",
+          "venue": "Auditorium Parco della Musica, Rome",
+          "release_title": "Strauss: Ein Heldenleben – Burleske",
+          "why": "Gramophone编辑之选肯定Chamayou在Burleske中的感染力，Jonathan Blumhofer进一步赞赏声部塑造、清晰发音及激烈与平静段落的鲜明转换。这些评价使它成为理解钢琴与乐团如何轮流推动、突然转变情绪的强烈备选，尤其值得留意定音鼓作为钢琴对手的角色。列在Hamelin之后的具体代价来自Pianist的保留：虽肯定演奏和管弦细节，却指出干燥、聚焦欠佳的声场与杂音；我未完整试听该录音。",
+          "sources": [
+            {
+              "title": "Gramophone Editor’s Choice — June 2021",
+              "url": "https://www.zinio.com/gb/publications/gramophone-magazine/4162/issues/504024",
+              "publication": "Gramophone（Zinio数字刊）",
+              "critic": null,
+              "kind": "award",
+              "judgement": "同一发行获编辑之选，摘要具体肯定Chamayou在Burleske中的精彩表现。"
+            },
+            {
+              "title": "Album Reviews — Pianist 120",
+              "url": "https://www.zinio.com/be/publications/pianist/36328/issues/499959/articles",
+              "publication": "Pianist（Zinio数字刊）",
+              "critic": null,
+              "kind": "review",
+              "judgement": "赞赏独奏、管弦细节与定音鼓平衡，但批评场地音响和可闻杂音；可见摘录未显示署名。"
+            },
+            {
+              "title": "August Short Fuses — Materia Critica",
+              "url": "https://artsfuse.org/234374/august-short-fuses-materia-critica/",
+              "publication": "The Arts Fuse",
+              "critic": "Jonathan Blumhofer",
+              "kind": "review",
+              "judgement": "具体赞赏Burleske的声部塑造、精确发音、舞蹈动力及激烈与平静段落的对比。"
+            },
+            {
+              "title": "Strauss: Ein Heldenleben – Burleske",
+              "url": "https://www.warnerclassics.com/release/ein-heldenleben-burleske",
+              "publication": "Warner Classics",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认发行及演出阵容。"
+            },
+            {
+              "title": "Strauss: Ein Heldenleben; Burleske — 9029502845",
+              "url": "https://www.musicweb-international.com/classrev/2021/Jul/Strauss-heldenleben-9029502845.htm",
+              "publication": "MusicWeb International",
+              "critic": "Michael Cookson",
+              "kind": "identity",
+              "judgement": "此处仅核对编号、2020年10月录音与罗马场地，不计入专业评论门槛。"
+            }
+          ],
+          "completeness_risk": "低：Burleske是约19:46的完整单轨。它录于2020年10月；同专辑Ein Heldenleben的2018年现场日期不适用于本曲。",
+          "spotify_queries": [
+            "Strauss Burleske Chamayou Pappano",
+            "Chamayou Pappano Heldenleben Burleske"
+          ],
+          "professional_sources": [],
+          "what_is_unverified": "only 0 professional publication(s) with a working link (none); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "lead",
+        "candidate_rank": 2,
+        "recording": "Ilan Volkov / Rundfunk-Sinfonieorchester Berlin / Marc-André Hamelin / Hyperion",
+        "why": "Calum MacDonald赞赏Hamelin的优雅、机智和圆舞曲段落的温暖，Michael Dervan也肯定其从容技巧；Stephen Estep则觉得前半略显认真、用力，后半的浪漫与幽默更成功。这种既有歌唱性又能清楚改变角色的演奏，适合反复理解炫技、戏谑与抒情怎样共处，我因此把它排在Chamayou之前。取舍是音响并非最宽阔奢华，前半也未必最松弛，但Estep认为较少的丰厚感有助避免混浊；我未完整试听该录音。",
+        "sources": [
+          {
+            "title": "Reger: Piano Concerto; R Strauss: Burleske in D minor",
+            "url": "https://www.classical-music.com/reviews/orchestral/reger-piano-concerto-r-strauss-burleske-d-minor",
+            "publication": "BBC Music Magazine",
+            "critic": "Calum MacDonald",
+            "kind": "review",
+            "judgement": "赞赏Burleske的优雅、圆舞曲抒情性和机智，并将该发行与Barry Douglas版本比较。"
+          },
+          {
+            "title": "Reger: Piano Concerto; Strauss: Burleske",
+            "url": "https://www.irishtimes.com/culture/music/album-reviews/reger-piano-concerto-strauss-burleske-1.567063",
+            "publication": "The Irish Times",
+            "critic": "Michael Dervan",
+            "kind": "review",
+            "judgement": "认为Hamelin以轻松自如的辉煌技巧演奏Burleske。"
+          },
+          {
+            "title": "Reger: Piano Concerto; Strauss: Burleske",
+            "url": "https://www.theabsolutesound.com/articles/reger-piano-concerto-strauss-burleske/",
+            "publication": "The Absolute Sound",
+            "critic": "Stephen Estep",
+            "kind": "review",
+            "judgement": "前半略显认真、用力，后半浪漫且幽默；声音稍受限制，但避免了混浊。"
+          },
+          {
+            "title": "Reger & Strauss: Piano Concertos — CDA67635",
+            "url": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67635",
+            "publication": "Hyperion",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认演出者、编号、2010年3月及Haus des Rundfunks录音地点。"
+          }
+        ],
+        "album": {
+          "id": "4HSplMR7sTvOpra42IKb6n",
+          "name": "Reger: Piano Concerto – R. Strauss: Burleske (Hyperion Romantic Piano Concerto 53)",
+          "release_date": "2011-04-01",
+          "artists": [
+            "Marc-André Hamelin",
+            "Max Reger",
+            "Rundfunk-Sinfonieorchester Berlin",
+            "Richard Strauss",
+            "Ilan Volkov"
+          ],
+          "url": "https://open.spotify.com/album/4HSplMR7sTvOpra42IKb6n"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:0aaueGOpRuEPV7sfAsQ3M7",
+            "name": "Burleske in D Minor, TrV 145",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 1165880,
+            "artists": [
+              "Richard Strauss",
+              "Marc-André Hamelin",
+              "Rundfunk-Sinfonieorchester Berlin",
+              "Ilan Volkov"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Allegro vivace",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          }
+        ],
+        "total_min": 19.4,
+        "match_reason": "候选专辑的独奏者、指挥、乐团及Hyperion系列第53卷均与指定录音吻合。第1碟第4轨《Burleske in D Minor, TrV 145》时长19:25，包含完整单乐章作品；第1至3轨属于Reger钢琴协奏曲，排除。",
+        "warnings": [
+          "unverified lead (only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required): must be confirmed from a cited source"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "Hyperion确认CDA67635由Hamelin、柏林广播交响乐团及Volkov于2010年3月在Haus des Rundfunks录制，与所给Spotify发行资料一致。发行曲目表将完整的D小调Burleske列在Reger三个乐章之后，时长19:25，与所选第4轨的19.4分钟吻合；仅播放这一轨即可覆盖全曲，顺序完整。资料标明通常的钢琴与管弦乐作品AV85，没有特殊稿本、改编或节选标识。BBC Music Magazine与Michael Dervan在The Irish Times的原始评论均已打开核验，满足至少两家专业评论来源的要求。",
+          "sources": [
+            {
+              "title": "Hyperion — Reger & Strauss: Piano Concertos, CDA67635",
+              "url": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67635"
+            },
+            {
+              "title": "Presto Music — The Romantic Piano Concerto 53: contents and tracklist",
+              "url": "https://www.prestomusic.com/classical/products/7995964--the-romantic-piano-concerto-53-reger-strauss"
+            },
+            {
+              "title": "BBC Music Magazine — Reger: Piano Concerto; R Strauss: Burleske in D minor",
+              "url": "https://www.classical-music.com/reviews/orchestral/reger-piano-concerto-r-strauss-burleske-d-minor"
+            },
+            {
+              "title": "The Irish Times — Reger: Piano Concerto; Strauss: Burleske",
+              "url": "https://www.irishtimes.com/culture/music/album-reviews/reger-piano-concerto-strauss-burleske-1.567063"
+            }
+          ]
+        },
+        "accepted_under": "owner-standard-20261006"
+      },
+      "attempts": [
+        {
+          "tier": "lead",
+          "rank": 1,
+          "candidate": "Mariss Jansons / Symphonieorchester des Bayerischen Rundfunks / Daniil Trifonov / BR-Klassik",
+          "status": "reject",
+          "failures": [
+            "this recording was not found among the Spotify results"
+          ],
+          "warnings": null,
+          "evidence": null
+        },
+        {
+          "tier": "lead",
+          "rank": 2,
+          "candidate": "Ilan Volkov / Rundfunk-Sinfonieorchester Berlin / Marc-André Hamelin / Hyperion",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "unverified lead (only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required): must be confirmed from a cited source"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "Hyperion确认CDA67635由Hamelin、柏林广播交响乐团及Volkov于2010年3月在Haus des Rundfunks录制，与所给Spotify发行资料一致。发行曲目表将完整的D小调Burleske列在Reger三个乐章之后，时长19:25，与所选第4轨的19.4分钟吻合；仅播放这一轨即可覆盖全曲，顺序完整。资料标明通常的钢琴与管弦乐作品AV85，没有特殊稿本、改编或节选标识。BBC Music Magazine与Michael Dervan在The Irish Times的原始评论均已打开核验，满足至少两家专业评论来源的要求。",
+            "sources": [
+              {
+                "title": "Hyperion — Reger & Strauss: Piano Concertos, CDA67635",
+                "url": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67635"
+              },
+              {
+                "title": "Presto Music — The Romantic Piano Concerto 53: contents and tracklist",
+                "url": "https://www.prestomusic.com/classical/products/7995964--the-romantic-piano-concerto-53-reger-strauss"
+              },
+              {
+                "title": "BBC Music Magazine — Reger: Piano Concerto; R Strauss: Burleske in D minor",
+                "url": "https://www.classical-music.com/reviews/orchestral/reger-piano-concerto-r-strauss-burleske-d-minor"
+              },
+              {
+                "title": "The Irish Times — Reger: Piano Concerto; Strauss: Burleske",
+                "url": "https://www.irishtimes.com/culture/music/album-reviews/reger-piano-concerto-strauss-burleske-1.567063"
+              }
+            ]
+          }
+        }
+      ],
+      "last_try": "2026-10-14T22:31:42+00:00"
+    },
+    {
+      "order": 3,
+      "spec": {
+        "composer": "Anton Bruckner",
+        "work": "Symphony No. 4 ‘Romantic’",
+        "version": "完整四乐章交响曲；备听以通常称为1878/1880第二稿的版本家族为主，各录音另注明Haas或Nowak校订本。音乐会所用修订稿及校订本未公布，不能认定录音与现场文本完全相同。",
+        "movements": [
+          "Bewegt, nicht zu schnell",
+          "Andante quasi Allegretto",
+          "Scherzo – Trio",
+          "Finale: Bewegt, doch nicht zu schnell"
+        ],
+        "typical_duration_min": [
+          60,
+          75
+        ],
+        "duration_evidence": null,
+        "duration_notes": "60–75分钟是备听参考估计，并非某一来源明示的上下限。MWV为第二稿Nowak版标示约67分钟；更慢的完整演奏可以超过此区间，不能仅凭时长判断删节。",
+        "version_notes": [
+          "1874第一稿包含不同的谐谑曲，终章及其他内容也与后来的第二稿明显不同。",
+          "1878修订产生新的狩猎谐谑曲及Volksfest终章；1880年又以新终章取代Volksfest。",
+          "通常标为1878/1880的Haas与Nowak版本并非逐音相同，第二稿后续仍有修订。",
+          "1888第三稿改变配器并调整内容，包括短笛、钹等配置；它有作曲家参与认可的依据，不能一概视为错误版本。",
+          "Rattle的LSO0875采用Cohrs新版并附替代乐章；整张专辑时长不能当作一遍交响曲的时长。"
+        ],
+        "ranking_basis": "以下是专业评论与比较文章的综合排序，侧重感情、声部关系和结构如何共同成立；我没有自行完整试听这些录音。厂牌资料仅用于身份核验。",
+        "sources": [
+          {
+            "title": "Symphony No. 4 in E flat major — Complete Edition",
+            "url": "https://www.mwv.at/en/content/show/29-SymphonyNo4inEflatmajor/",
+            "publication": "Musikwissenschaftlicher Verlag",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "出版方区分1874、1878/1880及1888版本，并为第二稿Nowak版标示约67分钟。"
+          },
+          {
+            "title": "Bruckner 4 — recording and track list",
+            "url": "https://referencerecordings.com/recording/bruckner-4-pittsburgh-symphony-honeck/",
+            "publication": "Reference Recordings",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认1878/1880版本、Nowak校订及四乐章顺序。"
+          }
+        ],
+        "live_version": {
+          "status": "unknown",
+          "reason": "official programme does not state an exact live version"
+        },
+        "structure": {
+          "kind": "sectioned"
+        },
+        "structure_required": true,
+        "selection_policy": "prelisten-identity-v1"
+      },
+      "candidates": [],
+      "leads": [
+        {
+          "conductor": "Sir Simon Rattle",
+          "orchestra": "London Symphony Orchestra",
+          "soloists": [],
+          "label": "LSO Live",
+          "catalogue_no": "LSO0875",
+          "recorded": "2021-10-05",
+          "venue": "Jerwood Hall, LSO St Luke’s, London",
+          "release_title": "Bruckner: Symphony No. 4",
+          "version": "1878–1881，Benjamin-Gunnar Cohrs校订，Cohrs A04B；另附废弃及替代乐章。",
+          "why": "Michael Tanner在BBC Music Magazine认为第一碟的直接、连贯处理异常成功，值得作为理解结构与版本变化的补充线索。我尚未直接核实第二家专业刊物对这张录音的完整评价，因此不将它加入排名；厂牌转引的Gramophone赞语不补足这个门槛。",
+          "sources": [
+            {
+              "title": "This one-of-a-kind Fourth is a triumph — Orchestral reviews",
+              "url": "https://c01.purpledshub.com/bbcmusicmagazine/2022/10/04/orchestral-reviews/",
+              "publication": "BBC Music Magazine",
+              "critic": "Michael Tanner",
+              "kind": "review",
+              "judgement": "表演与录音均五星；极赞第一碟的简洁连贯，同时认为第二碟主要提供版本研究价值。"
+            },
+            {
+              "title": "Bruckner: Symphony No. 4 — LSO0875",
+              "url": "https://lsolive.lso.co.uk/products/lso0875-bruckner",
+              "publication": "LSO Live",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认编号、录音日期场地、Cohrs版本及两碟各曲目；仅作身份资料。"
+            }
+          ],
+          "completeness_risk": "版本对应风险较高：第一碟是四乐章连贯演奏，采用该发行标明的缩短终章；第二碟另有未缩短终章及其他替代乐章。两碟合计126分37秒并非单遍交响曲，亦不能等同本场未公布的版本。",
+          "spotify_queries": [
+            "Bruckner 4 Rattle LSO 2022",
+            "Bruckner Rattle Cohrs LSO0875"
+          ],
+          "what_is_unverified": "发行身份已核实；缺少本次能够直接核验的第二家专业刊物录音评论原文。"
+        },
+        {
+          "rank": 1,
+          "conductor": "Manfred Honeck",
+          "orchestra": "Pittsburgh Symphony Orchestra",
+          "soloists": [],
+          "label": "Reference Recordings / FRESH!",
+          "catalogue_no": "FR-713SACD",
+          "recorded": "2013-12-06至2013-12-08",
+          "venue": "Heinz Hall for the Performing Arts, Pittsburgh",
+          "release_title": "Bruckner: Symphony No. 4",
+          "version": "1878/1880，Leopold Nowak校订；含Honeck个别演奏性调整。",
+          "why": "我把它排在Wand之前，是因为Hurwitz与Rickson的评论都具体说明了情感冲击如何来自细节与整体的联动：柔弱圆号到强奏的潜能释放、中提琴线条的显现，以及终章不同段落的整合，特别适合反复听出“为什么被打动”。两位评论家都认为速度与动态的自由处理仍然自然、有方向，并非只有刺激性。代价是Honeck调整了部分力度、铜管及定音鼓写法；Hurwitz还认为录音电平略低，声音虽出色，却并非该系列最耀眼的一张。",
+          "sources": [
+            {
+              "title": "Honeck and Pittsburgh Do Right By Bruckner’s Fourth",
+              "url": "https://assets.culturaldistrict.org/culturaldistrict/system/assets/11315/original/Classics_Today_-_February_2015.pdf",
+              "publication": "Classics Today",
+              "critic": "David Hurwitz",
+              "kind": "review",
+              "judgement": "评论原文存档：赞细微声部、巨大动态及长程联系，艺术10分、音质9分；指出文本调整与略低电平。"
+            },
+            {
+              "title": "Classical CDs Weekly: Brahms, Bruckner, Stravinsky",
+              "url": "https://www.theartsdesk.com/classical-music/classical-cds-weekly-brahms-bruckner-stravinsky",
+              "publication": "The Arts Desk",
+              "critic": "Graham Rickson",
+              "kind": "review",
+              "judgement": "赞中提琴对旋律、谐谑曲与三声中部的性格变化，尤其肯定终章整合；认为自由调整符合风格。"
+            },
+            {
+              "title": "Bruckner 4",
+              "url": "https://referencerecordings.com/recording/bruckner-4-pittsburgh-symphony-honeck/",
+              "publication": "Reference Recordings",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认演奏者、FR-713发行身份及Nowak版；不将页面转载的赞语计作独立乐评。"
+            },
+            {
+              "title": "FR-713 recording booklet",
+              "url": "https://d1g6yxt6l24zkr.cloudfront.net/FR-713Booklet.pdf",
+              "publication": "Reference Recordings",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "原版内页确认2013年12月6–8日Heinz Hall现场录音。"
+            }
+          ],
+          "completeness_risk": "低：四乐章齐全，约66分钟；个别配器与力度调整已明确，不应将其当作严格未经调整的Nowak文本，也不能据此预判现场版本。",
+          "spotify_queries": [
+            "Bruckner 4 Honeck Pittsburgh",
+            "Honeck Romantic Reference Recordings",
+            "Bruckner FR 713"
+          ],
+          "professional_sources": [
+            "The Arts Desk"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (The Arts Desk); 2 required"
+        },
+        {
+          "rank": 2,
+          "conductor": "Günter Wand",
+          "orchestra": "Berliner Philharmoniker",
+          "soloists": [],
+          "label": "RCA Victor Red Seal",
+          "catalogue_no": "09026 68839 2",
+          "recorded": "1998-01-30、1998-01-31、1998-02-01",
+          "venue": "Philharmonie, Berlin",
+          "release_title": "Bruckner: Symphony No. 4",
+          "version": "1878/1880，Robert Haas校订。",
+          "why": "我将它排在Böhm之前，依据是BBC比较选盘的推荐与Scherzo对织体透明、建筑感和音乐流动相互支持的具体肯定，而BBC对Böhm的宏观布局有所保留。按这些评论的判断，它适合沿着乐句、配器层次与高潮之间的关系理解全曲，同时保有强大情感与乐队个性。取舍在于这种推荐并非评论界一致的终极结论：Scherzo虽然盛赞Wand，最后仍更偏爱Celibidache；本榜则更看重它被明确赞扬的清晰与结构统一。",
+          "sources": [
+            {
+              "title": "Building a Library recommendations 2012–2013 — Bruckner Fourth, 3 November 2012, p.310",
+              "url": "https://downloads.bbc.co.uk/radio3/classical/cdreview/bal1213.pdf",
+              "publication": "BBC Radio 3 / CD Review",
+              "critic": "Stephen Johnson",
+              "kind": "comparative survey",
+              "judgement": "BBC官方选盘记录列出Wand／柏林爱乐及RCA 09026688392；这里只据此确认比较推荐，不虚构节目详细论证。"
+            },
+            {
+              "title": "El brujo y el aprendiz — Scherzo 130, December 1998, p.74",
+              "url": "https://scherzo.es/wp-content/uploads/1998/12/1998-12-130.pdf",
+              "publication": "Scherzo",
+              "critic": "Enrique Pérez Adrián",
+              "kind": "review",
+              "judgement": "与Harnoncourt直接比较，赞Wand的透明织体、细致层次及结构与流动的结合；最终仍偏爱Celibidache。"
+            },
+            {
+              "title": "Symphony No. 4 in E Flat Major — discography",
+              "url": "https://www.abruckner.com/discography1/symphonyno4ineflat/",
+              "publication": "Anton Bruckner discography / John Berky",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认1998年三场录音日期、柏林爱乐、09026 68839-2及68分40秒；仅用于身份核验。"
+            },
+            {
+              "title": "Anton Bruckner: Symphony No. 4 — RCA 68839",
+              "url": "https://classical.net/music/recs/reviews/r/rca68839a.php",
+              "publication": "Classical Net",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认同一发行录于柏林Philharmonie及三场音乐会日期；不计入两家专业评论门槛。"
+            }
+          ],
+          "completeness_risk": "低：完整四乐章，68分40秒。检索时须锁定柏林爱乐1998年版，避免混入Wand的科隆、NDR或慕尼黑录音。",
+          "spotify_queries": [
+            "Bruckner 4 Wand Berliner 1998",
+            "Wand Bruckner Romantic RCA",
+            "Bruckner Wand 68839"
+          ],
+          "professional_sources": [
+            "BBC Radio 3"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Radio 3); 2 required"
+        },
+        {
+          "rank": 3,
+          "conductor": "Karl Böhm",
+          "orchestra": "Wiener Philharmoniker",
+          "soloists": [],
+          "label": "Decca",
+          "catalogue_no": "475 8403；同录音另见Decca Legends 466 374-2",
+          "recorded": "1973-11",
+          "venue": "Sofiensaal, Vienna",
+          "release_title": "Bruckner: Symphony No. 4 ‘Romantic’ — The Originals",
+          "version": "1878/1880，Leopold Nowak校订，1953年版。",
+          "why": "BBC的Breckbill与ResMusica的Tibbaut都肯定其自然展开、细腻弱奏与维也纳乐队的音色，因此我保留它作为深入听乐句歌唱性、圆号线条和色彩变化的重要选择。它列在前两名之后，是因为Breckbill虽赞声音与流动，却希望某些地方有更强的长程规划；Tibbaut则几乎全盘推崇，二者的分歧值得保留。取舍因此主要在宏观组织的评价，而不是因为它是模拟录音就降低等级。",
+          "sources": [
+            {
+              "title": "Bruckner: Symphony No. 4",
+              "url": "https://www.classical-music.com/reviews/orchestral/bruckner-92",
+              "publication": "BBC Music Magazine",
+              "critic": "David Breckbill",
+              "kind": "review",
+              "judgement": "赞自然流动、Andante弱奏及突出的圆号表现，同时认为部分段落可有更强的宏观布局。"
+            },
+            {
+              "title": "Karl Böhm, brucknérien à son apogée",
+              "url": "https://www.resmusica.com/2007/07/02/karl-bohm-brucknerien-a-son-apogee/",
+              "publication": "ResMusica",
+              "critic": "Michel Tibbaut",
+              "kind": "review",
+              "judgement": "赞自然、宽广而细腻的处理，弦乐木管铜管均不勉强，录音动态尤其出色；评价比BBC更无保留。"
+            },
+            {
+              "title": "BRUCKNER Symphony No.4 — Karl Böhm",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/bruckner-symphony-no-4-8894",
+              "publication": "Universal Music / Decca catalogue",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认Decca发行、Böhm／维也纳爱乐及UPC 00028947584032；录音年月、场地与版本由ResMusica的发行资料交叉确认。"
+            }
+          ],
+          "completeness_risk": "低：完整四乐章，68分10秒。4758403与4663742为同一1973年录音的不同再版，不能当作两次演奏。",
+          "spotify_queries": [
+            "Bruckner 4 Bohm Wiener 1973",
+            "Bruckner Romantic Bohm Decca",
+            "Bruckner Bohm 4758403"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        }
+      ],
+      "policy_research": {
+        "policy": "prelisten-identity-v1",
+        "at": "2026-10-16T12:55:21+00:00",
+        "outcome": "refreshed"
+      },
+      "policy_research_history": [
+        {
+          "policy": "prelisten-identity-v1",
+          "at": "2026-10-15T23:06:10+00:00",
+          "prior_research": {
+            "spec": {
+              "composer": "Anton Bruckner",
+              "work": "Symphony No. 4 ‘Romantic’",
+              "key": "E-flat major",
+              "catalogue_no": "WAB 104",
+              "version": "交响曲全曲；当晚采用的修订版及校订本未公布，无法确认确切版次。",
+              "movements": [
+                "Bewegt, nicht zu schnell",
+                "Andante quasi allegretto",
+                "Scherzo – Trio",
+                "Finale"
+              ],
+              "typical_duration_min": [
+                60,
+                75
+              ],
+              "version_notes": "上述乐章名称与通常时长暂以常见的1878/80第二稿体系为参照，不构成当晚版次确认。1874第一稿有不同的谐谑曲及大量不同音乐；1878年的Volksfest终乐章又被1880年新终乐章替换；1888修订稿涉及配器及内容变化。Haas与Nowak是校订本名称，不应直接等同于三种主要创作稿；极慢的完整演出也可接近或超过80分钟，长度本身不足以判断删节。",
+              "sources": [
+                {
+                  "title": "Romantic Bruckner",
+                  "url": "https://aucklandphil.nz/concert/romantic-bruckner/",
+                  "publication": "Auckland Philharmonia",
+                  "critic": null,
+                  "kind": "identity",
+                  "judgement": "确认第四交响曲全曲项目，但没有公布修订版或校订本。"
+                },
+                {
+                  "title": "Symphony No. 4 in E-flat major — Complete Edition",
+                  "url": "https://www.mwv.at/en/content/show/29-SymphonyNo4inEflatmajor/",
+                  "publication": "Musikwissenschaftlicher Verlag",
+                  "critic": null,
+                  "kind": "identity",
+                  "judgement": "说明主要稿本及Volksfest终乐章被替换等实质差异。"
+                }
+              ]
+            },
+            "candidates": [],
+            "leads": [
+              {
+                "conductor": "Günter Wand",
+                "orchestra": "Berliner Philharmoniker",
+                "soloists": [],
+                "label": "RCA Red Seal",
+                "catalogue_no": "09026 68839 2",
+                "recorded": "30–31 January and 1 February 1998",
+                "venue": "Philharmonie, Berlin",
+                "release_title": "Bruckner: Symphony No. 4 ‘Romantic’",
+                "why": "Stephen Johnson在BBC Building a Library比较评选中选择这张录音，Enrique Pérez Adrián也具体赞赏其建筑感、音乐流动与极清楚的织体，不过后者最终仍更偏爱Celibidache的另一种诠释。我把Wand放在Honeck之前，因为这些判断共同指向你最需要的能力：既保持情感分量，又让长段落、声部关系与终乐章的方向逐渐变得可理解。取舍是相较Honeck鲜明的戏剧刻画，它更强调整体连贯；这一比较是依据评论作出的推断，我未完整试听该录音。",
+                "sources": [
+                  {
+                    "title": "Building a Library — Bruckner Symphony No. 4, 3 November 2012",
+                    "url": "https://downloads.bbc.co.uk/radio3/building_a_library/baL_factsheet_1999-2016.pdf#page=315",
+                    "publication": "BBC Radio 3",
+                    "critic": "Stephen Johnson",
+                    "kind": "comparative survey",
+                    "judgement": "官方结果表选择Wand／Berlin，明确列出RCA 09026688392；结果表本身不提供完整比较论证。"
+                  },
+                  {
+                    "title": "El brujo y el aprendiz — Scherzo 130, December 1998, page 74",
+                    "url": "https://scherzo.es/wp-content/uploads/1998/12/1998-12-130.pdf",
+                    "publication": "Scherzo",
+                    "critic": "Enrique Pérez Adrián",
+                    "kind": "review",
+                    "judgement": "与Harnoncourt具体比较，赞赏Wand的透明度、整体统一及建筑与流动的结合；最终仍更偏爱Celibidache。"
+                  },
+                  {
+                    "title": "Symphony No. 4 in E-flat major — recording discography",
+                    "url": "https://www.abruckner.com/discography1/symphonyno4ineflat/",
+                    "publication": "The Bruckner Archive",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "确认1998年三场录音、乐团、发行编号及约68:40的完整时长。"
+                  },
+                  {
+                    "title": "Günter Wand — Berlin Bruckner recordings",
+                    "url": "https://www.heinrichvontrotta.eu/Series/Compositori/Bruckner-01-09-Wand-Berliner.html",
+                    "publication": "Heinrich von Trotta discographic archive",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "核对具体日期、Philharmonie场地、制作人员及RCA原版编号。"
+                  }
+                ],
+                "completeness_risk": "四乐章完整，约68:40，属于常见第二稿体系；当晚版次仍未知。本次未取得原版内页核定Haas／Nowak，次级资料对此存在冲突，因此不把其中一个校订名当作已确认事实；也须避免与Wand其他年份、其他乐团的第四混淆。",
+                "spotify_queries": [
+                  "Bruckner 4 Wand Berliner 1998",
+                  "Wand Bruckner 68839",
+                  "Bruckner Romantic Wand Berlin"
+                ],
+                "professional_sources": [
+                  "BBC Radio 3"
+                ],
+                "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Radio 3); 2 required"
+              },
+              {
+                "conductor": "Manfred Honeck",
+                "orchestra": "Pittsburgh Symphony Orchestra",
+                "soloists": [],
+                "label": "Reference Recordings — FRESH!",
+                "catalogue_no": "FR-713SACD",
+                "recorded": "6–8 December 2013",
+                "venue": "Heinz Hall for the Performing Arts, Pittsburgh",
+                "release_title": "Bruckner: Symphony No. 4 ‘Romantic’",
+                "why": "David Hurwitz赞赏它不仅有巨大动态幅度，还能把细部变化组织成长程发展；Jens F. Laurson在比较多张第四时，同样肯定其想象力、力量与独特性，同时质疑把交响曲按音诗构思是否总合适。它特别适合听很轻的弦乐、圆号的强弱变化，以及终乐章中容易被厚重音响盖住的中声部细节，因此保留为强烈且值得反复听的第二选择。列在Wand之后的代价是Honeck加入个别定音鼓、铜管与力度调整，听到的也包含指挥的再创造；我未完整试听该录音。",
+                "sources": [
+                  {
+                    "title": "Honeck and Pittsburgh Do Right By Bruckner’s Fourth — archived full review",
+                    "url": "https://assets.culturaldistrict.org/culturaldistrict/system/assets/11315/original/Classics_Today_-_February_2015.pdf",
+                    "publication": "Classics Today（匹兹堡乐团保存的原评论页面PDF）",
+                    "critic": "David Hurwitz",
+                    "kind": "review",
+                    "judgement": "赞赏动态、柔弱弦乐、中声部细节及长程组织，并明确指出指挥对谱面的个别调整。"
+                  },
+                  {
+                    "title": "Classical CD of the Week: A Gaggle of Bruckner Fourths, Led by Manfred Honeck",
+                    "url": "https://www.forbes.com/sites/jenslaurson/2018/03/07/classical-cd-of-the-week-a-gaggle-of-bruckner-fourths-led-by-manfred-honeck/",
+                    "publication": "Forbes",
+                    "critic": "Jens F. Laurson",
+                    "kind": "comparative survey",
+                    "judgement": "比较多张第四，赞赏Honeck的想象力、力量及执行水准，同时保留对音诗式构思的疑问。"
+                  },
+                  {
+                    "title": "Bruckner 4 — FR-713SACD",
+                    "url": "https://referencerecordings.com/recording/bruckner-4-pittsburgh-symphony-honeck/",
+                    "publication": "Reference Recordings",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "确认发行编号及1878/80版本、Leopold Nowak校订本。"
+                  },
+                  {
+                    "title": "FR-713 — original booklet",
+                    "url": "https://d1g6yxt6l24zkr.cloudfront.net/FR-713Booklet.pdf",
+                    "publication": "Reference Recordings",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "原版内页确认2013年12月6至8日、Heinz Hall及录音制作人员。"
+                  }
+                ],
+                "completeness_risk": "四乐章完整；官方标为1878/80版本、Nowak校订。存在评论明确记录的局部配器和力度调整；它可用于熟悉常见第二稿体系，但不能据此预测Bellincampi当晚采用的版次或处理。",
+                "spotify_queries": [
+                  "Bruckner 4 Honeck Pittsburgh",
+                  "Honeck Bruckner Romantic FR713"
+                ],
+                "professional_sources": [],
+                "what_is_unverified": "only 0 professional publication(s) with a working link (none); 2 required"
+              }
+            ],
+            "attempts": [
+              {
+                "tier": "lead",
+                "rank": 1,
+                "candidate": "Günter Wand / Berliner Philharmoniker / RCA Red Seal",
+                "status": "insufficient",
+                "failures": [],
+                "warnings": [
+                  "unverified lead (only 1 professional publication(s) with a working link (BBC Radio 3); 2 required): must be confirmed from a cited source"
+                ],
+                "evidence": {
+                  "verdict": "unknown",
+                  "findings": "发行日期、演奏者及四轨时长共同支持这就是所需的Wand／柏林爱乐1998年录音，档案亦将其对应至RCA 09026 68839 2。Apple Music的同名发行依次列出四个完整乐章（第三乐章包含Trio），时长19:10、15:58、11:15、21:51，与所选曲目吻合；未发现缺章或乱序证据，CD标称68:40与数字版约68:15的差异本身不能证明删节。BBC官方结果表确认Stephen Johnson选择该录音，Scherzo第130期第74页的可检索正文也明确评论同一发行，但PDF直接打开失败，因此“两家专业刊物链接均可打开”的条件仍未完全核实。录音档案注明1878/1880第二稿，而音乐会官方节目未公布稿本或校订本，故无法确认它与当晚演出版本一致，也没有证据判为冲突。",
+                  "sources": [
+                    {
+                      "title": "Apple Music Classical — Anton Bruckner: Symphonie Nr. 4",
+                      "url": "https://classical.music.apple.com/us/album/403116668"
+                    },
+                    {
+                      "title": "Heinrich von Trotta — Günter Wand／Berliner Philharmoniker录音档案",
+                      "url": "https://www.heinrichvontrotta.eu/Series/Compositori/Bruckner-01-09-Wand-Berliner.html"
+                    },
+                    {
+                      "title": "BBC Radio 3 — Building a Library官方结果表，第315页",
+                      "url": "https://downloads.bbc.co.uk/radio3/building_a_library/baL_factsheet_1999-2016.pdf#page=315"
+                    },
+                    {
+                      "title": "Scherzo 130 — El brujo y el aprendiz，第74页",
+                      "url": "https://scherzo.es/wp-content/uploads/1998/12/1998-12-130.pdf"
+                    },
+                    {
+                      "title": "Auckland Philharmonia — Romantic Bruckner",
+                      "url": "https://aucklandphil.nz/concert/romantic-bruckner/"
+                    }
+                  ]
+                },
+                "search_expanded": false
+              },
+              {
+                "tier": "lead",
+                "rank": 2,
+                "candidate": "Manfred Honeck / Pittsburgh Symphony Orchestra / Reference Recordings — FRESH!",
+                "status": "reject",
+                "failures": [
+                  "this recording was not found among the expanded Spotify results"
+                ],
+                "warnings": null,
+                "evidence": null,
+                "search_expanded": true
+              }
+            ]
+          }
+        },
+        {
+          "policy": "prelisten-identity-v1",
+          "at": "2026-10-16T12:55:21+00:00",
+          "prior_research": {
+            "spec": {
+              "composer": "Anton Bruckner",
+              "work": "Symphony No. 4 ‘Romantic’",
+              "version": "评估完整四乐章的1878/80第二版本体系，含1880年终乐章；各录音的编辑本见候选条目。音乐会未公布版本，不能认定这些录音与现场用谱完全相同。",
+              "movements": [
+                "Bewegt, nicht zu schnell",
+                "Andante quasi allegretto",
+                "Scherzo – Trio",
+                "Finale"
+              ],
+              "typical_duration_min": [
+                60,
+                80
+              ],
+              "duration_evidence": null,
+              "duration_notes": "60–80分钟是供完整性初筛使用的宽幅估计，不是来源直接规定的上下限，也不能单凭时长判断删节。出版社为第二版本标示约67分钟；本次核实的录音约66–79分钟。",
+              "version_notes": [
+                "1874年初稿与后来的第二版本有显著内容差异，尤其谐谑曲完全不同。",
+                "1878年的Volksfest终乐章与1880年重新写成的通常演奏版终乐章不同。",
+                "常被统称1878/80的第二版本另有1881、1886年修订及Haas、Nowak等编辑本差异；流媒体标成1886不必然意味着选错作品。",
+                "1888年第三版本另有删改和重新配器，包括短笛、钹等变化，不能与第二版本逐段等同。",
+                "Celibidache所荐录音约79分钟，主要反映速度与乐句处理，不能因此判为另一套更长版本。"
+              ],
+              "sources": [
+                {
+                  "title": "Symphony No. 4 in E flat major — Complete Edition",
+                  "url": "https://www.mwv.at/en/content/show/29-SymphonyNo4inEflatmajor/",
+                  "publication": "Musikwissenschaftlicher Verlag",
+                  "kind": "identity",
+                  "judgement": "出版社区分初稿、第二版本及1888第三版本，并说明1878与1880终乐章的关系。"
+                }
+              ],
+              "ranking_basis": "排名综合比较评选与针对同一录音的独立专业评论，是我按你的聆听目标作出的判断；我没有亲自完整试听这些录音。唱片公司资料仅用于核对发行身份。",
+              "candidates": [
+                {
+                  "rank": 1,
+                  "conductor": "Manfred Honeck",
+                  "orchestra": "Pittsburgh Symphony Orchestra",
+                  "soloists": [],
+                  "label": "Reference Recordings / FRESH!",
+                  "catalogue_no": "FR-713",
+                  "recorded": "2013-12-06至2013-12-08，现场录音",
+                  "venue": "Heinz Hall for the Performing Arts, Pittsburgh",
+                  "release_title": "Bruckner: Symphony No. 4",
+                  "version": "1878/80第二版本，Leopold Nowak编辑本",
+                  "why": "我将它排在Wand之前，因为Hurwitz与Rickson都具体肯定了内声部显现、动态层次和长线推进的结合，尤其能帮助你听懂终乐章如何把不同性格的段落连成整体。Rickson指出第一乐章让中提琴对位旋律浮出的处理，Hurwitz也赞赏弱奏与高潮之间的联系，因此推荐依据不限于刺激感。取舍是Honeck会调整速度、平衡乃至少量谱面细节；两位评论者认可其效果，但Hurwitz认为录音电平略低，音响未达该系列最佳。",
+                  "sources": [
+                    {
+                      "title": "Building a Library: Bruckner’s Symphony No. 4，2025-03-22节目文字存档",
+                      "url": "https://www.radio-lists.org.uk/r3/R3_2025_0322-0328_3columns_6pt_10pages.pdf",
+                      "publication": "BBC Radio 3 / Record Review",
+                      "critic": "William Mival",
+                      "kind": "comparative survey",
+                      "judgement": "比较评选推荐Honeck／匹兹堡FR-713；文字存档确认结果，不能据此补写节目未取得的具体论证。"
+                    },
+                    {
+                      "title": "Honeck and Pittsburgh Do Right By Bruckner’s Fourth",
+                      "url": "https://assets.culturaldistrict.org/culturaldistrict/system/assets/11315/original/Classics_Today_-_February_2015.pdf",
+                      "publication": "Classics Today，原评论PDF存档",
+                      "critic": "David Hurwitz",
+                      "kind": "review",
+                      "judgement": "肯定自然的速度弹性、内声部和总体方向；艺术10分、音响9分，并指出录音电平偏低。"
+                    },
+                    {
+                      "title": "Classical CDs Weekly: Brahms, Bruckner, Stravinsky",
+                      "url": "https://www.theartsdesk.com/classical-music/classical-cds-weekly-brahms-bruckner-stravinsky",
+                      "publication": "The Arts Desk",
+                      "critic": "Graham Rickson",
+                      "kind": "review",
+                      "judgement": "赞赏中提琴声部、性格转换和终乐章整合，同时明确指出指挥对动态、速度及平衡作了主动调整。"
+                    },
+                    {
+                      "title": "Bruckner 4 — 官方发行页",
+                      "url": "https://referencerecordings.com/recording/bruckner-4-pittsburgh-symphony-honeck/",
+                      "publication": "Reference Recordings",
+                      "critic": null,
+                      "kind": "identity",
+                      "judgement": "确认FR-713、演奏阵容、1878/80版本及Nowak编辑本。"
+                    },
+                    {
+                      "title": "FR-713官方唱片册",
+                      "url": "https://d1g6yxt6l24zkr.cloudfront.net/FR-713Booklet.pdf",
+                      "publication": "Reference Recordings",
+                      "critic": null,
+                      "kind": "identity",
+                      "judgement": "确认2013年12月6–8日在匹兹堡Heinz Hall现场录制及完整四乐章。"
+                    }
+                  ],
+                  "completeness_risk": "低：四乐章全，约66:04；已知有评论者明确提及的局部指挥调整，不应称为毫无改动的谱本示范。与音乐会现场版本是否相同仍未知。",
+                  "spotify_queries": [
+                    "Bruckner 4 Honeck Pittsburgh",
+                    "Bruckner Romantic Honeck Reference Recordings"
+                  ]
+                },
+                {
+                  "rank": 2,
+                  "conductor": "Günter Wand",
+                  "orchestra": "Berliner Philharmoniker",
+                  "soloists": [],
+                  "label": "RCA Red Seal",
+                  "catalogue_no": "09026 68839 2",
+                  "recorded": "1998-01-30、1998-01-31、1998-02-01，现场录音",
+                  "venue": "Philharmonie, Berlin",
+                  "release_title": "Bruckner: Symphony No. 4",
+                  "version": "1878/80第二版本体系",
+                  "why": "BBC的比较评选选择了这张录音，Scherzo则具体赞其织体透明、内部平衡与结构统一；这些评价使它成为追踪主题回归和段落比例的强选。相对下一名Celibidache，我更看重Wand让结构关系在较少拉伸的时间尺度中呈现，但这是按你的目标作出的排序，并非评论界一致结论。取舍是Scherzo认为其表达较节制，而且该刊比较评选最终仍更偏爱Celibidache。",
+                  "sources": [
+                    {
+                      "title": "Building a Library推荐目录：2012-11-03，Bruckner Symphony No. 4",
+                      "url": "https://downloads.bbc.co.uk/radio3/classical/cdreview/bal1214.pdf",
+                      "publication": "BBC Radio 3",
+                      "critic": "Stephen Johnson",
+                      "kind": "comparative survey",
+                      "judgement": "官方推荐目录列出Wand／柏林爱乐及RCA 09026688392；目录没有保存完整比较论证。"
+                    },
+                    {
+                      "title": "Discos: Referencias — Bruckner第四交响曲比较评选，2012年5月，第274期",
+                      "url": "https://scherzo.es/wp-content/uploads/2019/07/Scherzo_274-mayo12.pdf",
+                      "publication": "Scherzo",
+                      "critic": "Enrique Pérez Adrián",
+                      "kind": "comparative survey",
+                      "judgement": "赞其层次、平衡和结构，认为是Wand诸版中最完善的一版；最终个人首选仍是Celibidache。"
+                    },
+                    {
+                      "title": "El brujo y el aprendiz，1998年12月，第130期，第74页",
+                      "url": "https://scherzo.es/wp-content/uploads/1998/12/1998-12-130.pdf",
+                      "publication": "Scherzo",
+                      "critic": "Enrique Pérez Adrián",
+                      "kind": "review",
+                      "judgement": "比较Wand与Harnoncourt，肯定Wand将建筑感、流动与声部分析结合，并确认录音日期、目录号。"
+                    },
+                    {
+                      "title": "Anton Bruckner: Symphonie Nr. 4 (Live)",
+                      "url": "https://www.qobuz.com/de-de/album/anton-bruckner-symphonie-nr-4-gunter-wand/0090266883929",
+                      "publication": "Qobuz",
+                      "critic": null,
+                      "kind": "identity",
+                      "judgement": "核对RCA发行、演奏阵容与完整四乐章；不作为批评依据。"
+                    }
+                  ],
+                  "completeness_risk": "低：指定1998年柏林录音，完整四乐章约68–69分钟；不要混入Wand与科隆、NDR或慕尼黑的其他录音。现场版本是否一致未知。",
+                  "spotify_queries": [
+                    "Bruckner 4 Wand Berliner 1998",
+                    "Wand Bruckner Romantic RCA Berlin"
+                  ]
+                },
+                {
+                  "rank": 3,
+                  "conductor": "Sergiu Celibidache",
+                  "orchestra": "Münchner Philharmoniker",
+                  "soloists": [],
+                  "label": "EMI Classics；后由Warner Classics再版",
+                  "catalogue_no": "CDC 5 56690 2；同录音日本再版WPCS-28156",
+                  "recorded": "1988-10-16，现场录音",
+                  "venue": "Philharmonie am Gasteig, Munich",
+                  "release_title": "Bruckner 4",
+                  "version": "1878/80第二版本体系，Robert Haas编辑本",
+                  "why": "Scherzo的比较评选把它列为首选，BBC Music Magazine也具体赞赏第四交响曲开头圆号、弦乐及铜管的层次，支持它具有反复细听的价值。相对Böhm，我据这些评论更看重它让音色、持续音型与长距离展开成为聆听中心的能力，而不是因其慢速便降低评价。取舍是约79分钟的展开极具个人性，BBC评论也提醒速度未必人人接受；它适合作为深入比较的一版。",
+                  "sources": [
+                    {
+                      "title": "Discos: Referencias — Bruckner第四交响曲比较评选，2012年5月，第274期",
+                      "url": "https://scherzo.es/wp-content/uploads/2019/07/Scherzo_274-mayo12.pdf",
+                      "publication": "Scherzo",
+                      "critic": "Enrique Pérez Adrián",
+                      "kind": "comparative survey",
+                      "judgement": "在七版比较中把1988年慕尼黑录音列为首选，特别肯定其个人化的终乐章处理。"
+                    },
+                    {
+                      "title": "Bruckner: Symphonies Nos. 3–9; Mass in F minor; Te Deum",
+                      "url": "https://www.classical-music.com/reviews/orchestral/bruckner-75",
+                      "publication": "BBC Music Magazine",
+                      "critic": "Christopher Fifield",
+                      "kind": "review",
+                      "judgement": "套装评论明确评价同一第四交响曲录音，赞开头与铜管层次；同时指出速度选择存在接受门槛。"
+                    },
+                    {
+                      "title": "Bruckner: Symphony No. 4 — WPCS-28156",
+                      "url": "https://wmg.jp/discography/19274",
+                      "publication": "Warner Music Japan",
+                      "critic": null,
+                      "kind": "identity",
+                      "judgement": "确认1988年10月16日Gasteig现场录音、Haas编辑本及四乐章。"
+                    },
+                    {
+                      "title": "Bruckner 4 — EMI原发行资料",
+                      "url": "https://musicbrainz.org/release/0713044d-01ee-4102-9060-c4594a700856",
+                      "publication": "MusicBrainz",
+                      "critic": null,
+                      "kind": "identity",
+                      "judgement": "交叉核对EMI 5 56690 2、录音日期、场地及79:10曲目总长；不作为批评依据。"
+                    }
+                  ],
+                  "completeness_risk": "低：完整四乐章约79:10。须锁定1988年EMI／Warner录音，避免与1983年慕尼黑影像版、1969年瑞典广播版混淆；现场用谱未知。",
+                  "spotify_queries": [
+                    "Bruckner 4 Celibidache Munich 1988",
+                    "Celibidache Bruckner Romantic Gasteig"
+                  ]
+                },
+                {
+                  "rank": 4,
+                  "conductor": "Karl Böhm",
+                  "orchestra": "Wiener Philharmoniker",
+                  "soloists": [],
+                  "label": "Decca",
+                  "catalogue_no": "466 374-2",
+                  "recorded": "1973-11-14至1973-11-19",
+                  "venue": "Sofiensaal, Vienna",
+                  "release_title": "Bruckner: Symphony No. 4 ‘Romantic’ — Decca Legends",
+                  "version": "1878/80第二版本体系，Leopold Nowak编辑本",
+                  "why": "BBC与Scherzo都肯定其自然流动、细腻处理和维也纳爱乐音色，尤其适合听圆号怎样从弦乐背景中浮现、安静段落怎样保持表情。两者对整体规划的判断有所不同：Scherzo高度肯定，BBC的Breckbill则认为还可更有大结构策略，因此我把它放在前三张之后。它仍是很有分量的音色与乐句参照；主要取舍是不能把迷人的声响直接等同于最清晰的结构解释。",
+                  "sources": [
+                    {
+                      "title": "Bruckner: Symphony No. 4",
+                      "url": "https://www.classical-music.com/reviews/orchestral/bruckner-92",
+                      "publication": "BBC Music Magazine",
+                      "critic": "David Breckbill",
+                      "kind": "review",
+                      "judgement": "赞Andante弱奏、圆号表现及自然流动，但认为部分段落的大结构规划可以更强。"
+                    },
+                    {
+                      "title": "Discos: Referencias — Bruckner第四交响曲比较评选，2012年5月，第274期",
+                      "url": "https://scherzo.es/wp-content/uploads/2019/07/Scherzo_274-mayo12.pdf",
+                      "publication": "Scherzo",
+                      "critic": "Enrique Pérez Adrián",
+                      "kind": "comparative survey",
+                      "judgement": "赞细节、整体结构与录音，列为Celibidache之后的重要推荐；对结构的评价比BBC评论更积极。"
+                    },
+                    {
+                      "title": "BRUCKNER Symphony No. 4 ‘Romantic’ — Decca发行资料",
+                      "url": "https://www.deutschegrammophon.com/en/catalogue/products/bruckner-symphony-no-4-romantic-3416",
+                      "publication": "Universal Music / Deutsche Grammophon",
+                      "critic": null,
+                      "kind": "identity",
+                      "judgement": "确认Decca品牌、Böhm／维也纳爱乐及对应4663742的发行条码。"
+                    },
+                    {
+                      "title": "Bruckner: The Nine Symphonies — Recording information，CD 4",
+                      "url": "https://www.eloquenceclassics.com/releases-archive/bruckner-the-nine-symphonies/",
+                      "publication": "Decca / Eloquence",
+                      "critic": null,
+                      "kind": "identity",
+                      "judgement": "确认同一母带于1973年11月14–19日在维也纳Sofiensaal录制。"
+                    },
+                    {
+                      "title": "Karl Böhm, brucknérien à son apogée",
+                      "url": "https://www.resmusica.com/2007/07/02/karl-bohm-brucknerien-a-son-apogee/",
+                      "publication": "ResMusica",
+                      "critic": "Michel Tibbaut",
+                      "kind": "identity",
+                      "judgement": "仅用于交叉核对：明确连接1973年录音、Nowak编辑本与Legends／Originals两次再版。"
+                    }
+                  ],
+                  "completeness_risk": "低：四乐章全，Legends发行约68:10。不同再版的标示时长略异；须核对1973年维也纳录音，避免混入Böhm早年的其他录音。现场版本是否一致未知。",
+                  "spotify_queries": [
+                    "Bruckner 4 Bohm Vienna 1973",
+                    "Bruckner Romantic Böhm Decca Legends"
+                  ]
+                }
+              ],
+              "leads": [],
+              "live_version": {
+                "status": "unknown",
+                "reason": "official programme does not state an exact live version"
+              },
+              "structure": {
+                "kind": "sectioned"
+              },
+              "structure_required": true,
+              "selection_policy": "prelisten-identity-v1"
+            },
+            "candidates": [],
+            "leads": [],
+            "attempts": []
+          }
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "lead",
+        "candidate_rank": 3,
+        "recording": "Günter Wand / Berliner Philharmoniker / RCA Victor Red Seal",
+        "why": "我将它排在Böhm之前，依据是BBC比较选盘的推荐与Scherzo对织体透明、建筑感和音乐流动相互支持的具体肯定，而BBC对Böhm的宏观布局有所保留。按这些评论的判断，它适合沿着乐句、配器层次与高潮之间的关系理解全曲，同时保有强大情感与乐队个性。取舍在于这种推荐并非评论界一致的终极结论：Scherzo虽然盛赞Wand，最后仍更偏爱Celibidache；本榜则更看重它被明确赞扬的清晰与结构统一。",
+        "sources": [
+          {
+            "title": "Building a Library recommendations 2012–2013 — Bruckner Fourth, 3 November 2012, p.310",
+            "url": "https://downloads.bbc.co.uk/radio3/classical/cdreview/bal1213.pdf",
+            "publication": "BBC Radio 3 / CD Review",
+            "critic": "Stephen Johnson",
+            "kind": "comparative survey",
+            "judgement": "BBC官方选盘记录列出Wand／柏林爱乐及RCA 09026688392；这里只据此确认比较推荐，不虚构节目详细论证。"
+          },
+          {
+            "title": "El brujo y el aprendiz — Scherzo 130, December 1998, p.74",
+            "url": "https://scherzo.es/wp-content/uploads/1998/12/1998-12-130.pdf",
+            "publication": "Scherzo",
+            "critic": "Enrique Pérez Adrián",
+            "kind": "review",
+            "judgement": "与Harnoncourt直接比较，赞Wand的透明织体、细致层次及结构与流动的结合；最终仍偏爱Celibidache。"
+          },
+          {
+            "title": "Symphony No. 4 in E Flat Major — discography",
+            "url": "https://www.abruckner.com/discography1/symphonyno4ineflat/",
+            "publication": "Anton Bruckner discography / John Berky",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认1998年三场录音日期、柏林爱乐、09026 68839-2及68分40秒；仅用于身份核验。"
+          },
+          {
+            "title": "Anton Bruckner: Symphony No. 4 — RCA 68839",
+            "url": "https://classical.net/music/recs/reviews/r/rca68839a.php",
+            "publication": "Classical Net",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认同一发行录于柏林Philharmonie及三场音乐会日期；不计入两家专业评论门槛。"
+          }
+        ],
+        "album": {
+          "id": "14f6LrhMsKYKhmC21vItyV",
+          "name": "Anton Bruckner: Symphonie Nr. 4",
+          "release_date": "1998-07-13",
+          "artists": [
+            "Anton Bruckner",
+            "Günter Wand"
+          ],
+          "url": "https://open.spotify.com/album/14f6LrhMsKYKhmC21vItyV"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:36ArELybUeOgq9TCjrMsIb",
+            "name": "Symphony No. 4 in E-Flat Major, WAB 104, \"Romantic\": I. Bewegt, nicht zu schnell - Live",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 1150160,
+            "artists": [
+              "Anton Bruckner",
+              "Berliner Philharmoniker",
+              "Günter Wand"
+            ]
+          },
+          {
+            "uri": "spotify:track:71u0SkjkAjemcSuS8RR9G3",
+            "name": "Symphony No. 4 in E-Flat Major, WAB 104, \"Romantic\": II. Andante - Live",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 958600,
+            "artists": [
+              "Anton Bruckner",
+              "Berliner Philharmoniker",
+              "Günter Wand"
+            ]
+          },
+          {
+            "uri": "spotify:track:6nQu75lj2zvMy6iITJ332F",
+            "name": "Symphony No. 4 in E-Flat Major, WAB 104, \"Romantic\": III. Scherzo - Live",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 675000,
+            "artists": [
+              "Anton Bruckner",
+              "Berliner Philharmoniker",
+              "Günter Wand"
+            ]
+          },
+          {
+            "uri": "spotify:track:1rECwhvkNTiTdXymK7C1My",
+            "name": "Symphony No. 4 in E-Flat Major, WAB 104, \"Romantic\": IV. Finale - Live",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 1311560,
+            "artists": [
+              "Anton Bruckner",
+              "Berliner Philharmoniker",
+              "Günter Wand"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Bewegt, nicht zu schnell",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Andante quasi Allegretto",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Scherzo – Trio",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "section": "Finale: Bewegt, doch nicht zu schnell",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          }
+        ],
+        "total_min": 68.3,
+        "match_reason": "对应Wand与柏林爱乐的1998年现场发行；专辑艺人栏列出Wand，四首曲目的艺人栏均明确列出柏林爱乐与Wand。四轨按顺序覆盖完整交响曲，合计68分14秒。所给Spotify元数据未注明Haas校订、RCA目录号及具体录音日期；与目标资料68分40秒存在26秒的时长差异。",
+        "warnings": [
+          "unverified lead (only 1 professional publication(s) with a working link (BBC Radio 3); 2 required): must be confirmed from a cited source"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "所选发行与Wand／柏林爱乐1998年1月30、31日及2月1日柏林Philharmonie现场录音相符，目录号为RCA 09026 68839 2，采用1878/1880第二稿、Robert Haas校订本。四首依次覆盖完整的第一乐章、Andante、Scherzo与Trio、Finale；Qobuz与Presto列出的数字版时长为19:10、15:58、11:15、21:51，合计68:14，与所选曲目吻合，实体唱片资料所列68:40不能据此判为删节。BBC官方选盘记录确认该录音获推荐，Presto另转载Gramophone的专业评论，因此专业评论来源不止BBC一家，但Scherzo原PDF本次未能成功读取。音乐会官方节目未公布确切修订稿及校订本，无法比较现场与录音文本是否完全相同，这不构成冲突。",
+          "sources": [
+            {
+              "title": "Qobuz — Anton Bruckner: Symphonie Nr. 4 (Live), track list and credits",
+              "url": "https://www.qobuz.com/us-en/album/anton-bruckner-symphonie-nr-4-gunter-wand/0090266883929"
+            },
+            {
+              "title": "Musik-Sammler — RCA 09026 68839 2: edition, recording dates and complete track list",
+              "url": "https://www.musik-sammler.de/release/anton-bruckner-symphony-no-4-cd-852112/"
+            },
+            {
+              "title": "BBC Radio 3 — Building a Library recommendations, p.310",
+              "url": "https://downloads.bbc.co.uk/radio3/classical/cdreview/bal1213.pdf"
+            },
+            {
+              "title": "Presto Music — RCA 09026688392, track timings and reproduced Gramophone review",
+              "url": "https://www.prestomusic.com/classical/products/7933635--bruckner-symphony-no-4-in-eb-major-romantic"
+            }
+          ]
+        },
+        "accepted_under": "owner-standard-20261006"
+      },
+      "attempts": [
+        {
+          "tier": "lead",
+          "rank": 1,
+          "candidate": "Sir Simon Rattle / London Symphony Orchestra / LSO Live",
+          "status": "reject",
+          "failures": [],
+          "warnings": [
+            "unverified lead (发行身份已核实；缺少本次能够直接核验的第二家专业刊物录音评论原文。): must be confirmed from a cited source"
+          ],
+          "evidence": {
+            "verdict": "conflict",
+            "findings": "所给Spotify曲名及取整时长与LSO0875相符：Rattle指挥伦敦交响乐团，2021年10月5日录于Jerwood Hall，采用1878–1881／Cohrs A04B版，四乐章顺序正确。完整性仍有冲突：[LSO Live曲目表](https://lsolive.lso.co.uk/products/lso0875-bruckner)明确将所选第四乐章标为删节版，[Chandos时长表](https://www.chandos.net/products/catalogue/LS%200875)列为17:39，另有第二碟第4轨20:45的未删节终章，故当前选择不满足完整要求，应以该轨替换终章。第二家专业评论原文现已核实：[Ralph Moore的评论](https://www.musicweb-international.com/classrev/2022/Oct/Bruckner-sy4-LSO0875.htm)由The Bruckner Journal委约并授权转载，评价有所保留，不能据此推定一致好评。现场版本未公布，无法从官方节目单比较现场文本；这一未知本身不构成冲突。",
+            "sources": [
+              {
+                "title": "Bruckner: Symphony No. 4 — LSO Live, LSO0875",
+                "url": "https://lsolive.lso.co.uk/products/lso0875-bruckner"
+              },
+              {
+                "title": "Bruckner — Symphony No. 4: recording details and track timings",
+                "url": "https://www.chandos.net/products/catalogue/LS%200875"
+              },
+              {
+                "title": "Ralph Moore: Bruckner Symphony No. 4, LSO0875 — MusicWeb International / The Bruckner Journal",
+                "url": "https://www.musicweb-international.com/classrev/2022/Oct/Bruckner-sy4-LSO0875.htm"
+              }
+            ]
+          },
+          "search_expanded": false
+        },
+        {
+          "tier": "lead",
+          "rank": 2,
+          "candidate": "Manfred Honeck / Pittsburgh Symphony Orchestra / Reference Recordings / FRESH!",
+          "status": "reject",
+          "failures": [
+            "this recording was not found among the expanded Spotify results"
+          ],
+          "warnings": null,
+          "evidence": null,
+          "search_expanded": true
+        },
+        {
+          "tier": "lead",
+          "rank": 3,
+          "candidate": "Günter Wand / Berliner Philharmoniker / RCA Victor Red Seal",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "unverified lead (only 1 professional publication(s) with a working link (BBC Radio 3); 2 required): must be confirmed from a cited source"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "所选发行与Wand／柏林爱乐1998年1月30、31日及2月1日柏林Philharmonie现场录音相符，目录号为RCA 09026 68839 2，采用1878/1880第二稿、Robert Haas校订本。四首依次覆盖完整的第一乐章、Andante、Scherzo与Trio、Finale；Qobuz与Presto列出的数字版时长为19:10、15:58、11:15、21:51，合计68:14，与所选曲目吻合，实体唱片资料所列68:40不能据此判为删节。BBC官方选盘记录确认该录音获推荐，Presto另转载Gramophone的专业评论，因此专业评论来源不止BBC一家，但Scherzo原PDF本次未能成功读取。音乐会官方节目未公布确切修订稿及校订本，无法比较现场与录音文本是否完全相同，这不构成冲突。",
+            "sources": [
+              {
+                "title": "Qobuz — Anton Bruckner: Symphonie Nr. 4 (Live), track list and credits",
+                "url": "https://www.qobuz.com/us-en/album/anton-bruckner-symphonie-nr-4-gunter-wand/0090266883929"
+              },
+              {
+                "title": "Musik-Sammler — RCA 09026 68839 2: edition, recording dates and complete track list",
+                "url": "https://www.musik-sammler.de/release/anton-bruckner-symphony-no-4-cd-852112/"
+              },
+              {
+                "title": "BBC Radio 3 — Building a Library recommendations, p.310",
+                "url": "https://downloads.bbc.co.uk/radio3/classical/cdreview/bal1213.pdf"
+              },
+              {
+                "title": "Presto Music — RCA 09026688392, track timings and reproduced Gramophone review",
+                "url": "https://www.prestomusic.com/classical/products/7933635--bruckner-symphony-no-4-in-eb-major-romantic"
+              }
+            ]
+          },
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-10-16T12:55:28+00:00"
+    }
+  ],
+  "matched_at": "2026-10-16T13:00:52+00:00"
+}

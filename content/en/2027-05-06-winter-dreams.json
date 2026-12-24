@@ -1,0 +1,489 @@
+{
+  "concert_id": "2027-05-06-winter-dreams",
+  "files": {
+    "research.md": {
+      "source_sha256": "15060235273efed121af4ff0663de8f11c5ac8a53e9f79a157492274b5e2de66",
+      "blocks": [
+        {
+          "source_sha256": "2e3aa89a90366891cb9597994d650f7e872a2472641b71559f5fde8e2b962971",
+          "source": "## 1. 萨里阿霍《冬日天空》 · Saariaho — Ciel d’hiver（Winter Sky）",
+          "text": "## 1. Saariaho — Ciel d’hiver (Winter Sky)"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "9c6647050bd37b30e900072474077284907aa8004ec23b56577814faf79efce0",
+          "source": "冬夜里抬头看天，最先抓住人的，往往是黑暗深处一点微弱的光。芬兰作曲家凯娅·萨里阿霍（Kaija Saariaho，１９５２—２０２３）的音乐，也常从这样的细微感觉开始：声音怎样浮现，怎样改变质地，又怎样消失。",
+          "text": "Looking up at the sky on a winter night, what first catches the eye is often a faint light deep in the darkness. The music of Finnish composer Kaija Saariaho (1952–2023) also frequently begins with such delicate sensations: how a sound emerges, changes its texture and disappears."
+        },
+        {
+          "source_sha256": "e2c96a49f02aee0c44cb776029affba5540f7b01f2a9c304e5712f8c53acd64f",
+          "source": "她曾学习视觉艺术，后来转向作曲，先后在赫尔辛基、弗赖堡和巴黎求学。１９８２年起，她在巴黎声学与音乐研究协调院（IRCAM）研究计算机音乐。受到频谱音乐（spectral music）的启发，她把耳朵探入声音内部：一个音包含哪些泛音，清澈的音色怎样逐渐变得粗粝，几件乐器怎样融合成一种难以辨认的新颜色。对她而言，音色本身就能够制造张力、推动音乐。[[1]](https://resources.ircam.fr/en/composer/kaija-saariaho/biography)",
+          "text": "She studied visual art before turning to composition, studying successively in Helsinki, Freiburg and Paris. From 1982 she researched computer music at the Institut de Recherche et Coordination Acoustique/Musique (IRCAM) in Paris. Inspired by spectral music, she listened inside sound itself: which overtones a note contains, how a clear timbre gradually becomes rough, and how several instruments can merge into an unfamiliar new colour. For her, timbre itself could create tension and propel the music.[[1]](https://resources.ircam.fr/en/composer/kaija-saariaho/biography)"
+        },
+        {
+          "source_sha256": "bbee2657292f9d06e081da2efdab35fb358310b57caaaedcca133fc9db530956",
+          "source": "到２０１３年写作《冬日天空》时，她已经拥有成熟而鲜明的声音语言，也已凭《远方的爱》（L’Amour de loin）等歌剧获得广泛认可。她的音乐越来越善于让细腻的声音变化承载长线条的抒情。在这首作品里，一段旋律可以像远处的光，始终牵着听众的目光。[[1]](https://resources.ircam.fr/en/composer/kaija-saariaho/biography)",
+          "text": "By the time she wrote Ciel d’hiver in 2013, she had a mature, distinctive musical language and had won wide recognition through operas including L’Amour de loin. Increasingly, her music allowed subtle changes in sound to sustain long lyrical lines. In this piece, a melody can hold the listener’s gaze like a distant light.[[1]](https://resources.ircam.fr/en/composer/kaija-saariaho/biography)"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "0bc36fc8393f47c867791d886372165b15e546ad78bf961f856f30d9dbbfedec",
+          "source": "《冬日天空》有一段更早的生命。２００２年，萨里阿霍为克利夫兰管弦乐团（The Cleveland Orchestra）写成三乐章管弦乐作品《猎户座》（Orion）；其中第二乐章名为“冬日天空”。猎户座既是希腊神话中的猎人，也是夜空中的星座，这个名字把人的生命与遥远的天空连接起来。[[2]](https://ressources.ircam.fr/en/work/orion-3)[[3]](https://www.auditorium-lyon.com/fr/james-ehnes)",
+          "text": "Ciel d’hiver had an earlier life. In 2002 Saariaho composed the three-movement orchestral work Orion for the Cleveland Orchestra; its second movement was called “Winter Sky”. Orion is both a hunter in Greek mythology and a constellation in the night sky: the name connects human life with the distant heavens.[[2]](https://ressources.ircam.fr/en/work/orion-3)[[3]](https://www.auditorium-lyon.com/fr/james-ehnes)"
+        },
+        {
+          "source_sha256": "89d05a61f7c13b1dd3df2f4d0c3a84007c3c8c00385a005dbeb593ca9b0069a2",
+          "source": "２０１３年，应法国音乐推广机构 Musique Nouvelle en Liberté 的委约，她把这一乐章改编为独立的管弦乐作品。约十分钟的《冬日天空》于２０１４年４月７日在巴黎夏特莱剧院首演，由法亚尔·卡鲁伊（Fayçal Karoui）指挥拉穆勒管弦乐团（Orchestre Lamoureux）。因此，今晚听到的作品拥有自己的开端、发展与收束：一片天空被从更大的星空叙事中取出，让人专心凝望。[[4]](https://www.wisemusicclassical.com/work/49307/)",
+          "text": "In 2013, commissioned by the French music organisation Musique Nouvelle en Liberté, she adapted the movement into an independent orchestral piece. The roughly ten-minute Ciel d’hiver received its premiere at the Théâtre du Châtelet in Paris on 7 April 2014, with Fayçal Karoui conducting the Orchestre Lamoureux. The work we hear tonight therefore has its own beginning, development and conclusion: one patch of sky has been taken out of a larger celestial narrative for us to contemplate closely.[[4]](https://www.wisemusicclassical.com/work/49307/)"
+        },
+        {
+          "source_sha256": "d2e9c0e7190e97b8a4c71b53c8825e7bd30972f82dc14a915923968e588f7276",
+          "source": "它的声音全部由现场乐器织成。钢琴、竖琴、钢片琴与管弦乐队共同制造的闪烁，有时却会让人觉得，声音已经越过了乐器的轮廓。萨里阿霍多年研究声音的经验，在这里转化为极精密的配器。[[4]](https://www.wisemusicclassical.com/work/49307/)",
+          "text": "Its sounds are woven entirely from instruments played live. Yet the glimmer created by piano, harp, celesta and orchestra can sometimes seem to exceed the outlines of the instruments themselves. Saariaho’s many years of research into sound become exceptionally precise orchestration here.[[4]](https://www.wisemusicclassical.com/work/49307/)"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "93aff183a962fe3f82fb3fb5c1829db464674acf4f5bb747184e2d3202923045",
+          "source": "萨里阿霍小时候，脑海里会响起音乐，强烈到仿佛声音来自枕头，令她难以入睡。她曾请母亲把它“关掉”。多年以后，那些只有她自己听见的声音，终于能够由一群音乐家演奏，让整个大厅一起进入。[[5]](https://saariaho.org/media/pages/texts/e1e5ddfc6a-1767627091/meet-the-composer-kaija-saariaho-and-tom-service.pdf)",
+          "text": "As a child, Saariaho heard music in her head so intensely that it seemed to come from her pillow and kept her awake. She once asked her mother to “turn it off”. Many years later, those sounds that only she could hear could finally be played by a group of musicians, inviting a whole hall inside.[[5]](https://saariaho.org/media/pages/texts/e1e5ddfc6a-1767627091/meet-the-composer-kaija-saariaho-and-tom-service.pdf)"
+        },
+        {
+          "source_sha256": "2ad5dd74e7adafac76362263bc397fe20a200358a4a3f612ad4cebacb82c6cbc",
+          "source": "但她并非从小就确信自己会成为作曲家。在一次访谈中，她回忆，十来岁读到莫扎特（Wolfgang Amadeus Mozart）的传记，发现他在自己这个年龄已经写了那么多作品，便认定自己没有足够的天分。她把作曲的愿望藏了很久，辗转于美术、音乐学与演奏之间，最终才决定，必须认真试一次。[[6]](https://www.andersbeyer.com/publications/colour-timbre-and-harmony/)",
+          "text": "But she was not certain from childhood that she would become a composer. In an interview, she recalled reading a biography of Wolfgang Amadeus Mozart in her early teens. Discovering how much he had already written at her age, she concluded that she lacked sufficient talent. She concealed her wish to compose for a long time, moving between art, musicology and performance before finally deciding that she had to make a serious attempt.[[6]](https://www.andersbeyer.com/publications/colour-timbre-and-harmony/)"
+        },
+        {
+          "source_sha256": "7d042c917a06994a213fd61f09509730c84efda1cdc8392d7f31f62a67380279",
+          "source": "理解她笔下的冬天，还可以从一句很朴素的观察开始。她说，芬兰的雨会让森林产生回响，雪却会让自然安静下来；风有不同的性格，光线则随着季节从黑暗走向耀眼。这些经验深深塑造了她的音乐。带着这句话听《冬日天空》，注意力会自然转向声音周围的空间：一道旋律后面，有多少空气；一次闪光过后，寂静又有多深。[[7]](https://www.journal-laterrasse.fr/hors-serie/creatrice-engagee/)",
+          "text": "One simple observation offers another way to understand her musical winter. Rain in Finland, she said, makes the forest resonate, while snow quietens nature; winds have different characters, and the light moves with the seasons from darkness to brilliance. These experiences profoundly shaped her music. Listen to Ciel d’hiver with this thought in mind, and attention naturally turns towards the space around the sound: how much air lies behind a melody, and how deep the silence becomes after a flash of light.[[7]](https://www.journal-laterrasse.fr/hors-serie/creatrice-engagee/)"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "2d2535dabcaa0fc574632b5ec7ca20423cfaa39b0c5ea6c3dd7f28b076057890",
+          "source": "开头，竖琴、钢琴与弦乐铺出轻轻颤动的背景。短笛从中浮起，吹出以三个下行音为核心的旋律。先记住它向下落的姿态，就像辨认夜空里一小组星星。随后，这个线条依次经过乐队中的独奏小提琴、单簧管、双簧管与加弱音器的小号；相似的轮廓，每换一种音色，距离感便随之改变。[[8]](https://nac-cna.ca/fr/event/notes/36127)",
+          "text": "At the opening, harp, piano and strings lay down a gently trembling background. A piccolo rises from it with a melody built around three descending notes. Remember its falling gesture first, as though recognising a small group of stars. This line then passes successively to solo violin within the orchestra, clarinet, oboe and muted trumpet. The outline remains similar, but each change of timbre changes its apparent distance.[[8]](https://nac-cna.ca/fr/event/notes/36127)"
+        },
+        {
+          "source_sha256": "15ab4c3994183ed4d5daf2b62fa68d0db2f7ce79ef16feb3dbb19c46182160f5",
+          "source": "这里可以同时听两个层次：前景中，某件乐器正在说话；背景里，整片天空一直在变化。短笛的高音可能显得遥远，小提琴使线条带上弓弦的呼吸，小号的弱音则添了一层朦胧的金属光。顺着这些交接听下去，会渐渐发现，旋律与环境彼此改变着。",
+          "text": "You can listen on two levels at once: one instrument speaks in the foreground while the whole sky changes in the background. The piccolo’s high notes may seem remote; the violin gives the line the breathing quality of bow against string; the muted trumpet adds a hazy metallic glow. Follow these handovers and you gradually discover melody and environment changing one another."
+        },
+        {
+          "source_sha256": "17003389018f968df4bde83ea673397ed31c5b6e94874867387cf2b4e8e67a61",
+          "source": "中段，三音动机以不同速度叠加，其他声部也不断进入，原先稀薄的织体逐渐增厚。木管与铜管的和弦形成较大的声响，随后低处的回应使空间突然显得更深。到后段，铜管层层向上，音乐像在拓开头顶的高度。[[8]](https://nac-cna.ca/fr/event/notes/36127)",
+          "text": "In the middle section, the three-note motif overlaps at different speeds and other parts keep entering, gradually thickening the initially sparse texture. Chords in the woodwind and brass produce larger sonorities, after which a low response suddenly deepens the space. Later, brass lines rise in layers, as though opening up greater height overhead.[[8]](https://nac-cna.ca/fr/event/notes/36127)"
+        },
+        {
+          "source_sha256": "e7de8b871c25db845613bb905f62f575d54d43e51ac260e5613b64da620a7f67",
+          "source": "最值得留心的是强奏内部。萨里阿霍会让密集声响中的颜色继续流动；即使许多乐器同时发声，耳朵仍能感觉到明暗与颗粒的变化。可以试着听，那团声音的边缘是清楚还是模糊，它是在发亮，还是逐渐蒙上一层雾。[[3]](https://www.auditorium-lyon.com/fr/james-ehnes)",
+          "text": "Listen especially carefully inside the loud passages. Saariaho keeps the colours moving within dense sonorities; even when many instruments sound together, the ear can still sense changes of light, shade and grain. Try to hear whether the edges of that mass of sound are clear or blurred, whether it glows or is slowly veiled in mist.[[3]](https://www.auditorium-lyon.com/fr/james-ehnes)"
+        },
+        {
+          "source_sha256": "fdbb3cd69a7ae595a1d58b9dfced649a7a5d808c66077fe6d4d66bfc7639d254",
+          "source": "结尾，高音区的竖琴、钢琴、钢片琴与小提琴，加上古钹（crotales）细小而明亮的金属声，形成冰冷、轻盈的光晕。独奏大提琴在其中留下几个旋律碎片，随整片声云慢慢消退。最后那一点声音值得一直跟随：天空仍在，人的声音却已经远去。[[8]](https://nac-cna.ca/fr/event/notes/36127)",
+          "text": "At the end, high harp, piano, celesta and violins, together with the tiny, bright metallic sound of crotales, create a cold, weightless halo. A solo cello leaves a few melodic fragments within it as the entire cloud of sound slowly dissolves. Follow the last trace of sound all the way: the sky remains, but the human voice has receded.[[8]](https://nac-cna.ca/fr/event/notes/36127)"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "e4e5613d28af12be53eed8beb2d38c93b062f7fc3c924919a106ee943a91c22b",
+          "source": "在２０２７年５月６日的“冬日之梦”（Winter Dreams）音乐会中，《冬日天空》为奥克兰爱乐乐团（Auckland Philharmonia）的这场 The New Zealand Herald Premier Series 演出打开大门。[[9]](https://aucklandphil.nz/concert/winter-dreams/)",
+          "text": "At the “Winter Dreams” concert on 6 May 2027, Ciel d’hiver opens this Auckland Philharmonia performance in The New Zealand Herald Premier Series.[[9]](https://aucklandphil.nz/concert/winter-dreams/)"
+        },
+        {
+          "source_sha256": "a2533d0370ef42625430327c7f59f56426fcd4d9633f2014653400a498d21d9e",
+          "source": "它也为后面的作品准备了一双更敏感的耳朵。经过这十分钟，再听普罗科菲耶夫小提琴旋律周围的微光，以及柴可夫斯基木管声部之间的呼应，会更容易察觉：吸引人的既有旋律，还有旋律所处的空气。整晚的冬日旅程，就从学会听见这片空气开始。",
+          "text": "It also prepares more sensitive ears for the works that follow. After these ten minutes, it may be easier to notice the glimmer around Prokofiev’s violin melodies and the exchanges between Tchaikovsky’s woodwind voices: the attraction lies in the melody and also in the air surrounding it. The evening’s winter journey begins by learning to hear that air."
+        },
+        {
+          "source_sha256": "3d737d3a5b662e40c5734f273a9917eba669b67111af1256490b6f3c7d9ddb0c",
+          "source": "## 2. 普罗科菲耶夫《第一小提琴协奏曲》 · Prokofiev — Violin Concerto No.1",
+          "text": "## 2. Prokofiev — Violin Concerto No.1"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "69ef416a1fd0206e745cf6cf1d5b796a398091c2cf5d8ad2b0073f3dd470f9b0",
+          "source": "谢尔盖·普罗科菲耶夫（Sergei Prokofiev，１８９１—１９５３）常给人一种带着锋芒的印象：节奏干脆，和声突然拐弯，音乐似乎随时准备恶作剧。但他的另一种本领同样惊人——写出一条清楚、自然、令人难忘的旋律。",
+          "text": "Sergei Prokofiev (1891–1953) often makes a sharp-edged impression: crisp rhythms, sudden harmonic turns, music seemingly ready at any moment to play a prank. Yet another of his gifts is just as astonishing: the ability to write a clear, natural, unforgettable melody."
+        },
+        {
+          "source_sha256": "56d031d7446c3d91949766a40d01144c27f30d4a767c924412066ceef53e75fa",
+          "source": "他在自传中谈到自己创作的几条主要线索，包括古典、现代、动力性与抒情。音乐研究者戴维·尼斯（David Nice）在出版社作品目录的前言中指出，《第一小提琴协奏曲》的开头，已经预示了普罗科菲耶夫后来发展出的高贵而鲜明的旋律语言。那种温柔，也是他最有个性的声音之一。[[10]](https://www.boosey.com/downloads/prokofjew_werkverzeichnis.pdf)",
+          "text": "In his autobiography he discussed several principal strands in his work, including the classical, modern, motoric and lyrical. In his introduction to the publisher’s catalogue of works, music scholar David Nice points out that the opening of the First Violin Concerto already anticipates the noble, distinctive melodic language Prokofiev later developed. That tenderness, too, is one of his most individual voices.[[10]](https://www.boosey.com/downloads/prokofjew_werkverzeichnis.pdf)"
+        },
+        {
+          "source_sha256": "9c938cee7abb580de0f2029168d083834530c7c674dd0725c6e0fac08def8a89",
+          "source": "这首Ｄ大调协奏曲，作品１９，完成于１９１７年。此时的他二十六岁，已是一位引人注目的钢琴家与作曲家，正在迅速展开自己的创造力。同一时期的《古典交响曲》（Classical Symphony）与《瞬间幻影》（Visions fugitives），也展示着他把清晰形式、奇异转折与细腻诗意放在一起的能力。[[11]](https://www.boosey.com/pages/cr/composer/composer_main?composerid=2693&ttitle=Biography&ttype=BIOGRAPHY)",
+          "text": "This D major concerto, Op.19, was completed in 1917. Prokofiev was 26, already a conspicuous pianist and composer, his creativity rapidly unfolding. The contemporaneous Classical Symphony and Visions fugitives also demonstrate his ability to bring lucid forms, strange turns and delicate poetry together.[[11]](https://www.boosey.com/pages/cr/composer/composer_main?composerid=2693&ttitle=Biography&ttype=BIOGRAPHY)"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "a038f4190d5349bd3e94656e5ae6b2a395b2a3e92dafb146caaa13db009ad653",
+          "source": "协奏曲的种子出现于１９１５年，最初是一首小型协奏曲的构想。普罗科菲耶夫随后把它放下，集中精力写歌剧《赌徒》（The Gambler）；重新拾起时，作品逐渐扩展为三个乐章，而那条宁静的开头旋律留了下来。[[12]](https://www.bso.org/works/prokofiev-violin-concerto-no-1)",
+          "text": "The concerto’s seed appeared in 1915, initially as the idea for a small concertino. Prokofiev set it aside to concentrate on his opera The Gambler; when he returned to it, the work gradually expanded into three movements, retaining the serene opening melody.[[12]](https://www.bso.org/works/prokofiev-violin-concerto-no-1)"
+        },
+        {
+          "source_sha256": "d8f608eca5629d93a218444c342566da4cbf2cf86033d359360e046c9577b589",
+          "source": "小提琴家帕韦乌·科汉斯基（Paweł Kochański）参与了独奏声部的技术讨论，原计划在１９１７年１１月于彼得格勒首演。革命打断了演出安排。１９１８年，普罗科菲耶夫离开俄国，带着这份乐谱前往美国，后来又在欧洲寻找机会。作品终于于１９２３年１０月１８日在巴黎首演，由谢尔盖·库谢维茨基（Serge Koussevitzky）指挥，马塞尔·达里厄（Marcel Darrieux）担任独奏。[[12]](https://www.bso.org/works/prokofiev-violin-concerto-no-1)[[13]](https://toccataclassics.com/prokofievs-violin-partnerships/)",
+          "text": "Violinist Paweł Kochański participated in technical discussions about the solo part and was to give the premiere in Petrograd in November 1917. Revolution interrupted those plans. In 1918 Prokofiev left Russia, taking the score to America and later seeking opportunities in Europe. The work finally received its premiere in Paris on 18 October 1923, conducted by Serge Koussevitzky with Marcel Darrieux as soloist.[[12]](https://www.bso.org/works/prokofiev-violin-concerto-no-1)[[13]](https://toccataclassics.com/prokofievs-violin-partnerships/)"
+        },
+        {
+          "source_sha256": "26b21f78ae0fa6468c781477e6ee03462bfbdabb6ffd1f2c09a7a8f6a82f5097",
+          "source": "等待了六年的作品，遇到的却是一个审美方向已经变化的巴黎。部分听众期待更尖锐、更具挑衅性的现代音乐，这首协奏曲的抒情反而让他们感到意外。它的接受史留下一个有趣的悖论：一位以大胆著称的作曲家，竟会因为太善于歌唱而受到冷遇。[[14]](https://www.berliner-philharmoniker.de/en/programme-notes/sergei-prokofiev-concerto-for-violin-and-orchestra-no-1-in-d-major-op-19/)",
+          "text": "After a six-year wait, the work encountered a Paris whose aesthetic direction had changed. Some listeners expected sharper, more provocative modern music, and the concerto’s lyricism surprised them instead. Its reception history presents an intriguing paradox: a composer celebrated for boldness could meet a cool reception because he sang too well.[[14]](https://www.berliner-philharmoniker.de/en/programme-notes/sergei-prokofiev-concerto-for-violin-and-orchestra-no-1-in-d-major-op-19/)"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "a15953cef17f6ad452871c556b77c89760c0827b0f7d4dc0144278ce35c550b0",
+          "source": "首演观众中，有一位小提琴家听出了不同的东西。约瑟夫·西盖蒂（Joseph Szigeti）被作品吸引，随后把它带到欧洲各地演奏。他喜欢其中童话般的天真与大胆、甚至野性的声音彼此交织。协奏曲的命运，由一个演奏者愿意相信它、反复把它交给听众而改变。[[13]](https://toccataclassics.com/prokofievs-violin-partnerships/)[[15]](https://www.indianapolissymphony.org/backstage/program-notes/prokofiev-concerto-no-1/)",
+          "text": "One violinist in the premiere audience heard something different. Joseph Szigeti was captivated and subsequently performed the work throughout Europe. He loved its interweaving of fairy-tale innocence with bold, even wild sounds. The concerto’s fortunes changed because one performer believed in it and repeatedly brought it before listeners.[[13]](https://toccataclassics.com/prokofievs-violin-partnerships/)[[15]](https://www.indianapolissymphony.org/backstage/program-notes/prokofiev-concerto-no-1/)"
+        },
+        {
+          "source_sha256": "19084f818e77d470d268b238e659e72cd5f7ce5de495acc5a0ac544d825501b3",
+          "source": "巴黎首演仅三天后，年轻的内森·米尔斯坦（Nathan Milstein）与弗拉基米尔·霍洛维茨（Vladimir Horowitz）便在莫斯科演奏了小提琴与钢琴版本。想到后来两人的声望，这幅画面格外动人：两位尚在起步的音乐家，正把一首也在寻找自己听众的新作品带上舞台。[[12]](https://www.bso.org/works/prokofiev-violin-concerto-no-1)",
+          "text": "Only three days after the Paris premiere, the young Nathan Milstein and Vladimir Horowitz played the version for violin and piano in Moscow. In light of their later fame, it is a particularly touching scene: two musicians just starting out bringing to the stage a new work that was itself still finding an audience.[[12]](https://www.bso.org/works/prokofiev-violin-concerto-no-1)"
+        },
+        {
+          "source_sha256": "d71c05775a7a831c2e38feae0a9e83c2da81183c557863f1452c6819ed017dbe",
+          "source": "作品内部同样有一位讲故事的人。第一乐章的第二主题标着“叙述般”（narrante）；普罗科菲耶夫曾告诉大卫·奥伊斯特拉赫（David Oistrakh），要像正在努力说服别人那样演奏。记住这句话，便能听出歌唱之外的语气：某些音符正在追问，某些重音正在坚持。[[12]](https://www.bso.org/works/prokofiev-violin-concerto-no-1)",
+          "text": "The work also contains its own storyteller. The second theme of the first movement is marked narrante, “in a narrative manner”; Prokofiev once told David Oistrakh to play it as though trying to persuade someone. Remembering this helps reveal inflections beyond the singing: some notes are asking questions, some accents insisting.[[12]](https://www.bso.org/works/prokofiev-violin-concerto-no-1)"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "49845dfdd6dbe11e4d7bcc12606aa2ad83af3a732da32f788d55dba5abc438ac",
+          "source": "整首作品的布局很特别：两端舒展，中间疾速。第一乐章是小行板（Andantino），第二乐章是极活泼的谐谑曲（Scherzo，Vivacissimo），第三乐章从中板（Moderato）开始。这样安排，使短小而猛烈的第二乐章像一道突然闪过的火光，把前后的梦照得更加鲜明。[[14]](https://www.berliner-philharmoniker.de/en/programme-notes/sergei-prokofiev-concerto-for-violin-and-orchestra-no-1-in-d-major-op-19/)",
+          "text": "The layout is unusual: expansive outer movements surround a fast centre. The first movement is Andantino, the second a highly animated Scherzo, Vivacissimo, and the third begins Moderato. This arrangement makes the short, ferocious second movement a sudden flash of fire, illuminating the dreams on either side.[[14]](https://www.berliner-philharmoniker.de/en/programme-notes/sergei-prokofiev-concerto-for-violin-and-orchestra-no-1-in-d-major-op-19/)"
+        },
+        {
+          "source_sha256": "1d4509f33cc94879f19a5751a3a6e086e8dac14a4ea6761707f5fa936b393bff",
+          "source": "第一乐章开头，中提琴轻轻震音，独奏小提琴随即唱出主题。谱上的“梦幻地”（sognando）是很好的入口：旋律带着长长的呼吸，轻柔地向上舒展。留心它如何跨越音区，同时仍保持一句话的连贯。木管与竖琴使伴奏显得透明，独奏声部得以在其中浮动。[[12]](https://www.bso.org/works/prokofiev-violin-concerto-no-1)",
+          "text": "The first movement opens with a soft viola tremolo, followed by the solo violin singing the theme. The score’s marking sognando, “dreamily”, offers a useful point of entry: the melody gently opens upwards in a long breath. Notice how it crosses registers while retaining the continuity of a single sentence. Woodwind and harp make the accompaniment transparent, allowing the solo part to float within it.[[12]](https://www.bso.org/works/prokofiev-violin-concerto-no-1)"
+        },
+        {
+          "source_sha256": "22f502836dd16046e79efa28e7882885c563c31f61b9c4ff9c8ae54a797cba04",
+          "source": "随后，语气逐渐活跃，音乐开始有了机敏的动作与更明确的棱角。第一乐章的魅力，就在温柔与不安的距离很近：一个转折，梦中的人物便可能忽然回头。",
+          "text": "The manner gradually grows livelier, with nimble movements and more pronounced edges. Part of the first movement’s charm is the short distance between tenderness and unease: one turn, and a figure in the dream may suddenly look back."
+        },
+        {
+          "source_sha256": "d2aec4b4a8efdc6ecd83308eb3cd1fd131ee3523440a05dda755a033a85dc782",
+          "source": "第二乐章把小提琴变成了另一种生物。快速音群、拨弦、滑音与泛音不断变换；靠近琴马演奏（sul ponticello）产生偏硬、带有金属质感的声音。这里的技巧同时承担着戏剧任务：同一件乐器忽而轻巧，忽而粗砺，中央带着行进意味的段落尤其俏皮。听的时候，可以追踪声音的性格怎样变脸。[[15]](https://www.indianapolissymphony.org/backstage/program-notes/prokofiev-concerto-no-1/)",
+          "text": "The second movement turns the violin into another creature. Rapid figures, pizzicato, glissandos and harmonics constantly change; sul ponticello, playing near the bridge, produces a harder, metallic tone. Technique also serves a dramatic purpose here: the same instrument alternates between lightness and roughness, with an especially playful, march-like central passage. Listen for the changing personality of the sound.[[15]](https://www.indianapolissymphony.org/backstage/program-notes/prokofiev-concerto-no-1/)"
+        },
+        {
+          "source_sha256": "77e9187e931114209f8124cacd366df3ce58b6f31cc34bb042db1b8fdd34d7b6",
+          "source": "第三乐章开始，巴松管铺出有规律的步伐，小提琴随后唱入。能量渐渐积累，独奏声部不断攀升，乐队也更有力地参与。最值得等待的是尾声：第一乐章的主题重新出现，小提琴与长笛在轻盈的声音中相遇，整首作品回到了最初的梦境。[[15]](https://www.indianapolissymphony.org/backstage/program-notes/prokofiev-concerto-no-1/)[[12]](https://www.bso.org/works/prokofiev-violin-concerto-no-1)",
+          "text": "At the start of the third movement, the bassoon establishes a regular tread before the violin sings its way in. Energy accumulates, the solo part keeps climbing and the orchestra joins more forcefully. The coda is particularly worth waiting for: the first movement’s theme reappears, violin and flute meet in weightless sound, and the whole work returns to its original dream.[[15]](https://www.indianapolissymphony.org/backstage/program-notes/prokofiev-concerto-no-1/)[[12]](https://www.bso.org/works/prokofiev-violin-concerto-no-1)"
+        },
+        {
+          "source_sha256": "878582a0d51453f8cbc031ebde26c77aebefe779f63d63a6648ab54b3a3b1c0f",
+          "source": "经历中间的急速与锋利之后，同一条旋律会带来更深的安静。开头像进入梦中，结尾则像记起一个始终没有失去的地方。",
+          "text": "After the speed and sharpness of the middle, the same melody brings a deeper quiet. The opening feels like entering a dream; the ending like remembering a place that was never lost."
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "3e465d7d847f86b06b10153d1f7300b3f47c355bab6d219c622c8844a9e50b86",
+          "source": "今晚的独奏家贝娅特丽切·科隆比斯（Beatrice Colombis）是意大利裔澳大利亚小提琴家，也是２０２６年迈克尔·希尔国际小提琴比赛（Michael Hill International Violin Competition）的冠军。她拥有丰富的室内乐经历；谈到理想中的演出时，她想到的是与散居各地的亲友一起演奏室内乐。[[16]](https://theviolinchannel.com/artists/beatrice-colombis/)[[17]](https://michaelhillviolincompetition.co.nz/)",
+          "text": "Tonight’s soloist Beatrice Colombis is an Italian-Australian violinist and winner of the 2026 Michael Hill International Violin Competition. She has extensive chamber-music experience; asked about her ideal performance, she imagined playing chamber music with friends and family scattered around the world.[[16]](https://theviolinchannel.com/artists/beatrice-colombis/)[[17]](https://michaelhillviolincompetition.co.nz/)"
+        },
+        {
+          "source_sha256": "bf2954d1eb66caed6233bb77f6e98f00cdfb823708f3d70cad0f31e44c1a653e",
+          "source": "这种共同聆听的兴趣，与协奏曲里独奏小提琴、木管和竖琴不断交谈的写法形成了令人期待的连接。舞台上的焦点会落在她身上，耳朵却可以同时追随那些回应她的声音。在两首以冬天命名的作品之间，普罗科菲耶夫让整晚的梦拥有了人的呼吸、机智与突然涌起的热情。",
+          "text": "This interest in listening together promises an appealing connection with the concerto’s continuing conversations among solo violin, woodwind and harp. The spotlight will fall on her, but our ears can also follow the voices answering hers. Between two works named for winter, Prokofiev gives the evening’s dream human breath, wit and sudden surges of passion."
+        },
+        {
+          "source_sha256": "c36227523758cf9ef9df0d3a02f183c8bb784a3ed74a870f8e28bb2149a1a2ec",
+          "source": "## 3. 柴可夫斯基《第一交响曲“冬日之梦”》 · Tchaikovsky — Symphony No.1 ‘Winter Dreams’",
+          "text": "## 3. Tchaikovsky — Symphony No.1 ‘Winter Dreams’"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "afb42e58a0b8743bfeb36c8458fa91ffab105d301278ddfbf9b17d947aeab973",
+          "source": "１８６６年的彼得·伊里奇·柴可夫斯基（Pyotr Ilyich Tchaikovsky，１８４０—１８９３），还没有写出后来那些著名的芭蕾舞剧与交响曲。他刚完成圣彼得堡音乐学院的学业，来到莫斯科教书，正试着回答一个足以改变人生的问题：自己能否成为真正的作曲家。",
+          "text": "In 1866, Pyotr Ilyich Tchaikovsky (1840–1893) had yet to write the famous ballets and symphonies to come. Newly graduated from the St Petersburg Conservatory and teaching in Moscow, he was trying to answer a potentially life-changing question: could he become a real composer?"
+        },
+        {
+          "source_sha256": "534b127999f38cf6f5e32e6716affeb8a14c9e4596e3bf4369486c55e1cbc355",
+          "source": "他原先受过法律教育，也曾在司法部任职。音乐从生活中的热爱逐渐变成职业选择，这个转变需要学习、经济上的支撑，也需要别人愿意相信他的才能。尼古拉·鲁宾斯坦（Nikolay Rubinstein）给了他教职与住处，并把他带入莫斯科的音乐圈。第一交响曲便诞生于这个新的起点。[[18]](https://en.tchaikovsky-research.net/pages/Tchaikovsky:_A_Life)",
+          "text": "He had originally trained in law and worked in the Ministry of Justice. Music gradually became a career choice rather than simply a passion; that change required study, financial support and people willing to believe in his talent. Nikolay Rubinstein gave him a teaching post and somewhere to live, introducing him to Moscow’s musical circles. The First Symphony emerged from this new beginning.[[18]](https://en.tchaikovsky-research.net/pages/Tchaikovsky:_A_Life)"
+        },
+        {
+          "source_sha256": "c20631f036239d63c967713110e014268e48507dbe935d49455dda384368d5cd",
+          "source": "在这部作品里，后来那个柴可夫斯基已经清晰可闻：让木管像人物一样开口，使弦乐的旋律带着强烈的呼吸，把舞蹈节奏写得既轻巧又充满感情。他正在学习驾驭交响曲的大结构，而自己的声音已经藏不住了。[[19]](https://www.laphil.com/works/symphony-no-1-in-g-minor-op-13-winter-daydreams)",
+          "text": "The later Tchaikovsky is already clearly audible here: woodwind speak like characters, string melodies breathe intensely, and dance rhythms combine lightness with feeling. He was still learning to command the large structure of a symphony, yet his own voice was already unmistakable.[[19]](https://www.laphil.com/works/symphony-no-1-in-g-minor-op-13-winter-daydreams)"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "fcfc581be95c2a4496f59a01cca006bb1d113a17f296e87a6000adba9b27763c",
+          "source": "这时，俄国的专业音乐教育体系正在建立。圣彼得堡音乐学院成立于１８６２年，莫斯科音乐学院则在１８６６年开办。柴可夫斯基一面成为新制度中的教师，一面尝试把自己对旋律、民间音乐与管弦乐色彩的感觉，放进欧洲交响曲的形式中。[[18]](https://en.tchaikovsky-research.net/pages/Tchaikovsky:_A_Life)[[20]](https://www.jackrsullivan.com/blog/2017/10/9/tchaikovsky-carnegie-hall-program-notes)",
+          "text": "Russia’s system of professional musical education was then taking shape. The St Petersburg Conservatory was founded in 1862, and the Moscow Conservatory opened in 1866. While becoming a teacher within this new system, Tchaikovsky was trying to fit his feeling for melody, folk music and orchestral colour into the form of the European symphony.[[18]](https://en.tchaikovsky-research.net/pages/Tchaikovsky:_A_Life)[[20]](https://www.jackrsullivan.com/blog/2017/10/9/tchaikovsky-carnegie-hall-program-notes)"
+        },
+        {
+          "source_sha256": "6320b72b1b63fcba861a0627f8e2ab3ecc124e8dfcac80c7857a47960aa387fd",
+          "source": "写作从１８６６年春天开始，却很快成为沉重的负担。他把乐谱拿给从前的老师安东·鲁宾斯坦（Anton Rubinstein）与尼古拉·扎伦巴（Nikolay Zaremba），得到严厉批评；修改后，作品又经历了个别乐章的试演。直到１８６８年２月１５日，整部交响曲才由尼古拉·鲁宾斯坦在莫斯科首次完整演出，获得热烈反响。作品也题献给这位支持他的音乐家。[[21]](https://en.tchaikovsky-research.net/pages/Winter_Daydreams)",
+          "text": "Composition began in spring 1866 but soon became a heavy burden. He showed the score to his former teachers Anton Rubinstein and Nikolay Zaremba and received severe criticism; after revisions, individual movements underwent trial performances. The complete symphony was not performed until 15 February 1868, when Nikolay Rubinstein conducted it in Moscow to an enthusiastic response. It was also dedicated to this supportive musician.[[21]](https://en.tchaikovsky-research.net/pages/Winter_Daydreams)"
+        },
+        {
+          "source_sha256": "c8a10c41bd45e7a97084d6ed376da02b6191453a344197c1eb96daaad123ef1a",
+          "source": "柴可夫斯基仍继续修改，１８７４年重写第一乐章的第二主题，并调整其他部分，形成后来通行的面貌。那份持续的打磨，让这部年轻作品保留了初生的热情，也获得更清楚的表达。[[21]](https://en.tchaikovsky-research.net/pages/Winter_Daydreams)",
+          "text": "Tchaikovsky continued revising it. In 1874 he rewrote the first movement’s second theme and adjusted other passages, creating the version that subsequently became standard. This sustained polishing allowed the youthful work to retain its first ardour while expressing itself more clearly.[[21]](https://en.tchaikovsky-research.net/pages/Winter_Daydreams)"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "191f81ed59a6ecb791151ba7280391c66191dd21f466fe50ef681a01fe69b105",
+          "source": "“冬日之梦”听起来宁静，创作它的人却曾被失眠折磨。１８６６年５月写给弟弟阿纳托利（Anatoly Tchaikovsky）的信里，他描述自己白天教课、写交响曲，夜里回家继续工作，睡眠糟糕，甚至担心自己会在完成作品之前死去。弟弟莫杰斯特（Modest Tchaikovsky）后来回忆，这部作品使他付出了极大的心力。[[21]](https://en.tchaikovsky-research.net/pages/Winter_Daydreams)",
+          "text": "“Winter Dreams” sounds peaceful, yet its composer was tormented by insomnia. In a May 1866 letter to his brother Anatoly Tchaikovsky, he described teaching and writing the symphony during the day, returning home to work at night, sleeping badly and even fearing he would die before completing the work. His brother Modest Tchaikovsky later recalled the immense mental effort it cost him.[[21]](https://en.tchaikovsky-research.net/pages/Winter_Daydreams)"
+        },
+        {
+          "source_sha256": "f1ec2ee0ca8256e8de300e720b05f357591ca2bd0cdb0d65e11a4a84cbe93a72",
+          "source": "于是，乐谱中的宁静格外令人感动。一个无法安睡的人，写出了可以让别人进入的梦。",
+          "text": "That makes the score’s serenity especially moving. A man unable to sleep created a dream that others could enter."
+        },
+        {
+          "source_sha256": "f8d39e839f885c10fa260273aae37535b188fd3effa44aba90e51516f2f16c29",
+          "source": "多年以后，柴可夫斯基仍然偏爱这部交响曲。１８８３年，他向资助人娜杰日达·冯·梅克（Nadezhda von Meck）坦言，虽然它在许多方面还不成熟，内容却比自己某些较成熟的作品更加丰富。回望青春，他仍然珍惜最初那股迫切想要表达的力量。[[19]](https://www.laphil.com/works/symphony-no-1-in-g-minor-op-13-winter-daydreams)",
+          "text": "Years later Tchaikovsky still had a special affection for the symphony. In 1883 he admitted to his patron Nadezhda von Meck that, although immature in many respects, it was richer in content than some of his more mature works. Looking back at his youth, he still valued that first urgent need to express himself.[[19]](https://www.laphil.com/works/symphony-no-1-in-g-minor-op-13-winter-daydreams)"
+        },
+        {
+          "source_sha256": "510c4cb2b89481b7b0389f77f18882d878cba9d9e8519860726e6b60ac7b4b26",
+          "source": "作品里的舞蹈气息也值得带着期待去听。谐谑曲改写自一首学生时代的钢琴奏鸣曲；其轻盈的配器与梦幻般的动作，让乐评家杰克·沙利文（Jack Sullivan）联想到后来成熟的柴可夫斯基芭蕾音乐。熟悉他的舞剧的人，会在这里听见一些早已开始萌动的步伐。[[20]](https://www.jackrsullivan.com/blog/2017/10/9/tchaikovsky-carnegie-hall-program-notes)",
+          "text": "The work’s dance-like qualities also invite anticipation. The scherzo reworks a piano sonata from his student years; its airy orchestration and dreamlike movement reminded critic Jack Sullivan of Tchaikovsky’s later, mature ballet music. Listeners familiar with his ballets will hear steps already beginning to stir here.[[20]](https://www.jackrsullivan.com/blog/2017/10/9/tchaikovsky-carnegie-hall-program-notes)"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "b8d018f2c416b2e7c929f2b9ac24088d5e0f506ac9544ec91e7c0a622f71d3cb",
+          "source": "**第一乐章：“冬日旅途之梦”（Daydreams of a Winter Journey），宁静的快板（Allegro tranquillo）。**",
+          "text": "**First movement: “Daydreams of a Winter Journey”, Allegro tranquillo.**"
+        },
+        {
+          "source_sha256": "f68725072611241ee790acc3a7f49566a741caa01627e881f96f962b0120fadb",
+          "source": "弦乐轻轻颤动，长笛与巴松管共同奏出第一主题。两件乐器的音色相隔很远，却沿着同一条旋律前行，使开头同时拥有清冷的高处与深色的地面。随后，主题在乐队中发展，单簧管引入另一条旋律，音乐也逐渐走向更有力的声响。[[19]](https://www.laphil.com/works/symphony-no-1-in-g-minor-op-13-winter-daydreams)[[22]](https://houstonsymphony.org/32544-2/)",
+          "text": "Over gently trembling strings, flute and bassoon play the first theme together. Their timbres lie far apart yet travel along the same melody, giving the opening both chilly heights and dark ground. The theme then develops through the orchestra, a clarinet introduces another melody and the music gradually builds towards more powerful sonorities.[[19]](https://www.laphil.com/works/symphony-no-1-in-g-minor-op-13-winter-daydreams)[[22]](https://houstonsymphony.org/32544-2/)"
+        },
+        {
+          "source_sha256": "a0f73f57d5ee7084f09566aef8aab8b280e642915031608b32e1f7dd8e3baadd",
+          "source": "留心中段的风势怎样改变：片段相互追逐，密度与紧张感上升，音乐又突然停住。最初的旋律重新出现时，像旅途中再次认出熟悉的道路。乐章最后安静收束，把开头的景象留在远处。[[22]](https://houstonsymphony.org/32544-2/)",
+          "text": "Notice how the wind changes in the central section: fragments pursue one another, density and tension rise, then the music suddenly stops. When the original melody reappears, it is like recognising a familiar road along the journey. The movement closes quietly, leaving its opening landscape in the distance.[[22]](https://houstonsymphony.org/32544-2/)"
+        },
+        {
+          "source_sha256": "1661c42d88ff0bbc31ec38aaf3c902ee3479ac8a9a65da2e398fd5c41287f12a",
+          "source": "**第二乐章：“阴郁之地，迷雾之地”（Land of Gloom，Land of Mist），如歌的柔板（Adagio cantabile，ma non tanto）。**",
+          "text": "**Second movement: “Land of Gloom, Land of Mist”, Adagio cantabile, ma non tanto.**"
+        },
+        {
+          "source_sha256": "3ea25d68364f0da625bed133d8a1068cd5be71ccb485137909d6d2007dd569d5",
+          "source": "加弱音器的弦乐先铺出朦胧背景，双簧管随后唱出长长的旋律。这个声音值得耐心跟随：一句话尚未说完，呼吸就把下一句牵出来。主题后来转入大提琴，又在圆号中形成更开阔的高潮；结尾，弦乐开头的声音回来，整个乐章渐渐淡去。[[22]](https://houstonsymphony.org/32544-2/)",
+          "text": "Muted strings first provide a hazy background, then the oboe sings a long melody. Follow this voice patiently: before one sentence has finished, its breath draws out the next. The theme later passes to the cellos, then forms a broader climax in the horns; at the end the strings’ opening sound returns and the movement gradually fades.[[22]](https://houstonsymphony.org/32544-2/)"
+        },
+        {
+          "source_sha256": "6ffc4c7d5c72a00b761728a4f7bb4f19a175c79ea2b8eda7f6ca3e893be23dcb",
+          "source": "它的感情靠长线条累积。听到圆号时，可以回想双簧管最初的独白，感受同一段旋律怎样从一个人的心事，变成宽广的回声。",
+          "text": "Its emotion accumulates through long lines. When the horns sound, recall the oboe’s initial soliloquy and feel how the same melody grows from one person’s private thoughts into a broad echo."
+        },
+        {
+          "source_sha256": "6ec259916a0065193a88b20964f75f73e2be99ef5ab8bb76728ae89cdc3ae410",
+          "source": "**第三乐章：谐谑曲（Scherzo）。**",
+          "text": "**Third movement: Scherzo.**"
+        },
+        {
+          "source_sha256": "d3d1a7cd32e4f70184f0de5b6d2cbdb38c8cb7517b3df85c11a8acff13b1be16",
+          "source": "外围段落灵巧、跳跃，乐队的颜色迅速交换。中央忽然出现圆舞曲，脚步变得圆润，旋律也更舒展。这个转折很容易听见：仿佛原先轻快掠过的影子，突然有了可以相伴起舞的身体。随后，谐谑曲的动作回来，圆舞曲留下的温度仍在耳中。[[19]](https://www.laphil.com/works/symphony-no-1-in-g-minor-op-13-winter-daydreams)",
+          "text": "The outer sections are nimble and bounding, orchestral colours changing rapidly. A waltz suddenly appears in the centre; the steps round out and the melody opens more expansively. The change is easy to hear: shadows previously flitting past seem suddenly to acquire bodies with which to dance. The scherzo’s motion then returns, with the warmth of the waltz still lingering in the ear.[[19]](https://www.laphil.com/works/symphony-no-1-in-g-minor-op-13-winter-daydreams)"
+        },
+        {
+          "source_sha256": "eaa59151819be066e125da5265ab03f6e23cc21a52ba4c4354a094119ab48d1a",
+          "source": "**第四乐章：终曲（Finale）。**",
+          "text": "**Fourth movement: Finale.**"
+        },
+        {
+          "source_sha256": "2f087e930b0593fec9265eac2dcc1898abd55b8dabec2c81997878871a089742",
+          "source": "先别被后来的热闹遮住开头。音乐从阴郁的慢速引子起步，民歌旋律逐渐显露，随后才进入更快、更有活力的段落。主题在不同声部间交错、追逐，形成模仿式的织体；听起来像几股人流陆续汇入同一条道路。[[22]](https://houstonsymphony.org/32544-2/)",
+          "text": "Do not let the later exuberance obscure the opening. The music starts with a sombre slow introduction, a folk melody gradually emerging before a faster, more energetic section begins. Themes intertwine and pursue one another in different parts, forming an imitative texture, rather like several streams of people joining the same road one after another.[[22]](https://houstonsymphony.org/32544-2/)"
+        },
+        {
+          "source_sha256": "af3741ce2ea76148df884da737aec6234bf65e1f888827e1a1e59e39702fa1ed",
+          "source": "后段，音乐再次停顿，慢速引子回来。接着，那条旋律逐渐长大，最终获得全乐队庄严而明亮的声音。铜管、弦乐与打击乐把结尾推向盛大的欢庆。记住开头的暗色，便能听懂最后的光亮是怎样一步步挣来的。[[22]](https://houstonsymphony.org/32544-2/)",
+          "text": "Later the music pauses again and the slow introduction returns. The melody then grows, ultimately acquiring the solemn, bright sound of the whole orchestra. Brass, strings and percussion drive the ending towards a grand celebration. Remember the opening darkness to hear how the final light is earned step by step.[[22]](https://houstonsymphony.org/32544-2/)"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "0587e382c4e971740bd99bd6b2c271457122f6e93c780d639435983648fcc4c5",
+          "source": "今晚的指挥萨米·拉希德（Samy Rachid）曾是阿罗德四重奏（Arod Quartet）的大提琴手，后来转向指挥。他在访谈中谈到，研究乐谱之后，需要逐渐脱离既有录音，形成自己的感受，同时保持与乐队的对话。[[23]](https://www.tuftsdaily.com/article/2023/03/in-conversation-with-incoming-boston-symphony-orchestra-conductor-samy-rachid)",
+          "text": "Tonight’s conductor Samy Rachid was cellist of the Arod Quartet before turning to conducting. In an interview, he spoke of gradually moving away from existing recordings after studying a score, developing his own responses while maintaining a dialogue with the orchestra.[[23]](https://www.tuftsdaily.com/article/2023/03/in-conversation-with-incoming-boston-symphony-orchestra-conductor-samy-rachid)"
+        },
+        {
+          "source_sha256": "c0a05040664a79e2fb3d7c3a66a4db81c150eeebf90104c91d9b21b5131f3457",
+          "source": "《第一交响曲“冬日之梦”》提供了丰富的对话空间：木管的独白、弦乐的呼吸、圆舞曲的步伐，以及终曲聚拢起来的力量，都值得听见。它也让整场音乐会完成一次尺度变化。萨里阿霍先把目光引向天空，普罗科菲耶夫让一个声音进入梦中，柴可夫斯基最后把旅途铺开，让整个乐队带着听众，从朦胧走向光亮。",
+          "text": "The First Symphony, “Winter Dreams”, offers abundant space for dialogue: woodwind soliloquies, the breathing strings, the waltz’s steps and the forces gathering in the finale all deserve to be heard. It also completes a change of scale across the concert. Saariaho first turns our gaze to the sky, Prokofiev lets a single voice enter the dream, and Tchaikovsky finally unfolds the journey, the whole orchestra carrying us from haze into light."
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "41f357e5737998b3bbc22cad95a3993886228fc7ac45d23f7fb0b47d75716652",
+          "source": "1. IRCAM：《Kaija Saariaho》生平与创作研究 — [https://resources.ircam.fr/en/composer/kaija-saariaho/biography](https://resources.ircam.fr/en/composer/kaija-saariaho/biography)\n2. IRCAM：《Orion》作品资料 — [https://ressources.ircam.fr/en/work/orion-3](https://ressources.ircam.fr/en/work/orion-3)\n3. 里昂国立管弦乐团：Coline Miallier，《Ciel d’hiver》节目说明 — [https://www.auditorium-lyon.com/fr/james-ehnes](https://www.auditorium-lyon.com/fr/james-ehnes)\n4. Chester Music／Wise Music Classical：《Ciel d’hiver》作品目录与说明 — [https://www.wisemusicclassical.com/work/49307/](https://www.wisemusicclassical.com/work/49307/)\n5. Tom Service：与萨里阿霍的访谈，《Kaija Saariaho：Visions，Narratives，Dialogues》节选 — [https://saariaho.org/media/pages/texts/e1e5ddfc6a-1767627091/meet-the-composer-kaija-saariaho-and-tom-service.pdf](https://saariaho.org/media/pages/texts/e1e5ddfc6a-1767627091/meet-the-composer-kaija-saariaho-and-tom-service.pdf)\n6. Anders Beyer：《Colour，timbre and harmony》，萨里阿霍访谈 — [https://www.andersbeyer.com/publications/colour-timbre-and-harmony/](https://www.andersbeyer.com/publications/colour-timbre-and-harmony/)\n7. Antoine Pecqueur：《Créatrice engagée》，萨里阿霍访谈 — [https://www.journal-laterrasse.fr/hors-serie/creatrice-engagee/](https://www.journal-laterrasse.fr/hors-serie/creatrice-engagee/)\n8. 加拿大国家艺术中心：Hannah Chan-Hartley，《Ciel d’hiver》节目说明 — [https://nac-cna.ca/fr/event/notes/36127](https://nac-cna.ca/fr/event/notes/36127)\n9. Auckland Philharmonia：《Winter Dreams》演出资料 — [https://aucklandphil.nz/concert/winter-dreams/](https://aucklandphil.nz/concert/winter-dreams/)\n10. Boosey & Hawkes：David Nice，普罗科菲耶夫作品目录前言 — [https://www.boosey.com/downloads/prokofjew_werkverzeichnis.pdf](https://www.boosey.com/downloads/prokofjew_werkverzeichnis.pdf)\n11. Boosey & Hawkes：《Serge Prokofieff：Biography》 — [https://www.boosey.com/pages/cr/composer/composer_main?composerid=2693&ttitle=Biography&ttype=BIOGRAPHY](https://www.boosey.com/pages/cr/composer/composer_main?composerid=2693&ttitle=Biography&ttype=BIOGRAPHY)\n12. 波士顿交响乐团：Harlow Robinson，《Prokofiev：Violin Concerto No. 1》 — [https://www.bso.org/works/prokofiev-violin-concerto-no-1](https://www.bso.org/works/prokofiev-violin-concerto-no-1)\n13. Anthony Phillips：《Prokofiev’s Violin Partnerships》 — [https://toccataclassics.com/prokofievs-violin-partnerships/](https://toccataclassics.com/prokofievs-violin-partnerships/)\n14. 柏林爱乐乐团：Martin Demmler，《Concerto for Violin and Orchestra No. 1 in D major，op. 19》 — [https://www.berliner-philharmoniker.de/en/programme-notes/sergei-prokofiev-concerto-for-violin-and-orchestra-no-1-in-d-major-op-19/](https://www.berliner-philharmoniker.de/en/programme-notes/sergei-prokofiev-concerto-for-violin-and-orchestra-no-1-in-d-major-op-19/)\n15. 印第安纳波利斯交响乐团：Marianne Williams Tobias，《Prokofiev：Concerto No 1》 — [https://www.indianapolissymphony.org/backstage/program-notes/prokofiev-concerto-no-1/](https://www.indianapolissymphony.org/backstage/program-notes/prokofiev-concerto-no-1/)\n16. The Violin Channel：《Beatrice Colombis》生平与访谈 — [https://theviolinchannel.com/artists/beatrice-colombis/](https://theviolinchannel.com/artists/beatrice-colombis/)\n17. Michael Hill International Violin Competition：２０２６年比赛结果 — [https://michaelhillviolincompetition.co.nz/](https://michaelhillviolincompetition.co.nz/)\n18. Tchaikovsky Research：《Tchaikovsky：A Life》 — [https://en.tchaikovsky-research.net/pages/Tchaikovsky:_A_Life](https://en.tchaikovsky-research.net/pages/Tchaikovsky:_A_Life)\n19. 洛杉矶爱乐乐团：Orrin Howard，《Symphony No. 1 in G minor，Op. 13，“Winter Daydreams”》 — [https://www.laphil.com/works/symphony-no-1-in-g-minor-op-13-winter-daydreams](https://www.laphil.com/works/symphony-no-1-in-g-minor-op-13-winter-daydreams)\n20. Jack Sullivan：《Tchaikovsky：Carnegie Hall Program Notes》 — [https://www.jackrsullivan.com/blog/2017/10/9/tchaikovsky-carnegie-hall-program-notes](https://www.jackrsullivan.com/blog/2017/10/9/tchaikovsky-carnegie-hall-program-notes)\n21. Tchaikovsky Research：《Symphony No. 1》，含书信、创作与版本资料 — [https://en.tchaikovsky-research.net/pages/Winter_Daydreams](https://en.tchaikovsky-research.net/pages/Winter_Daydreams)\n22. 休斯敦交响乐团：《Winter Daydreams：A Guide to Tchaikovsky’s Symphony No. 1》 — [https://houstonsymphony.org/32544-2/](https://houstonsymphony.org/32544-2/)\n23. Matthew Winkler：《In conversation with incoming Boston Symphony Orchestra conductor Samy Rachid》 — [https://www.tuftsdaily.com/article/2023/03/in-conversation-with-incoming-boston-symphony-orchestra-conductor-samy-rachid](https://www.tuftsdaily.com/article/2023/03/in-conversation-with-incoming-boston-symphony-orchestra-conductor-samy-rachid)\n24. 波士顿交响乐团：《BSO Appoints New Assistant Conductor Samy Rachid，Effective October 2023》 — [https://dgpuo8cwvztoe.cloudfront.net/uploads/Press-Releases/BSO-Appoints-New-Assistant-Conductor-Samy-Rachid-Effective-Oct.-2023.pdf](https://dgpuo8cwvztoe.cloudfront.net/uploads/Press-Releases/BSO-Appoints-New-Assistant-Conductor-Samy-Rachid-Effective-Oct.-2023.pdf)",
+          "text": "1. IRCAM: “Kaija Saariaho”, biography and study of her work — [https://resources.ircam.fr/en/composer/kaija-saariaho/biography](https://resources.ircam.fr/en/composer/kaija-saariaho/biography)\n2. IRCAM: Orion, work information — [https://ressources.ircam.fr/en/work/orion-3](https://ressources.ircam.fr/en/work/orion-3)\n3. Orchestre National de Lyon: Coline Miallier, Ciel d’hiver programme note — [https://www.auditorium-lyon.com/fr/james-ehnes](https://www.auditorium-lyon.com/fr/james-ehnes)\n4. Chester Music / Wise Music Classical: Ciel d’hiver, work catalogue and note — [https://www.wisemusicclassical.com/work/49307/](https://www.wisemusicclassical.com/work/49307/)\n5. Tom Service: interview with Saariaho, excerpt from Kaija Saariaho: Visions, Narratives, Dialogues — [https://saariaho.org/media/pages/texts/e1e5ddfc6a-1767627091/meet-the-composer-kaija-saariaho-and-tom-service.pdf](https://saariaho.org/media/pages/texts/e1e5ddfc6a-1767627091/meet-the-composer-kaija-saariaho-and-tom-service.pdf)\n6. Anders Beyer: “Colour, timbre and harmony”, interview with Saariaho — [https://www.andersbeyer.com/publications/colour-timbre-and-harmony/](https://www.andersbeyer.com/publications/colour-timbre-and-harmony/)\n7. Antoine Pecqueur: “Créatrice engagée”, interview with Saariaho — [https://www.journal-laterrasse.fr/hors-serie/creatrice-engagee/](https://www.journal-laterrasse.fr/hors-serie/creatrice-engagee/)\n8. Canada’s National Arts Centre: Hannah Chan-Hartley, Ciel d’hiver programme note — [https://nac-cna.ca/fr/event/notes/36127](https://nac-cna.ca/fr/event/notes/36127)\n9. Auckland Philharmonia: Winter Dreams, concert information — [https://aucklandphil.nz/concert/winter-dreams/](https://aucklandphil.nz/concert/winter-dreams/)\n10. Boosey & Hawkes: David Nice, introduction to the Prokofiev catalogue of works — [https://www.boosey.com/downloads/prokofjew_werkverzeichnis.pdf](https://www.boosey.com/downloads/prokofjew_werkverzeichnis.pdf)\n11. Boosey & Hawkes: “Serge Prokofieff: Biography” — [https://www.boosey.com/pages/cr/composer/composer_main?composerid=2693&ttitle=Biography&ttype=BIOGRAPHY](https://www.boosey.com/pages/cr/composer/composer_main?composerid=2693&ttitle=Biography&ttype=BIOGRAPHY)\n12. Boston Symphony Orchestra: Harlow Robinson, “Prokofiev: Violin Concerto No. 1” — [https://www.bso.org/works/prokofiev-violin-concerto-no-1](https://www.bso.org/works/prokofiev-violin-concerto-no-1)\n13. Anthony Phillips: “Prokofiev’s Violin Partnerships” — [https://toccataclassics.com/prokofievs-violin-partnerships/](https://toccataclassics.com/prokofievs-violin-partnerships/)\n14. Berliner Philharmoniker: Martin Demmler, “Concerto for Violin and Orchestra No. 1 in D major, op. 19” — [https://www.berliner-philharmoniker.de/en/programme-notes/sergei-prokofiev-concerto-for-violin-and-orchestra-no-1-in-d-major-op-19/](https://www.berliner-philharmoniker.de/en/programme-notes/sergei-prokofiev-concerto-for-violin-and-orchestra-no-1-in-d-major-op-19/)\n15. Indianapolis Symphony Orchestra: Marianne Williams Tobias, “Prokofiev: Concerto No 1” — [https://www.indianapolissymphony.org/backstage/program-notes/prokofiev-concerto-no-1/](https://www.indianapolissymphony.org/backstage/program-notes/prokofiev-concerto-no-1/)\n16. The Violin Channel: “Beatrice Colombis”, biography and interview — [https://theviolinchannel.com/artists/beatrice-colombis/](https://theviolinchannel.com/artists/beatrice-colombis/)\n17. Michael Hill International Violin Competition: 2026 competition results — [https://michaelhillviolincompetition.co.nz/](https://michaelhillviolincompetition.co.nz/)\n18. Tchaikovsky Research: “Tchaikovsky: A Life” — [https://en.tchaikovsky-research.net/pages/Tchaikovsky:_A_Life](https://en.tchaikovsky-research.net/pages/Tchaikovsky:_A_Life)\n19. Los Angeles Philharmonic: Orrin Howard, “Symphony No. 1 in G minor, Op. 13, ‘Winter Daydreams’” — [https://www.laphil.com/works/symphony-no-1-in-g-minor-op-13-winter-daydreams](https://www.laphil.com/works/symphony-no-1-in-g-minor-op-13-winter-daydreams)\n20. Jack Sullivan: “Tchaikovsky: Carnegie Hall Program Notes” — [https://www.jackrsullivan.com/blog/2017/10/9/tchaikovsky-carnegie-hall-program-notes](https://www.jackrsullivan.com/blog/2017/10/9/tchaikovsky-carnegie-hall-program-notes)\n21. Tchaikovsky Research: “Symphony No. 1”, including letters, composition and version information — [https://en.tchaikovsky-research.net/pages/Winter_Daydreams](https://en.tchaikovsky-research.net/pages/Winter_Daydreams)\n22. Houston Symphony: “Winter Daydreams: A Guide to Tchaikovsky’s Symphony No. 1” — [https://houstonsymphony.org/32544-2/](https://houstonsymphony.org/32544-2/)\n23. Matthew Winkler: “In conversation with incoming Boston Symphony Orchestra conductor Samy Rachid” — [https://www.tuftsdaily.com/article/2023/03/in-conversation-with-incoming-boston-symphony-orchestra-conductor-samy-rachid](https://www.tuftsdaily.com/article/2023/03/in-conversation-with-incoming-boston-symphony-orchestra-conductor-samy-rachid)\n24. Boston Symphony Orchestra: “BSO Appoints New Assistant Conductor Samy Rachid, Effective October 2023” — [https://dgpuo8cwvztoe.cloudfront.net/uploads/Press-Releases/BSO-Appoints-New-Assistant-Conductor-Samy-Rachid-Effective-Oct.-2023.pdf](https://dgpuo8cwvztoe.cloudfront.net/uploads/Press-Releases/BSO-Appoints-New-Assistant-Conductor-Samy-Rachid-Effective-Oct.-2023.pdf)"
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "b4c2d081f8e18caa72891a5375a3a3060898deb8d4ff34e1521184f7ce62c031",
+      "origin": "adopted_legacy_pair"
+    },
+    "listening-guide.md": {
+      "source_sha256": "683d087048e90cffff7e984a1d052adcae761fce6e906211244cb6b700b2e7d8",
+      "blocks": [
+        {
+          "source_sha256": "b83ec6d512e66d70004b7231f06db6ffe4151851d6b1735c19966d0d386a73f1",
+          "source": "## 1. 萨里阿霍《冬日天空》",
+          "text": "## 1. Saariaho — Ciel d’hiver"
+        },
+        {
+          "source_sha256": "ca5d6b1d75b9ce562298eb328a9aa67d571fa6468ae5bd0dffc5fb5e90601b85",
+          "source": "对应版本：Hannu Lintu 指挥 Finnish Radio Symphony Orchestra，Ondine，２０１９年；曲目时长 9:43。",
+          "text": "Reference recording: Hannu Lintu conducting the Finnish Radio Symphony Orchestra, Ondine, 2019; track duration 9:43."
+        },
+        {
+          "source_sha256": "4e1fd6eeb67af30386e8676ed83467d4eb3bee3637bc4f6f2a998ac54ea61002",
+          "source": "- **曲目 1 · 0:00** 先听轻轻颤动的背景：竖琴、钢琴与弦乐织出微光，短笛从中浮起。记住旋律向下落的三个音，后面还会听见它们。[1]\n- **曲目 1 · 约 1:30** 跟着旋律换位置：独奏小提琴、单簧管、双簧管与加弱音器的小号陆续接过线条。留意同一种下行姿态，怎样从弓弦的细语变成朦胧的金属声。[1]\n- **曲目 1 · 约 3:20** 把注意力移到背景：三音动机开始以不同速度重叠，原先能分清的独奏逐渐融进更厚的织体。听声音怎样一层层聚拢。[1]\n- **曲目 1 · 约 5:00** 木管与铜管形成成片的和弦，高处的亮色与低处的回应拉开距离。每次声响涌起后，留意下面还有多深的低音空间。[1]\n- **曲目 1 · 约 7:20** 铜管向上的线条逐层叠起。此时可以暂时放开旋律，听整团声音内部的明暗变化：持续的长音里，颜色仍在缓慢流动。[1]\n- **曲目 1 · 约 8:40** 在高音区的钢琴、竖琴与钢片琴之间，寻找独奏大提琴留下的短句；古钹（crotales）的细小金属光点闪在周围。一直跟随余音，直到声音完全消退。[1]",
+          "text": "- **Track 1 · 0:00** Begin with the gently trembling background: harp, piano and strings weave a faint glow, from which the piccolo rises. Remember the melody’s three descending notes; you will hear them again.[1]\n- **Track 1 · approx. 1:30** Follow the melody as it changes position: solo violin, clarinet, oboe and muted trumpet take over the line in turn. Notice how the same falling gesture moves from whispered bow and string to a hazy metallic sound.[1]\n- **Track 1 · approx. 3:20** Turn your attention to the background: the three-note motif starts overlapping at different speeds, and previously distinct solos gradually merge into a thicker texture. Hear the sound gathering layer by layer.[1]\n- **Track 1 · approx. 5:00** Woodwind and brass form broad fields of chords, opening distance between bright high colours and low responses. After each surge of sound, notice the depth of bass space beneath it.[1]\n- **Track 1 · approx. 7:20** Rising brass lines build in layers. Let go of the melody for a moment and hear changes of light and shade within the entire mass: colour still flows slowly through sustained notes.[1]\n- **Track 1 · approx. 8:40** Among high piano, harp and celesta, seek the short phrases left by solo cello; tiny metallic points of crotales glint around them. Follow the resonance until the sound has disappeared completely.[1]"
+        },
+        {
+          "source_sha256": "add5a82e5be0ff651a5854511629cc4fbc820ed02e240ee5d57940448af5a4e7",
+          "source": "## 2. 普罗科菲耶夫《第一小提琴协奏曲》",
+          "text": "## 2. Prokofiev — Violin Concerto No.1"
+        },
+        {
+          "source_sha256": "220562f598bdccb0a3b3d345f6f74a3730b15955540f00141d11d9c35ed0f50c",
+          "source": "对应版本：Maxim Vengerov 独奏，Mstislav Rostropovich 指挥 London Symphony Orchestra，Teldec，１９９４年；三个乐章分别为曲目 1—3，各自从 0:00 计时。",
+          "text": "Reference recording: Maxim Vengerov, violin; Mstislav Rostropovich conducting the London Symphony Orchestra, Teldec, 1994; the three movements occupy tracks 1–3, each timed from 0:00."
+        },
+        {
+          "source_sha256": "d4dd92d931c26c668622c0cd5be9fb18efe4886d6a11a22ab9c4d87caf7eb5e4",
+          "source": "- **曲目 1 · 0:00** Andantino 从中提琴轻柔的 tremolo 开始，小提琴随即唱入。sognando 的线条缓缓向上舒展，先听完整的一口长呼吸，再留意旋律跨越了多大的音区。[2]\n- **曲目 1 · 约 2:30** 留意旋律的语气变得短促、灵活：narrante 带来讲述般的动作，重音仿佛在强调一句话。小提琴开始显露机智与棱角。[2]\n- **曲目 1 · 约 5:00** 快速音群与乐队的回应把音乐推紧。跟着独奏声部的奔跑，听原先舒展的旋律怎样被切成更急促的片段。[3]\n- **曲目 1 · 约 8:40** 音乐重新变轻，小提琴停留在高处。此时听它周围留下的空隙：伴奏越透明，细小的装饰音与余韵就越清楚。[3]\n- **曲目 2 · 0:00** Scherzo．Vivacissimo 几乎立刻冲出。快速音符不停翻转，乐队以短促的声响接应；试着抓住反复回来的那股跳跃劲，而不用追赶每个音。[2]\n- **曲目 2 · 约 1:30** 留意中央段落带着行进意味的重音，以及小提琴突然变硬、发涩的音色。sul ponticello 把弓移近琴马，同一件乐器仿佛换了一副嗓子。[3]\n- **曲目 3 · 0:00** Moderato 先让巴松管迈出有规律的步伐，小提琴随后唱入。把低处的脉动与上方的长线条分开听，便能感觉到旋律怎样悬在伴奏之上。[3]\n- **曲目 3 · 约 4:30** 独奏不断攀向高音，快速音群一波接一波，乐队也逐渐增加分量。留意每次冲高之后，旋律如何重新找到落脚处。[3]\n- **曲目 3 · 约 7:00** 等待第一乐章的主题回来。小提琴的颤音与长笛交织，熟悉的旋律被包进轻盈的光晕；从这里跟到结尾，听整首协奏曲怎样慢慢安静下来。[2]",
+          "text": "- **Track 1 · 0:00** The Andantino begins with gentle viola tremolo, followed by the violin’s song. The sognando line slowly opens upwards: first hear its single long breath, then notice the range it spans.[2]\n- **Track 1 · approx. 2:30** Notice the melody’s manner becoming shorter and more agile: narrante brings storytelling gestures, the accents seeming to emphasise a sentence. The violin begins to reveal wit and edges.[2]\n- **Track 1 · approx. 5:00** Fast figures and orchestral responses tighten the music. Follow the running solo part and hear the formerly expansive melody cut into more urgent fragments.[3]\n- **Track 1 · approx. 8:40** The music lightens again and the violin remains high. Listen to the spaces around it: the more transparent the accompaniment, the clearer the tiny ornaments and resonance become.[3]\n- **Track 2 · 0:00** The Scherzo. Vivacissimo bursts out almost immediately. Rapid notes keep tumbling as the orchestra answers in short sounds; catch the recurrent bounding energy without trying to chase every note.[2]\n- **Track 2 · approx. 1:30** Notice the central section’s march-like accents and the violin’s suddenly hard, grainy tone. Sul ponticello brings the bow near the bridge, as though the same instrument had changed its voice.[3]\n- **Track 3 · 0:00** The Moderato begins with the bassoon’s regular tread, followed by the violin’s song. Hear the low pulse separately from the long line above to sense how the melody hangs over the accompaniment.[3]\n- **Track 3 · approx. 4:30** The solo keeps climbing, waves of fast figures succeeding one another as the orchestra gains weight. Notice how the melody finds its footing again after each upward surge.[3]\n- **Track 3 · approx. 7:00** Wait for the first movement’s theme to return. The violin’s trills interweave with the flute, wrapping the familiar melody in a weightless halo; follow it to the end and hear the whole concerto gradually settle into quiet.[2]"
+        },
+        {
+          "source_sha256": "1c9d2e32fbf908d97611d84d32cf4d891b7101b73aa9e9fdf549fa18f64381af",
+          "source": "## 3. 柴可夫斯基《第一交响曲“冬日之梦”》",
+          "text": "## 3. Tchaikovsky — Symphony No.1 ‘Winter Dreams’"
+        },
+        {
+          "source_sha256": "4d3942af8ce058b05905db06f86822ec1d6da8292c97984ec88afacf53bd6d80",
+          "source": "对应版本：Vladimir Jurowski 指挥 London Philharmonic Orchestra，London Philharmonic Orchestra 唱片，２００９年；四个乐章分别为曲目 1—4，各自从 0:00 计时。",
+          "text": "Reference recording: Vladimir Jurowski conducting the London Philharmonic Orchestra, London Philharmonic Orchestra label, 2009; the four movements occupy tracks 1–4, each timed from 0:00."
+        },
+        {
+          "source_sha256": "86de5e22fd3f762a39d23f694454fa014d9b45aef5753b91cff8d65e83389ed4",
+          "source": "- **曲目 1 · 0:00** Allegro tranquillo 的弦乐轻轻颤动，长笛与巴松管共同奏出第一主题。一高一低的音色沿着同一条旋律前行，给冬日旅途同时添上清亮与深沉的颜色。[4]\n- **曲目 1 · 约 2:40** 寻找单簧管引出的另一条旋律。它的线条更舒展，随后乐队逐渐加入，把木管的独白推向明亮的铜管声响。[4]\n- **曲目 1 · 约 10:20** 临近收束，重新辨认开头的旋律轮廓。听乐队怎样减轻分量，让旅途的景象退回远处，最后安静落下。[4]\n- **曲目 2 · 0:00** Adagio cantabile ma non tanto 先由加弱音器的弦乐铺出背景。留意这些缓慢移动的和声，怎样让双簧管即将出现的独白有了深度。[4]\n- **曲目 2 · 约 1:00** 双簧管唱出长长的主题。顺着每一句的呼吸听，尤其留意句尾怎样牵出下一句，使旋律一直保持流动。[4]\n- **曲目 2 · 约 8:20** 把耳朵转向圆号：先前细腻的主题逐渐获得宽阔、温暖的声音。高潮过去后，开头的弦乐色彩还会回来，带着音乐慢慢淡去。[4]\n- **曲目 3 · 0:00** Scherzo．Allegro scherzando giocoso 的短音轻巧跳动，弦乐与木管迅速交换颜色。听每个小片段怎样刚露面就让位给下一个。[5]\n- **曲目 3 · 约 3:00** 中央的圆舞曲让步伐变得圆润。跟着三拍子的摇摆，听旋律如何从前面的碎小动作展开成更长、更能歌唱的句子。[5]\n- **曲目 3 · 约 5:20** 外围的 Scherzo 动作回来，短音与轻巧的追逐重新占据前景。记住刚才圆舞曲的温度，听它与眼前的灵巧形成怎样的距离。[5]\n- **曲目 4 · 0:00** Finale 从 Andante lugubre 起步，巴松管先露出民歌旋律的片段，小提琴逐渐把它唱得完整。先记住这条暗色的线，结尾还要再认出它。[4]\n- **曲目 4 · 约 4:30** 快速段落已经展开，主题在不同声部间交错、追逐。挑一个短句跟着听，看看它怎样被另一组乐器接走，又怎样汇入全乐队。[5]\n- **曲目 4 · 约 10:30** 留意慢速材料回归后，音乐怎样重新积蓄力量。开头阴郁的民歌最终获得庄严、明亮的全乐队声音，铜管与打击乐把最后一程推向欢庆。[4]",
+          "text": "- **Track 1 · 0:00** Over gently trembling strings in the Allegro tranquillo, flute and bassoon play the first theme together. The high and low timbres travel along the same melody, adding both clear and dark colours to the winter journey.[4]\n- **Track 1 · approx. 2:40** Find the other melody introduced by the clarinet. Its line is more expansive; the orchestra gradually joins, carrying the woodwind soliloquy towards bright brass sonorities.[4]\n- **Track 1 · approx. 10:20** Near the close, recognise the outline of the opening melody again. Hear the orchestra shed weight, letting the journey’s landscape recede before settling quietly.[4]\n- **Track 2 · 0:00** The Adagio cantabile ma non tanto starts with a background of muted strings. Notice how these slowly moving harmonies lend depth to the oboe soliloquy about to appear.[4]\n- **Track 2 · approx. 1:00** The oboe sings the long theme. Follow each phrase’s breathing, especially how its ending draws out the next phrase, keeping the melody flowing.[4]\n- **Track 2 · approx. 8:20** Turn your ear to the horns: the previously delicate theme gradually gains a broad, warm sound. After the climax, the opening string colour returns, carrying the music into a slow fade.[4]\n- **Track 3 · 0:00** Short notes skip lightly in the Scherzo. Allegro scherzando giocoso, as strings and woodwind exchange colours rapidly. Hear each fragment yield to the next almost as soon as it appears.[5]\n- **Track 3 · approx. 3:00** The central waltz rounds out the steps. Follow the sway of triple metre and hear the melody unfold from the preceding tiny gestures into longer, more singing phrases.[5]\n- **Track 3 · approx. 5:20** The outer Scherzo’s movement returns; short notes and nimble pursuits regain the foreground. Remember the waltz’s warmth and hear its distance from this immediate agility.[5]\n- **Track 4 · 0:00** The Finale begins Andante lugubre: the bassoon first reveals fragments of the folk melody, which the violins gradually sing in full. Remember this dark line; you will need to recognise it again at the end.[4]\n- **Track 4 · approx. 4:30** The fast section is under way, themes intertwining and pursuing one another in different parts. Choose a short phrase to follow: hear another group take it over, then join the full orchestra.[5]\n- **Track 4 · approx. 10:30** After the slow material returns, notice how the music gathers strength again. The opening’s sombre folk melody finally acquires the solemn, bright sound of the full orchestra, brass and percussion driving the last stretch towards celebration.[4]"
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "88b33121523a7467918fda277b3281ae39d52c005de52d50c81c8ff46967ca12",
+          "source": "[1] 加拿大国家艺术中心，Hannah Chan-Hartley：《Ciel d’hiver》节目说明。[阅读原文](https://nac-cna.ca/fr/event/notes/36127)",
+          "text": "[1] Canada’s National Arts Centre, Hannah Chan-Hartley: Ciel d’hiver programme note. [Read the original](https://nac-cna.ca/fr/event/notes/36127)"
+        },
+        {
+          "source_sha256": "c0acef02baa2b3ca5ec8e832d674caa02b90ed2d81dba2a88b539f9f4994e7cf",
+          "source": "[2] 波士顿交响乐团，Harlow Robinson：《Prokofiev：Violin Concerto No. 1》。[阅读原文](https://www.bso.org/works/prokofiev-violin-concerto-no-1)",
+          "text": "[2] Boston Symphony Orchestra, Harlow Robinson: “Prokofiev: Violin Concerto No. 1”. [Read the original](https://www.bso.org/works/prokofiev-violin-concerto-no-1)"
+        },
+        {
+          "source_sha256": "8dd750797edc5e75d2c549ee97f901cb6601480f3693eddfaafe07741f7190df",
+          "source": "[3] 印第安纳波利斯交响乐团，Marianne Williams Tobias：《Prokofiev：Concerto No 1》。[阅读原文](https://www.indianapolissymphony.org/backstage/program-notes/prokofiev-concerto-no-1/)",
+          "text": "[3] Indianapolis Symphony Orchestra, Marianne Williams Tobias: “Prokofiev: Concerto No 1”. [Read the original](https://www.indianapolissymphony.org/backstage/program-notes/prokofiev-concerto-no-1/)"
+        },
+        {
+          "source_sha256": "bb064e4667a5ad5233bfe09e2b14a282698aa4ad9dd58908046ad49cc67d49c6",
+          "source": "[4] 休斯敦交响乐团：《Winter Daydreams：A Guide to Tchaikovsky’s Symphony No. 1》。[阅读原文](https://houstonsymphony.org/32544-2/)",
+          "text": "[4] Houston Symphony: “Winter Daydreams: A Guide to Tchaikovsky’s Symphony No. 1”. [Read the original](https://houstonsymphony.org/32544-2/)"
+        },
+        {
+          "source_sha256": "65b6ecf6076dbdcb011ee774e298ce0ce4ca457c1e0f50fb5b32b1d36f77254d",
+          "source": "[5] 洛杉矶爱乐乐团，Orrin Howard：《Symphony No. 1 in G minor，Op. 13，“Winter Daydreams”》。[阅读原文](https://www.laphil.com/works/symphony-no-1-in-g-minor-op-13-winter-daydreams)",
+          "text": "[5] Los Angeles Philharmonic, Orrin Howard: “Symphony No. 1 in G minor, Op. 13, ‘Winter Daydreams’”. [Read the original](https://www.laphil.com/works/symphony-no-1-in-g-minor-op-13-winter-daydreams)"
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "ba09c03bdef01734d65d8f3c07e360c6dcdaad0a2d681f6a10a4cf0d622ed70c",
+      "origin": "adopted_legacy_pair"
+    },
+    "selection.md": {
+      "source_sha256": "d2005e5e6b3d0448a50f5ae304980234199a0d9c00ec99d3771bdf8887894fd8",
+      "blocks": [
+        {
+          "source_sha256": "7a185b07927acf3bd5b3ae2579fc2963be984638ef1ca398e928b5b2b40180de",
+          "source": "三部作品的选版着眼于音色、性格与乐句。Saariaho《冬空》选 Hannu Lintu／Finnish Radio Symphony Orchestra 的 Ondine 版：FMQ 肯定管弦乐块的有机流动，Klassik Heute 赞赏其声音世界的呈现，适合追踪密度、色彩及独立声部与织体的关系。Prokofiev《第一小提琴协奏曲》选 Maxim Vengerov／Mstislav Rostropovich／London Symphony Orchestra 的 Teldec 版；BBC Music Magazine 在与 Steinbacher 比较时赞赏其幻想、流畅、攻击性与诙谐，另篇评论也指出，谐谑曲的猛烈攻势会牺牲音准稳定，取舍正在鲜明性格与精确控制之间。Tchaikovsky《第一交响曲》选 Vladimir Jurowski／London Philharmonic Orchestra 版；[The Guardian](https://www.theguardian.com/music/2009/sep/04/tchaikovsky-symphonies-cd-review) 肯定其轻盈感与录音动态，便于听清表情反差和乐句方向。相较 Gergiev 对速度关系的显著改动，这里更看重乐句推进；代价是比较评论的支撑不及 Tilson Thomas 丰富。",
+          "text": "The recording choices for these three works focus on timbre, character and phrasing. For Saariaho’s Ciel d’hiver, the choice is Hannu Lintu and the Finnish Radio Symphony Orchestra on Ondine: FMQ praised the organic flow of orchestral blocks, while Klassik Heute admired its presentation of the sound world, making it suitable for tracing density, colour and the relationship between individual parts and texture. For Prokofiev’s First Violin Concerto, the choice is Maxim Vengerov, Mstislav Rostropovich and the London Symphony Orchestra on Teldec. Comparing it with Steinbacher, BBC Music Magazine praised its fantasy, fluency, aggression and humour; another review also noted that the scherzo’s ferocious attack sacrifices secure intonation, placing the trade-off between vivid character and precise control. For Tchaikovsky’s First Symphony, the choice is Vladimir Jurowski and the London Philharmonic Orchestra. [The Guardian](https://www.theguardian.com/music/2009/sep/04/tchaikovsky-symphonies-cd-review) praised its lightness and the recording’s dynamic range, which help clarify expressive contrasts and the direction of phrases. Compared with Gergiev’s pronounced changes to tempo relationships, the emphasis here is on the forward movement of phrases; the cost is less extensive comparative critical support than for Tilson Thomas."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "635061adc09607edb279f1fe7276c3e9ee0655086b574c0ba6a5332d6d9c4c71",
+      "origin": "adopted_legacy_pair"
+    }
+  }
+}

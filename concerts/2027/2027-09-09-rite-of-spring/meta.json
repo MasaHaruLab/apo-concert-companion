@@ -1,0 +1,16 @@
+{
+  "tagline_en": "From Debussy’s twilight games to Fisher’s new violin voice and Stravinsky’s seismic rhythms, hear an orchestra reinvent movement.",
+  "tagline_zh": "从德彪西的暮色游戏，到费舍尔的小提琴新声，再到斯特拉文斯基地动般的节奏，听管弦乐重新创造运动。",
+  "people": [
+    {
+      "name": "Pierre Bleuse",
+      "bio_zh": "皮埃尔·布勒兹是法国指挥家，最初接受小提琴训练。他曾随约尔马·帕努拉及洛朗·盖学习指挥，自２０２３年起担任当代乐团音乐总监。他也担任丹麦欧登塞交响乐团音乐总监及普拉德巴勃罗·卡萨尔斯音乐节艺术总监，长期投入当代音乐的演奏与传播。",
+      "bio_en": "French conductor Pierre Bleuse trained as a violinist before studying conducting with Jorma Panula and Laurent Gay. Music Director of Ensemble intercontemporain since 2023, he also leads the Odense Symphony Orchestra and serves as Artistic Director of the Pablo Casals Festival in Prades, maintaining a strong commitment to contemporary music."
+    },
+    {
+      "name": "Geneva Lewis",
+      "bio_zh": "日内瓦·刘易斯是出生于新西兰的小提琴家，兼具美国与新西兰的成长背景。她曾在新英格兰音乐学院随米丽娅姆·弗里德学习，之后在克龙贝格学院师从米哈埃拉·马丁。她获得２０２０年 Concert Artists Guild 比赛大奖、２０２１年 Avery Fisher Career Grant 与２０２２年 Borletti-Buitoni Trust 奖，并入选ＢＢＣ新生代艺术家计划。她于２０２３年首次登上ＢＢＣ逍遥音乐节舞台，同时活跃于协奏曲与室内乐演出。",
+      "bio_en": "New Zealand-born violinist Geneva Lewis studied with Miriam Fried at the New England Conservatory and Mihaela Martin at Kronberg Academy. Her honours include the 2020 Concert Artists Guild Competition Grand Prize, a 2021 Avery Fisher Career Grant and a 2022 Borletti-Buitoni Trust Award; she was also a BBC New Generation Artist. Active in concerto and chamber repertoire, she made her BBC Proms debut in 2023."
+    }
+  ]
+}

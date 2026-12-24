@@ -1,0 +1,863 @@
+{
+  "researched_at": "2026-12-24T02:47:21+00:00",
+  "program_hash": "44a7b3188ec35961",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "Maria Grenfell",
+        "work": "Hinemoa",
+        "key": null,
+        "catalogue_no": null,
+        "version": "Complete 2007 orchestral tone poem for full orchestra with triple winds",
+        "movements": [],
+        "structure": {
+          "kind": "unknown",
+          "source": {
+            "title": "Mendelssohn & Dvořák — Auckland Philharmonia programme notes, 26 February 2026",
+            "url": "https://aucklandphil.nz/wp-content/uploads/AP_Q1_2026_Single_Concert_Programmes_Feb26_NZHPS2.pdf",
+            "verified": true
+          },
+          "note": "The programme identifies Hinemoa as a tone poem following the heroine's journey across Lake Rotorua, guided by Tūtānekai’s flute. Neither the programme nor the composer's published description explicitly confirms continuous form or identifies separately named sections."
+        },
+        "typical_duration_min": [
+          13,
+          13
+        ],
+        "duration_evidence": {
+          "range_min": 13,
+          "range_max": 13,
+          "source": {
+            "title": "Hinemoa (2007) — Maria Grenfell Composer",
+            "url": "https://www.mariagrenfell.com.au/orchestral-large-ensemble/hinemoa",
+            "verified": true
+          }
+        },
+        "version_notes": "The composer specifies 13 minutes, and the Auckland Philharmonia programme independently gives approximately 13 minutes. The identical duration endpoints represent that published estimate, not an observed range across recordings. No alternative orchestration, revision or authorised cuts were identified. No independently reviewed recording or identifiable publicly available recording of this work was located. The documented concert performances alone do not establish the existence of accessible recordings.",
+        "live_version": {
+          "status": "unknown",
+          "reason": "official programme does not state an exact live version"
+        },
+        "structure_required": true,
+        "selection_policy": "prelisten-identity-v2"
+      },
+      "candidates": [],
+      "leads": [],
+      "policy_research": {
+        "policy": "prelisten-identity-v2",
+        "at": "2026-12-24T02:48:51+00:00",
+        "outcome": "refreshed"
+      },
+      "policy_research_history": [
+        {
+          "policy": "prelisten-identity-v2",
+          "at": "2026-12-24T02:48:51+00:00",
+          "prior_research": {
+            "spec": {
+              "composer": "Maria Grenfell",
+              "work": "Hinemoa (2007)",
+              "key": null,
+              "catalogue_no": null,
+              "version": "Complete orchestral tone poem for full orchestra with triple winds",
+              "movements": [],
+              "structure": {
+                "kind": "continuous",
+                "source": {
+                  "title": "Mendelssohn & Dvořák — Auckland Philharmonia concert programme, 26 February 2026",
+                  "url": "https://aucklandphil.nz/wp-content/uploads/AP_Q1_2026_Single_Concert_Programmes_Feb26_NZHPS2.pdf",
+                  "verified": true
+                },
+                "note": "The programme identifies a tone poem following Hinemoa's journey across the lake from the moment she enters the water. It presents a single narrative without separately named movements. Neither the programme nor the composer's description explicitly specifies uninterrupted performance, so continuous form is probable rather than independently confirmed."
+              },
+              "typical_duration_min": [
+                13,
+                13
+              ],
+              "duration_evidence": {
+                "range_min": 13,
+                "range_max": 13,
+                "source": {
+                  "title": "Hinemoa — Maria Grenfell Composer",
+                  "url": "https://www.mariagrenfell.com.au/orchestral-large-ensemble/hinemoa",
+                  "verified": true
+                }
+              },
+              "version_notes": "The composer specifies 13 minutes, also the approximate duration in Auckland Philharmonia's programme. This is a nominal duration, with no established range from multiple recordings. The concert listing elsewhere gives 2006, while the composer and detailed programme give 2007. No separate revision is documented. Alfred Hill's cantata Hinemoa is a different composition.",
+              "recording_availability": "No identifiable recording of Grenfell's complete orchestral work with an independent critical review was located. The concert announcement and composer's general listening link do not establish the existence of a specific recording.",
+              "live_version": {
+                "status": "unknown",
+                "reason": "official programme does not state an exact live version"
+              },
+              "structure_required": true,
+              "selection_policy": "prelisten-identity-v2"
+            },
+            "candidates": [],
+            "leads": [],
+            "attempts": []
+          }
+        }
+      ],
+      "chosen": null,
+      "attempts": [],
+      "last_try": "2026-12-24T03:01:03+00:00",
+      "listen_elsewhere": {
+        "name": "RNZ Concert",
+        "url": "https://www.rnz.co.nz/concert/programmes/sounz-recordings/audio/2018689684/maria-grenfell-hinemoa"
+      }
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Felix Mendelssohn Bartholdy",
+        "work": "Piano Concerto No. 1 in G minor, Op. 25, MWV O 7",
+        "key": "G minor",
+        "catalogue_no": "Op. 25, MWV O 7",
+        "version": "Complete 1831 concerto for solo piano and orchestra",
+        "movements": [
+          "Molto allegro con fuoco",
+          "Andante",
+          "Presto – Molto allegro e vivace"
+        ],
+        "typical_duration_min": [
+          18,
+          22
+        ],
+        "duration_evidence": null,
+        "version_notes": "All three movements are connected without a break. A single track can therefore contain the complete concerto. The returning fanfare and the finale's recollection of the first movement are integral to its design. Complete examples include Brautigam at 18:22, Vogt at 18:58 and Hough at 19:30. Auckland Philharmonia estimates 21 minutes. Differences in pacing and instrumentation account for much of the variation. The earlier A minor piano concerto and the separate concertante showpieces are different works.",
+        "sources": [
+          {
+            "title": "Mendelssohn & Dvořák — Auckland Philharmonia concert programme",
+            "url": "https://aucklandphil.nz/wp-content/uploads/AP_Q1_2026_Single_Concert_Programmes_Feb26_NZHPS2.pdf"
+          },
+          {
+            "title": "Mendelssohn — Piano Concertos, BIS-2264 recording booklet",
+            "url": "https://cdn.naxosmusiclibrary.com/sharedfiles/booklets/BIS/booklet-BIS-2264.pdf"
+          },
+          {
+            "title": "Piano Concerto No 1 in G minor, Op 25 — Hyperion Records",
+            "url": "https://www.hyperion-records.co.uk/dw.asp?dc=W2428_66969"
+          }
+        ],
+        "live_version": {
+          "status": "unknown",
+          "reason": "official programme does not state an exact live version"
+        },
+        "structure": {
+          "kind": "sectioned"
+        },
+        "structure_required": true,
+        "selection_policy": "prelisten-identity-v2"
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Lars Vogt",
+          "orchestra": "Orchestre de Chambre de Paris",
+          "soloists": [
+            "Lars Vogt (piano)"
+          ],
+          "label": "Ondine",
+          "catalogue_no": "ODE 1400-2",
+          "recorded": "2021-11-02 to 2021-11-05",
+          "venue": "Le Studio, Philharmonie de Paris, Paris, France",
+          "release_title": "Mendelssohn: Piano Concertos Nos. 1 & 2, Capriccio brillant",
+          "why": "Misha Donat hears tremendous urgency in the opening alongside real poetry in the second subject, while Maciej Chiżyński particularly values the transparency and responsiveness of the ensemble. That combination gives Vogt the edge over Brautigam for following how the concerto's headlong energy repeatedly gives way to tenderness, with the orchestra actively shaping those changes. The opening is exceptionally fast, so some of its intricate passagework may take a second hearing to absorb.",
+          "sources": [
+            {
+              "title": "Mendelssohn: Piano Concertos Nos 1 & 2 etc",
+              "url": "https://www.classical-music.com/reviews/concerto/mendelssohn-piano-concertos-nos-1-2-etc",
+              "publication": "BBC Music Magazine",
+              "critic": "Misha Donat",
+              "kind": "review",
+              "judgement": "Praises the First Concerto's thrilling speed, poetic second subject, lucid Andante and excellent orchestral contribution. His reservation concerns the Second Concerto."
+            },
+            {
+              "title": "Un Mendelssohn céleste par Lars Vogt",
+              "url": "https://www.resmusica.com/2022/09/08/un-mendelssohn-celeste-par-lars-vogt-ondine/",
+              "publication": "ResMusica",
+              "critic": "Maciej Chiżyński",
+              "kind": "review",
+              "judgement": "Finds remarkable transparency between layers, precise articulation and an orchestra exceptionally attentive to the pianist's nuances."
+            },
+            {
+              "title": "Mendelssohn: Piano Concertos — ODE 1400-2",
+              "url": "https://www.ondine.net/index.php?cid=2.2&lid=en&oid=6838",
+              "publication": "Ondine",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the release, catalogue number and performers."
+            },
+            {
+              "title": "Mendelssohn: Piano Concertos; Capriccio Brillant",
+              "url": "https://www.allmusic.com/album/mw0003665031",
+              "publication": "AllMusic",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Documents the November 2021 sessions at Le Studio, Philharmonie de Paris."
+            },
+            {
+              "title": "Mendelssohn: Piano Concertos & Capriccio Brillant",
+              "url": "https://www.prestomusic.com/classical/products/9313134--mendelssohn-piano-concertos-capriccio-brillant",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Lists all three movements of the First Concerto with a combined duration of 18:58."
+            }
+          ],
+          "completeness_risk": "Low. All three movements are documented, lasting 7:10, 5:33 and 6:15. The short overall duration reflects brisk tempi.",
+          "spotify_queries": [
+            "Mendelssohn Vogt Piano Concerto 1",
+            "Lars Vogt Mendelssohn Paris",
+            "Mendelssohn Vogt Op 25 Ondine"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ]
+        },
+        {
+          "rank": 2,
+          "conductor": "Michael Alexander Willens",
+          "orchestra": "Die Kölner Akademie",
+          "soloists": [
+            "Ronald Brautigam (fortepiano)"
+          ],
+          "label": "BIS",
+          "catalogue_no": "BIS-2264",
+          "recorded": "2016-07",
+          "venue": "Deutschlandfunk Kammermusiksaal, Cologne, Germany",
+          "release_title": "Mendelssohn: Piano Concertos",
+          "why": "Dave Billinge admires the fortepiano's range of colour and the dramatic force Brautigam achieves with it, while Misha Donat particularly appreciates the flowing Andante. The lighter attack makes this an especially revealing choice for tracing the fanfare between movements and hearing how piano figuration fits around orchestral lines. It ranks ahead of Perahia for rhythmic continuity and instrumental differentiation, though Donat finds greater poetic depth in Perahia.",
+          "sources": [
+            {
+              "title": "Mendelssohn: Piano Concertos; Rondo brillant; Capriccio brillant; Serenade und Allegro giojoso",
+              "url": "https://www.classical-music.com/reviews/concerto/mendelssohn-piano-concertos-rondo-brillant-capriccio-brillant-serenade-und-allegro-giojoso",
+              "publication": "BBC Music Magazine",
+              "critic": "Misha Donat",
+              "kind": "review",
+              "judgement": "Admires Brautigam's fluency and the orchestra's support, preferring his Andante tempo to Perahia's while conceding Perahia greater poetry."
+            },
+            {
+              "title": "Mendelssohn Piano Concertos — BIS-2264",
+              "url": "https://www.musicweb-international.com/classRev/2019/Feb/Mendelssohn_PCs_BIS2264.htm",
+              "publication": "MusicWeb International",
+              "critic": "Dave Billinge",
+              "kind": "review",
+              "judgement": "Highly recommends the performances for their instrumental clarity, variety, delicacy and capacity for real dramatic excitement."
+            },
+            {
+              "title": "Mendelssohn — Piano Concertos, BIS-2264",
+              "url": "https://cdn.naxosmusiclibrary.com/sharedfiles/booklets/BIS/booklet-BIS-2264.pdf",
+              "publication": "BIS Records",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the First Concerto's July 2016 recording session, venue, performers, catalogue identity and 18:22 duration."
+            }
+          ],
+          "completeness_risk": "Low. The booklet lists all three movements at 7:16, 4:56 and 6:10. Choose the Willens recording, distinct from Brautigam's earlier Mendelssohn recordings.",
+          "spotify_queries": [
+            "Mendelssohn Brautigam Willens",
+            "Brautigam Kölner Akademie Op 25",
+            "Mendelssohn Piano Concertos BIS 2264"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "MusicWeb International"
+          ]
+        },
+        {
+          "rank": 3,
+          "conductor": "Neville Marriner",
+          "orchestra": "Academy of St Martin in the Fields",
+          "soloists": [
+            "Murray Perahia (piano)"
+          ],
+          "label": "Sony Classical",
+          "catalogue_no": "CSCR 8419",
+          "recorded": "1974-08-23 to 1974-08-24",
+          "venue": "CBS Studios, London, England",
+          "release_title": "Mendelssohn: Piano Concertos Nos. 1 & 2",
+          "why": "Donat identifies Perahia's lyrical imagination as a particular strength, and the Classics Today comparison likewise singles out his poise. Listen for how the piano sustains a singing line through ornamental writing and how the Andante expands the emotional world of the opening movement. Its unusually spacious slow movement makes the contrast especially affecting, although it can weaken the sense of one continuous unfolding that Vogt and Brautigam preserve.",
+          "sources": [
+            {
+              "title": "Mendelssohn: Piano Concertos; Rondo brillant; Capriccio brillant; Serenade und Allegro giojoso",
+              "url": "https://www.classical-music.com/reviews/concerto/mendelssohn-piano-concertos-rondo-brillant-capriccio-brillant-serenade-und-allegro-giojoso",
+              "publication": "BBC Music Magazine",
+              "critic": "Misha Donat",
+              "kind": "review",
+              "judgement": "Directly compares Perahia's Sony account with Brautigam, praising its poetic quality but finding the First Concerto's Andante excessively slow."
+            },
+            {
+              "title": "Reference Recording: Thibaudet's Scintillating Mendelssohn",
+              "url": "https://www.classicstoday.com/review/review-7282/",
+              "publication": "Classics Today",
+              "critic": null,
+              "kind": "review",
+              "judgement": "Identifies Perahia's lyrical poise as a distinctive virtue among established recordings in its comparison with Thibaudet."
+            },
+            {
+              "title": "Piano concertos nos. 1 & 2 — Sony Classical CSCR 8419",
+              "url": "https://ci.nii.ac.jp/ncid/BA44618853?l=en",
+              "publication": "CiNii Books",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms Perahia, Marriner, the Academy, the London recording dates and the Sony catalogue number."
+            }
+          ],
+          "completeness_risk": "Low. The documented Sony issue contains both complete numbered concertos. Streaming editions may use different artwork and catalogue numbers.",
+          "spotify_queries": [
+            "Perahia Marriner Mendelssohn Piano Concerto 1",
+            "Mendelssohn Perahia Academy G minor",
+            "Perahia Mendelssohn Op 25"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "Classics Today"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Lawrence Foster",
+          "orchestra": "City of Birmingham Symphony Orchestra",
+          "soloists": [
+            "Stephen Hough (piano)"
+          ],
+          "label": "Hyperion",
+          "catalogue_no": "CDA66969",
+          "recorded": "1997-01",
+          "venue": "Dudley Town Hall, England",
+          "release_title": "The Romantic Piano Concerto, Vol. 17 — Mendelssohn",
+          "why": "The published critical excerpts describe an unusually attractive combination of rhythmic bite, freedom of phrasing and expressive contrast. Hough is a particularly promising alternative for hearing the wit behind the virtuosity and the changes of character within a single phrase.",
+          "sources": [
+            {
+              "title": "Piano Concerto No 1 in G minor, Op 25 — CDA66969",
+              "url": "https://www.hyperion-records.co.uk/dw.asp?dc=W2428_66969",
+              "publication": "Hyperion Records",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Documents the recording session, 19:30 duration and release, and reproduces attributed excerpts from several contemporary reviews."
+            }
+          ],
+          "completeness_risk": "Low. Hyperion documents the complete concerto.",
+          "spotify_queries": [
+            "Stephen Hough Mendelssohn Piano Concerto 1",
+            "Hough Foster Mendelssohn Hyperion"
+          ],
+          "what_is_unverified": "The original independent review pages were not located. The attributed Gramophone, Guardian and Observer excerpts are reproduced on Hyperion's own page."
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Lars Vogt / Orchestre de Chambre de Paris / Lars Vogt (piano) / Ondine",
+        "why": "Misha Donat hears tremendous urgency in the opening alongside real poetry in the second subject, while Maciej Chiżyński particularly values the transparency and responsiveness of the ensemble. That combination gives Vogt the edge over Brautigam for following how the concerto's headlong energy repeatedly gives way to tenderness, with the orchestra actively shaping those changes. The opening is exceptionally fast, so some of its intricate passagework may take a second hearing to absorb.",
+        "sources": [
+          {
+            "title": "Mendelssohn: Piano Concertos Nos 1 & 2 etc",
+            "url": "https://www.classical-music.com/reviews/concerto/mendelssohn-piano-concertos-nos-1-2-etc",
+            "publication": "BBC Music Magazine",
+            "critic": "Misha Donat",
+            "kind": "review",
+            "judgement": "Praises the First Concerto's thrilling speed, poetic second subject, lucid Andante and excellent orchestral contribution. His reservation concerns the Second Concerto."
+          },
+          {
+            "title": "Un Mendelssohn céleste par Lars Vogt",
+            "url": "https://www.resmusica.com/2022/09/08/un-mendelssohn-celeste-par-lars-vogt-ondine/",
+            "publication": "ResMusica",
+            "critic": "Maciej Chiżyński",
+            "kind": "review",
+            "judgement": "Finds remarkable transparency between layers, precise articulation and an orchestra exceptionally attentive to the pianist's nuances."
+          },
+          {
+            "title": "Mendelssohn: Piano Concertos — ODE 1400-2",
+            "url": "https://www.ondine.net/index.php?cid=2.2&lid=en&oid=6838",
+            "publication": "Ondine",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms the release, catalogue number and performers."
+          },
+          {
+            "title": "Mendelssohn: Piano Concertos; Capriccio Brillant",
+            "url": "https://www.allmusic.com/album/mw0003665031",
+            "publication": "AllMusic",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Documents the November 2021 sessions at Le Studio, Philharmonie de Paris."
+          },
+          {
+            "title": "Mendelssohn: Piano Concertos & Capriccio Brillant",
+            "url": "https://www.prestomusic.com/classical/products/9313134--mendelssohn-piano-concertos-capriccio-brillant",
+            "publication": "Presto Music",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Lists all three movements of the First Concerto with a combined duration of 18:58."
+          }
+        ],
+        "album": {
+          "id": "4dC9sv3U1893AuNlYEMGYY",
+          "name": "Mendelssohn: Piano Concertos",
+          "release_date": "2022-03-04",
+          "artists": [
+            "Felix Mendelssohn",
+            "Lars Vogt",
+            "Orchestre de chambre de Paris"
+          ],
+          "url": "https://open.spotify.com/album/4dC9sv3U1893AuNlYEMGYY"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:3LzDW6ZV7j80fb3jlPRjJY",
+            "name": "Piano Concerto No. 1 in G Minor, Op. 25, MWV O 7: I. Molto allegro con fuoco",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 430013,
+            "artists": [
+              "Felix Mendelssohn",
+              "Lars Vogt",
+              "Orchestre de chambre de Paris"
+            ]
+          },
+          {
+            "uri": "spotify:track:2hZIi6l9hCXyyz514LGHxm",
+            "name": "Piano Concerto No. 1 in G Minor, Op. 25, MWV O 7: II. Andante",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 333850,
+            "artists": [
+              "Felix Mendelssohn",
+              "Lars Vogt",
+              "Orchestre de chambre de Paris"
+            ]
+          },
+          {
+            "uri": "spotify:track:580IFKkIKMWbNymaqrRIai",
+            "name": "Piano Concerto No. 1 in G Minor, Op. 25, MWV O 7: III. Presto",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 375910,
+            "artists": [
+              "Felix Mendelssohn",
+              "Lars Vogt",
+              "Orchestre de chambre de Paris"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Molto allegro con fuoco",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Andante",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Presto – Molto allegro e vivace",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          }
+        ],
+        "total_min": 19.0,
+        "match_reason": "The performers, release programme, work catalogue numbers and all three movement durations match the requested Ondine recording exactly. Spotify lists Lars Vogt without separately specifying his dual role as pianist and conductor. The finale is abbreviated to 'III. Presto' but its 6:15 duration matches the complete movement. The three tracks total 18:58.",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Lars Vogt / Orchestre de Chambre de Paris / Lars Vogt (piano) / Ondine",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null,
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-12-24T02:48:52+00:00"
+    },
+    {
+      "order": 3,
+      "spec": {
+        "composer": "Antonín Dvořák",
+        "work": "Symphony No. 8 in G major, Op. 88, B. 163",
+        "key": "G major",
+        "catalogue_no": "Op. 88, B. 163",
+        "version": "Complete four-movement orchestral symphony of 1889",
+        "movements": [
+          "Allegro con brio",
+          "Adagio",
+          "Allegretto grazioso",
+          "Allegro ma non troppo"
+        ],
+        "typical_duration_min": [
+          34,
+          40
+        ],
+        "duration_evidence": null,
+        "version_notes": "The Dvořák work catalogue gives approximately 36 minutes. The ranked performances run from 36:07 to 38:57. Tempo flexibility in the Adagio and finale can substantially change the duration. Older publications and recordings may identify this work as Symphony No. 4, so use G major, Op. 88 and B. 163 to distinguish it from the modern Symphony No. 4 in D minor. No separate concert revision is specified.",
+        "sources": [
+          {
+            "title": "Symphony No. 8 in G major, Op. 88, B163",
+            "url": "https://www.antonin-dvorak.cz/en/work/symphony-no-8/"
+          }
+        ],
+        "live_version": {
+          "status": "unknown",
+          "reason": "official programme does not state an exact live version"
+        },
+        "structure": {
+          "kind": "sectioned"
+        },
+        "structure_required": true,
+        "selection_policy": "prelisten-identity-v2"
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Charles Mackerras",
+          "orchestra": "Prague Symphony Orchestra",
+          "soloists": [],
+          "label": "Supraphon",
+          "catalogue_no": "SU 3848-2",
+          "recorded": "2005-09",
+          "venue": "Smetana Hall, Municipal House, Prague, Czech Republic",
+          "release_title": "Dvořák: Symphonies Nos. 8 & 9",
+          "why": "After comparing a wide field, Terry Williams chooses this recording for its exceptionally natural coexistence of joy and sadness, distinctive wind playing and beautifully judged phrasing. Follow the opening lower-string melody as the flute changes the atmosphere, then listen for similar emotional turns throughout the symphony. Its warm concert-hall perspective gives slightly less analytical separation than Honeck's Pittsburgh recording, but Mackerras makes the larger musical journey especially easy to grasp without sacrificing excitement.",
+          "sources": [
+            {
+              "title": "The best recordings of Dvořák's Symphony No. 8",
+              "url": "https://www.classical-music.com/features/recordings/dvoraks-symphony-no-8-best-recordings",
+              "publication": "BBC Music Magazine",
+              "critic": "Terry Williams",
+              "kind": "comparative survey",
+              "judgement": "First choice across a substantial historical and modern field, particularly for emotional balance, pacing, individual wind voices and convincing recorded perspective."
+            },
+            {
+              "title": "Dvořák: Sinfonías nºs 8 y 9 — Supraphon SU 3848-2",
+              "url": "https://scherzo.es/wp-content/uploads/2019/07/Scherzo_211-Sept06.pdf#page=85",
+              "publication": "Scherzo",
+              "critic": null,
+              "kind": "review",
+              "judgement": "Enthusiastic about the clarity, expansive phrasing, singing quality and dance impulse, while stopping short of calling these absolute reference performances."
+            },
+            {
+              "title": "Dvorak: Symphonies Nos. 8 & 9 — SU38482",
+              "url": "https://www.prestomusic.com/classical/products/7940886--dvorak-symphonies-nos-8-9",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the Prague Symphony Orchestra, Mackerras, catalogue number and four movements totalling 36:07."
+            }
+          ],
+          "completeness_risk": "Low. The four tracks last 9:45, 10:00, 6:05 and 10:17. This is the 2005 Prague Symphony recording, distinct from Mackerras's later Philharmonia and London Philharmonic releases.",
+          "spotify_queries": [
+            "Dvorak 8 Mackerras Prague Symphony",
+            "Dvořák Mackerras Prague 8 9",
+            "Mackerras Supraphon 3848"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "Scherzo"
+          ]
+        },
+        {
+          "rank": 2,
+          "conductor": "Manfred Honeck",
+          "orchestra": "Pittsburgh Symphony Orchestra",
+          "soloists": [],
+          "label": "Reference Recordings",
+          "catalogue_no": "FR-710",
+          "recorded": "2013-10-11 to 2013-10-13",
+          "venue": "Heinz Hall for the Performing Arts, Pittsburgh, Pennsylvania, USA",
+          "release_title": "Dvořák: Symphony No. 8 — Janáček: Symphonic Suite from Jenůfa",
+          "why": "David Hurwitz finds Honeck's expressive interventions revelatory, and John Quinn praises the exceptional balance, dynamic range and wealth of audible detail while questioning some of the tempo changes. Listen especially for the subtly varied birdsong in the Adagio and the bassoon beneath the returning string theme in the finale, where a familiar melody acquires a startling intimacy. It offers the richest close study of orchestral colour here, ahead of the London Mackerras, although its emphatic tempo contrasts can make the finale's underlying continuity harder to follow.",
+          "sources": [
+            {
+              "title": "Honeck's Incandescent Dvorák 8th",
+              "url": "https://www.classicstoday.com/review/honecks-incandescent-dvorak-8th/",
+              "publication": "Classics Today",
+              "critic": "David Hurwitz",
+              "kind": "review",
+              "judgement": "Awards 10/10 for performance and sound, finding Honeck's individual phrasing and treatment of repeated details consistently expressive."
+            },
+            {
+              "title": "Dvořák Symphony 8; Janáček Symphonic Suite Jenůfa — FR-710",
+              "url": "https://www.musicweb-international.com/classrev/2014/Sep14/Dvorak_sy8_FR710.htm",
+              "publication": "MusicWeb International",
+              "critic": "John Quinn",
+              "kind": "review",
+              "judgement": "Compares Honeck extensively with Talich and Mackerras, admiring the detail and extraordinary intimacy while acknowledging potentially controversial tempo manipulation."
+            },
+            {
+              "title": "Dvořák/Janáček — Pittsburgh Symphony Orchestra",
+              "url": "https://referencerecordings.com/recording/dvorak-janacek-pittsburgh-symphony-honeck/",
+              "publication": "Reference Recordings",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms FR-710, the performers and the coupling with the Jenůfa suite."
+            },
+            {
+              "title": "Dvořák: Symphony No. 8; Janáček: Symphonic Suite from Jenufa",
+              "url": "https://www.allmusic.com/album/dvor%C3%A1k-symphony-no-8-jan%C3%A1cek-symphonic-suite-from-jenufa-mw0002667705",
+              "publication": "AllMusic",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Documents the October 2013 recording dates and Heinz Hall venue, resolving the apparent year error in MusicWeb's original review header."
+            }
+          ],
+          "completeness_risk": "Low. The complete symphony lasts 38:57. Its greater length principally reflects the spacious Adagio and finale. The separately listed Jenůfa suite is a companion work.",
+          "spotify_queries": [
+            "Dvorak 8 Honeck Pittsburgh",
+            "Honeck Dvořák Janáček Jenufa",
+            "Pittsburgh Symphony Dvorak FR710"
+          ],
+          "professional_sources": [
+            "Classics Today",
+            "MusicWeb International"
+          ]
+        },
+        {
+          "rank": 3,
+          "conductor": "Charles Mackerras",
+          "orchestra": "Philharmonia Orchestra",
+          "soloists": [],
+          "label": "Signum Classics",
+          "catalogue_no": "SIGCD183",
+          "recorded": "2008-10-12",
+          "venue": "Royal Festival Hall, Southbank Centre, London, England",
+          "release_title": "Dvořák: Symphonies Nos. 7 & 8",
+          "why": "John Quinn particularly admires the flexible singing of the Adagio, the third movement's natural swing and the precision with which Mackerras catches the changing moods of the finale. His later comparison with Honeck highlights how much tenderness these strings can convey while maintaining a flowing pulse. This is an excellent way to understand the symphony's continuous momentum, though the Prague performance offers more distinctive local wind colour and Honeck exposes more unexpected inner detail.",
+          "sources": [
+            {
+              "title": "Dvořák: Symphonies Nos. 7 & 8 — SIGCD183",
+              "url": "https://www.musicweb-international.com/classrev/2010/Feb10/Dvorak_7_8_sigcd183.htm",
+              "publication": "MusicWeb International",
+              "critic": "John Quinn",
+              "kind": "review",
+              "judgement": "Finds the playing spontaneous, beautifully prepared and vividly characterised, with particularly successful woodwinds and clear recorded sound."
+            },
+            {
+              "title": "Dvořák Symphony 8; Janáček Symphonic Suite Jenůfa — FR-710",
+              "url": "https://www.musicweb-international.com/classrev/2014/Sep14/Dvorak_sy8_FR710.htm",
+              "publication": "MusicWeb International",
+              "critic": "John Quinn",
+              "kind": "review",
+              "judgement": "Returns to this specific 2008 performance as a benchmark against Honeck and Talich, valuing its directness, affectionate phrasing and flowing finale."
+            },
+            {
+              "title": "Dvořák: Symphonies Nos 7 & 8 — Signum Classics",
+              "url": "https://www.hyperion-records.co.uk/dc.asp?dc=D_SIGCD183",
+              "publication": "Signum Classics / Hyperion Records",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Identifies the Philharmonia release and its coupling with Symphony No. 7."
+            }
+          ],
+          "completeness_risk": "Low. The complete Eighth lasts 36:51. Select the Philharmonia Orchestra performance coupled with Symphony No. 7, recorded on 12 October 2008.",
+          "spotify_queries": [
+            "Mackerras Philharmonia Dvorak 8",
+            "Dvořák 7 8 Mackerras Signum",
+            "Dvorak Mackerras SIGCD183"
+          ],
+          "professional_sources": [
+            "MusicWeb International"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Claudio Abbado",
+          "orchestra": "Berliner Philharmoniker",
+          "soloists": [],
+          "label": "Sony Classical",
+          "catalogue_no": "SK 64303",
+          "recorded": "1995",
+          "venue": null,
+          "release_title": "Dvořák: Symphony No. 8",
+          "why": "Terry Williams singles out the adventurous atmosphere, superb orchestral execution and unusually convincing Bohemian dance character of the third movement. This could be especially rewarding for exploring how the waltz-like pulse and changing orchestral colours give the symphony its physical sense of movement.",
+          "sources": [
+            {
+              "title": "The best recordings of Dvořák's Symphony No. 8",
+              "url": "https://www.classical-music.com/features/recordings/dvoraks-symphony-no-8-best-recordings",
+              "publication": "BBC Music Magazine",
+              "critic": "Terry Williams",
+              "kind": "comparative survey",
+              "judgement": "Selects Abbado among three leading alternatives to Mackerras, praising the third movement, orchestral virtuosity and engineering."
+            }
+          ],
+          "completeness_risk": "Probably low. The survey discusses the complete symphony, but an independent release tracklist was not established.",
+          "spotify_queries": [
+            "Dvorak 8 Abbado Berlin Sony",
+            "Abbado Berliner Philharmoniker Dvořák 1995"
+          ],
+          "what_is_unverified": "The precise recording venue, session dates and original issue's complete track listing were not independently established."
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Charles Mackerras / Prague Symphony Orchestra / Supraphon",
+        "why": "After comparing a wide field, Terry Williams chooses this recording for its exceptionally natural coexistence of joy and sadness, distinctive wind playing and beautifully judged phrasing. Follow the opening lower-string melody as the flute changes the atmosphere, then listen for similar emotional turns throughout the symphony. Its warm concert-hall perspective gives slightly less analytical separation than Honeck's Pittsburgh recording, but Mackerras makes the larger musical journey especially easy to grasp without sacrificing excitement.",
+        "sources": [
+          {
+            "title": "The best recordings of Dvořák's Symphony No. 8",
+            "url": "https://www.classical-music.com/features/recordings/dvoraks-symphony-no-8-best-recordings",
+            "publication": "BBC Music Magazine",
+            "critic": "Terry Williams",
+            "kind": "comparative survey",
+            "judgement": "First choice across a substantial historical and modern field, particularly for emotional balance, pacing, individual wind voices and convincing recorded perspective."
+          },
+          {
+            "title": "Dvořák: Sinfonías nºs 8 y 9 — Supraphon SU 3848-2",
+            "url": "https://scherzo.es/wp-content/uploads/2019/07/Scherzo_211-Sept06.pdf#page=85",
+            "publication": "Scherzo",
+            "critic": null,
+            "kind": "review",
+            "judgement": "Enthusiastic about the clarity, expansive phrasing, singing quality and dance impulse, while stopping short of calling these absolute reference performances."
+          },
+          {
+            "title": "Dvorak: Symphonies Nos. 8 & 9 — SU38482",
+            "url": "https://www.prestomusic.com/classical/products/7940886--dvorak-symphonies-nos-8-9",
+            "publication": "Presto Music",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms the Prague Symphony Orchestra, Mackerras, catalogue number and four movements totalling 36:07."
+          }
+        ],
+        "album": {
+          "id": "4Vgl61zrj1po2bgF0HNLLS",
+          "name": "Dvořák: Symphonies Nos. 8 & 9",
+          "release_date": "2005-11-14",
+          "artists": [
+            "Antonín Dvořák",
+            "Sir Charles Mackerras",
+            "Prague Symphony Orchestra"
+          ],
+          "url": "https://open.spotify.com/album/4Vgl61zrj1po2bgF0HNLLS"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:1pAxK6BsVzgTjXf6tX88On",
+            "name": "Symphony No. 8 - Live",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 585720,
+            "artists": [
+              "Antonín Dvořák",
+              "Sir Charles Mackerras",
+              "Prague Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:3QJRMZfW9t2vYmDvc2LShX",
+            "name": "Symphony No. 8 - Live",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 600240,
+            "artists": [
+              "Antonín Dvořák",
+              "Sir Charles Mackerras",
+              "Prague Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:5cldITw8LqqTC4tT9rJsog",
+            "name": "Symphony No. 8 - Live",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 365400,
+            "artists": [
+              "Antonín Dvořák",
+              "Sir Charles Mackerras",
+              "Prague Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:3AM44GhX6DpP8Py9NaJlO6",
+            "name": "Symphony No. 8 - Live",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 617906,
+            "artists": [
+              "Antonín Dvořák",
+              "Sir Charles Mackerras",
+              "Prague Symphony Orchestra"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Allegro con brio",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Adagio",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Allegretto grazioso",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "section": "Allegro ma non troppo",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          }
+        ],
+        "total_min": 36.2,
+        "match_reason": "The album title, conductor, orchestra and 2005 release year match the requested Supraphon recording. All four consecutive Symphony No. 8 tracks match the documented movement durations exactly (9:45, 10:00, 6:05, 10:17), totalling 36:07. Although Spotify omits individual movement names, the sequence and exact timings establish complete coverage. Tracks 5–8 belong to Symphony No. 9 and are excluded.",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Charles Mackerras / Prague Symphony Orchestra / Supraphon",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null,
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-12-24T02:49:09+00:00"
+    }
+  ],
+  "matched_at": "2026-12-24T03:01:03+00:00"
+}

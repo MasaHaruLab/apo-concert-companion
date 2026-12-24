@@ -1,0 +1,17 @@
+{
+  "tagline_en": "A flute across a moonlit lake, a piano in flight, and a symphony that remembers how to dance.",
+  "tagline_zh": "月光下穿越湖面的笛声，飞翔的钢琴，还有一部记得如何起舞的交响曲。",
+  "people": [
+    {
+      "name": "Giordano Bellincampi",
+      "bio_en": "Born in Rome, Giordano Bellincampi studied trombone and conducting at the Royal Danish Academy of Music in Copenhagen. He played trombone in the Royal Danish Orchestra before making his conducting debut with the Odense Symphony Orchestra in 1994. His career encompasses both symphonic music and opera.",
+      "bio_zh": "吉奥尔达诺·贝林坎皮出生于罗马，在哥本哈根的丹麦皇家音乐学院学习长号与指挥。他曾在丹麦皇家管弦乐团担任长号手，1994年与欧登塞交响乐团合作，首次以指挥身份登台。他的职业生涯横跨交响乐与歌剧。"
+    },
+    {
+      "name": "Andrea Lam",
+      "bio_en": "Australian pianist Andrea Lam made her orchestral debut with the Sydney Symphony Orchestra at thirteen. She spent two decades in New York, where she was the pianist of the Claremont Trio. Her performances have taken her to Carnegie Hall, Lincoln Center and the Sydney Opera House.",
+      "bio_zh": "澳大利亚钢琴家安德烈娅·林十三岁时与悉尼交响乐团合作，首次登台与管弦乐团演出。她在纽约生活了二十年，期间担任克莱蒙特三重奏的钢琴家。她曾在卡内基音乐厅、林肯中心和悉尼歌剧院演出。"
+    }
+  ],
+  "canonical_language": "en"
+}

@@ -1,0 +1,1158 @@
+<!doctype html>
+<html lang="en" data-language="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concert Companion</title>
+<script src="static/marked.min.js"></script>
+<style>
+  /* One fixed look: concert hall at night, gold accent; English display face Optima. */
+  :root {
+    --bg:#14100d; --panel:#1b1612; --raised:#241e18; --line:#362e26; --ink:#e9e0d3; --strong:#f5eee4; --muted:#b8ab9b;
+    --accent:#dcb36a; --accent-ink:#1a1209; --gold:#dcb36a; --ok:#86c49a; --warn:#e3b257; --bad:#ec8a7e; --chip:#2a231c;
+    --en-display: "Optima", "Candara", "Segoe UI", sans-serif;
+    --zh-display: "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", serif;
+    --body: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+    color-scheme: dark;
+  }
+  * { box-sizing:border-box; }
+  html, body { margin:0; background:var(--bg); color:var(--ink); }
+  body { font:18px/1.7 var(--body); -webkit-font-smoothing:antialiased; }
+  button { font:inherit; color:inherit; }
+  a { color:inherit; }
+  .wrap { max-width:1200px; margin:0 auto; padding:0 40px; }
+
+  [data-language="en"] .zh, [data-language="bi"] .en-only { display:none !important; }
+  [data-language="en"] .doc h1, [data-language="en"] .doc h2, [data-language="en"] .doc h3,
+  [data-language="en"] details.acc > summary { font-family:var(--en-display); }
+  .brand { min-width:0; }
+  .brand .bi { min-width:0; }
+  .language { display:flex; gap:3px; border:1px solid var(--line); border-radius:999px; padding:3px; }
+  .language button { border:0; border-radius:999px; background:transparent; padding:5px 12px; font-size:14px; cursor:pointer; }
+  .language button[aria-pressed="true"] { background:var(--gold); color:var(--accent-ink); }
+  .language button:focus-visible { outline:2px solid var(--strong); outline-offset:3px; }
+  .translation-note { border-left:2px solid var(--gold); padding:10px 16px; font-size:15px; color:var(--muted); }
+  /* Bilingual pairs: English line over Chinese line, same size. */
+  .bi { display:flex; flex-direction:column; }
+  .bi .en { font-family:var(--en-display); letter-spacing:.01em; }
+  .bi .zh { font-family:var(--zh-display); }
+  .bi.plain .en, .bi.plain .zh { font-family:inherit; }
+
+  header.top { border-bottom:1px solid var(--line); background:var(--bg); }
+  header.top .wrap { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; padding-top:16px; padding-bottom:16px; }
+  .brand { display:flex; align-items:center; gap:14px; text-decoration:none; }
+  .mark { width:40px; height:40px; border-radius:50%; border:1.5px solid var(--gold); color:var(--gold);
+    display:grid; place-items:center; font-family:var(--en-display); font-size:21px; }
+  .brand .bi .en, .brand .bi .zh { font-size:18px; font-weight:600; line-height:1.3; color:var(--strong); }
+
+  /* Season (calendar) view */
+  .intro { padding:48px 0 24px; }
+  .eyebrow { color:var(--gold); font-size:14px; font-weight:600; letter-spacing:.14em; }
+  .intro h1 { margin:10px 0 6px; font-weight:500; color:var(--strong); }
+  .intro h1 .en, .intro h1 .zh { font-size:46px; line-height:1.2; }
+  .intro p { margin:8px 0 0; color:var(--muted); font-size:16px; }
+  /* Season intro: title block left; series and the season check right, top-aligned with the eyebrow. */
+  .intro.split { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:20px 48px; align-items:start; }
+  .intro-side { display:grid; justify-items:end; gap:16px; text-align:right; }
+  .intro-side p { margin:0; line-height:1.6; }
+  .intro-side .check { margin-top:0; flex-direction:column; align-items:flex-end; gap:8px; }
+  .intro-side .check .note { font-size:14px; color:var(--muted); }
+  .check .note:empty { display:none; }
+  .feature { display:grid; grid-template-columns: 1.3fr 1fr; gap:36px; align-items:end; border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line); padding:32px 0; margin:12px 0 8px; cursor:pointer; }
+  .feature .when { color:var(--gold); font-weight:600; font-size:16px; }
+  .feature h2 { margin:8px 0 0; font-weight:500; color:var(--strong); }
+  .feature h2 .en, .feature h2 .zh { font-size:38px; line-height:1.2; }
+  .feature .side { color:var(--muted); }
+  .feature .side .bi .en, .feature .side .bi .zh { font-size:17px; line-height:1.55; }
+  .more { display:inline-flex; align-items:center; gap:12px; margin-top:16px; color:var(--strong); font-weight:600; }
+  .more .arrow { width:40px; height:40px; border-radius:50%; border:1px solid var(--gold); color:var(--gold); display:grid; place-items:center; font-size:17px; transition:background .2s, color .2s; }
+  .feature:hover .more .arrow { background:var(--gold); color:var(--accent-ink); }
+  .month { margin-top:36px; padding-bottom:8px; border-bottom:1px solid var(--line); color:var(--gold); font-weight:600; letter-spacing:.1em; font-size:15px; }
+  .row { display:grid; grid-template-columns: 96px minmax(0,1.6fr) minmax(0,1fr) 150px 40px; gap:24px; align-items:start;
+    padding:22px 0; border-bottom:1px solid var(--line); cursor:pointer; }
+  .row:hover .t .en, .row:hover .t .zh { color:var(--gold); }
+  .row.past { opacity:.62; }
+  .d b { display:block; font-family:var(--en-display); font-size:36px; line-height:1; color:var(--strong); font-weight:500; }
+  .d span { display:block; color:var(--muted); font-size:14px; margin-top:6px; }
+  .t .en, .t .zh { font-size:22px; line-height:1.35; color:var(--strong); }
+  .comp { margin-top:6px; color:var(--muted); }
+  .comp .en, .comp .zh { font-size:16px !important; line-height:1.5; font-family:var(--body) !important; color:var(--muted) !important; }
+  .who .bi .en, .who .bi .zh { font-size:16px; line-height:1.5; color:var(--ink); }
+  .who .bi { margin-bottom:6px; }
+  .who b { font-weight:600; color:var(--strong); }
+  .who .role { color:var(--muted); }
+  .tags { display:flex; flex-direction:column; gap:8px; align-items:flex-start; font-size:14px; color:var(--muted); }
+  .badge { font-size:13px; padding:2px 10px; border-radius:999px; background:var(--accent); color:var(--accent-ink); font-weight:600; }
+  .dots { display:inline-flex; gap:4px; }
+  .dot { width:8px; height:8px; border-radius:50%; background:var(--line); }
+  .dot.done { background:var(--gold); } .dot.skipped { background:transparent; border:1px solid var(--muted); } .dot.partial { background:var(--gold); opacity:.45; } .dot.failed { background:var(--bad); }
+  .plus { width:36px; height:36px; border-radius:50%; border:1px solid var(--line); background:transparent; cursor:pointer; font-size:18px; line-height:1; color:var(--gold); }
+  .past-wrap { margin:48px 0 70px; }
+  .past-wrap summary { cursor:pointer; color:var(--muted); font-size:16px; font-weight:600; padding:12px 0; border-top:1px solid var(--line); list-style:none; }
+  .past-wrap summary::before { content:"＋ "; color:var(--gold); }
+  .past-wrap[open] summary::before { content:"－ "; }
+  .past-wrap .row { opacity:.7; }
+  .preview { grid-column: 2 / -1; display:none; padding-top:4px; }
+  .row.open .preview { display:block; }
+  .row.open .plus { background:var(--gold); color:var(--accent-ink); border-color:var(--gold); }
+
+  /* Concert view */
+  .back { display:inline-block; margin:28px 0 4px; color:var(--muted); text-decoration:none; font-size:15px; cursor:pointer; background:none; border:0; padding:0; }
+  .back:hover { color:var(--strong); }
+  .hero { padding:12px 0 28px; border-bottom:1px solid var(--line); }
+  .hero .when { color:var(--gold); font-weight:600; font-size:16px; }
+  .hero h1 { margin:10px 0 14px; font-weight:500; color:var(--strong); }
+  .hero h1 .en, .hero h1 .zh { font-size:50px; line-height:1.15; }
+  .pill { display:inline-flex; flex-direction:column; border:1px solid var(--line); border-radius:10px; padding:4px 14px; font-size:14px; line-height:1.5; color:var(--muted); }
+  .layout { display:grid; grid-template-columns: minmax(0,1fr) 340px; gap:56px; padding:32px 0 70px; }
+  .label { font-size:14px; color:var(--gold); font-weight:600; letter-spacing:.12em; margin:0 0 14px; }
+  .prog { list-style:none; margin:0 0 40px; padding:0; counter-reset:p; }
+  .prog li { counter-increment:p; display:grid; grid-template-columns:40px 1fr; gap:10px; padding:14px 0; border-top:1px solid var(--line); }
+  .prog li:last-child { border-bottom:1px solid var(--line); }
+  .prog li::before { content:counter(p); font-family:var(--en-display); font-size:24px; color:var(--gold); line-height:1.3; }
+  .prog .bi .en, .prog .bi .zh { font-size:20px; line-height:1.5; color:var(--strong); }
+  aside { align-self:start; position:sticky; top:20px; }
+  .box { border:1px solid var(--line); border-radius:14px; padding:20px 22px; background:var(--panel); margin-bottom:18px; }
+  .box .label { margin-bottom:10px; }
+  .box .bi .en, .box .bi .zh { font-size:16px; line-height:1.5; }
+  .box .bi { margin-bottom:10px; }
+  .box .bi:last-child { margin-bottom:0; }
+  .spotify { display:inline-flex; align-items:center; gap:8px; background:#1db954; color:#04160a; font-weight:700;
+    padding:10px 20px; border-radius:999px; text-decoration:none; font-size:16px; }
+  .note { color:var(--muted); font-size:14px; margin-top:10px; line-height:1.55; }
+  .stages { display:flex; flex-wrap:wrap; gap:6px; }
+  .stage { font-size:13px; padding:3px 10px; border-radius:999px; background:var(--chip); color:var(--muted); font-weight:600; }
+  .stage.done { color:var(--gold); } .playlist-missing { display:block; color:var(--warn); margin-top:8px; } .stage.partial { color:var(--gold); opacity:.7; } .stage.failed { color:var(--bad); }
+  .tabs { display:flex; gap:4px; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+  .tab { padding:10px 14px; cursor:pointer; color:var(--muted); border:0; background:none; border-bottom:2px solid transparent; font-size:16px; font-weight:600; }
+  .tab.on { color:var(--strong); border-bottom-color:var(--gold); }
+  .doc { max-width:40em; padding:18px 0 20px; font-size:18px; line-height:1.9; }
+  .doc h1, .doc h2, .doc h3 { font-family:var(--zh-display); line-height:1.4; color:var(--strong); font-weight:600; }
+  .doc h1 { font-size:27px; } .doc h2 { font-size:22px; margin-top:1.6em; } .doc h3 { font-size:19px; }
+  .doc blockquote { border-left:2px solid var(--gold); margin:12px 0; padding:2px 16px; color:var(--muted); }
+  .doc a { color:var(--accent); word-break:break-all; }
+  .doc code { background:var(--chip); padding:1px 5px; border-radius:5px; font-size:.9em; }
+  .doc pre { background:var(--chip); padding:12px 14px; border-radius:10px; overflow:auto; white-space:pre-wrap; }
+  .doc hr { border:0; border-top:1px solid var(--line); margin:2em 0; }
+  .doc strong { color:var(--strong); }
+  .empty { color:var(--muted); padding:30px 0; }
+  .check { margin-top:18px; display:flex; gap:14px; align-items:center; flex-wrap:wrap; }
+  .check-btn { border:1px solid var(--gold); color:var(--gold); background:transparent; border-radius:999px; padding:8px 18px; font-size:15px; font-weight:600; cursor:pointer; text-decoration:none; display:inline-block; }
+  .check-btn:hover { background:var(--gold); color:var(--accent-ink); }
+  .check-btn:disabled { opacity:.5; cursor:wait; }
+  body:not(.owner) .owner-only { display:none !important; }
+  .gap-panel { display:block; margin-top:10px; } .gap-panel ul { margin:6px 0; padding:0; list-style:none; } .gap-panel a { color:inherit; }
+  dialog.login { width:min(420px, calc(100vw - 32px)); border:1px solid var(--line); border-radius:14px; padding:24px; background:var(--panel); color:var(--ink); box-shadow:0 24px 80px rgba(0,0,0,.45); }
+  dialog.login::backdrop { background:rgba(0,0,0,.55); }
+  .login h2 { margin:0 0 8px; color:var(--strong); font:500 24px/1.35 var(--zh-display); }
+  .login p { margin:0 0 16px; color:var(--muted); font-size:15px; }
+  .login input { width:100%; border:1px solid var(--line); border-radius:8px; padding:10px 12px; color:var(--ink); background:var(--bg); font:inherit; }
+  .login-actions { display:flex; gap:10px; justify-content:flex-end; margin-top:16px; }
+  .login .error { min-height:1.5em; margin-top:8px; color:var(--warn); font-size:14px; }
+  nav.links { display:flex; gap:8px; font-size:15px; }
+  nav.links a { text-decoration:none; color:var(--muted); font-weight:600; padding:7px 16px; border:1px solid transparent; border-radius:999px; }
+  nav.links a:hover { color:var(--strong); }
+  nav.links a.on { color:var(--strong); border-color:var(--gold); }
+  .tagline { margin-top:14px; color:var(--strong); }
+  .tagline .en, .tagline .zh { font-size:21px; line-height:1.5; font-style:normal; }
+  .hero .lead { margin:4px 0 18px; color:var(--muted); max-width:46em; }
+  .hero .lead .en, .hero .lead .zh { font-size:19px; line-height:1.55; }
+  .hero-actions { display:flex; gap:16px; align-items:center; flex-wrap:wrap; margin-top:16px; }
+  /* Collapsible reading: works, then sections; nothing has to be read top to bottom. */
+  details.acc { border-top:1px solid var(--line); }
+  details.acc:last-of-type { border-bottom:1px solid var(--line); }
+  details.acc > summary { cursor:pointer; list-style:none; padding:16px 0; font-family:var(--zh-display); font-size:21px; font-weight:600; color:var(--strong); display:flex; gap:12px; align-items:baseline; }
+  details.acc > summary::before { content:"♪"; color:var(--gold); font-size:18px; }
+  details.acc[open] > summary::before { content:"♫"; }
+  details.sub { margin:0 0 6px 28px; }
+  details.sub > summary { cursor:pointer; list-style:none; padding:8px 0; font-size:18px; font-weight:600; color:var(--ink); }
+  details.sub > summary::before { content:"＋ "; color:var(--gold); font-weight:400; }
+  details.sub[open] > summary::before { content:"－ "; }
+  details.sub > .body, details.acc > .body { padding:0 0 12px 0; }
+  details.sources > summary { font-size:16px !important; color:var(--muted) !important; font-family:var(--body) !important; }
+  details.sources .body { font-size:14px; line-height:1.7; color:var(--muted); }
+  .doc sup { font-size:.62em; color:var(--muted); margin-left:1px; }
+  /* People hover cards: same colour family as the page, 70% opaque. */
+  .person { position:relative; cursor:help; }
+  .person .en { border-bottom:1px dotted var(--gold); align-self:flex-start; }
+  .person .card { display:none; position:absolute; right:calc(100% + 14px); top:-10px; width:340px; z-index:20;
+    background:color-mix(in srgb, var(--panel) 70%, transparent); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
+    border:1px solid color-mix(in srgb, var(--gold) 55%, transparent); border-radius:12px; padding:14px 16px;
+    font-size:15px; line-height:1.65; color:var(--ink); box-shadow:0 10px 30px rgba(0,0,0,.18); }
+  .person:hover .card, .person:focus-within .card { display:block; }
+  .card .cn { margin-top:8px; }
+  /* Archive */
+  .archive-years { display:flex; flex-wrap:wrap; gap:10px; margin:24px 0 28px; padding-bottom:20px; border-bottom:1px solid var(--line); }
+  .archive-year { border:1px solid var(--line); background:transparent; color:var(--muted); border-radius:999px; padding:6px 20px; cursor:pointer; font-size:17px; }
+  .archive-year[aria-pressed="true"] { border-color:var(--gold); color:var(--gold); }
+  .archive-year:hover { color:var(--strong); }
+  .archive-year:focus-visible { outline:2px solid var(--gold); outline-offset:4px; }
+  /* Named areas: the owner's select box is hidden for visitors, and auto-placement would then shift every cell left. */
+  .arch { display:grid; grid-template-columns:26px 80px minmax(0,1.45fr) minmax(0,1fr); grid-template-areas:"pick date prog who" ". . notes notes";
+          gap:16px 28px; align-items:start; padding:28px 0; border-bottom:1px solid var(--line); cursor:pointer; }
+  body:not(.owner) .arch { grid-template-columns:80px minmax(0,1.45fr) minmax(0,1fr); grid-template-areas:"date prog who" ". notes notes"; }
+  .arch-pick { grid-area:pick; } .arch > .d { grid-area:date; } .arch-program { grid-area:prog; } .arch > .who { grid-area:who; }
+  .arch-program, .arch .who, .arch-notes { min-width:0; }
+  .arch .who { overflow-wrap:anywhere; }
+  .arch-notes { grid-area:notes; }
+  .arch-notes .article-card { margin-top:0; }
+  .arch-notes .quote + .article-card { margin-top:12px; }
+  .archive-actions { display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin:24px 0 10px; padding:16px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+  .archive-actions .selection-note { color:var(--muted); font-size:15px; margin-right:auto; }
+  .archive-actions .selection-title { width:100%; color:var(--gold); font-size:15px; }
+  .archive-actions .note { width:100%; margin:0; }
+  .arch-select { width:20px; height:20px; margin:7px 0 0; accent-color:var(--gold); cursor:pointer; }
+  .article-card { position:relative; margin-top:12px; font-size:15px; }
+  .article-link { display:inline-flex; gap:8px; align-items:center; color:var(--gold); font-weight:600; text-decoration:none; }
+  .article-preview { display:none; position:absolute; z-index:10; left:0; top:calc(100% + 8px); width:min(420px, 78vw); padding:14px 16px; border:1px solid color-mix(in srgb, var(--gold) 55%, transparent); border-radius:12px; background:color-mix(in srgb, var(--panel) 92%, transparent); box-shadow:0 10px 30px rgba(0,0,0,.22); color:var(--ink); line-height:1.65; }
+  .article-card:hover .article-preview, .article-card:focus-within .article-preview { display:block; }
+  .article-preview .article-meta { color:var(--muted); font-size:13px; margin-top:8px; }
+  .article-collection { margin:8px 0 38px; padding:20px 22px; border:1px solid var(--line); border-radius:14px; background:var(--panel); }
+  .article-collection > .label { margin-bottom:8px; }
+  .article-collection .article-card { margin-top:10px; }
+  .quote { border-left:2px solid var(--gold); padding:4px 0 4px 18px; font-family:var(--zh-display); font-size:20px; line-height:1.7; color:var(--strong); }
+  .quote small { display:block; font-family:var(--body); font-size:13px; color:var(--muted); margin-top:6px; }
+  .article { margin-top:12px; font-size:15px; color:var(--muted); }
+  .article a { color:var(--gold); font-weight:600; }
+
+  /* Footer: a full-width band set apart from the page (after the Berliner Philharmoniker site):
+     big mark and two-line name left, link columns right, a quiet bottom line, back-to-top circle. */
+  footer.foot { margin-top:120px; background:var(--panel); border-top:1px solid var(--line); color:var(--muted); font-size:15px; }
+  footer.foot .wrap { display:grid; gap:72px; padding-top:64px; padding-bottom:84px; }
+  .foot-top { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.7fr); gap:40px 56px; align-items:start; }
+  .foot-brand { display:flex; align-items:center; gap:18px; text-decoration:none; }
+  .foot-brand .mark { width:64px; height:64px; font-size:32px; flex:none; }
+  .foot-name { display:flex; flex-direction:column; color:var(--strong); }
+  .foot-name .zh { font-family:var(--zh-display); font-size:28px; line-height:1.25; }
+  .foot-name .en { font-family:var(--en-display); font-size:22px; line-height:1.3; }
+  .foot-cols { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:32px; }
+  .foot-cols > div { display:flex; flex-direction:column; gap:14px; min-width:0; }
+  .foot-h { color:var(--gold); font-size:12px; font-weight:600; letter-spacing:.16em; }
+  .foot-cols a { color:var(--ink); text-decoration:none; font-weight:500; line-height:1.45; }
+  .foot-cols a:hover { color:var(--gold); }
+  .foot-cols .bi .en, .foot-cols .bi .zh { font-size:15px; line-height:1.45; }
+  .foot-bottom { display:flex; justify-content:space-between; align-items:flex-end; gap:20px 32px; flex-wrap:wrap;
+    border-top:1px solid var(--line); padding-top:28px; font-size:14px; }
+  .foot-bottom .bi .en, .foot-bottom .bi .zh { font-size:15px; line-height:1.5; color:var(--ink); }
+  .foot-end { display:flex; align-items:center; gap:24px; }
+  .totop { width:48px; height:48px; border-radius:50%; border:1px solid var(--line); background:transparent; color:var(--strong);
+    font-size:18px; cursor:pointer; flex:none; }
+  .totop:hover, .totop:focus-visible { border-color:var(--gold); color:var(--gold); }
+  @media (max-width: 1080px) {
+    .person .card { right:auto; left:0; top:calc(100% + 6px); }
+    .arch { grid-template-columns:20px 64px minmax(0,1.3fr) minmax(0,1fr); column-gap:18px; }
+    body:not(.owner) .arch { grid-template-columns:64px minmax(0,1.3fr) minmax(0,1fr); }
+    .row { grid-template-columns: 80px minmax(0,1fr) 40px; }
+    .row .who, .row .tags { grid-column: 2 / 3; }
+    .layout { grid-template-columns:1fr; gap:24px; }
+    aside { position:static; }
+  }
+  @media (max-width: 760px) {
+    body { font-size:17px; }
+    .wrap { padding:0 16px; }
+    .intro { padding:28px 0 12px; }
+    .intro.split { grid-template-columns:minmax(0,1fr); }
+    .intro-side { justify-items:start; text-align:left; }
+    .intro-side .check { align-items:flex-start; }
+    .intro h1 .en, .intro h1 .zh { font-size:32px; }
+    .feature { grid-template-columns:1fr; gap:14px; padding:22px 0; }
+    .feature h2 .en, .feature h2 .zh { font-size:28px; }
+    .row { grid-template-columns: 64px minmax(0,1fr); gap:14px; }
+    .row .plus { display:none; }
+    .row .preview { display:none !important; }
+    .d b { font-size:28px; }
+    .t .en, .t .zh { font-size:19px; }
+    .hero h1 .en, .hero h1 .zh { font-size:32px; }
+    nav.links { width:100%; }
+    .person .card { width:min(340px, 86vw); }
+    /* Tall narrow screens: programme, then performers, then notes, one under another. */
+    .arch { grid-template-columns:22px 54px minmax(0,1fr); grid-template-areas:"pick date prog" ". . who" ". . notes"; gap:12px; }
+    body:not(.owner) .arch { grid-template-columns:54px minmax(0,1fr); grid-template-areas:"date prog" ". who" ". notes"; }
+    .archive-actions { align-items:flex-start; }
+    .archive-actions .selection-note { width:100%; }
+    .article-preview { position:static; width:auto; margin-top:8px; box-shadow:none; }
+    footer.foot { margin-top:72px; }
+    footer.foot .wrap { gap:48px; padding-top:44px; padding-bottom:72px; }
+    .foot-top, .foot-cols { grid-template-columns:minmax(0,1fr); }
+    .foot-brand .mark { width:52px; height:52px; font-size:26px; }
+  }
+
+  .completion-note { position:fixed; left:50%; top:42%; transform:translate(-50%,-50%); z-index:40; border:0; background:radial-gradient(ellipse, #20190fe8, transparent 72%); color:var(--gold); padding:40px 55px; cursor:pointer; text-align:center; }
+  .completion-note .symbol { display:block; font-size:76px; line-height:1.2; text-shadow:0 0 32px #dcb36a66; animation:note-float 3s ease-in-out infinite; }
+  .completion-note small { display:block; white-space:nowrap; color:var(--gold); font-size:15px; margin-top:12px; }
+  .completion-note:focus-visible { outline:2px solid var(--gold); border-radius:50%; }
+  .music-spark { position:fixed; left:50%; top:42%; z-index:41; pointer-events:none; color:var(--gold); font-size:24px; animation:music-burst 2.2s ease-out forwards; }
+  @keyframes note-float { 50% { transform:translateY(-12px); } }
+  @keyframes music-burst { from { opacity:1; transform:translate(-50%,-50%) scale(.3); } to { opacity:0; transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y))) rotate(var(--turn)) scale(1.2); } }
+  @media (prefers-reduced-motion:reduce) { .completion-note .symbol { animation:none; } .music-spark { display:none; } }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#/">
+    <div class="mark"><span class="zh">乐</span><span class="en-only">♪</span></div>
+    <div class="bi" id="brand"><span class="en">Concert Companion</span></div>
+  </a>
+  <nav class="links"><a href="#/" id="nav-season" data-ui="乐季 · Season">Season</a><a href="#/archive" id="nav-archive" data-ui="回顾 · Archive">Archive</a></nav><div class="language" role="group" aria-label="Language / 语言"><button type="button" data-language="en" aria-pressed="true">English</button><button type="button" data-language="bi" lang="zh-CN" aria-pressed="false">中文</button></div>
+</div></header>
+<main class="wrap" id="view"></main>
+<footer class="foot"><div class="wrap">
+  <div class="foot-top">
+    <a class="foot-brand" href="#/">
+      <div class="mark"><span class="zh">乐</span><span class="en-only">♪</span></div>
+      <div class="foot-name" id="foot-name"><span class="en">Concert Companion</span></div>
+    </a>
+    <nav class="foot-cols">
+      <div><div class="foot-h" data-ui="浏览 · BROWSE">BROWSE</div><a href="#/" data-ui="乐季 · Season">Season</a><a href="#/archive" data-ui="回顾 · Archive">Archive</a><button class="check-btn owner-only" id="owner-logout" data-ui="退出登录">Sign out</button></div>
+      <div><div class="foot-h" data-ui="下一场 · NEXT">NEXT CONCERT</div><a id="foot-next" href="#/"></a></div>
+      <div><div class="foot-h" data-ui="乐团 · ORCHESTRA">ORCHESTRA</div><div id="foot-orchestra" style="display:contents"></div></div>
+    </nav>
+  </div>
+  <div class="foot-bottom">
+    <div class="bi"><span class="en">Leave the time for the music.</span><span class="zh">把时间留给音乐。</span></div>
+    <div class="foot-end"><span id="foot-copy"></span>
+      <button class="totop" type="button" data-ui-aria="回到顶部 · Back to top" aria-label="Back to top">↑</button></div>
+  </div>
+</div></footer>
+<dialog class="login" id="login-dialog" aria-labelledby="login-title">
+  <form method="dialog" id="login-form">
+    <h2 id="login-title" data-ui="开始准备">Start preparing</h2>
+    <p data-ui="请输入管理口令。登录状态只由浏览器的安全会话保存。">Enter your management passphrase. Sign-in is kept in a secure browser session.</p>
+    <input id="login-password" type="password" autocomplete="current-password" required data-ui-aria="管理口令" aria-label="Management passphrase">
+    <div class="error" id="login-error" aria-live="polite"></div>
+    <div class="login-actions"><button class="check-btn" type="button" id="login-cancel" data-ui="取消">Cancel</button><button class="check-btn" id="login-submit" value="default" data-ui="继续">Continue</button></div>
+  </form>
+</dialog>
+<script>
+// Filled in from orchestra.toml when the page is served or exported (site.web_page).
+const SITE = {name:"Orchestra", short_name:"orchestra", site_title:"Concert Companion", site_title_zh:"音乐会伴学",
+  language_tag:"en", timezone:"UTC", season_start_month:1, ...(window.CM_SITE || {})};
+const SITE_CITY = SITE.timezone.split("/").pop().replaceAll("_", " ");
+const UI_EN = {
+  "暂时无法登录，请稍后再试。": "Unable to sign in. Please try again shortly.",
+  "口令不正确，请重试。": "Incorrect passphrase. Please try again.",
+  "个人讨论入口，仅本人可用": "Private discussion — owner access only",
+  "官网信息": "Concert information",
+  "选录音": "Recordings",
+  "歌单": "Playlist",
+  "研究资料": "Research",
+  "聆听指南": "Listening guide",
+  "讨论帖 · 已开": "Discussion thread · open",
+  "完成": "Complete",
+  "部分完成": "Partly complete",
+  "失败": "Failed",
+  "待重做": "Needs updating",
+  "待处理": "Pending",
+  "等曲目公布": "Awaiting programme",
+  "等待Spotify恢复": "Waiting for Spotify",
+  "不需要": "Not required",
+  "待自动复查": "Awaiting automatic review",
+  "复查中": "Review in progress",
+  "本乐季准备好了，点击播放一次音乐烟花": "This season is ready. Play a musical celebration.",
+  "本乐季准备好了 · 部分曲目 Playlist 里暂无": "This season is ready · some works are not on the playlist",
+  "本乐季准备好了": "Your season is ready",
+  "把时间留给音乐。": "Leave the time for the music.",
+  "检查新乐季 · Check for new season": "Check for new season",
+  "查看本场资料 · Details": "Explore this concert",
+  "本乐季已没有后续场次 · No further concerts this season": "No further concerts this season",
+  "下一场": "Next concert",
+  "展开节目": "Show programme",
+  "检查 {orchestra} 官网的新乐季，并为所有新场次选录音、建歌单、写资料？\n整季大约需要几十分钟，期间可以关掉这个提示继续浏览。": "Check the {orchestra} website for a new season and prepare recordings, playlists and reading for each new concert?\nA whole season can take several tens of minutes. You can keep browsing while it runs.",
+  "Spotify限流，恢复时间待技术核验，请勿重复启动。": "Spotify has limited requests. The resume time needs checking; please do not restart.",
+  "自动流程已结束；保留你已核验并确认的资料缺口。": "Automatic preparation has ended. Gaps you verified and confirmed are retained.",
+  "正在准备新乐季…": "Preparing the new season…",
+  "上次准备中断，已完成的内容保留，可以继续。": "The last preparation stopped. Completed work is saved and can be resumed.",
+  "没有新场次 · No new concerts": "No new concerts",
+  "正在重新连接进度，请勿重复启动。": "Reconnecting to progress. Please do not restart.",
+  "新乐季已经准备好了。": "The new season is ready.",
+  "暂时无法开始准备，请稍后再试。": "Unable to start preparation. Please try again shortly.",
+  "正在准备公众号草稿…": "Preparing the illustrated WeChat draft…",
+  "登录状态已失效，请重新登录。": "Your session has expired. Please sign in again.",
+  "暂时无法读取进度，请稍后再看。": "Unable to read progress. Please check again shortly.",
+  "稿已送到草稿箱。你可以继续讨论，之后在草稿箱审改并发布。": "The article is in your WeChat drafts. You can keep discussing, then review and publish it there.",
+  "这次准备没有完成，可以稍后重新开始。": "Preparation did not finish. You can try again later.",
+  "阅读文章": "Read article",
+  "选择音乐会，继续讨论或写合集": "Select concerts to continue a discussion or write a collection",
+  "选择音乐会 · 继续讨论或写合集": "Choose concerts · discuss or write together",
+  "继续和 ChatGPT 讨论": "Continue in ChatGPT",
+  "生成带图公众号草稿": "Create illustrated WeChat draft",
+  "可以先继续和 ChatGPT 讨论；生成的带图文章会送到公众号草稿箱。": "Continue your discussion in ChatGPT, or send an illustrated article to your WeChat drafts.",
+  "先勾选下方一场或多场音乐会，再继续讨论或生成草稿。": "Select one or more concerts below to continue a discussion or create a draft.",
+  "ARCHIVE · 回顾": "ARCHIVE",
+  "按年份查看音乐会": "Browse concerts by year",
+  "已发表文章 · Published writing": "Published writing",
+  "还没有听过的场次 · Nothing here yet": "No past concerts yet",
+  "我的观后感 · My notes after the concert": "My notes after the concert",
+  "文章：待写 · Article coming": "Article to come",
+  "▶ 在 Spotify 收听 · Listen": "▶ Listen on Spotify",
+  "本场还没有歌单": "No playlist is linked for this concert.",
+  "音乐背景": "Musical background",
+  "选版说明": "About the recordings",
+  "回顾 · Archive": "Archive",
+  "全部场次 · All concerts": "All concerts",
+  "和 ChatGPT 讨论": "Discuss in ChatGPT",
+  "节目 · 演出顺序": "Programme · in performance order",
+  "本场节目与已发表文章已收录。": "The programme and any published writing are listed here. No reading is available yet.",
+  "地点": "Venue",
+  "演出者": "Artists",
+  "演前讲座": "Pre-concert talk",
+  "我的音乐会流程": "My concert journey",
+  "每场的准备资料，做好的都能在本页点开。": "Everything prepared for this concert. What is done opens on this page.",
+  "请先勾选下方要讨论或写作的音乐会。": "Please select the concerts you want to discuss or write about below.",
+  "已准备好所选场次的续聊消息，在 {orchestra} 项目点发送即可继续。": "Your selected concerts are ready in the {orchestra} project. Send the prepared message to continue.",
+  "乐季 · Season": "Season",
+  "退出登录": "Sign out",
+  "浏览 · BROWSE": "BROWSE",
+  "下一场 · NEXT": "NEXT CONCERT",
+  "乐团 · ORCHESTRA": "ORCHESTRA",
+  "开始准备": "Start preparing",
+  "请输入管理口令。登录状态只由浏览器的安全会话保存。": "Enter your management passphrase. Sign-in is kept in a secure browser session.",
+  "管理口令": "Management passphrase",
+  "正在加载音乐会列表…": "Loading concerts…",
+  "音乐会列表暂时无法加载，请检查网络后重试。": "Unable to load concerts. Please check your connection and try again.",
+  "重试 · Retry": "Retry",
+  "取消": "Cancel",
+  "继续": "Continue",
+  "回到顶部 · Back to top": "Back to top"
+};
+// English unless the reader has chosen Chinese ("bi": Chinese text, with names and titles in both languages).
+let language = "en";
+try { language = localStorage.getItem("cm-language") === "bi" ? "bi" : "en"; } catch { /* Storage may be unavailable. */ }
+try {
+  const requested = new URL(location.href).searchParams.get("lang");
+  if (["en", "zh", "bi"].includes(requested)) {
+    language = requested === "en" ? "en" : "bi";
+    try { localStorage.setItem("cm-language", language); } catch { /* The URL still carries the choice. */ }
+  }
+} catch { /* A stored choice still works when URL parsing is unavailable. */ }
+const t = text => (language === "en" ? (UI_EN[text] || text) : text).replaceAll("{orchestra}", SITE.short_name);
+const dual = (zh, en) => language === "en" ? en : zh;
+function updateChrome() {
+  document.documentElement.lang = language === "en" ? SITE.language_tag : "zh-CN";
+  document.documentElement.dataset.language = language;
+  document.title = language === "en" ? SITE.site_title : SITE.site_title_zh;
+  const brand = SITE.brand_zh ? `${esc(SITE.brand_zh)} · ` : "";
+  document.getElementById("brand").innerHTML = `<span class="en">${brand ? `<span class="zh">${brand}</span>` : ""}${esc(SITE.site_title)}</span><span class="zh">${brand}${esc(SITE.site_title_zh)}</span>`;
+  document.getElementById("foot-name").innerHTML = `${SITE.brand_zh ? `<span class="zh">${esc(SITE.brand_zh)}</span>` : ""}<span class="en">${esc(SITE.site_title)}</span>`;
+  document.getElementById("foot-orchestra").innerHTML = (SITE.website ? `<a href="${esc(SITE.website)}" target="_blank" rel="noopener">${esc(SITE.name)} ↗</a>` : "")
+    + (SITE.venue ? `<span><span class="en">${esc(SITE.venue)}</span>${SITE.venue_zh ? `<br class="zh"><span class="zh">${esc(SITE.venue_zh)}</span>` : ""}</span>` : "");
+  document.querySelectorAll("[data-ui]").forEach(el => { el.textContent = t(el.dataset.ui); });
+  document.querySelectorAll("[data-ui-aria]").forEach(el => { el.setAttribute("aria-label", t(el.dataset.uiAria)); });
+  document.querySelectorAll("[data-language]").forEach(el => {
+    if (el.tagName === "BUTTON") el.setAttribute("aria-pressed", String(el.dataset.language === language));
+  });
+}
+async function setLanguage(value) {
+  if (!["en", "bi"].includes(value) || value === language) return;
+  const currentHash = location.hash, scroll = window.scrollY;
+  const activeTab = document.querySelector(".tab.on")?.dataset.f;
+  const opened = [...document.querySelectorAll("#doc details")].map((el,i) => el.open ? i : -1).filter(i=>i>=0);
+  language = value;
+  try { localStorage.setItem("cm-language", language); } catch { /* Keep the choice in memory. */ }
+  const url = new URL(location.href);
+  url.searchParams.set("lang", language === "en" ? "en" : "zh");
+  history.replaceState(null, "", url);
+  updateChrome(); footNext();
+  await route();
+  if (location.hash !== currentHash) return;
+  const tab = [...document.querySelectorAll(".tab")].find(el=>el.dataset.f === activeTab);
+  if (tab) tab.click();
+  [...document.querySelectorAll("#doc details")].forEach((el,i)=>{ el.open = opened.includes(i); });
+  window.scrollTo(0, scroll);
+}
+
+// The public site uses the same-origin control API; local preview keeps its local API routes.
+const STATIC = !!window.CM_STATIC, INDEX = STATIC ? "concerts/index.json" : "/concerts/index.json";
+const SEASON_API = STATIC ? "/api/season_check" : "/api/season-check";
+const COLLECTION_API = STATIC ? "/api/collection_write" : "/api/collection-write";
+const WEEK = ["周日","周一","周二","周三","周四","周五","周六"];
+const WEEK_EN = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+const MONTH_EN = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+const MONTH_ZH = ["一月","二月","三月","四月","五月","六月","七月","八月","九月","十月","十一月","十二月"];
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const bi = (en, zh, cls = "") => `<div class="bi ${cls}"><span class="en">${esc(en)}</span>${zh ? `<span class="zh">${esc(zh)}</span>` : ""}</div>`;
+// English editions sometimes carry full-width digits and punctuation from their sources; show them in Western form.
+const western = text => text.replace(/[：，；！？]\s*/g, m => String.fromCharCode(m.charCodeAt(0) - 0xFEE0) + (/\n/.test(m) ? "\n" : " "))
+  .replace(/[\uff01-\uff5e]/g, ch => String.fromCharCode(ch.charCodeAt(0) - 0xFEE0)).replace(/。/g, ".").replace(/、\s*/g, ", ").replace(/\u3000/g, " ");
+// CJK-safe bold: "**检索限制：**所有" is not bold in CommonMark, so convert before parsing.
+const md = t => { t = (t || "").replace(/\*\*([^*\n]+?)\*\*/g, "<strong>$1</strong>");
+  return window.marked ? marked.parse(t) : "<pre>" + esc(t) + "</pre>"; };
+// Concerts follow the calendar where the orchestra plays, including next-morning reflections.
+const localDateParts = new Intl.DateTimeFormat("en", {
+  timeZone:SITE.timezone, year:"numeric", month:"2-digit", day:"2-digit"
+}).formatToParts(new Date());
+const today = ["year", "month", "day"].map(type => localDateParts.find(part => part.type === type).value).join("-");
+const dt = c => new Date(c.date + "T12:00:00");
+let concerts = [];
+let articles = [];
+let indexState = "idle";
+let selectedConcertIds = new Set();
+let archiveYear = null;
+let pendingOnlineAction = null;
+let ownerAuthenticated = false;
+const pendingPolls = new Set(), readingPolls = new Set();
+
+function actionState(payload) {
+  const raw = payload && (payload.state || (payload.run && (payload.run.state || payload.run.status)) || "requested");
+  if (raw === "completed") return payload.run && payload.run.conclusion === "success" ? "done" : "failed";
+  if (raw === "in_progress") return "running";
+  return raw;
+}
+function publicMessage(payload, fallback) {
+  const message = payload && typeof payload.message === "string" ? payload.message.trim() : "";
+  return message && !/[\r\n]/.test(message) ? (language === "en" && /[\u3400-\u9fff]/.test(message) ? (UI_EN[message] || fallback) : message.slice(0, 160)) : fallback;
+}
+function openLogin(action) {
+  pendingOnlineAction = action;
+  const dialog = document.getElementById("login-dialog");
+  document.getElementById("login-password").value = "";
+  document.getElementById("login-error").textContent = "";
+  dialog.showModal();
+  document.getElementById("login-password").focus();
+}
+function cancelLogin() {
+  pendingOnlineAction = null;
+  document.getElementById("login-password").value = "";
+  document.getElementById("login-error").textContent = "";
+  document.getElementById("login-dialog").close();
+}
+async function loginAndContinue(event) {
+  event.preventDefault();
+  const input = document.getElementById("login-password"), error = document.getElementById("login-error");
+  const password = input.value;
+  if (!password) return;
+  error.textContent = "";
+  let response;
+  try { response = await fetch("/api/action?session=login", {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({password})}); }
+  catch { error.textContent = t("暂时无法登录，请稍后再试。"); return; }
+  if (!response.ok) { error.textContent = t("口令不正确，请重试。"); return; }
+  input.value = "";
+  document.getElementById("login-dialog").close();
+  ownerAuthenticated = true; applyOwner();
+  const action = pendingOnlineAction; pendingOnlineAction = null;
+  if (action) action(); else route();
+}
+function discussionPath(ids) {
+  return "/api/action?session=discussion" + ids.map(id => "&concert_id=" + encodeURIComponent(id)).join("");
+}
+function refreshDiscussionControls() {
+  document.querySelectorAll(".owner-discussion").forEach(button => {
+    button.disabled = !ownerAuthenticated;
+    button.title = ownerAuthenticated ? "" : t("个人讨论入口，仅本人可用");
+  });
+}
+function applyOwner() {
+  document.body?.classList.toggle("owner", ownerAuthenticated);
+  refreshDiscussionControls();
+}
+async function checkOwnerSession() {
+  if (!STATIC) ownerAuthenticated = true;
+  else try {
+    const response = await fetch("/api/action?session=status", {cache:"no-store"});
+    ownerAuthenticated = response.ok && (await response.json()).authenticated === true;
+  } catch { ownerAuthenticated = false; }
+  applyOwner();
+}
+async function logout() {
+  try { await fetch("/api/action?session=logout", {method:"POST", headers:{"Content-Type":"application/json"}, body:"{}"}); } catch {}
+  ownerAuthenticated = false; applyOwner(); route();
+}
+function startDiscussion(ids) {
+  if (!ownerAuthenticated) return;
+  window.open(discussionPath(ids), "_blank", "noopener");
+}
+
+const composers = c => {
+  const items = c.program_items || [];
+  return bi(items.map(w => w.composer).join(" · "), items.map(w => w.composer_zh).filter(Boolean).join(" · "), "comp");
+};
+const UNAVAILABLE_REASON = {
+  premiere: ["首演作品，尚无出版录音", "premiere, no released recording yet"],
+  unreleased: ["尚无出版录音", "no released recording yet"],
+};
+const unavailableAt = c => new Map((c.playlist?.unavailable_items || []).filter(item => Number.isInteger(item.position)).map(item => [item.position, item.reason]));
+const unavailableNote = reason => { const why = UNAVAILABLE_REASON[reason];
+  return ` <span class="note playlist-none">${why ? dual(`Playlist 里暂无 · ${why[0]}`, `Not on the playlist · ${why[1]}`) : dual("Playlist 里暂无", "Not on the playlist")}</span>`; };
+const programList = c => { const none = unavailableAt(c); return (c.program_items || []).map((w, i) => `<li>${bi(
+  `${w.composer} — ${w.work}${w.orchestrator_or_arranger ? ` (orch. ${w.orchestrator_or_arranger})` : ""}`,
+  w.work_zh ? `${w.composer_zh || ""}${w.work_zh}` : "")}${none.has(i) ? unavailableNote(none.get(i)) : ""}</li>`).join(""); };
+const performers = c => (c.artist_items || []).map(a => `<div class="bi"><span class="en"><b>${esc(a.name)}</b> <span class="role">${esc(a.role || "")}</span></span>`
+  + (a.name_zh ? `<span class="zh"><b>${esc(a.name_zh)}</b> <span class="role">${esc(a.role_zh || "")}</span></span>` : "") + `</div>`).join("");
+
+const STAGE = {extract:"官网信息", recordings:"选录音", spotify:"歌单", research:"研究资料", guide:"聆听指南"};
+const discussionOpen = c => (c.stages || {}).issue === "done";  // shown to the owner only
+const STATE = {done:"完成", partial:"部分完成", failed:"失败", stale:"待重做", pending:"待处理", deferred:"等待Spotify恢复", skipped:"不需要", waiting:"等曲目公布"};
+function stageEntries(c) {
+  return Object.keys(STAGE).map(key => {
+    let state = (c.stages || {})[key] || "pending";
+    if (key === "spotify" && (c.playlist?.missing_works || []).length) state = "partial";
+    // The orchestra has not announced the pieces yet: say so instead of "partly complete".
+    if (state === "partial" && Array.isArray(c.program_items) && !c.program_items.length) state = "waiting";
+    return [key, Object.hasOwn(STATE, state) ? state : "pending"];
+  });
+}
+function progressDots(c) {
+  const entries = stageEntries(c), label = entries.map(([key, state]) => `${t(STAGE[key])}${dual("：", ": ")}${t(STATE[state])}`).join(dual("；", "; "));
+  return `<span class="dots" role="img" aria-label="${esc(label)}" title="${esc(label)}">${entries.map(([key, state]) => `<span class="dot ${state}" title="${t(STAGE[key])}${dual("：", ": ")}${t(STATE[state])}"></span>`).join("")}</span>`;
+}
+function recordingGaps(c) {
+  const gaps = c.recording_gaps || [], elsewhere = gaps.filter(item => item.listen_elsewhere?.url), none = gaps.filter(item => !item.listen_elsewhere?.url);
+  return (none.length ? `<div class="note playlist-missing">${dual("没找到可以听的录音：", "No recording found to listen to: ")}${none.map(item => esc(gapName(item))).join(language === "en" ? "; " : "、")}</div>` : "")
+    + elsewhere.map(item => `<div class="note playlist-missing">${dual("Spotify 上没有：", "Not on Spotify: ")}${esc(gapName(item))}${dual("。可以在这里听：", ". Listen at ")}<a href="${esc(item.listen_elsewhere.url)}" target="_blank" rel="noopener">${esc(item.listen_elsewhere.name)}</a></div>`).join("");
+}
+function reviewNotice(c) {
+  // Missing music is named in the playlist note; only other stage states are listed here.
+  const labels = {pending:dual("自动复查中", "Being rechecked"), reviewing:dual("自动复查中", "Being rechecked"), awaiting_human:dual("待补齐", "Still incomplete"), api_pending:dual("歌单已更新；曲目清单待刷新。", "The playlist has been updated; its track list is pending refresh."), programme_pending:dual(`${SITE.short_name}节目待公布。`, `${SITE.short_name} programme pending.`)};
+  const music = key => key === "recordings" || key === "spotify";
+  const rows = Object.entries(c.partial_reviews || {}).filter(([key,item]) => labels[item.state] && !(music(key) && ["awaiting_human", "pending", "reviewing"].includes(item.state)));
+  const text = item => item.reason === "programme_pending" ? labels.programme_pending : labels[item.state];
+  // Several stages waiting for the same thing: say it once.
+  const said = new Map();
+  for (const [key, item] of rows) said.set(text(item), [...(said.get(text(item)) || []), esc(t(STAGE[key] || key))]);
+  return rows.length ? `<div class="note playlist-missing" role="status">${[...said].map(([words, keys]) => `${keys.join(dual("、", ", "))}${dual("：", ": ")}${words}`).join("<br>")}</div>` : "";
+}
+
+const gapName = item => `${item.composer ? `${item.composer}: ` : ""}${item.work}`;
+function gapItems(c) {
+  const names = c.playlist?.missing_works || [], english = language === "en" ? c.playlist?.missing_works_en || [] : [];
+  const items = c.playlist?.missing_items || names.map(work => ({work}));
+  return items.map((item, i) => ({...item, work: english[i] || item.work}));
+}
+function playlistNotice(c) {
+  const missing = gapItems(c);
+  if (!missing.length) return "";
+  return `<span class="note playlist-missing">${dual("没在 Spotify 找到：", "Not found on Spotify: ")}${missing.map(item => esc(gapName(item))).join(language === "en" ? "; " : "、")}</span>`
+    + `<span class="note owner-only">${GAP_HINT()}</span>`;
+}
+const GAP_HINT = () => dual("你找到了就加进歌单，在 ChatGPT 讨论里说一声；也没找到，也说一声，这首会标成“Playlist 里暂无”。",
+  "If you find it, add it to the playlist and say so in the ChatGPT discussion; if you can't either, say that too and it will be marked as not on the playlist.");
+function gapPanel() {
+  const rows = concerts.filter(c => c.date >= today).flatMap(c => gapItems(c)
+    .map(item => `<li><a href="#/c/${esc(c.id)}">${c.date.slice(5).replace("-", ".")} ${esc(language === "en" ? c.title : c.title_zh || c.title)}</a> · ${esc(gapName(item))}</li>`));
+  return rows.length ? `<div class="note gap-panel owner-only" role="status">${dual(`这 ${rows.length} 首曲目没在 Spotify 找到：`, `${rows.length} works were not found on Spotify:`)}<ul>${rows.join("")}</ul>${GAP_HINT()}</div>` : "";
+}
+
+const completionSeen = new Set();
+function completionKey(list) {
+  const year = list.reduce((latest,c) => c.date.slice(0,4) > latest ? c.date.slice(0,4) : latest, "");
+  const cohort = list.filter(c => c.date.startsWith(year));
+  const required = ["extract", "recordings", "spotify", "research", "guide", "issue"];
+  if (!cohort.length || !cohort.every(c => (!(c.playlist?.missing_works || []).length ||
+    c.partial_reviews?.spotify?.state === "closed_by_human") && required.every(name =>
+    ["done", "skipped"].includes(c.stages?.[name]) ||
+    (c.stages?.[name] === "partial" && c.partial_reviews?.[name]?.state === "closed_by_human")) &&
+    ["research.md", "listening-guide.md"].every(file => (c.files || []).includes(file)))) return null;
+  return `cm-season-ready:${year}:${cohort.map(c=>c.id).sort().join("|")}`;
+}
+function completionWasSeen(key) {
+  if (completionSeen.has(key)) return true;
+  try { return localStorage.getItem(key) === "1"; } catch { return false; }
+}
+function rememberCompletion(key) {
+  completionSeen.add(key);
+  try { localStorage.setItem(key, "1"); } catch { /* Still deduplicate in this tab. */ }
+}
+function showCompletion() {
+  document.getElementById("completion-note")?.remove();
+  const key = completionKey(concerts);
+  if (!key || completionWasSeen(key)) return;
+  const button = document.createElement("button");
+  button.id = "completion-note"; button.className = "completion-note";
+  button.setAttribute("aria-label", t("本乐季准备好了，点击播放一次音乐烟花"));
+  const gaps = concerts.filter(c => c.date.startsWith(key.split(":")[1])).some(c => Object.values(c.partial_reviews || {}).some(item => item.state === "closed_by_human"));
+  button.innerHTML = `<span class="symbol" aria-hidden="true">♪</span><small>${gaps ? t("本乐季准备好了 · 部分曲目 Playlist 里暂无") : t("本乐季准备好了")}<br>${dual("点击，听一声庆祝", "Tap for a musical celebration")}</small>`;
+  button.onclick = () => {
+    rememberCompletion(key); button.disabled = true;
+    button.querySelector("small").textContent = t("把时间留给音乐。");
+    const reduced = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    if (!reduced) for (let i=0; i<28; i++) {
+      const spark=document.createElement("span"), angle=i*Math.PI*2/28, distance=80+(i%4)*35;
+      spark.className="music-spark"; spark.textContent=["♪","♫","♬"][i%3]; spark.setAttribute("aria-hidden","true");
+      spark.style.setProperty("--x", `${Math.cos(angle)*distance}px`); spark.style.setProperty("--y", `${Math.sin(angle)*distance}px`);
+      spark.style.setProperty("--turn", `${i*19}deg`); document.body.append(spark); setTimeout(()=>spark.remove(),2300);
+    }
+    try {
+      const Audio = window.AudioContext || window.webkitAudioContext, audio = Audio && new Audio();
+      if (audio) { audio.resume(); [523.25,659.25,783.99,1046.5].forEach((frequency,i)=>{
+        const tone=audio.createOscillator(),gain=audio.createGain(),at=audio.currentTime+i*.15;
+        tone.frequency.value=frequency; gain.gain.setValueAtTime(0,at); gain.gain.linearRampToValueAtTime(.035,at+.025);
+        gain.gain.exponentialRampToValueAtTime(.0001,at+.6); tone.connect(gain); gain.connect(audio.destination); tone.start(at); tone.stop(at+.65);
+      }); setTimeout(()=>audio.close(),1800); }
+    } catch { /* Visual celebration remains available when audio is disabled. */ }
+    setTimeout(()=>button.remove(),2600);
+  };
+  document.body.append(button);
+}
+
+// "2027", or "2026–27" when the season starts after January.
+function seasonLabel(date) {
+  const year = Number(date.slice(0, 4)), start = Number(SITE.season_start_month) || 1;
+  if (start === 1) return String(year);
+  const first = Number(date.slice(5, 7)) >= start ? year : year - 1;
+  return `${first}–${String((first + 1) % 100).padStart(2, "0")}`;
+}
+function seriesLine() {
+  const names = SITE.series || [], zh = names.map(name => (SITE.series_zh || {})[name]).filter(Boolean);
+  if (!names.length) return "";
+  return `<p>${names.map(esc).join(" &amp; ")}${zh.length === names.length ? `<br class="zh"><span class="zh">${zh.map(esc).join("与")}</span>` : ""}</p>`;
+}
+
+function season() {
+  const next = concerts.find(c => c.date >= today);
+  const label = seasonLabel(next?.date || today);  // 这一季演完了,标题就跟着下一场走
+  let html = `<section class="intro split">
+    <div>
+      <div class="eyebrow">${esc(dual(SITE.name_zh ? `${SITE.name} · ${SITE.name_zh}` : SITE.name, SITE.name).toUpperCase())}</div>
+      <h1>${bi(`${label} Season`, `${label} 乐季`)}</h1>
+      <div class="tagline">${bi("Leave the time for the music.", t("把时间留给音乐。"))}</div>
+    </div>
+    <div class="intro-side">
+      ${seriesLine()}
+      <div class="check owner-only"><button id="check-btn" class="check-btn">${t("检查新乐季 · Check for new season")}</button>
+        <span id="check-status" class="note"></span>${gapPanel()}</div>
+    </div></section>`;
+  if (next) {
+    const d = dt(next);
+    html += `<section class="feature" data-id="${next.id}">
+      <div><div class="when">${dual("下一场", "Next concert")} · ${next.date.replaceAll("-", ".")} ${language === "en" ? WEEK_EN[d.getDay()] : WEEK[d.getDay()]} ${esc(next.time || "")}</div>
+        <h2>${bi(next.title, next.title_zh)}</h2><span class="more">${t("查看本场资料 · Details")} <span class="arrow">→</span></span></div>
+      <div class="side">${composers(next)}<div style="height:10px"></div>${bi(next.venue, next.venue_zh, "plain")}<div>${progressDots(next)}</div></div></section>`;
+  }
+  const upcoming = concerts.filter(c => c.date >= today);
+  html += rows(upcoming, next);
+  if (!upcoming.length) html += `<div class="empty">${t("本乐季已没有后续场次 · No further concerts this season")}</div>`;
+  const v = document.getElementById("view");
+  v.innerHTML = html;
+  showCompletion();
+  document.getElementById("check-btn").onclick = startCheck;
+  pollCheck(false);
+  v.querySelectorAll(".row, .feature").forEach(el => el.onclick = e => {
+    if (e.target.closest(".plus")) { el.classList.toggle("open"); return; }
+    location.hash = "#/c/" + el.dataset.id;
+  });
+}
+
+function rows(list, next) {
+  let html = "", month = "";
+  for (const c of list) {
+    const d = dt(c);
+    const m = c.date.slice(0, 7);
+    if (m !== month) { month = m; html += `<div class="month">${MONTH_EN[d.getMonth()].toUpperCase()} ${d.getFullYear()}${language === "en" ? "" : ` · ${d.getFullYear()}年${MONTH_ZH[d.getMonth()]}`}</div>`; }
+    html += `<div class="row ${c.date < today ? "past" : ""}" data-id="${c.id}">
+      <div class="d"><b>${c.date.slice(8)}</b><span>${WEEK_EN[d.getDay()]} ${esc(c.time || "")}${language === "en" ? "" : `<br>${WEEK[d.getDay()]}`}</span></div>
+      <div><div class="t">${bi(c.title, c.title_zh)}</div>${composers(c)}</div>
+      <div class="who">${performers(c)}</div>
+      <div class="tags">${next && next.id === c.id ? `<span class="badge">${t("下一场")}</span>` : ""}<span>${esc(language === "en" ? c.series || "" : c.series_zh || c.series || "")}</span>${progressDots(c)}</div>
+      <button class="plus" title="${t("展开节目")}" aria-label="${t("展开节目")}">♪</button>
+      <div class="preview"><ol class="prog">${programList(c)}</ol></div>
+    </div>`;
+  }
+  return html;
+}
+
+// Season check: the orchestra's site is only visited when this button is pressed (seasons are announced once a year).
+async function startCheck() {
+  if (!confirm(t("检查 {orchestra} 官网的新乐季，并为所有新场次选录音、建歌单、写资料？\n整季大约需要几十分钟，期间可以关掉这个提示继续浏览。"))) return;
+  const status = document.getElementById("check-status"), button = document.getElementById("check-btn");
+  await dispatchAction("season", [], status, button);
+}
+function spotifyCooling(rec) {
+  return rec?.state === "waiting" && (!rec.retry_at || new Date(rec.retry_at).getTime() > Date.now());
+}
+function lastCheck(rec) {
+  const run = rec && (rec.run || rec.last || rec);
+  if (!run || !(run.finished_at || run.started_at || run.created_at)) return "";
+  if (run.state === "waiting" && !run.retry_at) return t("Spotify限流，恢复时间待技术核验，请勿重复启动。");
+  if (run.state === "waiting" && run.retry_at) return dual(`Spotify限流，已保留成果，等待 ${new Date(run.retry_at).toLocaleString("zh-CN", {timeZone:SITE.timezone})} 续跑。`, `Spotify has limited requests. Your work is saved; resuming after ${new Date(run.retry_at).toLocaleString(SITE.language_tag, {timeZone:SITE.timezone})} (${SITE_CITY} time).`);
+  if (run.state === "publication_blocked") {
+    const count = (run.published_concerts || []).length;
+    return dual(`本批 ${count} 场新成果已发布，其余网页发布受阻；已生成歌单保留，旧版中英文成对保留。`, `${count} concerts published with current content in this batch; remaining publication is blocked. Generated playlists are saved; previous bilingual editions are retained together.`);
+  }
+  const p = Object.fromEntries(new Intl.DateTimeFormat(SITE.language_tag, { timeZone: SITE.timezone, month: "numeric", day: "numeric",
+    hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(new Date(run.finished_at || run.started_at || run.created_at)).map(x => [x.type, x.value]));
+  const at = `${p.month}月${p.day}日 ${p.hour}:${p.minute}`;
+  if (actionState(run) === "running" || actionState(run) === "queued" || actionState(run) === "requested") return t("正在准备新乐季…");
+  if (["failed", "interrupted"].includes(actionState(run))) return t("上次准备中断，已完成的内容保留，可以继续。");
+  if (actionState(run) === "partial") return dual(`已逐场发布 ${(run.published_concerts || []).length} 场；部分曲目待补齐，见下方清单。`, `${(run.published_concerts || []).length} concerts published; some works are still missing (listed below).`);
+  const n = (run.new_concerts || []).length;
+  return language === "en" ? `Last checked: ${p.day} ${MONTH_EN[Number(p.month)-1]} ${p.hour}:${p.minute} (${SITE_CITY}) · ${n ? `${n} new concerts` : "No new concerts"}` : `上次检查：${at} · ` + (n ? `新增 ${n} 场 · ${n} new` : t("没有新场次 · No new concerts"));
+}
+async function pollCheck(loop) {
+  const el = document.getElementById("check-status"), btn = document.getElementById("check-btn");
+  if (!el) return;
+  if (STATIC) {
+    btn.disabled = true;
+    try {
+      const r = await fetch("/api/action?active=season", {cache:"no-store"});
+      if (r.ok) {
+        const current = await r.json();
+        if (current.request_id && ["running", "queued"].includes(current.state)) {
+          el.textContent = t("正在准备新乐季…");
+          pollAction("season", current.request_id, el, btn); return;
+        }
+      } else if ([404, 408, 429].includes(r.status) || r.status >= 500) {
+        el.textContent = t("正在重新连接进度，请勿重复启动。");
+        setTimeout(() => pollCheck(loop), 5000); return;
+      }
+    } catch {
+      el.textContent = t("正在重新连接进度，请勿重复启动。");
+      setTimeout(() => pollCheck(loop), 5000); return;
+    }
+    let record; try { record = await (await fetch("season-check.json", {cache:"no-store"})).json(); } catch { btn.disabled = false; return; }
+    btn.disabled = spotifyCooling(record); el.textContent = lastCheck(record);
+    return;
+  }
+  let record; try { record = await (await fetch(SEASON_API)).json(); } catch { return; }
+  const state = actionState(record);
+  if (loop && (state === "requested" || state === "queued" || state === "running")) {
+    btn.disabled = true; el.textContent = t("正在准备新乐季…");
+    setTimeout(() => pollCheck(true), 3000);
+  } else { btn.disabled = spotifyCooling(record); el.textContent = state === "done" ? t("新乐季已经准备好了。") : lastCheck(record); }
+}
+function actionStatusUrl(action, requestId) { return `/api/action?action=${encodeURIComponent(action)}&request_id=${encodeURIComponent(requestId)}`; }
+function localStatusUrl(action, requestId) {
+  const endpoint = action === "season" ? SEASON_API : COLLECTION_API;
+  return `${endpoint}?request_id=${encodeURIComponent(requestId)}`;
+}
+async function dispatchAction(action, concertIds, status, button) {
+  const requestId = crypto.randomUUID();
+  let response;
+  try {
+    if (STATIC) response = await fetch("/api/action", {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({action, request_id:requestId, concert_ids:concertIds})});
+    else response = await fetch(action === "season" ? SEASON_API : COLLECTION_API, {method:"POST", headers:{"Content-Type":"application/json"}, body:action === "season" ? JSON.stringify({request_id:requestId}) : JSON.stringify({request_id:requestId, concert_ids:concertIds})});
+  } catch { status.textContent = t("暂时无法开始准备，请稍后再试。"); return; }
+  const accepted = await response.json().catch(() => ({}));
+  if (response.status === 401 && STATIC) {
+    button.disabled = false; status.textContent = "";
+    openLogin(() => dispatchAction(action, concertIds, status, button)); return;
+  }
+  if (!response.ok) { button.disabled = false; status.textContent = publicMessage(accepted, t("暂时无法开始准备，请稍后再试。")); return; }
+  const acceptedId = accepted.request_id || requestId;
+  status.textContent = action === "season" ? t("正在准备新乐季…") : t("正在准备公众号草稿…");
+  button.disabled = true;
+  pollAction(action, acceptedId, status, button);
+}
+function retryProgress(action, requestId, status, button, failures) {
+  button.disabled = true;
+  status.textContent = t("正在重新连接进度，请勿重复启动。");
+  scheduleActionPoll(action, requestId, status, button, Math.min(30000, 3000 * 2 ** Math.min(failures, 4)), failures + 1);
+}
+function scheduleActionPoll(action, requestId, status, button, delay, failures = 0) {
+  const key = action + ":" + requestId;
+  if (pendingPolls.has(key)) return;
+  pendingPolls.add(key);
+  setTimeout(() => {
+    pendingPolls.delete(key);
+    pollAction(action, requestId, status, button, failures);
+  }, delay);
+}
+async function pollAction(action, requestId, status, button, failures = 0) {
+  const key = action + ":" + requestId;
+  if (pendingPolls.has(key) || readingPolls.has(key)) return;
+  readingPolls.add(key);
+  try { await readActionProgress(action, requestId, status, button, failures); }
+  finally { readingPolls.delete(key); }
+}
+async function readActionProgress(action, requestId, status, button, failures = 0) {
+  status = document.getElementById(action === "season" ? "check-status" : "collection-status") || status;
+  button = document.getElementById(action === "season" ? "check-btn" : "collection-write") || button;
+  let response, payload;
+  try { response = await fetch(STATIC ? actionStatusUrl(action, requestId) : localStatusUrl(action, requestId)); payload = await response.json(); }
+  catch { retryProgress(action, requestId, status, button, failures); return; }
+  if (response.status === 401 && STATIC) {
+    button.disabled = false; status.textContent = t("登录状态已失效，请重新登录。");
+    openLogin(() => pollAction(action, requestId, status, button)); return;
+  }
+  if (!response.ok) {
+    if ([404, 408, 429].includes(response.status) || response.status >= 500) { retryProgress(action, requestId, status, button, failures); return; }
+    button.disabled = false; status.textContent = publicMessage(payload, t("暂时无法读取进度，请稍后再看。")); return;
+  }
+  if (payload.request_id && payload.request_id !== requestId) { scheduleActionPoll(action, requestId, status, button, 3000); return; }
+  const state = actionState(payload);
+  if (state === "requested" || state === "queued" || state === "running" || state === "already_running") {
+    button.disabled = true;
+    status.textContent = action === "season" ? t("正在准备新乐季…") : t("正在准备公众号草稿…");
+    scheduleActionPoll(action, requestId, status, button, 3000); return;
+  }
+  button.disabled = false;
+  if (state === "done") {
+    if (action === "season") { await reloadIndexAndSeason(); const rec = await (await fetch("season-check.json", {cache:"no-store"})).json(); document.getElementById("check-status").textContent = lastCheck(rec); }
+    else status.textContent = t("稿已送到草稿箱。你可以继续讨论，之后在草稿箱审改并发布。");
+  } else if (state === "result_expired" && action === "collection") {
+    status.textContent = dual("这次请求的状态已过期，请查看最新结果。", "This request status has expired; view the latest result.");
+  } else if (state === "result_unknown" && action === "collection") {
+    status.textContent = dual("暂时查不到这次结果：可能尚未同步或记录已过期。", "This result is unavailable: it may not have synced or its record may have expired.");
+  } else if (state === "result_pending" && action === "collection") {
+    status.textContent = dual("任务已结束，结果尚未同步，请稍后刷新查看。", "The task ended; its result has not synced yet. Refresh later.");
+  } else if (action === "season") {
+    try {
+      const rec = await (await fetch("season-check.json", {cache:"no-store"})).json();
+      status.textContent = ["waiting", "publication_blocked"].includes(rec?.state) ? lastCheck(rec) : t("这次准备没有完成，可以稍后重新开始。");
+    } catch { status.textContent = t("这次准备没有完成，可以稍后重新开始。"); }
+  } else status.textContent = t("这次准备没有完成，可以稍后重新开始。");
+}
+
+const articleKey = a => a && (a.url || a.id);
+function articlesForConcert(c) {
+  const collected = [...(c.articles || []), ...articles.filter(a => (a.concert_ids || []).includes(c.id))];
+  const seen = new Set();
+  return collected.filter(a => a && articleKey(a) && !seen.has(articleKey(a)) && seen.add(articleKey(a)));
+}
+function articleConcertNames(article) {
+  return (article.concert_ids || []).map(id => concerts.find(c => c.id === id)).filter(Boolean)
+    .map(c => `${c.date} · ${language === "en" ? c.title : c.title_zh || c.title}`).join(language === "en" ? "; " : "；");
+}
+function articleCard(article) {
+  const title = (language === "en" ? article.title_en || article.title : article.title) || t("阅读文章");
+  const detail = [(language === "en" ? article.excerpt_en || article.excerpt : article.excerpt), articleConcertNames(article)].filter(Boolean).map(esc).join("<br>");
+  return `<div class="article-card">
+    <a class="article-link" href="${esc(article.url)}" target="_blank" rel="noopener">${esc(title)} <span aria-hidden="true">↗</span></a>
+    ${detail ? `<div class="article-preview">${detail}${article.published_at ? `<div class="article-meta">${dual("发表于", "Published")} ${esc(article.published_at)}</div>` : ""}</div>` : ""}
+  </div>`;
+}
+function collectionActions() {
+  const count = selectedConcertIds.size;
+  const writingStages = concerts.filter(c => selectedConcertIds.has(c.id)).map(c => {
+    const source = c.writing_sources || {};
+    const research = source.research === "available" ? dual("研究资料可读", "Research available") : dual("研究资料待准备", "Research pending");
+    const discussion = source.discussion === "available_timing_unknown" ? dual("讨论已归档，演前／演后时间待辨", "Discussion archived; timing unclassified") : dual("讨论待续聊", "Discussion pending");
+    const next = c.writing_progress?.state === "sent_to_draft_box" ? dual("文章已送到公众号草稿箱", "The article is in the WeChat draft box") :
+      c.writing_progress?.state === "failed" ? dual("上次没有送达草稿箱，原因已记录，可以再试一次", "The last attempt did not reach the draft box; the reason is recorded and you can try again") :
+      c.date > today ? dual("下一步：继续演前聊，演出后再结合现场复盘", "Next: discuss before the concert and revisit it afterwards") :
+      dual("下一步：结合现场感受继续聊，或生成文章", "Next: discuss your experience or create the article");
+    return `<div class="note">${esc(c.title)}${dual("：", ": ")}${research} · ${discussion}${dual("。", ". ")}${next}</div>`;
+  }).join("");
+  return `<section class="archive-actions owner-only" aria-label="${t("选择音乐会，继续讨论或写合集")}" aria-live="polite">
+    <span class="selection-title">${t("选择音乐会 · 继续讨论或写合集")}</span>
+    <span class="selection-note">${dual(`已选择 ${count} 场音乐会`, `${count} concert${count === 1 ? "" : "s"} selected`)}</span>
+    ${writingStages}
+    <button class="check-btn owner-discussion" id="collection-discuss" ${ownerAuthenticated ? "" : `disabled title="${t("个人讨论入口，仅本人可用")}"`}>${t("继续和 ChatGPT 讨论")}</button>
+    <button class="check-btn" id="collection-write">${t("生成带图公众号草稿")}</button>
+    <span class="note" id="collection-status">${count ? t("可以先继续和 ChatGPT 讨论；生成的带图文章会送到公众号草稿箱。") : t("先勾选下方一场或多场音乐会，再继续讨论或生成草稿。")}</span>
+  </section>`;
+}
+function archive() {
+  const allPast = concerts.filter(c => c.date < today).sort((a,b) => a.date.localeCompare(b.date) || a.id.localeCompare(b.id));
+  const years = [...new Set(allPast.map(c => c.date.slice(0,4)))].sort((a,b) => Number(b)-Number(a));
+  if (!years.includes(archiveYear)) archiveYear = years[0] || null;
+  const past = allPast.filter(c => c.date.slice(0,4) === archiveYear);
+  const uniqueArticles = [], seen = new Set();
+  for (const c of past) for (const a of articlesForConcert(c))
+    if (a && articleKey(a) && !seen.has(articleKey(a))) { seen.add(articleKey(a)); uniqueArticles.push(a); }
+  let html = `<section class="intro"><div class="eyebrow">${t("ARCHIVE · 回顾")}</div>
+    <h1>${bi("Past concerts", "听过的音乐会")}</h1>
+    <div class="tagline">${bi("What stayed with me after the music ended.", "音乐结束以后，留下来的东西。")}</div></section>`;
+  if (years.length) html += `<nav class="archive-years" aria-label="${t("按年份查看音乐会")}">${years.map(year =>
+    `<button class="archive-year" data-archive-year="${year}" aria-pressed="${year === archiveYear}">${year}</button>`).join("")}</nav>`;
+  if (uniqueArticles.length) html += `<section class="article-collection"><div class="label">${t("已发表文章 · Published writing")}</div>${uniqueArticles.map(articleCard).join("")}</section>`;
+  html += collectionActions();
+  if (!past.length) html += `<div class="empty">${t("还没有听过的场次 · Nothing here yet")}</div>`;
+  for (const c of past) {
+    const d = dt(c), checked = selectedConcertIds.has(c.id) ? " checked" : "";
+    const quote = c.reaction_quote ? `<div class="quote">“${esc(language === "en" ? c.reaction_quote_en || c.reaction_quote : c.reaction_quote)}”<small>${t("我的观后感 · My notes after the concert")}</small></div>` : "";
+    const ownArticles = articlesForConcert(c);
+    const art = ownArticles.length ? ownArticles.map(articleCard).join("") : `<div class="article">${t("文章：待写 · Article coming")}</div>`;
+    html += `<div class="arch" data-id="${c.id}">
+      <div class="arch-pick owner-only"><input class="arch-select" type="checkbox" value="${esc(c.id)}"${checked} aria-label="${dual("选择", "Select")} ${esc(language === "en" ? c.title : c.title_zh || c.title)}"></div>
+      <div class="d"><b>${c.date.slice(8)}</b><span>${MONTH_EN[d.getMonth()].slice(0,3)} ${d.getFullYear()}${language === "en" ? "" : `<br>${d.getMonth() + 1}月`}</span></div>
+      <div class="arch-program"><div class="t">${bi(c.title, c.title_zh)}</div>${composers(c)}${progressDots(c)}</div>
+      <div class="who">${performers(c)}</div>
+      <div class="arch-notes">${quote}${art}</div></div>`;
+  }
+  const v = document.getElementById("view");
+  v.innerHTML = html;
+  v.querySelectorAll(".archive-year").forEach(button => button.onclick = () => {
+    archiveYear = button.dataset.archiveYear;
+    archive();
+  });
+  v.querySelectorAll(".arch").forEach(el => el.onclick = e => {
+    if (e.target.closest("a, input, button")) return;
+    location.hash = "#/c/" + el.dataset.id;
+  });
+  v.querySelectorAll(".arch-select").forEach(box => box.onchange = () => {
+    if (box.checked) selectedConcertIds.add(box.value); else selectedConcertIds.delete(box.value);
+    archive();
+  });
+  v.querySelectorAll(".article-link").forEach(link => link.onclick = e => e.stopPropagation());
+  const discuss = document.getElementById("collection-discuss");
+  if (discuss) discuss.onclick = startCollectionDiscussion;
+  const write = document.getElementById("collection-write");
+  if (write) write.onclick = startCollectionWrite;
+}
+
+// Markdown -> collapsible sections: "## " = a work (closed), "### " = a section inside it (closed).
+function accordion(text) {
+  text = (text || "").replace(/\[(\d+(?:\s*[,，、]\s*\d+)*)\](?!\()/g, "<sup>$1</sup>");
+  const parts = text.split(/^## /m);
+  let out = parts[0].replace(/^# .*$/m, "").trim() ? `<div class="intro-md">${md(parts[0].replace(/^# .*$/m, ""))}</div>` : "";
+  for (const p of parts.slice(1)) {
+    const nl = p.indexOf("\n"), title = (nl < 0 ? p : p.slice(0, nl)).trim(), body = nl < 0 ? "" : p.slice(nl + 1);
+    const subs = body.split(/^### /m);
+    let inner = subs[0].trim() ? md(subs[0]) : "";
+    for (const q of subs.slice(1)) {
+      const n2 = q.indexOf("\n"), t2 = (n2 < 0 ? q : q.slice(0, n2)).trim(), b2 = n2 < 0 ? "" : q.slice(n2 + 1);
+      inner += `<details class="sub"><summary>${esc(t2)}</summary><div class="body">${md(b2)}</div></details>`;
+    }
+    const isSrc = /^(来源|参考|Sources)/.test(title);
+    out += `<details class="acc${isSrc ? " sources" : ""}"><summary>${esc(title)}</summary><div class="body">${inner}</div></details>`;
+  }
+  return out || md(text);
+}
+
+const norm = s => String(s || "").normalize("NFKD").replace(/[^a-z]/gi, "").toLowerCase();
+function person(en, zh, bios) {
+  const b = (bios || []).find(p => norm(p.name) && (norm(en).includes(norm(p.name)) || norm(p.name).includes(norm(en).split("·")[0])));
+  const card = b ? `<div class="card">${esc(b.bio_en || "")}${b.bio_zh ? `<div class="cn zh">${esc(b.bio_zh)}</div>` : ""}</div>` : "";
+  return `<div class="bi person" tabindex="0"><span class="en">${esc(en)}</span>${zh ? `<span class="zh">${esc(zh)}</span>` : ""}${card}</div>`;
+}
+
+async function concert(id) {
+  const { concert: c, files, meta, english } = await (await fetch(STATIC ? `concerts/${id}.json` : "/api/concert/" + id)).json();
+  const d = dt(c), talk = c.pre_concert_talk, bios = (language === "en" ? english?.meta?.people || meta?.people : meta?.people) || [];
+  const spotify = c.playlist && c.playlist.url
+    ? `<a class="spotify" href="${esc(c.playlist.url)}" target="_blank" rel="noopener">${t("▶ 在 Spotify 收听 · Listen")}</a>
+       <span class="note">${esc(String(c.playlist.name || "").replace(/\s+test demo.*$/, ""))}</span>${playlistNotice(c)}`
+    : c.user_linked_playlist && c.user_linked_playlist.url
+      ? `<a class="spotify" href="${esc(c.user_linked_playlist.url)}" target="_blank" rel="noopener">${dual("▶ 收听我自己排的歌单", "▶ Listen to the playlist I made")}</a>
+         <span class="note">${dual("歌单里的录音是我自己选的，和指南里写的不一定是同一版；指南的时间点按它写明的那一版。", "I chose the recordings in this playlist, and they may differ from the ones in the listening guide. The guide's timings follow the recordings it names.")}</span>${(c.user_linked_playlist.missing || []).length ? `<span class="note playlist-missing">${dual("这份歌单里还缺：", "Not in this playlist yet: ")}${c.user_linked_playlist.missing.map(item => esc(language === "en" ? item.en : item.zh)).join(language === "en" ? "; " : "、")}</span>` : ""}`
+    : c.prelistening_playlist && c.prelistening_playlist.url
+      ? `<a class="spotify" href="${esc(c.prelistening_playlist.url)}" target="_blank" rel="noopener">${dual(`▶ 我挑的预听歌单 · ${SITE.short_name}节目待公布`, `▶ A pre-listening playlist I picked · ${SITE.short_name} programme pending`)}</a>
+         <span class="note">${dual("歌单是我挑的，曲目和顺序我都看过；不是武道馆现场录音，选版可能有差异。", "I picked this playlist and checked its pieces and order. This is not the Budokan live recording; recording choices may differ.")}</span>`
+      : c.prelistening_pending?.label === "human_confirmed_prelistening_pending"
+        ? `<span class="note">${dual(`预听的曲目顺序已经定好；歌单链接暂时核不到；${SITE.short_name}节目待公布。`, `The pre-listening order is set; the playlist link cannot be checked yet; ${SITE.short_name} programme pending.`)}</span>`
+        : `<span class="note">${t("本场还没有歌单")}</span>`;
+  const reviewStatus = recordingGaps(c) + reviewNotice(c);
+  const workflow = stageEntries(c).map(([key, state]) => `<span class="stage ${state}">${t(STAGE[key])} · ${t(STATE[state])}</span>`).join("")
+    + (discussionOpen(c) ? `<span class="stage done owner-only">${t("讨论帖 · 已开")}</span>` : "");
+  const tabs = [["research.md", t("音乐背景")], ["listening-guide.md", t("聆听指南")], ["selection.md", t("选版说明")]].filter(([f]) => files[f]);
+  const publishedArticles = articlesForConcert(c);
+  const publishedWriting = publishedArticles.length ? `<section class="article-collection"><div class="label">${t("已发表文章 · Published writing")}</div>${publishedArticles.map(articleCard).join("")}</section>` : "";
+  const people = (c.artist_items || []).map(a => person([a.name, a.role].filter(Boolean).join(" · "), a.name_zh ? [a.name_zh, a.role_zh].filter(Boolean).join(" · ") : "", bios)).join("");
+  const render = f => {
+    const translated = language === "en" && english?.files?.[f];
+    const text = translated ? western(translated) : files[f];
+    const notice = language === "en" && !translated ? '<p class="translation-note" role="status">The English edition of this document is still being prepared. The complete original is preserved below.</p>' : "";
+    return notice + `<div lang="${language === "en" && translated ? SITE.language_tag : "zh-CN"}">${f === "selection.md" ? md(text) : accordion(text)}</div>`;
+  };
+  const lead = meta && meta.tagline_en ? `<div class="lead">${bi(meta.tagline_en, meta.tagline_zh)}</div>` : "";
+  document.getElementById("view").innerHTML = `
+    <a class="back" href="${c.date < today ? "#/archive" : "#/"}">← ${c.date < today ? t("回顾 · Archive") : t("全部场次 · All concerts")}</a>
+    <section class="hero">
+      <div class="when">${c.date.replaceAll("-", ".")} ${language === "en" ? WEEK_EN[d.getDay()] : WEEK[d.getDay()]} ${esc(c.time || "")}</div>
+      <h1>${bi(c.title, c.title_zh)}</h1>
+      ${lead}
+      ${c.series ? `<span class="pill"><span>${esc(c.series)}</span><span class="zh">${esc(c.series_zh || "")}</span></span>` : ""}
+      <div class="hero-actions">${spotify}${reviewStatus}<button class="check-btn discussion-link owner-discussion owner-only" id="single-discuss" ${ownerAuthenticated ? "" : `disabled title="${t("个人讨论入口，仅本人可用")}"`}>${t("和 ChatGPT 讨论")}</button></div>
+    </section>
+    <div class="layout">
+      <div>
+        <div class="label">${t("节目 · 演出顺序")}</div>
+        <ol class="prog">${programList(c)}</ol>
+        ${publishedWriting}
+        <div class="tabs">${tabs.map(([f, n], i) => `<button class="tab${i ? "" : " on"}" data-f="${esc(f)}">${esc(n)}</button>`).join("")}</div>
+        <article class="doc" id="doc">${tabs.length ? render(tabs[0][0]) : `<div class="empty">${t("本场节目与已发表文章已收录。")}</div>`}</article>
+      </div>
+      <aside>
+        <div class="box"><div class="label">${t("地点")}</div>${bi(c.venue, c.venue_zh, "plain")}</div>
+        <div class="box"><div class="label">${t("演出者")}</div>${people}</div>
+        ${talk ? `<div class="box"><div class="label">${t("演前讲座")} · ${esc(talk.time || "")}</div>${talk.speaker ? person(talk.speaker, talk.speaker_zh || "", bios) : ""}<div class="note">${esc(talk.venue || "")}${talk.venue_zh && language !== "en" ? "<br>" + esc(talk.venue_zh) : ""}</div></div>` : ""}
+        <div class="box"><div class="label">${t("我的音乐会流程")}</div><div class="stages">${workflow}</div><div class="note">${t("每场的准备资料，做好的都能在本页点开。")}</div></div>
+      </aside>
+    </div>`;
+  document.getElementById("single-discuss").onclick = () => startDiscussion([c.id]);
+  document.querySelectorAll(".tab").forEach(t => t.onclick = () => {
+    document.querySelectorAll(".tab").forEach(x => x.classList.toggle("on", x === t));
+    document.getElementById("doc").innerHTML = render(t.dataset.f);
+  });
+  window.scrollTo(0, 0);
+}
+
+function requireCollectionSelection(status) {
+  if (selectedConcertIds.size) return true;
+  if (status) status.textContent = t("请先勾选下方要讨论或写作的音乐会。");
+  const first = document.querySelector(".arch-select");
+  if (first) {
+    first.focus({preventScroll:true});
+    first.scrollIntoView({behavior:"smooth", block:"center"});
+  }
+  return false;
+}
+function startCollectionDiscussion() {
+  if (!ownerAuthenticated || !requireCollectionSelection(document.getElementById("collection-status"))) return;
+  startDiscussion([...selectedConcertIds]);
+  document.getElementById("collection-status").textContent = t("已准备好所选场次的续聊消息，在 {orchestra} 项目点发送即可继续。");
+}
+async function startCollectionWrite() {
+  const status = document.getElementById("collection-status"), ids = [...selectedConcertIds];
+  if (!status || !requireCollectionSelection(status)) return;
+  const button = document.getElementById("collection-write");
+  await dispatchAction("collection", ids, status, button);
+}
+
+function renderIndexState() {
+  const failed = indexState === "error", view = document.getElementById("view");
+  view.innerHTML = `<div class="empty" role="status" aria-live="polite"><p>${failed ? t("音乐会列表暂时无法加载，请检查网络后重试。") : t("正在加载音乐会列表…")}</p>${failed ? `<button class="check-btn" id="index-retry">${t("重试 · Retry")}</button>` : ""}</div>`;
+  if (failed) document.getElementById("index-retry").onclick = loadIndex;
+}
+async function loadIndex() {
+  if (indexState === "loading") return;
+  indexState = "loading";
+  footNext();
+  await route();
+  try {
+    const response = await fetch(INDEX, {cache:"no-store"});
+    if (!response.ok) throw new Error("Index request failed");
+    const index = await response.json();
+    if (!index || !Array.isArray(index.concerts)) throw new Error("Invalid concert index");
+    concerts = index.concerts;
+    articles = index.articles || [];
+    indexState = "ready";
+  } catch {
+    indexState = "error";
+  }
+  footNext();
+  await route();
+  if (indexState === "ready") checkOwnerSession();
+}
+async function route() {
+  document.getElementById("completion-note")?.remove();
+  if (location.hash === "#owner") {
+    history.replaceState(null, "", location.href.split("#")[0] + "#/");
+    await checkOwnerSession();
+    if (!ownerAuthenticated) openLogin(null);
+  }
+  const h = location.hash;
+  document.getElementById("nav-archive").classList.toggle("on", h.startsWith("#/archive"));
+  document.getElementById("nav-season").classList.toggle("on", !h.startsWith("#/archive") && !h.startsWith("#/c/"));
+  if (indexState !== "ready") { renderIndexState(); return; }
+  const m = h.match(/^#\/c\/(.+)$/);
+  if (m) await concert(decodeURIComponent(m[1]));
+  else if (h.startsWith("#/archive")) { archive(); window.scrollTo(0, 0); }
+  else { season(); window.scrollTo(0, 0); }
+}
+document.querySelector(".totop").onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
+updateChrome();
+document.querySelectorAll("button[data-language]").forEach(button => button.onclick = () => setLanguage(button.dataset.language));
+document.getElementById("login-form").addEventListener("submit", loginAndContinue);
+document.getElementById("login-cancel").onclick = cancelLogin;
+document.getElementById("login-dialog").addEventListener("cancel", cancelLogin);
+document.getElementById("owner-logout").onclick = logout;
+function footNext() {
+  const n = indexState === "ready" && concerts.find(c => c.date >= today), a = document.getElementById("foot-next");
+  a.closest("div").hidden = !n;
+  if (n) { a.href = "#/c/" + n.id; a.innerHTML = bi(language === "en" ? `${n.title} · ${n.date.replaceAll("-", ".")}` : n.title, `${n.date.replaceAll("-", ".")} ${n.title_zh || ""}`); }
+  document.getElementById("foot-copy").textContent = `© ${today.slice(0, 4)} ${dual(`${SITE.brand_zh ? `${SITE.brand_zh} · ` : ""}${SITE.site_title_zh}`, SITE.site_title)}`;
+}
+async function reloadIndexAndSeason() {
+  const index = await (await fetch(INDEX, {cache:"no-store"})).json();
+  concerts = index.concerts || [];
+  articles = index.articles || [];
+  footNext();
+  season();
+}
+window.addEventListener("hashchange", route);
+loadIndex();
+</script>
+</body>
+</html>

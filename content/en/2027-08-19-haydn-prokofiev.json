@@ -1,0 +1,519 @@
+{
+  "concert_id": "2027-08-19-haydn-prokofiev",
+  "files": {
+    "research.md": {
+      "source_sha256": "20f570d7db31619652e43bad2f83445963d5bd7e1572ad6d8632dd06aa174efa",
+      "blocks": [
+        {
+          "source_sha256": "185b234c403b21fc588c9db3e7cf8721cb3aa0dcb0dcf88041773e413d45fcdd",
+          "source": "## 1. 斯美塔那《沃尔塔瓦河》 · Smetana — The Moldau",
+          "text": "## 1. Smetana — The Moldau"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "c928962aea80aba91aeabd5f04bdaeefcc6b0dae59d5001d7f9006b4efe0e11b",
+          "source": "河流尚未出现，先有两股细小的水声。长笛在高处盘旋，单簧管从下方接近。它们汇合，渐渐有了方向，也有了重量。写下这些声音的贝德里赫·斯美塔那（Bedřich Smetana，１８２４—１８８４），当时已经完全失聪。",
+          "text": "Before the river appears, there are two tiny sounds of water. Flutes circle high above, clarinets approach from below. They join, gradually gaining direction and weight. Bedřich Smetana (1824–1884), who wrote these sounds, was already completely deaf."
+        },
+        {
+          "source_sha256": "80f6e1e06680752f5fc53215a3ac1092e1060ff9cd0979a4019b66d5e1eabbe0",
+          "source": "斯美塔那是捷克民族音乐的重要奠基者。他既是钢琴家、歌剧作曲家，也是指挥，曾在瑞典哥德堡工作，随后回到布拉格，参与建立以捷克语歌剧为中心的音乐生活。《被出卖的新娘》（The Bartered Bride）把乡村舞蹈的活力带上舞台；交响诗（symphonic poem）则让他能够用一支乐队描绘土地、历史与传说。[1]",
+          "text": "Smetana was a central founder of Czech national music. A pianist, opera composer and conductor, he worked in Gothenburg, Sweden, before returning to Prague to help establish a musical life centred on Czech-language opera. The Bartered Bride brought the vitality of village dancing to the stage; the symphonic poem enabled him to depict land, history and legend with an orchestra.[1]"
+        },
+        {
+          "source_sha256": "992d26b5e64b621b83920d749ccbdb92b030b23804b668a8473fca5ea9cca508",
+          "source": "１８７４年，五十岁的他正拥有成熟的音乐语言，身体却突然关上了通往声音的门。那年秋天，他的听力迅速恶化，最终完全丧失。《沃尔塔瓦河》诞生在这段骤然降临的寂静中：１１月２０日动笔，１２月８日完成，只用了十九天。[1][2]",
+          "text": "In 1874, fifty-year-old Smetana had a mature musical language when his body suddenly closed the door to sound. His hearing deteriorated rapidly that autumn and was ultimately lost entirely. The Moldau emerged in this sudden silence: begun on 20 November and finished on 8 December, in only nineteen days.[1][2]"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and compositional background"
+        },
+        {
+          "source_sha256": "d7b3b1891ea0091f9e18ab4dac80ea56c42731d074d7932cb8aa9bf274de218a",
+          "source": "十九世纪的波希米亚仍处于哈布斯堡帝国统治之下。捷克语、民族历史与本土艺术，成为人们重新认识自身身份的重要途径。斯美塔那的抱负，是让捷克音乐拥有自己的表达方式：舞蹈的节奏、语言的气息、故乡的记忆，都成为作品内部的血脉。[1]",
+          "text": "Nineteenth-century Bohemia remained under Habsburg rule. The Czech language, national history and local arts became important ways to rediscover identity. Smetana wanted Czech music to have its own means of expression: dance rhythms, the breath of language and memories of home became its inner lifeblood.[1]"
+        },
+        {
+          "source_sha256": "39b2345beec3bca35d34920ef4d372736a410c1bdcb71f4859cb059b1ae67fe9",
+          "source": "《沃尔塔瓦河》是六首交响诗组成的《我的祖国》（Má vlast）中的第二首。这个系列逐渐形成，将古堡、河流、乡野、传说与历史连接起来，最终题献给布拉格。１８７５年４月４日，《沃尔塔瓦河》在布拉格的若芬厅首演，由阿道夫·切赫（Adolf Čech）指挥。[3]",
+          "text": "The Moldau is the second of the six symphonic poems in Má vlast (My Country). The cycle gradually took shape, connecting castle, river, countryside, legend and history, and was ultimately dedicated to Prague. Adolf Čech conducted The Moldau’s premiere at Prague’s Žofín Hall on 4 April 1875.[3]"
+        },
+        {
+          "source_sha256": "7154c184e4f020e8d41484c141c3ee3efe144dff85b966e323378f280c333b61",
+          "source": "河水从森林中的两处源头出发，经过狩猎、乡村婚礼、月夜与险滩，流向布拉格。对当时的听众而言，这些景象带着熟悉的地名与生活气息；随着乐曲继续向前，一条真实的河流也逐渐成为共同记忆的载体。[4]",
+          "text": "The water starts from two forest springs, passes hunting, a village wedding, moonlight and rapids, and flows towards Prague. These scenes brought contemporary listeners familiar place names and everyday life; as the music advances, a real river gradually becomes a vessel for shared memory.[4]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "26ff0c30ea41b1c67ce85d494be8a9a3673450f83936b4ae8013688ddc1a0ee4",
+          "source": "《沃尔塔瓦河》的手稿以紫色墨水细致写成。纸上很少留下明显的涂改，却布满力度、演奏法和文字说明。一个已经听不见的人，仍然清楚地知道每一种声音应该怎样出现、怎样退去，甚至怎样与另一种声音交织。[2]",
+          "text": "The Moldau’s manuscript is carefully written in purple ink. Few obvious corrections mark the pages, yet they are filled with dynamics, articulation and written instructions. A man who could no longer hear still knew precisely how each sound should appear, withdraw and even intertwine with another.[2]"
+        },
+        {
+          "source_sha256": "4391ad94aa6ef54750388c06f1bde08d87f1364e39bcb438db67b31cbc59abf3",
+          "source": "八年后，１８８２年１１月５日，《我的祖国》六首交响诗首次完整上演，斯美塔那亲自来到现场。演出之后，他写信感谢切赫，说自己仿佛一段一段地听见了音乐，在心中几乎如同真实。他看见演奏者把自己内心的梦想变成了现实。[4]",
+          "text": "Eight years later, on 5 November 1882, all six poems of Má vlast were performed together for the first time, with Smetana present. Afterwards he wrote to thank Čech, saying he seemed to hear the music passage by passage, almost real within his mind. He saw the players make his inner dream a reality.[4]"
+        },
+        {
+          "source_sha256": "1a5176eca1d9b27776eb04ab68e68a70da4258a7afc30a062910f784ddc3e193",
+          "source": "这封信让作品结尾的壮阔多了一层感情。作曲家无法听见河水，却把它交给了别人的呼吸、手指与琴弓。后来，《我的祖国》在捷克历史的艰难时刻反复响起；１９９０年，流亡多年的拉斐尔·库贝利克（Rafael Kubelík）返回故乡，以这部作品开启布拉格之春音乐节。河流的旅程，也容纳了人的离开与归来。[4]",
+          "text": "The letter adds another feeling to the ending’s grandeur. Unable to hear the river, the composer entrusted it to others’ breath, fingers and bows. Má vlast later sounded repeatedly during difficult moments in Czech history; in 1990 Rafael Kubelík returned after years of exile and opened the Prague Spring festival with it. The river’s journey also makes room for human departure and return.[4]"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### The music and how to listen"
+        },
+        {
+          "source_sha256": "2e64f75a894ad1fcb222a1cc9df25910a0b5c6efe7a159a74293279551db7d94",
+          "source": "全曲连续展开，可以把它听成沿河而行的一组场景。最值得记住的是那条不断回来的河流主题：它让风景有所变化，也让旅程始终保持同一个方向。",
+          "text": "The work unfolds continuously, like a sequence of scenes encountered along the river. Remember above all the returning river theme: landscapes change around it while the journey retains one direction."
+        },
+        {
+          "source_sha256": "2355c4a1ea60c8abf43a788fc430ece5e16c69a019852160b47b2b9c76491d19",
+          "source": "**“两处源头”与河流主题。** 开头的长笛奏出细密流动的音型，随后单簧管加入，竖琴和弦乐的拨奏（pizzicato）点亮水面的闪光。声音最初轻巧、分散，直到小提琴、双簧管与巴松唱出宽阔的旋律，水流才仿佛汇成一条真正的河。[5]",
+          "text": "**“Two springs” and the river theme.** The opening flutes play finely flowing figures before clarinets join; harp and pizzicato strings illuminate flashes on the surface. At first the sound is light and scattered; only when violins, oboes and bassoons sing a broad melody does the water seem to unite into a real river.[5]"
+        },
+        {
+          "source_sha256": "c6a3ad60d92c61035b0391d30fe4615cf99e1799203f609528cecb287c6086ce",
+          "source": "这条旋律起初处于Ｅ小调（E minor），带着柔和的忧伤。六八拍的摇曳让它有一种自然的起伏：旋律在上方歌唱，细碎的流动仍在下面继续。听的时候，可以同时留意这两层声音——河面的宽阔与水流内部的活动。[6]",
+          "text": "The tune begins in E minor with gentle sadness. The sway of 6/8 gives it natural undulation: melody sings above while small-scale flow continues underneath. Hear both layers at once—the broad surface and the activity within the current.[6]"
+        },
+        {
+          "source_sha256": "797bd9ad89e8a656fdc3cc23bcb0358cc67a7d1504f632b0dac965a775859871",
+          "source": "**“森林狩猎”与“乡村婚礼”。** 圆号和小号的号角声从林间传来；随后，音乐转入波尔卡（polka）的舞步。河流经过有人生活的地方：猎人的呼喊、婚礼的欢庆，都进入了它的旅程。留意两种节奏的区别，前者向远处发出召唤，后者让身体靠近地面，踏出轻快的步子。[5][6]",
+          "text": "**“Forest hunt” and “Village wedding”.** Horn and trumpet calls sound from the woods, before the music turns to polka steps. The river passes inhabited places: hunters’ cries and wedding celebrations enter its journey. Notice the different rhythms: one calls into the distance; the other draws the body earthwards into light steps.[5][6]"
+        },
+        {
+          "source_sha256": "40bc9c534758d0ce57ed9b9aa4f8420668dccad32c1cbba1444e1f0188495fb3",
+          "source": "**“月光下水仙女的舞蹈”。** 这里的空间忽然打开。高音区加弱音器的弦乐铺出柔亮的长线，木管细小的运动与竖琴的点染，使水面像蒙上一层薄雾。白天清晰的景物退去，留下悬浮的光与影。这一段尤其适合听音色：声音怎样变轻，怎样在几乎没有重量的地方继续流动。[5]",
+          "text": "**“Dance of the water nymphs in moonlight”.** Space suddenly opens. High muted strings lay out softly luminous long lines; tiny woodwind movements and harp touches veil the water in mist. Daylight’s clear objects recede into suspended light and shadow. Listen especially to timbre: how sound becomes lighter and keeps flowing almost weightlessly.[5]"
+        },
+        {
+          "source_sha256": "5d4ad851b82dcf484e76f363838e55be36cb27ab92029b1b3043d602e41706b1",
+          "source": "**“圣约翰急流”与“流向布拉格”。** 河流主题重现之后，音乐卷入险滩。铜管与打击乐增添冲力，原先圆润的流动变得翻腾、激烈。越过急流，同一条主题转为Ｅ大调（E major），展开得更宽，仿佛河岸终于向两边退让。[6]",
+          "text": "**“St John’s Rapids” and “Flowing towards Prague”.** After the river theme returns, the music plunges into rapids. Brass and percussion add thrust, and rounded flow becomes turbulent and fierce. Beyond the rapids, the same theme turns to E major and broadens, as though the banks finally give way on both sides.[6]"
+        },
+        {
+          "source_sha256": "d776744c777999f895dcc036130744863cd0518ab08f94903c7e932b88e7a7a2",
+          "source": "临近结尾，乐队奏出《高堡》（Vyšehrad）的主题，那是《我的祖国》第一首交响诗中的古堡标记。听众沿河而行，终于看见布拉格的历史从岸边升起。水流渐渐远去，最后两个有力的和弦，为这次凝望落下句点。[5][6]",
+          "text": "Near the end, the orchestra plays the Vyšehrad theme, the castle motif from Má vlast’s first symphonic poem. Following the river, we finally see Prague’s history rise from the bank. The current gradually recedes, and two forceful final chords put a full stop to this contemplation.[5][6]"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "953a1e6ae1e21777524dcd3aa923daa34f7b9b389d53f45d2b7a300cafb401d4",
+          "source": "在２０２７年８月１９日的 Classic Series 音乐会中，《沃尔塔瓦河》首先响起，由 Katharina Wincor 指挥奥克兰爱乐乐团（Auckland Philharmonia）。[7]",
+          "text": "The Moldau opens the Classic Series concert on 19 August 2027, with Katharina Wincor conducting the Auckland Philharmonia.[7]"
+        },
+        {
+          "source_sha256": "c60973b543889cf8702364554041361fbe798bbe13ec743fbfe3886cfeaa61b2",
+          "source": "它为整晚打开了一条亲近音乐的道路：先跟随声音看见景象，再留意同一条旋律怎样在不同环境中改变。这样的聆听会延续到后面的海顿与普罗科菲耶夫——熟悉的材料再次出现时，已经带上新的情绪与意义。",
+          "text": "It opens an approachable path through the evening: first follow sounds into images, then hear the same tune change in different surroundings. This listening continues through Haydn and Prokofiev, where familiar material returns carrying new feelings and meaning."
+        },
+        {
+          "source_sha256": "ed342a8a3b7eb7d098f03d7d2565541201af5822dc1d09398beb6b64cc2ce4b3",
+          "source": "## 2. 海顿《第八十交响曲》 · Haydn — Symphony No.80",
+          "text": "## 2. Haydn — Symphony No. 80"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "0fc65df5da1bba4c11ace1dfca07da8c88af97ce5ba0a17c4f5825f1fc305c10",
+          "source": "第一声响起，海顿已经把听众带进一场风暴。弦乐急促颤动，旋律带着强硬的棱角向前推进。可就在严肃的表情似乎要固定下来时，一支轻巧的乡村舞曲走了进来。[11]",
+          "text": "With the first sound, Haydn has already brought us into a storm. Strings tremble urgently and the melody thrusts forwards with hard edges. Yet just as the serious expression seems fixed, a light country dance enters.[11]"
+        },
+        {
+          "source_sha256": "a1eeabdc9a10225af58d31b4dd3bcfad3a81fe9a2ad0d43ef9683482a6fcc9b1",
+          "source": "约瑟夫·海顿（Joseph Haydn，１７３２—１８０９）擅长这样的转身。他让一个很小的音乐念头生长、变形，成为整段音乐的动力，也让听众对下一步的期待成为作品的一部分。交响曲与弦乐四重奏在他手中，逐渐拥有精密而富于戏剧性的表达能力。[8]",
+          "text": "Joseph Haydn (1732–1809) excelled at such turns. A tiny musical thought grows and transforms into a whole passage’s driving force; listeners’ expectations become part of the work. In his hands, symphonies and string quartets gradually gained precise, dramatically expressive capacities.[8]"
+        },
+        {
+          "source_sha256": "66123ad13c4d3c535a16279cb16a578fc8422d29dfb9fa1430f5d1ddbf979222",
+          "source": "写作《第八十交响曲》的１７８４年，海顿五十二岁，已在埃斯特哈齐（Esterházy）家族服务二十多年。他的日常工作包括指挥、排练、安排歌剧演出，也包括不断创作新的音乐。长期的剧院经验，使他深知怎样建立紧张、改变气氛，以及让一次突然的停顿产生作用。[8][9]",
+          "text": "In 1784, when he wrote Symphony No. 80, Haydn was fifty-two and had served the Esterházy family for over twenty years. Daily duties included conducting, rehearsing, organising operas and continually composing new music. Long theatrical experience taught him how to build tension, change atmosphere and make a sudden pause count.[8][9]"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and compositional background"
+        },
+        {
+          "source_sha256": "88e8ded4029b7c561b4b2f25cdce6fe0f6f87112c5e8a00864ce3675a343b83f",
+          "source": "宫廷之外，海顿的音乐已经走向更大的世界。１７７９年的新雇佣合同为他向国际市场出售作品打开了空间；出版商将他的音乐送往不同城市，越来越多听众通过印刷乐谱认识他。[11]",
+          "text": "Beyond the court, Haydn’s music was reaching a wider world. His new 1779 contract opened opportunities to sell works internationally; publishers sent the music to different cities, where growing audiences encountered him through printed scores.[11]"
+        },
+        {
+          "source_sha256": "bc06620c05ca08ff50a09d7af368e861b4283f77a301443fdf71aa0e717e97d5",
+          "source": "《第八十交响曲》与第七十九、第八十一交响曲属于同一组作品，面向维也纳、巴黎和伦敦的出版网络。成组出版既符合市场习惯，也给海顿机会安排不同调性与性格：这组作品中，《第八十交响曲》以Ｄ小调的阴影开始，拥有格外鲜明的戏剧张力。[9]",
+          "text": "Symphonies 79, 80 and 81 belong to one group aimed at publishing networks in Vienna, Paris and London. Group publication met market habits while letting Haydn arrange contrasting keys and personalities. Within this set, the Eightieth begins in D minor’s shadow with particularly vivid dramatic tension.[9]"
+        },
+        {
+          "source_sha256": "be46540a3f6c075e83b45b1b81df872c8057d8d17cb99c715fbac35ff1ebc613",
+          "source": "同一年，他的歌剧《阿尔米达》（Armida）在埃斯特哈齐宫廷上演。交响曲中那些骤然改变的情绪、近乎歌唱的慢乐章，与他每天接触的舞台世界形成了意味深长的联系。[8]",
+          "text": "The same year, his opera Armida was staged at the Esterházy court. The symphony’s sudden emotional changes and almost vocal slow movement form meaningful connections with his everyday theatre world.[8]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "4273bae586dfd3b30286311c9d01a612458aa267deae94923750c3a8e08b7fb0",
+          "source": "晚年的海顿向传记作者格奥尔格·奥古斯特·格里辛格（Georg August Griesinger）回忆宫廷生活时，特别提到自己能够带着乐队做实验。他可以观察什么会打动听众，什么会削弱效果，再修改、删减，或者冒一点险。相对隔绝的环境，也使他能够坚持自己的判断。他说，自己因此不得不变得独创。[10]",
+          "text": "In old age, recalling court life to biographer Georg August Griesinger, Haydn especially mentioned being able to experiment with the orchestra. He could observe what moved listeners or weakened an effect, then revise, cut or take a risk. Relative isolation also allowed him to trust his judgement: he said it forced him to become original.[10]"
+        },
+        {
+          "source_sha256": "7647808a63b07338c7a598728babf317bbd7b49cb02fe216f4a1b4bf3d3fa98d",
+          "source": "这段回忆很适合带进《第八十交响曲》。海顿仿佛始终在听众身旁，留意我们什么时候认定了音乐的方向，再轻轻挪动路标。听懂他的幽默，需要的往往是一点记忆：记住刚才的气氛，才会感到此刻的转变有多大胆。",
+          "text": "Bring that memory into the Eightieth. Haydn seems beside us, noticing when we decide where the music is going, then gently shifting the signposts. Understanding his humour often takes only memory: recalling the previous mood lets us feel how bold the present change is."
+        },
+        {
+          "source_sha256": "78f51a161af79d2534e224dbcd0f6e51579ce33d4138ca28aa6342bb5bf22c49",
+          "source": "演奏者也能改变这些转折的表情。乐评家克里斯托弗·豪威尔（Christopher Howell）比较历史录音时指出，安塔尔·多拉蒂（Antal Doráti）让作品显得明亮、优雅；恩斯特·梅尔岑多费尔（Ernst Märzendorfer）则更突出它的冲击力与冒险精神。同一份乐谱，能够显露出相当不同的海顿。[12]",
+          "text": "Performers can change the expression of these turns too. Comparing historical recordings, critic Christopher Howell notes that Antal Doráti makes the work bright and elegant, while Ernst Märzendorfer emphasises impact and daring. One score can reveal quite different Haydns.[12]"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### The music and how to listen"
+        },
+        {
+          "source_sha256": "37c43729aafe7ad47fdad65fc7522880b8426ce9b14b97134c53a46ed61dedac",
+          "source": "乐队由长笛、成对的双簧管、巴松、圆号与弦乐构成。声部清晰，细节容易进入耳中；一个重音、一段低音的移动，甚至几拍沉默，都能改变音乐的重心。[9]",
+          "text": "The orchestra comprises flute, pairs of oboes, bassoons and horns, and strings. Parts are clear and details readily audible; an accent, a moving bass or even a few silent beats can change the music’s centre of gravity.[9]"
+        },
+        {
+          "source_sha256": "f5742e15f1ac55a88a8a3f3d06e4fd373d993d63fc59abbe1bbe81c188dbf265",
+          "source": "**第一乐章，富于精神的快板（Allegro spiritoso）。** 开头直接进入Ｄ小调，弦乐震音（tremolo）托着强烈的旋律，像一场已经进行到半途的争论。请留意呈示部临近结尾的变化：长笛与小提琴唱出轻快的连德勒舞曲（Ländler），低音改用拨奏，先前的紧张忽然松开。[11]",
+          "text": "**First movement, Allegro spiritoso.** It plunges straight into D minor, string tremolo supporting a forceful melody like an argument already halfway underway. Notice the change near the exposition’s end: flute and violins sing a light Ländler, the bass switches to pizzicato, and the earlier tension suddenly relaxes.[11]"
+        },
+        {
+          "source_sha256": "3c925e7d96f8163de9e203c8798341fd94e523e426e461abecb7341213fe99ff",
+          "source": "这支舞曲会在后面的发展中继续出现，成为有分量的角色。展开部开头还有两小节全乐队休止；音乐停下来，刚刚听过的两种性格便在记忆中互相打量。此后，海顿让它们经过不同调性，再重新相遇。[11]",
+          "text": "This dance keeps appearing in the later development, becoming a substantial character. The development begins with two bars of full-orchestra rest; music stops, leaving the two personalities to appraise each other in memory. Haydn then takes them through different keys before reuniting them.[11]"
+        },
+        {
+          "source_sha256": "5815f3b22f4161cd1bdb878ecf1a6d72005d468eb6948200a36231b677e80a2d",
+          "source": "聆听这一乐章，可以抓住一个很具体的问题：每次舞曲回来，风暴是否已经改变了它？同样的轻快，第一次像意外，后来可能像坚持，也可能像一种从容的回答。",
+          "text": "Follow one concrete question: has the storm changed the dance each time it returns? The same lightness may first seem a surprise, later persistence or a composed answer."
+        },
+        {
+          "source_sha256": "5480bc0be17938dd5fc7f07c8f03706ae8b337a3b58129926088bb2d4b85e979",
+          "source": "**第二乐章，柔板（Adagio）。** 音乐转入温暖的降Ｂ大调，旋律舒展，带着细致装饰。这里值得听的是呼吸的长度：一句旋律怎样走向高处，怎样缓缓落下，伴奏又怎样支持它。随着力度增强、附点节奏出现，平静中也会显出更有棱角的动作。[11][12]",
+          "text": "**Second movement, Adagio.** Warm B flat major brings an expansive melody with delicate ornament. Hear the length of its breath: how a phrase rises and slowly settles, and how the accompaniment supports it. As dynamics increase and dotted rhythms appear, more angular gestures emerge within the calm.[11][12]"
+        },
+        {
+          "source_sha256": "11a0151ade92a184969d185a3c77c3d2383b278c2d8eae0e17d2b5fa8b9d8f80",
+          "source": "**第三乐章，小步舞曲（Menuetto）与中段（Trio）。** Ｄ小调再次出现，舞步结实、有力。开头还呼应第一乐章的三音动机（motif），使两个乐章在暗处相连。中段转为Ｄ大调，双簧管、圆号与小提琴共同呈现较为简朴的旋律，光线柔和下来。[11]",
+          "text": "**Third movement, Menuetto and Trio.** D minor returns with sturdy, forceful steps. The opening echoes the first movement’s three-note motif, connecting the movements in the shadows. The Trio turns to D major, with oboe, horns and violins sharing a simpler melody as the light softens.[11]"
+        },
+        {
+          "source_sha256": "7f2ab3160ca374f7e92063dc865df5e85690069b9d0274048b0b99fd13568e5c",
+          "source": "**第四乐章，急板（Presto）。** 这是全曲最值得用身体感受的地方。开头听起来好像容易数拍，直到其他声部加入，才发现先前认作落脚点的位置，实际处在弱拍上。切分节奏（syncopation）让重心不断偏移，音乐像一边奔跑，一边把地面悄悄移开。[9][11]",
+          "text": "**Fourth movement, Presto.** This is the place to feel the music physically. The opening seems easy to count until other parts enter, revealing that the points we took as landing places are actually weak beats. Syncopation keeps shifting the balance, as though the music runs while quietly moving the ground away.[9][11]"
+        },
+        {
+          "source_sha256": "8e5bc043f48113514611d285f5b00b2bf0197507fd25a3682f7a52a0be6a3ec4",
+          "source": "先顺着它自然地听，等乐队揭示真正的节拍位置，再感受脚下突然一空的瞬间。海顿把Ｄ大调的明亮与这种持续失衡结合起来，使终曲既有欢欣，也始终保持警觉。",
+          "text": "Listen naturally at first; when the orchestra reveals the true beat positions, feel the ground suddenly vanish underfoot. Haydn combines D major brightness with continual imbalance, making the finale joyful and alert at once."
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "18c70a2e168521cea504cba8b55fe3446d46a0fecc3e3cd9a692c6066aaa324e",
+          "source": "夹在《沃尔塔瓦河》与《交响协奏曲》之间，海顿让整晚的聆听尺度发生变化。河流中的宏大景象暂时收起，注意力转向一句旋律、一次重音与声部之间的微小动作。",
+          "text": "Between The Moldau and Sinfonia concertante, Haydn changes the evening’s scale of listening. The river’s grand vistas temporarily fold away, and attention turns to one phrase, one accent and small interactions among parts."
+        },
+        {
+          "source_sha256": "c1b3fa9ca936e121255d609d01ede51d1b77e139ac13d38f240c5bf9e9dbe1f8",
+          "source": "它也让普罗科菲耶夫的到来变得更有意味：听过海顿怎样改变节拍与情绪的预期，再遇见二十世纪音乐中的尖锐转折，耳朵已经学会等待那些出人意料的下一步。",
+          "text": "This makes Prokofiev’s arrival more meaningful too. Having heard Haydn change expectations of beat and mood, the ear has learned to await unexpected next steps when it meets twentieth-century music’s sharp turns."
+        },
+        {
+          "source_sha256": "8544c2742209264d2705fc327914e1b1b8fb8947ecc27be32d2cbf3338485596",
+          "source": "## 3. 普罗科菲耶夫《交响协奏曲》 · Prokofiev — Sinfonia concertante",
+          "text": "## 3. Prokofiev — Sinfonia concertante"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "0d517a54b4e196112410d78cb2bda275823021f6efa8632b3266fb2754b5dde8",
+          "source": "大提琴可以温柔得像一个人的低声诉说，也可以突然绷紧，变得锋利、急迫。在谢尔盖·普罗科菲耶夫（Sergei Prokofiev，１８９１—１９５３）的音乐里，这两种声音常常紧挨着出现：歌唱尚未结束，脚下的和声已经转向陌生之处。",
+          "text": "The cello can be as tender as a person speaking softly, then suddenly tighten into something sharp and urgent. In Sergei Prokofiev’s (1891–1953) music these voices often stand close together: before the song finishes, the harmony beneath has turned towards unfamiliar ground."
+        },
+        {
+          "source_sha256": "68d08417646f602e1f50a823dc7366c86eda1501831619e552cb9d09ba349134",
+          "source": "普罗科菲耶夫出生于今天乌克兰境内，曾在俄罗斯、美国与西欧生活和工作，１９３６年将家庭迁回莫斯科。他写过《罗密欧与朱丽叶》（Romeo and Juliet）的爱情与悲剧，也写过《彼得与狼》（Peter and the Wolf）那样鲜活的音乐故事；尖锐的节奏、出人意料的和声与清晰的旋律，始终共同构成他的语言。[13]",
+          "text": "Born in what is now Ukraine, Prokofiev lived and worked in Russia, the United States and Western Europe, moving his family back to Moscow in 1936. He wrote the love and tragedy of Romeo and Juliet and vivid musical stories such as Peter and the Wolf. Sharp rhythms, unexpected harmony and clear melodies jointly form his language.[13]"
+        },
+        {
+          "source_sha256": "593b553a0e540b77444a4e32b3cc1cd1cac2f1a0b0c8456380048da51a6c4d53",
+          "source": "《交响协奏曲》主要完成于１９５０—１９５２年，是他的晚年作品。当时他健康衰弱，又承受着１９４８年苏联批判“形式主义”（formalism）之后的压力。在这样的处境中，他仍写出一部对独奏家要求极高、情绪变化强烈的作品。[13][18]",
+          "text": "Sinfonia concertante was mainly composed in 1950–1952, late in his life. His health was weak, and he faced pressure after the Soviet condemnation of “formalism” in 1948. Even in these circumstances, he wrote a work of extreme solo demands and intense emotional shifts.[13][18]"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and compositional background"
+        },
+        {
+          "source_sha256": "7ca6dc51bf4facfd89858872b3ceb479a1c58798fe8f706b7db45d7af6bb82da",
+          "source": "这首作品有一个漫长的前身：Ｅ小调《第一大提琴协奏曲》，作品５８，完成于１９３８年。它在莫斯科首演时遭遇冷淡的接受，随后沉寂下来。直到１９４７年，二十岁的姆斯季斯拉夫·罗斯特罗波维奇（Mstislav Rostropovich）重新演奏它，普罗科菲耶夫才从这个年轻人的声音中，听见旧作品仍然蕴藏的可能。[14][16]",
+          "text": "The work has a long predecessor: the First Cello Concerto in E minor, Op. 58, completed in 1938. Coldly received at its Moscow premiere, it fell quiet. Only when twenty-year-old Mstislav Rostropovich revived it in 1947 did Prokofiev hear the old work’s remaining possibilities in this young man’s sound.[14][16]"
+        },
+        {
+          "source_sha256": "479b52bbcf2ac80e5c4062587393d49d694fa906491dfa64f36b6c7c78b7ce30",
+          "source": "两人的合作带来了大规模改写。音乐得到扩展，独奏声部更为大胆，乐队也拥有更强的独立性。１９５２年２月１８日，罗斯特罗波维奇在莫斯科演奏改写后的作品，由钢琴家斯维亚托斯拉夫·里赫特（Sviatoslav Richter）指挥；当时它仍称《第二大提琴协奏曲》。普罗科菲耶夫随后继续修订，并改用《交响协奏曲》的标题。[16][18]",
+          "text": "Their collaboration brought extensive rewriting. The music expanded, the solo became bolder, and the orchestra more independent. Rostropovich played the revised work in Moscow on 18 February 1952, with pianist Sviatoslav Richter conducting; it was still called the Second Cello Concerto. Prokofiev continued revising it and adopted the title Sinfonia concertante.[16][18]"
+        },
+        {
+          "source_sha256": "2ee47634ad4478fcceea6441c4c9d453b6250d5dda875e197a4962e7ef94dda0",
+          "source": "本场的 Sinfonia concertante 是作品１２５。它保留着早年协奏曲的材料，却已经形成新的比例、音响与戏剧力度。普罗科菲耶夫没有活到亲耳听见最终定稿的演出。[14][16]",
+          "text": "This concert’s Sinfonia concertante is Op. 125. It retains material from the earlier concerto but has new proportions, sound and dramatic force. Prokofiev did not live to hear its final version performed.[14][16]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "d4b2e30386a6cc56ecbd141ebe96bae418a0a9a5818527bb9129aeb1f7c0802b",
+          "source": "关于罗斯特罗波维奇的贡献，最有意思的说明来自他本人。他回忆，普罗科菲耶夫听完旧协奏曲后，认为里面有好材料，却不喜欢它的形状，于是邀请他参与修改。年轻的大提琴家兴奋得几乎像飘着离开音乐厅。[17]",
+          "text": "The most interesting account of Rostropovich’s contribution comes from him. He recalled that, after hearing the old concerto, Prokofiev thought it had good material but disliked its shape, and invited him to help revise it. The young cellist was so excited he almost floated out of the hall.[17]"
+        },
+        {
+          "source_sha256": "189fe8684c3bbcd2c747dacc667002cf64b99d685e03067b2c4f6b961607aa70",
+          "source": "他的帮助主要涉及大提琴演奏的实际可能。研究者西蒙·莫里森（Simon Morrison）根据手稿指出，普罗科菲耶夫仍独立构思大量音乐，再把草稿交给罗斯特罗波维奇作技术修整。这段合作让作曲家的想象，遇见了一双能够把它实现的手。[15]",
+          "text": "His help mainly concerned practical cello possibilities. Scholar Simon Morrison, drawing on the manuscripts, notes that Prokofiev still conceived much music independently, then gave Rostropovich drafts for technical adjustment. The collaboration brought the composer’s imagination together with hands able to realise it.[15]"
+        },
+        {
+          "source_sha256": "d0c692daeb0143140c2a65cbdd571594b2a2d2339fd297cba65dc8864eaa7b64",
+          "source": "还有一个细节，可以直接用在现场聆听。罗斯特罗波维奇记得，普罗科菲耶夫曾抱怨钢琴盖住了大提琴低音区的快速音符。后来写到《交响协奏曲》第二乐章开头类似的低音快速段落时，他特意让乐队留出空间，使那些音符能够清楚传来。[17]",
+          "text": "One detail applies directly to live listening. Rostropovich remembered Prokofiev complaining that piano covered rapid notes in the cello’s low register. Later, for similar rapid low solo writing at the start of Sinfonia concertante’s second movement, he deliberately left orchestral space so those notes could be heard clearly.[17]"
+        },
+        {
+          "source_sha256": "ae9f525cca96057f08320ddc5f21f188e544e010d007fbd8c1dc3932dfac2472",
+          "source": "于是，所谓高难度也有了具体的意义：每一个快速音符都应该成为听得见的音乐。",
+          "text": "Extreme difficulty thus has a concrete meaning: every rapid note should become audible music."
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### The music and how to listen"
+        },
+        {
+          "source_sha256": "03d8e9dc1bbf76cc6a466f821249d374c9a5a9707e363b14b52de2a414daa817",
+          "source": "全曲有三个乐章，速度布局颇特别：先从行板开始，中央是漫长而激烈的快板，最后以变奏逐渐积聚力量。独奏与乐队共同推动剧情，大提琴有时站在前景，有时被卷入整个音响之中。[16][18]",
+          "text": "The three-movement tempo plan is unusual: an opening Andante, a long, intense central Allegro, and a finale gradually building strength through variations. Soloist and orchestra jointly drive the drama, with the cello now prominent, now swept into the entire sound.[16][18]"
+        },
+        {
+          "source_sha256": "d67a436bddf056592801586ab32bd6dece2b363831afcff73d12d45897ab98f3",
+          "source": "**第一乐章，行板（Andante）。** 开头的四音伴奏音型反复推进，大提琴在它上方展开旋律。这个音型还与《罗密欧与朱丽叶》中朱丽叶服下药剂的场景相联系，为平稳的步伐添了一层幽暗的联想。[14]",
+          "text": "**First movement, Andante.** A four-note accompaniment figure repeatedly advances, and the cello unfolds its melody above. The figure is also linked to the scene of Juliet taking the potion in Romeo and Juliet, adding a dark association to its steady tread.[14]"
+        },
+        {
+          "source_sha256": "41a4525d9d2cdce5d81ee913082359ec6bb49429929062951228e74a581bf68e",
+          "source": "旋律起初容易亲近，随后渐渐走向意想不到的音程与和声。可以留意乐队的规律步伐与独奏的长线怎样相处：一个保持前进，另一个伸展、犹疑、回望。后面较安静的下行主题，又让音乐出现透明而略带寒意的光泽。[14][16]",
+          "text": "Initially approachable, the melody gradually reaches unexpected intervals and harmonies. Hear how the orchestra’s regular steps coexist with the solo’s long line: one moves steadily forwards while the other stretches, hesitates and looks back. A later, quieter descending theme lends a transparent, slightly chilly gleam.[14][16]"
+        },
+        {
+          "source_sha256": "e9631065c31869fdb7c5693cee02ed5d7406dfbe9ad9afe335a38a165bfeab02",
+          "source": "**第二乐章，准确而坚定的快板（Allegro giusto）。** 这是全曲的重心。开头快速的低音区独奏清晰裸露，随后音乐进入更激烈的运动。大提琴不断跨越音区，节奏紧迫，乐队的回应也更坚硬。[17][18]",
+          "text": "**Second movement, Allegro giusto.** This is the work’s centre of gravity. The rapid low-register solo at the start is clearly exposed, before motion becomes more intense. The cello continually crosses registers, rhythms are urgent, and orchestral answers harder.[17][18]"
+        },
+        {
+          "source_sha256": "d78d3df995b1b4c6fbe36bb8062eee1be181e1905d6e9d6a6ea74614c948bdf5",
+          "source": "但其中有一条极为宽广的歌唱旋律。它展开时，前面的急迫仿佛忽然获得了更深的内心。聆听时可以记住这条旋律的呼吸，再留意它怎样置身于周围锋利的节奏中。[18]",
+          "text": "Yet an exceptionally broad singing melody lies within. As it unfolds, the earlier urgency seems suddenly to acquire deeper interiority. Remember its breathing, then notice its place among the surrounding sharp rhythms.[18]"
+        },
+        {
+          "source_sha256": "d5c51320483bf5a6a398e16e70bb0b06fd24de0bc30e4283d1d384796c460e8e",
+          "source": "乐章中部的华彩乐段（cadenza）让大提琴独自承担巨大的张力。罗斯特罗波维奇特别说明，这段音乐由普罗科菲耶夫写成。独奏在这里既要维持线条，又要让多重音响与快速运动清楚成形；乐队重新进入之后，个人的声音再次汇入集体的冲力。[17][18]",
+          "text": "The central cadenza makes the cello carry enormous tension alone. Rostropovich specifically stated that Prokofiev wrote it. The solo must maintain its line while clearly shaping multiple sounds and rapid motion; when the orchestra re-enters, the individual voice rejoins collective force.[17][18]"
+        },
+        {
+          "source_sha256": "7adc7bfdc219aa4766a74ab3a8815214730a3fda7113396578242558949696fe",
+          "source": "**第三乐章，流动的行板（Andante con moto）。** 终曲以歌唱性主题出发，通过变奏（variation）逐步改变它的面貌。留意配器的变化：巴松的小进行曲、钟琴般明亮的钢片琴（celesta），以及低铜管的厚重声音，让同一场旅程不断更换光线。[16]",
+          "text": "**Third movement, Andante con moto.** A singing theme starts the finale and gradually changes appearance through variation. Notice changing orchestration: a little bassoon march, a glockenspiel-like bright celesta and heavy low brass continually alter the light on the same journey.[16]"
+        },
+        {
+          "source_sha256": "7f653664096beed89ad3d47c5bee162975afdd4dc30efb5ebed5cdd45e5c7c42",
+          "source": "随着速度与力量增加，大提琴被推向越来越高的音区。最后的紧张来自这种双向运动：乐队的重量不断积累，独奏却向高处攀升。直到结尾，声音仍带着鲜明的生命力，仿佛长久压抑之后，终于找到一条能够继续前行的路。[14][16]",
+          "text": "With increasing speed and force, the cello is pushed ever higher. Final tension comes from this two-way motion: orchestral weight accumulates while the solo climbs. Sound remains vividly alive to the end, as though prolonged suppression has finally given way to a path onwards.[14][16]"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "f410c21d9570755c70c469a0dddc11376b8760f2da57037dae7d566db8c033ec",
+          "source": "本场由 Jean-Guihen Queyras 担任大提琴独奏，也是他的新西兰首秀。[7]",
+          "text": "Jean-Guihen Queyras is the cello soloist, making his New Zealand debut.[7]"
+        },
+        {
+          "source_sha256": "7135ebfee50eab76daff1a8c817f437586735325ab5b1699d0679816633104dc",
+          "source": "Queyras 长期与皮埃尔·布列兹（Pierre Boulez）合作，重视清晰的音色与作品内部的关系。他在访谈中也说，演奏普罗科菲耶夫时，罗斯特罗波维奇的传统是一份绕不开的遗产。[19][21]",
+          "text": "Queyras worked with Pierre Boulez for many years and values clear timbre and internal relationships. In interview he has also described the Rostropovich tradition as an inescapable inheritance when playing Prokofiev.[19][21]"
+        },
+        {
+          "source_sha256": "0b972c2ebdaef839e74d96fea3829a39000d3bf888e11f47eb922b812203bf12",
+          "source": "这使本场最值得期待的地方落在两个同时发生的动作上：听见大提琴怎样穿过复杂、尖锐的音响，也听见它怎样始终保存歌唱。经历斯美塔那的河流与海顿的转折之后，整晚最后来到一个人的声音面前——它与庞大的乐队相遇，仍然清楚、鲜活，充满变化。",
+          "text": "This focuses anticipation on two simultaneous actions: hearing the cello pass through complex, sharp sounds while retaining its singing. After Smetana’s river and Haydn’s turns, the evening finally arrives before an individual voice—meeting a huge orchestra, yet remaining clear, alive and full of change."
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "ff581de022e0f075583d59d451c990ddb6011c51c118e334bc99f561bfe7d5cf",
+          "source": "1. John Clapham：Bedřich Smetana — [https://is.muni.cz/el/cus/podzim2012/CZS33/um/5_2_-Clapham-Smetana.pdf](https://is.muni.cz/el/cus/podzim2012/CZS33/um/5_2_-Clapham-Smetana.pdf)\n2. Bärenreiter：“Vltava”（The Moldau），手稿影印版介绍 — [https://emag.baerenreiter.com/en/news-en/vltava-the-moldau/](https://emag.baerenreiter.com/en/news-en/vltava-the-moldau/)\n3. 捷克国家博物馆：My Country，斯美塔那作品目录 — [https://bedrichsmetana.nm.cz/en/work/detail/my-country/133](https://bedrichsmetana.nm.cz/en/work/detail/my-country/133)\n4. 布拉格之春音乐节：Opening Concert，Hana Ehlová 导赏与斯美塔那书信 — [https://s3.eu-central-1.amazonaws.com/czechcentres.cz/belgrade/downloads/prague-spring-opening-concert-programme-brochure.pdf](https://s3.eu-central-1.amazonaws.com/czechcentres.cz/belgrade/downloads/prague-spring-opening-concert-programme-brochure.pdf)\n5. Brevard Philharmonic：The Moldau，Jane Vial Jaffe 导赏 — [https://brevardphilharmonic.org/bp-concert-archive/two-guitars-from-brazil/](https://brevardphilharmonic.org/bp-concert-archive/two-guitars-from-brazil/)\n6. 西澳交响乐团：Symphonic Stories，Anthony Cane《沃尔塔瓦河》导赏 — [https://www.waso.com.au/files/resources/WASO_Symphonic_Stories_A5_28pp_Program_WEB.pdf](https://www.waso.com.au/files/resources/WASO_Symphonic_Stories_A5_28pp_Program_WEB.pdf)\n7. Auckland Philharmonia：Haydn & Prokofiev，演出日期、阵容与节目 — [https://aucklandphil.nz/concert/haydn-prokofiev/](https://aucklandphil.nz/concert/haydn-prokofiev/)\n8. G. Henle Verlag：Joseph Haydn Werke，Sinfonien 1782–1784 — [https://www.henle.de/de/Reihe-1-Bd.-11-Sinfonien-1782-1784/HN-5102](https://www.henle.de/de/Reihe-1-Bd.-11-Sinfonien-1782-1784/HN-5102)\n9. 克利夫兰管弦乐团：Symphony No.80，Roger Wright 导赏 — [https://www.clevelandorchestra.com/posts/mahlers-fifth-symphony](https://www.clevelandorchestra.com/posts/mahlers-fifth-symphony)\n10. Elaine Sisman：Haydn，Shakespeare，and the Rules of Originality — [https://api.pageplace.de/preview/DT0400.9781400831821_A25049352/preview-9781400831821_A25049352.pdf](https://api.pageplace.de/preview/DT0400.9781400831821_A25049352/preview-9781400831821_A25049352.pdf)\n11. Haydn2032：Symphony No.80，Christian Moritz-Bauer 导赏 — [https://www.haydn2032.com/en/timeline](https://www.haydn2032.com/en/timeline)\n12. Christopher Howell：Pioneering Haydn on Record：Symphony 80 — [https://musicwebinternational.com/2026/07/pioneering-haydn-on-record-symphony-80/](https://musicwebinternational.com/2026/07/pioneering-haydn-on-record-symphony-80/)\n13. Boosey & Hawkes：Serge Prokofieff，生平与作品年表 — [https://www.boosey.com/pages/Opera/composer/timeline?composerid=2693](https://www.boosey.com/pages/Opera/composer/timeline?composerid=2693)\n14. Hyperion Records：Prokofiev：Cello Concerto & Symphony-Concerto，David Nice 比较导赏 — [https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67705](https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67705)\n15. Simon Morrison：Rostropovich’s Recollections，Oxford University Press — [https://blog.oup.com/2009/02/rostropovich/](https://blog.oup.com/2009/02/rostropovich/)\n16. Brevard Philharmonic：Sinfonia concertante，Jane Vial Jaffe 导赏 — [https://brevardphilharmonic.org/bp-concert-archive/russian-treasures/](https://brevardphilharmonic.org/bp-concert-archive/russian-treasures/)\n17. Tim Janof：Conversation with Mstislav Rostropovich，International Cello Society — [https://www.cello.org/Newsletter/Articles/rostropovich/rostropovich.htm](https://www.cello.org/Newsletter/Articles/rostropovich/rostropovich.htm)\n18. Chandos Records：Prokofiev：Sinfonia Concertante and Other Works，Noël Goodwin 导赏 — [https://www.chandos.net/chanimages/Booklets/CH10312.pdf](https://www.chandos.net/chanimages/Booklets/CH10312.pdf)\n19. Bachtrack：Jean-Guihen Queyras，the Cellist with a Thousand Faces，访谈 — [https://bachtrack.com/interview-jean-guihen-queyras-orchestre-metropolitain-de-montreal-novembre-2017](https://bachtrack.com/interview-jean-guihen-queyras-orchestre-metropolitain-de-montreal-novembre-2017)\n20. 德累斯顿爱乐乐团：Katharina Wincor，艺术家传记 — [https://www.dresdnerphilharmonie.de/en/dresdner-philharmonie/biographies/katharina-wincor/](https://www.dresdnerphilharmonie.de/en/dresdner-philharmonie/biographies/katharina-wincor/)\n21. Jean-Guihen Queyras：Biography，艺术家官网 — [https://jeanguihenqueyras.com/en/biographie/](https://jeanguihenqueyras.com/en/biographie/)",
+          "text": "1. John Clapham: Bedřich Smetana — [https://is.muni.cz/el/cus/podzim2012/CZS33/um/5_2_-Clapham-Smetana.pdf](https://is.muni.cz/el/cus/podzim2012/CZS33/um/5_2_-Clapham-Smetana.pdf).\n2. Bärenreiter: Vltava (The Moldau), manuscript facsimile introduction — [https://emag.baerenreiter.com/en/news-en/vltava-the-moldau/](https://emag.baerenreiter.com/en/news-en/vltava-the-moldau/).\n3. Czech National Museum: My Country, Smetana work catalogue — [https://bedrichsmetana.nm.cz/en/work/detail/my-country/133](https://bedrichsmetana.nm.cz/en/work/detail/my-country/133).\n4. Prague Spring festival: Opening Concert, guide by Hana Ehlová and Smetana correspondence — [https://s3.eu-central-1.amazonaws.com/czechcentres.cz/belgrade/downloads/prague-spring-opening-concert-programme-brochure.pdf](https://s3.eu-central-1.amazonaws.com/czechcentres.cz/belgrade/downloads/prague-spring-opening-concert-programme-brochure.pdf).\n5. Brevard Philharmonic: The Moldau, guide by Jane Vial Jaffe — [https://brevardphilharmonic.org/bp-concert-archive/two-guitars-from-brazil/](https://brevardphilharmonic.org/bp-concert-archive/two-guitars-from-brazil/).\n6. West Australian Symphony Orchestra: Symphonic Stories, The Moldau guide by Anthony Cane — [https://www.waso.com.au/files/resources/WASO_Symphonic_Stories_A5_28pp_Program_WEB.pdf](https://www.waso.com.au/files/resources/WASO_Symphonic_Stories_A5_28pp_Program_WEB.pdf).\n7. Auckland Philharmonia: Haydn & Prokofiev, date, performers and programme — [https://aucklandphil.nz/concert/haydn-prokofiev/](https://aucklandphil.nz/concert/haydn-prokofiev/).\n8. G. Henle Verlag: Joseph Haydn Werke, Sinfonien 1782–1784 — [https://www.henle.de/de/Reihe-1-Bd.-11-Sinfonien-1782-1784/HN-5102](https://www.henle.de/de/Reihe-1-Bd.-11-Sinfonien-1782-1784/HN-5102).\n9. The Cleveland Orchestra: Symphony No. 80, guide by Roger Wright — [https://www.clevelandorchestra.com/posts/mahlers-fifth-symphony](https://www.clevelandorchestra.com/posts/mahlers-fifth-symphony).\n10. Elaine Sisman: Haydn, Shakespeare, and the Rules of Originality — [https://api.pageplace.de/preview/DT0400.9781400831821_A25049352/preview-9781400831821_A25049352.pdf](https://api.pageplace.de/preview/DT0400.9781400831821_A25049352/preview-9781400831821_A25049352.pdf).\n11. Haydn2032: Symphony No. 80, guide by Christian Moritz-Bauer — [https://www.haydn2032.com/en/timeline](https://www.haydn2032.com/en/timeline).\n12. Christopher Howell: Pioneering Haydn on Record: Symphony 80 — [https://musicwebinternational.com/2026/07/pioneering-haydn-on-record-symphony-80/](https://musicwebinternational.com/2026/07/pioneering-haydn-on-record-symphony-80/).\n13. Boosey & Hawkes: Serge Prokofieff, life and works chronology — [https://www.boosey.com/pages/Opera/composer/timeline?composerid=2693](https://www.boosey.com/pages/Opera/composer/timeline?composerid=2693).\n14. Hyperion Records: Prokofiev: Cello Concerto & Symphony-Concerto, comparative guide by David Nice — [https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67705](https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67705).\n15. Simon Morrison: Rostropovich’s Recollections, Oxford University Press — [https://blog.oup.com/2009/02/rostropovich/](https://blog.oup.com/2009/02/rostropovich/).\n16. Brevard Philharmonic: Sinfonia concertante, guide by Jane Vial Jaffe — [https://brevardphilharmonic.org/bp-concert-archive/russian-treasures/](https://brevardphilharmonic.org/bp-concert-archive/russian-treasures/).\n17. Tim Janof: Conversation with Mstislav Rostropovich, International Cello Society — [https://www.cello.org/Newsletter/Articles/rostropovich/rostropovich.htm](https://www.cello.org/Newsletter/Articles/rostropovich/rostropovich.htm).\n18. Chandos Records: Prokofiev: Sinfonia Concertante and Other Works, guide by Noël Goodwin — [https://www.chandos.net/chanimages/Booklets/CH10312.pdf](https://www.chandos.net/chanimages/Booklets/CH10312.pdf).\n19. Bachtrack: Jean-Guihen Queyras, the Cellist with a Thousand Faces, interview — [https://bachtrack.com/interview-jean-guihen-queyras-orchestre-metropolitain-de-montreal-novembre-2017](https://bachtrack.com/interview-jean-guihen-queyras-orchestre-metropolitain-de-montreal-novembre-2017).\n20. Dresden Philharmonic: Katharina Wincor, artist biography — [https://www.dresdnerphilharmonie.de/en/dresdner-philharmonie/biographies/katharina-wincor/](https://www.dresdnerphilharmonie.de/en/dresdner-philharmonie/biographies/katharina-wincor/).\n21. Jean-Guihen Queyras: Biography, official artist website — [https://jeanguihenqueyras.com/en/biographie/](https://jeanguihenqueyras.com/en/biographie/)."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "70f6db0b7a5edef7a785d9338d828600c9ed934a0da6a014506b8d632d136531",
+      "origin": "adopted_legacy_pair"
+    },
+    "listening-guide.md": {
+      "source_sha256": "a959f23c9edb6b97dd1698728ba3de0d9600f73cf13a691a2b395334ef00c34f",
+      "blocks": [
+        {
+          "source_sha256": "ffceaf83d9b4ff4a95a1bbf0c81b5cdaed69f4783da5c60cdf665a64b17a618c",
+          "source": "## 1. 贝德里赫·斯美塔那 — 《伏尔塔瓦河（摩尔道河）》，选自《我的祖国》",
+          "text": "## 1. Bedřich Smetana — Vltava (The Moldau), from Má vlast"
+        },
+        {
+          "source_sha256": "7c96a3228961a4355e36aa864dbc80d2b3eed4697ff732bfb7eed5180452a61a",
+          "source": "本版选用雅库布·赫鲁沙指挥布拉格爱乐乐团的录音，收录于 Supraphon 发行的《斯美塔那：我的祖国》（2010）。[1]",
+          "text": "This edition features Jakub Hrůša conducting Prague Philharmonia on Supraphon's Smetana: My Country (2010).[1]"
+        },
+        {
+          "source_sha256": "a69f169fadafe6edb302d596c7d7eac4b4ce3a49416e91e95ddb2a8842c4333c",
+          "source": "本指南中，每条音轨的时间均从零开始；“约”表示按所提供时长比例估算的聆听节点。",
+          "text": "Throughout this guide, times restart with each track; \"approx.\" marks proportional listening checkpoints within the track durations."
+        },
+        {
+          "source_sha256": "b45af622ec0c92e48c1df9999544d49aa3ff280fe2916cb531151b6dc171cb9a",
+          "source": "- **音轨 1 · 0:00** 跟随长笛波光粼粼的音型，再听单簧管：两条小溪逐渐汇成一道水流。[2]\n- **音轨 1 · 约 1:10** 留意小提琴与木管奏出的宽广河流旋律。它带着 E 小调的色彩，浮现在持续荡漾的器乐音型之上。[2]\n- **音轨 1 · 约 2:50** 圆号与小号的呼唤唤起森林狩猎的场景。在这些号角声下，继续追随流动的音型。[2]\n- **音轨 1 · 约 3:50** 乡村婚礼带来一支波尔卡。感受它踏实有力的舞步如何改变河流旅程的气质。[2]\n- **音轨 1 · 约 5:05** 留意月光般的音色：加弱音器的高音区弦乐、精巧的木管与竖琴，使景色变得柔和，化为水仙女之舞。[2]\n- **音轨 1 · 约 8:00** 辨认再次出现的河流旋律。它熟悉的轮廓将不断变换的场景重新连在一起。[2]\n- **音轨 1 · 约 8:50** 跟随逐渐汹涌的水势走向圣约翰急流；乐队厚重的音响与躁动不息的运动压倒了先前的平静。[2]\n- **音轨 1 · 约 10:00** 留意河流主题如何舒展为 E 大调，更宽广的音响让人联想到逐渐开阔的河道。[2]\n- **音轨 1 · 约 10:55** 维谢赫拉德主题让人想起这套交响诗第一首所赞颂的城堡。跟随渐渐远去的水流，走向最后两个强有力的和弦。[2]",
+          "text": "- **Track 1 · 0:00** Follow the rippling flutes, then the clarinets: two small streams gradually gather into a single current.[2]\n- **Track 1 · approx. 1:10** Listen for the broad river melody in violins and woodwinds. Its E minor colouring floats above the continuing instrumental ripples.[2]\n- **Track 1 · approx. 2:50** Horn and trumpet calls evoke a forest hunt. Keep following the flowing figures underneath the fanfares.[2]\n- **Track 1 · approx. 3:50** The village wedding introduces a polka. Feel how its grounded dancing changes the character of the river journey.[2]\n- **Track 1 · approx. 5:05** Listen for moonlit colour: high muted strings, delicate woodwinds and harp soften the landscape into a water-nymphs' dance.[2]\n- **Track 1 · approx. 8:00** Recognise the returning river melody. Its familiar outline reconnects the changing scenes.[2]\n- **Track 1 · approx. 8:50** Follow the gathering turbulence towards St John's Rapids, where orchestral weight and restless motion overwhelm the earlier calm.[2]\n- **Track 1 · approx. 10:00** Listen for the river theme opening into E major, its broader sound suggesting a widening stream.[2]\n- **Track 1 · approx. 10:55** The Vyšehrad theme recalls the castle celebrated in the cycle's first poem. Follow the receding current towards the two emphatic final chords.[2]"
+        },
+        {
+          "source_sha256": "3861ed63a006b9e795c1fbc8d173dc77b1389769f958c07b15cee974fb399f6e",
+          "source": "## 2. 约瑟夫·海顿 — 《第80交响曲》",
+          "text": "## 2. Joseph Haydn — Symphony No. 80"
+        },
+        {
+          "source_sha256": "8956172456928cd2f507e60c11f44b73ccf02c8f45dbe75a4994134bfbefbc26",
+          "source": "本版选用奥塔维奥·丹托内指挥拜占庭学院乐团的录音，收录于 Decca 发行的《海顿：第78、79、80、81交响曲》（2016），采用 H.C. Robbins Landon 编订版。[1]",
+          "text": "This edition features Ottavio Dantone conducting Accademia Bizantina on Decca's Haydn: Symphonies 78, 79, 80, 81 (2016), using the H.C. Robbins Landon edition.[1]"
+        },
+        {
+          "source_sha256": "40d1dd1940a878309943db498e12100c5c2ab967849255c7c5d0374631a3fd10",
+          "source": "- **音轨 1 · 0:00** 精神抖擞的快板（Allegro spiritoso）在急迫的弦乐震音与强劲的 D 小调旋律中开始。留意推动音乐展开的紧凑三音动机。[3]\n- **音轨 1 · 约 1:15** 留意出人意料的兰德勒舞曲：长笛与小提琴在拨弦伴奏之上引入一段乡村舞蹈。[3]\n- **音轨 1 · 约 2:35** 跟随暴风雨与舞蹈在不断变化的调性中交替；展开部中长达两小节的静默，使两者的对比格外鲜明。[3]\n- **音轨 2 · 0:00** 柔板（Adagio）以降 B 大调开始。跟随带有装饰音的旋律绵长的气息，以及托住其曲线的伴奏。[3]\n- **音轨 2 · 约 5:15** 在乐章中段留意附点节奏、更暗的和声，以及打断其舒展歌唱的插入片段。[3]\n- **音轨 3 · 0:00** 小步舞曲（Menuetto）重新带回 D 小调与坚定的三拍子步伐；开头呼应第一乐章的三音动机。[3]\n- **音轨 3 · 约 1:40** 留意中段（Trio）明亮的 D 大调色彩，双簧管、圆号与小提琴共同奏出更朴素的旋律线。[3]\n- **音轨 4 · 0:00** 在终曲（急板，Presto）中，试着一开始就数拍：随后进入的声部会揭示，开头曲调中看似强拍的位置，实际上是切分的弱拍。[3]\n- **音轨 4 · 约 3:35** 在后半段追随切分节奏与短促的上行音型；和声不断绕行，使音乐在最终以 D 大调结束之前始终难以安定。[3]",
+          "text": "- **Track 1 · 0:00** Allegro spiritoso begins amid urgent string tremolos and a forceful D minor melody. Notice the compact three-note motif driving the argument.[3]\n- **Track 1 · approx. 1:15** Listen for the unexpected Ländler: flute and violins introduce a country dance above pizzicato accompaniment.[3]\n- **Track 1 · approx. 2:35** Follow the exchanges between storm and dance through changing keys; the development's two-bar silence makes their contrast especially striking.[3]\n- **Track 2 · 0:00** The Adagio opens in B flat major. Follow the ornamented melody's long breath and the accompaniment supporting its curves.[3]\n- **Track 2 · approx. 5:15** Listen across the movement's middle for dotted rhythms, darker harmonies and interruptions that disturb its expansive singing.[3]\n- **Track 3 · 0:00** The Menuetto restores D minor and firm triple-time steps; its opening recalls the first movement's three-note motif.[3]\n- **Track 3 · approx. 1:40** Listen for the Trio's D major brightness, with oboe, horn and violin sharing a simpler melodic line.[3]\n- **Track 4 · 0:00** In the Finale (Presto), try counting immediately: later entries reveal that the opening tune's apparent strong beats are syncopated offbeats.[3]\n- **Track 4 · approx. 3:35** Follow syncopation and clipped rising figures through the second half, where harmonic detours continually unsettle the eventual D major conclusion.[3]"
+        },
+        {
+          "source_sha256": "3eb3f271774865bcbbd276f58d1b95960ca3a029eb268fcfef4a79b6eab97c70",
+          "source": "## 3. 谢尔盖·普罗科菲耶夫 — 为大提琴与管弦乐队而作的《交响协奏曲》（Sinfonia concertante）",
+          "text": "## 3. Sergei Prokofiev — Symphony-Concerto (Sinfonia concertante) for cello and orchestra"
+        },
+        {
+          "source_sha256": "841681e094f75c304ace156294dd96dfb56ebb407553ba5d54777144e54a615e",
+          "source": "本版选用大提琴家彼得·维斯佩尔维与瓦西里·西奈斯基指挥的鹿特丹爱乐乐团合作的录音，收录于 Channel Classics 发行的《普罗科菲耶夫：交响协奏曲 — 齐尔品：大提琴独奏组曲 — 克拉姆：大提琴独奏奏鸣曲》（2009）。[1]",
+          "text": "This edition features cellist Pieter Wispelwey with Vassily Sinaisky conducting the Rotterdam Philharmonic Orchestra on Channel Classics' Prokofiev: Sinfonia concertante - Tcherepnin: Suite for Cello Solo - Crumb: Sonata for Solo Cello (2009).[1]"
+        },
+        {
+          "source_sha256": "bfa25956496b484a31611e1f54f248c4f1da3e8e4da5628bc3b32119eb6f5780",
+          "source": "- **音轨 1 · 0:00** 在行板（Andante）中，聆听大提琴旋律下方由乐队反复奏出的四音音型：平稳的伴奏支撑着一条很快便游移至意外音程的旋律线。[4]\n- **音轨 1 · 约 5:30** 跟随大提琴绵延的歌唱与乐队更坚定的乐句姿态之间的对比。在乐章不断变化的织体中，留意那个下行的抒情乐思。[4]\n- **音轨 2 · 0:00** 速度适中的快板（Allegro giusto）呈现出大提琴低音区的快速乐句。随着乐队的回应愈发锐利、乐章的力量逐渐积聚，跟随独奏者不断变化的音区。[5]\n- **音轨 2 · 约 6:15** 随着乐章展开，将那条宽广而富于歌唱性的旋律留在耳中：它绵延的表达与周围躁动不安的节奏形成强烈对比。[4]\n- **音轨 2 · 约 12:30** 跟随长篇幅的独奏段落与乐队的重新加入，聆听大提琴如何在艰巨的技术要求下维持音乐论述的连贯。[5]\n- **音轨 3 · 0:00** 流动的行板（Andante con moto）以一个富于歌唱性的主题开始。记住它的轮廓，听各次变奏如何改变它的节奏、伴奏与器乐音色。[5]\n- **音轨 3 · 约 5:20** 留意变奏中乐队各声部不同的性格，包括巴松管、钢片琴与低音铜管的表现，同时也关注大提琴。[5]\n- **音轨 3 · 约 8:55** 跟随最后的能量积聚：乐队音响愈发厚重，大提琴则攀向最高音区。[4]",
+          "text": "- **Track 1 · 0:00** In the Andante, hear the repeated four-note orchestral figure beneath the cello's melody: steady accompaniment supports a line that soon wanders into unexpected intervals.[4]\n- **Track 1 · approx. 5:30** Follow the contrast between the cello's sustained singing and the orchestra's firmer gestures. Listen for the descending lyrical idea among the movement's changing textures.[4]\n- **Track 2 · 0:00** Allegro giusto exposes rapid low-register cello writing. Follow the soloist's changing register as the orchestral responses sharpen and the movement gathers force.[5]\n- **Track 2 · approx. 6:15** Keep the broad singing melody in your ear as the movement unfolds: its sustained expression offers a powerful contrast to the surrounding restless rhythms.[4]\n- **Track 2 · approx. 12:30** Follow the extended solo writing and the orchestra's renewed participation, hearing how the cello must sustain a musical argument through its formidable technical demands.[5]\n- **Track 3 · 0:00** Andante con moto begins with a singing theme. Remember its outline as variations change its rhythm, accompaniment and instrumental colour.[5]\n- **Track 3 · approx. 5:20** Listen for contrasting orchestral characters within the variations, including bassoon, celesta and low brass, rather than following the cello alone.[5]\n- **Track 3 · approx. 8:55** Follow the final accumulation of energy: orchestral weight increases while the cello reaches into its highest register.[4]"
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "2cf0cea96af8c47014bad4c9ec2e2671156d9a46b655be8d3bc65bad707cc446",
+          "source": "[1] Spotify 上的录音信息与音轨时长。",
+          "text": "[1] Recording details and track durations on Spotify."
+        },
+        {
+          "source_sha256": "0634312083745cbffe02a51bf5d944ad9a76a19e79b0ecaa0dd210b1966806ab",
+          "source": "[2] Jane Vial Jaffe，[布里瓦德爱乐乐团节目说明：《摩尔道河》](https://brevardphilharmonic.org/bp-concert-archive/two-guitars-from-brazil/)。",
+          "text": "[2] Jane Vial Jaffe, [Brevard Philharmonic programme notes: The Moldau](https://brevardphilharmonic.org/bp-concert-archive/two-guitars-from-brazil/)."
+        },
+        {
+          "source_sha256": "7a392aee01413f8cfb07e868b50ad108e6a0c1c33c8a7827e7a7d22a2bf61cc0",
+          "source": "[3] Christian Moritz-Bauer，[Haydn2032：《第80交响曲》](https://www.haydn2032.com/en/timeline)。",
+          "text": "[3] Christian Moritz-Bauer, [Haydn2032: Symphony No. 80](https://www.haydn2032.com/en/timeline)."
+        },
+        {
+          "source_sha256": "3445a4a2def686802acd7dc8534443c625ddcba6147f91039565638916d908ca",
+          "source": "[4] David Nice，[Hyperion 唱片：普罗科菲耶夫《大提琴协奏曲》与《交响协奏曲》](https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67705)。",
+          "text": "[4] David Nice, [Hyperion Records: Prokofiev, Cello Concerto & Symphony-Concerto](https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67705)."
+        },
+        {
+          "source_sha256": "d5145df4e0f1704e2a0bd40ab8427de1e29cf2ba237b333b10d07b296450c594",
+          "source": "[5] 本页“音乐背景”里普罗科菲耶夫那一节。",
+          "text": "[5] The Prokofiev section of the Musical background tab on this page."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "d0030f4748375532cf96c1e79219dfbbc7dc45913bcd3d861d8493bee01ec0dd",
+      "origin": "authored_from_english_sources"
+    },
+    "selection.md": {
+      "source_sha256": "0b9c6cc0e1ac309c87de460aebfea23d90d154a5e01258b0a62a31d1f3cfe4cf",
+      "blocks": [
+        {
+          "source_sha256": "3e4ffd94c86682bfb804a49f067524a36f3a7f75ddc90846f59d524b9ffc5bce",
+          "source": "这些录音为欣赏“海顿与普罗科菲耶夫”这套曲目提供了三种互为补充的路径：追随斯美塔那作品中的管弦乐细节，聆听海顿如何打破音乐上的预期，以及梳理普罗科菲耶夫作品中不断变化的情感叙事。每项选择都着重于那些值得反复聆听的特质，同时也为更具分量、紧迫感或戏剧感染力的其他版本留有余地。",
+          "text": "These recordings offer three complementary ways into the Haydn & Prokofiev programme: following orchestral detail in Smetana, hearing musical expectations unsettled in Haydn, and tracing a changing emotional narrative in Prokofiev. Each choice favours qualities that reward returning to the music, while leaving room for alternatives with greater weight, urgency or theatrical impact."
+        },
+        {
+          "source_sha256": "d2b857e20f8749b24d876eb14f8c51d5577e554dbaf1ae647053c5e4702ac664",
+          "source": "在斯美塔那的《伏尔塔瓦河》中，Jakub Hrůša 与布拉格爱乐乐团在 Supraphon 发行的录音，通过熟悉旋律周围的丰富细节，让这段河流之旅格外引人入胜。Anna Picard 在 BBC Radio 3 的 Building a Library 节目评选中选中了这一录音；Petr Veber 则赞赏其中清晰呈现的内声部、分寸精妙的过渡，以及对《伏尔塔瓦河》的抒情处理。这些特质引导听者追随伴奏音型，留意对位，并聆听一个乐句如何为下一个乐句作铺垫。这里优先选择 Hrůša 而非 Semyon Bychkov，是因为这种清晰度尤其适合专注而深入的聆听。Bychkov 的演绎更为宽广，管弦乐音响也更丰厚；Hrůša 规模较小的弦乐组牺牲了几分华美，而对这套录音中其他部分音响拥挤的批评，也使整套版本的吸引力有所减弱。",
+          "text": "For Smetana’s Vltava, Jakub Hrůša and the Prague Philharmonia on Supraphon make the river’s journey especially inviting through the detail surrounding its familiar melody. Anna Picard selected this recording in BBC Radio 3’s Building a Library survey, while Petr Veber praises its exposed inner voices, finely judged transitions and lyrical treatment of Vltava. Those qualities encourage the listener to follow accompanying figures, notice counterpoint and hear how one phrase prepares the next. Hrůša takes precedence here over Semyon Bychkov because that clarity suits attentive exploration particularly well. Bychkov offers greater breadth and orchestral richness; Hrůša’s smaller string body sacrifices some luxuriance, and criticism of congestion elsewhere in the cycle tempers the attraction of the complete set."
+        },
+        {
+          "source_sha256": "a0dcd7d899957cf4df0d957a407bd0e4c6d714ff24d5dc0e1c57483cb9e9ccbc",
+          "source": "Ottavio Dantone 与拜占庭学院乐团在 Decca 发行的海顿《第80交响曲》，同样值得仔细聆听音乐展开的方式。Misha Donat 赞赏其富于表现力的性格，以及充满想象力、变化多样的反复处理；David Barmby 则强调其乐句处理与修辞细节。因此，重复出现的段落可以成为聆听重心变化或发现新意味的机会。这一点在第一乐章中躁动与看似天真的舞曲相遇之处，以及终乐章的节奏误导中，尤其可贵。正是由于对奏法与结构探索的重视，这里将 Dantone 略置于 Giovanni Antonini 之前。取舍在于一定程度的克制：Andrew Clements 认为这些诠释略显严肃，因此其吸引力在于细节的逐步积累，而非始终变幻激烈的戏剧性。",
+          "text": "Ottavio Dantone’s Haydn Symphony No. 80 with Accademia Bizantina on Decca similarly rewards attention to how the music unfolds. Misha Donat praises its expressive character and imaginatively varied repeats, and David Barmby highlights phrasing and rhetorical detail. Repeated passages can therefore become opportunities to hear a changed emphasis or a fresh implication. This is particularly valuable in the first movement’s encounters between agitation and apparently innocent dance, and in the finale’s rhythmic misdirection. Dantone narrowly takes precedence over Giovanni Antonini for this emphasis on articulation and structural discovery. The trade-off is a certain restraint: Andrew Clements finds the interpretations somewhat sober, so the appeal lies in accumulated detail rather than consistently volatile drama."
+        },
+        {
+          "source_sha256": "94ae983c694ead01664d138f7303a735105798addd0917a804fe9e3d8c961b0e",
+          "source": "在普罗科菲耶夫的《交响协奏曲》中，Pieter Wispelwey 与 Vassily Sinaisky 及鹿特丹爱乐乐团合作，录音由 Channel Classics 发行。《留声机》对其抒情段落和情感过渡的赞赏，加上《BBC音乐杂志》对其令人信服的叙事能力的认可，使这一版本成为追随作品情绪变化的有力选择。Cookson 对录音清晰度与平衡感的称赞，也提示听者留意大提琴与乐队之间的关系。尤其值得聆听的是中间乐章如何从温柔与追忆转向焦虑与攻击性。Wispelwey 较为舒展的速度安排和更内敛的表达，为这些变化留出了空间。Alban Gerhardt 的推进更为急切，Capuçon 的情感表达则更为外露；这里更倾向于 Wispelwey，是因为那些更含蓄的差别能够揭示出贯穿始终的叙事。",
+          "text": "In Prokofiev’s Symphony-Concerto, Pieter Wispelwey joins Vassily Sinaisky and the Rotterdam Philharmonic on Channel Classics. Gramophone’s praise of the lyrical passages and emotional transitions, together with BBC Music Magazine’s recognition of its persuasive storytelling, makes this a compelling choice for following the work’s changing moods. Cookson’s praise of the clear, balanced recording also points towards hearing the cello’s relationship with the orchestra. Listen especially to the middle movement’s turns from tenderness and recollection towards anxiety and aggression. Wispelwey’s broader pacing and more contained expression give those changes space. Alban Gerhardt offers more urgent propulsion, while Capuçon is more emotionally demonstrative; Wispelwey is preferred here for the sustained narrative those quieter distinctions can reveal."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "fd3a2d734ddfbcfca142b0d95c87cc518f93c1a038e7c826515610c053c02ead",
+      "origin": "authored_from_english_sources"
+    }
+  }
+}

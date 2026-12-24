@@ -1,0 +1,16 @@
+{
+  "tagline_en": "Folk dances, a singing violin, and distant trumpet calls lead from celebration to the hope of freedom.",
+  "tagline_zh": "民间舞曲、歌唱的小提琴与远处的小号声，带我们从欢庆走向自由的希望。",
+  "people": [
+    {
+      "name": "Gábor Káli",
+      "bio_zh": "加博尔·卡利是匈牙利指挥家，在布达佩斯李斯特音乐学院学习钢琴与指挥。２０１８年，他获得萨尔茨堡音乐节青年指挥奖，并赢得首届香港国际指挥大赛一等奖。他活跃于交响乐与歌剧舞台，曾与布达佩斯节日管弦乐团、伦敦爱乐乐团及维也纳交响乐团等合作。他尤其以对巴托克作品的深入理解受到重视，也持续投入当代音乐的演出与首演。",
+      "bio_en": "Hungarian conductor Gábor Káli studied piano and conducting at the Liszt Ferenc Academy of Music in Budapest. In 2018, he won the Salzburg Festival Young Conductors Award and first prize at the inaugural Hong Kong International Conducting Competition. Active in both opera and symphonic music, he has worked with the Budapest Festival Orchestra, London Philharmonic Orchestra and Vienna Symphony, and is particularly recognised for his knowledge of Bartók and commitment to contemporary repertoire."
+    },
+    {
+      "name": "Simone Lamsma",
+      "bio_zh": "西蒙娜·拉姆斯马是荷兰小提琴家，五岁开始学琴。她十一岁进入英国梅纽因学校，随后在伦敦皇家音乐学院深造。她曾与阿姆斯特丹皇家音乐厅管弦乐团、纽约爱乐乐团和伦敦交响乐团等合作。她演奏一把由赞助者借予的１７０３年“奥罗拉，前富利斯”斯特拉迪瓦里小提琴。",
+      "bio_en": "Dutch violinist Simone Lamsma began playing at five, entered the Yehudi Menuhin School at eleven, and continued her studies at London's Royal Academy of Music. She has performed with orchestras including the Royal Concertgebouw Orchestra, New York Philharmonic and London Symphony Orchestra. She plays the 1703 “Aurora ex-Foulis” Stradivarius, generously loaned by a benefactor."
+    }
+  ]
+}

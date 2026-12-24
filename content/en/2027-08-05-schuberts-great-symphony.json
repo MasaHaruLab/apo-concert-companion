@@ -1,0 +1,504 @@
+{
+  "concert_id": "2027-08-05-schuberts-great-symphony",
+  "files": {
+    "research.md": {
+      "source_sha256": "61b35b1aebfeebb6a39474a1905200e57864283467334c183880810e75ea32fb",
+      "blocks": [
+        {
+          "source_sha256": "b4df5966fc21e8f767fa5da0962013b92b9ccff5ea8512dae01e7786e18594b3",
+          "source": "## 1. 莫扎特《第三十二交响曲》 · Mozart — Symphony No.32",
+          "text": "## 1. Mozart — Symphony No.32"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "ab21bccf76a5a5455a53ad07c68b1ac98fc0d0fd341ff0d57807281eb7fc10fa",
+          "source": "沃尔夫冈·阿马德乌斯·莫扎特（Wolfgang Amadeus Mozart）写下这首交响曲时，二十三岁。欧洲已经认识那个曾在宫廷里演奏的神童，成年后的他却仍在寻找一份足以容纳自己才华的工作。1779年初，他结束了经由曼海姆、巴黎等地的漫长旅行，重新回到萨尔茨堡，担任宫廷管风琴师。[1]",
+          "text": "Wolfgang Amadeus Mozart was twenty-three when he wrote this symphony. Europe knew the former child prodigy who had played at courts, but as an adult he was still seeking employment broad enough for his gifts. Early in 1779 he returned to Salzburg as court organist after a long journey through Mannheim, Paris and other cities.[1]"
+        },
+        {
+          "source_sha256": "eeb0f9c53ecde97f80b89913d009bf2520e6f3cc4caeb51e001ff78d92a17778",
+          "source": "这次归来有沉重的底色：他没有在巴黎取得期待中的职位，同行的母亲又在那里去世。然而，回到旧日生活的莫扎特，已经带着更宽阔的音乐经验。他听过不同城市的乐队，熟悉歌剧院里的戏剧节奏，也越来越懂得怎样让一群乐器抓住听众的注意力。《第三十二交响曲》正是这些经验凝聚成的一次短促、鲜明的发言。[1][3]",
+          "text": "The homecoming had a sombre background: he had failed to secure the position he wanted in Paris, where his mother, travelling with him, had died. Yet Mozart returned to his old life with wider musical experience. He had heard orchestras in different cities, knew the theatrical rhythms of opera houses and increasingly understood how an instrumental ensemble could seize an audience’s attention. Symphony No.32 condenses these experiences into a brief, vivid statement.[1][3]"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "177b7622d58fef3ad8417235145c68169e5d00762907a8984353e44893a4dc85",
+          "source": "手稿标明的日期是1779年4月26日，地点是萨尔茨堡。这部Ｇ大调作品的克歇尔目录编号为Ｋ．318，篇幅约十分钟，却使用了相当饱满的管弦乐声音。[2][6]",
+          "text": "The manuscript is dated 26 April 1779, Salzburg. In G major and numbered K.318 in the Köchel catalogue, the work lasts about ten minutes but uses a notably full orchestral sound.[2][6]"
+        },
+        {
+          "source_sha256": "fcb7863eca4203a1dbd6f99ccfd579893918d5f1fe0e692fa98da8d695ba2ba8",
+          "source": "十八世纪的“交响曲”与歌剧序曲有着密切的血缘。意大利歌剧常用快、慢、快三段音乐打开舞台；这些序曲也可以离开剧院，在音乐会上独立演奏。莫扎特在这里继承了这种灵活的传统，又把三个速度段落连接成一个连续的整体：音乐飞奔而出，在中途转入柔和的行板，最后重新恢复开头的速度。[6]",
+          "text": "The eighteenth-century symphony was closely related to the operatic overture. Italian operas often opened with three sections, fast–slow–fast; such overtures could also leave the theatre for independent concert performance. Mozart inherits this flexible tradition, connecting the three tempo sections into one continuous whole: the music races out, turns to a gentle Andante midway and finally restores the opening pace.[6]"
+        },
+        {
+          "source_sha256": "fe234c79b3649c7e770b49bdca9bcd5cdc1e28169d86739f2f272adcce0aecb8",
+          "source": "也有人认为，它原本是为《扎伊德》（Zaide）或《埃及王塔莫斯》（Thamos，König in Ägypten）准备的序曲，但作品的创作时间与配器，使这种对应并不简单。[4][5] 听起来，它确实有一种幕布即将升起的兴奋：人物尚未登场，场面的光线、气氛与行动已经准备好了。",
+          "text": "Some have suggested that it was originally intended as an overture to Zaide or Thamos, König in Ägypten, though its date and orchestration complicate those connections.[4][5] It certainly has the excitement of a curtain about to rise: before the characters appear, the scene’s light, atmosphere and action are ready."
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "429b6f3e55997a8e5438d37ccf1b82fa7f9d47fab44acd315391fcdace2754cb",
+          "source": "莫扎特曾向朋友抱怨，萨尔茨堡没有足够的空间施展他的才华，尤其缺少他渴望的戏剧与歌剧生活。回乡后的现实，似乎重新把他放进一个熟悉而狭窄的框架；这首作品却不断向外扩张，仿佛要把旅途中听见的城市声音带回来。[3]",
+          "text": "Mozart complained to friends that Salzburg offered insufficient scope for his abilities, especially the theatrical and operatic life he desired. Returning home seemed to put him back inside a familiar, narrow framework; this work keeps expanding outwards, as though bringing home the sounds of cities heard on his travels.[3]"
+        },
+        {
+          "source_sha256": "cbf8359e144531cb9191f8c9bbcf9102dd671a2a790564ec6d699cadd3f89113",
+          "source": "几年之后，它真的走进了歌剧院。1785年，莫扎特把这首交响曲提供给维也纳上演的弗朗切斯科·比安基（Francesco Bianchi）喜歌剧《被拐走的村姑娘》（La villanella rapita），用作序曲；他还为这次演出写了新的声乐重唱。十九世纪的人们也曾通过这部歌剧序曲的身份认识它。[5]",
+          "text": "A few years later it really did enter an opera house. In 1785 Mozart provided the symphony as the overture for a Viennese production of Francesco Bianchi’s comic opera La villanella rapita (The Abducted Village Girl), also writing new vocal ensembles for the production. Nineteenth-century listeners also knew it in that operatic identity.[5]"
+        },
+        {
+          "source_sha256": "656ac0d1628d02178c5b1855cf550b112b482af58e558b80191b6c7ac901421f",
+          "source": "这段经历让作品显出一种特别的生命力。一首今天被编入交响曲序列的音乐，曾经替另一位作曲家的舞台打开大门。对于莫扎特，乐曲能够进入怎样的场合、产生怎样的效果，本来就是创作的一部分。听它时，可以想象观众席渐渐安静，第一声强奏把零散的交谈收拢，所有人的注意力一起转向舞台。",
+          "text": "This history reveals a particular vitality. Music now numbered among the symphonies once opened the stage for another composer’s work. For Mozart, the situations a piece could enter and the effects it could create were themselves part of composition. Imagine the auditorium gradually quieting, the first forte gathering scattered conversations and turning everyone’s attention towards the stage."
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical features and how to listen"
+        },
+        {
+          "source_sha256": "07dc254d982ca79062a1674cdee67664f850b113b068f7543bd4fd6706f688c1",
+          "source": "开头是“有精神的快板”（Allegro spiritoso）。强有力的全奏、短小而利落的音型，以及强弱之间迅速的转换，立刻建立起戏剧性的反应速度。先听它怎样说话：一个响亮的动作之后，弦乐轻巧地接上；音乐刚显得庄重，又闪出灵活甚至俏皮的神情。句子之间的呼吸，比记住整段旋律更容易成为入口。[6]",
+          "text": "The opening is Allegro spiritoso, a spirited Allegro. Powerful tutti, short crisp figures and swift changes of dynamics immediately establish theatrical reactions. Hear its manner of speaking: a loud gesture is followed by light strings; solemnity barely appears before an agile, even playful expression flashes through. Breathing between phrases offers an easier entry than remembering an entire melody.[6]"
+        },
+        {
+          "source_sha256": "a0fb894c7901c23960a948727dd3bdd36127be50c411c8ebf40003984fb63cfc",
+          "source": "第一处值得留心的转折，出现在开头的材料已经展开、听众开始期待它重新归拢的时候。莫扎特忽然把速度放下来，进入“行板”（Andante）。原先紧凑的动作舒展开，旋律获得更长的呼吸，木管与弦乐之间也显出柔和的层次。仿佛镜头从热闹的广场移入一间安静的房间，音乐的尺度仍然小，却容得下亲密的情绪。[6]",
+          "text": "The first turn worth noticing comes after the opening material has unfolded, when listeners begin expecting it to regroup. Mozart suddenly slows to Andante. Tight gestures relax, the melody gains longer breaths and softer layers emerge between woodwinds and strings. It is like moving from a busy square into a quiet room: the musical scale remains small, yet accommodates intimate feeling.[6]"
+        },
+        {
+          "source_sha256": "a864fdffdbc65bbed63d1f32c8aff26655cfb73329ae34f92e9e7e0405bbbf0c",
+          "source": "这段行板有自己反复出现的旋律，接近回旋曲（rondo）的组织方式。每次熟悉的句子回来，都可以听听它周围的声音：是谁陪伴它，哪里变轻了，哪一个应答使它多了一点温柔。它的安宁建立在有秩序的返回之中，也因此让快板的重新出现更有冲击力。[6]",
+          "text": "This Andante has its own recurring melody and an almost rondo-like organisation. Each time the familiar phrase returns, listen around it: who accompanies it, where does the sound lighten, which reply adds tenderness? Its peace rests on ordered returns, making the Allegro’s reappearance more forceful.[6]"
+        },
+        {
+          "source_sha256": "b7a9dbc67e3bd34743f41a8341355f8bf3da4ab121b4cc357d4b2a046cd15a49",
+          "source": "随后，“恢复原速”（Primo tempo）把音乐带回开头的世界。这里藏着一个漂亮的结构安排：前面出现过的两组主要材料，回来时交换了先后顺序，较柔和的一组先重现，开头更有力量的材料留到后面收束。这种“逆序再现”（reverse recapitulation），使结尾既让人认得，又带着新鲜的推动感。[6]",
+          "text": "Primo tempo then returns us to the opening world. A beautiful structural plan is hidden here: the two earlier groups of principal material return in exchanged order, the gentler group first and the stronger opening material reserved for the close. This reverse recapitulation makes the ending recognisable while lending it fresh momentum.[6]"
+        },
+        {
+          "source_sha256": "50b02499504f97336af0074818bf2da1972af0deb57d93bacf4da3420025d0c8",
+          "source": "配器也值得用耳朵捕捉：四支圆号为声音添上厚度，长笛、双簧管与巴松管提供明亮或柔润的颜色，小号与定音鼓则增添节庆般的轮廓。[6] 留意强奏过后迅速露出的轻盈细节，会发现这首作品的魅力正在于转换的敏捷：它能够昂首，也能够微笑。",
+          "text": "Catch the orchestration by ear too: four horns thicken the sound; flutes, oboes and bassoons offer bright or mellow colours; trumpets and timpani add a festive outline.[6] Notice light details quickly exposed after a forte, and the work’s charm lies in its agile transformations: it can hold its head high and smile."
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Connections with this concert"
+        },
+        {
+          "source_sha256": "71bf48f3465d323fc6a15c5b521d03d26fd7fa41498abad86495067d76a18ce3",
+          "source": "2027年8月5日，这首作品将在奥克兰市政厅（Auckland Town Hall）为《The New Zealand Herald Premier Series》的这场音乐会开场，由乔尔达诺·贝林坎皮（Giordano Bellincampi）指挥。[7] 贝林坎皮出生于意大利，在哥本哈根长大，职业生涯起步于丹麦皇家管弦乐团（Royal Danish Orchestra）的长号席，也有丰富的歌剧指挥经历。[8]",
+          "text": "On 5 August 2027, this work opens the concert in The New Zealand Herald Premier Series at Auckland Town Hall, conducted by Giordano Bellincampi.[7] Born in Italy and raised in Copenhagen, Bellincampi began his career in the Royal Danish Orchestra’s trombone section and has extensive experience conducting opera.[8]"
+        },
+        {
+          "source_sha256": "0bae732d0307236b40eb3d965629de6604f39ef59b6c471972a6b05b48bf7a14",
+          "source": "这部带着舞台感的交响曲，为整晚建立了敏锐的听觉：强与弱怎样交接，乐器怎样应答，一个意外的转弯怎样改变情绪。稍后，这些经验会在尼尔森的乐器对话中变得更鲜活，再在舒伯特那里展开成宏大的时间与空间。",
+          "text": "This symphony’s theatrical character sharpens our listening for the evening: how loud and soft hand over, how instruments answer and how an unexpected turn changes a mood. These experiences become livelier in Nielsen’s instrumental conversations, then expand into vast time and space with Schubert."
+        },
+        {
+          "source_sha256": "45d2c0603dd6462f07aa46d47cec0cb4f58b9e2525864f246d87312fa8479cc0",
+          "source": "## 2. 尼尔森《长笛协奏曲》 · Nielsen — Flute Concerto",
+          "text": "## 2. Nielsen — Flute Concerto"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "44dba11285f500e2715d2fff182eb8be59886fd15fafccbae3d437dc62fad2d4",
+          "source": "卡尔·尼尔森（Carl Nielsen）生于1865年的丹麦菲英岛（Funen）。他的父亲既做体力劳动，也演奏音乐；母亲同样富有音乐天性。六岁时，他得到自己的小提琴，十四岁便进入欧登塞的军乐队。乡间舞曲、弦乐的歌唱与铜管的声音，很早就在他的生活里相遇。[9]",
+          "text": "Carl Nielsen was born on the Danish island of Funen in 1865. His father did manual work and played music; his mother was also naturally musical. He received his own violin at six and joined Odense’s military band at fourteen. Country dances, singing strings and brass sounds met early in his life.[9]"
+        },
+        {
+          "source_sha256": "06bfad439222a17b96e31a69b2d71006d36d3549cb5f2ea66d34c50210799d1f",
+          "source": "到1926年写《长笛协奏曲》时，尼尔森已经六十一岁，六部交响曲全部完成。前一年，丹麦以音乐会、宴会和火炬游行庆祝他的六十岁生日；与此同时，心脏疾病迫使他不断调整生活节奏。[10] 这位成名已久的作曲家，晚年的音乐仍充满试探：熟悉的旋律可能突然转向，稳定的场面会被另一种声音搅动，而幽默常常从紧张处冒出来。",
+          "text": "By 1926, when he wrote the Flute Concerto, Nielsen was sixty-one and had completed all six symphonies. Denmark celebrated his sixtieth birthday the previous year with concerts, banquets and torchlight processions; meanwhile heart disease forced repeated adjustments to his way of life.[10] This long-established composer’s late music remained exploratory: familiar melodies could turn suddenly, settled scenes be disturbed by another voice, and humour often emerge from tension."
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "4e6b68ca15a9b09039a4e9595b220cbfddbf6b4d9a9af2cd3ca16f5202fb6440",
+          "source": "1922年的《木管五重奏》（Wind Quintet）让尼尔森深入接触了不同管乐器的个性，他随后计划为五种乐器分别写协奏曲，最终完成了长笛与单簧管两部。[10][11]",
+          "text": "The Wind Quintet of 1922 brought Nielsen into close contact with different wind instruments’ personalities. He then planned a concerto for each of the five, ultimately completing those for flute and clarinet.[10][11]"
+        },
+        {
+          "source_sha256": "91488a3fdd7bfd4d6ee6892692cd61b1c25d56b60263e3c9662270595ef0210b",
+          "source": "《长笛协奏曲》是为丹麦长笛家霍尔格·吉尔伯特－耶斯佩森（Holger Gilbert－Jespersen）而写。1926年秋，巴黎将举办一场尼尔森作品音乐会，新协奏曲成为其中的重要节目。10月21日，吉尔伯特－耶斯佩森担任独奏，埃米尔·泰尔马尼（Emil Telmányi）指挥首演，法国评论界总体给予了积极回应。[12]",
+          "text": "The Flute Concerto was written for Danish flautist Holger Gilbert-Jespersen. An autumn 1926 Paris concert of Nielsen’s works made the new concerto a major feature. Gilbert-Jespersen gave the premiere on 21 October under Emil Telmányi, receiving a generally positive response from French critics.[12]"
+        },
+        {
+          "source_sha256": "035d3a5c1efbb76600a9060b6566d54ff8bbac57ced9082bfc0a968dae1333eb",
+          "source": "尼尔森为这件高音域、气息细腻的乐器寻找了一个透明的舞台。乐队时常缩成几位乐手之间的交谈，让长笛的声音能够转身、倾听、回答。独奏者既可以自在地歌唱，也必须在变化迅速的局面中保持自己的性格。[14]",
+          "text": "Nielsen found a transparent stage for this high-register instrument with its delicate breath. The orchestra often contracts into conversation among a few players, letting the flute turn, listen and answer. The soloist can sing freely but must also keep a distinct personality amid fast-changing situations.[14]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "6f680d77de78dc20f67586fd7f0b576402d0de79ae8afa85a28d1eedcd964037",
+          "source": "这首音乐是在旅途中赶出来的。尼尔森带着谱纸，从德国前往意大利，在佛罗伦萨与托斯卡纳一带继续工作；他曾借到一间带钢琴的房间，疾病又在九月打断了进度。独奏声部必须分批寄给演奏者，乐队分谱也需要抄写，巴黎的演出日期却越来越近。[11]",
+          "text": "The music was completed in haste while travelling. With manuscript paper, Nielsen journeyed from Germany to Italy and worked around Florence and Tuscany; he borrowed a room with a piano, but illness interrupted progress in September. The solo part had to reach the performer in instalments and orchestral parts needed copying, while the Paris date drew closer.[11]"
+        },
+        {
+          "source_sha256": "65510e72b7414a011a905d731a3a16ee50d455799804ec7f31bcc1e41e2a288f",
+          "source": "于是，首演用上了一个临时结尾。音乐已经可以走上舞台，最后的归宿仍在作曲家脑中继续生长。1927年1月25日，尼尔森亲自指挥哥本哈根的演出时，作品才带着新写的结尾出现。[12] 今天熟悉的那场收尾对话，是他在首演之后继续思考、继续倾听的结果。",
+          "text": "The premiere therefore used a temporary ending. The music was ready for the stage while its final destination continued growing in the composer’s mind. Only when Nielsen conducted in Copenhagen on 25 January 1927 did the work appear with its new ending.[12] The closing dialogue familiar today resulted from thought and listening that continued after the premiere."
+        },
+        {
+          "source_sha256": "e3629b4b220bcd73463a15c6d751c1ed84729d3498bf46e22f4933d0cae35bbc",
+          "source": "尼尔森自己曾用一个古典意象描述长笛：它属于阿卡迪亚（Arcadia），偏爱田园般的情绪。[13] 这个意象很动人，因为乐曲里的世界并不总是宁静。长笛刚找到一片柔和的空气，低音长号便可能闯进来；圆润的歌唱与粗重的插话，在同一个舞台上寻找相处的方法。",
+          "text": "Nielsen himself used a classical image for the flute: it belongs to Arcadia and favours pastoral moods.[13] The image is touching because the concerto’s world is not always peaceful. Just as the flute finds gentle air, the bass trombone may intrude; rounded song and heavy interruption search for coexistence on the same stage."
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical features and how to listen"
+        },
+        {
+          "source_sha256": "b4dc2b66ca2c8e61f6c0010b8f2861334f484baa36b164edf752b09998f5b484",
+          "source": "全曲有两个乐章。第一乐章是“中庸的快板”（Allegro moderato）。开场的乐队带着不安定的推动力，独奏长笛进入以后，音乐很快出现许多不同的面孔：流动的长句、轻快的跳跃、突然变尖锐的快速音群。调性的移动使听觉不断重新定位，也让每一次暂时的安宁显得格外珍贵。[13]",
+          "text": "The concerto has two movements. The first is Allegro moderato. The orchestra opens with restless momentum, and once the flute enters, many faces quickly emerge: flowing long phrases, light leaps and suddenly sharp rapid figures. Shifting tonality continually reorients the ear, making each temporary peace especially precious.[13]"
+        },
+        {
+          "source_sha256": "a1ae0ac720506ab2c128c0fcaedd91335d52bef1727c1b468879e463432816b1",
+          "source": "可以把注意力放在长笛遇见了谁。它与单簧管能够像两个人接续一句话；巴松管提供另一种温暖、稍带鼻音的应答。到了华彩段（cadenza），独奏者也并非始终独处，其他乐器会参与其中，定音鼓的低声滚动尤其使自由的独白保留着远处的压力。[14]",
+          "text": "Notice whom the flute encounters. It and the clarinet can continue a sentence like two people; the bassoon offers a warm, slightly nasal reply. Even in the cadenza the soloist is not always alone: other instruments participate, and soft timpani rolls particularly preserve a distant pressure within the free monologue.[14]"
+        },
+        {
+          "source_sha256": "21e5f27f9b52a19ccc8b3884caa6a6beeadcc0dfb36048183fab77c6f434effe",
+          "source": "最醒目的角色是低音长号（bass trombone）。它的音域与重量，和长笛形成鲜明距离；当它有力地插入，听众几乎不需要分析和声，就能感到场面发生了变化。随后长笛重新唱出较安静的旋律，那份柔和也获得了新的意义：它已经经历过冲撞，仍保有自己的气息。[13]",
+          "text": "The most conspicuous character is the bass trombone. Its range and weight contrast sharply with the flute; when it forcefully intervenes, listeners can feel the scene change without analysing harmony. The flute subsequently returns to a quieter melody, its gentleness newly meaningful: after collision, it still retains its own breath.[13]"
+        },
+        {
+          "source_sha256": "cb0af262a68f449aa15373de40ec222ed04c69b029e06e5807d9dcc2ab519813",
+          "source": "第二乐章开头标作“稍许小快板”（Allegretto，un poco），轻巧的旋律带着近乎天真的神情。中途转入“柔板，但不过分”（Adagio ma non troppo），长笛的歌唱变得内向，弦乐的陪伴也柔软下来。听这里时，可以特别留意音符之间的距离：先前忙碌的动作慢慢退开，持续的气息开始承担情绪。[15]",
+          "text": "The second movement opens Allegretto, un poco, its light melody almost innocent. The intervening Adagio ma non troppo makes the flute’s song introspective and softens the strings’ support. Notice the space between notes: earlier bustle withdraws and sustained breath begins to carry emotion.[15]"
+        },
+        {
+          "source_sha256": "8b7868bffde5f5ca865a494e3333f510045300617463bbfb9c13b9de0af0f7d6",
+          "source": "后段的“进行曲速度”（Tempo di marcia）把早先的轻快材料重新组织起来。到了结尾附近的“稍安静地”（Poco tranquillo），低音长号又出现了，这次它接起第一乐章那段田园般的旋律；原来具有冲突意味的声音，开始参与温柔的对话。最后那些带滑音意味的动作，让整部作品留下一点诙谐的余味。[15]",
+          "text": "Later, Tempo di marcia reorganises the earlier light material. Near the closing Poco tranquillo, the bass trombone returns, this time taking up the first movement’s pastoral melody: a formerly conflicting voice begins a gentle conversation. The final sliding gestures leave the whole concerto with a humorous aftertaste.[15]"
+        },
+        {
+          "source_sha256": "2c7d262195ad1e790089a721ec7eab79c6446025bfa8433f249acf959129848b",
+          "source": "听完后回想，最值得记住的也许是两种性格关系的变化。长笛始终保有轻盈的线条，低音长号仍有自己的分量，音乐却替它们找到了能够共同呼吸的地方。",
+          "text": "Looking back, perhaps the most memorable thing is the changing relationship between two personalities. The flute keeps its light lines and the bass trombone retains its weight, yet music finds somewhere they can breathe together."
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Connections with this concert"
+        },
+        {
+          "source_sha256": "8e7d837698408885783130b5394f19a4bf64dd13555602f7ef3aa25f3908e6ce",
+          "source": "本场独奏者梅拉妮·朗松（Melanie Lançon）自2018年起担任奥克兰爱乐乐团（Auckland Philharmonia）长笛首席，曾在莱斯大学（Rice University）师从莱昂内·比尤斯（Leone Buyse）。[17] 在访谈中，她谈到与乐团木管同事合作时的信任：彼此足够熟悉，才能在台上自发回应，把瞬间的变化接下去。[16]",
+          "text": "Tonight’s soloist, Melanie Lançon, has been Auckland Philharmonia’s Principal Flute since 2018 and studied with Leone Buyse at Rice University.[17] In an interview she described the trust among her woodwind colleagues: knowing one another well enables spontaneous responses onstage, catching changes as they happen.[16]"
+        },
+        {
+          "source_sha256": "523310fd46f7f0713b97930c99fad650e646933d7fe3f5519ce6a38c98ea8242",
+          "source": "这正是这首协奏曲值得期待的关系。独奏者站到前台，仍与熟悉的伙伴一起说话；曾经吹奏长号的贝林坎皮，也面对着那位格外重要的低音长号角色。[8] 在莫扎特与舒伯特之间，尼尔森让宏大的交响乐舞台暂时靠近人的尺度，使一声插话、一次退让、一句温柔的回应，都成为可以听见的事件。",
+          "text": "That relationship is precisely what makes this concerto inviting. Coming forward, the soloist still speaks with familiar partners; Bellincampi, a former trombonist, also faces the particularly important bass-trombone character.[8] Between Mozart and Schubert, Nielsen brings the grand symphonic stage briefly closer to human scale, making an interruption, a concession or a tender response an audible event."
+        },
+        {
+          "source_sha256": "d5a953e9d3bf02d59a3ec713237436e527cadd3c6ec7240071b56faea85854ff",
+          "source": "## 3. 舒伯特《第九交响曲“伟大”》 · Schubert — Symphony No.9 ‘The Great’",
+          "text": "## 3. Schubert — Symphony No.9 ‘The Great’"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "5daa7d29e191151fe3271ad86071dc89f5b38fe5aa3af425938167d02a57b226",
+          "source": "弗朗茨·舒伯特（Franz Schubert）生于1797年的维也纳。他在二十二岁以前已经完成六部交响曲，也很早便在艺术歌曲（Lied）中找到鲜明的个人声音。朋友聚会里的歌唱、钢琴与室内乐，是他音乐生活的重要场景；到了二十多岁，他越来越希望把自己的想象带到更大的公共舞台。[18]",
+          "text": "Franz Schubert was born in Vienna in 1797. Before twenty-two he had completed six symphonies, and he found a distinctive personal voice in the Lied early on. Singing, piano and chamber music at gatherings of friends formed important scenes in his musical life; in his twenties he increasingly wanted to take his imagination onto a larger public stage.[18]"
+        },
+        {
+          "source_sha256": "4da07e6d384745ed7f57808d770383690518684dfb66c0ecd10b1e26d36deed3",
+          "source": "1824年3月31日，他写信给画家朋友利奥波德·库佩尔维泽（Leopold Kupelwieser），说自己正在通过四重奏与八重奏，为一部大型交响曲铺路。[19] 这句话让我们看见一位主动规划道路的年轻作曲家：他知道自己的旋律能够亲近人，也希望它们有力量支撑更辽阔的建筑。",
+          "text": "On 31 March 1824 he wrote to his painter friend Leopold Kupelwieser that his quartets and octet were preparing the way for a large symphony.[19] Here is a young composer actively planning his path: he knew his melodies could draw people close, and wanted them strong enough to support a more expansive architecture."
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "716dea8b85b9cef26007cbcba193109e719c13283c38f60b2dbbbcdc159e99fa",
+          "source": "《第九交响曲“伟大”》的主要创作发生在1825年至1826年。1825年夏天，舒伯特与歌唱家约翰·米夏埃尔·福格尔（Johann Michael Vogl）旅行到上奥地利，在格蒙登、加施泰因等地停留；1826年完成作品后，他把它献给维也纳音乐之友协会（Gesellschaft der Musikfreunde）。[20][21]",
+          "text": "Symphony No.9, The Great, was principally composed in 1825–1826. In summer 1825 Schubert travelled through Upper Austria with singer Johann Michael Vogl, staying in Gmunden, Gastein and elsewhere; completing the work in 1826, he dedicated it to Vienna’s Gesellschaft der Musikfreunde.[20][21]"
+        },
+        {
+          "source_sha256": "2528ee9003c502ca4e93f5132739f791d0310975eb1ea0a8a686eb2d310b041f",
+          "source": "这段时期也处在贝多芬（Ludwig van Beethoven）《第九交响曲》的巨大影响之下。舒伯特希望进入同样严肃的交响乐世界，自己的道路却充满歌唱、舞蹈与不断变化的光色。研究者约翰·金格里奇（John M．Gingerich）把这些大型器乐作品联系起来，视为他在贝多芬所代表的体裁中建立公共创作身份的努力。[20]",
+          "text": "This period also lay under the immense influence of Ludwig van Beethoven’s Ninth Symphony. Schubert wanted to enter the same serious symphonic world, but his own path was full of song, dance and changing light and colour. Scholar John M. Gingerich links these large instrumental works as efforts to establish a public creative identity in genres represented by Beethoven.[20]"
+        },
+        {
+          "source_sha256": "86b3d2ed42aa4e4153bca6fb6f25ba14c20b5fb57b6db60cd87b2150511c3c39",
+          "source": "“伟大”这个称呼最初帮助人们区别两部Ｃ大调交响曲：篇幅较小的《第六交响曲》，以及这部规模宏大的作品。[21] 随着音乐响起，这个名称也逐渐获得直观的重量：一个简单的旋律，可以走得如此遥远。",
+          "text": "The name “Great” initially distinguished the two C-major symphonies: the smaller Sixth and this expansive work.[21] As the music sounds, the name acquires an immediate weight too: a simple melody can travel so far."
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "b2dc4792a84bc76e7f17af9d9de5d87bf1622d5b383791c03e4c50fa0c70a280",
+          "source": "作品曾在维也纳被试奏，却没有在舒伯特生前获得正式公开演出的机会。1839年，罗伯特·舒曼（Robert Schumann）从舒伯特兄长费迪南德（Ferdinand Schubert）保存的音乐中认识了这部交响曲，推动它走向莱比锡。[21]",
+          "text": "The work was tried out in Vienna but received no formal public performance during Schubert’s lifetime. In 1839 Robert Schumann encountered it among music kept by Schubert’s brother Ferdinand, and helped bring it to Leipzig.[21]"
+        },
+        {
+          "source_sha256": "76f4ff9d39de40275495daaccb0aef937c7775383c856022ccd722680e890c83",
+          "source": "同年3月21日，费利克斯·门德尔松（Felix Mendelssohn）指挥莱比锡布商大厦管弦乐团（Gewandhausorchester），让作品登上公开音乐会舞台。那次演出仍有大量删节；舒伯特本人已经去世十余年，无法听到自己的音乐终于面对听众。[18]",
+          "text": "On 21 March that year Felix Mendelssohn conducted the Leipzig Gewandhausorchester in its public concert debut. The performance still contained substantial cuts; Schubert had been dead for more than a decade and could not hear his music finally face an audience.[18]"
+        },
+        {
+          "source_sha256": "726298a237da0b7ea4d8981e972d117de25ae16fd62e5dfd98685ae5d431d069",
+          "source": "舒曼留下了那句著名的赞叹：“天国般的长度”（heavenly length）。他把作品比作让读者不断延续想象的长篇小说。[22] 对某些乐队而言，连续奔流的弦乐音符曾经意味着疲劳与困难；对舒曼而言，这种长度打开了一个值得长久停留的世界。[21][22] 带着这两种感受去听，也许更能理解它：演奏者需要持续付出体力，听众则逐渐学会与音乐共同生活。",
+          "text": "Schumann left the famous praise “heavenly length”, comparing the work to a novel that continually extends a reader’s imagination.[22] For some orchestras, the uninterrupted stream of string notes meant fatigue and difficulty; for Schumann, its length opened a world worth inhabiting.[21][22] Keep both responses in mind: performers must sustain physical effort, while listeners gradually learn to live alongside the music."
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical features and how to listen"
+        },
+        {
+          "source_sha256": "9cb977465ce4e3e160a8bf404ed52829f2dafdf3dca7d651569b44229aa7cd17",
+          "source": "第一乐章从圆号开始。“行板”（Andante）的旋律朴素而宽阔，像远处传来的一次呼唤。先把它的轮廓留在心里：音调如何上行，又如何缓缓落下。其他乐器接续以后，声音逐渐变厚，音乐转入“快板，但不过分”（Allegro ma non troppo），附点节奏与三连音形成持续向前的动力。[18]",
+          "text": "The first movement begins with horns. Their Andante melody is simple and broad, like a distant call. Keep its contour in mind: how it rises and slowly falls. Other instruments continue it, the sound thickens and the music turns to Allegro ma non troppo, with dotted rhythms and triplets generating continuous forward motion.[18]"
+        },
+        {
+          "source_sha256": "a7559138a6e2b048770b1a07b346429da76ada6d426b02ec07c587115b31f6ef",
+          "source": "这条开头的圆号旋律，是理解整段旅程最有用的线索。它在第一乐章尾声中再次得到宏大的陈述，经过漫长的行进，最初的呼唤终于成为全体乐队共同承担的声音。还可以听听长号：它们常在音乐内部歌唱，使铜管的颜色与旋律本身融为一体。[18]",
+          "text": "That opening horn melody is the most useful thread through the journey. Its grand restatement in the first movement’s coda makes the initial call, after a long march, a sound the whole orchestra carries together. Listen too for trombones: they often sing within the music, blending brass colour into the melody itself.[18]"
+        },
+        {
+          "source_sha256": "746054695222e2c0369248fdf832f3b6de64b6cb4b467e7c3e88557fb9537c83",
+          "source": "第二乐章是“流动的行板”（Andante con moto），以Ａ小调展开。稳定的步伐承托着双簧管的旋律，温柔的歌唱与更强硬的乐队回答交替出现。这个乐章中最震动人的位置，是中后段持续增长的高潮：声音被推到几乎无法承受的强度，随后骤然停止，全体静默。大提琴小心地重新开始，先前熟悉的音乐仿佛已经走过一场灾难。[23]",
+          "text": "The second movement, Andante con moto, unfolds in A minor. A steady tread supports the oboe melody, with tender singing alternating with more forceful orchestral replies. The most shocking point is a growing climax in the middle-to-later stretch: sound rises to almost unbearable intensity, then abruptly stops in total silence. Cellos cautiously begin again, and familiar music seems to have survived a disaster.[23]"
+        },
+        {
+          "source_sha256": "50199379d52646e57fbe127fc5731af5171dc6d4ca334c7429715be575fa8678",
+          "source": "第三乐章的谐谑曲（Scherzo）恢复了身体的力量。弦乐有结实的动作，旋律又不断露出舞蹈的摆动；中央三声中部（Trio）则铺开更宽、更柔和的歌唱，带着连德勒舞曲（Ländler）的乡间气息。[23] 听这里时，可以让身体先理解：重音怎样落地，乐句怎样旋转，厚实的乐队怎样突然变得轻盈。",
+          "text": "The third movement’s Scherzo restores bodily strength. Strings make firm gestures while melodies keep revealing a dancing swing; the central Trio spreads a broader, gentler song with the rustic character of a Ländler.[23] Let the body understand first: how accents touch down, phrases turn and a substantial orchestra suddenly becomes light."
+        },
+        {
+          "source_sha256": "86c9b272cf2bc2428871e27f57e24eb24e7cb9f04ce0ad4a795e8c525e540639",
+          "source": "终乐章的“活泼的快板”（Allegro vivace）把能量再次释放。弦乐三连音连续奔流，木管与铜管的旋律在上方展开；其中一组主题从四个重复音出发，容易成为耳朵能够抓住的路标。[21][25] 留意这些重复音周围不断改变的和声与力度，会听到同一个动作怎样获得新的方向。",
+          "text": "The finale’s Allegro vivace releases energy again. String triplets flow continuously, with woodwind and brass melodies unfolding above; one thematic group starts with four repeated notes, an easily grasped landmark.[21][25] Notice the changing harmony and dynamics around these notes, hearing the same gesture acquire a new direction."
+        },
+        {
+          "source_sha256": "af8e1611ba3105022dea67cab2cdf69609693b4bad05f64414a5f3728172481c",
+          "source": "在终乐章展开部开头附近，木管还闪过贝多芬《欢乐颂》（Ode to Joy）旋律的回声。[24] 它很快融入舒伯特自己的运动之中。一路听到最后，熟悉材料的反复逐渐积累起一种共同前行的力量，Ｃ大调的明亮终于充满整个空间。",
+          "text": "Near the start of the finale’s development, an echo of Beethoven’s Ode to Joy flashes through the woodwinds.[24] It quickly merges into Schubert’s own movement. As the journey continues, repeated familiar material gradually accumulates the force of travelling together, until C-major brightness fills the space."
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Connections with this concert"
+        },
+        {
+          "source_sha256": "8a8aa6651d3bd8f038f95fc98e514969e9e0bcb8d2a97e01f7efe41c01347424",
+          "source": "这首作品把整晚的听觉经验带向远方。莫扎特已经让我们留意材料怎样返回，尼尔森让我们听见不同乐器怎样相处；到了舒伯特，这些细节进入更长的呼吸，成为一个大世界的组成部分。",
+          "text": "The work takes the evening’s listening experience far afield. Mozart has alerted us to returning material, Nielsen to the ways different instruments coexist; with Schubert, these details enter a longer breath and become parts of a large world."
+        },
+        {
+          "source_sha256": "8dc334fd76f72dfc7ce80e2ec3e6d669599788b722d0e16a1c5fdadb176fb9d6",
+          "source": "这里很值得听指挥怎样连接段落、保留舞蹈的弹性，并让木管与铜管的歌唱穿过忙碌的弦乐。比较评述曾指出，即使同一位指挥演奏这部作品，不同乐队的长号音色、旋律流动与高潮层次，也能带来不同的整体感受。[25] 在贝林坎皮与奥克兰爱乐乐团的现场，最值得期待的，正是最初那声圆号呼唤怎样一步步成长，最终把整个乐队和听众带入它的辽阔之中。",
+          "text": "Listen to how the conductor links sections, preserves dance elasticity and lets the woodwind and brass sing through the busy strings. Comparative reviews have noted that even with the same conductor, different orchestras’ trombone timbres, melodic flow and layered climaxes can alter the overall experience.[25] With Bellincampi and Auckland Philharmonia live, anticipation centres on how the initial horn call grows, step by step, ultimately drawing orchestra and audience into its breadth."
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "1e6213ccc47f44b4dc26ab2672fb424e9bd31ae9a939a5a16e95fdc8e58911db",
+          "source": "1. [Cliff Eisen：《Mozart Biography》— https://mmc.kdl.kcl.ac.uk/documents/5/MOZART_BIOGRAPHY_MMC-v2.pdf](https://mmc.kdl.kcl.ac.uk/documents/5/MOZART_BIOGRAPHY_MMC-v2.pdf)\n2. [萨尔茨堡莫扎特基金会：《KV 318 — Symphony in G》— https://kv.mozarteum.at/en/work/sinfonie-in-g-4235](https://kv.mozarteum.at/en/work/sinfonie-in-g-4235)\n3. [萨尔茨堡莫扎特基金会：《Mozartwoche 2026 — Salzburg，mon amour》节目册— https://mozarteum.at/static/38e4a724260370d29d7bcfd44499ec77/MoWo_26_28_Salzburg-mon-amour_WEB.pdf](https://mozarteum.at/static/38e4a724260370d29d7bcfd44499ec77/MoWo_26_28_Salzburg-mon-amour_WEB.pdf)\n4. [《新莫扎特全集》：《Zaide》前言— https://dme.mozarteum.at/DME/objs/pdf/nma_51_-13_-3_eng.pdf](https://dme.mozarteum.at/DME/objs/pdf/nma_51_-13_-3_eng.pdf)\n5. [Neal Zaslaw：莫扎特交响曲录音解说，《Symphony No．32》部分— https://christermalmberg.se/documents/musik/klassiskt/mozart/mozart_verk_symfonier_zaslaw_skivkommentarer_eng.php](https://christermalmberg.se/documents/musik/klassiskt/mozart/mozart_verk_symfonier_zaslaw_skivkommentarer_eng.php)\n6. [Chandos：《Mozart — Piano Concertos，etc．，Vol．5》唱片册，《Symphony No．32》部分— https://www.chandos.net/chanimages/Booklets/CH20137.pdf](https://www.chandos.net/chanimages/Booklets/CH20137.pdf)\n7. [Auckland Philharmonia：《Schubert’s Great Symphony》演出页面— https://aucklandphil.nz/concert/schuberts-great-symphony/](https://aucklandphil.nz/concert/schuberts-great-symphony/)\n8. [Malmö Opera：《Giordano Bellincampi》— https://www.malmoopera.se/medverkande/giordano-bellincampi](https://www.malmoopera.se/medverkande/giordano-bellincampi)\n9. [Carl Nielsen 150 år：《The Early Years》— https://carlnielsen.org/en/man-myth-and-music/the-early-years](https://carlnielsen.org/en/man-myth-and-music/the-early-years)\n10. [Carl Nielsen 150 år：《Timeline》— https://www.carlnielsen.org/en/timeline](https://www.carlnielsen.org/en/timeline)\n11. [丹麦尼尔森协会：《Kunst og erkendelse》— https://www.carlnielsen.dk/gb/kunst-og-erkendelse/](https://www.carlnielsen.dk/gb/kunst-og-erkendelse/)\n12. [Kirsten Flensborg Petersen：《Carl Nielsen’s Flute Concerto．Form and Revision of the Ending》— https://tidsskrift.dk/carlnielsenstudies/article/download/27737/24416/63992](https://tidsskrift.dk/carlnielsenstudies/article/download/27737/24416/63992)\n13. [Dacapo Records：《Nielsen — Concertos》唱片解说— https://www.dacapo-records.dk/en/recordings/nielsen-concertos](https://www.dacapo-records.dk/en/recordings/nielsen-concertos)\n14. [Laurie Shulman：New Jersey Symphony节目解说及长笛家Bart Feller访谈— https://www.njsymphony.org/program_notes/detail/program-notes-ravels-bolero](https://www.njsymphony.org/program_notes/detail/program-notes-ravels-bolero)\n15. [Ryan Ross：《Nielsen’s Arcadia：The Case of the Flute Concerto》— https://tidsskrift.dk/carlnielsenstudies/article/download/27773/24452/64138](https://tidsskrift.dk/carlnielsenstudies/article/download/27773/24452/64138)\n16. [Elizabeth Kerr：《Musical Soulmates》，Melanie Lançon访谈— https://www.fivelines.nz/articles/musical-soulmates](https://www.fivelines.nz/articles/musical-soulmates)\n17. [Leone Buyse：《Former Students》，Melanie Lançon条目— https://www.leonebuyse.com/former-students](https://www.leonebuyse.com/former-students)\n18. [Jan Swafford：Boston Symphony Orchestra，《Symphony in C，D．944，The Great》— https://www.bso.org/works/schubert-symphony-in-c-the-great](https://www.bso.org/works/schubert-symphony-in-c-the-great)\n19. [G．Henle Verlag：《Schubert — Octet，D．803》前言及1824年书信引文— https://www.henle.de/media/df/06/ab/1697725911/9562-1697725910-sync.pdf](https://www.henle.de/media/df/06/ab/1697725911/9562-1697725910-sync.pdf)\n20. [John M．Gingerich：《Schubert’s Beethoven Project》导论— https://assets.cambridge.org/97805216/50878/excerpt/9780521650878_excerpt.pdf](https://assets.cambridge.org/97805216/50878/excerpt/9780521650878_excerpt.pdf)\n21. [Hugh Macdonald：The Cleveland Orchestra，《Symphony No．9，“The Great”》— https://www.clevelandorchestra.com/works/schubert-symphony-no-9-the-great](https://www.clevelandorchestra.com/works/schubert-symphony-no-9-the-great)\n22. [John Daverio：《Robert Schumann：Herald of a “New Poetic Age”》，《The Symphonic Year：1841》— https://academic.oup.com/book/49301/chapter-abstract/422356054](https://academic.oup.com/book/49301/chapter-abstract/422356054)\n23. [Susanne Stähr：Berliner Philharmoniker，《Symphony in C major，D．944，“Great”》节目解说— https://www.berliner-philharmoniker.de/en/programme-notes/franz-schubert-symphony-no-8-in-c-major-d-944-great/](https://www.berliner-philharmoniker.de/en/programme-notes/franz-schubert-symphony-no-8-in-c-major-d-944-great/)\n24. [Princeton Symphony Orchestra：《Schubert — Symphony No．9 Program Note》— https://www.princetonsymphony.org/schubert-symphony-no-9-program-note](https://www.princetonsymphony.org/schubert-symphony-no-9-program-note)\n25. [Michael Greenhalgh：《Schubert — Symphony No．9》，Mackerras两版录音比较，MusicWeb International— https://www.musicweb-international.com/classrev/2008/dec08/Schubert9_Mackerras_sigcd133.htm](https://www.musicweb-international.com/classrev/2008/dec08/Schubert9_Mackerras_sigcd133.htm)",
+          "text": "1. [Cliff Eisen: Mozart Biography — https://mmc.kdl.kcl.ac.uk/documents/5/MOZART_BIOGRAPHY_MMC-v2.pdf](https://mmc.kdl.kcl.ac.uk/documents/5/MOZART_BIOGRAPHY_MMC-v2.pdf)\n2. [Salzburg Mozarteum Foundation: KV 318 — Symphony in G — https://kv.mozarteum.at/en/work/sinfonie-in-g-4235](https://kv.mozarteum.at/en/work/sinfonie-in-g-4235)\n3. [Salzburg Mozarteum Foundation: Mozartwoche 2026 — Salzburg, mon amour, programme — https://mozarteum.at/static/38e4a724260370d29d7bcfd44499ec77/MoWo_26_28_Salzburg-mon-amour_WEB.pdf](https://mozarteum.at/static/38e4a724260370d29d7bcfd44499ec77/MoWo_26_28_Salzburg-mon-amour_WEB.pdf)\n4. [New Mozart Edition: Zaide, preface — https://dme.mozarteum.at/DME/objs/pdf/nma_51_-13_-3_eng.pdf](https://dme.mozarteum.at/DME/objs/pdf/nma_51_-13_-3_eng.pdf)\n5. [Neal Zaslaw: Mozart symphony recording notes, Symphony No.32 section — https://christermalmberg.se/documents/musik/klassiskt/mozart/mozart_verk_symfonier_zaslaw_skivkommentarer_eng.php](https://christermalmberg.se/documents/musik/klassiskt/mozart/mozart_verk_symfonier_zaslaw_skivkommentarer_eng.php)\n6. [Chandos: Mozart — Piano Concertos, etc., Vol.5, recording booklet, Symphony No.32 section — https://www.chandos.net/chanimages/Booklets/CH20137.pdf](https://www.chandos.net/chanimages/Booklets/CH20137.pdf)\n7. [Auckland Philharmonia: Schubert’s Great Symphony, concert page — https://aucklandphil.nz/concert/schuberts-great-symphony/](https://aucklandphil.nz/concert/schuberts-great-symphony/)\n8. [Malmö Opera: Giordano Bellincampi — https://www.malmoopera.se/medverkande/giordano-bellincampi](https://www.malmoopera.se/medverkande/giordano-bellincampi)\n9. [Carl Nielsen 150 år: The Early Years — https://carlnielsen.org/en/man-myth-and-music/the-early-years](https://carlnielsen.org/en/man-myth-and-music/the-early-years)\n10. [Carl Nielsen 150 år: Timeline — https://www.carlnielsen.org/en/timeline](https://www.carlnielsen.org/en/timeline)\n11. [Danish Carl Nielsen Society: Kunst og erkendelse (Art and Understanding) — https://www.carlnielsen.dk/gb/kunst-og-erkendelse/](https://www.carlnielsen.dk/gb/kunst-og-erkendelse/)\n12. [Kirsten Flensborg Petersen: Carl Nielsen’s Flute Concerto. Form and Revision of the Ending — https://tidsskrift.dk/carlnielsenstudies/article/download/27737/24416/63992](https://tidsskrift.dk/carlnielsenstudies/article/download/27737/24416/63992)\n13. [Dacapo Records: Nielsen — Concertos, recording notes — https://www.dacapo-records.dk/en/recordings/nielsen-concertos](https://www.dacapo-records.dk/en/recordings/nielsen-concertos)\n14. [Laurie Shulman: New Jersey Symphony programme notes and interview with flautist Bart Feller — https://www.njsymphony.org/program_notes/detail/program-notes-ravels-bolero](https://www.njsymphony.org/program_notes/detail/program-notes-ravels-bolero)\n15. [Ryan Ross: Nielsen’s Arcadia: The Case of the Flute Concerto — https://tidsskrift.dk/carlnielsenstudies/article/download/27773/24452/64138](https://tidsskrift.dk/carlnielsenstudies/article/download/27773/24452/64138)\n16. [Elizabeth Kerr: Musical Soulmates, interview with Melanie Lançon — https://www.fivelines.nz/articles/musical-soulmates](https://www.fivelines.nz/articles/musical-soulmates)\n17. [Leone Buyse: Former Students, Melanie Lançon entry — https://www.leonebuyse.com/former-students](https://www.leonebuyse.com/former-students)\n18. [Jan Swafford, Boston Symphony Orchestra: Symphony in C, D.944, The Great — https://www.bso.org/works/schubert-symphony-in-c-the-great](https://www.bso.org/works/schubert-symphony-in-c-the-great)\n19. [G. Henle Verlag: Schubert — Octet, D.803, preface and quotation from the 1824 letter — https://www.henle.de/media/df/06/ab/1697725911/9562-1697725910-sync.pdf](https://www.henle.de/media/df/06/ab/1697725911/9562-1697725910-sync.pdf)\n20. [John M. Gingerich: Schubert’s Beethoven Project, introduction — https://assets.cambridge.org/97805216/50878/excerpt/9780521650878_excerpt.pdf](https://assets.cambridge.org/97805216/50878/excerpt/9780521650878_excerpt.pdf)\n21. [Hugh Macdonald, The Cleveland Orchestra: Symphony No.9, The Great — https://www.clevelandorchestra.com/works/schubert-symphony-no-9-the-great](https://www.clevelandorchestra.com/works/schubert-symphony-no-9-the-great)\n22. [John Daverio: Robert Schumann: Herald of a “New Poetic Age”, The Symphonic Year: 1841 — https://academic.oup.com/book/49301/chapter-abstract/422356054](https://academic.oup.com/book/49301/chapter-abstract/422356054)\n23. [Susanne Stähr, Berliner Philharmoniker: Symphony in C major, D.944, Great, programme notes — https://www.berliner-philharmoniker.de/en/programme-notes/franz-schubert-symphony-no-8-in-c-major-d-944-great/](https://www.berliner-philharmoniker.de/en/programme-notes/franz-schubert-symphony-no-8-in-c-major-d-944-great/)\n24. [Princeton Symphony Orchestra: Schubert — Symphony No.9 Program Note — https://www.princetonsymphony.org/schubert-symphony-no-9-program-note](https://www.princetonsymphony.org/schubert-symphony-no-9-program-note)\n25. [Michael Greenhalgh: Schubert — Symphony No.9, comparison of two Mackerras recordings, MusicWeb International — https://www.musicweb-international.com/classrev/2008/dec08/Schubert9_Mackerras_sigcd133.htm](https://www.musicweb-international.com/classrev/2008/dec08/Schubert9_Mackerras_sigcd133.htm)"
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "b0c6202068dfafe23dd41cba30c5349cda6e4c7846294cbc3c760da87955909d",
+      "origin": "adopted_legacy_pair"
+    },
+    "listening-guide.md": {
+      "source_sha256": "9526275eba83296d097831f022eb082cfe9e6ff75e97a077c68ecf6573e4d836",
+      "blocks": [
+        {
+          "source_sha256": "b1815a52bd74728b59cd36e2d0d12d6cb3423c56af1e563e1782b1081a406d46",
+          "source": "## 1. 沃尔夫冈·阿马德乌斯·莫扎特 — G大调第三十二交响曲",
+          "text": "## 1. Wolfgang Amadeus Mozart — Symphony No. 32 in G major"
+        },
+        {
+          "source_sha256": "5fba0d3041d2aa1552f3dc116168504e9b68e9e27cbe2d43e0aea28a00fe4feb",
+          "source": "这份由林恩唱片公司于2010年录制的录音，由查尔斯·马克拉斯爵士指挥苏格兰室内乐团演奏。",
+          "text": "Sir Charles Mackerras conducts the Scottish Chamber Orchestra in this 2010 recording from Linn Records."
+        },
+        {
+          "source_sha256": "65351d4a57fcd364ed24bba1b18795823206fd04afdeee96c0d85c9398b96877",
+          "source": "- **音轨 1 · 0:00** 精神抖擞的快板（Allegro spiritoso）一开始便迸发出蓬勃的活力。留意乐团全奏时强劲有力的开场音型，与随后灵巧应答的弦乐之间的对比。[1]\n- **音轨 1 · 约 0:50** 一个更为优雅的乐思浮现出来。记住它轻盈的气质，尤其留意那些短小的乐句如何为各件乐器的应答留出空间。临近结尾时，你还会再次听到它。[1]\n- **音轨 1 · 约 2:15** 开头的活力再度凝聚。听听音乐如何让人越来越期待回到G大调，再留意莫扎特如何出人意料地转变方向。[2]\n- **音轨 2 · 0:00** 行板（Andante）开启了一片更为宁静的天地。旋律舒展为更长的乐句，在弦乐的衬托下，各件木管乐器的音色也更容易分辨了。[1]\n- **音轨 2 · 约 1:25** 留意行板主旋律的再现。这一次，跟着伴奏听，感受莫扎特能从一个熟悉的乐句中引出多少暖意。[1]\n- **音轨 2 · 约 2:55** 音乐回到开头的速度（Primo tempo）。留意先前两个主题中较为柔和的那个如何率先回归，恰好颠倒了莫扎特最初呈示这两个主题的顺序。[2]\n- **音轨 2 · 约 4:05** 强劲有力的开场素材终于重新占据主导地位。圆号、小号和定音鼓为收尾的乐句增添了节庆般的灿烂光彩。[1]",
+          "text": "- **Track 1 · 0:00** The Allegro spiritoso bursts into life. Listen for the contrast between the full orchestra's emphatic opening gestures and the nimble strings that answer them. [1]\n- **Track 1 · approx. 0:50** A more graceful idea emerges. Remember its lighter character, particularly the way short phrases leave room for instrumental replies. You will hear it again near the end. [1]\n- **Track 1 · approx. 2:15** The opening energy gathers again. Listen to the mounting expectation of a return to G major, then notice how Mozart unexpectedly changes direction. [2]\n- **Track 2 · 0:00** The Andante opens a quieter space. The melody stretches into longer phrases, and individual woodwind colours become easier to distinguish against the strings. [1]\n- **Track 2 · approx. 1:25** Listen for the return of the Andante's principal melody. Follow the accompaniment this time and notice how much warmth Mozart can draw from a familiar phrase. [1]\n- **Track 2 · approx. 2:55** The opening speed returns in the Primo tempo. Listen for the gentler of the two earlier themes coming back first, reversing the order in which Mozart introduced them. [2]\n- **Track 2 · approx. 4:05** The forceful opening material finally reclaims the foreground. Horns, trumpets and timpani give the closing gestures their festive brilliance. [1]"
+        },
+        {
+          "source_sha256": "742e4a7bcf9c1fc50cc618a7607d06f3caf5142e7a4b1815f837b24e5be8fff1",
+          "source": "## 2. 卡尔·尼尔森 — 长笛与管弦乐队协奏曲",
+          "text": "## 2. Carl Nielsen — Concerto for Flute and Orchestra"
+        },
+        {
+          "source_sha256": "3edc39a7ec1c23a6024ad8219bee7f491b8b4509abb7cec9636561ccacfcff88",
+          "source": "在这份由尚多斯唱片公司于2024年录制的录音中，亚当·沃克担任长笛独奏，爱德华·加德纳指挥卑尔根爱乐乐团协奏。[3]",
+          "text": "Adam Walker plays the flute with the Bergen Philharmonic Orchestra conducted by Edward Gardner in this 2024 Chandos recording. [3]"
+        },
+        {
+          "source_sha256": "2dab39a7b9f971ebab9974eb24aad744d5b5adbf844f49db9f035822ecb087ab",
+          "source": "- **音轨 1 · 0:00** 中庸的快板（Allegro moderato）以乐队各声部间躁动不安的对答开场。听听长笛如何迅速展现出自己的个性，在绵长如歌的旋律与快速、棱角分明的跳进之间穿梭。[4]\n- **音轨 1 · 约 2:00** 跟着长笛与单簧管的对话听。两者的音色如此相近，仿佛一件乐器接过了另一件乐器尚未说完的话。[5]\n- **音轨 1 · 约 4:30** 留意长笛如何奏出一段更为舒展、充满田园气息的旋律。周围的和声不断变换，让这片刻的安宁显得格外动人。[4]\n- **音轨 1 · 约 6:30** 留意低音长号的介入。它低沉而坚定的声音几乎立刻改变了乐队各声部之间的平衡。听听长笛如何回应这位突如其来的挑战者。[4]\n- **音轨 1 · 约 9:15** 随着独奏的写法越发自由，听听长笛华丽的装饰乐句之下还有哪些声音。定音鼓轻轻的滚奏和其他乐器不时的插话，让这段华彩听起来仿佛是一场仍在远处延续的对话。[5]\n- **音轨 1 · 约 11:00** 长笛温柔的一面愈发鲜明。留意在先前与乐队的几番交锋之后，它那些悠长而抒情的乐句听起来有多么不同。[4]\n- **音轨 2 · 0:00** 略带小快板意味的段落（Allegretto, un poco）以乐队短暂的骚动开场。长笛奏着一支近乎童稚的曲调登场，轻巧的吐音让先前那番骚动显得格外小题大做，妙趣横生。[6]\n- **音轨 2 · 约 2:00** 不过分缓慢的柔板（Adagio ma non troppo）带来了更为内省的情绪。跟着长笛绵长的气息听，也留意下方轻柔的弦乐织体如何托住它。[7]\n- **音轨 2 · 约 4:40** 留意进行曲速度（Tempo di marcia）的出现。先前俏皮的音乐素材有了更坚定的步伐，仿佛长笛突然发现自己正领着一支队伍前行。[6]\n- **音轨 2 · 约 6:15** 低音长号带着一个惊喜回来了。它接过第一乐章中那段田园风格的旋律，如今和长笛说起了同一种音乐语言。留意它在最后的对答中那些调皮的滑音。[7]",
+          "text": "- **Track 1 · 0:00** The Allegro moderato begins with a restless orchestral exchange. Hear how quickly the flute establishes its own character, moving between sustained singing and quick, angular leaps. [4]\n- **Track 1 · approx. 2:00** Follow the conversation between flute and clarinet. Their colours are close enough for one instrument to seem to finish the other's sentence. [5]\n- **Track 1 · approx. 4:30** Listen for the flute finding a more expansive, pastoral melody. The surrounding harmony keeps shifting, making these moments of repose especially striking. [4]\n- **Track 1 · approx. 6:30** Watch for the bass trombone's intervention. Its low, assertive voice changes the balance of the orchestra almost immediately. Listen to how the flute responds to this unexpected challenger. [4]\n- **Track 1 · approx. 9:15** As the solo writing becomes freer, listen beneath the flute's flourishes. Quiet timpani rolls and instrumental interjections make the cadenza feel like a conversation continuing at a distance. [5]\n- **Track 1 · approx. 11:00** The flute's gentler voice comes increasingly into focus. Notice how differently its long, lyrical phrases sound after the earlier orchestral confrontations. [4]\n- **Track 2 · 0:00** The Allegretto, un poco begins with a brief orchestral disturbance. The flute enters with an almost childlike tune, its light articulation making the preceding commotion seem wonderfully disproportionate. [6]\n- **Track 2 · approx. 2:00** The Adagio ma non troppo brings a more inward mood. Follow the flute's sustained breath and the softer string textures supporting it. [7]\n- **Track 2 · approx. 4:40** Listen for the Tempo di marcia. The earlier playful material acquires a firmer tread, as though the flute has suddenly found itself leading a procession. [6]\n- **Track 2 · approx. 6:15** The bass trombone returns with a surprise. It takes up the pastoral melody from the first movement, now sharing the flute's musical language. Listen for its mischievous glissandi in the closing exchange. [7]"
+        },
+        {
+          "source_sha256": "ed50be106c174acfb3ccdfb458e78056d4a95db5d9ea4365e1759b1efd3fce01",
+          "source": "## 3. 弗朗茨·舒伯特 — C大调第九交响曲《伟大》",
+          "text": "## 3. Franz Schubert — Symphony No. 9 in C major, 'The Great'"
+        },
+        {
+          "source_sha256": "4174ba1aea5a58c0d50f0d9bdb4b54bf9396233a9517ac0d5ec5b74c394c1dab",
+          "source": "这份由德意志留声机公司于2015年录制的录音，由克劳迪奥·阿巴多指挥莫扎特乐团演奏。[8]",
+          "text": "Claudio Abbado conducts Orchestra Mozart in this 2015 recording from Deutsche Grammophon. [8]"
+        },
+        {
+          "source_sha256": "1b104df23c5667b91d62866f626a17fa6b024bfba475d6b71135885fd5c7a752",
+          "source": "- **音轨 1 · 0:00** 两支圆号齐奏出开篇的行板（Andante）旋律。记住最初三个上行的音，以及整个乐句宽广的弧线。听听乐队的其他声部如何逐渐接过这段旋律。[9]\n- **音轨 1 · 约 3:15** 不过分快的快板（Allegro ma non troppo）逐渐积聚起动力。试着从流动的三连音中辨出弦乐鲜明的附点节奏，这两种不同的律动共同推动着音乐向前。[9][10]\n- **音轨 1 · 约 15:15** 留意开篇的圆号旋律如何在尾声中以恢宏的气势再现。起初仿佛来自远方的一声呼唤，如今似乎已属于整个乐队。[10]",
+          "text": "- **Track 1 · 0:00** Two horns sound the opening Andante melody in unison. Remember its first three ascending notes and the broad curve of the phrase. Listen as the rest of the orchestra gradually takes possession of it. [9]\n- **Track 1 · approx. 3:15** The Allegro ma non troppo gathers momentum. Pick out the strings' sharply dotted rhythm against the flowing triplets, two different kinds of movement that propel the music forward together. [9][10]\n- **Track 1 · approx. 15:15** Listen for the opening horn melody returning on a magnificent scale in the coda. What began as a distant call now seems to belong to the entire orchestra. [10]"
+        },
+        {
+          "source_sha256": "53a344cfd76dcde268945f84ab479c1b28b94499b4748ad71df52867a7575fed",
+          "source": "- **音轨 2 · 0:00** 稍快的行板（Andante con moto）在A小调上迈出稳健的步伐。双簧管在上方歌唱，音色独特，略带哀婉。随着旋律展开，继续留意下方的脚步声。[10]\n- **音轨 2 · 约 3:15** 一段更温暖、更舒展的旋律在F大调上铺展开来。听听弦乐的分句方式有何变化，感受音乐的呼吸如何变得更加自如。[9]\n- **音轨 2 · 约 10:15** 乐队的紧张感不断加剧，推向一个充满不协和音响的巨大高潮，随后是一阵令人猝不及防的寂静。请格外仔细地听大提琴如何小心翼翼地重新奏响。[11]",
+          "text": "- **Track 2 · 0:00** The Andante con moto establishes a steady tread in A minor. The oboe sings above it with a distinctive, slightly plaintive tone. Keep following the underlying footsteps as the melody unfolds. [10]\n- **Track 2 · approx. 3:15** A warmer, more expansive melody opens out in F major. Listen to the change in the strings' phrasing and how the music seems to breathe more freely. [9]\n- **Track 2 · approx. 10:15** The orchestral pressure builds towards a tremendous dissonant climax, followed by a startling silence. Listen especially carefully to the cellos as they cautiously begin again. [11]"
+        },
+        {
+          "source_sha256": "77b695ee63d5308ab67a1d47829b1e33fc71891705a97f548fd2e21a3e87657c",
+          "source": "- **音轨 3 · 0:00** 谐谑曲（Scherzo）以活力十足的弦乐音型开场。感受重音之下的三拍子律动，留意音乐如何轻而易举地从强劲执着的推进转入摇曳的舞步。[9]\n- **音轨 3 · 约 7:00** 中间的三声中部（Trio）展开了一段更为宽广、从容的舞曲。听听木管乐器如何一同歌唱，感受奥地利兰德勒舞曲轻柔的摇摆。[10]\n- **音轨 3 · 约 10:45** 谐谑曲再现。经过三声中部舒展的旋律，开头的重音又有了十足的弹性。跟着弦乐与管乐之间快速的对答听。[9]",
+          "text": "- **Track 3 · 0:00** The Scherzo begins with vigorous string gestures. Feel the three-beat pulse beneath the accents and notice how readily the music slips from muscular insistence into a dancing swing. [9]\n- **Track 3 · approx. 7:00** The central Trio opens into a broader, more relaxed dance. Listen for the woodwinds singing together and the gentle sway of an Austrian Ländler. [10]\n- **Track 3 · approx. 10:45** The Scherzo returns. After the Trio's spacious melody, the opening accents have a renewed spring. Follow the quick exchanges between strings and winds. [9]"
+        },
+        {
+          "source_sha256": "a4b176a7ec9ef3f218b970a3f46ce6c562673005295b085f284707445ffa04e1",
+          "source": "- **音轨 4 · 0:00** 终曲（Finale）以气势十足的附点音型和一连串奔涌而出的三连音开场。试着在乐队幅度更大的起伏之下，追踪弦乐连绵不断的律动。[9]\n- **音轨 4 · 约 1:45** 留意一次停顿之后圆号连续奏出的四个同音。这个极其简单的信号引出了一个更为抒情、带有进行曲风格的主题，也成了贯穿整个乐章、方便辨认音乐进程的标志。[9]\n- **音轨 4 · 约 13:30** 随着漫长的尾声临近，留意大提琴轻轻颤动的声音。舒伯特从这低回的起点出发，重新凝聚起乐队的力量，直至C大调的灿烂光辉洒满最后几页乐谱。[9]",
+          "text": "- **Track 4 · 0:00** The Finale launches with a commanding dotted figure and a rush of triplets. Try following the continuous string movement underneath the larger orchestral gestures. [9]\n- **Track 4 · approx. 1:45** Listen for four repeated notes in the horns after a pause. This remarkably simple signal introduces a more lyrical, march-like theme and becomes a useful landmark throughout the movement. [9]\n- **Track 4 · approx. 13:30** As the extended coda approaches, listen for the quiet trembling sound of the cellos. From this subdued beginning, Schubert rebuilds the orchestral energy until the full brilliance of C major fills the closing pages. [9]"
+        },
+        {
+          "source_sha256": "95d93065e8a34be82d81b7e09fe98d491a8db7f8a206a74bedbb19ebdf2c6ecf",
+          "source": "## 参考资料",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "eb95a332d6164a9ecd643756557ba7d17db6e52ca83b565dd30c8864ec01360d",
+          "source": "[1] 尚多斯唱片公司，[莫扎特：钢琴协奏曲，第5卷 — 唱片说明册，第三十二交响曲](https://www.chandos.net/chanimages/Booklets/CH20137.pdf)。",
+          "text": "[1] Chandos, [Mozart: Piano Concertos, Vol. 5 — Recording booklet, Symphony No. 32](https://www.chandos.net/chanimages/Booklets/CH20137.pdf)."
+        },
+        {
+          "source_sha256": "ec7af8a1e2cf4944c56082cbdf0d0deeb0a1ab1142fb16a3ac806de51eb7a712",
+          "source": "[2] 索非亚爱乐乐团，[莫扎特：G大调第三十二交响曲，KV 318](https://sofiaphilharmonic.com/en/works/wolfgang-amadeus-mozart-symphony-no-32-in-g-major-kv-318)。",
+          "text": "[2] Sofia Philharmonic, [Mozart: Symphony No. 32 in G major, KV 318](https://sofiaphilharmonic.com/en/works/wolfgang-amadeus-mozart-symphony-no-32-in-g-major-kv-318)."
+        },
+        {
+          "source_sha256": "89746105ffb02491a6e501530113414f24b114e2f96f09c290598a5c2785343e",
+          "source": "[3] Presto Music，[尼尔森：长笛协奏曲、第三交响曲、《潘与绪任克斯》— 尚多斯 CHSA5312](https://www.prestomusic.com/classical/products/9608189--nielsen-flute-concerto-symphony-no-3-pan-and-syrinx)。",
+          "text": "[3] Presto Music, [Nielsen: Flute Concerto, Symphony No. 3, Pan and Syrinx — Chandos CHSA5312](https://www.prestomusic.com/classical/products/9608189--nielsen-flute-concerto-symphony-no-3-pan-and-syrinx)."
+        },
+        {
+          "source_sha256": "c472073a0b320b174a9774f58dcd4bea6f7ad50aaf549b890c516172a7fc2871",
+          "source": "[4] Dacapo 唱片公司，[尼尔森：协奏曲集 — 唱片说明](https://www.dacapo-records.dk/en/recordings/nielsen-concertos)。",
+          "text": "[4] Dacapo Records, [Nielsen: Concertos — Recording notes](https://www.dacapo-records.dk/en/recordings/nielsen-concertos)."
+        },
+        {
+          "source_sha256": "8b07a5e97c288ac6a6b82d6ad87522c5fbf31d5c3aac565fa3b463c34698e77d",
+          "source": "[5] 劳里·舒尔曼，新泽西交响乐团，[曲目解说及长笛演奏家巴特·费勒访谈](https://www.njsymphony.org/program_notes/detail/program-notes-ravels-bolero)。",
+          "text": "[5] Laurie Shulman, New Jersey Symphony, [Programme notes and interview with flautist Bart Feller](https://www.njsymphony.org/program_notes/detail/program-notes-ravels-bolero)."
+        },
+        {
+          "source_sha256": "d11b5441e9f6ea42c5e56c46de691b01f0f78195cc7e0f5c407585fc3296785d",
+          "source": "[6] 索非亚爱乐乐团，[卡尔·尼尔森：长笛协奏曲](https://sofiaphilharmonic.com/en/works/carl-nielsen-flute-concerto)。",
+          "text": "[6] Sofia Philharmonic, [Carl Nielsen: Flute Concerto](https://sofiaphilharmonic.com/en/works/carl-nielsen-flute-concerto)."
+        },
+        {
+          "source_sha256": "05120db7f53bbcc93178fbb82f5cf947c729b47506e9cfc8c16f97f17598e78c",
+          "source": "[7] 瑞安·罗斯，[尼尔森的阿卡迪亚：以《长笛协奏曲》为例](https://tidsskrift.dk/carlnielsenstudies/article/download/27773/24452/64138)，*《卡尔·尼尔森研究》*。",
+          "text": "[7] Ryan Ross, [Nielsen's Arcadia: The Case of the Flute Concerto](https://tidsskrift.dk/carlnielsenstudies/article/download/27773/24452/64138), *Carl Nielsen Studies*."
+        },
+        {
+          "source_sha256": "56d4ef9bff42e6c20344b5d9e287414913877f5121ea73048e03a7e72732f4dc",
+          "source": "[8] 德意志留声机公司，[舒伯特：C大调交响曲《伟大》，D. 944 — 莫扎特乐团与克劳迪奥·阿巴多](https://classical.music.apple.com/us/album/1452276218)。",
+          "text": "[8] Deutsche Grammophon, [Schubert: The \"Great\" C Major Symphony, D. 944 — Orchestra Mozart and Claudio Abbado](https://classical.music.apple.com/us/album/1452276218)."
+        },
+        {
+          "source_sha256": "b122de2b3cf0d6a5b5f74c940bcb0f753471d6a5291c4b42b433b3672ff5910f",
+          "source": "[9] 史蒂文·莱德贝特，阿斯彭音乐节暨音乐学院，[舒伯特：C大调第九交响曲《伟大》，D. 944](https://www.aspenmusicfestival.com/program_notes/view/schubert-symphony-no.-9-in-c-major-d.-944-the-great)。",
+          "text": "[9] Steven Ledbetter, Aspen Music Festival and School, [Schubert: Symphony No. 9 in C major, D. 944, The Great](https://www.aspenmusicfestival.com/program_notes/view/schubert-symphony-no.-9-in-c-major-d.-944-the-great)."
+        },
+        {
+          "source_sha256": "477407e12108449be7f77f3bba27cc7a2fe13bd4d77b697cb17cd6f7d900b94c",
+          "source": "[10] 扬·斯瓦福德，波士顿交响乐团，[舒伯特：C大调交响曲《伟大》，D. 944](https://www.bso.org/works/schubert-symphony-in-c-the-great)。",
+          "text": "[10] Jan Swafford, Boston Symphony Orchestra, [Schubert: Symphony in C, D. 944, The Great](https://www.bso.org/works/schubert-symphony-in-c-the-great)."
+        },
+        {
+          "source_sha256": "0cd037ed5c7fdc111bd2479beb529de05fc22e37d77d91d250b53a1c1c4d6912",
+          "source": "[11] 苏珊娜·施泰尔，柏林爱乐乐团，[舒伯特：C大调交响曲《伟大》，D. 944](https://www.berliner-philharmoniker.de/en/programme-notes/franz-schubert-symphony-no-8-in-c-major-d-944-great/)。",
+          "text": "[11] Susanne Stähr, Berliner Philharmoniker, [Schubert: Symphony in C major, D. 944, Great](https://www.berliner-philharmoniker.de/en/programme-notes/franz-schubert-symphony-no-8-in-c-major-d-944-great/)."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "fbdf7106ab46b3fd12ceed78175c486da856ad20a3f5b38e5d7310643d79aa57",
+      "origin": "authored_from_english_sources"
+    },
+    "selection.md": {
+      "source_sha256": "e4ce2f81d0eaa59a1aba699fd3863e2f8daba39b9d9a8aafe7d56c0749402897",
+      "blocks": [
+        {
+          "source_sha256": "a5065bda977c1b1441e9207438166b0f2f90744a68ae0aae61ddcc7462b9664b",
+          "source": "逐渐熟悉舒伯特的《伟大》交响曲，乐趣之一就在于发现，熟悉的音乐再次响起时，竟能有这么多变化。莫扎特给了我们一个机会，在小得多的篇幅里听到同样的妙处。在他的《G大调第三十二交响曲》中，先听听开头那股气势如何渐渐让位于更富歌唱性的乐风，再听听热闹的场面重现时，什么最吸引你的耳朵。",
+          "text": "One of the pleasures of getting to know Schubert’s Great Symphony is discovering how much can change when familiar music returns. Mozart offers a chance to hear that happen in miniature. In his Symphony No. 32 in G major, listen for how the force of the opening gives way to a more singing style, then for what catches your ear when the bustle resumes."
+        },
+        {
+          "source_sha256": "1eb22d17c20a76d6471a7c3cf8c68f815751fd7bfae64c3542b7811d092d238f",
+          "source": "在林恩唱片公司发行的录音中，查尔斯·麦克拉斯爵士与苏格兰室内乐团让这些转折格外容易听清。西蒙·汤普森赞赏麦克拉斯既能营造出激动人心的气氛，又能给中间的行板留出呼吸的空间。安东尼·霍奇森则特别提到，结尾段落中高音圆号的音色鲜明得妙不可言。演奏既有向前推进的势头，各件乐器又清晰可辨，乐团的整体音响也饱满得令人满足。凭着这几点，麦克拉斯在这部作品中略胜约翰·艾略特·加德纳爵士一筹。到了乐句收尾处，麦克拉斯轻快地一带而过，赫伯特·冯·卡拉扬则让暖意多停留片刻，乐团的音响也更为宽广。",
+          "text": "Sir Charles Mackerras and the Scottish Chamber Orchestra make those transitions particularly easy to follow on their Linn recording. Simon Thompson admires the excitement Mackerras generates while still giving the central Andante room to breathe. Antony Hodgson singles out the wonderfully distinct colour of the high horns in the closing section. That combination of momentum and instrumental clarity, with a satisfying fullness to the ensemble sound, gives Mackerras the edge over Sir John Eliot Gardiner here. Mackerras moves briskly through the ends of phrases, where Herbert von Karajan offers more lingering warmth and a broader orchestral sound."
+        },
+        {
+          "source_sha256": "12d236466bea246577c684b3a4580eab9a4c065007eab46aab0b7602fad4915a",
+          "source": "听尼尔森的《长笛协奏曲》，有一半的乐趣在于听谁打断了谁。在尚多斯唱片公司发行的录音中，亚当·沃克让长笛富有田园气息的旋律流淌得自然舒展，表情丰富，爱德华·加德纳与卑尔根爱乐乐团也让长号和定音鼓各抒己见。正如里克森和塞克森各自在评论中所说，这场演奏鲜明地展现了协奏曲中几种迥异的个性。试着从乐队里相互争先的几条旋律线中挑一条，即使长笛重新吸引了你的注意力，也继续循着它听下去。听来突如其来的情绪转变，或许早已酝酿多时。凭着这种连贯感，沃克与加德纳的演绎比米尔曼与路易西的版本更胜一筹，不过演奏者的从容自持，也让尼尔森那些古怪的奇思妙想少了几分野性。",
+          "text": "In Nielsen’s Flute Concerto, half the fun is hearing who interrupts whom. On Chandos, Adam Walker gives the flute’s pastoral melodies an expressive, easy flow, while Edward Gardner and the Bergen Philharmonic Orchestra let the trombone and timpani have their say. As Rickson and Seckerson each observe, the performance brings out the concerto’s contrasting personalities. Try following one of the competing orchestral lines even after the flute has reclaimed your attention. What sounded like a sudden change of mood may turn out to have been brewing for some time. That sense of continuity favours Walker and Gardner over Miilmann and Luisi, though the performers’ poise takes a little of the wildness out of Nielsen’s eccentricities."
+        },
+        {
+          "source_sha256": "73e44cafd703d41fc9d108c6ba86bbeba5e698fe14baf99c3f232518f57967ac",
+          "source": "克劳迪奥·阿巴多与莫扎特乐团给了你将近63分钟，去体会在舒伯特《第九交响曲》中重遇熟悉乐句的乐趣。坦纳的乐评和《*BBC音乐杂志*》的版本比较都提醒听众，在德意志留声机公司发行的这版录音中，反复段里有不少发现等着你。一旦听熟了旋律的走向，不妨把注意力移到它下方那些较轻的声部上。乐器音色的一次变化，或是一个乐句在处理上的细微起伏，都能让你听出，一段亲密的对话如何逐渐发展成舒伯特笔下气势磅礴的高潮。尼古劳斯·哈农库特的演绎更为紧凑，节奏的律动也更有催促感。阿巴多在速度上给自己留了些自由，等你适应了他那舒展的步调，便能听出那些轻声细语的对话对整部交响曲的恢宏气势有多重要。",
+          "text": "Claudio Abbado and Orchestra Mozart give you nearly 63 minutes to explore the pleasures of recognition in Schubert’s Ninth. Tanner’s review and *BBC Music Magazine*’s comparative survey both draw attention to the discoveries that await in the repeats on this Deutsche Grammophon recording. Once you know where a melody is heading, let your ear wander to the quieter parts underneath it. A change of instrumental colour or a subtly shaped phrase can reveal how an intimate exchange grows into one of Schubert’s immense climaxes. Nikolaus Harnoncourt offers a more compact reading with a more insistent pulse. Abbado allows himself some freedom with the tempo, and the reward for settling into his expansive pace is hearing how much those quiet exchanges matter to the sweep of the whole symphony."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "9a0ba2dedd4d4bb461a01af85b23842f0254391523ebb9c17e37eb9e2206f269",
+      "origin": "authored_from_english_sources"
+    }
+  }
+}

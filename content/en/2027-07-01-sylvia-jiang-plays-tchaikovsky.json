@@ -1,0 +1,664 @@
+{
+  "concert_id": "2027-07-01-sylvia-jiang-plays-tchaikovsky",
+  "files": {
+    "research.md": {
+      "source_sha256": "68192075af7fecdbc95808bd23079f083a80ee4802370286df9f1cfb3a5d145c",
+      "blocks": [
+        {
+          "source_sha256": "749d0443f8c0502740a74cf9f1bb33f077d57278d4ecd71f001978addc8140ec",
+          "source": "## 1. 道格拉斯·利尔本《森林》 · Douglas Lilburn — Forest",
+          "text": "## 1. Douglas Lilburn — Forest"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "be5dc615100c2ec35f77b168f440a48a590c21f18dcb14c11f247ab444900e3b",
+          "source": "道格拉斯·利尔本（Douglas Lilburn，１９１５—２００１）长大于新西兰北岛的乡间。对他来说，山丘、河谷与远处传来的声音，早于音乐厅进入生命。后来，他成为新西兰作曲传统的重要奠基者，写交响曲、培养年轻作曲家，又走进电子音乐工作室，继续寻找这片土地能够拥有的声音。[[1]](https://nzhistory.govt.nz/people/douglas-lilburn)",
+          "text": "Douglas Lilburn (1915–2001) grew up in the countryside of New Zealand’s North Island. Hills, river valleys and sounds carried from afar entered his life before the concert hall did. He later became a major founding figure in New Zealand’s composing tradition, writing symphonies, nurturing younger composers and entering the electronic music studio to continue seeking sounds this land could call its own.[[1]](https://nzhistory.govt.nz/people/douglas-lilburn)"
+        },
+        {
+          "source_sha256": "f416dd686fe061b7a82a03548b5d5d85a136b703d2f2a2fe1e6c6242e077cae0",
+          "source": "但写《森林》（Forest）时，这一切还在前方。１９３６年，他只是一个在基督城求学的年轻人，刚刚开始认真走向作曲。此时的他还没有赴伦敦，尚未成为拉尔夫·沃恩·威廉斯（Ralph Vaughan Williams）的学生。《森林》因此让我们听到一种特别珍贵的时刻：一个人的语言尚未完全形成，却已经知道，自己有某种必须表达的感受。[[3]](https://ir.canterbury.ac.nz/server/api/core/bitstreams/142295e8-e054-40eb-a926-f48ad0644f02/content)[[4]](https://www.douglaslilburn.org/timeline.html)",
+          "text": "When he wrote Forest, however, all this still lay ahead. In 1936 he was simply a young student in Christchurch, just beginning to commit himself to composition. He had yet to travel to London or become a pupil of Ralph Vaughan Williams. Forest lets us hear a particularly precious moment: someone whose language has not fully formed already knows that he has a feeling he must express.[[3]](https://ir.canterbury.ac.nz/server/api/core/bitstreams/142295e8-e054-40eb-a926-f48ad0644f02/content)[[4]](https://www.douglaslilburn.org/timeline.html)"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "e0965e6113fdd501737f11925113f86814c3fdba592cbd089c02b5f02e5372cc",
+          "source": "这部交响诗（tone poem）的起点，是南坎特伯雷皮尔山一带的秋景。利尔本在皮尔森林（Peel Forest）度过一段复活节假期，用十一天写下参赛作品。比赛由澳大利亚作曲家、钢琴家珀西·格兰杰（Percy Grainger）倡议，希望出现能够表达新西兰文化与情感特征的管弦乐音乐。四十九件参赛作品中，《森林》获得第一名。[[2]](https://sounz.org.nz/works/17671)[[3]](https://ir.canterbury.ac.nz/server/api/core/bitstreams/142295e8-e054-40eb-a926-f48ad0644f02/content)",
+          "text": "This tone poem began with an autumn landscape around Mount Peel in South Canterbury. Lilburn spent part of an Easter holiday at Peel Forest, writing his competition entry in eleven days. The competition was initiated by the Australian composer and pianist Percy Grainger, who hoped to encourage orchestral music expressing the cultural and emotional character of New Zealand. Forest won first prize among forty-nine entries.[[2]](https://sounz.org.nz/works/17671)[[3]](https://ir.canterbury.ac.nz/server/api/core/bitstreams/142295e8-e054-40eb-a926-f48ad0644f02/content)"
+        },
+        {
+          "source_sha256": "1cb213ff202a56ed660a7e425df7ac6b22d55ced700ec816ff4b26527f0e4dd0",
+          "source": "这个命题背后，有一个比比赛更大的问题。新西兰的音乐生活长期向欧洲学习：演奏欧洲作品，接受欧洲训练，以欧洲大师衡量水准。那么，一个生活在这里的人，能否让自己的环境进入音乐，成为值得独立倾听的经验？",
+          "text": "Behind that brief lay a question larger than the competition. New Zealand’s musical life had long looked to Europe: performing European works, receiving European training and measuring standards against European masters. Could someone living here bring their own environment into music, making it an experience worth hearing in its own right?"
+        },
+        {
+          "source_sha256": "a2e26aaf8a0890f1770028b670181b6d4a4e98aa163121848f9a396bb8f250d5",
+          "source": "《森林》给出的回答很年轻，也很诚恳。它采用熟悉的交响乐语言，却把目光投向南半球。１９３７年，莱昂·德·莫尼（Leon de Mauny）指挥惠灵顿交响乐团首演了它；一片私人记忆中的树林，就这样进入了公共音乐生活。[[4]](https://www.douglaslilburn.org/timeline.html)",
+          "text": "Forest offers a youthful, sincere answer. It uses a familiar symphonic language while turning its gaze towards the Southern Hemisphere. In 1937 Leon de Mauny conducted its premiere with the Wellington Symphony Orchestra: a woodland held in private memory entered public musical life.[[4]](https://www.douglaslilburn.org/timeline.html)"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "90aacaa0781ddd6a9065229b4b1277c99fe6ebe2a238cc3b25e06fe1a80baf89",
+          "source": "这次获奖改变了利尔本的人生。父亲由此愿意资助他前往伦敦皇家音乐学院（Royal College of Music）学习。想象那份乐谱的分量：它既是一首作品，也是一个年轻人说服家人相信自己未来的方式。树影与秋光，最终替他打开了通往另一半球的门。[[5]](https://paperspast.natlib.govt.nz/periodicals/TLR19901001.2.9)",
+          "text": "The prize changed Lilburn’s life. It persuaded his father to fund his studies at London’s Royal College of Music. Imagine the weight that score carried: it was both a composition and a young man’s way of persuading his family to believe in his future. Tree shadows and autumn light ultimately opened a door to the other hemisphere.[[5]](https://paperspast.natlib.govt.nz/periodicals/TLR19901001.2.9)"
+        },
+        {
+          "source_sha256": "5f3860d6d05ad0e30342913fd734c77e1d518c77748d4a82d598ca121cea4c01",
+          "source": "格兰杰欣赏的，并不只是年轻人的写作技巧。他的评语特别注意到，《森林》能够凭借幽暗的音色与安静的克制，长时间维持一种广阔、深沉的气氛。这是很有洞察力的赞赏：年轻作曲家往往急于让每一页都证明自己的本领，利尔本已经开始懂得，让音乐留下空间。[[6]](https://paperspast.natlib.govt.nz/periodicals/NZLIST19400816.2.31)",
+          "text": "Grainger admired more than the young man’s technical skill. His comments singled out Forest’s ability to sustain a broad, profound atmosphere through dark timbres and quiet restraint. It was perceptive praise: young composers often want every page to demonstrate their abilities, yet Lilburn was already learning to leave space within music.[[6]](https://paperspast.natlib.govt.nz/periodicals/NZLIST19400816.2.31)"
+        },
+        {
+          "source_sha256": "7744d28183270bc657bfe2f67983ef41d2be4b39f36666a5d491ef1c2cfe1ff5",
+          "source": "当然，树林里也能听见另一位作曲家的脚步：让·西贝柳斯（Jean Sibelius）。利尔本后来回忆，初听西贝柳斯时，仿佛遇见一种自己一直等待的语言。熟悉《塔皮奥拉》（Tapiola）的听众，尤其容易认出《森林》中反复音型、圆号呼唤与阴影般的管弦乐运动。也有评论者认为，这部早期作品对西贝柳斯的依恋相当明显；音乐学者罗伯特·霍斯金斯（Robert Hoskins）则更愿意听见一个年轻人沿着前辈的足迹，慢慢寻找自己的路。[[7]](https://www.musicweb-international.com/classrev/2006/Nov06/Lilburn_Orchestral_8557697.htm)[[8]](https://musikmph.de/lilburn-douglas/)[[2]](https://sounz.org.nz/works/17671)",
+          "text": "Another composer’s footsteps can be heard in these woods: Jean Sibelius. Lilburn later recalled that hearing Sibelius for the first time felt like encountering a language he had always been waiting for. Listeners familiar with Tapiola may readily recognise Forest’s repeated figures, horn calls and shadowy orchestral movement. Some critics have found this early work’s attachment to Sibelius pronounced; musicologist Robert Hoskins prefers to hear a young man slowly finding his own path in an elder composer’s footsteps.[[7]](https://www.musicweb-international.com/classrev/2006/Nov06/Lilburn_Orchestral_8557697.htm)[[8]](https://musikmph.de/lilburn-douglas/)[[2]](https://sounz.org.nz/works/17671)"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical features and how to listen"
+        },
+        {
+          "source_sha256": "8322a090ea8618c7209ef76a622cc14f8d09afb1e3277619d451376d0574c4a7",
+          "source": "可以把这首单乐章作品听成一次逐渐深入的步行。首先留意低音弦乐建立的重量，再听木管与弦乐怎样互相回答。声音由深处向上展开，耳朵也随之从地面移向树冠。首演后的评论特别提到大提琴、长笛之间的交流，以及木管旋律下方弦乐拨奏（pizzicato）带来的轻盈变化。[[3]](https://ir.canterbury.ac.nz/server/api/core/bitstreams/142295e8-e054-40eb-a926-f48ad0644f02/content)",
+          "text": "You can hear this single movement as a walk that leads gradually deeper into the woods. Notice first the weight established by the low strings, then the exchanges between woodwinds and strings. Sound unfolds upwards from the depths, drawing the ear from the ground towards the canopy. Reviews after the premiere singled out the dialogue between cello and flute, and the lighter touch of string pizzicato beneath woodwind melodies.[[3]](https://ir.canterbury.ac.nz/server/api/core/bitstreams/142295e8-e054-40eb-a926-f48ad0644f02/content)"
+        },
+        {
+          "source_sha256": "74e2510e4623ca30a609218fb4a5fc59bf9701fe130ebdd62e56d752dae30c73",
+          "source": "最值得跟随的，是音乐内部不断变化的密度。反复音型持续运动，旋律从中浮现，乐团逐渐聚集力量；圆号的声音越过这层运动，像远方忽然出现的呼唤。在这些地方，可以同时听两层：上方较长的线条，以及下方维持生命感的细小脉动。它们相互牵引，才让风景有了呼吸。[[7]](https://www.musicweb-international.com/classrev/2006/Nov06/Lilburn_Orchestral_8557697.htm)",
+          "text": "Follow especially the constantly changing density within the music. Repeated figures keep moving, melodies emerge from them and the orchestra gradually gathers strength; the horns reach across that movement like a sudden call from afar. Listen on two levels at once: the longer lines above and the small, life-sustaining pulses below. Their mutual pull gives the landscape breath.[[7]](https://www.musicweb-international.com/classrev/2006/Nov06/Lilburn_Orchestral_8557697.htm)"
+        },
+        {
+          "source_sha256": "b26948f184fb9753fa8e46b3377f023ef7b7b6f4d64394363a2ebee1f3ffb8a1",
+          "source": "等到声势收拢、较透明的弦乐织体出现时，注意自己的感受如何改变。刚才包围身体的空间，忽然变得可以近距离观看。这样的转换，使《森林》的“大”与“静”能够共存：宏阔感既来自音量，也来自音乐愿意等待多久、一个声音消失后还留下多少余韵。[[3]](https://ir.canterbury.ac.nz/server/api/core/bitstreams/142295e8-e054-40eb-a926-f48ad0644f02/content)[[6]](https://paperspast.natlib.govt.nz/periodicals/NZLIST19400816.2.31)",
+          "text": "When the sound contracts and a more transparent string texture emerges, notice how your response changes. A space that surrounded your body suddenly seems open to close inspection. Such transitions allow Forest to be both expansive and still: its breadth comes from volume, but also from how long the music is willing to wait and how much resonance remains after a sound disappears.[[3]](https://ir.canterbury.ac.nz/server/api/core/bitstreams/142295e8-e054-40eb-a926-f48ad0644f02/content)[[6]](https://paperspast.natlib.govt.nz/periodicals/NZLIST19400816.2.31)"
+        },
+        {
+          "source_sha256": "c83fbbb36a2337129e3a8d78e0ef0e067c8a7cd2236f5bccba56a286282384f4",
+          "source": "利尔本后来谈音乐与环境的关系时，强调作曲家应当感知所在之地的内在价值、美与意义。这句话也提供了聆听《森林》的好入口：不用替每件乐器指定一棵树、一阵风，而是让声音唤起你站在树林深处时，时间与身体一起慢下来的感觉。[[8]](https://musikmph.de/lilburn-douglas/)",
+          "text": "Later, discussing music’s relationship with its environment, Lilburn stressed that composers should perceive the intrinsic value, beauty and significance of the place they inhabit. This offers a useful entrance to Forest: let the sound evoke the sensation of standing deep in the woods, where time and body slow together, without having to assign each instrument a particular tree or gust of wind.[[8]](https://musikmph.de/lilburn-douglas/)"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Connections with this concert"
+        },
+        {
+          "source_sha256": "d3414f453a2cde1acd0ee3a8213fc24db58117544e57ef789edbc6c556443330",
+          "source": "２０２７年７月１日，“Sylvia Jiang Plays Tchaikovsky”在奥克兰市政厅大厅（Great Hall，Auckland Town Hall）举行，属于“The New Zealand Herald Premier Series”，由伊莲娜·施瓦茨（Elena Schwarz）指挥，姜芊慧（Sylvia Jiang）担任钢琴独奏。《森林》是这一晚的第一道入口。[[9]](https://aucklandphil.nz/concert/sylvia-jiang-plays-tchaikovsky/)",
+          "text": "On 1 July 2027, Sylvia Jiang Plays Tchaikovsky takes place in the Great Hall of Auckland Town Hall as part of The New Zealand Herald Premier Series, with Elena Schwarz conducting and Sylvia Jiang as piano soloist. Forest is the evening’s first doorway.[[9]](https://aucklandphil.nz/concert/sylvia-jiang-plays-tchaikovsky/)"
+        },
+        {
+          "source_sha256": "39901cb5752477fb3d0b41ac2e0b839c903b2dc077b2b823a133c6bbad256b23",
+          "source": "这个开场很有意味。后面的音乐会把我们带往俄罗斯、波希米亚与哥萨克故事里的战场；利尔本先让耳朵在新西兰落地。带着这片秋日树林进入整场演出，也许更容易听见四位作曲家共同的愿望：让自己深爱、记得或想象的世界，获得可以被别人听见的形状。",
+          "text": "The opening is suggestive. The music that follows takes us to Russia, Bohemia and the battlefields of a Cossack story; Lilburn first lets our ears find their footing in New Zealand. Carrying this autumn woodland into the concert may make it easier to hear a wish shared by all four composers: to give the worlds they love, remember or imagine a form others can hear."
+        },
+        {
+          "source_sha256": "8ec58b30dd1e7fb007a1a931925ad5d21c9673676f5490e7a57a42f398166aa0",
+          "source": "## 2. 柴可夫斯基《第一钢琴协奏曲》 · Pyotr Ilyich Tchaikovsky — Piano Concerto No.1",
+          "text": "## 2. Pyotr Ilyich Tchaikovsky — Piano Concerto No.1"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "06a1152fc42d2062280a365820fc340b7333cac45d016d37678271509696335b",
+          "source": "彼得·伊里奇·柴可夫斯基（Pyotr Ilyich Tchaikovsky，１８４０—１８９３）的音乐，常常让情感拥有身体：旋律向前伸展，呼吸变急，忽然收回，又在下一次展开时变得更强烈。《第一钢琴协奏曲》（Piano Concerto No.1），降Ｂ小调，作品２３，写于１８７４年末至１８７５年初，是他将这种歌唱能力放进大型协奏曲的一次重要尝试。[[10]](https://en.tchaikovsky-research.net/pages/Piano_Concerto_No._1)",
+          "text": "Pyotr Ilyich Tchaikovsky (1840–1893) often gives emotion a body: a melody stretches forward, its breathing quickens, it suddenly withdraws, then returns with still greater intensity. His Piano Concerto No.1 in B-flat minor, Op.23, written from late 1874 to early 1875, was an important attempt to bring that singing gift into a large concerto.[[10]](https://en.tchaikovsky-research.net/pages/Piano_Concerto_No._1)"
+        },
+        {
+          "source_sha256": "d94a4f37f6c48a50af16234e2f117e6bb3a6dcb783028e30992ec4c33736a513",
+          "source": "写作过程并不轻松。他在给兄弟的信中说，钢琴段落需要费力构思，作品推进得很慢。今天听来如此自然、如此有冲击力的音乐，背后曾经有一个人坐在桌前，反复思考怎样让双手、钢琴与整个乐团真正相处。[[11]](https://api.pageplace.de/preview/DT0400.9783795714154_A29710201/preview-9783795714154_A29710201.pdf)",
+          "text": "Composition was difficult. In letters to his brothers, he said that the piano passages demanded laborious thought and progress was slow. Behind music that now sounds so natural and powerful was someone sitting at a desk, repeatedly considering how two hands, a piano and a whole orchestra could truly coexist.[[11]](https://api.pageplace.de/preview/DT0400.9783795714154_A29710201/preview-9783795714154_A29710201.pdf)"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "e33ee29369108f4bdb34e8728ff968425534dd99eb05cd1f9c2bc1e643440000",
+          "source": "柴可夫斯基最初希望得到尼古拉·鲁宾斯坦（Nikolay Rubinstein）的意见与支持。鲁宾斯坦是杰出的钢琴家，也是莫斯科音乐生活中的重要人物。作曲家需要一位真正熟悉钢琴的人，告诉他哪些地方难奏、哪些地方效果不佳。可是，１８７４年俄历圣诞前夕的试奏，成为了一次深深的伤害。[[10]](https://en.tchaikovsky-research.net/pages/Piano_Concerto_No._1)",
+          "text": "Tchaikovsky initially sought advice and support from Nikolay Rubinstein, an outstanding pianist and a central figure in Moscow’s musical life. The composer needed someone who knew the piano intimately to identify passages that were difficult or ineffective. Instead, a play-through on Christmas Eve 1874 by the Russian calendar became a deeply wounding experience.[[10]](https://en.tchaikovsky-research.net/pages/Piano_Concerto_No._1)"
+        },
+        {
+          "source_sha256": "46962593e89350ce281a2a39ceab64e021726faa148f00d704d233922add603c",
+          "source": "作品最终献给汉斯·冯·彪罗（Hans von Bülow）。彪罗读到音乐后十分热情，赞赏它的原创性、力量与细部构思，并把协奏曲带到美国。１８７５年１０月２５日，他在波士顿音乐厅首演，由本杰明·约翰逊·朗（Benjamin Johnson Lang）指挥。一个在俄罗斯受到严厉质疑的作品，首先在大西洋彼岸找到了自己的听众。[[10]](https://en.tchaikovsky-research.net/pages/Piano_Concerto_No._1)[[11]](https://api.pageplace.de/preview/DT0400.9783795714154_A29710201/preview-9783795714154_A29710201.pdf)",
+          "text": "The work was ultimately dedicated to Hans von Bülow. Enthusiastic on reading the music, Bülow praised its originality, strength and detailed invention, and took the concerto to America. He gave the premiere at Boston Music Hall on 25 October 1875, with Benjamin Johnson Lang conducting. A work fiercely questioned in Russia first found its audience across the Atlantic.[[10]](https://en.tchaikovsky-research.net/pages/Piano_Concerto_No._1)[[11]](https://api.pageplace.de/preview/DT0400.9783795714154_A29710201/preview-9783795714154_A29710201.pdf)"
+        },
+        {
+          "source_sha256": "eb28ffc118b9efa91a30c4191e809ea0b6bd2bfe4802f823ed0101a8c5ce5e39",
+          "source": "它的声音后来也经历了演奏传统与版本的变化。早期版本的开头，钢琴采用分解和弦，旋律因而拥有不同的呼吸空间；钢琴家基里尔·格尔斯坦（Kirill Gerstein）依据１８７９年版本演奏时，特别强调作品的抒情气质。一些后期改动是否完全体现作曲家的意愿，研究者仍有不同看法。这个历史提醒我们倾听一个常被壮丽声势遮住的角色：钢琴也可以托住旋律，陪它歌唱。[[12]](https://www.nybooks.com/online/2015/03/09/real-tchaikovsky/)",
+          "text": "Its sound subsequently changed through performing traditions and different editions. In the early version the piano opens with arpeggiated chords, giving the melody a different breathing space; performing the 1879 version, pianist Kirill Gerstein has particularly stressed its lyricism. Scholars still disagree about whether certain later changes fully reflect the composer’s wishes. This history invites us to hear a role often obscured by the grandeur: the piano can support the melody and sing alongside it.[[12]](https://www.nybooks.com/online/2015/03/09/real-tchaikovsky/)"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "d7838acd4483de1c4a6a5f508328037899c06526d09098d531719ca982fe69e2",
+          "source": "那场试奏最令人难受的，起初竟然是沉默。",
+          "text": "At that painful play-through, the hardest thing at first was the silence."
+        },
+        {
+          "source_sha256": "dc1e5a7767a1843f6497380abb5fce99dcd3c3824945078721a3e556a95d8b3d",
+          "source": "柴可夫斯基后来在给娜杰日达·冯·梅克（Nadezhda von Meck）的信中回忆，自己弹完第一乐章，鲁宾斯坦没有说话；继续弹下去，仍然没有回应。他把这种感觉比作亲手做了一顿饭，请朋友吃，对方吃完却一言不发。等整首结束，批评才倾泻而出：音乐被说成缺乏价值，钢琴写作被说成无法演奏。柴可夫斯基的回答是，他不会改动一个音符。[[10]](https://en.tchaikovsky-research.net/pages/Piano_Concerto_No._1)",
+          "text": "In a later letter to Nadezhda von Meck, Tchaikovsky recalled finishing the first movement without a word from Rubinstein; he played on, still receiving no response. He compared it to cooking a meal for a friend who ate it without saying anything. Only after the whole work ended did criticism pour out: the music was said to be worthless, the piano writing unplayable. Tchaikovsky replied that he would not alter a single note.[[10]](https://en.tchaikovsky-research.net/pages/Piano_Concerto_No._1)"
+        },
+        {
+          "source_sha256": "c74d2dca2edcc246a9202ccd5c77792c69ba14a0b5feaf0cebd1d98e694e93b3",
+          "source": "故事后来出现了温柔的转折。鲁宾斯坦改变看法，成为这首协奏曲的重要演奏者；柴可夫斯基也愿意接受有益的技术建议，修改钢琴写法。１８８０年，他决定把《第二钢琴协奏曲》（Piano Concerto No.2）献给鲁宾斯坦，赞赏对方演奏第一协奏曲的出色表现。两个人最终通过音乐，重新理解了彼此。[[10]](https://en.tchaikovsky-research.net/pages/Piano_Concerto_No._1)",
+          "text": "The story later took a gentler turn. Rubinstein changed his mind and became an important interpreter of the concerto; Tchaikovsky, too, accepted useful technical suggestions and revised the piano writing. In 1880 he decided to dedicate his Piano Concerto No.2 to Rubinstein, praising his fine performances of the First. Through music, the two eventually came to understand each other anew.[[10]](https://en.tchaikovsky-research.net/pages/Piano_Concerto_No._1)"
+        },
+        {
+          "source_sha256": "ec5b3a3c8f18550f1b68fee3bf62f7ad14d32ec5f27286c22b9585c65ae1000e",
+          "source": "因此，开场那股自信尤其动人。我们听见的声音如此坚定，而写出它的人，曾经非常需要一句肯定。",
+          "text": "This makes the opening’s confidence especially moving. The sound we hear is so assured, yet its creator once needed a word of affirmation very badly."
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical features and how to listen"
+        },
+        {
+          "source_sha256": "91bea42e093db002454a419982e7f92128fc6840af2653f311965eec392a1e15",
+          "source": "**第一乐章：先听见一道宏伟的门，再走进真正的故事。**",
+          "text": "**First movement: hear a magnificent gateway before entering the real story.**"
+        },
+        {
+          "source_sha256": "d50905c39f95b0f10fd9b6561a311cb69688b9db53a580b63ac36d29b7022ee4",
+          "source": "圆号发出宣告，弦乐展开著名的宽广旋律，钢琴以和弦参与其中。这里一个容易忽略的关系是：最先唱出那条旋律的是乐团，钢琴为它提供力量与轮廓。不要只盯着独奏家的双手，也听听弦乐怎样把长句连起来。[[13]](https://eloncdn.blob.core.windows.net/eu3/sites/74/2020/02/NSOU-ELON-PROGRAM_final.pdf)",
+          "text": "The horns announce themselves, the strings unfold the famous broad melody and the piano joins with chords. An easily missed relationship matters here: the orchestra sings that melody first, while the piano gives it strength and definition. Follow the way the strings connect their long phrases as well as the soloist’s hands.[[13]](https://eloncdn.blob.core.windows.net/eu3/sites/74/2020/02/NSOU-ELON-PROGRAM_final.pdf)"
+        },
+        {
+          "source_sha256": "341bee8148bfdcf194c7f82abf442d5598c99d87f16b03935b926332b24660cd",
+          "source": "这段引子的旋律，完成自己的任务后便离开，不再作为完整主题回来。真正的快板主体另有起点：一条来自乌克兰民间歌唱的旋律，带着鲜明的节奏进入。宏阔的引子与活跃的主体之间，像是从远景切到近景。随后留意钢琴与乐团的交换：强烈的推进之后，较亲密的旋律如何出现；独奏的华彩乐段（cadenza）又怎样让整个舞台暂时聚焦于一个人。[[11]](https://api.pageplace.de/preview/DT0400.9783795714154_A29710201/preview-9783795714154_A29710201.pdf)[[13]](https://eloncdn.blob.core.windows.net/eu3/sites/74/2020/02/NSOU-ELON-PROGRAM_final.pdf)",
+          "text": "The introductory melody departs once its task is complete, never returning as a full theme. The main Allegro has a different starting point: a melody from Ukrainian folk singing enters with a distinctive rhythm. Moving from the spacious introduction to the lively main section feels like shifting from a distant view to a close-up. Then follow the exchanges between piano and orchestra: how an intimate melody emerges after forceful momentum, and how the solo cadenza temporarily concentrates the entire stage on one person.[[11]](https://api.pageplace.de/preview/DT0400.9783795714154_A29710201/preview-9783795714154_A29710201.pdf)[[13]](https://eloncdn.blob.core.windows.net/eu3/sites/74/2020/02/NSOU-ELON-PROGRAM_final.pdf)"
+        },
+        {
+          "source_sha256": "89e50c38ecca65c9ce59de25a133af792f314f03fd2476e762c278e789775495",
+          "source": "**第二乐章：听钢琴如何把声音变轻。**",
+          "text": "**Second movement: hear how the piano lightens its touch.**"
+        },
+        {
+          "source_sha256": "3bb7cabc4fe0c09d708efc6a67c50b1755ed34cf7a46be75803a946074145875",
+          "source": "弦乐拨奏上方，长笛唱出朴素的旋律，钢琴接过它。经过第一乐章的巨大空间，这里忽然像室内乐：声音之间的距离变近了。中段转为迅捷、轻巧的运动，并引用法国小曲《应当玩乐、跳舞与欢笑》（Il faut s’amuser，danser et rire）。等最初的安静回归，可以留意独奏家怎样让旋律重新落下，仿佛刚才的奔跑只是掠过心头的一阵风。[[11]](https://api.pageplace.de/preview/DT0400.9783795714154_A29710201/preview-9783795714154_A29710201.pdf)[[13]](https://eloncdn.blob.core.windows.net/eu3/sites/74/2020/02/NSOU-ELON-PROGRAM_final.pdf)",
+          "text": "Above pizzicato strings, the flute sings a simple melody that the piano takes up. After the first movement’s immense space, this suddenly feels like chamber music: the distance between sounds has narrowed. The middle section turns swift and light, quoting the French tune Il faut s’amuser, danser et rire (One must have fun, dance and laugh). When the original quiet returns, notice how the soloist lets the melody settle again, as though the preceding dash were merely a breeze passing through the mind.[[11]](https://api.pageplace.de/preview/DT0400.9783795714154_A29710201/preview-9783795714154_A29710201.pdf)[[13]](https://eloncdn.blob.core.windows.net/eu3/sites/74/2020/02/NSOU-ELON-PROGRAM_final.pdf)"
+        },
+        {
+          "source_sha256": "9e9222223be1ebdfe47a6f2885e723fdfcb3a2ee262455ecea78b1f1955a9a89",
+          "source": "**第三乐章：听舞步怎样长成歌唱。**",
+          "text": "**Third movement: hear dance steps grow into song.**"
+        },
+        {
+          "source_sha256": "3b22a71c332c3dc020c2ab3e2021e8264f72aaae5e884b192937c7e245834414",
+          "source": "终乐章的主要主题同样取材于乌克兰民歌，跳跃而富有弹性。与它相对的，是更宽广的抒情线条。到了最后，当这条旋律获得乐团的全部重量，先前的奔忙忽然有了方向。真正令人激动的，往往就是这个变化：同一个旋律，从私人表达长成众人共同说出的话。[[13]](https://eloncdn.blob.core.windows.net/eu3/sites/74/2020/02/NSOU-ELON-PROGRAM_final.pdf)",
+          "text": "The finale’s main theme also draws on a Ukrainian folk song, springy and buoyant. Against it stands a broader lyrical line. At the end, when that melody acquires the orchestra’s full weight, all the earlier bustle suddenly has a direction. The most thrilling thing is often this transformation: a single melody grows from a private expression into something everyone speaks together.[[13]](https://eloncdn.blob.core.windows.net/eu3/sites/74/2020/02/NSOU-ELON-PROGRAM_final.pdf)"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Connections with this concert"
+        },
+        {
+          "source_sha256": "c05639337933ef47d47bacb0a7ab93d09efb3a7c102005cc0564ce6c002f14f6",
+          "source": "姜芊慧毕业于茱莉亚音乐学院（The Juilliard School），曾与英国皇家爱乐、昆士兰交响乐团及奥克兰爱乐合作；２０２４年，她已在奥克兰市政厅演奏过普罗科菲耶夫《第二钢琴协奏曲》（Prokofiev，Piano Concerto No.2）。[[14]](https://www.steinway.com/artists/sylvia-jiang)[[16]](https://www.rnz.co.nz/concert/schedules/20250703.pdf?exclude_midnight=0&size=large)",
+          "text": "A graduate of The Juilliard School, Sylvia Jiang has performed with the Royal Philharmonic, Queensland Symphony Orchestra and Auckland Philharmonia; in 2024 she played Prokofiev’s Piano Concerto No.2 at Auckland Town Hall.[[14]](https://www.steinway.com/artists/sylvia-jiang)[[16]](https://www.rnz.co.nz/concert/schedules/20250703.pdf?exclude_midnight=0&size=large)"
+        },
+        {
+          "source_sha256": "87d0d41f41f9bc9fe36a1f4b2f2ccc8961328286df54fd5732c022e72d9b9bd9",
+          "source": "她在谈全国独奏巡演时，以“家”为节目核心，把新西兰、美国与自身文化背景放进同一段旅程。这一晚回到奥克兰，与熟悉的乐团演奏柴可夫斯基，便多了一层令人期待的意义：舞台上的宏伟声音，也可以是一位远行者带回家的礼物。最值得等待的，是她怎样让力量与亲密，在同一架钢琴里相遇。[[15]](https://www.odt.co.nz/otago/north-otago/emerging-pianist-to-perform-solo-concert-bpjw0c13)",
+          "text": "Discussing her national solo tour, she placed “home” at the programme’s centre, bringing New Zealand, America and her own cultural background into a single journey. Her return to Auckland this evening, playing Tchaikovsky with a familiar orchestra, gains an additional resonance: the magnificent sound onstage can also be a gift a traveller brings home. Listen especially for the way she brings power and intimacy together within one piano.[[15]](https://www.odt.co.nz/otago/north-otago/emerging-pianist-to-perform-solo-concert-bpjw0c13)"
+        },
+        {
+          "source_sha256": "afcc4e7e03d7fbbee84b26a29e56447f8ea6d494ab490009020069440fcde1dd",
+          "source": "## 3. 德沃夏克《午间女巫》 · Antonín Dvořák — Noon Witch",
+          "text": "## 3. Antonín Dvořák — Noon Witch"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "5dedbc02a73d3a050461f55b3bbd2c4f5d5351fc51767d06739d7496661fb7c4",
+          "source": "安东宁·德沃夏克（Antonín Dvořák，１８４１—１９０４）最容易被记住的，是他的旋律：仿佛已经存在很久，又仿佛刚刚在眼前诞生。舞曲的弹性、民歌般的自然与交响乐的组织能力，在他笔下相互滋养。",
+          "text": "Antonín Dvořák (1841–1904) is most readily remembered for his melodies: they seem both long-established and newly born before us. The elasticity of dance, a folk-like naturalness and a symphonic gift for organisation nourish one another in his writing."
+        },
+        {
+          "source_sha256": "b79eb3a99e4c38e8d0fe662b3a21f9e60467d9fff925686c640749dcd19558ed",
+          "source": "《午间女巫》（Noon Witch，捷克语 Polednice），作品１０８，属于他生命晚期的一次转向。１８９５年从美国回到波希米亚之后，他已经写出《第九交响曲“自新大陆”》（Symphony No.9，From the New World）与《大提琴协奏曲》（Cello Concerto）。接下来，他把管弦乐带进捷克诗歌与民间传说的幽暗世界。[[17]](https://www.bso.org/works/dvorak-the-noonday-witch)",
+          "text": "Noon Witch (Polednice in Czech), Op.108, belongs to a late change of direction. Returning from America to Bohemia in 1895, he had already composed Symphony No.9, From the New World, and the Cello Concerto. He next took the orchestra into the dark world of Czech poetry and folklore.[[17]](https://www.bso.org/works/dvorak-the-noonday-witch)"
+        },
+        {
+          "source_sha256": "72464728ae5eb30ba4dbc8d93eecb6934fc6996afce1a099edfb7a74d2a628a1",
+          "source": "这位能够写出温暖旋律的作曲家，也极其懂得恐惧怎样进入日常生活：先是一点烦躁，再是一句话，最后，熟悉的房间已经无法容身。",
+          "text": "This composer of warm melodies also understood acutely how fear enters ordinary life: first a little irritation, then a sentence, until finally a familiar room becomes uninhabitable."
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "7e8a0405d1a0ebd572817e7ac59e92ecb0e18d8f1284e3b30c629b82f42d73e9",
+          "source": "１８９６年，德沃夏克根据卡雷尔·雅罗米尔·埃尔本（Karel Jaromír Erben）的诗集《花束》（Kytice），写下四首交响诗。《午间女巫》是其中最短、情节最紧凑的一首。他在１月１１日至１３日完成草稿，２月完成配器；灵感迅速凝结，音乐也保持了那种几乎来不及喘息的叙事速度。[[17]](https://www.bso.org/works/dvorak-the-noonday-witch)",
+          "text": "In 1896 Dvořák wrote four tone poems based on Karel Jaromír Erben’s poetry collection Kytice (A Bouquet). Noon Witch is the shortest and most tightly plotted. He drafted it between 11 and 13 January and completed the orchestration in February; inspiration crystallised quickly, and the music preserves that almost breathless narrative pace.[[17]](https://www.bso.org/works/dvorak-the-noonday-witch)"
+        },
+        {
+          "source_sha256": "2ac5a4ea6dac3dd3d38ac281473889ac5206233ad15e639ec9c977754faeed67",
+          "source": "故事发生在午饭前。母亲忙着准备饭菜，孩子不断哭闹。她失去耐心，威胁要叫午间女巫来把孩子带走。话音落下，那可怕的身影竟然真的出现。母亲立刻将孩子抱紧，恳求宽恕；恐惧越来越强，她终于昏倒。父亲回家，救醒妻子，却发现孩子已经死在母亲过紧的怀抱里。[[18]](https://www.chandos.net/chanimages/Booklets/CH9475.pdf)",
+          "text": "The story takes place before lunch. A mother is busy preparing food while her child keeps crying. Losing patience, she threatens to summon the noon witch to take the child away. As soon as she speaks, the dreadful figure actually appears. The mother immediately clutches her child and begs forgiveness; as terror increases, she finally faints. The father returns and revives his wife, only to find the child dead in its mother’s over-tight embrace.[[18]](https://www.chandos.net/chanimages/Booklets/CH9475.pdf)"
+        },
+        {
+          "source_sha256": "ca8d92fbc4fa6148d306f468dfd6540a519a932a1005b28b5270b220204b7d42",
+          "source": "最刺痛人的，是保护与伤害在同一个动作里发生。母亲越想把孩子留住，就抱得越紧；一句原本用来制止哭闹的话，变成无法收回的命运。",
+          "text": "The most piercing detail is that protection and harm occur in the same gesture. The more desperately the mother wants to keep her child, the tighter she holds it; a sentence intended to stop the crying becomes an irrevocable fate."
+        },
+        {
+          "source_sha256": "5fdd2a4096d65edffc27184b79c5d0452238a2ffb878ec6d670efacc7da15fdf",
+          "source": "１８９６年６月，作品先在布拉格的一次音乐学院演出中亮相；１１月２１日，亨利·伍德（Henry Wood）在伦敦指挥公开首演，随后汉斯·里希特（Hans Richter）又将它带到维也纳。这个来自捷克家庭与民间想象的故事，很快进入欧洲大城市的音乐厅。[[19]](https://www.antonin-dvorak.cz/en/work/the-noon-witch/)",
+          "text": "The work was first heard at a conservatoire performance in Prague in June 1896; Henry Wood conducted the public premiere in London on 21 November, after which Hans Richter took it to Vienna. This story drawn from Czech domestic life and folk imagination soon reached the concert halls of Europe’s great cities.[[19]](https://www.antonin-dvorak.cz/en/work/the-noon-witch/)"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "50729606aa5bc0d6abea5840dccea096b0b1db80fcc0855819db40a8d72c5d21",
+          "source": "德沃夏克对埃尔本的重视，深入到出版细节。他曾写信质问出版商，为什么德文、英文说明里漏掉了诗人的名字。对他而言，这些作品与诗歌的关系，值得让每一位听众知道。[[19]](https://www.antonin-dvorak.cz/en/work/the-noon-witch/)",
+          "text": "Dvořák’s regard for Erben extended to publication details. He wrote to challenge his publisher about the omission of the poet’s name from the German and English descriptions. For him, every listener deserved to know the relationship between these compositions and the poems.[[19]](https://www.antonin-dvorak.cz/en/work/the-noon-witch/)"
+        },
+        {
+          "source_sha256": "4eabbd1a8f947a1ffb3ad3921d10dcc767f380de6b29086a42da9660f24e8623",
+          "source": "更特别的是，他把诗句的节奏带进了音乐。人物说话的急缓、命令的力度、恳求时的下降语气，都能够成为乐器的动作。没有歌手，也没有朗诵者，乐团却仿佛在说话。[[19]](https://www.antonin-dvorak.cz/en/work/the-noon-witch/)",
+          "text": "More unusually, he brought the rhythms of the verse into the music. The pace of the characters’ speech, the force of a command and the falling inflection of a plea could all become instrumental gestures. With neither singer nor narrator, the orchestra seems to speak.[[19]](https://www.antonin-dvorak.cz/en/work/the-noon-witch/)"
+        },
+        {
+          "source_sha256": "3910d875491f608d55f4f30ab9027b381011485f6a1bebe04e905b739ab906f9",
+          "source": "这样的转向让一些支持者不安。爱德华·汉斯立克（Eduard Hanslick）欣赏德沃夏克的音乐天赋，却不喜欢这些残酷的故事；雅纳切克则被其中精确的表达深深吸引，赞赏德沃夏克如何让器乐获得近乎直接说话的力量。[[19]](https://www.antonin-dvorak.cz/en/work/the-noon-witch/)",
+          "text": "This direction unsettled some supporters. Eduard Hanslick admired Dvořák’s musical gifts but disliked the cruel stories; Janáček was deeply drawn to their precision of expression, praising the way Dvořák gave instrumental music an almost directly speaking power.[[19]](https://www.antonin-dvorak.cz/en/work/the-noon-witch/)"
+        },
+        {
+          "source_sha256": "42269e561a93e2f3de1ca0c403ac2e19fd15ba38421da6c1d7e5fb5b82bbbd4e",
+          "source": "这场分歧很适合带进现场：当一个音乐形象逼真到让人不舒服，它究竟损害了音乐的美，还是让美获得了面对真实痛苦的能力？",
+          "text": "It is a useful disagreement to carry into the hall: when a musical image becomes uncomfortably vivid, does it damage musical beauty, or give beauty the ability to face real suffering?"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical features and how to listen"
+        },
+        {
+          "source_sha256": "56b664529a256b8eb2bfee97d275b72029c61544d972d16518dbf60415c764ef",
+          "source": "**开头的家庭场景：先记住它原本可以多么安稳。**",
+          "text": "**The opening domestic scene: remember how secure it could have been.**"
+        },
+        {
+          "source_sha256": "110415dc8aa675764436c6a3119763902c5706b4b24f43effb7012db3b036cdb",
+          "source": "德沃夏克为简短的原诗添加了一段较舒展的生活图景。随后，双簧管反复的四个音，带来孩子不肯停下的哭闹；母亲的回应越来越急。这里的重复很有戏剧作用：同样的争执再发生一次，耐心却已经减少。听旋律与伴奏如何一起变得紧张，就能感到事情正在越过一个界限。[[18]](https://www.chandos.net/chanimages/Booklets/CH9475.pdf)",
+          "text": "Dvořák adds a relatively spacious picture of daily life to the brief original poem. Then four repeated oboe notes bring the child’s persistent cries; the mother’s responses grow more urgent. Repetition has a dramatic function here: the same argument happens again, but patience has diminished. Hear melody and accompaniment become tense together, and you can sense a boundary being crossed.[[18]](https://www.chandos.net/chanimages/Booklets/CH9475.pdf)"
+        },
+        {
+          "source_sha256": "7c73f3a1770d8504cff88a092112358e32f124eb9fcd868ebee32fba2a36ebc7",
+          "source": "**女巫出现：最可怕的声音，起初非常安静。**",
+          "text": "**The witch appears: the most frightening sound begins very quietly.**"
+        },
+        {
+          "source_sha256": "7943a4d6c0a6aec43e1f34e90d0b542d4286953456578d4b7f135dd292646b47",
+          "source": "进入持续、宁静的行板（Andante sostenuto e molto tranquillo）后，弦乐的颜色改变，低音单簧管与低音管带出阴森的线条，低音弦乐的颤音（tremolo）在下方制造不安。和声半音式地移动，仿佛地板仍然在脚下，重心却已经偏斜。女巫的到来因此容易让人屏住呼吸：她还没有猛烈行动，房间已经变冷。[[17]](https://www.bso.org/works/dvorak-the-noonday-witch)[[18]](https://www.chandos.net/chanimages/Booklets/CH9475.pdf)",
+          "text": "With the Andante sostenuto e molto tranquillo, the strings change colour, bass clarinet and bassoon draw sinister lines, and low-string tremolos create unease below. Harmony moves chromatically, as though the floor were still beneath your feet but your centre of gravity had shifted. The witch’s arrival can make you hold your breath: she has made no violent move, yet the room has already grown cold.[[17]](https://www.bso.org/works/dvorak-the-noonday-witch)[[18]](https://www.chandos.net/chanimages/Booklets/CH9475.pdf)"
+        },
+        {
+          "source_sha256": "63b9a6c4cfa00486ef55815af909474affebe54342988e2f996b08d583c41277",
+          "source": "**追逐与怪诞的舞蹈：听节拍如何失去稳定。**",
+          "text": "**Pursuit and grotesque dance: hear the pulse lose its stability.**"
+        },
+        {
+          "source_sha256": "ec8cd19a3d0a60ad1e9419a9fcdd347718911c1c3b4f4175523b89ebe931591b",
+          "source": "接下来的音乐带有谐谑曲（scherzo）性质，三拍与两拍的冲突让舞步变得歪斜。女巫的动作、母亲的惊恐与乐团的加速交织起来。留意母亲那条下降的恳求音型，它让庞大的管弦乐场面始终保留一个人的声音。[[17]](https://www.bso.org/works/dvorak-the-noonday-witch)[[18]](https://www.chandos.net/chanimages/Booklets/CH9475.pdf)",
+          "text": "The next section has the character of a scherzo, with conflicting triple and duple rhythms skewing the dance steps. The witch’s movements, the mother’s terror and the accelerating orchestra intertwine. Listen for the mother’s descending figure of supplication, which keeps a human voice audible within the vast orchestral scene.[[17]](https://www.bso.org/works/dvorak-the-noonday-witch)[[18]](https://www.chandos.net/chanimages/Booklets/CH9475.pdf)"
+        },
+        {
+          "source_sha256": "6518d5b83465d87062373f52f6226835a71239b2719caa64e9f044f26a7919ff",
+          "source": "**钟声与父亲归来：听正常生活怎样变成悲剧。**",
+          "text": "**Bells and the father’s return: hear ordinary life become tragedy.**"
+        },
+        {
+          "source_sha256": "94c4941514c997b016888a84e00d8b99f260913a9b202e615f6590afaeee60d6",
+          "source": "午间钟声响起，音乐的运动逐渐平息。父亲回来时，仍带着日常生活的步伐；他不知道，我们已经听见了什么。这个认知差距，是全曲最令人揪心的地方。等真相显露，女巫的主题在强烈的铜管声中重新出现，开头那些曾经普通的声音，也被结局彻底改变。[[17]](https://www.bso.org/works/dvorak-the-noonday-witch)",
+          "text": "The noon bells sound and the music’s movement gradually subsides. The returning father still walks to the rhythm of everyday life; he does not know what we have already heard. That difference in knowledge is the work’s most wrenching feature. As the truth emerges, the witch’s theme returns in forceful brass, and the ending utterly transforms sounds that seemed ordinary at the opening.[[17]](https://www.bso.org/works/dvorak-the-noonday-witch)"
+        },
+        {
+          "source_sha256": "ddf9ba46d86bf80ce4d04d0b9ab78bf0b2c6b6ebfbab2f308954c3b17812eaec",
+          "source": "第一次听，只要记住孩子的重复音、女巫的低音木管、母亲的下降线条，以及最后的钟声，就已经握住了故事的四根线。",
+          "text": "On a first hearing, remember the child’s repeated notes, the witch’s low woodwinds, the mother’s descending lines and the final bells: these give you the story’s four threads."
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Connections with this concert"
+        },
+        {
+          "source_sha256": "f7ba4fde99fc33317375377261c353068859087d60d268daa02f0afc8418ab73",
+          "source": "《午间女巫》把整晚的焦点，从钢琴独奏转向乐团内部的角色。每一件乐器，都可能在下一刻成为一个人、一种动作或某种无法摆脱的念头。",
+          "text": "Noon Witch turns the evening’s focus from the piano soloist to characters within the orchestra. At any moment, an instrument can become a person, an action or a thought that cannot be escaped."
+        },
+        {
+          "source_sha256": "eac0e50e3a3fb6d87c1ff12df3ea3cd4b3a1a6ae461d3355bdcc7678e89b5957",
+          "source": "它与随后《塔拉斯·布尔巴》的相邻尤其有力量。德沃夏克让母亲在恐惧中失去孩子，雅纳切克让父亲在战争与信念中失去儿子；而两位作曲家之间，又确实存在对器乐叙事的理解与回应。带着《午间女巫》的最后一幕继续听，你会发现，下半场的故事越来越大，最痛的地方却始终落在亲人之间。",
+          "text": "Its position beside Taras Bulba is especially powerful. Dvořák makes a mother lose her child through fear; Janáček makes a father lose his sons amid war and conviction. There is also a real connection between the composers’ understandings of instrumental narrative. Continue listening with the final scene of Noon Witch in mind: the second half’s stories grow larger, yet their deepest pain remains between family members."
+        },
+        {
+          "source_sha256": "07a86c9e4f1d5274d10aa9c93e61251c7bf5c417421e626e821adde0f77fb0ae",
+          "source": "## 4. 雅纳切克《塔拉斯·布尔巴》 · Leoš Janáček — Taras Bulba",
+          "text": "## 4. Leoš Janáček — Taras Bulba"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "3a845376c0a13ae9e9632c0a75847a08f05b9b60ba3b846125b19038112873e9",
+          "source": "莱奥什·雅纳切克（Leoš Janáček，１８５４—１９２８）有一种极易辨认的声音：短促的音型不断重来，节奏忽然拐弯，旋律像一句说到激动处的话，宁可中断，也不肯变得平滑。",
+          "text": "Leoš Janáček (1854–1928) has an instantly recognisable voice: short figures keep recurring, rhythms turn abruptly, and melodies resemble speech at a moment of excitement, preferring interruption to smoothness."
+        },
+        {
+          "source_sha256": "3566335a145600f3cbbd3afc378d37657490da53e65cc53df45541530454b280",
+          "source": "他长期收集摩拉维亚民间音乐，并从１８９７年起记录人的说话旋律——语音的高低、速度与情绪怎样相互牵动。他笔下那些看似不规则的乐句，因此往往带着非常鲜明的生命感。[[20]](https://www.leosjanacek.eu/en/biographical-data/)",
+          "text": "He collected Moravian folk music over many years and, from 1897, recorded the melodies of human speech: the interplay of pitch, speed and emotion. This helps explain the vivid sense of life in his seemingly irregular phrases.[[20]](https://www.leosjanacek.eu/en/biographical-data/)"
+        },
+        {
+          "source_sha256": "a2a26fd149007df5df09baa07b66eabdb414420e72fae7fb4291bf2f3a26a562",
+          "source": "１９１５年开始写《塔拉斯·布尔巴》（Taras Bulba）时，他已经六十岁。歌剧《耶努发》（Jenůfa）直到１９１６年在布拉格成功上演，才迎来事业的重要突破。《塔拉斯·布尔巴》横跨这个转折：一个已走过漫长岁月的作曲家，正在获得越来越强烈、越来越独立的表达力量。[[20]](https://www.leosjanacek.eu/en/biographical-data/)",
+          "text": "He was already sixty when he began Taras Bulba in 1915. His opera Jenůfa brought a major professional breakthrough only with its successful Prague staging in 1916. Taras Bulba spans that turning point: a composer who had travelled a long road was gaining an increasingly forceful, independent power of expression.[[20]](https://www.leosjanacek.eu/en/biographical-data/)"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "a191b9e55d561c9f957afc885c82e30160108665e7752a480bc7c9e64864b599",
+          "source": "作品依据尼古拉·果戈理（Nikolai Gogol）的同名小说，背景是乌克兰哥萨克与波兰人的战争。雅纳切克１９０５年就在布尔诺的俄罗斯文化圈阅读过俄文原作，第一次世界大战爆发后重新回到这个故事。[[21]](https://journals.phil.muni.cz/musicologica-brunensia/article/view/23896)",
+          "text": "The work is based on Nikolai Gogol’s novella of the same name, set amid war between Ukrainian Cossacks and Poles. Janáček had read the Russian original in Brno’s Russian cultural circle in 1905 and returned to the story after the outbreak of the First World War.[[21]](https://journals.phil.muni.cz/musicologica-brunensia/article/view/23896)"
+        },
+        {
+          "source_sha256": "dedf256326cddf5c510b16e3ad63c6d1bb937b9948575191734ccf946ba66933",
+          "source": "当时的捷克地区仍在哈布斯堡帝国统治之下。雅纳切克的亲俄倾向与泛斯拉夫主义（Pan-Slavism），同他对民族解放的希望联系在一起。战争却让斯拉夫民族彼此交战；这部作品承载着他的震动、抗议与期待。政治气氛紧张，俄罗斯文化圈遭到查禁，他也没有立即推动演出，甚至对作品题名保持低调。[[21]](https://journals.phil.muni.cz/musicologica-brunensia/article/view/23896)",
+          "text": "The Czech lands were then still under Habsburg rule. Janáček’s sympathy for Russia and his Pan-Slavism were bound up with hopes of national liberation. Yet war set Slavic peoples against one another; the work carries his shock, protest and expectation. In a tense political climate, the Russian cultural circle was banned; he did not immediately seek a performance, even keeping the title discreet.[[21]](https://journals.phil.muni.cz/musicologica-brunensia/article/view/23896)"
+        },
+        {
+          "source_sha256": "bafe86ca27f571faefd04ab31fd6402266c050edd5f97f0e22e32e3dee249881",
+          "source": "他在１９１８年大幅修订作品，１９２１年１０月９日由弗朗蒂谢克·诺伊曼（František Neumann）在布尔诺指挥首演。此时，独立的捷克斯洛伐克已经诞生。战争期间写下的愿望，被带进了一个改变后的国家。[[21]](https://journals.phil.muni.cz/musicologica-brunensia/article/view/23896)",
+          "text": "He substantially revised the work in 1918; František Neumann conducted its premiere in Brno on 9 October 1921. Independent Czechoslovakia had by then been born. A wish written down during war entered a transformed country.[[21]](https://journals.phil.muni.cz/musicologica-brunensia/article/view/23896)"
+        },
+        {
+          "source_sha256": "cf72c4a7b9e07beaf8bfff35260f107aebd5db76a6fe6a9173663525faad9c68",
+          "source": "小说本身充满残酷、民族敌意与英雄崇拜。雅纳切克尤其被人物在死亡面前仍相信民族未来的力量吸引；聆听时，这份信念的炽热，与故事中真实的人命代价，会同时抵达耳边。[[22]](https://www.berliner-philharmoniker.de/en/programme-notes/leos-janacek-taras-bulba-rhapsody-for-orchestra/)",
+          "text": "The novella itself is filled with cruelty, national hatred and hero worship. Janáček was especially drawn to the characters’ enduring belief in their nation’s future when facing death; the heat of that conviction reaches our ears together with the story’s actual cost in human lives.[[22]](https://www.berliner-philharmoniker.de/en/programme-notes/leos-janacek-taras-bulba-rhapsody-for-orchestra/)"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "13dce0a31494dedc9ea48b14c7c5f0537107de87f7ee8b00e4b6c3a8d58fd0af",
+          "source": "雅纳切克没有把长篇小说从头讲到尾。他选择三个段落，分别围绕小儿子安德烈、大儿子奥斯塔普与父亲塔拉斯的死亡。这部管弦乐狂想曲（rhapsody for orchestra），因此像一组三联画：每一次打开，都是一个无法挽回的时刻。[[22]](https://www.berliner-philharmoniker.de/en/programme-notes/leos-janacek-taras-bulba-rhapsody-for-orchestra/)",
+          "text": "Janáček did not retell the entire novella. He selected three episodes centred on the deaths of the younger son Andrei, the elder son Ostap and their father Taras. The rhapsody for orchestra thus resembles a triptych: each panel opens upon an irretrievable moment.[[22]](https://www.berliner-philharmoniker.de/en/programme-notes/leos-janacek-taras-bulba-rhapsody-for-orchestra/)"
+        },
+        {
+          "source_sha256": "0fff887c8950462447563ed046faffa1cd8f0156d8359d463bb0e7122cd20ed1",
+          "source": "安德烈爱上一位波兰女子，为爱情转向敌方，最终被自己的父亲杀死。奥斯塔普被俘，受刑时呼唤父亲。塔拉斯随后也被捕，在烈火中迎来死亡，却仍预言自己民族的未来。父亲、儿子、爱情与集体忠诚，全部被推到最残酷的岔路口。[[22]](https://www.berliner-philharmoniker.de/en/programme-notes/leos-janacek-taras-bulba-rhapsody-for-orchestra/)",
+          "text": "Andrei falls in love with a Polish woman, changes sides for love and is ultimately killed by his own father. Ostap is captured and calls for his father under torture. Taras is subsequently captured too, dying in flames while still prophesying his nation’s future. Father, sons, love and communal loyalty are all driven to the cruellest of crossroads.[[22]](https://www.berliner-philharmoniker.de/en/programme-notes/leos-janacek-taras-bulba-rhapsody-for-orchestra/)"
+        },
+        {
+          "source_sha256": "a6e0168e275f283abbbd6bd85e97d2bf56dc4b48c9d220490228466d31ec4b04",
+          "source": "乐谱自己的旅程也很曲折。首演后，指挥家与作曲家继续修改；出版拖延，演出材料里的不同改动又妨碍了海外演出。雅纳切克最终以撤回作品相逼，推动出版，并在１９２７年再次修订。直到那年年底，总谱才正式问世。作品中那股紧迫感，仿佛也伴随它走过了漫长的现实阻碍。[[21]](https://journals.phil.muni.cz/musicologica-brunensia/article/view/23896)",
+          "text": "The score’s own journey was tortuous. Conductor and composer continued revising after the premiere; publication was delayed, while conflicting changes in the performing materials impeded performances abroad. Janáček eventually threatened to withdraw the work to force publication and revised it again in 1927. The full score finally appeared only at the end of that year. The music’s urgency seems to have accompanied it through years of practical obstacles.[[21]](https://journals.phil.muni.cz/musicologica-brunensia/article/view/23896)"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical features and how to listen"
+        },
+        {
+          "source_sha256": "a69d79af7be5df75164f6b0f4488390a5da9d9b33ab112670c12a88d97840c60",
+          "source": "**第一乐章：“安德烈之死”。**",
+          "text": "**First movement: The Death of Andrei.**"
+        },
+        {
+          "source_sha256": "0170d3d8753ab29b5e9bd2ca1cad41c793199dd30f9006ac35329536a1395126",
+          "source": "最初抵达耳边的，是出人意料的柔情。英国管（cor anglais）与独奏小提琴相互回应，爱情获得一小片可以停留的空间。随后，短促音型与战斗般的铜管不断侵入。听这两种时间怎样冲突：爱情想延长一句话，战争却不断打断它。[[22]](https://www.berliner-philharmoniker.de/en/programme-notes/leos-janacek-taras-bulba-rhapsody-for-orchestra/)",
+          "text": "The first sound to reach us is unexpectedly tender. Cor anglais and solo violin answer each other, giving love a small space in which to linger. Short figures and warlike brass then repeatedly invade. Hear these two kinds of time collide: love wishes to prolong a sentence, while war continually interrupts.[[22]](https://www.berliner-philharmoniker.de/en/programme-notes/leos-janacek-taras-bulba-rhapsody-for-orchestra/)"
+        },
+        {
+          "source_sha256": "b4f5415474825fbcaae05bdb201a040d7b83848bc945c789bcd62e155c670369",
+          "source": "管风琴的进入尤其值得注意。它把乐团的空间忽然撑大，声音像从另一堵墙、另一层建筑中压过来。安德烈的个人感情，在这样的巨大力量面前显得更加脆弱。乐章最终走向父亲杀死儿子的结局；开头的温柔因此成为无法回去的地方。[[23]](https://www.laphil.com/works/taras-bulba)",
+          "text": "The organ’s entrance deserves particular attention. It abruptly enlarges the orchestral space, as though sound were pressing in from another wall or storey of the building. Andrei’s personal feelings seem still more vulnerable before this immense force. The movement ends with the father killing his son; its opening tenderness becomes a place to which we cannot return.[[23]](https://www.laphil.com/works/taras-bulba)"
+        },
+        {
+          "source_sha256": "aef7fc6286f2b4577ae0387557f7235e128a80f70a2da1d0c31d613d2d0d987f",
+          "source": "**第二乐章：“奥斯塔普之死”。**",
+          "text": "**Second movement: The Death of Ostap.**"
+        },
+        {
+          "source_sha256": "0033275ddc08168464975d2ada78b692d36154c0f0c653d501bc48642220911c",
+          "source": "这里的动作更猛烈。战斗之后，波兰人的玛祖卡（mazurka）舞曲带来一种残酷的欢庆。舞蹈的鲜活与俘虏的处境并列，快乐因此变得令人不安。最刺耳、也最具人声感的瞬间，是降Ｅ调单簧管发出的尖锐呼喊：奥斯塔普在受刑中寻找父亲。[[23]](https://www.laphil.com/works/taras-bulba)",
+          "text": "The action is fiercer here. After battle, the Poles’ mazurka brings a cruel celebration. The dance’s vitality is set beside the prisoner’s plight, making joy disturbing. The most piercing and most vocal moment is the E-flat clarinet’s sharp cry: Ostap searches for his father as he is tortured.[[23]](https://www.laphil.com/works/taras-bulba)"
+        },
+        {
+          "source_sha256": "b8c2876b93209011fd1c37216f4c5b3e9a55634a8ec0cf1052be607655824456",
+          "source": "不妨把注意力留给这次呼喊前后的变化。乐团能够制造庞大的公共场面，却在一个高音上，忽然暴露出一个孤独的人。雅纳切克的短句式写作在这里格外有效：感情来得急，几乎没有修饰自己的时间。",
+          "text": "Listen to what changes on either side of this cry. The orchestra can create a vast public spectacle, yet a single high note suddenly exposes a solitary person. Janáček’s writing in short phrases is especially effective here: feeling arrives urgently, with almost no time to compose itself."
+        },
+        {
+          "source_sha256": "1a68282588fb9dc53fffd2c3e751317f5c545d221e1cf379a47517fde2624594",
+          "source": "**第三乐章：“塔拉斯·布尔巴的预言与死亡”。**",
+          "text": "**Third movement: The Prophecy and Death of Taras Bulba.**"
+        },
+        {
+          "source_sha256": "f7fd93351833da167f41a5a1167f62a1dde5836d8d5b5cdbe95ff05a285df35d",
+          "source": "音乐在威胁、追逐、舞蹈与回忆之间快速转换。反复的节奏细胞持续推动它，碎片似乎随时会失去控制，却又不断被新的力量聚集。这里可以少追踪“现在发生了哪件事”，多听音乐怎样积蓄能量，怎样从不均匀的运动走向越来越宽广的声音。[[23]](https://www.laphil.com/works/taras-bulba)",
+          "text": "The music switches rapidly between threat, pursuit, dance and memory. Repeated rhythmic cells drive it forward; fragments seem continually on the verge of escaping control, then gather under a new force. You can spend less effort tracking exactly what happens next and more hearing how energy accumulates, how uneven movement turns into an increasingly expansive sound.[[23]](https://www.laphil.com/works/taras-bulba)"
+        },
+        {
+          "source_sha256": "bf04f8f64f7a1f50674c1b910ba1b62eb007de75def685631e9d3206df6f8ad7",
+          "source": "临近结尾，铜管、钟声与管风琴共同托起宏大的赞歌。塔拉斯的死亡被置于一个超越个人生命的愿景之中。结尾令人震撼，尤其因为我们仍记得前两乐章的代价：曾经的爱情、儿子的呼喊，都在这片光亮背后。辉煌越强烈，回忆也越难抹去。[[22]](https://www.berliner-philharmoniker.de/en/programme-notes/leos-janacek-taras-bulba-rhapsody-for-orchestra/)",
+          "text": "Near the end, brass, bells and organ raise a mighty hymn together. Taras’s death is placed within a vision beyond an individual life. The ending is overwhelming, especially because we still remember the cost of the first two movements: love and a son’s cry remain behind this brightness. The more intense the splendour, the harder those memories are to erase.[[22]](https://www.berliner-philharmoniker.de/en/programme-notes/leos-janacek-taras-bulba-rhapsody-for-orchestra/)"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Connections with this concert"
+        },
+        {
+          "source_sha256": "e0027f4b6e8f3ea849638307c5c100d0fd636044d0f0209cb133aeeb040448fe",
+          "source": "施瓦茨与雅纳切克有直接的舞台联系：她曾于２０２３年在里昂歌剧院（Opéra de Lyon）指挥《卡佳·卡巴诺娃》（Káťa Kabanová）。她也长期投入当代音乐，与现代室内乐团（Ensemble Modern）、维也纳 Klangforum Wien 等团体合作。[[24]](https://www.operaballet.nl/en/elena-schwarz)",
+          "text": "Schwarz has a direct theatrical connection with Janáček: in 2023 she conducted Káťa Kabanová at the Opéra de Lyon. She has also devoted herself extensively to contemporary music, working with ensembles including Ensemble Modern and Klangforum Wien.[[24]](https://www.operaballet.nl/en/elena-schwarz)"
+        },
+        {
+          "source_sha256": "35a8a5cebe936814a03649ee88f289fe8e01269b278e07c7cb3513784f3fbb1d",
+          "source": "这些经历使人期待她如何处理《塔拉斯·布尔巴》里突然切换的情绪、短促的动机与密集的音色。可以特别留意：一个独奏声音如何从乐团中露出，下一刻又如何被整体吞没。",
+          "text": "These experiences invite anticipation of how she will shape Taras Bulba’s sudden emotional changes, short motifs and dense instrumental colours. Notice especially how a solo voice emerges from the orchestra, then is swallowed by the whole a moment later."
+        },
+        {
+          "source_sha256": "7af4f6b51d8d5fdc56363595c60d94d065e6d9c1c4be73b5dfc8353214bfdc5a",
+          "source": "整晚从《森林》的年轻目光开始，在这里抵达生命、家庭与历史的烈火。最后的赞歌响起时，耳朵已经走过很远的路：风景变成人声，人声变成命运，而乐团把这一切同时留在空气里。",
+          "text": "The evening begins with Forest’s youthful gaze and reaches here the flames of life, family and history. When the final hymn sounds, our ears have travelled far: landscape becomes human voice, voice becomes fate, and the orchestra holds all these things in the air at once."
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "c8f8e76db610a1dfa97d5157819505fcc2317741dffc9c1dd510879bf30264ac",
+          "source": "1. 新西兰文化与遗产部：Douglas Lilburn，传记 — [https://nzhistory.govt.nz/people/douglas-lilburn](https://nzhistory.govt.nz/people/douglas-lilburn)\n2. 新西兰音乐中心 SOUNZ：Forest，作品介绍 — [https://sounz.org.nz/works/17671](https://sounz.org.nz/works/17671)\n3. Philip T. Norman：The Beginnings and Development of a New Zealand Music，博士论文，第一卷 — [https://ir.canterbury.ac.nz/server/api/core/bitstreams/142295e8-e054-40eb-a926-f48ad0644f02/content](https://ir.canterbury.ac.nz/server/api/core/bitstreams/142295e8-e054-40eb-a926-f48ad0644f02/content)\n4. Douglas Lilburn Trust：Timeline，生平与作品年表 — [https://www.douglaslilburn.org/timeline.html](https://www.douglaslilburn.org/timeline.html)\n5. Turnbull Library Record：Forging a Path：The Douglas Lilburn Collection，档案介绍 — [https://paperspast.natlib.govt.nz/periodicals/TLR19901001.2.9](https://paperspast.natlib.govt.nz/periodicals/TLR19901001.2.9)\n6. New Zealand Listener：Enter the Man Who Won the Laurels，１９４０年报道 — [https://paperspast.natlib.govt.nz/periodicals/NZLIST19400816.2.31](https://paperspast.natlib.govt.nz/periodicals/NZLIST19400816.2.31)\n7. MusicWeb International：Lilburn：Orchestral Works，唱片评论与比较 — [https://www.musicweb-international.com/classrev/2006/Nov06/Lilburn_Orchestral_8557697.htm](https://www.musicweb-international.com/classrev/2006/Nov06/Lilburn_Orchestral_8557697.htm)\n8. Musikproduktion Jürgen Hoeflich：Lilburn，Douglas—Portrait，含作曲家谈话的广播稿 — [https://musikmph.de/lilburn-douglas/](https://musikmph.de/lilburn-douglas/)\n9. Auckland Philharmonia：Sylvia Jiang Plays Tchaikovsky，演出日期、地点、系列、演出者与节目 — [https://aucklandphil.nz/concert/sylvia-jiang-plays-tchaikovsky/](https://aucklandphil.nz/concert/sylvia-jiang-plays-tchaikovsky/)\n10. Tchaikovsky Research：Piano Concerto No.1，创作、书信、版本与演出历史 — [https://en.tchaikovsky-research.net/pages/Piano_Concerto_No._1](https://en.tchaikovsky-research.net/pages/Piano_Concerto_No._1)\n11. Gerald Abraham：Piano Concerto No.1，Eulenburg 乐谱前言 — [https://api.pageplace.de/preview/DT0400.9783795714154_A29710201/preview-9783795714154_A29710201.pdf](https://api.pageplace.de/preview/DT0400.9783795714154_A29710201/preview-9783795714154_A29710201.pdf)\n12. Kirill Gerstein：The Real Tchaikovsky，The New York Review of Books，版本比较与演奏观点 — [https://www.nybooks.com/online/2015/03/09/real-tchaikovsky/](https://www.nybooks.com/online/2015/03/09/real-tchaikovsky/)\n13. 乌克兰国家交响乐团赴 Elon University 演出节目册：Piano Concerto No.1 in B-flat Minor，音乐分析 — [https://eloncdn.blob.core.windows.net/eu3/sites/74/2020/02/NSOU-ELON-PROGRAM_final.pdf](https://eloncdn.blob.core.windows.net/eu3/sites/74/2020/02/NSOU-ELON-PROGRAM_final.pdf)\n14. Steinway & Sons：Sylvia Jiang，艺术家简介 — [https://www.steinway.com/artists/sylvia-jiang](https://www.steinway.com/artists/sylvia-jiang)\n15. Otago Daily Times：Emerging Pianist to Perform Solo Concert，姜芊慧访谈 — [https://www.odt.co.nz/otago/north-otago/emerging-pianist-to-perform-solo-concert-bpjw0c13](https://www.odt.co.nz/otago/north-otago/emerging-pianist-to-perform-solo-concert-bpjw0c13)\n16. RNZ Concert：２０２５年７月３日广播节目表，所播姜芊慧与奥克兰爱乐２０２４年演出 — [https://www.rnz.co.nz/concert/schedules/20250703.pdf?exclude_midnight=0&size=large](https://www.rnz.co.nz/concert/schedules/20250703.pdf?exclude_midnight=0&size=large)\n17. Mark DeVoto，Boston Symphony Orchestra：The Noonday Witch，背景与音乐分析 — [https://www.bso.org/works/dvorak-the-noonday-witch](https://www.bso.org/works/dvorak-the-noonday-witch)\n18. Chandos：Dvořák，Symphony No.5／The Noon Witch／Scherzo capriccioso，唱片说明册 — [https://www.chandos.net/chanimages/Booklets/CH9475.pdf](https://www.chandos.net/chanimages/Booklets/CH9475.pdf)\n19. Antonín Dvořák 专题资料库：The Noon Witch，创作、接受史与书信材料 — [https://www.antonin-dvorak.cz/en/work/the-noon-witch/](https://www.antonin-dvorak.cz/en/work/the-noon-witch/)\n20. Jiří Zahrádka，布尔诺市雅纳切克专题网站：Biographical Data，生平年表 — [https://www.leosjanacek.eu/en/biographical-data/](https://www.leosjanacek.eu/en/biographical-data/)\n21. Jiří Zahrádka：Utajená skladba Janáčkova politického vzdoru，Musicologica Brunensia，《塔拉斯·布尔巴》的创作与接受研究 — [https://journals.phil.muni.cz/musicologica-brunensia/article/view/23896](https://journals.phil.muni.cz/musicologica-brunensia/article/view/23896)\n22. Kerstin Schüssler-Bach，Berliner Philharmoniker：Taras Bulba，Rhapsody for Orchestra，节目说明 — [https://www.berliner-philharmoniker.de/en/programme-notes/leos-janacek-taras-bulba-rhapsody-for-orchestra/](https://www.berliner-philharmoniker.de/en/programme-notes/leos-janacek-taras-bulba-rhapsody-for-orchestra/)\n23. Jessie Rothwell，Los Angeles Philharmonic：Taras Bulba，配器与分乐章分析 — [https://www.laphil.com/works/taras-bulba](https://www.laphil.com/works/taras-bulba)\n24. Dutch National Opera & Ballet：Elena Schwarz，艺术家简介与歌剧经历 — [https://www.operaballet.nl/en/elena-schwarz](https://www.operaballet.nl/en/elena-schwarz)\n25. Lucerne Festival：Elena Schwarz，教育背景与职业经历 — [https://www.lucernefestival.ch/en/program/directory-of-artists/elena_schwarz/2378](https://www.lucernefestival.ch/en/program/directory-of-artists/elena_schwarz/2378)",
+          "text": "1. New Zealand Ministry for Culture and Heritage: Douglas Lilburn, biography — [https://nzhistory.govt.nz/people/douglas-lilburn](https://nzhistory.govt.nz/people/douglas-lilburn)\n2. SOUNZ Centre for New Zealand Music: Forest, work introduction — [https://sounz.org.nz/works/17671](https://sounz.org.nz/works/17671)\n3. Philip T. Norman: The Beginnings and Development of a New Zealand Music, doctoral thesis, volume one — [https://ir.canterbury.ac.nz/server/api/core/bitstreams/142295e8-e054-40eb-a926-f48ad0644f02/content](https://ir.canterbury.ac.nz/server/api/core/bitstreams/142295e8-e054-40eb-a926-f48ad0644f02/content)\n4. Douglas Lilburn Trust: Timeline, chronology of life and works — [https://www.douglaslilburn.org/timeline.html](https://www.douglaslilburn.org/timeline.html)\n5. Turnbull Library Record: Forging a Path: The Douglas Lilburn Collection, archival introduction — [https://paperspast.natlib.govt.nz/periodicals/TLR19901001.2.9](https://paperspast.natlib.govt.nz/periodicals/TLR19901001.2.9)\n6. New Zealand Listener: Enter the Man Who Won the Laurels, 1940 report — [https://paperspast.natlib.govt.nz/periodicals/NZLIST19400816.2.31](https://paperspast.natlib.govt.nz/periodicals/NZLIST19400816.2.31)\n7. MusicWeb International: Lilburn: Orchestral Works, recording review and comparison — [https://www.musicweb-international.com/classrev/2006/Nov06/Lilburn_Orchestral_8557697.htm](https://www.musicweb-international.com/classrev/2006/Nov06/Lilburn_Orchestral_8557697.htm)\n8. Musikproduktion Jürgen Hoeflich: Lilburn, Douglas—Portrait, radio script including the composer’s remarks — [https://musikmph.de/lilburn-douglas/](https://musikmph.de/lilburn-douglas/)\n9. Auckland Philharmonia: Sylvia Jiang Plays Tchaikovsky, date, venue, series, performers and programme — [https://aucklandphil.nz/concert/sylvia-jiang-plays-tchaikovsky/](https://aucklandphil.nz/concert/sylvia-jiang-plays-tchaikovsky/)\n10. Tchaikovsky Research: Piano Concerto No.1, composition, letters, versions and performance history — [https://en.tchaikovsky-research.net/pages/Piano_Concerto_No._1](https://en.tchaikovsky-research.net/pages/Piano_Concerto_No._1)\n11. Gerald Abraham: Piano Concerto No.1, Eulenburg score preface — [https://api.pageplace.de/preview/DT0400.9783795714154_A29710201/preview-9783795714154_A29710201.pdf](https://api.pageplace.de/preview/DT0400.9783795714154_A29710201/preview-9783795714154_A29710201.pdf)\n12. Kirill Gerstein: The Real Tchaikovsky, The New York Review of Books, edition comparison and performing perspectives — [https://www.nybooks.com/online/2015/03/09/real-tchaikovsky/](https://www.nybooks.com/online/2015/03/09/real-tchaikovsky/)\n13. National Symphony Orchestra of Ukraine programme at Elon University: Piano Concerto No.1 in B-flat Minor, musical analysis — [https://eloncdn.blob.core.windows.net/eu3/sites/74/2020/02/NSOU-ELON-PROGRAM_final.pdf](https://eloncdn.blob.core.windows.net/eu3/sites/74/2020/02/NSOU-ELON-PROGRAM_final.pdf)\n14. Steinway & Sons: Sylvia Jiang, artist biography — [https://www.steinway.com/artists/sylvia-jiang](https://www.steinway.com/artists/sylvia-jiang)\n15. Otago Daily Times: Emerging Pianist to Perform Solo Concert, interview with Sylvia Jiang — [https://www.odt.co.nz/otago/north-otago/emerging-pianist-to-perform-solo-concert-bpjw0c13](https://www.odt.co.nz/otago/north-otago/emerging-pianist-to-perform-solo-concert-bpjw0c13)\n16. RNZ Concert: broadcast schedule for 3 July 2025, featuring Jiang’s 2024 performance with Auckland Philharmonia — [https://www.rnz.co.nz/concert/schedules/20250703.pdf?exclude_midnight=0&size=large](https://www.rnz.co.nz/concert/schedules/20250703.pdf?exclude_midnight=0&size=large)\n17. Mark DeVoto, Boston Symphony Orchestra: The Noonday Witch, background and musical analysis — [https://www.bso.org/works/dvorak-the-noonday-witch](https://www.bso.org/works/dvorak-the-noonday-witch)\n18. Chandos: Dvořák, Symphony No.5 / The Noon Witch / Scherzo capriccioso, recording booklet — [https://www.chandos.net/chanimages/Booklets/CH9475.pdf](https://www.chandos.net/chanimages/Booklets/CH9475.pdf)\n19. Antonín Dvořák resource database: The Noon Witch, composition, reception and correspondence — [https://www.antonin-dvorak.cz/en/work/the-noon-witch/](https://www.antonin-dvorak.cz/en/work/the-noon-witch/)\n20. Jiří Zahrádka, Brno Janáček website: Biographical Data, chronology — [https://www.leosjanacek.eu/en/biographical-data/](https://www.leosjanacek.eu/en/biographical-data/)\n21. Jiří Zahrádka: Utajená skladba Janáčkova politického vzdoru (Janáček’s Concealed Composition of Political Defiance), Musicologica Brunensia, study of the creation and reception of Taras Bulba — [https://journals.phil.muni.cz/musicologica-brunensia/article/view/23896](https://journals.phil.muni.cz/musicologica-brunensia/article/view/23896)\n22. Kerstin Schüssler-Bach, Berliner Philharmoniker: Taras Bulba, Rhapsody for Orchestra, programme notes — [https://www.berliner-philharmoniker.de/en/programme-notes/leos-janacek-taras-bulba-rhapsody-for-orchestra/](https://www.berliner-philharmoniker.de/en/programme-notes/leos-janacek-taras-bulba-rhapsody-for-orchestra/)\n23. Jessie Rothwell, Los Angeles Philharmonic: Taras Bulba, orchestration and movement analysis — [https://www.laphil.com/works/taras-bulba](https://www.laphil.com/works/taras-bulba)\n24. Dutch National Opera & Ballet: Elena Schwarz, artist biography and opera experience — [https://www.operaballet.nl/en/elena-schwarz](https://www.operaballet.nl/en/elena-schwarz)\n25. Lucerne Festival: Elena Schwarz, education and professional experience — [https://www.lucernefestival.ch/en/program/directory-of-artists/elena_schwarz/2378](https://www.lucernefestival.ch/en/program/directory-of-artists/elena_schwarz/2378)"
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "f859bab417088f4dd41c6f1577814a7531304adac9b81d00ed56e003aa5e04f6",
+      "origin": "adopted_legacy_pair"
+    },
+    "listening-guide.md": {
+      "source_sha256": "fa37247fa7d33ed7f04b5c5a4f2dee86bf237222a8106f350e80129beead2ec4",
+      "blocks": [
+        {
+          "source_sha256": "aa48c78ff0a33f654101d53f2c4c61888b745cb357125ef731d1267a3e919043",
+          "source": "## 1. 道格拉斯·利尔本 —《森林》— 音诗",
+          "text": "## 1. Douglas Lilburn — Forest — Tone Poem"
+        },
+        {
+          "source_sha256": "e672cfa29ef2984574f31370450cfbb38f5445de14a3ef85e82757fb905ba197",
+          "source": "詹姆斯·贾德指挥新西兰交响乐团，录音收录于 Naxos 于 2006 年发行的专辑《利尔本：管弦乐作品》中。[1]",
+          "text": "James Judd conducts the New Zealand Symphony Orchestra on the 2006 Naxos release *Lilburn: Orchestral Works*.[1]"
+        },
+        {
+          "source_sha256": "a583e39c4c394bfc584cd4ea51aa9e584b50d0f577dd0a1a2a67119e3cc80164",
+          "source": "每条音轨的时间均从头计算；“约”表示按所提供时长的比例估算的时间点。",
+          "text": "Times restart at each track; “approx.” marks proportional estimates within the track durations."
+        },
+        {
+          "source_sha256": "8a3ac16dd197cbede8ccec2ba9a561c6340b9f425ee25fd9ecaec4c40a80128c",
+          "source": "- **音轨 1 · 0:00** 聆听低音弦乐如何先营造出深度与厚重感，随后较轻盈的器乐声部才逐渐浮现。[2]\n- **音轨 1 · 约 2:40** 跟随弦乐与木管之间的对答，留意大提琴的温暖音色与长笛更清亮、更高的声音之间的对比。[2]\n- **音轨 1 · 约 5:20** 留意管乐旋律下方的弦乐拨奏：短促的拨弦声，为逐渐展开的景色赋予轻柔的律动。[2]\n- **音轨 1 · 约 8:00** 留意较安静的弦乐段落，此时各条旋律线更容易分辨，和声变化也承载着更强的表现力。[2]\n- **音轨 1 · 约 10:40** 跟随逐渐汇聚的管弦乐力量；铜管为先前以柔和音色呈现的音乐素材增添了宽广感与光彩。[2]\n- **音轨 1 · 约 13:20** 带着对开头低音弦乐音色的记忆聆听尾声，将它的克制与此前沿途听到的、更饱满的管弦乐浪潮作比较。[2]",
+          "text": "- **Track 1 · 0:00** Hear the low strings establish depth and weight before lighter instrumental voices begin to emerge.[2]\n- **Track 1 · approx. 2:40** Follow the exchanges between strings and woodwinds, listening for the contrast between the cello’s warmth and the flute’s clearer, higher voice.[2]\n- **Track 1 · approx. 5:20** Listen beneath the wind melodies for pizzicato strings: their short, plucked sounds give the unfolding landscape a gentle pulse.[2]\n- **Track 1 · approx. 8:00** Attend to the quieter string writing, where individual lines become easier to distinguish and harmonic changes carry more expressive weight.[2]\n- **Track 1 · approx. 10:40** Follow the gathering orchestral strength; brass adds breadth and brilliance to material previously heard in softer colours.[2]\n- **Track 1 · approx. 13:20** Carry the opening’s low-string sound into the closing stretch, comparing its restraint with the fuller orchestral surges heard along the way.[2]"
+        },
+        {
+          "source_sha256": "a405b3f9113f965fc55c4f33312811a42f0c83e6c4c354edfa9554cf5470afb2",
+          "source": "## 2. 彼得·伊里奇·柴可夫斯基 — 降 B 小调第一钢琴协奏曲",
+          "text": "## 2. Pyotr Ilyich Tchaikovsky — Piano Concerto No. 1 in B-flat minor"
+        },
+        {
+          "source_sha256": "69ec4999eedc65986f18b185442e8c764bd8ad8187adb903afed0164de8c658a",
+          "source": "斯蒂芬·霍夫与明尼苏达管弦乐团及奥斯莫·万斯卡合作的录音，收录于 Hyperion 于 2010 年发行的专辑《柴可夫斯基：第一、第二及第三钢琴协奏曲等作品（Hyperion 浪漫派钢琴协奏曲系列第 50 辑）》中。[3]",
+          "text": "Stephen Hough joins the Minnesota Orchestra and Osmo Vänskä on Hyperion’s 2010 release *Tchaikovsky: Piano Concertos Nos. 1, 2 & 3 etc. (Hyperion Romantic Piano Concerto 50)*.[3]"
+        },
+        {
+          "source_sha256": "04a6e2006d18247ee077eedded6ee13cbff934e240c07241dd348a36674533f6",
+          "source": "- **音轨 1 · 0:00** 圆号的号角声拉开乐章序幕；随后弦乐奏出宽广的旋律，钢琴则在下方奏出气势十足的和弦。[4]\n- **音轨 1 · 约 3:10** 留意音乐如何转入精神抖擞的快板：紧凑、节奏鲜明的音乐素材取代了引子中宽广舒展的气势。[4]\n- **音轨 1 · 约 6:25** 跟随更为抒情的对答，留意钢琴如何在歌唱般地奏出旋律与装饰管弦乐声部的旋律线之间交替。[1]\n- **音轨 1 · 约 15:20** 在这段较长的独奏中，跟随华彩段音区与力度的变化，感受钢琴如何暂时掌控整个音乐空间。[1]\n- **音轨 1 · 约 18:10** 留意临近结尾时的加速与管弦乐的回应；著名的引子旋律此时已让位于乐章后续的音乐素材。[1][4]\n- **音轨 2 · 0:00** 弦乐拨奏托起温柔的长笛旋律；聆听钢琴如何接过旋律，同时保留它的质朴。[4]\n- **音轨 2 · 约 3:10** 最急板带来迅疾轻巧的律动，并引用了一首法国歌曲：留意闪亮的快速音群之下的舞蹈感。[1][4]\n- **音轨 2 · 约 5:05** 当开头的情绪回归时，留意乐句之间重新舒展开来的空间，以及钢琴在旋律上更柔和的触键。[1]\n- **音轨 3 · 0:00** 捕捉终乐章富有弹性的重音与乌克兰民歌主题；它的活力既来自速度，也来自节奏的跃动。[4]\n- **音轨 3 · 约 1:40** 留意更宽广的对比旋律，它悠长的乐句超越了主主题短促的舞步。[1]\n- **音轨 3 · 约 5:25** 跟随这段抒情素材，聆听它如何转化为宏大的管弦乐段落，钢琴则在其周围增添推进力。[1]\n- **音轨 3 · 约 6:10** 聆听最后的冲刺如何将独奏者与乐团汇聚在一起，以降 B 大调果断收束。[1]",
+          "text": "- **Track 1 · 0:00** Horn calls open the movement; then strings carry the expansive melody while the piano supplies commanding chords underneath.[4]\n- **Track 1 · approx. 3:10** Listen for the transition into Allegro con spirito: compact, rhythmically pointed material replaces the introduction’s broad sweep.[4]\n- **Track 1 · approx. 6:25** Follow the more lyrical exchanges, noticing how the piano alternates between singing a melody and decorating an orchestral line.[1]\n- **Track 1 · approx. 15:20** In the extended solo writing, follow the cadenza’s changing register and intensity as the piano temporarily commands the whole musical space.[1]\n- **Track 1 · approx. 18:10** Listen towards the closing acceleration and orchestral response; the famous introductory melody has given way to the movement’s later material.[1][4]\n- **Track 2 · 0:00** Pizzicato strings support a gentle flute melody; hear how the piano takes it over without losing its simplicity.[4]\n- **Track 2 · approx. 3:10** The Prestissimo brings rapid, light-footed motion and a French song quotation: listen for dance beneath the glittering passagework.[1][4]\n- **Track 2 · approx. 5:05** As the opening character returns, notice the renewed space between phrases and the piano’s softer melodic touch.[1]\n- **Track 3 · 0:00** Catch the finale’s springing accents and Ukrainian folk-song theme; its energy comes from rhythmic lift as much as speed.[4]\n- **Track 3 · approx. 1:40** Listen for the broader contrasting melody, whose longer phrases stretch beyond the main theme’s clipped dance steps.[1]\n- **Track 3 · approx. 5:25** Follow that lyrical material towards its grand orchestral transformation, with the piano adding momentum around it.[1]\n- **Track 3 · approx. 6:10** Hear the final dash gather soloist and orchestra into a decisive close in B-flat major.[1]"
+        },
+        {
+          "source_sha256": "934423d399050be0e1b7a0a14724950484e6b6a93fbe8c9704762048209eff9f",
+          "source": "## 3. 安东宁·德沃夏克 —《午间女巫》/ Polednice",
+          "text": "## 3. Antonín Dvořák — The Noon Witch / Polednice"
+        },
+        {
+          "source_sha256": "d3bee16d8cc10170e41374580172dd19a565a8f3905cad1472c6acc19a78818b",
+          "source": "拉斐尔·库贝利克指挥巴伐利亚广播交响乐团，录音收录于 Deutsche Grammophon 于 2002 年发行的专辑《德沃夏克：斯拉夫舞曲，作品 46 与作品 72；序曲与交响诗》中。[1]",
+          "text": "Rafael Kubelík conducts the Symphonieorchester des Bayerischen Rundfunks on the 2002 Deutsche Grammophon release *Dvorák: Slavonic Dances op. 46 & op. 72; Overtures and Symphonic Poems*.[1]"
+        },
+        {
+          "source_sha256": "25cf3ca97fb3aed06a4cda67b2c26c1849b20ff6aea943933a5e500a4ecefc03",
+          "source": "- **音轨 1 · 0:00** 记住开头轻松的 C 大调旋律：这个平凡的家庭世界，是衡量此后一切变化的参照。[5]\n- **音轨 1 · 约 2:10** 跟随同音反复的音型与愈发不耐烦的回应；熟悉的音乐素材再次出现时，家中的紧张气氛已进一步加剧。[1][5]\n- **音轨 1 · 约 4:25** 留意女巫登场前后的音乐：缓慢变化的半音化和声，在明显的暴烈冲突到来之前就已改变了气氛。[5]\n- **音轨 1 · 约 6:40** 从颤动的低音弦乐中辨认出低音单簧管与巴松管，随后聆听带有威胁感的铜管，以及母亲以下行乐句作出的哀求回应。[1][5]\n- **音轨 1 · 约 8:50** 在这段近似谐谑曲的搏斗中，试着保持三拍子的脉动，同时感受更短、彼此冲突的节奏型如何扰乱它。[5]\n- **音轨 1 · 约 11:05** 留意正午钟声与父亲归来时的音乐；较为稳定的附点节奏，短暂地将日常生活的步调带回故事。[5]\n- **音轨 1 · 约 12:35** 当孩子的死亡被揭示时，聆听女巫主题如何在小号与长号中重现，颠覆开头家庭生活的安稳感。[5]",
+          "text": "- **Track 1 · 0:00** Remember the opening’s easy C-major melody: this ordinary domestic world provides the measure of everything that follows.[5]\n- **Track 1 · approx. 2:10** Follow the repeated-note figures and increasingly impatient responses; familiar material returns with the household’s tension heightened.[1][5]\n- **Track 1 · approx. 4:25** Listen towards the witch’s entrance: slowly shifting chromatic harmony changes the atmosphere before overt violence arrives.[5]\n- **Track 1 · approx. 6:40** Pick out bass clarinet and bassoon against trembling low strings, then hear threatening brass answered by the mother’s descending pleas.[1][5]\n- **Track 1 · approx. 8:50** In the scherzo-like struggle, try keeping a three-beat pulse while shorter, conflicting rhythmic patterns unsettle it.[5]\n- **Track 1 · approx. 11:05** Listen towards the noon bells and the father’s return; a steadier dotted rhythm briefly brings everyday movement back into the story.[5]\n- **Track 1 · approx. 12:35** Hear the witch’s theme return in trumpets and trombones as the child’s death is revealed, overturning the opening’s domestic security.[5]"
+        },
+        {
+          "source_sha256": "cb8ee1b7b5dde78aca52f82c1adb85ef107fc73fd0eeb3461a2206ad618abdd8",
+          "source": "## 4. 莱奥什·雅纳切克 —《塔拉斯·布尔巴》",
+          "text": "## 4. Leoš Janáček — Taras Bulba"
+        },
+        {
+          "source_sha256": "3c8fd03932915a5ff47ae49264e63a783392dd44577a83f8e40c9e08e6fb8d4b",
+          "source": "卡雷尔·安切尔指挥捷克爱乐乐团，录音收录于 Supraphon 于 2002 年发行的《安切尔黄金版第 7 辑：雅纳切克〈格拉戈里弥撒〉、〈塔拉斯·布尔巴〉》中。[1]",
+          "text": "Karel Ančerl conducts the Czech Philharmonic Orchestra on Supraphon’s 2002 edition *Ančerl Gold Edition 7. Janáček: Glagolitic Mass, Taras Bulba*.[1]"
+        },
+        {
+          "source_sha256": "24021eeef329c34cf8760de7fc9f960b3a96f86cd2ad2d156d740290e0c0e5a1",
+          "source": "- **音轨 1 · 0:00** *《安德烈之死》*以温柔的独奏段落开始：跟随英国管与独奏小提琴，聆听它们如何奠定乐章亲密的表达。[7]\n- **音轨 1 · 约 2:55** 留意短促、紧张的音型如何打断抒情的流动；雅纳切克通过音乐姿态与音色的骤变构建紧张感。[7]\n- **音轨 1 · 约 6:55** 跟随愈发激烈的管弦乐冲突走向安德烈之死，聆听私密的爱情音乐如何遭遇战斗的沉重力量。[6][7]\n- **音轨 2 · 0:00** *《奥斯塔普之死》*带来新一轮冲突；集中留意急迫的节奏片段，以及与之形成鲜明对比的管弦乐回应。[6]\n- **音轨 2 · 约 2:35** 留意波兰玛祖卡舞曲出现时的音乐，它的舞蹈特征在奥斯塔普被俘的叙述中变得残酷。[6]\n- **音轨 2 · 约 4:10** 捕捉降 E 调单簧管尖锐的声音：它突出而痛苦的音色，以器乐表达了奥斯塔普对父亲的呼喊。[6][7]\n- **音轨 3 · 0:00** *《塔拉斯·布尔巴的预言与死亡》*以充满威胁感的音乐开场；跟随弦乐与管乐之间令人不安的交织。[6]\n- **音轨 3 · 约 4:15** 跟随接连出现的短小段落，尤其留意管风琴的音色，以及在变化的和声中推进的弦乐反复音型。[6]\n- **音轨 3 · 约 7:10** 留意推向高潮的铜管赞歌、钟声与管风琴：音乐从暴烈的片段扩展为塔拉斯·布尔巴预言中光辉而宽广的景象。[6][7]",
+          "text": "- **Track 1 · 0:00** *The Death of Andrei* begins with tender solo writing: follow the cor anglais and solo violin as they establish the movement’s intimate voice.[7]\n- **Track 1 · approx. 2:55** Listen for short, nervous figures interrupting the lyrical flow; Janáček builds tension through abrupt changes of gesture and colour.[7]\n- **Track 1 · approx. 6:55** Follow the increasingly forceful orchestral confrontation towards Andrei’s death, hearing how the private love music meets the weight of battle.[6][7]\n- **Track 2 · 0:00** *The Death of Ostap* brings renewed conflict; concentrate on the urgent rhythmic fragments and their sharply contrasting orchestral responses.[6]\n- **Track 2 · approx. 2:35** Listen towards the Polish mazurka, whose dance character becomes cruel within the account of Ostap’s capture.[6]\n- **Track 2 · approx. 4:10** Catch the piercing E-flat clarinet: its exposed, anguished sound gives Ostap’s cry for his father an instrumental voice.[6][7]\n- **Track 3 · 0:00** *The Prophecy and Death of Taras Bulba* opens menacingly; follow the uneasy interplay of strings and winds.[6]\n- **Track 3 · approx. 4:15** Track the succession of brief episodes, listening especially for organ colour and repeated string patterns moving through changing harmonies.[6]\n- **Track 3 · approx. 7:10** Listen towards the culminating brass hymn, bells and organ: the music expands from violent fragments into the radiant breadth of Taras Bulba’s prophecy.[6][7]"
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "b0f960036306876d142d51531cacc15f495956383efc8c25184d3630ec243506",
+          "source": "[1] 乐团的演出页面、Spotify 上的录音与音轨时长，以及本页的“音乐背景”。",
+          "text": "[1] The orchestra's concert page, the recordings and track durations on Spotify, and the Musical background tab on this page."
+        },
+        {
+          "source_sha256": "2f258de207496344f37c6926f2fbdebb388046f7b289c16bfa450b6d179f34ea",
+          "source": "[2] [坎特伯雷大学，《新西兰音乐的起源与发展》，其中包含当时对《森林》配器的记述](https://ir.canterbury.ac.nz/server/api/core/bitstreams/142295e8-e054-40eb-a926-f48ad0644f02/content)。",
+          "text": "[2] [University of Canterbury, *The Beginnings and Development of a New Zealand Music*, including the contemporary account of Forest’s orchestration](https://ir.canterbury.ac.nz/server/api/core/bitstreams/142295e8-e054-40eb-a926-f48ad0644f02/content)."
+        },
+        {
+          "source_sha256": "fa7b73c5e29978d5e0636c630c5d2f816b09e11f55fefd8e8599c16b098d461e",
+          "source": "[3] [Hyperion 唱片公司，斯蒂芬·霍夫与奥斯莫·万斯卡：柴可夫斯基钢琴协奏曲，CDA67711/2](https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67711%2F2)。",
+          "text": "[3] [Hyperion Records, Stephen Hough and Osmo Vänskä: Tchaikovsky Piano Concertos, CDA67711/2](https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67711%2F2)."
+        },
+        {
+          "source_sha256": "be8f97dcb8492386dccdc1bf5f018df11108625e183d06cb1c58b630bf01df15",
+          "source": "[4] [依隆大学，乌克兰国家交响乐团关于柴可夫斯基《第一钢琴协奏曲》的节目册说明](https://eloncdn.blob.core.windows.net/eu3/sites/74/2020/02/NSOU-ELON-PROGRAM_final.pdf)。",
+          "text": "[4] [Elon University, National Symphony Orchestra of Ukraine programme notes on Tchaikovsky’s Piano Concerto No. 1](https://eloncdn.blob.core.windows.net/eu3/sites/74/2020/02/NSOU-ELON-PROGRAM_final.pdf)."
+        },
+        {
+          "source_sha256": "e4a83ddf6935ce58803b0024dd32aa16f4264e04fd64226e15bbea2dfeefbcc9",
+          "source": "[5] [波士顿交响乐团，马克·德沃托撰写的《午间女巫》节目册说明](https://www.bso.org/works/dvorak-the-noonday-witch)。",
+          "text": "[5] [Boston Symphony Orchestra, Mark DeVoto’s programme note on The Noonday Witch](https://www.bso.org/works/dvorak-the-noonday-witch)."
+        },
+        {
+          "source_sha256": "b74dbd05b80ec82e65e6eb879bc5c1b0b2d366b2ff52874f4770f95e9b3ebe1a",
+          "source": "[6] [洛杉矶爱乐乐团，杰西·罗斯韦尔撰写的《塔拉斯·布尔巴》节目册说明](https://www.laphil.com/works/taras-bulba)。",
+          "text": "[6] [Los Angeles Philharmonic, Jessie Rothwell’s programme note on Taras Bulba](https://www.laphil.com/works/taras-bulba)."
+        },
+        {
+          "source_sha256": "51105e5a7ac10fd4cd7b70f9e8bf5cb299a38a017b4b3a43d621dcc69aa665b7",
+          "source": "[7] [柏林爱乐乐团，《塔拉斯·布尔巴》节目册说明](https://www.berliner-philharmoniker.de/en/programme-notes/leos-janacek-taras-bulba-rhapsody-for-orchestra/)。",
+          "text": "[7] [Berliner Philharmoniker, programme note on Taras Bulba](https://www.berliner-philharmoniker.de/en/programme-notes/leos-janacek-taras-bulba-rhapsody-for-orchestra/)."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "5fd27bf4034747106001db60ca857de3959229c523f76f44ec293dc5c93e5b2b",
+      "origin": "authored_from_english_sources"
+    },
+    "selection.md": {
+      "source_sha256": "30b49390be8bdc61b231e4fbbb09b0ba18995be6323386a44877e28700623000",
+      "blocks": [
+        {
+          "source_sha256": "c3c56e751269eb92be159ff48f0480d6bde4ff4894301e36d231c18f9f4b2b16",
+          "source": "在聆听“Sylvia Jiang 演奏柴可夫斯基”音乐会之前，James Judd 与新西兰交响乐团为 Naxos 录制的利尔本《森林》，可以帮助你走进这部作品的氛围，感受其结构如何逐步展开。Patrick C Waller 赞赏演奏的投入与细腻，以及 Judd 对长线发展的掌控；Rob Barnett 则提醒听众留意圆号的呼唤、持续反复的伴奏音型，以及 11:06 左右的氛围变化。循着圆号声，听它们如何从躁动的音乐织体中浮现，再听较为安静的段落如何重塑此前积聚的紧张感。这一录音的吸引力，在于表情细节与贯穿始终的方向感之间的平衡。选择它，优先考虑的是这些特质，而非让弦乐的每一条内声部线条都同样突出。",
+          "text": "For pre-listening before Sylvia Jiang Plays Tchaikovsky, James Judd and the New Zealand Symphony Orchestra’s Naxos recording of Lilburn’s *Forest* offers a way into the music’s atmosphere and unfolding structure. Patrick C Waller praises the playing’s commitment and refinement, alongside Judd’s command of longer spans; Rob Barnett draws attention to the horn calls, persistent accompanying figures and atmospheric change around 11:06. Follow the horns as they emerge from the restless texture, then listen to how the quieter passage reshapes the preceding tension. The attraction is the balance between expressive detail and sustained direction. The choice prioritises those qualities over the prospect of hearing every inner string line with equal prominence."
+        },
+        {
+          "source_sha256": "2832793e1cf0901ffffe5c73f9a242e8464307d8eb082a497b2c62b0fd991de5",
+          "source": "Stephen Hough 与 Osmo Vänskä 及明尼苏达管弦乐团为 Hyperion 录制的柴可夫斯基《第一钢琴协奏曲》，兼具现场演出的推动力与鲜明的诠释个性。评论家 Levi 和 Pritchard 都肯定其向前推进的动力，Levi 还特别指出，独奏家与指挥注重保持作品整体结构的完整性。聆听时，可以留意明快的速度如何串联起长篇幅的段落，以及如何让华彩段成为整体音乐论述的一部分。与 Beatrice Rana 和 Antonio Pappano 的录音相比，这一版本的取舍在于少了几分庄严舒展：Levi 认为，Hough 的开头有时显得气促，牺牲了些许恢宏气度。选择这一版本，尤其能让人享受到追随协奏曲推进之势的乐趣。",
+          "text": "Stephen Hough’s Hyperion recording of Tchaikovsky’s First Piano Concerto, with Osmo Vänskä and the Minnesota Orchestra, brings live momentum and a strong interpretative personality. Critics Levi and Pritchard both value its forward drive, while Levi also highlights the soloist and conductor’s concern for the work’s architectural integrity. Listen for how the brisk pacing connects extended passages and gives the cadenzas a role within the larger argument. Against Beatrice Rana’s recording with Antonio Pappano, the trade-off is some ceremonial breadth: Levi finds that Hough’s opening can sound breathless, sacrificing a measure of grandeur. This selection makes the concerto’s propulsion especially rewarding to follow."
+        },
+        {
+          "source_sha256": "1ca70a26eceb5c7d1157bc3836db3b8004e0a041f43a534d5be45d3efe0d1349",
+          "source": "Rafael Kubelík 与巴伐利亚广播交响乐团为 Deutsche Grammophon 录制的德沃夏克《午间女巫》，凭借生动的音乐叙事入选。在与 Charles Mackerras 的直接比较中，Reinhart 认为，Kubelík 笔下女巫的登场更令人惊骇，低音单簧管的声音也更显阴森。这些细节为听众提供了具体的聆听线索：性格的骤变或幽暗的器乐音色，如何改变故事的心理分量。这种戏剧力量让 Kubelík 的演绎引人入胜，不过 Reinhart 也肯定 Mackerras 版本的小号更为干净利落。主要看重合奏细节精致程度的听众，或许会更喜欢 Mackerras；这里着重呈现的，则是威胁感与戏剧冲击力。",
+          "text": "Rafael Kubelík and the Bavarian Radio Symphony Orchestra’s Deutsche Grammophon recording of Dvořák’s *The Noon Witch* earns its place through vivid musical storytelling. In a direct comparison with Charles Mackerras, Reinhart finds Kubelík’s witch’s entrance more startling and the bass clarinet more sinister. These details give the listener something concrete to track: how an abrupt change of character or a dark instrumental colour alters the story’s psychological weight. That dramatic force makes Kubelík compelling, although Reinhart credits Mackerras with cleaner trumpets. Listeners drawn chiefly to polished ensemble detail may prefer Mackerras; here, the emphasis falls on menace and theatrical impact."
+        },
+        {
+          "source_sha256": "affc1bff1f047030ede5987af1064198b532651f7800653e302dd7c37c14b113",
+          "source": "Karel Ančerl 与捷克爱乐乐团为 Supraphon 录制的雅纳切克《塔拉斯·布尔巴》，以持续的紧张感与凌厉的节奏为这组选择收尾。Blain 将其列为整体上最喜爱的版本，赞赏其中有助于揭示短小动机如何层层累积、形成不断增强的戏剧压力的特质。聆听时，可以留意那股执着的节奏力量如何将接续的段落紧密相连。选择 Ančerl 而非另一个备选的 Kubelík 录音，意味着接受 Blain 指出的音响局限：声场听感偏干，最后的高潮也略显尖锐。其回报在于，即便录音音响少了些温暖与从容，这一诠释仍凭借紧绷的张力，让戏剧不断向前推进。",
+          "text": "Karel Ančerl and the Czech Philharmonic’s Supraphon recording of Janáček’s *Taras Bulba* completes the selection with sustained tension and incisive rhythm. Blain names it an overall favourite, praising qualities that help reveal how short motifs accumulate into mounting dramatic pressure. Listen for the rhythmic insistence that binds successive episodes together. Choosing Ančerl over the alternative Kubelík recording means accepting the sonic limitations Blain identifies: a dry acoustic impression and a somewhat sharp final climax. The reward is an interpretation whose tautness keeps the drama pressing forward, even where the recorded sound offers less warmth and ease."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "bee98b9ad8f1d1b086da7654859519103a331cc7c0aa06fa3a3156cb5a7f6e87",
+      "origin": "authored_from_english_sources"
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "url": "https://aucklandphil.nz/concert/art-of-the-score-the-music-of-joe-hisaishi/",
+  "title": "Art of the Score: The Music of Joe Hisaishi",
+  "title_zh": "乐谱的艺术：久石让的音乐",
+  "series": "Film with Orchestra",
+  "series_evidence": "Film with Orchestra",
+  "performances": [
+    {
+      "date": "2027-08-27",
+      "time": "19:30",
+      "venue": "Kiri Te Kanawa Theatre, Aotea Centre",
+      "venue_zh": "基里·特·卡纳瓦剧院，奥特亚中心"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Nicholas Buc",
+      "role": "Conductor",
+      "name_zh": "尼古拉斯·巴克",
+      "role_zh": "指挥"
+    },
+    {
+      "name": "Aura Go",
+      "role": "Piano",
+      "name_zh": "奥拉·戈",
+      "role_zh": "钢琴"
+    },
+    {
+      "name": "Andrew Pogson",
+      "role": "Presenter",
+      "name_zh": "安德鲁·波格森",
+      "role_zh": "主持人"
+    },
+    {
+      "name": "Dan Golding",
+      "role": "Presenter",
+      "name_zh": "丹·戈尔丁",
+      "role_zh": "主持人"
+    }
+  ],
+  "program": [],
+  "pre_concert_talk": null,
+  "notes": [
+    "页面未提供明确的演出曲目单、演出顺序或作品版本，因此 program 留空。",
+    "介绍文字提及《千与千寻》和《龙猫》，但未列明将演奏其中哪些作品，不能据此确定具体曲目。",
+    "所给音乐会页面及演前导赏摘录均未提供本场音乐会的演前导赏安排。",
+    "除久石让外，所列音乐家的中文姓名采用音译。"
+  ],
+  "source": {
+    "fetched_at": "2026-10-15T13:55:53+00:00",
+    "text_hash": "75beac199c6a4b8fa6c3b8c5e02d8d6aeb87b4f7b516b0237a963daeba5eb670"
+  },
+  "history": [
+    {
+      "at": "2026-10-14T21:04:05+00:00",
+      "change": "created"
+    },
+    {
+      "at": "2026-10-15T13:55:53+00:00",
+      "change": "updated: performances, wording",
+      "before": {
+        "performances": [
+          {
+            "date": "2027-08-27",
+            "time": "19:30",
+            "venue": "Kiri Te Kanawa Theatre, Aotea Centre",
+            "venue_zh": "奥蒂中心基里·特·卡纳瓦剧院"
+          }
+        ],
+        "wording": null
+      }
+    }
+  ]
+}

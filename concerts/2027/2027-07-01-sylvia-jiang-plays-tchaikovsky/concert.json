@@ -1,0 +1,87 @@
+{
+  "url": "https://aucklandphil.nz/concert/sylvia-jiang-plays-tchaikovsky/",
+  "title": "Sylvia Jiang Plays Tchaikovsky",
+  "title_zh": "西尔维娅·江演奏柴可夫斯基",
+  "series": "The New Zealand Herald Premier Series",
+  "series_evidence": "The New Zealand Herald Premier Series",
+  "performances": [
+    {
+      "date": "2027-07-01",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "venue_zh": "奥克兰市政厅大礼堂"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Elena Schwarz",
+      "role": "Conductor",
+      "name_zh": "埃莱娜·施瓦茨",
+      "role_zh": "指挥"
+    },
+    {
+      "name": "Sylvia Jiang",
+      "role": "Piano",
+      "name_zh": "西尔维娅·江（音译）",
+      "role_zh": "钢琴"
+    }
+  ],
+  "program": [
+    {
+      "order": 1,
+      "composer": "Lilburn",
+      "composer_zh": "道格拉斯·利尔本",
+      "work": "Forest",
+      "work_zh": "《森林》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；推定演奏完整作品，但完整性未明确说明。"
+    },
+    {
+      "order": 2,
+      "composer": "Tchaikovsky",
+      "composer_zh": "柴可夫斯基",
+      "work": "Piano Concerto No.1",
+      "work_zh": "《第一钢琴协奏曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "协奏曲，推定完整演奏；页面未注明版本或明确说明完整性。"
+    },
+    {
+      "order": 3,
+      "composer": "Dvořák",
+      "composer_zh": "德沃夏克",
+      "work": "Noon Witch",
+      "work_zh": "《午间女巫》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；推定演奏完整作品，但完整性未明确说明。"
+    },
+    {
+      "order": 4,
+      "composer": "Janáček",
+      "composer_zh": "雅纳切克",
+      "work": "Taras Bulba",
+      "work_zh": "《塔拉斯·布尔巴》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；推定演奏完整作品，但完整性未明确说明。"
+    }
+  ],
+  "pre_concert_talk": null,
+  "notes": [
+    "页面重复列出的同一场演出已去重；时间为新西兰当地时间。",
+    "讲座摘录未列出本场音乐会，因此未将通用的18:45及Concert Chamber安排填入本场。",
+    "“西尔维娅·江”仅为Sylvia Jiang的音译，不代表已确认其本人的中文姓名。"
+  ],
+  "source": {
+    "fetched_at": "2026-10-14T09:44:58+00:00",
+    "text_hash": "f9e12694d08b10e66922d1dd9012b376088afd09bd84609de748f3aba689e19b"
+  },
+  "history": [
+    {
+      "at": "2026-10-14T09:44:58+00:00",
+      "change": "created"
+    }
+  ]
+}

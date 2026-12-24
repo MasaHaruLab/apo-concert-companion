@@ -1,0 +1,87 @@
+{
+  "url": "https://aucklandphil.nz/concert/chloe-chua-korngold/",
+  "title": "Chloe Chua & Korngold",
+  "title_zh": "蔡珂宜与科恩戈尔德",
+  "series": "The New Zealand Herald Premier Series",
+  "series_evidence": "The New Zealand Herald Premier Series",
+  "performances": [
+    {
+      "date": "2027-03-25",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "venue_zh": "奥克兰市政厅大礼堂"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Anna Sułkowska-Migoń",
+      "role": "Conductor",
+      "name_zh": "安娜·苏乌科夫斯卡-米贡",
+      "role_zh": "指挥"
+    },
+    {
+      "name": "Chloe Chua",
+      "role": "Violin",
+      "name_zh": "蔡珂宜",
+      "role_zh": "小提琴"
+    }
+  ],
+  "program": [
+    {
+      "order": 1,
+      "composer": "J Strauss II",
+      "composer_zh": "小约翰·施特劳斯",
+      "work": "Die Fledermaus: Overture",
+      "work_zh": "《蝙蝠》序曲",
+      "orchestrator_or_arranger": null,
+      "version": "excerpt",
+      "version_note": "页面明确列为轻歌剧《蝙蝠》的序曲，并非全剧；未注明改编或配器版本。"
+    },
+    {
+      "order": 2,
+      "composer": "Korngold",
+      "composer_zh": "科恩戈尔德",
+      "work": "Violin Concerto",
+      "work_zh": "《小提琴协奏曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本或节选；通常可假定演奏完整协奏曲，但页面未明确确认。"
+    },
+    {
+      "order": 3,
+      "composer": "Wagner",
+      "composer_zh": "瓦格纳",
+      "work": "Parsifal: Good Friday Music",
+      "work_zh": "《帕西法尔》：圣星期五音乐",
+      "orchestrator_or_arranger": null,
+      "version": "excerpt",
+      "version_note": "所列为歌剧《帕西法尔》中的圣星期五音乐，并非全剧；未注明具体音乐会改编或配器版本。"
+    },
+    {
+      "order": 4,
+      "composer": "Karłowicz",
+      "composer_zh": "卡尔沃维奇",
+      "work": "Eternal Songs",
+      "work_zh": "《永恒之歌》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面将其描述为音诗，未注明版本或节选；通常可假定演奏完整作品，但页面未明确确认。"
+    }
+  ],
+  "pre_concert_talk": null,
+  "notes": [
+    "演出日期和时间均为新西兰当地时间。",
+    "讲座页面节录未列出本场音乐会，无法确认本场讲者、时间或场地；未将通用的18:45和Concert Chamber信息套用到本场。",
+    "Anna Sułkowska-Migoń的中文姓名采用音译。"
+  ],
+  "source": {
+    "fetched_at": "2026-10-14T09:16:41+00:00",
+    "text_hash": "9a17c0598593c8389cf49f16c60065a4949ba869e842304bae479a9dc1cbab24"
+  },
+  "history": [
+    {
+      "at": "2026-10-14T09:16:41+00:00",
+      "change": "created"
+    }
+  ]
+}

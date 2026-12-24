@@ -1,0 +1,1080 @@
+{
+  "researched_at": "2026-10-15T13:34:53+00:00",
+  "program_hash": "32e8f7f27e9d7474",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "Johannes Brahms",
+        "work": "Academic Festival Overture / Akademische Festouvertüre",
+        "version": "依据所给节目单：完整原作管弦乐版；未注明特殊版本或改编。",
+        "movements": [],
+        "typical_duration_min": [
+          9,
+          12
+        ],
+        "version_notes": "连续的单乐章音乐会序曲，内部速度变化和学生歌曲不构成须分别选取的独立乐章。钢琴改编、管乐改编及节选不属于这里的版本；常规管弦乐演出没有普遍采用的另一套长短版本。"
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Herbert Blomstedt",
+          "orchestra": "Gewandhausorchester Leipzig",
+          "soloists": [],
+          "label": "Pentatone",
+          "catalogue_no": "PTC 5186851",
+          "recorded": "2019-10，现场录音",
+          "venue": "Gewandhaus，Leipzig",
+          "release_title": "Brahms: Symphony No. 2 & Academic Festival Overture",
+          "why": "我把它排在Chailly之前，因为John Quinn同时肯定它的活力、贯穿全曲的推进，以及能够听清配器细节的丰满录音；Simon Thompson也认为终段《Gaudeamus igitur》形成了真正的归结。对反复精听而言，这种兼顾声部层次与整体方向的呈现，适合追踪学生歌曲怎样逐步汇成庆典，而不是只记住最后的铜管高潮。取舍是它较少Chailly那种锋利、迅疾的冲击，更重视从容的呼吸和乐队音色之间的联系。",
+          "sources": [
+            {
+              "title": "Brahms Symphony No. 2, Academic Festival Overture — PTC5186851",
+              "url": "https://www.musicweb-international.com/classrev/2021/Apr/Brahms-sy2-PTC5186851.htm",
+              "publication": "MusicWeb International",
+              "critic": "John Quinn",
+              "kind": "review",
+              "judgement": "认为序曲富有精神、始终保持集中与动势；录音兼具音色深度和配器细节。"
+            },
+            {
+              "title": "Brahms Symphony No. 2 — PTC5186851",
+              "url": "https://musicweb-international.com/classrev/2021/Jun/Brahms-sy2-PTC5186851.htm",
+              "publication": "MusicWeb International",
+              "critic": "Simon Thompson",
+              "kind": "review",
+              "judgement": "赞赏序曲的小号音色、亲切欢腾及终段的累积效果，并肯定录音的平衡与空间。"
+            },
+            {
+              "title": "Brahms: Symphony No. 2 & Academic Festival Overture",
+              "url": "https://www.pentatonemusic.com/product/brahms-symphony-no-2-academic-festival-overture/",
+              "publication": "Pentatone",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认演出者、发行编号及完整序曲音轨9:58。"
+            }
+          ],
+          "completeness_risk": "低：原作序曲完整列为第五轨，9:58，包含四个连续段落，未标删节。",
+          "spotify_queries": [
+            "Brahms Academic Festival Blomstedt Gewandhaus",
+            "Blomstedt Brahms Pentatone 5186851"
+          ],
+          "professional_sources": [
+            "MusicWeb International"
+          ]
+        },
+        {
+          "rank": 2,
+          "conductor": "Riccardo Chailly",
+          "orchestra": "Gewandhausorchester Leipzig",
+          "soloists": [],
+          "label": "Decca",
+          "catalogue_no": "478 5344",
+          "recorded": "2012；所属套装录于2012–2013年",
+          "venue": "Gewandhaus，Leipzig",
+          "release_title": "Brahms: The Symphonies — Orchestral Works",
+          "why": "它排在Mackerras之前，是因为Simon Thompson所赞赏的清晰线条与充实音色，在这首序曲里还带来特别鲜明的咬劲和终段兑现感，较能同时满足辨析与投入的需要。Brian Wigman虽然对整套交响曲保留意见，却也明确肯定两首序曲，认为这里具备分量和强度，因此不能把这版简单归为轻快、削薄的勃拉姆斯。取舍是9:24的速度确实很快：它适合听歌曲之间怎样接续、动势怎样积累，但比Blomstedt少一些停留和回味的空间。",
+          "sources": [
+            {
+              "title": "Brahms: The Symphonies and Orchestral Works — 478 5344",
+              "url": "https://www.musicweb-international.com/classrev/2014/Apr14/Brahms_sys_4785344.htm",
+              "publication": "MusicWeb International",
+              "critic": "Simon Thompson",
+              "kind": "review",
+              "judgement": "认为序曲速度虽快，却增加咬劲与兴奋感，Gaudeamus igitur的高潮得到充分兑现；赞赏全套的透明度与录音。"
+            },
+            {
+              "title": "Brahms — The Symphonies",
+              "url": "https://www.classical.net/music/recs/reviews/l/lon785344b.php",
+              "publication": "Classical Net",
+              "critic": "Brian Wigman",
+              "kind": "review",
+              "judgement": "对部分交响曲持保留态度，但认为两首序曲都优秀，具有他在交响曲中感到不足的分量和强度。"
+            },
+            {
+              "title": "Brahms The Symphonies / Riccardo Chailly",
+              "url": "https://www.deccaclassics.com/en/catalogue/products/brahms-the-symphonies-riccardo-chailly-11682",
+              "publication": "Decca Classics",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认Decca发行、Chailly与Gewandhausorchester，以及2013年发行身份；CD编号、录音地点及9:24计时另见MusicWeb评论。"
+            }
+          ],
+          "completeness_risk": "低：第三张唱片中的完整原作序曲，9:24；短于其他候选不等于删节。注意与Chailly较早的Concertgebouw录音区分。",
+          "spotify_queries": [
+            "Brahms Academic Festival Chailly Gewandhaus",
+            "Chailly Brahms Symphonies 2013 Decca"
+          ],
+          "professional_sources": [
+            "MusicWeb International"
+          ]
+        },
+        {
+          "rank": 3,
+          "conductor": "Sir Charles Mackerras",
+          "orchestra": "Scottish Chamber Orchestra",
+          "soloists": [],
+          "label": "Telarc",
+          "catalogue_no": "CD-80463",
+          "recorded": "1997-01",
+          "venue": "Usher Hall，Edinburgh",
+          "release_title": "Brahms: Symphony No. 1; Original Slow Movement; Academic Festival Overture",
+          "why": "我把它排在Mengelberg之前，主要因为Terry Barfoot所肯定的鲜明聚焦、出色木管和有冲击力的打击乐，较有利于持续辨认声部接力，同时保有庆典的兴奋感。它特别适合把注意力从主旋律移向木管的插话与节奏推动，听清热闹效果由哪些细节构成。取舍是Barfoot也指出整张录音的高音小提琴有时缺乏温暖与厚度；因此它的清楚并不总能带来前两名那样丰润的弦乐体验。",
+          "sources": [
+            {
+              "title": "Brahms Symphony No. 1 — Mackerras, Telarc CD-80463",
+              "url": "https://www.musicweb-international.com/classrev/2005/Sep05/Brahms_Mackerras_CD80463.htm",
+              "publication": "MusicWeb International",
+              "critic": "Terry Barfoot",
+              "kind": "review",
+              "judgement": "明确赞赏序曲的聚焦、木管及打击乐冲击；同时批评唱片中部分高音小提琴音色偏薄。"
+            },
+            {
+              "title": "Brahms Symphony No. 1 — recording and release details",
+              "url": "https://www.musicweb-international.com/classrev/2005/Sep05/Brahms_Mackerras_CD80463.htm",
+              "publication": "MusicWeb International",
+              "critic": "Terry Barfoot",
+              "kind": "identity",
+              "judgement": "确认Telarc CD-80463、1997年1月Usher Hall录音及序曲9:40计时。"
+            }
+          ],
+          "completeness_risk": "低：完整管弦乐序曲，评论列时9:40，未标删节；室内乐团编制不表示作品被缩编或节选。",
+          "spotify_queries": [
+            "Brahms Academic Festival Mackerras Scottish",
+            "Mackerras Brahms Symphony 1 Telarc"
+          ],
+          "professional_sources": [
+            "MusicWeb International"
+          ]
+        },
+        {
+          "rank": 4,
+          "conductor": "Willem Mengelberg",
+          "orchestra": "Concertgebouw Orchestra",
+          "soloists": [],
+          "label": "Naxos Historical",
+          "catalogue_no": "8.110164",
+          "recorded": "1930-05-30",
+          "venue": "Concertgebouw，Amsterdam",
+          "release_title": "Brahms: Symphony No. 3; Academic Festival Overture; Tragic Overture",
+          "why": "这是四版中最值得用来挑战既定听法的一版：BBC Music Magazine的历史录音评论极力赞赏序曲中丰富的音乐细节及乐队对速度变化的响应，John Quinn则听出严肃、偏暗而令人振奋的性格。两者的着眼点不同，却都支持它具有反复聆听的内容；它能帮助你注意句法伸缩怎样改变熟悉歌曲的表情。它排在Mackerras之后，是因为1930年单声道录音的频宽与层次限制，使它较难独自承担辨听弦乐内部和细微音色变化的任务，尽管诠释本身很有吸引力。",
+          "sources": [
+            {
+              "title": "Brahms Symphony No. 3 etc. — Mengelberg, 8.110164",
+              "url": "https://www.musicweb-international.com/classrev/2002/Apr02/Brahms3_Mengelberg.htm",
+              "publication": "MusicWeb International",
+              "critic": "John Quinn",
+              "kind": "review",
+              "judgement": "认为序曲严肃、色调偏暗而振奋；肯定演出的吸引力，并承认历史录音的声音限制。"
+            },
+            {
+              "title": "Wagner: Siegfried Idyll — historical-recordings roundup, including Mengelberg’s Brahms",
+              "url": "https://www.classical-music.com/historical/wagner-18",
+              "publication": "BBC Music Magazine",
+              "critic": null,
+              "kind": "review",
+              "judgement": "文内明确评述Naxos的Mengelberg勃拉姆斯录音，极赞序曲的细节、速度弹性及Concertgebouw的精准响应。"
+            },
+            {
+              "title": "Brahms — Mengelberg, Naxos Historical 8.110164",
+              "url": "https://www.naxos.com/CatalogueDetail/?id=8.110164",
+              "publication": "Naxos",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认厂牌、编号、演出者和序曲第一轨11:08；具体1930年5月30日录音日期另见MusicWeb。"
+            }
+          ],
+          "completeness_risk": "低：序曲第一轨11:08为完整作品。专辑另收《第一交响曲》单独第三乐章，不能把该交响曲的节选状态误套到序曲上；优先寻找本次所评Ward Marston转录。",
+          "spotify_queries": [
+            "Brahms Academic Festival Mengelberg Naxos",
+            "Mengelberg Brahms 8.110164"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "MusicWeb International"
+          ]
+        }
+      ],
+      "leads": [],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Herbert Blomstedt / Gewandhausorchester Leipzig / Pentatone",
+        "why": "我把它排在Chailly之前，因为John Quinn同时肯定它的活力、贯穿全曲的推进，以及能够听清配器细节的丰满录音；Simon Thompson也认为终段《Gaudeamus igitur》形成了真正的归结。对反复精听而言，这种兼顾声部层次与整体方向的呈现，适合追踪学生歌曲怎样逐步汇成庆典，而不是只记住最后的铜管高潮。取舍是它较少Chailly那种锋利、迅疾的冲击，更重视从容的呼吸和乐队音色之间的联系。",
+        "sources": [
+          {
+            "title": "Brahms Symphony No. 2, Academic Festival Overture — PTC5186851",
+            "url": "https://www.musicweb-international.com/classrev/2021/Apr/Brahms-sy2-PTC5186851.htm",
+            "publication": "MusicWeb International",
+            "critic": "John Quinn",
+            "kind": "review",
+            "judgement": "认为序曲富有精神、始终保持集中与动势；录音兼具音色深度和配器细节。"
+          },
+          {
+            "title": "Brahms Symphony No. 2 — PTC5186851",
+            "url": "https://musicweb-international.com/classrev/2021/Jun/Brahms-sy2-PTC5186851.htm",
+            "publication": "MusicWeb International",
+            "critic": "Simon Thompson",
+            "kind": "review",
+            "judgement": "赞赏序曲的小号音色、亲切欢腾及终段的累积效果，并肯定录音的平衡与空间。"
+          },
+          {
+            "title": "Brahms: Symphony No. 2 & Academic Festival Overture",
+            "url": "https://www.pentatonemusic.com/product/brahms-symphony-no-2-academic-festival-overture/",
+            "publication": "Pentatone",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认演出者、发行编号及完整序曲音轨9:58。"
+          }
+        ],
+        "accepted_under": "owner-standard-20261006",
+        "album": {
+          "id": "1DDWmlfRq7urVfiVo2nB73",
+          "name": "Brahms: Symphony No. 2 & Academic Festival Overture",
+          "release_date": "2021-04-23",
+          "artists": [
+            "Johannes Brahms",
+            "Gewandhausorchester",
+            "Herbert Blomstedt"
+          ],
+          "url": "https://open.spotify.com/album/1DDWmlfRq7urVfiVo2nB73"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:4wRbmxGyZoeIxnZzHeeVjk",
+            "name": "Academic Festival Overture in C Minor, Op. 80",
+            "disc": 1,
+            "track": 5,
+            "duration_ms": 598053,
+            "artists": [
+              "Johannes Brahms",
+              "Gewandhausorchester",
+              "Herbert Blomstedt"
+            ]
+          }
+        ],
+        "coverage": [],
+        "total_min": 10.0,
+        "match_reason": "专辑标题、指挥及乐团均匹配；Gewandhausorchester 即莱比锡布商大厦管弦乐团。第1碟第5轨 Academic Festival Overture in C Minor, Op. 80，时长9:58，与指定发行的完整管弦乐序曲吻合。作品为连续单乐章，仅选此轨；候选元数据未显示厂牌、目录号及录音日期。",
+        "warnings": [
+          "no reliable section list: completeness rests on duration and the release's track list",
+          "not shown in Spotify metadata: ['Gewandhausorchester Leipzig']"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "Pentatone官方页面确认发行编号PTC 5186851、2021-04-23发行日期，以及Blomstedt与Gewandhausorchester Leipzig的演出身份；Spotify使用的Gewandhausorchester简称不构成冲突。John Quinn的评论确认这是2019年10月在莱比锡Gewandhaus的现场录音。官方第五轨将完整Op.80序曲列为单一音轨，依次标注Allegro–Maestoso–Animato–Maestoso，时长9:58，与所选第五轨及约10分钟时长吻合。依据官方曲目表与评论，这是所需原作管弦乐版，未发现改编、节选或删节证据；仅选该轨即可覆盖整部单乐章序曲，顺序正确。",
+          "sources": [
+            {
+              "title": "Pentatone — Brahms: Symphony No. 2 & Academic Festival Overture",
+              "url": "https://www.pentatonemusic.com/product/brahms-symphony-no-2-academic-festival-overture/"
+            },
+            {
+              "title": "John Quinn — Brahms Symphony No. 2, Academic Festival Overture, PTC5186851",
+              "url": "https://www.musicweb-international.com/classrev/2021/Apr/Brahms-sy2-PTC5186851.htm"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "lead",
+          "rank": 1,
+          "candidate": "Riccardo Chailly / Gewandhausorchester Leipzig / Decca",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "no reliable section list: completeness rests on duration and the release's track list",
+            "not shown in Spotify metadata: ['Gewandhausorchester Leipzig']",
+            "unverified lead (身份已核实；尚缺第二家专业出版物明确评价这一版Op.80演奏本身的可核查证据，因此不排名。): must be confirmed from a cited source"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "所选发行与目标录音一致：Decca及CiNii确认Chailly指挥莱比锡布商大厦管弦乐团，Op.80录于2012年5月；Spotify省略“Leipzig”不构成演奏者冲突。唱片目录将其列为第3碟第24轨，完整速度序列合于单轨，时长9:24，与所选9.4分钟一致，符合完整原作管弦乐版，无须另选乐章或调整顺序。MusicWeb的Simon Thompson还专门评价了这版序曲的快速处理及末段《Gaudeamus igitur》高潮，补上了第二家出版物针对该曲演奏的评论证据。",
+            "sources": [
+              {
+                "title": "Decca — BRAHMS The Symphonies / Riccardo Chailly",
+                "url": "https://www.deccaclassics.com/en/catalogue/products/brahms-the-symphonies-riccardo-chailly-1262"
+              },
+              {
+                "title": "CiNii Books — The symphonies",
+                "url": "https://ci.nii.ac.jp/ncid/BB15614390?l=en"
+              },
+              {
+                "title": "MusicBrainz — The Symphonies，曲目3-24及录音资料",
+                "url": "https://musicbrainz.org/release/0e3fa134-2c00-4ec7-ae4d-cf6d227a7731"
+              },
+              {
+                "title": "MusicWeb International — Brahms: The Symphonies and Orchestral Works，Simon Thompson",
+                "url": "https://www.musicweb-international.com/classrev/2014/Apr14/Brahms_sys_4785344.htm"
+              }
+            ]
+          },
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-10-15T13:34:53+00:00",
+      "recompare": {
+        "standard": "owner-standard-20261006",
+        "at": "2026-10-21T04:53:58+00:00",
+        "previous": {
+          "recording": "Riccardo Chailly / Gewandhausorchester Leipzig / Decca",
+          "album": "0D8FPBeT77NdsjiwuSd103",
+          "why": "Philip Clark在Gramophone获奖评述中，具体赞赏这版序曲活泼的节奏和丰富的节庆色彩，非常值得继续核查。BBC Music Magazine对同套录音的动力与结构也高度肯定，但该文没有明确展开评价序曲，因此我不把整套好评充作第二份序曲专项判断；我未完整试听。"
+        },
+        "attempts": [
+          {
+            "rank": 1,
+            "candidate": "Herbert Blomstedt / Gewandhausorchester Leipzig / Pentatone",
+            "status": "pass",
+            "failures": [],
+            "warnings": [
+              "no reliable section list: completeness rests on duration and the release's track list",
+              "not shown in Spotify metadata: ['Gewandhausorchester Leipzig']"
+            ]
+          }
+        ],
+        "outcome": "replaced"
+      }
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Johannes Brahms",
+        "work": "Violin Concerto",
+        "version": "完整三乐章原作，小提琴与管弦乐队；节目单未注明华彩作者或特殊版本。",
+        "movements": [
+          "Allegro non troppo",
+          "Adagio",
+          "Allegro giocoso, ma non troppo vivace"
+        ],
+        "typical_duration_min": [
+          35,
+          45
+        ],
+        "version_notes": "第一乐章华彩可采用Joachim、Kreisler、Busoni或独奏者自己的版本，长度及参与乐器可能不同，不能因此直接判为删节。最初四乐章的构想没有成为另一部通常演出的完整版本；节目单不足以确认Ehnes当晚采用哪一套华彩。"
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Riccardo Chailly",
+          "orchestra": "Gewandhausorchester Leipzig",
+          "soloists": [
+            "Leonidas Kavakos — violin"
+          ],
+          "label": "Decca",
+          "catalogue_no": "478 5342",
+          "recorded": "2013-05",
+          "venue": "Gewandhaus, Leipzig",
+          "release_title": "Brahms: Violin Concerto, Hungarian Dances; Bartók: Rhapsodies",
+          "why": "Clements与Denton都具体肯定乐队细节和独奏清晰度，因此我将它列在Fischer之前：这些判断更直接支持你反复追踪独奏与乐队如何共同发展材料；我未完整试听。两位评论家也肯定其抒情与自发感，支持它兼有情感吸引力和细读价值。取舍是Denton认为外乐章定音鼓稍突出，未必人人都喜欢这种重心。",
+          "sources": [
+            {
+              "title": "Brahms: Violin Concerto; Bartók: Rhapsodies – review",
+              "url": "https://www.theguardian.com/music/2013/oct/31/brahms-violin-concerto-bartok-rhapsodies-review",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "赞独奏从容、乐队透明，细节不损整体。"
+            },
+            {
+              "title": "Leonidas Kavakos: Brahms & Bartók",
+              "url": "https://www.thestrad.com/reviews/leonidas-kavakos-brahms-and-bartok/1125.article",
+              "publication": "The Strad",
+              "critic": "David Denton",
+              "kind": "review",
+              "judgement": "肯定动态观察、即兴感、内声部揭示及优秀音质；认为外乐章定音鼓略突出。"
+            },
+            {
+              "title": "Artist of the Year — Gramophone Awards 2014",
+              "url": "https://www.gramophone.co.uk/awards/gramophone-classical-music-awards-2014/artist-of-the-year",
+              "publication": "Gramophone",
+              "critic": "James Jolly，引用Duncan Druce的录音评论",
+              "kind": "award",
+              "judgement": "特别指出与Chailly合作的这张勃拉姆斯唱片，并引用Druce对协奏曲录音的明确赞许；并非只依据艺术家奖。"
+            },
+            {
+              "title": "Brahms Violin Concerto / Kavakos, Chailly",
+              "url": "https://www.deccaclassics.com/en/catalogue/products/brahms-violin-concerto-kavakos-chailly-4170",
+              "publication": "Decca",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认演奏阵容、厂牌和对应4785342的发行身份。"
+            },
+            {
+              "title": "ブラームス：ヴァイオリン協奏曲、他 — 478-5342",
+              "url": "https://www.universal-music.co.jp/leonidas-kavakos/products/478-5342/",
+              "publication": "Universal Music Japan",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认协奏曲于2013年5月在莱比锡Gewandhaus录制。"
+            }
+          ],
+          "completeness_risk": "低：选取协奏曲全部三乐章，约41分钟，使用Joachim华彩；Bartók与匈牙利舞曲是另外的作品。",
+          "spotify_queries": [
+            "Kavakos Chailly Brahms Violin Concerto",
+            "Kavakos Brahms Bartok 2013 Decca"
+          ],
+          "professional_sources": [
+            "Gramophone",
+            "The Guardian"
+          ]
+        },
+        {
+          "rank": 2,
+          "conductor": "Yakov Kreizberg",
+          "orchestra": "Netherlands Philharmonic Orchestra Amsterdam",
+          "soloists": [
+            "Julia Fischer — violin"
+          ],
+          "label": "Pentatone",
+          "catalogue_no": "PTC 5186 066；再版PTC 5186 592",
+          "recorded": "2006-12",
+          "venue": "Yakult Hall, Beurs van Berlage, Amsterdam",
+          "release_title": "Brahms: Violin Concerto; Double Concerto",
+          "why": "Levi与Greenfield的评价都强调Fischer的动态、音色变化和乐队随独奏呼吸的能力，我据此把它作为听懂交响性对话与情绪转折的第二选择，未完整试听。它与第一名的差别主要是评价重心：这里更突出独奏的色彩和双方随乐句伸缩，Kavakos那版则有更具体的内声部清晰度共证。取舍是Lemco认为开头需要一些时间才进入状态，并建议希望更有棱角的听者另作比较。",
+          "sources": [
+            {
+              "title": "Brahms: Violin Concerto; Double Concerto",
+              "url": "https://www.classical-music.com/miscellaneous/brahms-261",
+              "publication": "BBC Music Magazine",
+              "critic": "Erik Levi",
+              "kind": "review",
+              "judgement": "认为合作充分体现协奏曲的交响规模；独奏与乐队共同处理速度和细微变化，兼具激烈与内省。"
+            },
+            {
+              "title": "Artist of the Year — Gramophone Awards 2007",
+              "url": "https://www.gramophone.co.uk/awards/gramophone-classical-music-awards-2007/artist-of-the-year",
+              "publication": "Gramophone",
+              "critic": "Gramophone editorial，引用Edward Greenfield",
+              "kind": "award",
+              "judgement": "具体引用这张勃拉姆斯唱片的评论，肯定自然表达、宽广动态和极细腻弱奏；不是把艺术家奖当作录音奖。"
+            },
+            {
+              "title": "Brahms: Violin Con. & Con. for Violin & Cello — Julia Fischer & others",
+              "url": "https://www.audaud.com/brahms-violin-con-con-for-violin-cello-julia-fischer-others-pentatone/",
+              "publication": "Audiophile Audition",
+              "critic": "Gary Lemco",
+              "kind": "review",
+              "judgement": "赞亲密感、抒情平衡与录音，但认为开头稍慢热；希望更有锋芒时推荐另作比较。"
+            },
+            {
+              "title": "Brahms — Violin Concerto in D & Double Concerto in A minor",
+              "url": "https://www.pentatonemusic.com/product/brahms-violin-concerto-in-d-double-concerto-in-a-minor/",
+              "publication": "Pentatone",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认再版与2007年原发行PTC5186066的关系。"
+            },
+            {
+              "title": "PTC5186066 — original recording booklet",
+              "url": "https://media.nativedsd.com/storage/nativedsd.com/wp-content/uploads/2020/07/02175232/PTC5186066.pdf",
+              "publication": "Pentatone",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "原册页确认2006年12月、Yakult Hall、小提琴协奏曲阵容及Joachim华彩。"
+            }
+          ],
+          "completeness_risk": "低：协奏曲为前三轨，约40分半，Joachim华彩；Daniel Müller-Schott只参加同碟双重协奏曲，不是本曲独奏者。",
+          "spotify_queries": [
+            "Julia Fischer Kreizberg Brahms Violin Concerto",
+            "Fischer Brahms Pentatone 5186066",
+            "Fischer Brahms Violin Double Concerto"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "Gramophone"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Kurt Masur",
+          "orchestra": "Gewandhausorchester Leipzig",
+          "soloists": [
+            "Salvatore Accardo — violin"
+          ],
+          "label": "Decca Eloquence",
+          "catalogue_no": "484 0144，CD 4",
+          "recorded": "1978-09-13至1978-09-16",
+          "venue": "Studio Paul-Gerhardt-Kirche, Leipzig",
+          "release_title": "Brahms: Complete Orchestral Music",
+          "why": "David Owen Norris在2025年BBC比较节目中选择Accardo／Masur，使这份演出成为必须认真追查的线索，我没有因它较旧而排除。当前核实了箱装中的1978年录音身份，但尚不能用第二家可核查专业评论完成交叉判断；我未完整试听，因此不排名。",
+          "sources": [
+            {
+              "title": "Record Review — Brahms' Violin Concerto, 25 January 2025，BBC节目单存档",
+              "url": "https://radio-lists.org.uk/r3/R3_2025_0125-0131_2columns_8pt_21pages.pdf",
+              "publication": "BBC Radio 3",
+              "critic": "David Owen Norris",
+              "kind": "comparative survey",
+              "judgement": "节目单明确列Accardo、Gewandhausorchester、Masur为推荐演出，所选再版号为Eloquence4825085；这里只采用选择结果，不推测未听到的论证。"
+            },
+            {
+              "title": "Brahms: Complete Orchestral Music",
+              "url": "https://www.eloquenceclassics.com/releases-archive/brahms-complete-orchestral-music/",
+              "publication": "Eloquence Classics",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认4840144箱装CD4的独奏者、1978年9月录音日期与Paul-Gerhardt-Kirche地点。"
+            }
+          ],
+          "completeness_risk": "箱装CD4包含完整小提琴协奏曲及另一部双重协奏曲；不能把两部作品的时长合并。",
+          "spotify_queries": [
+            "Accardo Masur Brahms Violin Concerto",
+            "Brahms Complete Orchestral Music Masur Accardo"
+          ],
+          "what_is_unverified": "未取得第二家专业刊物评论的可核查原页；另需以册页逐项确认BBC所选4825085与4840144箱装CD4的母带对应。"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Riccardo Chailly / Gewandhausorchester Leipzig / Leonidas Kavakos — violin / Decca",
+        "why": "Clements与Denton都具体肯定乐队细节和独奏清晰度，因此我将它列在Fischer之前：这些判断更直接支持你反复追踪独奏与乐队如何共同发展材料；我未完整试听。两位评论家也肯定其抒情与自发感，支持它兼有情感吸引力和细读价值。取舍是Denton认为外乐章定音鼓稍突出，未必人人都喜欢这种重心。",
+        "sources": [
+          {
+            "title": "Brahms: Violin Concerto; Bartók: Rhapsodies – review",
+            "url": "https://www.theguardian.com/music/2013/oct/31/brahms-violin-concerto-bartok-rhapsodies-review",
+            "publication": "The Guardian",
+            "critic": "Andrew Clements",
+            "kind": "review",
+            "judgement": "赞独奏从容、乐队透明，细节不损整体。"
+          },
+          {
+            "title": "Leonidas Kavakos: Brahms & Bartók",
+            "url": "https://www.thestrad.com/reviews/leonidas-kavakos-brahms-and-bartok/1125.article",
+            "publication": "The Strad",
+            "critic": "David Denton",
+            "kind": "review",
+            "judgement": "肯定动态观察、即兴感、内声部揭示及优秀音质；认为外乐章定音鼓略突出。"
+          },
+          {
+            "title": "Artist of the Year — Gramophone Awards 2014",
+            "url": "https://www.gramophone.co.uk/awards/gramophone-classical-music-awards-2014/artist-of-the-year",
+            "publication": "Gramophone",
+            "critic": "James Jolly，引用Duncan Druce的录音评论",
+            "kind": "award",
+            "judgement": "特别指出与Chailly合作的这张勃拉姆斯唱片，并引用Druce对协奏曲录音的明确赞许；并非只依据艺术家奖。"
+          },
+          {
+            "title": "Brahms Violin Concerto / Kavakos, Chailly",
+            "url": "https://www.deccaclassics.com/en/catalogue/products/brahms-violin-concerto-kavakos-chailly-4170",
+            "publication": "Decca",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认演奏阵容、厂牌和对应4785342的发行身份。"
+          },
+          {
+            "title": "ブラームス：ヴァイオリン協奏曲、他 — 478-5342",
+            "url": "https://www.universal-music.co.jp/leonidas-kavakos/products/478-5342/",
+            "publication": "Universal Music Japan",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认协奏曲于2013年5月在莱比锡Gewandhaus录制。"
+          }
+        ],
+        "album": {
+          "id": "6Qtv4HP90KFXJkDvorvyNi",
+          "name": "Brahms: Violin Concerto; Hungarian Dances; Bartók: Rhapsodies",
+          "release_date": "2013-01-01",
+          "artists": [
+            "Leonidas Kavakos",
+            "Gewandhausorchester",
+            "Riccardo Chailly",
+            "Peter Nagy"
+          ],
+          "url": "https://open.spotify.com/album/6Qtv4HP90KFXJkDvorvyNi"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:4MEnBR6x1F2Peo01E3Pbgx",
+            "name": "Violin Concerto in D, Op. 77: 1. Allegro non troppo",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 1419026,
+            "artists": [
+              "Johannes Brahms",
+              "Joseph Joachim",
+              "Leonidas Kavakos",
+              "Gewandhausorchester",
+              "Riccardo Chailly"
+            ]
+          },
+          {
+            "uri": "spotify:track:5VjXJ9pLCljz0mWUn0dwD4",
+            "name": "Violin Concerto in D, Op. 77: 2. Adagio",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 588733,
+            "artists": [
+              "Johannes Brahms",
+              "Leonidas Kavakos",
+              "Gewandhausorchester",
+              "Riccardo Chailly"
+            ]
+          },
+          {
+            "uri": "spotify:track:1uZy54AGIc74tpndo5T4sG",
+            "name": "Violin Concerto in D, Op. 77: 3. Allegro giocoso, ma non troppo vivace - Poco più presto",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 484306,
+            "artists": [
+              "Johannes Brahms",
+              "Leonidas Kavakos",
+              "Gewandhausorchester",
+              "Riccardo Chailly"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Allegro non troppo",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Adagio",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Allegro giocoso, ma non troppo vivace",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          }
+        ],
+        "total_min": 41.5,
+        "match_reason": "演奏阵容与指定录音一致；Spotify将Gewandhausorchester Leipzig简写为Gewandhausorchester。第1–3轨依次覆盖完整三乐章，总时长41分31秒，第一轨另列华彩作者Joseph Joachim。其余曲目均为其他作品，排除。候选中的2013-01-01日期不足以核实具体录音月份。",
+        "warnings": [
+          "not shown in Spotify metadata: ['Gewandhausorchester Leipzig']"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "Decca官方页确认这是Kavakos／Chailly与Gewandhausorchester Leipzig的录音（4785342）；Spotify的“Gewandhausorchester”是同一乐团的简写。Presto对应发行列出三乐章依次为23:39、9:48、8:04，总长41:31，与所选曲目名称、顺序及四舍五入后的分钟数吻合，支持完整无缺的选择。该录音采用Joachim华彩，符合节目单未限定华彩作者的三乐章原作要求，末乐章标题中的“Poco più presto”也已包含在第三轨中。Spotify的2013-01-01与Decca公布的2013-10-07发行日期不同，但阵容、曲目和时长均吻合，不构成录音或版本冲突。",
+          "sources": [
+            {
+              "title": "BRAHMS Violin Concerto / Kavakos, Chailly — Decca Classics",
+              "url": "https://www.deccaclassics.com/en/catalogue/products/brahms-violin-concerto-kavakos-chailly-4170"
+            },
+            {
+              "title": "Brahms: Violin Concerto — Decca 4785342（曲目、时长及录音资料）",
+              "url": "https://www.prestomusic.com/classical/products/8034438--brahms-violin-concerto"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Riccardo Chailly / Gewandhausorchester Leipzig / Leonidas Kavakos — violin / Decca",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "not shown in Spotify metadata: ['Gewandhausorchester Leipzig']"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "Decca官方页确认这是Kavakos／Chailly与Gewandhausorchester Leipzig的录音（4785342）；Spotify的“Gewandhausorchester”是同一乐团的简写。Presto对应发行列出三乐章依次为23:39、9:48、8:04，总长41:31，与所选曲目名称、顺序及四舍五入后的分钟数吻合，支持完整无缺的选择。该录音采用Joachim华彩，符合节目单未限定华彩作者的三乐章原作要求，末乐章标题中的“Poco più presto”也已包含在第三轨中。Spotify的2013-01-01与Decca公布的2013-10-07发行日期不同，但阵容、曲目和时长均吻合，不构成录音或版本冲突。",
+            "sources": [
+              {
+                "title": "BRAHMS Violin Concerto / Kavakos, Chailly — Decca Classics",
+                "url": "https://www.deccaclassics.com/en/catalogue/products/brahms-violin-concerto-kavakos-chailly-4170"
+              },
+              {
+                "title": "Brahms: Violin Concerto — Decca 4785342（曲目、时长及录音资料）",
+                "url": "https://www.prestomusic.com/classical/products/8034438--brahms-violin-concerto"
+              }
+            ]
+          },
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-10-15T13:36:45+00:00"
+    },
+    {
+      "order": 3,
+      "spec": {
+        "composer": "Johannes Brahms",
+        "work": "Symphony No. 4",
+        "version": "完整四乐章原作管弦乐版，采用通常出版的开头；节目单未注明恢复弃用材料。",
+        "movements": [
+          "Allegro non troppo",
+          "Andante moderato",
+          "Allegro giocoso",
+          "Allegro energico e passionato"
+        ],
+        "typical_duration_min": [
+          36,
+          45
+        ],
+        "version_notes": "存在后来弃用的短小和弦引子，少数录音恢复它或将其作为附录；不能自动认为音乐会采用它。第一乐章没有要求重奏呈示部的反复记号；本曲时长差异通常主要来自速度与乐句处理，须以四乐章齐全核对完整性。"
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Manfred Honeck",
+          "orchestra": "Pittsburgh Symphony Orchestra",
+          "soloists": [],
+          "label": "Reference Recordings — FRESH!",
+          "catalogue_no": "FR-744",
+          "recorded": "2018-04-20至2018-04-22，现场录音",
+          "venue": "Heinz Hall for the Performing Arts, Pittsburgh",
+          "release_title": "Brahms: Symphony No. 4; MacMillan: Larghetto for Orchestra",
+          "why": "Rickson具体赞第一乐章发展部各线条的分明，以及终乐章木管和低音声部的表现，Levi也肯定色彩与情绪强度；这些评论使我把它置于夏伊之前，最贴合你从感动逐渐听懂织体的需求，我未完整试听。它适合反复追踪旋律如何在弦乐内部与管乐之间转移，以及终曲变奏怎样改变明暗和压力。取舍确有分歧：Levi欣赏终曲强化张力的处理，Vasta却认为开头几段变奏的速度波动损害连贯性。",
+          "sources": [
+            {
+              "title": "Classical CDs: Weak heartbeats, bell foundries and French froth",
+              "url": "https://theartsdesk.com/classical-music/classical-cds-weak-heartbeats-bell-foundries-and-french-froth",
+              "publication": "The Arts Desk",
+              "critic": "Graham Rickson",
+              "kind": "review",
+              "judgement": "明确赞发展部声部区分、低弦与圆号、终曲木管及录音，同时认为演出有强烈情感力量。"
+            },
+            {
+              "title": "Brahms • James MacMillan: Symphony No. 4 etc",
+              "url": "https://www.classical-music.com/reviews/orchestral/brahms-james-macmillan-symphony-no-4-etc",
+              "publication": "BBC Music Magazine",
+              "critic": "Erik Levi",
+              "kind": "review",
+              "judgement": "赞弦乐与管乐色彩、即时冲击和个性化处理；特别欣赏终曲第五小节渐强带来的紧张。"
+            },
+            {
+              "title": "December 2021 Classical Record Reviews",
+              "url": "https://www.stereophile.com/content/december-2021-classical-record-reviews",
+              "publication": "Stereophile",
+              "critic": "Stephen Francis Vasta",
+              "kind": "review",
+              "judgement": "赞透明录音与前三乐章的连贯表达，但批评终曲开头及最初几段变奏的速度波动。"
+            },
+            {
+              "title": "Brahms: Symphony No. 4; MacMillan: Larghetto for Orchestra",
+              "url": "https://referencerecordings.com/recording/brahms-symphony-4-macmillan-larghetto/",
+              "publication": "Reference Recordings",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认FR-744、演奏阵容和完整四乐章。"
+            },
+            {
+              "title": "FR-744 recording booklet",
+              "url": "https://d1g6yxt6l24zkr.cloudfront.net/FR-744Booklet.pdf",
+              "publication": "Reference Recordings",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "册页明确列出勃拉姆斯录音日期2018年4月20至22日及Heinz Hall；同碟MacMillan录于另一日期。"
+            }
+          ],
+          "completeness_risk": "低：前四轨为完整交响曲，约39分钟；第五轨MacMillan作品不属于交响曲。",
+          "spotify_queries": [
+            "Honeck Pittsburgh Brahms Symphony 4",
+            "Brahms MacMillan Honeck FR 744"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Arts Desk"
+          ]
+        },
+        {
+          "rank": 3,
+          "conductor": "Carlos Kleiber",
+          "orchestra": "Wiener Philharmoniker",
+          "soloists": [],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "457 706-2",
+          "recorded": "1980-03",
+          "venue": "Musikverein, Großer Saal, Vienna",
+          "release_title": "Brahms: Symphonie No. 4",
+          "why": "Clements的多版本比较推荐它，Layton则明确肯定其整体建筑控制，因此它值得反复细听，而不只是追求一次性的刺激；我未完整试听。依据这些评论，我建议特别听第一乐章如何积累推进力，以及终曲各变奏怎样保持整体方向。列第三的主要取舍是Layton指出早期数字录音的织体透明度有限，这对你辨认内声部尤为相关。",
+          "sources": [
+            {
+              "title": "Brahms: Symphony No.4 — Building a classical library",
+              "url": "https://www.theguardian.com/culture/2000/mar/17/classicalmusicandopera",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "comparative survey",
+              "judgement": "比较多版后推荐克莱伯，强调张力。"
+            },
+            {
+              "title": "Brahms: Symphony No. 4 in E minor",
+              "url": "https://www.classical-music.com/reviews/orchestral/brahms-88",
+              "publication": "BBC Music Magazine",
+              "critic": "Robert Layton",
+              "kind": "review",
+              "judgement": "视其为重要标杆，赞整体结构掌握；同时指出早期数字录音的织体不及对比版本透明。"
+            },
+            {
+              "title": "Building a Library recommendations 1999–2015，第162页",
+              "url": "https://downloads.bbc.co.uk/radio4/transcripts/BAL_1999-2015.pdf#page=162",
+              "publication": "BBC Radio 3",
+              "critic": "Jonathan Swain",
+              "kind": "comparative survey",
+              "judgement": "列为2005年比较节目的中价替代推荐；首选实际是Reiner／Royal Philharmonic，不将克莱伯误报为该次总首选。"
+            },
+            {
+              "title": "Brahms: Symphony No.4 — 4577062",
+              "url": "https://www.universalmusic.it/musica-classica/album/brahms-symphony-no-4_20012608904/",
+              "publication": "Universal Music Italia",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认4577062再版、厂牌及Kleiber／Vienna Philharmonic身份。"
+            },
+            {
+              "title": "The Originals — official DG booklet, Volume 10",
+              "url": "https://static.qobuz.com/goodies/90/000060709.pdf#page=16",
+              "publication": "Deutsche Grammophon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认同一录音为1980年3月Vienna Musikverein制作、1981年版权发行，完整时长39:41。"
+            }
+          ],
+          "completeness_risk": "低：完整四乐章约39:41。1981是首发年份，录音为1980；勿与克莱伯其他乐团的现场录音混同。",
+          "spotify_queries": [
+            "Kleiber Vienna Brahms Symphony 4",
+            "Brahms Symphony 4 Kleiber 1981",
+            "Kleiber Brahms 4577062"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "BBC Radio 3",
+            "The Guardian"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "rank": 2,
+          "conductor": "Riccardo Chailly",
+          "orchestra": "Gewandhausorchester Leipzig",
+          "soloists": [],
+          "label": "Decca",
+          "catalogue_no": "478 7471；原套装478 5344",
+          "recorded": "2013-03及2013-05所属录音批次",
+          "venue": "Gewandhaus, Leipzig",
+          "release_title": "Brahms: The Symphonies — Orchestral Works",
+          "why": "MacDonald肯定结构控制和终曲的悲剧力量，Clark更具体说明低音反复如何把三十段变奏连成叙事；我据此把它列在克莱伯之前，优先满足你听懂发展过程的需求，未完整试听。与第一名相比，它的推荐理由更集中在节奏组织及整体结构，霍内克则有更具体的声部与音色细节共证。取舍是约38分钟的紧凑步伐；若你希望在乐句转折处多停留，可与第三名交替听。",
+          "sources": [
+            {
+              "title": "Brahms: The Symphonies",
+              "url": "https://www.classical-music.com/reviews/orchestral/brahms-symphonies-orchestral-dec-13",
+              "publication": "BBC Music Magazine",
+              "critic": "Calum MacDonald",
+              "kind": "review",
+              "judgement": "肯定结构、节奏与戏剧性，具体指出第四交响曲终曲强劲且具有明确悲剧意味。"
+            },
+            {
+              "title": "Gramophone Awards 2014: Recording of the Year — Brahms: The Symphonies，CONCERTO授权译载，第28页",
+              "url": "https://concerto.com.br/sites/default/files/outubro-2014_site.pdf#page=30",
+              "publication": "Gramophone",
+              "critic": "Philip Clark",
+              "kind": "award",
+              "judgement": "具体分析第四终曲三十段变奏形成统一叙事，强调反复低音参与和声与结构，而非只是伴奏。"
+            },
+            {
+              "title": "Brahms: The Symphonies / Riccardo Chailly",
+              "url": "https://www.deccaclassics.com/en/catalogue/products/brahms-the-symphonies-riccardo-chailly-1262",
+              "publication": "Decca",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认4787471再版身份、演奏者和厂牌。"
+            },
+            {
+              "title": "The symphonies — library catalogue record",
+              "url": "https://ci.nii.ac.jp/ncid/BB15614390?l=en",
+              "publication": "CiNii Books",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "依据册页核对Gewandhaus地点、2013年录音批次及第四交响曲与替代开头分列的曲目结构。"
+            }
+          ],
+          "completeness_risk": "低：第二张碟选择第四交响曲全部四乐章，约37:57；另列约46秒的替代开头是附录，不是第五乐章，也不能代替第一乐章。",
+          "spotify_queries": [
+            "Chailly Gewandhaus Brahms Symphony 4 2013",
+            "Chailly Brahms The Symphonies Decca"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Manfred Honeck / Pittsburgh Symphony Orchestra / Reference Recordings — FRESH!",
+        "why": "Rickson具体赞第一乐章发展部各线条的分明，以及终乐章木管和低音声部的表现，Levi也肯定色彩与情绪强度；这些评论使我把它置于夏伊之前，最贴合你从感动逐渐听懂织体的需求，我未完整试听。它适合反复追踪旋律如何在弦乐内部与管乐之间转移，以及终曲变奏怎样改变明暗和压力。取舍确有分歧：Levi欣赏终曲强化张力的处理，Vasta却认为开头几段变奏的速度波动损害连贯性。",
+        "sources": [
+          {
+            "title": "Classical CDs: Weak heartbeats, bell foundries and French froth",
+            "url": "https://theartsdesk.com/classical-music/classical-cds-weak-heartbeats-bell-foundries-and-french-froth",
+            "publication": "The Arts Desk",
+            "critic": "Graham Rickson",
+            "kind": "review",
+            "judgement": "明确赞发展部声部区分、低弦与圆号、终曲木管及录音，同时认为演出有强烈情感力量。"
+          },
+          {
+            "title": "Brahms • James MacMillan: Symphony No. 4 etc",
+            "url": "https://www.classical-music.com/reviews/orchestral/brahms-james-macmillan-symphony-no-4-etc",
+            "publication": "BBC Music Magazine",
+            "critic": "Erik Levi",
+            "kind": "review",
+            "judgement": "赞弦乐与管乐色彩、即时冲击和个性化处理；特别欣赏终曲第五小节渐强带来的紧张。"
+          },
+          {
+            "title": "December 2021 Classical Record Reviews",
+            "url": "https://www.stereophile.com/content/december-2021-classical-record-reviews",
+            "publication": "Stereophile",
+            "critic": "Stephen Francis Vasta",
+            "kind": "review",
+            "judgement": "赞透明录音与前三乐章的连贯表达，但批评终曲开头及最初几段变奏的速度波动。"
+          },
+          {
+            "title": "Brahms: Symphony No. 4; MacMillan: Larghetto for Orchestra",
+            "url": "https://referencerecordings.com/recording/brahms-symphony-4-macmillan-larghetto/",
+            "publication": "Reference Recordings",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认FR-744、演奏阵容和完整四乐章。"
+          },
+          {
+            "title": "FR-744 recording booklet",
+            "url": "https://d1g6yxt6l24zkr.cloudfront.net/FR-744Booklet.pdf",
+            "publication": "Reference Recordings",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "册页明确列出勃拉姆斯录音日期2018年4月20至22日及Heinz Hall；同碟MacMillan录于另一日期。"
+          }
+        ],
+        "album": {
+          "id": "16SFAVkyRSGCkAHBnnPnQn",
+          "name": "Brahms: Symphony No. 4 in E Minor, Op. 98 - MacMillan: Larghetto for Orchestra (Live)",
+          "release_date": "2021-10-22",
+          "artists": [
+            "Johannes Brahms",
+            "Manfred Honeck"
+          ],
+          "url": "https://open.spotify.com/album/16SFAVkyRSGCkAHBnnPnQn"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:7y8sskpFrTrqAy48MhKy5V",
+            "name": "Symphony No. 4 in E Minor, Op. 98: I. Allegro non troppo (Live)",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 755893,
+            "artists": [
+              "Johannes Brahms",
+              "Pittsburgh Symphony Orchestra",
+              "Manfred Honeck"
+            ]
+          },
+          {
+            "uri": "spotify:track:0nO9zOfzx2VmFycvVBIrS5",
+            "name": "Symphony No. 4 in E Minor, Op. 98: II. Andante moderato (Live)",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 666213,
+            "artists": [
+              "Johannes Brahms",
+              "Pittsburgh Symphony Orchestra",
+              "Manfred Honeck"
+            ]
+          },
+          {
+            "uri": "spotify:track:7CWGuIK9wJqGXipNN2PmmK",
+            "name": "Symphony No. 4 in E Minor, Op. 98: III. Allegro giocoso (Live)",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 354013,
+            "artists": [
+              "Johannes Brahms",
+              "Pittsburgh Symphony Orchestra",
+              "Manfred Honeck"
+            ]
+          },
+          {
+            "uri": "spotify:track:5hbzEju1IxO3rtzvjJTxdm",
+            "name": "Symphony No. 4 in E Minor, Op. 98: IV. Allegro energico e passionato (Live)",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 574320,
+            "artists": [
+              "Johannes Brahms",
+              "Pittsburgh Symphony Orchestra",
+              "Manfred Honeck"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Allegro non troppo",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Andante moderato",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Allegro giocoso",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "section": "Allegro energico e passionato",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          }
+        ],
+        "total_min": 39.2,
+        "match_reason": "指挥、乐团、现场录音标记及同碟MacMillan作品均与目标录音相符。第1–4轨依序组成完整四乐章，总时长39:09；第5轨为另一作品，排除。候选元数据未显示厂牌、目录号或录音日期。",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Manfred Honeck / Pittsburgh Symphony Orchestra / Reference Recordings — FRESH!",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null,
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-10-15T13:38:43+00:00"
+    }
+  ],
+  "matched_at": "2026-10-15T13:39:39+00:00"
+}

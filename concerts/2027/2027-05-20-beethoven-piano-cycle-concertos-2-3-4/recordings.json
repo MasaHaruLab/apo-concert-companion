@@ -1,0 +1,1024 @@
+{
+  "researched_at": "2026-10-14T11:53:22+00:00",
+  "program_hash": "44347c51d405c32b",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "Ludwig van Beethoven",
+        "work": "Piano Concerto No. 2 in B-flat major, Op. 19",
+        "version": "钢琴与管弦乐队的标准出版稿，完整三乐章。依据节目名称推定；演奏所用校订版与华彩尚未公布。",
+        "movements": [
+          "Allegro con brio",
+          "Adagio",
+          "Rondo: Molto allegro"
+        ],
+        "typical_duration_min": [
+          25,
+          32
+        ],
+        "version_notes": [
+          "第一乐章华彩的作者、篇幅及速度会影响总时长；贝多芬自己的华彩写于协奏曲完成多年之后。",
+          "Rondo in B-flat major, WoO 6 是被替换的早期终曲，不是标准 Op. 19 演出的第四乐章；采用它须另外注明。",
+          "节目没有提供足够信息确认特殊版本、删节或华彩选择，不能把标准完整版本的推定当作演出方确认。版本依据：https://www.henle.de/Piano-Concerto-no.-2-B-flat-major-op.-19-and-Rondo-B-flat-major-WoO-6/HN-9807"
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Nikolaus Harnoncourt",
+          "orchestra": "Chamber Orchestra of Europe",
+          "soloists": [
+            "Pierre-Laurent Aimard — piano"
+          ],
+          "label": "Teldec",
+          "catalogue_no": "0927-47334-2",
+          "recorded": "2001",
+          "venue": "Musikverein, Vienna",
+          "release_title": "Beethoven: Piano Concertos Nos. 1–5",
+          "why": "BBC Music Magazine 特别肯定这版第二协奏曲的喜剧精神与鲜明性格；结合另一刊物的认可，我把它排在 Andsnes 之前，适合听清节奏错位、声部应答怎样产生机智和张力。代价是录音略显箱体感，整套其他协奏曲也有刻意经营的争议，但不能把这些争议一概套到第二首上。我未完整试听，排序依据已核实的评论。",
+          "sources": [
+            {
+              "title": "Beethoven: Piano Concertos Nos. 1–5",
+              "url": "https://www.classical-music.com/reviews/orchestral/beethoven-372",
+              "publication": "BBC Music Magazine",
+              "critic": null,
+              "kind": "review",
+              "judgement": "特别赞赏前两首的幽默、力量与轻盈；认为钢琴和乐团的相对位置有利于听清互动，但声音略显箱体感。"
+            },
+            {
+              "title": "Aimard/Harnoncourt Beethoven concerto cycle",
+              "url": "https://www.theguardian.com/music/2003/feb/28/classicalmusicandopera.artsfeatures1",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "认为第二首轻巧而充满运动感。"
+            },
+            {
+              "title": "Beethoven’s Piano Concertos — Aimard & Harnoncourt: An Opinion",
+              "url": "https://www.classicalsource.com/cd/beethovens-piano-concertos-aimard-harnoncourt-an-opinion/",
+              "publication": "The Classical Source",
+              "critic": "Ying Chang",
+              "kind": "identity",
+              "judgement": "确认演奏阵容、Teldec 目录号及第二协奏曲录于维也纳 Musikverein；其余作品录于 Graz。"
+            }
+          ],
+          "completeness_risk": "低：发行包含完整三乐章。应选此 Teldec 录音；未逐音核验删节，不能仅凭华彩长度判断完整性。",
+          "spotify_queries": [
+            "Beethoven Concerto 2 Aimard Harnoncourt",
+            "Aimard Beethoven Concertos Teldec"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        },
+        {
+          "rank": 3,
+          "conductor": "Jiří Bělohlávek",
+          "orchestra": "BBC Symphony Orchestra",
+          "soloists": [
+            "Paul Lewis — piano"
+          ],
+          "label": "harmonia mundi",
+          "catalogue_no": "HMC 902053.55",
+          "recorded": "2009–2010；套装录音场次为2009年7月、11月及2010年3月，本曲具体场次未细分",
+          "venue": "BBC Maida Vale Studios and AIR Studios, London；套装场地，本曲具体场地未细分",
+          "release_title": "Beethoven: Complete Piano Concertos",
+          "why": "BBC 的评论肯定活力却保留内省方面的疑虑，The Arts Desk 则赞赏机智、流畅和管乐表现，因此它值得作为前两版之后的较宽广选择。它能帮助听到独奏与大编制乐团的推拉，但 The Arts Desk 也认为前两首用较少弦乐可能更放得开，这是它排名较后的原因。我未完整试听，以上是两刊意见的权衡。",
+          "sources": [
+            {
+              "title": "Beethoven: Piano Concertos Nos. 1–5 (complete)",
+              "url": "https://www.classical-music.com/reviews/orchestral/beethoven-piano-concertos-nos-1-5-complete",
+              "publication": "BBC Music Magazine",
+              "critic": "Michael Tanner",
+              "kind": "review",
+              "judgement": "肯定外向活力、对抗性和幽默，但认为整套的表达没有一些竞争版本那样全面。"
+            },
+            {
+              "title": "Classical CDs Round-Up 10 — Lewis’s Beethoven concertos",
+              "url": "https://theartsdesk.com/classical-music/classical-cds-round-10",
+              "publication": "The Arts Desk",
+              "critic": "Graham Rickson",
+              "kind": "review",
+              "judgement": "赞赏前两首的机智与优雅、敏锐伴奏和出色管乐；同时觉得小一些的弦乐编制可能更自在。"
+            },
+            {
+              "title": "Beethoven Piano Concertos — Paul Lewis & Jiří Bělohlávek",
+              "url": "https://www.classicalsource.com/cd/beethoven-piano-concertos-paul-lewis-i-blohlavek-harmonia-mundi/",
+              "publication": "The Classical Source",
+              "critic": "Colin Anderson",
+              "kind": "identity",
+              "judgement": "确认 HMC902053.55、全部演奏者、套装录音月份及伦敦两处录音室。"
+            }
+          ],
+          "completeness_risk": "低：套装收录 Op. 19 全部三乐章；本曲具体录音场次未从套装资料中分离。应区别2010年的 Proms 演出。",
+          "spotify_queries": [
+            "Paul Lewis Beethoven Concerto 2 Belohlavek",
+            "Lewis Complete Piano Concertos Harmonia Mundi"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Arts Desk"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "rank": 2,
+          "conductor": "Leif Ove Andsnes — directing from the piano",
+          "orchestra": "Mahler Chamber Orchestra",
+          "soloists": [
+            "Leif Ove Andsnes — piano"
+          ],
+          "label": "Sony Classical",
+          "catalogue_no": "88883705482",
+          "recorded": "December 2013",
+          "venue": "St Jude-on-the-Hill, London",
+          "release_title": "The Beethoven Journey: Piano Concertos Nos. 2 & 4",
+          "why": "两刊肯定整体音乐性，却对华彩分别强调精致与投入；相较下一位 Lewis，我更重视 BBC 所肯定的细部照应与乐团准确性，有利于反复追踪钢琴和管弦乐的交接。它的古典分寸很适合这首作品，但华彩的夸张幽默可能没有 Aimard 那么突出。我未完整试听，这些取舍来自评论综合。",
+          "sources": [
+            {
+              "title": "Beethoven: Piano Concertos Nos. 2 & 4",
+              "url": "https://www.classical-music.com/reviews/orchestral/beethoven-piano-concertos-nos-2-4",
+              "publication": "BBC Music Magazine",
+              "critic": "Misha Donat",
+              "kind": "review",
+              "judgement": "赞赏古典风格、乐团准确性和指挥对细节的关注；认为第二首华彩稍嫌精致。"
+            },
+            {
+              "title": "Andsnes review",
+              "url": "https://www.independent.co.uk/arts-entertainment/classical/reviews/classical-album-reviews-melvyn-poore-stefano-gervasoni-leif-ove-andsnes-mahler-chamber-orchestra-9189853.html",
+              "publication": "The Independent",
+              "critic": "Andy Gill",
+              "kind": "review",
+              "judgement": "赞赏华彩投入。"
+            },
+            {
+              "title": "Sony Classical resumes The Beethoven Journey",
+              "url": "https://leifoveandsnes.com/sony-classical-resumes-the-beethoven-journey-with-second-cd-release/",
+              "publication": "Leif Ove Andsnes — official website",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "演奏者明确说明本张录音于2013年12月在伦敦 St Jude’s Church 完成；目录号另由 BBC 评论确认。"
+            }
+          ],
+          "completeness_risk": "低：发行列出全部三乐章，约29分30秒。2014是发行年份，录音年份为2013；不要与其巡演现场混淆。",
+          "spotify_queries": [
+            "Andsnes Beethoven Journey 2 4",
+            "Beethoven Concerto 2 Mahler Chamber Andsnes"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Nikolaus Harnoncourt / Chamber Orchestra of Europe / Pierre-Laurent Aimard — piano / Teldec",
+        "why": "BBC Music Magazine 特别肯定这版第二协奏曲的喜剧精神与鲜明性格；结合另一刊物的认可，我把它排在 Andsnes 之前，适合听清节奏错位、声部应答怎样产生机智和张力。代价是录音略显箱体感，整套其他协奏曲也有刻意经营的争议，但不能把这些争议一概套到第二首上。我未完整试听，排序依据已核实的评论。",
+        "sources": [
+          {
+            "title": "Beethoven: Piano Concertos Nos. 1–5",
+            "url": "https://www.classical-music.com/reviews/orchestral/beethoven-372",
+            "publication": "BBC Music Magazine",
+            "critic": null,
+            "kind": "review",
+            "judgement": "特别赞赏前两首的幽默、力量与轻盈；认为钢琴和乐团的相对位置有利于听清互动，但声音略显箱体感。"
+          },
+          {
+            "title": "Aimard/Harnoncourt Beethoven concerto cycle",
+            "url": "https://www.theguardian.com/music/2003/feb/28/classicalmusicandopera.artsfeatures1",
+            "publication": "The Guardian",
+            "critic": "Andrew Clements",
+            "kind": "review",
+            "judgement": "认为第二首轻巧而充满运动感。"
+          },
+          {
+            "title": "Beethoven’s Piano Concertos — Aimard & Harnoncourt: An Opinion",
+            "url": "https://www.classicalsource.com/cd/beethovens-piano-concertos-aimard-harnoncourt-an-opinion/",
+            "publication": "The Classical Source",
+            "critic": "Ying Chang",
+            "kind": "identity",
+            "judgement": "确认演奏阵容、Teldec 目录号及第二协奏曲录于维也纳 Musikverein；其余作品录于 Graz。"
+          }
+        ],
+        "album": {
+          "id": "0lD6vCcer3gD4UoxlnXQco",
+          "name": "Beethoven: Piano Concertos Nos. 1 - 5",
+          "release_date": "2003-01-01",
+          "artists": [
+            "Ludwig van Beethoven",
+            "Pierre-Laurent Aimard",
+            "Nikolaus Harnoncourt",
+            "Chamber Orchestra of Europe"
+          ],
+          "url": "https://open.spotify.com/album/0lD6vCcer3gD4UoxlnXQco"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:7DW8F95EwZhpvffREpF5Kb",
+            "name": "Beethoven: Piano Concerto No. 2 in B-Flat Major, Op. 19: I. Allegro con brio",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 933533,
+            "artists": [
+              "Ludwig van Beethoven",
+              "Pierre-Laurent Aimard",
+              "Nikolaus Harnoncourt",
+              "Chamber Orchestra of Europe"
+            ]
+          },
+          {
+            "uri": "spotify:track:6FPPemX5bIHCtQsQ6DmnVQ",
+            "name": "Beethoven: Piano Concerto No. 2 in B-Flat Major, Op. 19: II. Adagio",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 545626,
+            "artists": [
+              "Ludwig van Beethoven",
+              "Pierre-Laurent Aimard",
+              "Nikolaus Harnoncourt",
+              "Chamber Orchestra of Europe"
+            ]
+          },
+          {
+            "uri": "spotify:track:5CEoXQNCR2SqnwII91Bvmw",
+            "name": "Beethoven: Piano Concerto No. 2 in B-Flat Major, Op. 19: III. Rondo. Molto allegro",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 388106,
+            "artists": [
+              "Ludwig van Beethoven",
+              "Pierre-Laurent Aimard",
+              "Nikolaus Harnoncourt",
+              "Chamber Orchestra of Europe"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Allegro con brio",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Adagio",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Rondo: Molto allegro",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          }
+        ],
+        "total_min": 31.1,
+        "match_reason": "候选专辑的标题及全部演奏阵容与指定录音一致。1-1至1-3依次覆盖 Op. 19 的完整三乐章，总时长31:06；其余曲目属于其他协奏曲，均排除。所给候选未显示厂牌、目录号、录音年份或地点，不能据此独立核验这些信息。",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Nikolaus Harnoncourt / Chamber Orchestra of Europe / Pierre-Laurent Aimard — piano / Teldec",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null
+        }
+      ],
+      "last_try": "2026-10-14T11:53:22+00:00"
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Ludwig van Beethoven",
+        "work": "Piano Concerto No. 3 in C minor, Op. 37",
+        "version": "钢琴与管弦乐队的标准完整三乐章版本。依据节目名称推定；具体校订版与华彩尚未公布。",
+        "movements": [
+          "Allegro con brio",
+          "Largo",
+          "Rondo: Allegro"
+        ],
+        "typical_duration_min": [
+          32,
+          39
+        ],
+        "version_notes": [
+          "第一乐章通常采用贝多芬后来写成的华彩，但也存在其他作者的华彩或即兴华彩，篇幅会改变总时长。",
+          "终曲包含 Presto 尾声；它通常属于第三乐章同一音轨，不是必须单列的第四乐章。",
+          "Largo 的速度及踏板处理差异显著；较长时长本身不能说明采用了不同版本，较短时长也不能直接证明删节。"
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Leif Ove Andsnes — directing from the piano",
+          "orchestra": "Mahler Chamber Orchestra",
+          "soloists": [
+            "Leif Ove Andsnes — piano"
+          ],
+          "label": "Sony Classical",
+          "catalogue_no": "88725420582",
+          "recorded": "May 2012",
+          "venue": "Dvořák Hall, Rudolfinum, Prague",
+          "release_title": "The Beethoven Journey: Piano Concertos Nos. 1 & 3",
+          "why": "BBC 肯定独奏、乐团与录音的整体质量；结合另一刊物对细部的认可，我把它排在 Lewis 之前，作为观察声部关系与终曲推进的首选。BBC 同时认为 Largo 的踏板稍谨慎，因此它的清楚也有代价：异调慢乐章的朦胧感没有完全释放。我未完整试听，排名是依据评论作出的判断。",
+          "sources": [
+            {
+              "title": "The Beethoven Journey, Vol. 1",
+              "url": "https://www.classical-music.com/reviews/orchestral/beethoven-journey-vol-1-dec-12",
+              "publication": "BBC Music Magazine",
+              "critic": "Misha Donat",
+              "kind": "review",
+              "judgement": "赞赏独奏、乐团与录音；特别指出第三首终曲快速而闪亮，但 Largo 的踏板略谨慎。"
+            },
+            {
+              "title": "Andsnes: Beethoven Concertos 1 and 3",
+              "url": "https://www.theguardian.com/music/2012/oct/04/beethoven-piano-concertos-andsnes",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "肯定细部平衡及乐团响应。"
+            },
+            {
+              "title": "Beethoven Journey: Piano Concertos Nos. 1 & 3",
+              "url": "https://leifoveandsnes.com/project/beethoven-journey-piano-concertos-nos-1-3/",
+              "publication": "Leif Ove Andsnes — official website",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认2012年 Sony 发行、Mahler Chamber Orchestra、钢琴兼指挥，以及 Prague Spring Festival 的 Rudolfinum 现场来源。"
+            },
+            {
+              "title": "Beethoven: Piano Concertos Nos. 1 & 3 — recording metadata",
+              "url": "https://www.allmusic.com/album/the-beethoven-journey-piano-concertos-nos-1-3-mw0002401737",
+              "publication": "AllMusic",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "录音资料列出2012年5月22–23日及 Dvořák Hall；此处仅用于身份核验，不计入评论门槛。"
+            }
+          ],
+          "completeness_risk": "低：发行列出全部三乐章；选择2012年 Sony 音频录音，勿与后来拍摄的同名项目影像混淆。",
+          "spotify_queries": [
+            "Andsnes Beethoven Journey 1 3",
+            "Beethoven Concerto 3 Andsnes Mahler Chamber"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        },
+        {
+          "rank": 2,
+          "conductor": "Jiří Bělohlávek",
+          "orchestra": "BBC Symphony Orchestra",
+          "soloists": [
+            "Paul Lewis — piano"
+          ],
+          "label": "harmonia mundi",
+          "catalogue_no": "HMC 902053.55",
+          "recorded": "2009–2010；套装录音场次为2009年7月、11月及2010年3月，本曲具体场次未细分",
+          "venue": "BBC Maida Vale Studios and AIR Studios, London；套装场地，本曲具体场地未细分",
+          "release_title": "Beethoven: Complete Piano Concertos",
+          "why": "The Arts Desk 对第三首的庄重、终曲微妙伸缩及管乐特别肯定；结合 BBC 对整套活力的认可，我把它置于 Pires 之前，适合作为较大编制的有力对照。反复听可以留意严肃主部如何转为带笑意的回旋曲，但 BBC 对整套内省不足的保留，使它未成为首选。我未完整试听，判断来自交叉评论。",
+          "sources": [
+            {
+              "title": "Classical CDs Round-Up 10 — Lewis’s Beethoven concertos",
+              "url": "https://theartsdesk.com/classical-music/classical-cds-round-10",
+              "publication": "The Arts Desk",
+              "critic": "Graham Rickson",
+              "kind": "review",
+              "judgement": "认为第三首庄重而不失宽厚，终曲的速度伸缩自然，并赞赏管乐与录音制作。"
+            },
+            {
+              "title": "Beethoven: Piano Concertos Nos. 1–5 (complete)",
+              "url": "https://www.classical-music.com/reviews/orchestral/beethoven-piano-concertos-nos-1-5-complete",
+              "publication": "BBC Music Magazine",
+              "critic": "Michael Tanner",
+              "kind": "review",
+              "judgement": "肯定整套生命力与独奏、乐团的对抗性，同时保留表达不够全面的意见。"
+            },
+            {
+              "title": "Beethoven Piano Concertos — Paul Lewis & Jiří Bělohlávek",
+              "url": "https://www.classicalsource.com/cd/beethoven-piano-concertos-paul-lewis-i-blohlavek-harmonia-mundi/",
+              "publication": "The Classical Source",
+              "critic": "Colin Anderson",
+              "kind": "identity",
+              "judgement": "确认演奏阵容、HMC902053.55 和2009–2010年伦敦录音室来源。"
+            }
+          ],
+          "completeness_risk": "低：套装包含 Op. 37 全部三乐章；具体场次未细分，未逐音核验删节。",
+          "spotify_queries": [
+            "Paul Lewis Beethoven Concerto 3 Belohlavek",
+            "Lewis Beethoven Complete Concertos Harmonia Mundi"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Arts Desk"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Bernard Haitink",
+          "orchestra": "Staatskapelle Dresden",
+          "soloists": [
+            "András Schiff — piano"
+          ],
+          "label": "Elatus / Warner Classics",
+          "catalogue_no": "2564604332",
+          "recorded": "1996",
+          "venue": null,
+          "release_title": "Beethoven: Piano Concertos Nos. 3 & 4",
+          "why": "BBC 的比较节目在2000年把此版列为第三协奏曲第一选择，2005年复评仍列作前首选，因此值得继续核查完整评论。尚未取得第二独立专业刊物对同一录音的判断，暂不与已验证候选比较排序。",
+          "sources": [
+            {
+              "title": "Building a Library — Beethoven Piano Concerto No. 3, 2000 and 2005",
+              "url": "https://downloads.bbc.co.uk/radio3/building_a_library/baL_factsheet_1999-2016.pdf",
+              "publication": "BBC Radio 3",
+              "critic": "Colin Lawson",
+              "kind": "comparative survey",
+              "judgement": "2000年第一选择；2005年复评记为前第一选择，并确认1996年来源及 Elatus 再版号。"
+            }
+          ],
+          "completeness_risk": "待核：须确认具体再版的三乐章音轨和录音场地。",
+          "spotify_queries": [
+            "Schiff Haitink Beethoven Concerto 3 Dresden",
+            "Schiff Beethoven Concertos Elatus"
+          ],
+          "what_is_unverified": [
+            "第二独立专业刊物对同一1996年录音的评论",
+            "原始发行册中的具体录音场地与场次"
+          ]
+        },
+        {
+          "rank": 3,
+          "conductor": "Daniel Harding",
+          "orchestra": "Swedish Radio Symphony Orchestra",
+          "soloists": [
+            "Maria João Pires — piano"
+          ],
+          "label": "Onyx Classics",
+          "catalogue_no": "ONYX 4125",
+          "recorded": "9–11 October 2013",
+          "venue": "Berwaldhallen, Stockholm",
+          "release_title": "Beethoven: Piano Concertos Nos. 3 & 4",
+          "why": "Limelight 肯定第三首的大胆力度，Gramophone 的协奏曲奖也支持这张录音；它因此是可信的从容对照，但目前可核查的逐曲评论细节不如前两位充分，所以排在第三。由这些评论和完整乐章时长推断，它适合比较较宽的呼吸怎样承载戏剧，取舍是整体约36分钟，听终曲时须特别留意推进是否合你的感受。我未完整试听，不把获奖直接等同于最佳预习版本。",
+          "sources": [
+            {
+              "title": "Beethoven: Piano Concertos Nos. 3 & 4 — Maria João Pires",
+              "url": "https://limelight-arts.com.au/reviews/beethoven-piano-concertos-nos-3-4-maria-joao-pires/",
+              "publication": "Limelight",
+              "critic": "Philip Clark",
+              "kind": "review",
+              "judgement": "可读部分明确肯定第三协奏曲的大胆力度；全文后段受订阅限制，不据此补写未读判断。"
+            },
+            {
+              "title": "Gramophone Awards 2015 — Concerto",
+              "url": "https://www.gramophone.co.uk/awards/gramophone-classical-music-awards-2015/concerto",
+              "publication": "Gramophone",
+              "critic": "Gramophone Awards panel",
+              "kind": "award",
+              "judgement": "这张第三、第四协奏曲录音获得2015年协奏曲类别奖；属于整张发行的评价。"
+            },
+            {
+              "title": "ONYX 4125 — recording details",
+              "url": "https://www.musicweb-international.com/classrev/2014/Nov14/Beethoven_PCs_4125.htm",
+              "publication": "MusicWeb International",
+              "critic": "Stephen Greenbank",
+              "kind": "identity",
+              "judgement": "确认2013年10月9–11日、Berwaldhalle、演奏阵容及 ONYX 4125；不计入两刊专业评论门槛。"
+            },
+            {
+              "title": "ONYX 4125 — complete track listing",
+              "url": "https://www.prestomusic.com/classical/products/8042401--beethoven-piano-concertos-nos-3-4",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认第三协奏曲的三乐章发行及约36分26秒总长；零售文案不用于排名。"
+            }
+          ],
+          "completeness_risk": "低：三乐章齐全。专业评价满足 Limelight 加 Gramophone 奖项两个刊物，但不声称已读完受限评论或逐音核验。",
+          "spotify_queries": [
+            "Pires Harding Beethoven Concerto 3 Onyx",
+            "Pires Beethoven Concertos 3 4 Swedish Radio"
+          ],
+          "professional_sources": [
+            "Gramophone"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (Gramophone); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Leif Ove Andsnes — directing from the piano / Mahler Chamber Orchestra / Leif Ove Andsnes — piano / Sony Classical",
+        "why": "BBC 肯定独奏、乐团与录音的整体质量；结合另一刊物对细部的认可，我把它排在 Lewis 之前，作为观察声部关系与终曲推进的首选。BBC 同时认为 Largo 的踏板稍谨慎，因此它的清楚也有代价：异调慢乐章的朦胧感没有完全释放。我未完整试听，排名是依据评论作出的判断。",
+        "sources": [
+          {
+            "title": "The Beethoven Journey, Vol. 1",
+            "url": "https://www.classical-music.com/reviews/orchestral/beethoven-journey-vol-1-dec-12",
+            "publication": "BBC Music Magazine",
+            "critic": "Misha Donat",
+            "kind": "review",
+            "judgement": "赞赏独奏、乐团与录音；特别指出第三首终曲快速而闪亮，但 Largo 的踏板略谨慎。"
+          },
+          {
+            "title": "Andsnes: Beethoven Concertos 1 and 3",
+            "url": "https://www.theguardian.com/music/2012/oct/04/beethoven-piano-concertos-andsnes",
+            "publication": "The Guardian",
+            "critic": "Andrew Clements",
+            "kind": "review",
+            "judgement": "肯定细部平衡及乐团响应。"
+          },
+          {
+            "title": "Beethoven Journey: Piano Concertos Nos. 1 & 3",
+            "url": "https://leifoveandsnes.com/project/beethoven-journey-piano-concertos-nos-1-3/",
+            "publication": "Leif Ove Andsnes — official website",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认2012年 Sony 发行、Mahler Chamber Orchestra、钢琴兼指挥，以及 Prague Spring Festival 的 Rudolfinum 现场来源。"
+          },
+          {
+            "title": "Beethoven: Piano Concertos Nos. 1 & 3 — recording metadata",
+            "url": "https://www.allmusic.com/album/the-beethoven-journey-piano-concertos-nos-1-3-mw0002401737",
+            "publication": "AllMusic",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "录音资料列出2012年5月22–23日及 Dvořák Hall；此处仅用于身份核验，不计入评论门槛。"
+          }
+        ],
+        "album": {
+          "id": "4Ylk4JpLyjIv99MbO9tvrj",
+          "name": "The Beethoven Journey: Piano Concertos Nos. 1 & 3",
+          "release_date": "2012-09-11",
+          "artists": [
+            "Ludwig van Beethoven",
+            "Leif Ove Andsnes"
+          ],
+          "url": "https://open.spotify.com/album/4Ylk4JpLyjIv99MbO9tvrj"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:0ycN1rmJND2Bsm73oC6O0j",
+            "name": "Piano Concerto No. 3 in C Minor, Op. 37: I. Allegro con brio",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 1000631,
+            "artists": [
+              "Ludwig van Beethoven",
+              "Leif Ove Andsnes",
+              "Mahler Chamber Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:138N4ovIFrPX2rEdesqTcA",
+            "name": "Piano Concerto No. 3 in C Minor, Op. 37: II. Largo",
+            "disc": 1,
+            "track": 5,
+            "duration_ms": 594322,
+            "artists": [
+              "Ludwig van Beethoven",
+              "Leif Ove Andsnes",
+              "Mahler Chamber Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:3kiBzCyN2fDuTYhhp0EeLl",
+            "name": "Piano Concerto No. 3 in C Minor, Op. 37: III. Rondo. Allegro",
+            "disc": 1,
+            "track": 6,
+            "duration_ms": 529428,
+            "artists": [
+              "Ludwig van Beethoven",
+              "Leif Ove Andsnes",
+              "Mahler Chamber Orchestra"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Allegro con brio",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          },
+          {
+            "section": "Largo",
+            "tracks": [
+              [
+                1,
+                5
+              ]
+            ]
+          },
+          {
+            "section": "Rondo: Allegro",
+            "tracks": [
+              [
+                1,
+                6
+              ]
+            ]
+          }
+        ],
+        "total_min": 35.4,
+        "match_reason": "专辑标题、2012年发行日期及曲目演奏者与指定录音一致，选择原始《Piano Concertos Nos. 1 & 3》发行。专辑层列出 Andsnes，曲目层同时列出 Mahler Chamber Orchestra；所给署名未单独标注 Andsnes 钢琴兼指挥的角色。第4至6轨依次覆盖第三钢琴协奏曲全部三乐章，总时长35:23，排除第一钢琴协奏曲。",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Leif Ove Andsnes — directing from the piano / Mahler Chamber Orchestra / Leif Ove Andsnes — piano / Sony Classical",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null
+        }
+      ],
+      "last_try": "2026-10-14T11:54:06+00:00"
+    },
+    {
+      "order": 3,
+      "spec": {
+        "composer": "Ludwig van Beethoven",
+        "work": "Piano Concerto No. 4 in G major, Op. 58",
+        "version": "钢琴与管弦乐队的标准出版稿，完整三乐章。依据节目名称推定；未确认采用后加的独奏修订。",
+        "movements": [
+          "Allegro moderato",
+          "Andante con moto",
+          "Rondo: Vivace"
+        ],
+        "typical_duration_min": [
+          30,
+          37
+        ],
+        "version_notes": [
+          "贝多芬为第一乐章留下两首不同华彩，另有其他作者的华彩；选择不同会改变篇幅与戏剧重心。",
+          "存在根据贝多芬手写补充重建的1808年独奏修订版本，主要涉及外乐章装饰与独奏内容，不能与标准出版稿不加区别。资料：https://www.eclassical.com/shop/17115/art64/4440464-42e9fa-BIS-1693-SA_booklet.pdf",
+          "第二、第三乐章通常连续衔接；音轨分割方式或掌声会影响显示时长，不改变三乐章结构。"
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Daniel Harding",
+          "orchestra": "Swedish Radio Symphony Orchestra",
+          "soloists": [
+            "Maria João Pires — piano"
+          ],
+          "label": "Onyx Classics",
+          "catalogue_no": "ONYX 4125",
+          "recorded": "9–11 October 2013",
+          "venue": "Berwaldhallen, Stockholm",
+          "release_title": "Beethoven: Piano Concertos Nos. 3 & 4",
+          "why": "BBC 的比较综述把它列作首荐，Limelight 也肯定深入结构的诗意，因此我将它置于 Perahia 之前，尤其适合追踪独奏与弦乐对话的变化。两刊支持其细腻表达，但 Limelight 希望终曲更活泼，这是宽广速度的明确取舍。我未完整试听，以上是评论综合判断。",
+          "sources": [
+            {
+              "title": "Beethoven’s Piano Concerto No. 4 — guide to the best recordings",
+              "url": "https://www.classical-music.com/features/recordings/beethovens-piano-concerto-4-guide-best-recordings",
+              "publication": "BBC Music Magazine",
+              "critic": "Stephen Johnson",
+              "kind": "comparative survey",
+              "judgement": "首荐 Pires；强调细微塑形、连贯推进，以及慢乐章钢琴与弦乐的对话。"
+            },
+            {
+              "title": "Beethoven: Piano Concertos Nos. 3 & 4 — Maria João Pires",
+              "url": "https://limelight-arts.com.au/reviews/beethoven-piano-concertos-nos-3-4-maria-joao-pires/",
+              "publication": "Limelight",
+              "critic": "Philip Clark",
+              "kind": "review",
+              "judgement": "肯定宽广速度中的分析深度与诗意，承认速度有争议，并希望终曲更活泼。"
+            },
+            {
+              "title": "Gramophone Awards 2015 — Concerto",
+              "url": "https://www.gramophone.co.uk/awards/gramophone-classical-music-awards-2015/concerto",
+              "publication": "Gramophone",
+              "critic": "Gramophone Awards panel",
+              "kind": "award",
+              "judgement": "确认这张第三、第四协奏曲发行获得2015年协奏曲奖。"
+            },
+            {
+              "title": "ONYX 4125 — recording details",
+              "url": "https://www.musicweb-international.com/classrev/2014/Nov14/Beethoven_PCs_4125.htm",
+              "publication": "MusicWeb International",
+              "critic": "Stephen Greenbank",
+              "kind": "identity",
+              "judgement": "确认录音日期、Stockholm Berwaldhalle、演奏阵容及目录号；不计入专业评论门槛。"
+            }
+          ],
+          "completeness_risk": "低：发行包含全部三乐章，约35分钟；第一乐章接近20分钟属于速度选择，不表示另有扩充乐章。",
+          "spotify_queries": [
+            "Pires Harding Beethoven Concerto 4 Onyx",
+            "Pires Beethoven Concertos 3 4 Swedish Radio"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "Gramophone"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Paul van Kempen",
+          "orchestra": "Berlin Philharmonic",
+          "soloists": [
+            "Wilhelm Kempff — piano"
+          ],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "476 5299",
+          "recorded": "1953",
+          "venue": null,
+          "release_title": null,
+          "why": "BBC 比较评测认为这版把情感与整体观结合得很好，值得补查历史录音的具体发行。尚缺第二独立专业刊物及完整发行资料，所以不排名，也不因历史声望替它满足证据要求。",
+          "sources": [
+            {
+              "title": "Beethoven’s Piano Concerto No. 4 — guide to the best recordings",
+              "url": "https://www.classical-music.com/features/recordings/beethovens-piano-concerto-4-guide-best-recordings",
+              "publication": "BBC Music Magazine",
+              "critic": "Stephen Johnson",
+              "kind": "comparative survey",
+              "judgement": "推荐1953年版本，强调低声部力度中的集中感与整体观。"
+            }
+          ],
+          "completeness_risk": "待核：需确认4765299的完整套装标题、三乐章音轨及转录来源；勿与 Kempff/Leitner 的另次录音混淆。",
+          "spotify_queries": [
+            "Kempff van Kempen Beethoven Concerto 4",
+            "Kempff Beethoven Concerto 4 1953"
+          ],
+          "what_is_unverified": [
+            "第二独立专业刊物对同一1953年录音的评价",
+            "4765299的完整发行标题、录音场地及转录资料"
+          ]
+        },
+        {
+          "rank": 2,
+          "conductor": "Bernard Haitink",
+          "orchestra": "Royal Concertgebouw Orchestra",
+          "soloists": [
+            "Murray Perahia — piano"
+          ],
+          "label": "Sony Classical",
+          "catalogue_no": "S3K 44575；同一录音原双曲发行：CBS Masterworks MK 39814",
+          "recorded": "October 1984",
+          "venue": "Concertgebouw, Amsterdam",
+          "release_title": "The Five Piano Concertos；本曲亦见 Beethoven: Piano Concertos Nos. 3 & 4",
+          "why": "BBC 比较评测同时肯定细部、长线和录音，另一刊物也支持其性格平衡；我因此把它放在 Andsnes 之前，适合从局部应答逐渐听到整体发展。取舍是格局宽广、气质较端整，未必像 Pires 那样让每处柔声都显得悬而未决。我未完整试听，这一排序来自评论综合。",
+          "sources": [
+            {
+              "title": "Beethoven’s Piano Concerto No. 4 — guide to the best recordings",
+              "url": "https://www.classical-music.com/features/recordings/beethovens-piano-concerto-4-guide-best-recordings",
+              "publication": "BBC Music Magazine",
+              "critic": "Stephen Johnson",
+              "kind": "comparative survey",
+              "judgement": "肯定细节与长线并存、紧密合作及录音；较宽广但不乏性格。"
+            },
+            {
+              "title": "Perahia’s Beethoven Concertos 3 and 4",
+              "url": "https://www.latimes.com/archives/la-xpm-1986-06-29-ca-37-story.html",
+              "publication": "Los Angeles Times",
+              "critic": "Allan Ulrich",
+              "kind": "review",
+              "judgement": "认为第四首兼具安定与热力。"
+            },
+            {
+              "title": "The Five Piano Concertos — release and recording credits",
+              "url": "https://musicbrainz.org/release/a5a7352a-e368-48b1-a998-73465fd0ec69",
+              "publication": "MusicBrainz",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "列出 Sony S3K44575、第四首1984年10月8日录音、Concertgebouw 场地及全部三乐章；此为社区维护的身份资料。"
+            },
+            {
+              "title": "Murray Perahia — chronology",
+              "url": "https://classical-pianists.net/xi/murray-perahia/chronology/",
+              "publication": "Classical Pianists",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "另列第四协奏曲录于1984年10月、Amsterdam Concertgebouw；仅核验身份，不用于排名。"
+            }
+          ],
+          "completeness_risk": "低：Sony 再版列出全部三乐章，约34分钟。1986是原双曲发行的年份，不能当作本曲录音年份；须匹配 Haitink/Concertgebouw 阵容。",
+          "spotify_queries": [
+            "Perahia Haitink Beethoven Concerto 4",
+            "Perahia Five Piano Concertos Concertgebouw"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        },
+        {
+          "rank": 3,
+          "conductor": "Leif Ove Andsnes — directing from the piano",
+          "orchestra": "Mahler Chamber Orchestra",
+          "soloists": [
+            "Leif Ove Andsnes — piano"
+          ],
+          "label": "Sony Classical",
+          "catalogue_no": "88883705482",
+          "recorded": "December 2013",
+          "venue": "St Jude-on-the-Hill, London",
+          "release_title": "The Beethoven Journey: Piano Concertos Nos. 2 & 4",
+          "why": "两刊都支持它的抒情方向，BBC 尤其赞赏室内乐感和管弦细节，因此保留为第三选择，适合留意钢琴与单独弦乐声部的交接。相对前两位，它提供较轻巧的合作视角，但 BBC 也指出速度从容、表达处继续放慢，未必是你最想要的持续张力。我未完整试听，没有因钢琴兼指挥的形式而自动提高排名。",
+          "sources": [
+            {
+              "title": "Beethoven: Piano Concertos Nos. 2 & 4",
+              "url": "https://www.classical-music.com/reviews/orchestral/beethoven-piano-concertos-nos-2-4",
+              "publication": "BBC Music Magazine",
+              "critic": "Misha Donat",
+              "kind": "review",
+              "judgement": "特别赞赏第四首的室内乐感、乐团细节和准确演奏；指出速度从容且表达处进一步放慢。"
+            },
+            {
+              "title": "Andsnes review",
+              "url": "https://www.independent.co.uk/arts-entertainment/classical/reviews/classical-album-reviews-melvyn-poore-stefano-gervasoni-leif-ove-andsnes-mahler-chamber-orchestra-9189853.html",
+              "publication": "The Independent",
+              "critic": "Andy Gill",
+              "kind": "review",
+              "judgement": "肯定抒情克制。"
+            },
+            {
+              "title": "Sony Classical resumes The Beethoven Journey",
+              "url": "https://leifoveandsnes.com/sony-classical-resumes-the-beethoven-journey-with-second-cd-release/",
+              "publication": "Leif Ove Andsnes — official website",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认2013年12月伦敦 St Jude’s Church 录音；BBC 评论确认 Sony 目录号。"
+            }
+          ],
+          "completeness_risk": "低：发行列出全部三乐章，约34分钟；2014为发行年份，非录音年份。",
+          "spotify_queries": [
+            "Andsnes Beethoven Journey 2 4",
+            "Beethoven Concerto 4 Andsnes Mahler Chamber"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Daniel Harding / Swedish Radio Symphony Orchestra / Maria João Pires — piano / Onyx Classics",
+        "why": "BBC 的比较综述把它列作首荐，Limelight 也肯定深入结构的诗意，因此我将它置于 Perahia 之前，尤其适合追踪独奏与弦乐对话的变化。两刊支持其细腻表达，但 Limelight 希望终曲更活泼，这是宽广速度的明确取舍。我未完整试听，以上是评论综合判断。",
+        "sources": [
+          {
+            "title": "Beethoven’s Piano Concerto No. 4 — guide to the best recordings",
+            "url": "https://www.classical-music.com/features/recordings/beethovens-piano-concerto-4-guide-best-recordings",
+            "publication": "BBC Music Magazine",
+            "critic": "Stephen Johnson",
+            "kind": "comparative survey",
+            "judgement": "首荐 Pires；强调细微塑形、连贯推进，以及慢乐章钢琴与弦乐的对话。"
+          },
+          {
+            "title": "Beethoven: Piano Concertos Nos. 3 & 4 — Maria João Pires",
+            "url": "https://limelight-arts.com.au/reviews/beethoven-piano-concertos-nos-3-4-maria-joao-pires/",
+            "publication": "Limelight",
+            "critic": "Philip Clark",
+            "kind": "review",
+            "judgement": "肯定宽广速度中的分析深度与诗意，承认速度有争议，并希望终曲更活泼。"
+          },
+          {
+            "title": "Gramophone Awards 2015 — Concerto",
+            "url": "https://www.gramophone.co.uk/awards/gramophone-classical-music-awards-2015/concerto",
+            "publication": "Gramophone",
+            "critic": "Gramophone Awards panel",
+            "kind": "award",
+            "judgement": "确认这张第三、第四协奏曲发行获得2015年协奏曲奖。"
+          },
+          {
+            "title": "ONYX 4125 — recording details",
+            "url": "https://www.musicweb-international.com/classrev/2014/Nov14/Beethoven_PCs_4125.htm",
+            "publication": "MusicWeb International",
+            "critic": "Stephen Greenbank",
+            "kind": "identity",
+            "judgement": "确认录音日期、Stockholm Berwaldhalle、演奏阵容及目录号；不计入专业评论门槛。"
+          }
+        ],
+        "album": {
+          "id": "0C3lYgxFkYqhsCvsCs5jiD",
+          "name": "Beethoven: Piano Concertos Nos. 3 & 4",
+          "release_date": "2014-07-28",
+          "artists": [
+            "Ludwig van Beethoven",
+            "Maria João Pires",
+            "Daniel Harding",
+            "Swedish Radio Symphony Orchestra"
+          ],
+          "url": "https://open.spotify.com/album/0C3lYgxFkYqhsCvsCs5jiD"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:53BzQVXAY9vuR51ZxzoiTq",
+            "name": "Piano Concerto No. 4 in G Major, Op. 58: I. Allegro moderato",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 1183003,
+            "artists": [
+              "Ludwig van Beethoven",
+              "Maria João Pires",
+              "Daniel Harding",
+              "Swedish Radio Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:3Mv3axGhKZUvBfGbnx0q7e",
+            "name": "Piano Concerto No. 4 in G Major, Op. 58: II. Andante con moto",
+            "disc": 1,
+            "track": 5,
+            "duration_ms": 297175,
+            "artists": [
+              "Ludwig van Beethoven",
+              "Maria João Pires",
+              "Daniel Harding",
+              "Swedish Radio Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:0pugL6Pbm3ur17nKEETwLo",
+            "name": "Piano Concerto No. 4 in G Major, Op. 58: III. Rondo: Vivace",
+            "disc": 1,
+            "track": 6,
+            "duration_ms": 623964,
+            "artists": [
+              "Ludwig van Beethoven",
+              "Maria João Pires",
+              "Daniel Harding",
+              "Swedish Radio Symphony Orchestra"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Allegro moderato",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          },
+          {
+            "section": "Andante con moto",
+            "tracks": [
+              [
+                1,
+                5
+              ]
+            ]
+          },
+          {
+            "section": "Rondo: Vivace",
+            "tracks": [
+              [
+                1,
+                6
+              ]
+            ]
+          }
+        ],
+        "total_min": 35.1,
+        "match_reason": "专辑标题及独奏、指挥、乐团均与指定录音一致。第1碟第4–6轨按顺序包含第四钢琴协奏曲全部三乐章，总时长35:03；排除第三协奏曲。所给Spotify元数据未显示厂牌、目录号、录音日期或独奏修订版本。",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Daniel Harding / Swedish Radio Symphony Orchestra / Maria João Pires — piano / Onyx Classics",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null
+        }
+      ],
+      "last_try": "2026-10-14T11:54:49+00:00"
+    }
+  ],
+  "matched_at": "2026-10-14T11:55:32+00:00"
+}

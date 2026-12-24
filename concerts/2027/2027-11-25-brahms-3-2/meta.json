@@ -1,0 +1,16 @@
+{
+  "tagline_en": "Brahms at his most expansive and intimate, from the Third Symphony’s whispered farewell to the Second Concerto’s radiant conversations.",
+  "tagline_zh": "从《第三交响曲》的低声告别，到《第二钢琴协奏曲》的明亮对话，听见勃拉姆斯最宏阔、也最亲密的一面。",
+  "people": [
+    {
+      "name": "Giordano Bellincampi",
+      "bio_zh": "乔尔达诺·贝林坎皮１９６５年出生于罗马，在丹麦皇家音乐学院学习长号与指挥，师从约尔马·帕努拉等人。他曾在丹麦皇家管弦乐团担任长号演奏员，１９９４年首次指挥欧登塞交响乐团。他于２００５年至２０１３年执掌丹麦国家歌剧院，也长期在丹麦皇家音乐学院教授指挥。",
+      "bio_en": "Born in Rome in 1965, Giordano Bellincampi studied trombone and conducting at the Royal Danish Academy of Music, where his teachers included Jorma Panula. After playing trombone in the Royal Danish Orchestra, he made his conducting debut with the Odense Symphony Orchestra in 1994. He headed the Danish National Opera from 2005 to 2013 and has taught conducting at the Royal Danish Academy of Music for many years."
+    },
+    {
+      "name": "Alexander Gavrylyuk",
+      "bio_zh": "亚历山大·加夫里柳克１９８４年出生于乌克兰，１３岁移居悉尼，拥有澳大利亚国籍。他七岁开始学琴，九岁首次演奏协奏曲。他先后赢得１９９９年霍洛维茨国际钢琴比赛、２０００年滨松国际钢琴比赛及２００５年鲁宾斯坦国际钢琴大师赛的最高奖。",
+      "bio_en": "Born in Ukraine in 1984, Alexander Gavrylyuk moved to Sydney at thirteen and holds Australian citizenship; he began piano studies at seven and gave his first concerto performance at nine. He won the top prizes at the Horowitz International Piano Competition in 1999, the Hamamatsu International Piano Competition in 2000 and the Arthur Rubinstein International Piano Master Competition in 2005."
+    }
+  ]
+}

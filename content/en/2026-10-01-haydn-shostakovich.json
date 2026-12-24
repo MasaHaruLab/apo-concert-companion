@@ -1,0 +1,309 @@
+{
+  "concert_id": "2026-10-01-haydn-shostakovich",
+  "files": {
+    "research.md": {
+      "source_sha256": "d0efc5af549dc3d826b593a7538337596697f310830f03bfaddd6080d6a5450b",
+      "blocks": [
+        {
+          "source_sha256": "86f55bd3f9ff4b347a4d0e264bd39336251cfb2a138fa70eb1d49c4137468050",
+          "source": "# Haydn & Shostakovich — 研究资料\n> 生成时间 2026-10-06T09:57:33+00:00；演出事实来源：https://aucklandphil.nz/concert/haydn-shostakovich/",
+          "text": "# Haydn & Shostakovich — Research Notes\n> Generated 2026-10-06T09:57:33+00:00; concert facts source: https://aucklandphil.nz/concert/haydn-shostakovich/"
+        },
+        {
+          "source_sha256": "1029d374971bbe8b107f3d66e9a6225b30683b6d3c4f759b14d755727e70229c",
+          "source": "**使用说明**：以下论断只来自我实际读到的网页。[3][5][7][10][15][16] 读的是原页；其余来源许多只读到摘要，没有逐页核对原始文献。凡是我凭一般知识想补充、但没有读到来源的内容，都放进了「不确定与待核实」，没有当作事实写进正文。",
+          "text": "**How to use these notes**: The claims below come only from webpages I actually read. I read [3][5][7][10][15][16] in full; for many of the others I read only summaries and did not check original documents page by page. Anything I wanted to add from general knowledge without having read a source is placed under “Uncertainties and points to verify”, rather than presented as fact in the main text."
+        },
+        {
+          "source_sha256": "a5baa7cdc19dd3c96f5c1a7c39f35acb3b62c888a98fbb9f36fe8d79de57d234",
+          "source": "## 演出事实",
+          "text": "## Concert facts"
+        },
+        {
+          "source_sha256": "2d24837e395197fe4d8c94dcded4f5731dbce2e1fd36e91408fb87311ffd64be",
+          "source": "- 【事实】日期与时间：2026-10-01（周四）19:30。地点：Great Hall, Auckland Town Hall。系列：Classic Series。[1]\n- 【事实】节目顺序：[1]\n  1. Grieg — *Peer Gynt*: Suite No.1\n  2. Shostakovich — Cello Concerto No.1\n  3. Haydn — Symphony No.97\n- 【事实】指挥 Karl-Heinz Steffens，大提琴 Anastasia Kobekina。官网称这是 Kobekina 的新西兰首秀。[1]\n- 【事实】官网页面只写了\"Suite No.1\"和\"Cello Concerto No.1\"、\"Symphony No.97\"，没有说明版本。节目单列出组曲的四个乐章，顺序和 Op.46 一样。[1][5]\n- 【事实，未独立核对】演前讲座：Dr Gregory Camp，18:45，Concert Chamber, Auckland Town Hall。[14]\n- 【事实】乐团的节目单 PDF 由 Robert Johnson 撰写，三首作品都有介绍。[5]\n- 【事实】NZ Herald 有一篇 William Dart 评这场音乐会的文章，见\"演出者\"一节。[2]",
+          "text": "- [Fact] Date and time: Thursday 2026-10-01, 19:30. Venue: Great Hall, Auckland Town Hall. Series: Classic Series.[1]\n- [Fact] Programme order:[1]\n  1. Grieg — *Peer Gynt*: Suite No.1\n  2. Shostakovich — Cello Concerto No.1\n  3. Haydn — Symphony No.97\n- [Fact] Conductor Karl-Heinz Steffens; cello Anastasia Kobekina. The official website calls this Kobekina’s New Zealand debut.[1]\n- [Fact] The web page states only “Suite No.1”, “Cello Concerto No.1” and “Symphony No.97”, without specifying editions. The printed programme lists the suite’s four movements, in the same order as Op.46.[1][5]\n- [Fact, not independently checked] Pre-concert talk: Dr Gregory Camp, 18:45, Concert Chamber, Auckland Town Hall.[14]\n- [Fact] The orchestra’s programme PDF, written by Robert Johnson, has notes on all three works.[5]\n- [Fact] NZ Herald has a review of this concert by William Dart; see “Performers” below.[2]"
+        },
+        {
+          "source_sha256": "0233d3fd57f5d1470e6fb93e2b29671a32b7b0e8689b9bf2c023bdfa48fe6649",
+          "source": "## 作品",
+          "text": "## Works"
+        },
+        {
+          "source_sha256": "552567ae4b5825e7db4ed95ce708907a0aff281aaa109c55d1a1d435316e3693",
+          "source": "### 1. Grieg — *Peer Gynt* Suite No.1, Op.46",
+          "text": "### 1. Grieg — *Peer Gynt* Suite No.1, Op.46"
+        },
+        {
+          "source_sha256": "09114b1494e80d6d39660b66495839eb456f8b4fd08b31b968e21b2a8c01722a",
+          "source": "**为什么写**\n- 【事实】Ibsen 在 1874 年 1 月写信请 Grieg 为他的戏剧配乐。Grieg 以为只写信里提到的几段，最后写了 26 段，那年夏天他对朋友抱怨：\"it goes very slowly and there is no possibility of being finished by autumn\"。[7]\n- 【事实】classical-music.com 称 Ibsen 的信\"impeccably formal and business-like\"，Grieg 的犹豫部分被一份\"generous half-share in the fee\"打消。[8]\n- 【事实】1875 年 7 月写完配乐，戏剧于 1876-02-24 在 Christiania（今 Oslo）首演，大获成功。[8]",
+          "text": "**Why it was written**\n- [Fact] Ibsen wrote to Grieg in January 1874, asking him for incidental music. Grieg expected to compose only the pieces mentioned in the letter and ended up with 26. That summer he complained to a friend that “it goes very slowly and there is no possibility of being finished by autumn”.[7]\n- [Fact] classical-music.com describes Ibsen’s letter as “impeccably formal and business-like”, and says a “generous half-share in the fee” partly dispelled Grieg’s hesitation.[8]\n- [Fact] The music was completed in July 1875; the play premiered to great success in Christiania (now Oslo) on 1876-02-24.[8]"
+        },
+        {
+          "source_sha256": "5d4d3c6e0d4f6c9f4328461e9e1214f91276d0756255d0c6a3e945d8d0788d34",
+          "source": "**创作阶段与前后关系**\n- 【事实】Grieg 对这个题材很不情愿，称之为\"the most unmusical of all subjects\"。他后来还严厉批评 Mountain King 一段，说它\"reeks of cow-pies, exaggerated Norwegian nationalism and trollish self-satisfaction\"（据该文转述的引文）。[8]\n- 【不确定】这些引文我只通过二手文章看到，没有核对到 Grieg 书信原件或标准版本。[8]",
+          "text": "**Creative stage and surrounding context**\n- [Fact] Grieg was very reluctant about the subject, calling it “the most unmusical of all subjects”. He later harshly criticised the Mountain King passage as well, saying it “reeks of cow-pies, exaggerated Norwegian nationalism and trollish self-satisfaction” (as quoted in the article).[8]\n- [Uncertain] I encountered these quotations only in a secondary article and have not checked Grieg’s original letters or a standard edition.[8]"
+        },
+        {
+          "source_sha256": "7d1eb7771ac3da38470000bb10e3609e7bc7caa413bbbb7b327dcb76292bbc14",
+          "source": "**版本问题**\n- 【事实】全套戏剧配乐共 26 个段落。Suite No.1 是后来从中抽取、出版于 1888 年的组曲，Op.46。[7][8]\n- 【事实】1886 年为哥本哈根制作修订音乐后，Grieg 才挑出若干乐章出版。[8]\n- 【事实】Suite No.1 的四个乐章是：[5][8]\n  1. Morning Mood\n  2. The Death of Åse\n  3. Anitra's Dance\n  4. In the Hall of the Mountain King\n- 【解读】这个顺序与戏剧中的叙事顺序不同。组曲是独立的音乐会作品，不是剧情摘要。官网说开头是\"clean tranquillity\"，结尾是\"escape from the terrifying Mountain King\"，这是宣传式的叙事框架。[1]\n- 【事实】Suite No.2（Op.55）出版于 1893 年，不在本场节目中。[8]",
+          "text": "**Edition questions**\n- [Fact] The complete incidental music comprises 26 numbers. Suite No.1, Op.46, was extracted later and published in 1888.[7][8]\n- [Fact] Grieg selected movements for publication only after revising the music for a Copenhagen production in 1886.[8]\n- [Fact] Suite No.1 has four movements:[5][8]\n  1. Morning Mood\n  2. The Death of Åse\n  3. Anitra’s Dance\n  4. In the Hall of the Mountain King\n- [Interpretation] This sequence differs from the play’s narrative order. The suite is an independent concert work rather than a plot summary. The official website’s description of an opening of “clean tranquillity” and a closing “escape from the terrifying Mountain King” provides a promotional narrative frame.[1]\n- [Fact] Suite No.2, Op.55, was published in 1893 and is not in this programme.[8]"
+        },
+        {
+          "source_sha256": "7d862c18ee2b2a6011744a17cc1876d5abbf5542491af10e5d456ab046ca67a5",
+          "source": "**接受史**\n- 【事实】戏剧首演成功。[8]\n- 【事实】classical-music.com 提到组曲在伦敦的演出引起热烈反响。这句话的具体指向（首演还是某次演出）我没有核实。[8]",
+          "text": "**Reception history**\n- [Fact] The play’s premiere was successful.[8]\n- [Fact] classical-music.com mentions an enthusiastic response to a London performance of the suite. I have not verified whether this means its premiere or another performance.[8]"
+        },
+        {
+          "source_sha256": "caf6f9b34660d130ec25dec19bb031c0725c2fba679675be5d2e882150300381",
+          "source": "**听赏要点**\n- 【事实】Morning Mood 描绘的是摩洛哥的日出，不是挪威的峡湾。这是常见误解。[8]\n- 【事实】Anitra's Dance 在剧中是阿拉伯少女的舞蹈，以弱音弦乐和拨奏为特色。[来自搜索摘要，未单独核对]\n- 【解读】值得听的是：Mountain King 一段如何用同一个短小动机反复加速、加厚配器，直到 tutti 高潮。NZ Herald 的评论者认为这场演出的结尾高潮\"overwhelmed the thematic material\"，可以作为讨论素材。[2]",
+          "text": "**Listening points**\n- [Fact] Morning Mood depicts sunrise in Morocco, not a Norwegian fjord—a common misconception.[8]\n- [Fact] In the play, Anitra’s Dance is danced by an Arab girl; muted strings and pizzicato are characteristic. [From a search summary, not separately checked]\n- [Interpretation] Listen to how Mountain King repeats the same short motif, accelerating and thickening the orchestration towards a tutti climax. The NZ Herald reviewer thought this performance’s final climax “overwhelmed the thematic material”, which offers a point for discussion.[2]"
+        },
+        {
+          "source_sha256": "6215d48431d4597c61b193d843d20981944e620fdc473a3757f51a7c846fd77b",
+          "source": "### 2. Shostakovich — Cello Concerto No.1 in E♭, Op.107",
+          "text": "### 2. Shostakovich — Cello Concerto No.1 in E♭, Op.107"
+        },
+        {
+          "source_sha256": "7a39b5d54109ba32e91f4453926d1c335627d8eb09f5fae47357c9cdec5f9327",
+          "source": "**为什么写**\n- 【事实】1959 年为朋友 Mstislav Rostropovich 而写，当年 7 月 20 日写完总谱。[3][4]\n- 【事实】Rostropovich 四天就能背谱演奏给作曲家听。[3][5]\n- 【事实】首演于 1959-10-04，在 Leningrad，由 Mravinsky 指挥 Leningrad Philharmonic。[3]",
+          "text": "**Why it was written**\n- [Fact] Written in 1959 for his friend Mstislav Rostropovich; the full score was finished on 20 July.[3][4]\n- [Fact] Within four days Rostropovich could play it to the composer from memory.[3][5]\n- [Fact] Premiered on 1959-10-04 in Leningrad, with Mravinsky conducting the Leningrad Philharmonic.[3]"
+        },
+        {
+          "source_sha256": "987793d48d03d33669a4fda4e37fadc14e08ae670053168660fbc7ffa46e1272",
+          "source": "**创作阶段与前后关系**\n- 【事实】结尾那七下突然的定音鼓，是从 Prokofiev 的大提琴交响协奏曲借来的主意。[3]\n- 【不确定】这首协奏曲与同期交响曲、小提琴协奏曲的关系，以及 1959 年前后苏联文化政策背景，我没有读到可靠的、可引用的来源。表述见\"待核实\"。",
+          "text": "**Creative stage and surrounding context**\n- [Fact] The seven abrupt timpani strokes at the close are an idea borrowed from Prokofiev’s Sinfonia-Concertante for cello.[3]\n- [Uncertain] I have not read reliable, citable sources on this concerto’s relationship to contemporary symphonies and violin concertos, or the context of Soviet cultural policy around 1959. See “Points to verify”."
+        },
+        {
+          "source_sha256": "fd71f031238aa1afc9be97de2cf823cd4088a53d84fa6f61d68a37607a819b14",
+          "source": "**版本问题**\n- 【事实】一般演出使用同一个标准文本。我没有读到版本差异的来源。官网也没有说明版本。[1]\n- 【不确定】是否存在 Rostropovich 编订的演奏版本或其他修改，我没有核实。",
+          "text": "**Edition questions**\n- [Fact] Performances generally use the same standard text. I have not read sources on variant editions, and the concert website specifies none.[1]\n- [Uncertain] I have not verified whether a performing edition by Rostropovich or other revisions exist."
+        },
+        {
+          "source_sha256": "486f8729a4d90eb38aff20b949e7de4b926ca58ad1833533c32e6cf4ff3bbabe",
+          "source": "**结构与听赏要点**\n- 【事实】共四个乐章，约 30 分钟，乐队编制较小。[3][5]\n- 【事实】开头有一个四音动机，像是 DSCH（D–E♭–C–B）署名动机的变体，第一乐章由它的不断变形构成。[3][4][5]\n- 【事实】第二乐章是唯一不涉及第一乐章开头动机的乐章。[4] 第二到第四乐章之间没有停顿。[4][5]\n- 【事实】大提琴华彩（cadenza）充当第三乐章，连接第二乐章与终曲。[4]\n- 【事实】作品含有对苏联歌曲 *Suliko*（据称是 Stalin 喜爱的歌）的变形引用。[4]\n- 【事实】它被认为是大提琴曲目中最难的作品之一。[4]\n- 【解读】值得注意的位置：开头动机如何被不断扭曲；慢乐章的抒情与整体紧张的反差；cadenza 作为独立乐章如何把慢乐章推向终曲。\n- 【事实】圆号是乐队里唯一的铜管，分量很重，像第二位独奏者。第二乐章末尾，大提琴用泛音和 celesta 对答。[3][5]",
+          "text": "**Structure and listening points**\n- [Fact] Four movements, about 30 minutes, with a small orchestra.[3][5]\n- [Fact] The four-note opening motif appears to be a variant of the DSCH signature motif (D–E♭–C–B); the first movement consists of its continual transformations.[3][4][5]\n- [Fact] The second movement is the only one without the first movement’s opening motif.[4] Movements two through four proceed without breaks.[4][5]\n- [Fact] The cello cadenza serves as the third movement, connecting the second movement to the finale.[4]\n- [Fact] The work includes a transformed quotation of the Soviet song *Suliko*, reportedly a favourite of Stalin.[4]\n- [Fact] It is considered one of the most difficult works in the cello repertoire.[4]\n- [Interpretation] Points worth following: the continual distortion of the opening motif; the contrast between slow-movement lyricism and overall tension; and how a cadenza as an independent movement drives the slow movement towards the finale.\n- [Fact] The horn is the only brass instrument and has a large part, like a second soloist. At the end of the second movement the cello, in harmonics, answers the celesta.[3][5]"
+        },
+        {
+          "source_sha256": "41601fc50a4fcf6d9e8af83134ea3a358a94e42cf58a9b75dad07ee22a6d92f1",
+          "source": "### 3. Haydn — Symphony No.97 in C major, Hob.I:97",
+          "text": "### 3. Haydn — Symphony No.97 in C major, Hob.I:97"
+        },
+        {
+          "source_sha256": "e748101ffd5fe74a831bec7cc67791f28f417f5e6414745f06749ef5fdf64479",
+          "source": "**为什么写**\n- 【事实】为 Johann Peter Salomon 在伦敦的音乐会系列而写，是 Haydn 为 Salomon 1792 年季写的最后一首。[6]\n- 【事实】首演在 1792 年 5 月 3 日或 4 日，属于 Salomon 在 Hanover Square Rooms 办的音乐会。[6][16]\n- 【事实】它属于 12 首\"伦敦交响曲\"（Nos.93–104）。[16]",
+          "text": "**Why it was written**\n- [Fact] Written for Johann Peter Salomon’s London concert series, it was Haydn’s last symphony for Salomon’s 1792 season.[6]\n- [Fact] Premiered on 3 or 4 May 1792, in the concerts Salomon ran at the Hanover Square Rooms.[6][16]\n- [Fact] It is one of the twelve “London” symphonies, Nos.93–104.[16]"
+        },
+        {
+          "source_sha256": "e0b77149b6c23949752f029d368c6187eea241867aaaab047db572c787fd85e4",
+          "source": "**阶段与前后关系**\n- 【事实】写于 Haydn 第一次访问伦敦期间，是那次访问里最后一首上演的交响曲。[16]",
+          "text": "**Creative stage and surrounding context**\n- [Fact] Written during Haydn’s first visit to London, and the last symphony to be heard during it.[16]"
+        },
+        {
+          "source_sha256": "67c98317cbbed436dce4ba89618945d51f59e92471410610261d08239bc6b613",
+          "source": "**接受史**\n- 【不确定】Hyperion 的节目说明称伦敦听众欢迎他戏剧性的终曲和风格创新。我没有读到当时乐评的原文，只读到现代的概括。[6]",
+          "text": "**Reception history**\n- [Uncertain] Hyperion’s programme note says London audiences welcomed his dramatic finales and stylistic innovations. I read only a modern summary, not original contemporary reviews.[6]"
+        },
+        {
+          "source_sha256": "a891e6a0348523d2c77e7c5846eaf2d079562a84307be2a0d222ec44b56baef3",
+          "source": "**版本问题**\n- 【事实】Henle 和 Bärenreiter 都出版了这首交响曲的乐谱，IMSLP 也有。我没有读它们的前言，所以版本差异我没有任何可靠论断。",
+          "text": "**Edition questions**\n- [Fact] Henle and Bärenreiter both publish this symphony, and IMSLP also has scores. I have not read their prefaces and therefore have no reliable claims about differences between editions."
+        },
+        {
+          "source_sha256": "17f73f613e1ba91a668976eedc2a5ac24d995106f48b1526848f942d92d117ea",
+          "source": "**结构与听赏要点**\n- 【事实】四个乐章：[5]\n  1. Adagio — Vivace\n  2. Adagio ma non troppo\n  3. Minuet: Allegretto\n  4. Finale: Presto assai\n- 【事实】第一乐章：慢引子短而克制，里面一小段下行音阶，后来在快板的两个主题里都再出现。[16] Wigmore 指出引子里的减七和弦在后面反复出现，快板有军号式的号角，对比一个乡村舞曲般的第二主题。[6]\n- 【事实】第二乐章是一组变奏，中间一个转到小调。[16] 第三个变奏让小提琴贴着琴马拉（sul ponticello），声音像玻璃。[5] 尾声有双管\"keening\"。[6]\n- 【事实】小步舞曲：所有反复都写出来，并随之改变配器。Trio 快结束时有一段独奏小提琴，标记为\"Salomon solo ma piano\"，高八度演奏，让 Salomon 自己\"set himself apart\"。[5][6]\n- 【事实】终曲：奏鸣-回旋曲式，[5] 结尾有喜剧性的\"stuttering\"，再以 C 大调终止。[6]\n- 【解读】NZ Herald 评论者形容这场演出的 Haydn 是\"delightfully light and frothy\"，强调幽默。[2]",
+          "text": "**Structure and listening points**\n- [Fact] Four movements:[5]\n  1. Adagio — Vivace\n  2. Adagio ma non troppo\n  3. Minuet: Allegretto\n  4. Finale: Presto assai\n- [Fact] First movement: the slow introduction is short and restrained; a small descending scale figure in it returns in both themes of the fast section.[16] Wigmore notes that its diminished seventh chord repeatedly returns later, while the fast music has bugle-like calls contrasted with a country-dance-like second theme.[6]\n- [Fact] The second movement is a set of variations; the middle one turns to the minor.[16] In the third the violins play close to the bridge (sul ponticello), with a glassy sound.[5] The coda has “keening” paired winds.[6]\n- [Fact] Minuet: all repeats are written out with changed orchestration. Near the end of the Trio comes a violin solo marked “Salomon solo ma piano”, played an octave higher so Salomon could “set himself apart”.[5][6]\n- [Fact] Finale: sonata-rondo form,[5] with comic “stuttering” at the end before closing in C major.[6]\n- [Interpretation] The NZ Herald reviewer called the Haydn in this concert “delightfully light and frothy”, stressing humour.[2]"
+        },
+        {
+          "source_sha256": "1b7123cbc831d100e116b4bb98e968d49bb45f2f3b230b2da11e3ed285260810",
+          "source": "## 演出者与这场音乐",
+          "text": "## The performers and this music"
+        },
+        {
+          "source_sha256": "714f1c2f22680ce2b6b9ddf425239c4c9893df449607a11fcc9fb0e6c82d6fe2",
+          "source": "**Karl-Heinz Steffens（指挥）**\n- 【事实】Norrköping Symphony Orchestra 首席指挥和艺术顾问。他曾是 Bavarian Radio 和 Berlin Philharmonic 的首席单簧管，曾获 Bundesverdienstkreuz。[12][13]\n- 【事实】他此前已经与 Auckland Philharmonia 合作。2025 年 3 月的 RNZ 采访（Bryan Crump）中，谈到他在 Auckland 的第二场音乐会，以及之前临时接手 Bruckner 第九交响曲。[13]\n- 【没有可靠信息】我没有找到他谈论 Grieg、Shostakovich 或 Haydn 97 的访谈或评论。RNZ 采访没有提到这三位作曲家。[13]\n- 【事实】NZ Herald 评论者认为他的指挥有变化，从 Grieg 的叙事转到 Shostakovich 慢乐章的\"anguished sadness\"，并控制了乐队力度。[2]",
+          "text": "**Karl-Heinz Steffens (conductor)**\n- [Fact] Chief Conductor and Artistic Advisor of the Norrköping Symphony Orchestra. Former principal clarinet of the Bavarian Radio Symphony and Berlin Philharmonic; recipient of the Bundesverdienstkreuz.[12][13]\n- [Fact] He had worked with the Auckland Philharmonia before. A March 2025 RNZ interview with Bryan Crump discusses his second Auckland concert and his earlier last-minute takeover of Bruckner’s Ninth Symphony.[13]\n- [No reliable information] I found no interview or review in which he discusses Grieg, Shostakovich or Haydn 97. The RNZ interview does not mention these three composers.[13]\n- [Fact] The NZ Herald reviewer noted variety in his conducting, moving from Grieg’s storytelling to the Shostakovich slow movement’s “anguished sadness”, and controlling orchestral dynamics.[2]"
+        },
+        {
+          "source_sha256": "ef4cba54ce6d89b780f03125bb597ad803b003b92ea4237e7996f4b184044c12",
+          "source": "**Anastasia Kobekina（大提琴）**\n- 【事实】1994 年生于 Yekaterinburg，家里都是音乐人。[15] 她在德国跟 Frans Helmerson 和 Jens-Peter Maintz、在巴黎跟 Jérôme Pernoo 学习，又在 Frankfurt 跟 Kristin von der Goltz 学巴洛克大提琴。[10] 她获得 2019 年第 16 届柴可夫斯基比赛铜奖，[15] 2024 年获 Leonard Bernstein Award。[10]\n- 【事实】2025 年 Proms 时她用的是 1698 年的 Stradivari 大提琴\"De Kermadec-Bläss\"。[9] Salzburg Festival 2026 年 12 月的简介写她现在用 1717 年的 Stradivari \"Bonamy Dobree-Suggia\"。[10]\n- 【事实】2025 年她在 BBC Proms 与 BBC Scottish Symphony、Delyana Lazarova 演奏了这首协奏曲。她在 Proms 节目册的采访（Pauline Harding）中说，大提琴\"like one individual fighting against the cogs of the system\"。[9]\n- 【解读】Seen and Heard 的评论者认为她的诠释令人兴奋但有缺陷：定音钉滑动影响音准，她偏重抒情，用敲击性技法和即兴式的方法发现作品性格，有时与乐队有张力。这是一位评论者的看法。[9]\n- 【事实】NZ Herald 的评论者对这场奥克兰演出评价很高，称她演奏\"as if she had been born to do so\"，并描写了她的 cadenza 的戏剧性身体表现。[2]\n- 【没有可靠信息】Bachtrack 2026 年 4 月的采访主要谈 Bryce Dessner 的新协奏曲和巴洛克乐器，没有谈 Shostakovich 或俄罗斯曲目。[11]\n- 【没有可靠信息】Kobekina 与 Steffens 以前是否合作过，我没有找到。",
+          "text": "**Anastasia Kobekina (cello)**\n- [Fact] Born in Yekaterinburg in 1994 into a family of musicians.[15] She studied with Frans Helmerson and Jens-Peter Maintz in Germany, with Jérôme Pernoo in Paris, and baroque cello with Kristin von der Goltz in Frankfurt.[10] She took the bronze medal at the 16th Tchaikovsky Competition in 2019[15] and received the Leonard Bernstein Award in 2024.[10]\n- [Fact] At the time of her 2025 Prom she played the 1698 Stradivari cello “De Kermadec-Bläss”.[9] The Salzburg Festival’s biography of December 2026 says she now plays the 1717 Stradivari “Bonamy Dobree-Suggia”.[10]\n- [Fact] In 2025 she performed this concerto at the BBC Proms with the BBC Scottish Symphony and Delyana Lazarova. Interviewed by Pauline Harding in the Proms programme, she described the cello as “like one individual fighting against the cogs of the system”.[9]\n- [Interpretation] Seen and Heard’s reviewer found her interpretation exciting but flawed: slipping tuning pegs affected intonation; she emphasised lyricism and discovered the work’s character through percussive techniques and an improvisatory approach, at times creating tension with the orchestra. This is one reviewer’s view.[9]\n- [Fact] The NZ Herald reviewer highly praised this Auckland performance, saying she played “as if she had been born to do so”, and describing the dramatic physicality of her cadenza.[2]\n- [No reliable information] Bachtrack’s April 2026 interview mainly concerns Bryce Dessner’s new concerto and Baroque instruments, not Shostakovich or Russian repertoire.[11]\n- [No reliable information] I found no information on whether Kobekina and Steffens had worked together before."
+        },
+        {
+          "source_sha256": "19ae783f5e067d4e0a64d8147315b2929ea24c62ef618c5a166e0c20ba0ddff5",
+          "source": "## 可以深聊的问题",
+          "text": "## Questions for deeper discussion"
+        },
+        {
+          "source_sha256": "40899909cbfec63c9b64374038a4733069e30ce23a6a097d7aab21237bf71598",
+          "source": "1. Shostakovich 这首协奏曲里，DSCH 动机和 *Suliko* 的变形引用，是个人签名、政治暗语，还是纯音乐材料？证据各是什么？\n2. 为什么第三乐章是独奏 cadenza？它如何改变第二到第四乐章的连续性和整体节奏？\n3. Prokofiev 的大提琴交响协奏曲与 Shostakovich 这首之间，除了定音鼓之外，还有哪些具体的相似与差异？\n4. Kobekina 说大提琴像\"one individual fighting against the cogs of the system\"，这种政治化读法与纯音乐读法如何取舍？这场演出里评论者听到的是什么？\n5. Grieg 嫌 Mountain King 太民族主义，却写出了最流行的一段。作曲家自己的评价与作品接受之间的落差说明什么？\n6. 作为独立音乐会作品，Op.46 的乐章顺序和剧中顺序不同，这在听感上有什么效果？\n7. Haydn 97 的慢引子短而克制，而终曲又以喜剧性的\"stuttering\"收尾。这种玩笑和严肃的结合，该如何理解？\n8. Haydn 为 Salomon 写的\"solo ma piano\"小提琴段，说明了 18 世纪末伦敦音乐会中独奏者、乐队和作曲家之间的什么关系？",
+          "text": "1. In Shostakovich’s concerto, are the DSCH motif and transformed *Suliko* quotation a personal signature, political code or purely musical material? What evidence supports each reading?\n2. Why is the third movement a solo cadenza? How does it alter the continuity from the second to fourth movements and the overall pacing?\n3. Beyond timpani, what specific similarities and differences connect Prokofiev’s cello Symphony-Concerto with Shostakovich’s concerto?\n4. Kobekina says the cello is like “one individual fighting against the cogs of the system”. How should a political reading be weighed against a purely musical one? What did reviewers hear in this performance?\n5. Grieg found Mountain King excessively nationalistic, yet it became the most popular passage. What does the gap between a composer’s judgement and reception tell us?\n6. Op.46, an independent concert work, orders movements differently from the play. What effect does that have on listening?\n7. Haydn 97’s slow introduction is short and restrained, while its finale ends with comic “stuttering”. How should we understand this combination of wit and seriousness?\n8. What does Haydn’s “solo ma piano” violin passage for Salomon reveal about soloist–orchestra–composer relationships in late eighteenth-century London concerts?"
+        },
+        {
+          "source_sha256": "ee97c8765ba3c775268ae8094cd12457cb2979bb36dbeb4f5f2f7dabacf15602",
+          "source": "## 不确定与待核实",
+          "text": "## Uncertainties and points to verify"
+        },
+        {
+          "source_sha256": "5cea6f91305d044618f529fd5ea06de004ace14d6e272e459b20c016f600c042",
+          "source": "- 【不确定】演出地点与时间：官网写 Great Hall 19:30；讲座预告写 Concert Chamber 18:45。这两者不矛盾（讲座与音乐会本来就在不同厅），但讲座信息我没有独立核对到页面。[1][14]\n- 【不确定】NZ Herald 评论的摘要写的是\"4 October 2026\"，而演出是 10 月 1 日。可能是评论发表日期，也可能是我读到的摘要有误，请直接看原文确认。[2]\n- 【事实】Grieg 全套配乐在他去世后一年（1908 年）印过一版，自称完整，其实缺了几段；到 1988 年才有可靠的完整乐谱。[8]\n- 【不确定】Grieg 的几处引文（\"most unmusical of all subjects\"、cow-pies）来自二手文章，没有核对书信原件。[8]\n- 【不确定】Haydn 97 首演日期是 5 月 3 日还是 4 日，来源本身就写\"or possibly\"。[6]\n- 【不确定】Shostakovich 协奏曲的第一次录音：Glasshouse 说背下乐谱后两天就录了，波士顿交响乐团的作品介绍把它放在 1959 年 11 月的美国之行。两个说法对不上，我没有核到录音资料。[3][4]\n- 【不确定】1959 年前后的作曲背景（与同期作品的关系、政治环境），我没有读到可靠来源，正文没有写。\n- 【不确定】Steffens 在这几部作品上的经历、Kobekina 的 Shostakovich 录音情况，我没有找到。Sydney Symphony 页面出现在搜索结果里，但我没有读，不能据此下结论。",
+          "text": "- [Uncertain] Venue and time: the official website gives Great Hall, 19:30, while the talk listing gives Concert Chamber, 18:45. These do not conflict—talk and concert can be in different halls—but I have not independently verified the talk information on the webpage.[1][14]\n- [Uncertain] The NZ Herald review summary says “4 October 2026”, while the concert was on 1 October. This may be the review’s publication date or an error in the summary I read. Please check the original.[2]\n- [Fact] An edition of Grieg’s complete incidental music was printed the year after his death (1908). It claimed to be complete but lacked several numbers; a definitive score came only in 1988.[8]\n- [Uncertain] Grieg quotations including “most unmusical of all subjects” and “cow-pies” come from a secondary article; original letters have not been checked.[8]\n- [Uncertain] Haydn 97’s premiere date is 3 or 4 May: the source itself says “or possibly”.[6]\n- [Uncertain] The first recording of Shostakovich’s concerto: The Glasshouse says it was made two days after Rostropovich had learned the score; the Boston Symphony’s note places it during the American visit of November 1959. The two do not agree, and I have not checked recording data.[3][4]\n- [Uncertain] I read no reliable sources on the background around 1959 (contemporary works and political environment), so this is omitted from the main discussion.\n- [Uncertain] I found no information on Steffens’s experience with these works or Kobekina’s Shostakovich recordings. A Sydney Symphony page appeared in search results, but I did not read it and cannot draw conclusions from it."
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "4c4086f25dd3c7e4556f0c3c787ce470bde41d7c1319244e7ae1650b7226fe39",
+          "source": "1. Auckland Philharmonia — Haydn & Shostakovich — https://aucklandphil.nz/concert/haydn-shostakovich/ — 演出方官网，演出事实一手来源；节目介绍是宣传文字。\n2. NZ Herald, William Dart — Anastasia Kobekina shines in Shostakovich concerto — https://www.nzherald.co.nz/entertainment/anastasia-kobekina-shines-in-shostakovich-concerto-william-dart/4BKUXTXK3VAHBDM5GIZIOKF5QY/ — 当地报纸评论，一位评论者的意见；日期待核实。\n3. Boston Symphony Orchestra, Harlow Robinson — Shostakovich Cello Concerto No. 1 — https://www.bso.org/works/cello-concerto-no-1 — 乐团的作品介绍，作者署名，较可靠。\n4. The Glasshouse ICM — Shostakovich and his Cello Concerto No.1 — https://theglasshouseicm.org/shostakovich-cello/ — 音乐机构的介绍文，中等可靠；我只读到摘要。\n5. Auckland Philharmonia, Robert Johnson (2026) — Haydn & Shostakovich, Programme Notes — https://aucklandphil.nz/wp-content/uploads/AP_Q4_2026_Single_Concert_Programmes_CS4_HaydnShostakovich.pdf — 这一场的节目单，作者署名，较可靠。\n6. Hyperion Records, Richard Wigmore (2009) — Haydn Symphony No 97 programme note — https://www.hyperion-records.co.uk/dw.asp?dc=W12190_311702 — 唱片公司节目说明，作者署名，较可靠。\n7. Los Angeles Philharmonic / Hollywood Bowl, John Henken — Peer Gynt, Suite No. 1, Op. 46 — https://www.hollywoodbowl.com/musicdb/pieces/2684/peer-gynt-suite-no-1-op-46 — 乐团的作品介绍，作者署名，较可靠；Grieg 书信是英译。\n8. classical-music.com — Peer Gynt: a guide to Edvard Grieg's popular masterpiece — https://www.classical-music.com/features/works/peer-gynt — 音乐杂志文章，含 Grieg 引文，但未核对原件。\n9. Seen and Heard International — An exciting Prom with Anastasia Kobekina and Delyana Lazarova — https://seenandheard-international.com/2025/09/an-exciting-prom-with-anastasia-kobekina-and-delyana-lazarova/ — 专业乐评，一位评论者的意见；含 Proms 节目册采访引语。\n10. Salzburg Festival — Anastasia Kobekina — https://www.salzburgerfestspiele.at/en/a/anastasia-kobekina — 音乐节的艺术家简介（2026 年 12 月版），履历用途可靠，偏宣传。\n11. Bachtrack — Attuned to the times: Anastasia Kobekina in Prague — https://bachtrack.com/interview-anastasia-kobekina-czech-philharmonic-dessner-april-2026 — 专业媒体采访；与本场曲目关系不大。\n12. Auckland Philharmonia — Karl-Heinz Steffens — https://aucklandphil.nz/musician/karl-heinz-steffens-2/ — 演出方的艺术家简介，履历用途可靠，偏宣传。\n13. RNZ Concert — Karl-Heinz Steffens: from clarinet to conducting — https://www.rnz.co.nz/concert/programmes/three-to-seven/audio/2018980312/karl-heinz-steffens-from-clarinet-to-conducting — 公共广播采访页，我只读到页面文字摘要，没有听音频。\n14. 演前讲座信息（Dr Gregory Camp，18:45，Concert Chamber）— 来自 Auckland Phil 的 Pre-concert talks 页面的预告；写这份资料时没有逐条核对该页面。\n15. Concert Talent — Anastasia Kobekina — https://concert-talent.com/en/anastasia-kobekina/ — 经纪公司简介，履历用途可靠，偏宣传。\n16. LSO Live, Lindsay Kemp — Haydn Symphonies Nos 92, 93 & 97–99 (LSO0702), booklet — https://stor.imslp.org/naxos/booklets/booklet-LSO0702D.pdf — 唱片说明，作者署名，较可靠。",
+          "text": "1. Auckland Philharmonia — Haydn & Shostakovich — https://aucklandphil.nz/concert/haydn-shostakovich/ — Presenter’s official website, a primary source for concert facts; programme descriptions are promotional.\n2. NZ Herald, William Dart — Anastasia Kobekina shines in Shostakovich concerto — https://www.nzherald.co.nz/entertainment/anastasia-kobekina-shines-in-shostakovich-concerto-william-dart/4BKUXTXK3VAHBDM5GIZIOKF5QY/ — Local newspaper review, one critic’s opinion; date needs checking.\n3. Boston Symphony Orchestra, Harlow Robinson — Shostakovich Cello Concerto No. 1 — https://www.bso.org/works/cello-concerto-no-1 — Signed orchestra programme note, relatively reliable.\n4. The Glasshouse ICM — Shostakovich and his Cello Concerto No.1 — https://theglasshouseicm.org/shostakovich-cello/ — Music institution’s introductory article, moderately reliable; I read only the summary.\n5. Auckland Philharmonia, Robert Johnson (2026) — Haydn & Shostakovich, Programme Notes — https://aucklandphil.nz/wp-content/uploads/AP_Q4_2026_Single_Concert_Programmes_CS4_HaydnShostakovich.pdf — Signed programme for this concert, relatively reliable.\n6. Hyperion Records, Richard Wigmore (2009) — Haydn Symphony No 97 programme note — https://www.hyperion-records.co.uk/dw.asp?dc=W12190_311702 — Signed record-label programme note, relatively reliable.\n7. Los Angeles Philharmonic / Hollywood Bowl, John Henken — Peer Gynt, Suite No. 1, Op. 46 — https://www.hollywoodbowl.com/musicdb/pieces/2684/peer-gynt-suite-no-1-op-46 — Signed orchestra programme note, relatively reliable; Grieg’s letters are in translation.\n8. classical-music.com — Peer Gynt: a guide to Edvard Grieg’s popular masterpiece — https://www.classical-music.com/features/works/peer-gynt — Music magazine article containing Grieg quotations, not checked against originals.\n9. Seen and Heard International — An exciting Prom with Anastasia Kobekina and Delyana Lazarova — https://seenandheard-international.com/2025/09/an-exciting-prom-with-anastasia-kobekina-and-delyana-lazarova/ — Specialist review, one critic’s opinion; includes a quotation from a Proms programme interview.\n10. Salzburg Festival — Anastasia Kobekina — https://www.salzburgerfestspiele.at/en/a/anastasia-kobekina — Festival artist biography (December 2026), reliable for biographical use, promotional in tone.\n11. Bachtrack — Attuned to the times: Anastasia Kobekina in Prague — https://bachtrack.com/interview-anastasia-kobekina-czech-philharmonic-dessner-april-2026 — Specialist media interview, of limited relevance to this programme.\n12. Auckland Philharmonia — Karl-Heinz Steffens — https://aucklandphil.nz/musician/karl-heinz-steffens-2/ — Presenter’s artist biography, reliable for biographical use, promotional in tone.\n13. RNZ Concert — Karl-Heinz Steffens: from clarinet to conducting — https://www.rnz.co.nz/concert/programmes/three-to-seven/audio/2018980312/karl-heinz-steffens-from-clarinet-to-conducting — Public-broadcast interview page; I read only its text summary and did not hear the audio.\n14. Pre-concert talk information (Dr Gregory Camp, 18:45, Concert Chamber) — From the listing on Auckland Phil’s Pre-concert talks page; that page was not checked line by line when these notes were written.\n15. Concert Talent — Anastasia Kobekina — https://concert-talent.com/en/anastasia-kobekina/ — Agency biography, reliable for biographical use, promotional in tone.\n16. LSO Live, Lindsay Kemp — Haydn Symphonies Nos 92, 93 & 97–99 (LSO0702), booklet — https://stor.imslp.org/naxos/booklets/booklet-LSO0702D.pdf — Signed recording notes, relatively reliable."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "f33a22bfdbbeb442041c02a052e2fd827ac324ece98e4b59ff2c7f89414def03",
+      "origin": "adopted_legacy_pair"
+    },
+    "listening-guide.md": {
+      "source_sha256": "4e190740b481a101e66221bc264c6fb53e33382394a55bb1327a153b3b1de99b",
+      "blocks": [
+        {
+          "source_sha256": "36a78d2ccd2f3e27ee6a0dfc653dd9b04ce71d9ad3593bd0078f9fdaaa9ec71d",
+          "source": "## 1. 爱德华·格里格 — 《培尔·金特》第一组曲",
+          "text": "## 1. Edvard Grieg — Peer Gynt Suite No. 1"
+        },
+        {
+          "source_sha256": "93ec2eb7c9dfd9a86f758d00365d570a9baaba2bf1e8b8baf1b7e9534e54f9b5",
+          "source": "这张由拿索斯（Naxos）于2007年发行的唱片，由比亚特·恩格塞特指挥马尔默交响乐团演奏。[1]",
+          "text": "Bjarte Engeset conducts the Malmö Symphony Orchestra in this 2007 Naxos release. [1]"
+        },
+        {
+          "source_sha256": "c402be95e90ca76e139f59a5e1c81b47518d47dfcb571471105059e6f4996271",
+          "source": "这些录音是为2026年10月1日的*海顿与肖斯塔科维奇*音乐会挑选的，供演出前聆听。",
+          "text": "The recordings were selected for pre-concert listening ahead of *Haydn & Shostakovich* on 1 October 2026."
+        },
+        {
+          "source_sha256": "b2589364f7bef222c3f94d3c2995c8e4a63adbceb3612a24dccf3d091237449a",
+          "source": "- **第1轨 · 0:00** *《晨景》*以长笛轻柔摇曳的旋律开场。留意双簧管如何用同一支曲调回应，它略带簧片质感的音色为乐句染上了不同的色彩。[2]\n- **第1轨 · 约1:10** 弦乐以饱满得多的音响接过旋律。留意熟悉的曲调下方，和声如何变换，音乐的力度如何逐渐增强，仿佛阳光铺展在大地上。[2][3]\n- **第2轨 · 0:00** *《奥塞之死》*以加装弱音器的弦乐独自奏响。听听小提琴下方低声部沉稳有度的步伐，以及整个弦乐组如何一同呼吸。[3]\n- **第2轨 · 约2:45** 音乐从高潮回落时，跟着那些下行的乐句往下听。每一句似乎都比上一句又少了一点力气，直到声音几乎消失。[3]\n- **第3轨 · 0:00** *《安尼特拉之舞》*以弦乐持续奏响的和弦和三角铁细腻闪烁的声音开场。小提琴奏出优雅而略带挑逗的旋律，下方的弦乐拨奏确立了三拍子的舞蹈节奏。[4]\n- **第3轨 · 约1:45** 留意弦乐弓奏与拨奏之间的呼应。短促干脆的伴奏，让旋律中细微的滑音、装饰音和走向的变化格外鲜明。[4]\n- **第4轨 · 0:00** *《在山魔王的宫殿里》*从乐队的低音区开始。大管和低音弦乐奏出一支蹑手蹑脚的曲调，音符短促、间隔均匀，让人很容易记住。[3]\n- **第4轨 · 约1:20** 跟着同一支曲调，听它如何攀向更高的音区。格里格逐渐加快速度、增强音量，让越来越多的乐器加入，把起初小心翼翼的行进变成了一场不顾一切的追逐。[3]\n- **第4轨 · 约2:15** 留意打击乐如何穿透飞速疾驰的乐队声响。反复出现的曲调最终分解成一连串强有力的和弦，并以接连爆发的重音收尾。[3]",
+          "text": "- **Track 1 · 0:00** *Morning Mood* opens with a gently lilting flute melody. Listen for the oboe answering with the same tune, its slightly reedy sound changing the colour of the phrase. [2]\n- **Track 1 · approx. 1:10** The strings take up the melody in a much fuller sound. Follow the rising intensity as the harmony shifts beneath the familiar tune, like sunlight spreading across a landscape. [2][3]\n- **Track 2 · 0:00** *The Death of Ase* begins with muted strings alone. Listen to the measured tread of the lower parts beneath the violins and the way the entire string section breathes together. [3]\n- **Track 2 · approx. 2:45** As the music retreats from its climax, follow the descending phrases. Each seems to have a little less strength than the last, until the sound almost disappears. [3]\n- **Track 3 · 0:00** *Anitra's Dance* opens with a sustained string chord and the delicate shimmer of a triangle. Plucked strings establish the three-beat dance rhythm beneath a graceful, teasing violin melody. [4]\n- **Track 3 · approx. 1:45** Listen for the interplay between bowed and plucked strings. The short, dry accompaniment makes the little slides, ornaments and changes of direction in the melody particularly conspicuous. [4]\n- **Track 4 · 0:00** *In the Hall of the Mountain King* begins deep in the orchestra. Bassoons and low strings introduce a creeping tune whose short, evenly spaced notes make it easy to remember. [3]\n- **Track 4 · approx. 1:20** Follow the same tune as it climbs into higher registers. Grieg increases the speed, volume and number of instruments, turning an initially cautious march into a headlong chase. [3]\n- **Track 4 · approx. 2:15** Listen for the percussion cutting across the racing orchestra. The repeated tune finally breaks apart into emphatic chords and a succession of explosive final accents. [3]"
+        },
+        {
+          "source_sha256": "0a58005b84f525486f98114dc94f4b6067545aeb87b540dc97d803b806f5dd4b",
+          "source": "## 2. 德米特里·肖斯塔科维奇 — 降E大调第一大提琴协奏曲，作品107",
+          "text": "## 2. Dmitri Shostakovich — Cello Concerto No. 1 in E-flat major, Op. 107"
+        },
+        {
+          "source_sha256": "8ea30ecf5b2b6f1ae5eac40751b1f90db97b25a357862177886da92ad011d1b9",
+          "source": "这张由索尼（CBS）于1960年发行的唱片，由姆斯季斯拉夫·罗斯特罗波维奇担任大提琴独奏，尤金·奥曼迪指挥费城管弦乐团协奏。[5]",
+          "text": "Mstislav Rostropovich plays the solo cello with Eugene Ormandy conducting the Philadelphia Orchestra in this 1960 Sony (CBS) release. [5]"
+        },
+        {
+          "source_sha256": "fb6e3a4339b8860171a4882503c021752b7472f7e5ac9ffc0e70239ea354781a",
+          "source": "- **第1轨 · 0:00** 大提琴一上来就奏出一个由四个音组成的音型。记住它的节奏和棱角分明的轮廓。这个小小的音乐问句会在整部协奏曲中不断浮现。[6]\n- **第1轨 · 约2:10** 留意一个与前面形成对比的乐思，它由反复出现的下行三度和一段半音下行构成。大提琴越来越执拗地重复着，给这段进行曲带来一种令人不安、近乎机械的推进力。[6]\n- **第1轨 · 约5:00** 试着辨认出圆号的声音，它是乐队中唯一的铜管乐器。圆号接过音乐的话头，大提琴则围绕它织出越来越繁复的音型。[6]\n- **第2轨 · 0:00** *中板*以庄严的弦乐开场。一支圆号独自浮现，奏出悠长而哀伤的旋律，随后由大提琴接过。经历了第一乐章一刻不停的推进，留意这里的乐句之间留下了多大的空间。[6]\n- **第2轨 · 约3:30** 跟着大提琴绵延如歌的旋律和单簧管的回应往下听。留意加装弱音器的小提琴奏出自己那支萦绕不去的旋律时，音色发生了怎样的变化。[7]\n- **第2轨 · 约7:15** 音乐逐渐积蓄力量，乐队气势磅礴地重现开头的音乐素材。听听一支起初听来私密而克制的旋律，如何变得几乎令人难以招架。[6]\n- **第2轨 · 约9:10** 大提琴升入高音区，奏出泛音，声音纤弱，宛如长笛。在它身后，钢片琴添上点点钟声般的音符。试着在两件乐器的音色交融时分辨出彼此的声音。[7]\n- **第3轨 · 0:00** *华彩乐段*紧接着上一乐章开始，中间没有停顿。乐队静默下来，罗斯特罗波维奇重拾慢乐章的音乐素材，以绵长的弓奏乐句与拨奏的单音、和弦交替呈现。[6][7]\n- **第3轨 · 约3:40** 留意第一乐章的片段如何再度出现。大提琴逐渐缩短各个乐句之间的间隔，不断加速，直到这段独奏将乐队推入终乐章。[6]\n- **第4轨 · 0:00** *活跃的快板*在乐队锐利的起奏声中迸发而出。留意高音木管乐器尖锐嘹亮的声音，如何与大提琴快速、重音鲜明的演奏形成对照。[7]\n- **第4轨 · 约3:25** 圆号带回了全曲开头的四音音型。跟着它在高音管乐声部和独奏大提琴之间穿行，听第一乐章与终乐章如何碰撞，最后在定音鼓果断有力的敲击声中结束。[6][7]",
+          "text": "- **Track 1 · 0:00** The cello launches straight into a four-note figure. Remember its rhythm and angular outline. This little musical question will keep resurfacing throughout the concerto. [6]\n- **Track 1 · approx. 2:10** Listen for a contrasting idea built from repeated falling thirds and a chromatic descent. The cello's increasingly insistent repetitions give the march an unnerving, almost mechanical momentum. [6]\n- **Track 1 · approx. 5:00** Pick out the French horn, the orchestra's only brass instrument. It takes up the musical argument while the cello spins increasingly elaborate figures around it. [6]\n- **Track 2 · 0:00** The *Moderato* opens with solemn strings. A solitary horn emerges with a long, mournful melody before the cello takes over. Notice how much space there is between phrases after the relentless first movement. [6]\n- **Track 2 · approx. 3:30** Follow the cello's sustained singing line and the clarinet's replies. Listen for the change of colour when muted violins introduce their own haunting melody. [7]\n- **Track 2 · approx. 7:15** The music gathers force towards a powerful orchestral return of the opening material. Listen to how a melody that sounded private and restrained at first becomes almost overwhelming. [6]\n- **Track 2 · approx. 9:10** The cello rises into harmonics, producing a fragile, flute-like sound. Behind it, the celesta adds tiny bell-like notes. Try distinguishing the two instruments as their colours blend. [7]\n- **Track 3 · 0:00** The *Cadenza* continues without a break. With the orchestra silent, Rostropovich revisits the slow movement's material, alternating sustained bowed phrases with plucked notes and chords. [6][7]\n- **Track 3 · approx. 3:40** Listen for fragments of the first movement returning. The cello gradually compresses the space between gestures, gathering speed until the solo passage propels the orchestra into the finale. [6]\n- **Track 4 · 0:00** The *Allegro con moto* bursts in with sharp orchestral attacks. Listen for the piercing upper woodwinds against the cello's rapid, strongly accented playing. [7]\n- **Track 4 · approx. 3:25** The horn brings back the four-note figure from the very beginning. Follow it through the high winds and solo cello as the opening movement and finale collide, ending in decisive blows from the timpani. [6][7]"
+        },
+        {
+          "source_sha256": "a59038e8e4eee24577cb094da1c8ec634e55b3b5d294348580dc421609f71dcd",
+          "source": "## 3. 约瑟夫·海顿 — C大调第97交响曲，Hob. I:97（伦敦交响曲，1792年）",
+          "text": "## 3. Joseph Haydn — Symphony No. 97 in C major, Hob. I:97 (London symphony, 1792)"
+        },
+        {
+          "source_sha256": "efce26cc4270cfdfc301c0a62ce96b605c0d3314e9da562b84e66cc5da1df898",
+          "source": "这张由MDG于2007年发行的唱片，由亚当·费舍尔指挥奥匈海顿管弦乐团演奏。[8][9]",
+          "text": "Ádám Fischer conducts the Austro-Hungarian Haydn Orchestra in this 2007 MDG release. [8][9]"
+        },
+        {
+          "source_sha256": "29d722c2904faf2f32b4dd874650da9d8adf471c696fb5add047c6ef7f9036f7",
+          "source": "- **第1轨 · 0:00** 缓慢的*柔板*引子以庄重的姿态开场，随后出人意料地变得细腻起来。记住那些较为轻柔的旋律乐句，海顿会在乐章接近尾声时再次唤起它们。[10]\n- **第1轨 · 约1:00** *活板*在乐队辉煌的号角声中到来，这段号角式乐句由C大调和弦的各音构成。听听富有弹性的三拍子律动，以及随后出现的、更加轻盈摇曳的第二主题。[10]\n- **第1轨 · 约4:20** 留意这段号角式乐句如何进入陌生的和声领域。海顿让这个乐思先后经过降E大调和D大调，将它的片段在不同乐器之间传递。[10]\n- **第1轨 · 约7:05** 乐章接近尾声时，留意慢引子的回响。先前音乐素材的重现，让乐曲中一直洋溢着的自信短暂地动摇了。[10]\n- **第2轨 · 0:00** *柔板，但不过分缓慢*以F大调开始。弦乐奏出一个从容而如歌的主题，木管和圆号在乐句间加以点缀。听接下来的变奏时，记住这个主题的轮廓。[10]\n- **第2轨 · 约1:45** 留意第一小提琴如何用流动的三连音装饰旋律。即使表层的音符变得更加密集，仍能辨认出原有的乐句结构。[10]\n- **第2轨 · 约3:10** 转入F小调后，熟悉的主题蒙上了一层暗色。听听在音乐轮廓依然清晰可辨的同时，它的性格发生了多大的变化。[10]\n- **第2轨 · 约4:40** 留意小提琴发出的一种格外单薄、带有鼻音的声音。海顿要求小提琴手采用*近琴马奏法*，在靠近琴马的位置运弓，让琴弦的高次泛音更加突出。[8][10]\n- **第3轨 · 0:00** *小步舞曲*在三拍的轻重分配上玩起了花样。留意乐队强有力的陈述与轻得多的回应之间突如其来的反差。[10]\n- **第3轨 · 约1:30** 在中间的三声中部，跟着第一小提琴进入异乎寻常的高音区。它们的声音明亮而突出，让舞曲显得更加轻盈，随后开头的小步舞曲再度响起。[10]\n- **第4轨 · 0:00** *极急板*以惊人的速度起步。试着先抓住开头曲调的轮廓，随后，快速的弦乐音型和乐队不时的插入就会开始把它拉向不同的方向。[10][11]\n- **第4轨 · 约3:35** 留意开头的乐思如何穿过繁忙的织体，再次浮现。海顿巧妙地利用了听众对熟悉旋律回归的期待，通过突然改变重音和乐队音色，让人始终猜不到音乐将如何收尾。[10][11]",
+          "text": "- **Track 1 · 0:00** The slow *Adagio* introduction opens ceremonially, then becomes unexpectedly delicate. Remember the quieter melodic phrases, which Haydn will recall near the end of the movement. [10]\n- **Track 1 · approx. 1:00** The *Vivace* arrives with a brilliant orchestral fanfare built from the notes of a C major chord. Listen to the buoyant three-beat pulse and the more lilting second theme that follows. [10]\n- **Track 1 · approx. 4:20** Listen for the fanfare travelling through unfamiliar harmonic territory. Haydn moves the idea through E-flat major and D major, passing its fragments between instruments. [10]\n- **Track 1 · approx. 7:05** As the movement approaches its conclusion, listen for echoes of the slow introduction. The return of that earlier material momentarily unsettles the prevailing confidence of the music. [10]\n- **Track 2 · 0:00** The *Adagio ma non troppo* begins in F major. The strings introduce a poised, songlike theme, with woodwinds and horns punctuating its phrases. Keep its outline in mind through the variations. [10]\n- **Track 2 · approx. 1:45** Listen for the first violins decorating the melody with flowing triplets. The underlying phrase structure remains recognisable even as the surface becomes busier. [10]\n- **Track 2 · approx. 3:10** The shift into F minor darkens the familiar theme. Listen to how much its character changes while the shape of the music remains recognisable. [10]\n- **Track 2 · approx. 4:40** Listen for a distinctly thin, nasal sound from the violins. Haydn asks them to play *sul ponticello*, close to the bridge, bringing out the higher overtones of the strings. [8][10]\n- **Track 3 · 0:00** The *Menuetto* plays with the weight of its three beats. Listen for sudden contrasts between forceful orchestral statements and much quieter replies. [10]\n- **Track 3 · approx. 1:30** In the central Trio, follow the first violins into their unusually high register. Their bright, exposed sound gives the dance a lighter character before the opening minuet returns. [10]\n- **Track 4 · 0:00** The *Presto assai* sets off at a tremendous pace. Try to catch the shape of the opening tune before the rapid string writing and orchestral interruptions start pulling it in different directions. [10][11]\n- **Track 4 · approx. 3:35** Listen for the opening ideas finding their way back through the bustling texture. Haydn plays with the expectation of a familiar return, using abrupt changes of emphasis and orchestral colour to keep the ending unpredictable. [10][11]"
+        },
+        {
+          "source_sha256": "d3139efa9eb212e63b381f2922926497f514c50740b039c38ed19596a27e06f3",
+          "source": "## 参考来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "49223732d9efb84deab9a9e0387572abcccd5f72ade2176e93478853f1da9f42",
+          "source": "[1] [拿索斯 — 格里格：管弦乐作品第4卷，《培尔·金特》组曲／管弦乐伴奏歌曲，8.570236](https://www.naxos.com/CatalogueDetail/?id=8.570236)",
+          "text": "[1] [Naxos – Grieg: Orchestral Music, Vol. 4, Peer Gynt Suites / Orchestral Songs, 8.570236](https://www.naxos.com/CatalogueDetail/?id=8.570236)"
+        },
+        {
+          "source_sha256": "0b578f998f524df2b7e2084bcb317026e0792b73f6d9fa14c8669671b0b65de1",
+          "source": "[2] [魁北克交响乐团 — 格里格：《培尔·金特》第一组曲](https://lagaleriesymphonique.osq.org/en/listen/peer-gynt-suite-n0-1-opus-46/)",
+          "text": "[2] [Orchestre symphonique de Québec – Grieg: Peer Gynt, Suite No. 1](https://lagaleriesymphonique.osq.org/en/listen/peer-gynt-suite-n0-1-opus-46/)"
+        },
+        {
+          "source_sha256": "19586e27b8f6221918393c4c6c96128c4e4ede3e6e0d5985c22a76c8a238c6bd",
+          "source": "[3] [格里格：《培尔·金特》第一组曲，作品46 — 管弦乐总谱，IMSLP](https://imslp.org/wiki/Peer_Gynt_Suite_No.1%2C_Op.46_%28Grieg%2C_Edvard%29)",
+          "text": "[3] [Grieg: Peer Gynt Suite No. 1, Op. 46 – Orchestral scores, IMSLP](https://imslp.org/wiki/Peer_Gynt_Suite_No.1%2C_Op.46_%28Grieg%2C_Edvard%29)"
+        },
+        {
+          "source_sha256": "ac990232139e15f2c518ac4e35dd2fd670f858e03a1046eadd77adb45e4aa0e4",
+          "source": "[4] [WJEC — 格里格：《安尼特拉之舞》，音乐分析](https://resource.download.wjec.co.uk/vtc/2019-20/WJEC19-20_1-11/pdf/wjec-grieg-notes.pdf)",
+          "text": "[4] [WJEC – Grieg: Anitra's Dance, musical analysis](https://resource.download.wjec.co.uk/vtc/2019-20/WJEC19-20_1-11/pdf/wjec-grieg-notes.pdf)"
+        },
+        {
+          "source_sha256": "ef17cce0be24bb11093dfb2c5a1c06b95d17047f6fc6cd87697bf41ee9e54fd1",
+          "source": "[5] [Apple Music 古典乐 — 肖斯塔科维奇：第一大提琴协奏曲，罗斯特罗波维奇与奥曼迪，1960年](https://classical.music.apple.com/us/recording/dmitry-shostakovich-1906-pp165-431655953)",
+          "text": "[5] [Apple Music Classical – Shostakovich: Cello Concerto No. 1, Rostropovich and Ormandy, 1960](https://classical.music.apple.com/us/recording/dmitry-shostakovich-1906-pp165-431655953)"
+        },
+        {
+          "source_sha256": "609a2f139521895f56ed5b78fcd2a7af6eea3f5c076c17e849c8525cac73a758",
+          "source": "[6] [红杉交响乐团 — 肖斯塔科维奇：第一大提琴协奏曲，曲目解说](https://redwoodsymphony.org/piece/cello-concerto-no-1-shostakovich/)",
+          "text": "[6] [Redwood Symphony – Shostakovich: Cello Concerto No. 1, programme notes](https://redwoodsymphony.org/piece/cello-concerto-no-1-shostakovich/)"
+        },
+        {
+          "source_sha256": "0e0fa20539ca86638576b353cb3b0001707da43d617c10747ae94701aa9e5558",
+          "source": "[7] [洛杉矶爱乐乐团 — 肖斯塔科维奇：第一大提琴协奏曲，赫伯特·格拉斯撰写的曲目解说](https://www.laphil.com/works/cello-concerto-no-1-shostakovich)",
+          "text": "[7] [Los Angeles Philharmonic – Shostakovich: Cello Concerto No. 1, notes by Herbert Glass](https://www.laphil.com/works/cello-concerto-no-1-shostakovich)"
+        },
+        {
+          "source_sha256": "9e33e26df7efb19d9a32b11256d7b2660a4395e6815f6dd5671fc954f06062c7",
+          "source": "[8] [Presto Music — 海顿：第97及第102交响曲，MDG 9011452](https://www.prestomusic.com/classical/products/7959579--haydn-symphonies-nos-97-102)",
+          "text": "[8] [Presto Music – Haydn: Symphonies Nos. 97 & 102, MDG 9011452](https://www.prestomusic.com/classical/products/7959579--haydn-symphonies-nos-97-102)"
+        },
+        {
+          "source_sha256": "ec7fe811ac0d2f24276bc63bfef2f34fa624054e9659aad6664286ac53b1e713",
+          "source": "[9] [Apple Music 古典乐 — 海顿：第97交响曲，亚当·费舍尔，2007年](https://classical.music.apple.com/us/recording/joseph-haydn-1732-pp135-572286271)",
+          "text": "[9] [Apple Music Classical – Haydn: Symphony No. 97, Ádám Fischer, 2007](https://classical.music.apple.com/us/recording/joseph-haydn-1732-pp135-572286271)"
+        },
+        {
+          "source_sha256": "06874d306e7e327f9c3d7284497991c9ed847fe8735c60b232edd432186ba42a",
+          "source": "[10] [拿索斯 — 海顿：晚期交响曲第2卷，唱片册中的第97交响曲解说](https://eclassical.textalk.se/shop/17115/art65/5106965-51ccba-0747313451777_02.pdf)",
+          "text": "[10] [Naxos – Haydn: Late Symphonies, Vol. 2, booklet notes on Symphony No. 97](https://eclassical.textalk.se/shop/17115/art65/5106965-51ccba-0747313451777_02.pdf)"
+        },
+        {
+          "source_sha256": "8299af29f20606f5cbd5efef913d206fd4b07e9a7416a89948870426ec3fa601",
+          "source": "[11] [海顿：第97交响曲终乐章 — 管弦乐总谱，计算机辅助人文研究中心](https://s9.imslp.org/files/imglnks/usimg/c/ce/IMSLP28950-PMLP61608-haydn-sym-097-mvmt4-ccarh.pdf)",
+          "text": "[11] [Haydn: Symphony No. 97, Finale – Orchestral score, Center for Computer Assisted Research in the Humanities](https://s9.imslp.org/files/imglnks/usimg/c/ce/IMSLP28950-PMLP61608-haydn-sym-097-mvmt4-ccarh.pdf)"
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "ecce4aced6d00973d6ac1afeae9ac6f01063140c8dc9439ac10ad29a909ac15e",
+      "origin": "authored_from_english_sources"
+    },
+    "selection.md": {
+      "source_sha256": "b9aa858cbdea199ff038322c98d6fa3014b889ac60c92c042604c111402aea5a",
+      "blocks": [
+        {
+          "source_sha256": "ff94f9cab3437219002db67518a92593c5b36f5c5fbedcf9643f0df7e43c96a8",
+          "source": "听比亚特·恩格塞特指挥马尔默交响乐团录制的格里格《*培尔·金特第一组曲*》，一大乐趣就是发现，熟悉的曲调底下竟藏着这么多调皮的小花样。听《阿尼特拉之舞》时，先听几小节弦乐的拨奏，再把注意力转回旋律上。正如斯蒂芬·弗朗西斯·瓦斯塔指出的，弦乐的音符每三小节一组，旋律却以四小节为一个乐句展开。两者走着走着就又错开了。恩格塞特让人听得格外分明，节奏上这点小小的拉扯，如何让舞曲摇曳生姿。正是这份对张力如何逐渐积聚的敏锐听觉，让他为拿索斯录制的版本比奥勒·克里斯蒂安·鲁德的版本略胜一筹。有时，情感的幅度稍显有限，比如《奥塞之死》传达的是静静的认命，而有些听众或许期待的是铺天盖地的悲痛。但到了《在山魔王的宫殿里》结尾，整个乐团已然火力全开，而正如戴维·赫维茨所说，在这一片狂乱之中，你依然能循着旋律一路听下去。",
+          "text": "One pleasure of Bjarte Engeset’s recording of Grieg’s *Peer Gynt Suite No. 1* with the Malmö Symphony Orchestra is discovering how much mischief goes on beneath a familiar tune. In “Anitra’s Dance,” listen to the plucked strings for a few bars, then turn your attention back to the melody. As Stephen Francis Vasta points out, the strings group their notes in three-bar patterns while the tune unfolds in four-bar phrases. The two keep slipping out of step. Engeset makes it particularly easy to hear how that little rhythmic tug gives the dance its sway. It’s this ear for the way tension builds that gives his Naxos recording the edge over Ole Kristian Ruud’s. The emotional scale is sometimes modest, with “Åse’s Death” conveying quiet resignation where some listeners might want overwhelming grief. But by the end of “In the Hall of the Mountain King,” the orchestra is in full cry, and, as David Hurwitz observes, you can still follow the tune through all the frenzy."
+        },
+        {
+          "source_sha256": "603e07369035547a2f85138f36b42fe51f02ae46f5f1932b63dc669aa0f3f39f",
+          "source": "在肖斯塔科维奇的《第一大提琴协奏曲》里，占据主导地位的是一个短得多的音乐动机。先听姆斯季斯拉夫·罗斯特罗波维奇开篇拉出的四个音，再听乐团应答时，他如何执着地一遍遍强调这四个音。肖斯塔科维奇把这部协奏曲题献给了罗斯特罗波维奇，而这张由他与尤金·奥曼迪和费城交响乐团合作录制的唱片，迷人之处就在于能听到这位大提琴家如何雕琢一部后来成为他招牌曲目之一的作品。*《留声机》*杂志特别称赞了他在这张录音中演奏时那股炽烈的激情。现代录音或许能让你听到更为开阔的乐团音响，但听罗斯特罗波维奇在漫长的华彩段里独自一人竟也能带出如此强劲的推进力，别有一番令人振奋的滋味。",
+          "text": "A much shorter musical idea takes hold in Shostakovich’s First Cello Concerto. Listen to the four notes Mstislav Rostropovich plays at the outset, then hear how insistently he presses them home as the orchestra answers back. Shostakovich dedicated the concerto to Rostropovich, and the attraction of this recording with Eugene Ormandy and the Philadelphia Orchestra is hearing how the cellist shapes a work that became one of his signatures. *Gramophone* singles him out for the sheer fire of his playing here. A modern recording might give you a more spacious orchestral sound, but there’s a particular thrill in hearing how much momentum Rostropovich can generate even when he has the long cadenza entirely to himself."
+        },
+        {
+          "source_sha256": "e17c34f8d770bc9c9052fa6322549ffea4e57dea3bcfcd1acce1c7feed2e7a79",
+          "source": "海顿的《C大调第97号交响曲》选了亚当·费舍尔的版本，是出于实际考虑。在 Spotify 上，尼古拉斯·哈农库特指挥皇家音乐厅管弦乐团的另一个版本很难找到，而费舍尔的录音让人有机会在这个平台上熟悉这部交响曲。听费舍尔的版本，不妨从慢乐章入手。先听熟开头的曲调，再循着它听完一段段变奏，尤其留意弦乐的音色忽然变得尖细而坚韧、几乎透出金属质感的那一刻。听过格里格变幻的节奏和肖斯塔科维奇不依不饶的反复，再来听海顿展示，单凭音色的变化，就能让一个熟悉的乐句听起来多么出人意料。",
+          "text": "For Haydn’s Symphony No. 97 in C major, the choice of Ádám Fischer was a practical one. His recording offered a way to get to know the symphony on Spotify, where the alternative with Nikolaus Harnoncourt and the Royal Concertgebouw Orchestra proved elusive. A good place to start with Fischer is the slow movement. Get the opening tune in your ear, then follow it through the variations, listening especially for the moment when the strings take on a wiry, almost metallic edge. After Grieg’s shifting rhythms and Shostakovich’s relentless repetitions, here’s Haydn showing how surprising a familiar phrase can sound simply through a change of colour."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "e90768b5fea154803db8f951815b3595d77e53b8ff8c437d3fd2166199a5cd24",
+      "origin": "authored_from_english_sources"
+    }
+  }
+}

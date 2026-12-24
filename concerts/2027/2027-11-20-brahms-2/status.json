@@ -1,0 +1,32 @@
+{
+  "stages": {
+    "extract": {
+      "state": "done",
+      "at": "2026-10-14T21:04:05+00:00"
+    },
+    "recordings": {
+      "state": "done",
+      "at": "2026-10-15T12:47:41+00:00"
+    },
+    "spotify": {
+      "state": "done",
+      "at": "2026-10-15T12:47:51+00:00"
+    },
+    "research": {
+      "state": "done",
+      "at": "2026-10-15T12:52:59+00:00"
+    },
+    "guide": {
+      "state": "done",
+      "at": "2026-10-15T12:57:14+00:00"
+    },
+    "issue": {
+      "state": "skipped"
+    },
+    "english": {
+      "state": "done",
+      "at": "2026-10-15T20:52:40+00:00"
+    }
+  },
+  "notifications": {}
+}

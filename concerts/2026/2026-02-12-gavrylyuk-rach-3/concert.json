@@ -1,0 +1,52 @@
+{
+  "url": "https://aucklandphil.nz/concert/gavrylyuk-rach-3/",
+  "title": "Gavrylyuk & Rach 3",
+  "title_zh": "加夫里柳克与拉赫三",
+  "series": "The New Zealand Herald Premier Series",
+  "performances": [
+    {
+      "date": "2026-02-12",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "venue_zh": "奥克兰市政厅大礼堂"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Giordano Bellincampi",
+      "role": "Conductor",
+      "name_zh": "乔尔达诺·贝林坎皮",
+      "role_zh": "指挥"
+    },
+    {
+      "name": "Alexander Gavrylyuk",
+      "role": "Piano",
+      "name_zh": "亚历山大·加夫里柳克",
+      "role_zh": "钢琴"
+    }
+  ],
+  "program": [
+    {
+      "order": 1,
+      "composer": "Rachmaninov",
+      "work": "Piano Concerto No.3",
+      "composer_zh": "拉赫玛尼诺夫",
+      "work_zh": "第三钢琴协奏曲",
+      "version": "as_listed"
+    },
+    {
+      "order": 2,
+      "composer": "Zemlinsky",
+      "work": "The Mermaid",
+      "composer_zh": "策姆林斯基",
+      "work_zh": "小美人鱼",
+      "version": "as_listed"
+    }
+  ],
+  "pre_concert_talk": {
+    "time": "18:45",
+    "venue": "Supper Room",
+    "venue_zh": "宴会厅"
+  },
+  "source_note": "Programme from the APO concert page."
+}

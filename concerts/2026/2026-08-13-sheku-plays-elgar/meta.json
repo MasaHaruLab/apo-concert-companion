@@ -1,0 +1,22 @@
+{
+  "tagline_en": "From Ligeti’s tangled melodies through Elgar’s solitary cello to the sixteen swans that inspired Sibelius’s magnificent finale.",
+  "tagline_zh": "从利盖蒂交织的旋律，经由埃尔加孤独的大提琴，走向启发西贝柳斯写下壮丽终曲的十六只天鹅。",
+  "people": [
+    {
+      "name": "Elena Schwarz",
+      "bio_en": "Swiss-Australian conductor Elena Schwarz studied cello and musicology before turning to conducting in Geneva. She specialised in contemporary music with Arturo Tamayo in Lugano and won the Princess Astrid International Music Competition in Norway in 2014.",
+      "bio_zh": "瑞士裔澳大利亚指挥家埃琳娜·施瓦茨曾学习大提琴和音乐学，随后在日内瓦转攻指挥。她在卢加诺师从阿图罗·塔马约，专研当代音乐，并于2014年赢得挪威阿斯特丽德公主国际音乐比赛冠军。"
+    },
+    {
+      "name": "Sheku Kanneh-Mason",
+      "bio_en": "British cellist Sheku Kanneh-Mason won the BBC Young Musician competition in 2016. At twenty, he recorded Elgar’s Cello Concerto with Sir Simon Rattle and the London Symphony Orchestra at Abbey Road Studios. His album Elgar reached number eight on the UK Official Albums Chart in 2020.",
+      "bio_zh": "英国大提琴家谢库·坎内-梅森于2016年赢得英国广播公司青年音乐家大赛冠军。二十岁时，他在艾比路录音室与西蒙·拉特尔爵士及伦敦交响乐团合作录制了埃尔加的《大提琴协奏曲》。他的专辑《埃尔加》于2020年登上英国官方专辑排行榜第八名。"
+    },
+    {
+      "name": "Robert Johnson",
+      "bio_en": "Robert Johnson has served as the Auckland Philharmonia’s orchestral librarian. He presents the pre-concert talk for Sheku Plays Elgar at 6.45pm on 13 August 2026 in the Concert Chamber.",
+      "bio_zh": "罗伯特·约翰逊曾担任奥克兰爱乐乐团的乐谱管理员。他将于2026年8月13日晚6点45分在市政厅室内音乐厅主讲《谢库演奏埃尔加》的演前讲座。"
+    }
+  ],
+  "canonical_language": "en"
+}

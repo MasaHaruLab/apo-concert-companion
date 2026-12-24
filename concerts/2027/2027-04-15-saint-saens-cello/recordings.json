@@ -1,0 +1,1092 @@
+{
+  "researched_at": "2026-10-14T11:20:48+00:00",
+  "program_hash": "3ff0430ae30fcbdc",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "Gao Ping（高平）",
+        "work": "The Mountain",
+        "version": "以作曲家改编的完整管弦乐版为核查对象；2027年音乐会页面未注明具体版本、修订或删节。",
+        "movements": [],
+        "structure": {
+          "kind": "unknown",
+          "source": null,
+          "note": "未找到明确确认连续形式或提供完整分段目录的来源；空列表表示分段资料未核实，不表示已确认连续形式。"
+        },
+        "typical_duration_min": [
+          null,
+          null
+        ],
+        "duration_reference": {
+          "duration_min": 12.6667,
+          "source": {
+            "title": "Gao Ping — SOUNZ作品目录：The Mountain，for orchestra，12m 40s",
+            "url": "https://sounz.org.nz/contributors/1687"
+          },
+          "note": "这是目录标示的单一时长，不能据此建立完整演出的常见时长范围。"
+        },
+        "version_notes": [
+          "作品先有2004年双钢琴原版，之后由作曲家配器为管弦乐作品；两种编制须分别识别。",
+          "Naxos 9.70186收录的是双钢琴版，厂牌标示11分55秒，不能将其当作管弦乐录音。",
+          "Questioning the Mountain／Questioning the Mountains及Searching for the Mountain是其他作品，不能代替本曲。",
+          "未核实存在会改变内容或长度的修订、删节版本；不声称找到的录音与2027年现场采用的谱本完全相同。"
+        ],
+        "sources": [
+          {
+            "title": "Saint-Saëns’ Cello — Auckland Philharmonia",
+            "url": "https://aucklandphil.nz/concert/saint-saens-cello/",
+            "note": "确认音乐会列有Gao Ping的The Mountain，未注明版本。"
+          },
+          {
+            "title": "The Mountain — SOUNZ",
+            "url": "https://sounz.org.nz/works/21075",
+            "note": "作曲家说明确认双钢琴原版与后来的管弦乐配器，并提及中央帕萨卡利亚／赋格段落。"
+          }
+        ],
+        "selection_status": "未找到满足“两家不同专业刊物评价同一录音”要求的版本，因此不建立排名。未找到不等于相关评论或录音不存在。",
+        "live_version": {
+          "status": "unknown",
+          "reason": "official programme does not state an exact live version"
+        },
+        "structure_required": true,
+        "selection_policy": "prelisten-identity-v1"
+      },
+      "candidates": [],
+      "leads": [
+        {
+          "conductor": "Benjamin Northey",
+          "orchestra": "Christchurch Symphony Orchestra",
+          "soloists": [],
+          "label": "RNZ（广播录音机构；非已核实的商业发行厂牌）",
+          "catalogue_no": null,
+          "recorded": null,
+          "venue": "New Zealand Airforce Museum, Christchurch",
+          "release_title": "Gao Ping: The Mountain for Orchestra（RNZ Music Alive广播节目中的录音）",
+          "version": "管弦乐版",
+          "why": "这条线索直接对应管弦乐编制，适合进一步核查作曲家所述的室内乐式细节与全乐队音响之间的转换。尚未找到两家专业刊物对这份录音的评价，因此不能据此判断声部对答、细微动态或反复聆听价值，也不能给予推荐名次。",
+          "sources": [
+            {
+              "title": "RNZ Concert：2014年1月节目表",
+              "url": "https://www.rnz.co.nz/concert/schedules/whole_week/20140110.pdf?exclude_midnight=0&size=large",
+              "publication": "RNZ",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "非乐评：节目表确认Northey与Christchurch Symphony的管弦乐录音及录音场地。"
+            },
+            {
+              "title": "The Mountain — SOUNZ",
+              "url": "https://sounz.org.nz/works/21075",
+              "publication": "SOUNZ",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "非乐评：作品页提供音频、视频入口，并列出2013年3月23日Christchurch Symphony的Firebird演出。"
+            }
+          ],
+          "completeness_risk": "广播节目列为The Mountain for Orchestra，未标为节选；但未完成音源与总谱逐段核对，不能独立确认无删节。",
+          "spotify_queries": [
+            "Gao Ping The Mountain Northey",
+            "Gao Ping Mountain Christchurch Symphony"
+          ],
+          "what_is_unverified": [
+            "缺少两家不同专业刊物对这份录音的评论。",
+            "录音日期未与具体音源独立匹配；不能直接把作品页的2013年演出日期当作录音日期。",
+            "商业发行、目录号、Spotify可用性及当前音源完整性未核实。"
+          ]
+        },
+        {
+          "conductor": "",
+          "orchestra": "",
+          "soloists": [
+            "Gao Ping",
+            "Jun Bouterey-Ishido"
+          ],
+          "label": "Naxos",
+          "catalogue_no": "9.70186",
+          "recorded": "2010",
+          "venue": null,
+          "release_title": "Gao Ping: Piano Quintet, \"Mei, Lan, Zhu, Ju\" / The Mountain / 12-Hour Bridge",
+          "version": "双钢琴原版；仅作为另一编制的补充线索",
+          "why": "厂牌明确将The Mountain列为两位钢琴家演奏的独立曲目，时长11分55秒。它可供进一步研究原版的织体与对位，但无法呈现管弦乐配器的音色层次；未找到符合要求的两家专业录音评论，不能把作曲家参与演奏本身当作质量保证。",
+          "sources": [
+            {
+              "title": "GAO, Ping: Piano Quintet / The Mountain / 12-Hour Bridge — Naxos 9.70186",
+              "url": "https://www.naxos.com/CatalogueDetail/?id=9.70186",
+              "publication": "Naxos",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "非乐评：确认厂牌、目录号、两位钢琴家、11分55秒曲目时长及2013年12月发行信息。"
+            },
+            {
+              "title": "Four-Hands Piano Recital — Lewis Eady",
+              "url": "https://www.lewiseady.co.nz/lewis-eady-calendar/2017/11/8/piano-four-hands-recital",
+              "publication": "Lewis Eady",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "非乐评：演奏者简介记载Jun Bouterey-Ishido于2010年参与Naxos的The Mountain双钢琴录音。"
+            }
+          ],
+          "completeness_risk": "厂牌以作品全名列出，未标为节选；尚未与总谱核对。主要限制是编制不同，不能替代管弦乐版的预听。",
+          "spotify_queries": [
+            "Gao Ping The Mountain Jun",
+            "Gao Ping Mei Lan Zhu Ju"
+          ],
+          "what_is_unverified": [
+            "缺少两家不同专业刊物对这份录音的评论。",
+            "2010年录音年份由演奏者活动简介支持；具体日期与场地未核实。",
+            "其他演奏者现场演出获得的评论不能移用于这份录音。"
+          ]
+        }
+      ],
+      "policy_research": {
+        "policy": "prelisten-identity-v1",
+        "at": "2026-10-15T21:56:36+00:00",
+        "outcome": "refreshed"
+      },
+      "policy_research_history": [
+        {
+          "policy": "prelisten-identity-v1",
+          "at": "2026-10-15T21:56:36+00:00",
+          "prior_research": {
+            "spec": {
+              "composer": "Gao Ping（高平）",
+              "work": "The Mountain",
+              "key": null,
+              "catalogue_no": null,
+              "version": "推定为作曲家自己的管弦乐版，完整演奏；音乐会页面未明确确认配器版本或是否有删节",
+              "movements": [],
+              "typical_duration_min": [
+                12,
+                14
+              ],
+              "version_notes": [
+                "SOUNZ将管弦乐作品标为12分40秒；这里的时长范围是据此给出的近似范围，并非多份录音的统计。",
+                "作品先以双钢琴形式写成，随后由作曲家改写为管弦乐作品；双钢琴录音不能替代管弦乐版的配器预习。",
+                "中央有帕萨卡利亚／赋格段落，但未查到稳定、正式的分段名称列表。",
+                "Searching for the Mountain及Questioning the Mountain是另外的作品，不应混入本曲。",
+                "未找到达到两家不同专业刊物评价门槛的本曲录音，因此candidates为空。"
+              ],
+              "sources": [
+                {
+                  "title": "Saint-Saëns’ Cello",
+                  "url": "https://aucklandphil.nz/concert/saint-saens-cello/",
+                  "publication": "Auckland Philharmonia",
+                  "critic": null,
+                  "kind": "identity",
+                  "judgement": "确认2027年4月15日节目列有The Mountain，但未明确说明版本。"
+                },
+                {
+                  "title": "The Mountain",
+                  "url": "https://sounz.org.nz/works/21075",
+                  "publication": "SOUNZ",
+                  "critic": null,
+                  "kind": "identity",
+                  "judgement": "作曲家说明确认双钢琴原作、自己的管弦乐改写及中央帕萨卡利亚／赋格段落。"
+                },
+                {
+                  "title": "Gao Ping",
+                  "url": "https://sounz.org.nz/contributors/1687",
+                  "publication": "SOUNZ",
+                  "critic": null,
+                  "kind": "identity",
+                  "judgement": "作品目录将The Mountain列为管弦乐作品，标称12分40秒。"
+                }
+              ]
+            },
+            "candidates": [],
+            "leads": [
+              {
+                "conductor": "Benjamin Northey",
+                "orchestra": "Christchurch Symphony Orchestra",
+                "soloists": [],
+                "label": "RNZ Concert（广播档案，非商业唱片）",
+                "catalogue_no": null,
+                "recorded": null,
+                "venue": "New Zealand Air Force Museum, Christchurch",
+                "release_title": "Music Alive：The Mountain／Cresswell Piano Concerto／The Firebird Suite",
+                "why": "RNZ节目表确认这是一份管弦乐版演出的广播录音线索，对本场的配器预习比双钢琴录音更直接。尚未核实完整音频的现行访问入口，也没有两家专业录音评论，不能据节目表判断演奏或录音质量。",
+                "sources": [
+                  {
+                    "title": "RNZ Concert schedule：6 January 2014, Music Alive",
+                    "url": "https://www.rnz.co.nz/concert/schedules/whole_week/20140106.pdf?exclude_midnight=0&size=small",
+                    "publication": "RNZ Concert",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "确认Northey、Christchurch Symphony、管弦乐版曲目及录音场地；广播日期不等于录制日期。"
+                  }
+                ],
+                "completeness_risk": "未核实：节目表列出作品全名，但尚未确认存档音频是否完整、是否仍可播放。",
+                "spotify_queries": [
+                  "Gao Ping The Mountain Northey",
+                  "Gao Ping The Mountain orchestra"
+                ],
+                "what_is_unverified": "录制日期、完整音频访问入口及两家专业评价均未核实；不能确认SOUNZ嵌入音频是否就是这份演出。"
+              },
+              {
+                "conductor": "",
+                "orchestra": "",
+                "soloists": [
+                  "Gao Ping — piano",
+                  "Jun Bouterey-Ishido — piano"
+                ],
+                "label": "Naxos",
+                "catalogue_no": "9.70186",
+                "recorded": null,
+                "venue": null,
+                "release_title": "Gao Ping: Piano Quintet ‘Mei, Lan, Zhu, Ju’ / The Mountain / 12-Hour Bridge",
+                "why": "这份身份清楚、由作曲家参与演奏的双钢琴原作录音，可以作为熟悉音乐材料的补充。它不能呈现本场推定管弦乐版的声部色彩，且未找到两家专业刊物对这一录音的评价，因此不排名。",
+                "sources": [
+                  {
+                    "title": "GAO, Ping: Piano Quintet / The Mountain / 12-Hour Bridge — 9.70186",
+                    "url": "https://www.naxos.com/CatalogueDetail/?id=9.70186",
+                    "publication": "Naxos",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "确认目录号、两位钢琴演奏者、2013年12月发行及The Mountain单轨11分55秒。"
+                  }
+                ],
+                "completeness_risk": "版本不匹配：完整双钢琴原作，非管弦乐版；11分55秒不能直接证明管弦乐版有删节。",
+                "spotify_queries": [
+                  "Gao Ping The Mountain Bouterey",
+                  "Gao Ping Mei Lan Zhu Ju"
+                ],
+                "what_is_unverified": "录制日期、场地及两家专业评论未核实；明确属于另一配器版本。"
+              }
+            ],
+            "attempts": [
+              {
+                "tier": "lead",
+                "rank": 1,
+                "candidate": "Benjamin Northey / Christchurch Symphony Orchestra / RNZ Concert（广播档案，非商业唱片）",
+                "status": "reject",
+                "failures": [
+                  "this recording was not found among the expanded Spotify results"
+                ],
+                "warnings": null,
+                "evidence": null,
+                "search_expanded": true
+              },
+              {
+                "tier": "lead",
+                "rank": 2,
+                "candidate": "Gao Ping — piano, Jun Bouterey-Ishido — piano / Naxos",
+                "status": "reject",
+                "failures": [],
+                "warnings": [
+                  "no reliable section list: completeness rests on duration and the release's track list",
+                  "total 11.9 min outside typical 12-14 min: check version and official track list",
+                  "unverified lead (录制日期、场地及两家专业评论未核实；明确属于另一配器版本。): must be confirmed from a cited source"
+                ],
+                "evidence": {
+                  "verdict": "conflict",
+                  "findings": "所给Spotify发行信息与Naxos 9.70186吻合：官方曲目表将第1轨《The Mountain》列为高平与Jun Bouterey-Ishido演奏的双钢琴录音，时长11分55秒。所选11.9分钟与该单轨时长一致，曲目层面没有漏选或顺序问题，但曲目表不能独立证明内部绝无删节。SOUNZ的作曲家说明明确区分双钢琴原作与其后管弦乐改编，因此该录音与任务所指定的推定管弦乐版存在配器冲突，时长差异本身不构成删节证据。音乐会页面仅列作品名称，实际配器及删节情况仍未明确确认；录制日期、场地及两家专业评论亦未获本次核实。",
+                  "sources": [
+                    {
+                      "title": "Naxos：GAO, Ping — Piano Quintet / The Mountain / 12-Hour Bridge，9.70186",
+                      "url": "https://www.naxos.com/CatalogueDetail/?id=9.70186"
+                    },
+                    {
+                      "title": "SOUNZ：The Mountain — 作曲家说明",
+                      "url": "https://sounz.org.nz/works/21075"
+                    },
+                    {
+                      "title": "Auckland Philharmonia：Saint-Saëns’ Cello，2027年4月15日",
+                      "url": "https://aucklandphil.nz/concert/saint-saens-cello/"
+                    }
+                  ]
+                },
+                "search_expanded": false
+              }
+            ]
+          }
+        }
+      ],
+      "chosen": null,
+      "attempts": [
+        {
+          "tier": "lead",
+          "rank": 1,
+          "candidate": "Benjamin Northey / Christchurch Symphony Orchestra / RNZ（广播录音机构；非已核实的商业发行厂牌）",
+          "status": "reject",
+          "failures": [
+            "this recording was not found among the expanded Spotify results"
+          ],
+          "warnings": null,
+          "evidence": null,
+          "search_expanded": true
+        },
+        {
+          "tier": "lead",
+          "rank": 2,
+          "candidate": "Gao Ping, Jun Bouterey-Ishido / Naxos",
+          "status": "reject",
+          "failures": [
+            "source-backed continuous structure is required when no reliable section list is available"
+          ],
+          "warnings": [
+            "unverified lead (['缺少两家不同专业刊物对这份录音的评论。', '2010年录音年份由演奏者活动简介支持；具体日期与场地未核实。', '其他演奏者现场演出获得的评论不能移用于这份录音。']): must be confirmed from a cited source"
+          ],
+          "evidence": null,
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-10-15T21:56:36+00:00"
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Camille Saint-Saëns",
+        "work": "Cello Concerto No. 1 in A minor, Op. 33",
+        "key": "A minor",
+        "catalogue_no": "Op. 33",
+        "version": "大提琴与管弦乐原版，完整演奏；音乐会页面未另注明改编或删节",
+        "movements": [
+          "Allegro non troppo",
+          "Allegretto con moto",
+          "Tempo I"
+        ],
+        "typical_duration_min": [
+          18,
+          22
+        ],
+        "version_notes": [
+          "这是连续演奏的作品，通常按三个相连段落说明；一轨或三轨都可以是完整录音。",
+          "第三段也常被标作Tempo primo或Allegro non troppo；名称差异不代表不同版本。",
+          "约17至18分钟的较快演奏也可能完整，不能只凭时长判断删节。",
+          "No. 2 in D minor, Op. 119是另一首协奏曲；含两首协奏曲的专辑必须选择Op. 33。",
+          "未核到可用的本曲大型比较综述全文；以下依据不同专业刊物的录音评论及明确比较判断排序。"
+        ],
+        "sources": [
+          {
+            "title": "Saint-Saëns’ Cello",
+            "url": "https://aucklandphil.nz/concert/saint-saens-cello/",
+            "publication": "Auckland Philharmonia",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认本场列有第一大提琴协奏曲，未注明特殊版本。"
+          },
+          {
+            "title": "Cello Concerto No. 1",
+            "url": "https://www.laphil.com/works/cello-concerto-no-1",
+            "publication": "Los Angeles Philharmonic",
+            "critic": "Howard Posner（节目注释）",
+            "kind": "identity",
+            "judgement": "确认作品为连续结构，包含Allegretto con moto的中央小步舞曲段落。"
+          },
+          {
+            "title": "Saint-Saëns: Cello Concertos and Other Works — booklet",
+            "url": "https://www.chandos.net/chanimages/Booklets/CHSA5162.pdf",
+            "publication": "Chandos",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认调性、作品号及三个相连段落的标题。"
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "conductor": "Neeme Järvi",
+          "orchestra": "Bergen Philharmonic Orchestra",
+          "soloists": [
+            "Truls Mørk — cello"
+          ],
+          "label": "Chandos",
+          "catalogue_no": "CHSA 5162",
+          "recorded": "2015-06-15–2015-06-18",
+          "venue": "Grieghallen, Bergen, Norway",
+          "release_title": "Saint-Saëns: Cello Concertos Nos. 1 & 2 / The Carnival of the Animals / Africa / Wedding-cake",
+          "why": "BBC Music Magazine的Helen Wallace对音乐能量塑形的具体分析，使我把它放在Clein之前：奔涌、收束、从容与克制的抒情形成有意义的变化。她的评论特别适合帮助你追踪独奏句子如何进入乐队段落，以及情绪为何转向；Guardian的Erica Jeal也肯定其表达。取舍是乐队精确度仍有余地，Clein则提供另一种轻盈活力；这是评论综合判断，我未通听全盘。",
+          "sources": [
+            {
+              "title": "Neeme Järvi conducts the Bergen Philharmonic Orchestra in a range of works by Saint-Saëns",
+              "url": "https://www.classical-music.com/reviews/concerto/neeme-j-rvi-conducts-bergen-philharmonic-orchestra-range-works-saint-sa-ns",
+              "publication": "BBC Music Magazine",
+              "critic": "Helen Wallace",
+              "kind": "review",
+              "judgement": "认为第一协奏曲展现成熟的能量塑形、速度控制与含蓄张力，同时保留对Isserlis和Clein的欣赏。"
+            },
+            {
+              "title": "Saint-Saëns Cello Concertos etc CD review – it's the rarities that stand out",
+              "url": "https://www.theguardian.com/music/2016/feb/04/saint-saens-cello-concertos-cd-review-mork-lortie-mercier-bergen-philharmonic-neeme-jarvi",
+              "publication": "The Guardian",
+              "critic": "Erica Jeal",
+              "kind": "review",
+              "judgement": "肯定Mørk的乐句表达与第一协奏曲的流动感，但认为乐队可以更利落。"
+            },
+            {
+              "title": "Saint-Saëns: Cello Concertos and Other Works — booklet",
+              "url": "https://www.chandos.net/chanimages/Booklets/CHSA5162.pdf",
+              "publication": "Chandos",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认演奏者、CHSA 5162、录制日期与场地；Op. 33总长20分08秒。"
+            }
+          ],
+          "completeness_risk": "低：完整Op. 33，三轨共20分08秒；专辑内另有Op. 119，勿混选。",
+          "spotify_queries": [
+            "Saint Saens Cello Concerto 1 Mork Jarvi",
+            "Saint Saens Mork Bergen 5162"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Andrew Manze",
+          "orchestra": "BBC Scottish Symphony Orchestra",
+          "soloists": [
+            "Natalie Clein — cello"
+          ],
+          "label": "Hyperion",
+          "catalogue_no": "CDA68002",
+          "recorded": "2013-06",
+          "venue": "City Halls, Candleriggs, Glasgow, Scotland",
+          "release_title": "The Romantic Cello Concerto, Vol. 5: Saint-Saëns",
+          "why": "相较Isserlis，The Strad的Janet Banks对戏剧性开场、干净乐队声音及细微音色升温的描述，让这份录音更适合同时追求感染力与细节的你。BBC Music Magazine的Wallace在比较录音时也特别认可Clein的轻盈活力；据这些评论，你可以留意中央段落从极弱到温暖歌唱的变化。取舍是Banks听到独奏偶有赶在指挥前面的倾向，并觉得终段一处低音弦旋律偏含蓄；我未通听全盘。",
+          "sources": [
+            {
+              "title": "Saint-Saëns: Cello Concertos nos.1 & 2, La muse et le poète, Allegro appassionato, The Swan",
+              "url": "https://www.thestrad.com/saint-saens-cello-concertos-nos1-and-2-la-muse-et-le-poete-op132-allegro-appassionato-op43-the-swan/4702.article",
+              "publication": "The Strad",
+              "critic": "Janet Banks",
+              "kind": "review",
+              "judgement": "赞赏第一协奏曲的戏剧性、清楚录音与细致动态，但指出偶有速度抢前及一处旋律表达偏淡。"
+            },
+            {
+              "title": "Neeme Järvi conducts the Bergen Philharmonic Orchestra in a range of works by Saint-Saëns",
+              "url": "https://www.classical-music.com/reviews/concerto/neeme-j-rvi-conducts-bergen-philharmonic-orchestra-range-works-saint-sa-ns",
+              "publication": "BBC Music Magazine",
+              "critic": "Helen Wallace",
+              "kind": "review",
+              "judgement": "在评价Mørk的同时明确比较Clein的Hyperion录音，肯定其独有的轻盈活力；此处是比较判断，并非Clein专盘评论全文。"
+            },
+            {
+              "title": "Saint-Saëns: Cello Concertos — CDA68002",
+              "url": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA68002",
+              "publication": "Hyperion",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认目录号、演奏者、2013年6月Glasgow录音及2014年9月发行。"
+            }
+          ],
+          "completeness_risk": "低：完整第一协奏曲；专辑同时收入第二协奏曲及其他作品，预习时应选Op. 33全部段落。",
+          "spotify_queries": [
+            "Saint Saens Cello Concerto 1 Clein Manze",
+            "Natalie Clein Saint Saens Hyperion"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        },
+        {
+          "conductor": "Michael Tilson Thomas",
+          "orchestra": "London Symphony Orchestra",
+          "soloists": [
+            "Steven Isserlis — cello"
+          ],
+          "label": "RCA Victor Red Seal",
+          "catalogue_no": "09026 61678 2",
+          "recorded": "1992",
+          "venue": "Blackheath Concert Halls, London",
+          "release_title": "Concerto! — Saint-Saëns: Cello Concerto No. 1 and Works for Cello",
+          "why": "BBC Music Magazine的Robert Maycock肯定各段速度既照顾整体比例，也保留不同性格，因此这是一份值得反复研究连续结构的选择。AllMusic的James Leonard在收入同一录音的再版中也认可Isserlis的热情、趣味与分寸，两者在表达自然且不过度施压这一点上相合。它排在前两份之后，是因为Maycock觉得协奏曲尚欠更逼人的速度与张力，而非因为它年代较早；我未通听全盘。",
+          "sources": [
+            {
+              "title": "Saint-Saens: Cello Concerto No. 1; Cello Sonata No. 1; Romances",
+              "url": "https://www.classical-music.com/reviews/orchestral/saint-saens-0-2",
+              "publication": "BBC Music Magazine",
+              "critic": "Robert Maycock",
+              "kind": "review",
+              "judgement": "赞赏速度安排兼顾整体比例与各段性格，但认为协奏曲缺少更极端的紧迫感。"
+            },
+            {
+              "title": "Saint-Saëns: Cello Concertos Nos. 1 & 2",
+              "url": "https://www.allmusic.com/album/saint-sa%C3%ABns-cello-concertos-nos-1-2-mw0001846451",
+              "publication": "AllMusic",
+              "critic": "James Leonard",
+              "kind": "review",
+              "judgement": "专业编辑评论评价收入同一Isserlis／Tilson Thomas／LSO录音的再版，肯定热情、趣味、技巧及不过分压迫的表达。"
+            },
+            {
+              "title": "Saint-Saens: Cello Concerto No. 1; Cello Sonata No. 1; Romances",
+              "url": "https://www.classical-music.com/reviews/orchestral/saint-saens-0-2",
+              "publication": "BBC Music Magazine",
+              "critic": "Robert Maycock",
+              "kind": "identity",
+              "judgement": "确认原发行RCA 09026 61678 2及第一协奏曲的独奏、指挥和乐团。"
+            },
+            {
+              "title": "Saint-Saëns Cello Concertos — CHSA5162",
+              "url": "https://www.musicweb-international.com/classrev/2016/Mar/SaintSaens_CCs_CHSA5162.htm",
+              "publication": "MusicWeb International",
+              "critic": "Michael Cookson",
+              "kind": "identity",
+              "judgement": "仅用于核实Isserlis第一协奏曲录于1992年Blackheath；不计入专业评论门槛。"
+            }
+          ],
+          "completeness_risk": "低：完整Op. 33；再版常与1999年的第二协奏曲合辑，后者由Eschenbach／NDR演奏，不能混用其录音资料。",
+          "spotify_queries": [
+            "Saint Saens Cello Concerto 1 Isserlis Tilson Thomas",
+            "Isserlis Saint Saens Concerto RCA",
+            "Saint Saens Isserlis London Symphony"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Neeme Järvi / Bergen Philharmonic Orchestra / Truls Mørk — cello / Chandos",
+        "why": "BBC Music Magazine的Helen Wallace对音乐能量塑形的具体分析，使我把它放在Clein之前：奔涌、收束、从容与克制的抒情形成有意义的变化。她的评论特别适合帮助你追踪独奏句子如何进入乐队段落，以及情绪为何转向；Guardian的Erica Jeal也肯定其表达。取舍是乐队精确度仍有余地，Clein则提供另一种轻盈活力；这是评论综合判断，我未通听全盘。",
+        "sources": [
+          {
+            "title": "Neeme Järvi conducts the Bergen Philharmonic Orchestra in a range of works by Saint-Saëns",
+            "url": "https://www.classical-music.com/reviews/concerto/neeme-j-rvi-conducts-bergen-philharmonic-orchestra-range-works-saint-sa-ns",
+            "publication": "BBC Music Magazine",
+            "critic": "Helen Wallace",
+            "kind": "review",
+            "judgement": "认为第一协奏曲展现成熟的能量塑形、速度控制与含蓄张力，同时保留对Isserlis和Clein的欣赏。"
+          },
+          {
+            "title": "Saint-Saëns Cello Concertos etc CD review – it's the rarities that stand out",
+            "url": "https://www.theguardian.com/music/2016/feb/04/saint-saens-cello-concertos-cd-review-mork-lortie-mercier-bergen-philharmonic-neeme-jarvi",
+            "publication": "The Guardian",
+            "critic": "Erica Jeal",
+            "kind": "review",
+            "judgement": "肯定Mørk的乐句表达与第一协奏曲的流动感，但认为乐队可以更利落。"
+          },
+          {
+            "title": "Saint-Saëns: Cello Concertos and Other Works — booklet",
+            "url": "https://www.chandos.net/chanimages/Booklets/CHSA5162.pdf",
+            "publication": "Chandos",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认演奏者、CHSA 5162、录制日期与场地；Op. 33总长20分08秒。"
+          }
+        ],
+        "album": {
+          "id": "2dV7uNDI9jiwGG3JI5iBVn",
+          "name": "Saint-Saëns: Cello Concertos, Le Carnaval des Animaux, Africa & Wedding Cake",
+          "release_date": "2016-01-01",
+          "artists": [
+            "Camille Saint-Saëns",
+            "Neeme Järvi",
+            "Bergen Philharmonic Orchestra",
+            "Truls Mørk",
+            "Louis Lortie",
+            "Hélène Mercier"
+          ],
+          "url": "https://open.spotify.com/album/2dV7uNDI9jiwGG3JI5iBVn"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:6c8aLdYrGRAAjSr6TJmkLc",
+            "name": "Cello Concerto No. 1, Op. 33: Allegro non troppo",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 360666,
+            "artists": [
+              "Camille Saint-Saëns",
+              "Neeme Järvi",
+              "Bergen Philharmonic Orchestra",
+              "Truls Mørk"
+            ]
+          },
+          {
+            "uri": "spotify:track:2DoZCA11RSgXgZruDg1h6E",
+            "name": "Cello Concerto No. 1, Op. 33: Allegretto con moto Cadenza",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 305706,
+            "artists": [
+              "Camille Saint-Saëns",
+              "Neeme Järvi",
+              "Bergen Philharmonic Orchestra",
+              "Truls Mørk"
+            ]
+          },
+          {
+            "uri": "spotify:track:428K7XjGfhi6KyQe8mZ4rx",
+            "name": "Cello Concerto No. 1, Op. 33: Tempo I",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 550626,
+            "artists": [
+              "Camille Saint-Saëns",
+              "Neeme Järvi",
+              "Bergen Philharmonic Orchestra",
+              "Truls Mørk"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Allegro non troppo",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Allegretto con moto",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Tempo I",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          }
+        ],
+        "total_min": 20.3,
+        "match_reason": "所给候选中，此专辑的独奏者、指挥、乐团及曲目组合均与指定录音一致。第1–3轨依序覆盖完整Op. 33；第二轨标题包含Cadenza。所列时长合计20:15，与册页20:08略有差异，不影响匹配。排除Op. 119及其他作品。",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Neeme Järvi / Bergen Philharmonic Orchestra / Truls Mørk — cello / Chandos",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null
+        }
+      ],
+      "last_try": "2026-10-14T11:23:01+00:00"
+    },
+    {
+      "order": 3,
+      "spec": {
+        "composer": "Jean Sibelius",
+        "work": "Symphony No. 1 in E minor, Op. 39",
+        "key": "E minor",
+        "catalogue_no": "Op. 39",
+        "version": "通行的1900年修订版，完整四乐章；音乐会页面未注明特殊版本或删节",
+        "movements": [
+          "Andante ma non troppo – Allegro energico",
+          "Andante ma non troppo lento",
+          "Scherzo: Allegro",
+          "Finale: Quasi una fantasia"
+        ],
+        "typical_duration_min": [
+          34,
+          43
+        ],
+        "version_notes": [
+          "1899年首演原版随后被修订；完整原版总谱与分谱未存，不应把普通录音标成1899原版。",
+          "目前通行的是修订后的出版版本；本场使用哪一种现代编辑版未获确认。",
+          "完整录音在约34至43分钟之间的差别通常主要来自速度、停顿和伸缩，不能自动解释为删节。",
+          "交响曲全集专辑中的Three Late Fragments是另外的材料，不属于第一交响曲。",
+          "已核实BBC Building a Library在2015年12月12日推荐Storgårds；排序同时考虑其他刊物的赞同与异议。"
+        ],
+        "sources": [
+          {
+            "title": "Saint-Saëns’ Cello",
+            "url": "https://aucklandphil.nz/concert/saint-saens-cello/",
+            "publication": "Auckland Philharmonia",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认本场列有第一交响曲，未注明特殊版本。"
+          },
+          {
+            "title": "Symphony No. 1 in E minor, Op. 39",
+            "url": "https://www.breitkopf.com/jp/work/6292/symphony-no.-1-in-e-minor-op.-39",
+            "publication": "Breitkopf & Härtel",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认调性、作品号、四乐章顺序与约40分钟的出版商时长。"
+          },
+          {
+            "title": "Symphony No. 1",
+            "url": "https://www.konserthuset.se/en/about-us/our-operation/festivals/grande-finale/liner-notes-and-curious-facts/the-symphonies/symphony-no.-1",
+            "publication": "Konserthuset Stockholm",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认1899年原版已撤回并失传，以及其后的修订。"
+          }
+        ]
+      },
+      "candidates": [],
+      "leads": [
+        {
+          "conductor": "Santtu-Matias Rouvali",
+          "orchestra": "Gothenburg Symphony Orchestra",
+          "soloists": [],
+          "label": "Alpha Classics",
+          "catalogue_no": "ALPHA 440",
+          "recorded": "2018-05-28–2018-06-01",
+          "venue": "Gothenburg Concert Hall, Gothenburg, Sweden",
+          "release_title": "Sibelius: Symphony No. 1 & En Saga",
+          "why": "Gramophone的Edward Seckerson明确把这份录音作为第一选择，强调戏剧性与清晰度；BBC Music Magazine的Bayan Northcott也认可多数速度衔接，因此我把它放在Vänskä之前，保留更强的情绪幅度而仍能追踪发展。Northcott特别指出低声部丰满而清楚，对听懂弦乐底层如何支撑、改变音乐走向很有帮助。取舍是第一、第四乐章末尾拨弦被明显放慢，以及高弦和小号偶有锋利感；这是评论综合判断，我未通听全盘。",
+          "sources": [
+            {
+              "title": "Gramophone review: Sibelius Symphony No. 1 — Nézet-Séguin, with explicit Rouvali comparison",
+              "url": "https://www.edwardseckerson.biz/reviews/gramophone-review-sibelius-symphpony-no-1-orchestre-metropolitain-de-montreal-nezet-seguin/",
+              "publication": "Gramophone（评论者本人转载）",
+              "critic": "Edward Seckerson",
+              "kind": "review",
+              "judgement": "明确比较ALPHA 440，称Rouvali为当前第一选择，兼具强烈戏剧性与突出的清晰度；不是用Nézet-Séguin的评价代替它。"
+            },
+            {
+              "title": "Sibelius: Symphony No. 1; En Saga",
+              "url": "https://www.classical-music.com/reviews/orchestral/sibelius-symphony-no-1-en-saga",
+              "publication": "BBC Music Magazine",
+              "critic": "Bayan Northcott",
+              "kind": "review",
+              "judgement": "赞赏活力、风格与多数速度衔接，肯定清楚的低声部；质疑末尾拨弦过度放慢。"
+            },
+            {
+              "title": "Sibelius: Symphony No. 1 / En Saga — ALPHA 440 booklet",
+              "url": "https://www.eclassical.com/shop/17115/art89/5114689-edc48f-3760014194405_01.pdf",
+              "publication": "Alpha Classics",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认演奏者、ALPHA 440及2018年5月28日至6月1日Gothenburg Concert Hall录音。"
+            }
+          ],
+          "completeness_risk": "低：完整四乐章；En Saga是另曲，专辑总时长不能当成交响曲时长。",
+          "spotify_queries": [
+            "Sibelius Symphony 1 Rouvali Gothenburg",
+            "Rouvali Sibelius En Saga Alpha"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        },
+        {
+          "conductor": "Osmo Vänskä",
+          "orchestra": "Minnesota Orchestra",
+          "soloists": [],
+          "label": "BIS",
+          "catalogue_no": "BIS-1996 SACD",
+          "recorded": "2012",
+          "venue": "Orchestra Hall, Minneapolis, USA",
+          "release_title": "Sibelius: Symphonies Nos. 1 & 4",
+          "why": "Hi-Fi News的Christopher Breunig认为这次录音比Vänskä的Lahti旧录更透明、音色更准确，表达也更精练；这使它成为比Storgårds更明确的细节研究选择。依据他的比较，你可以留意终乐章尾声如何用紧凑的时间安排形成效果，并将它与Rouvali较宽的伸缩对听。取舍是推进较强，浪漫呼吸未必像较宽阔的版本那样舒展；我未通听全盘。",
+          "sources": [
+            {
+              "title": "Minnesota Orchestra & Osmo Vanska: Sibelius Symphonies Nos 1 & 4",
+              "url": "https://hifinews.com/content/minnesota-orchestra-osmo-vanska-sibelius-symphonies-nos-1-4",
+              "publication": "Hi-Fi News",
+              "critic": "Christopher Breunig（音乐）；Paul Miller（技术测量）",
+              "kind": "review",
+              "judgement": "与Lahti旧录比较，认为新录更透明、音色更准确，特别提及第一交响曲尾声的精练表达。"
+            },
+            {
+              "title": "Sibelius: Symphonies Nos 1 and 4 – review",
+              "url": "https://www.theguardian.com/music/2013/may/30/sibelius-first-fourth-review",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "认为第一交响曲令人激动，手法较Lahti旧版更主动推进。"
+            },
+            {
+              "title": "Sibelius: Symphonies Nos 1 & 4 — BIS-1996 SACD",
+              "url": "https://bis.eclassical.com/conductors/vanska-osmo/sibelius-symphonies-nos-1-4.html",
+              "publication": "BIS",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认BIS-1996、Minnesota／Vänskä及完整四轨；第一交响曲34分27秒。"
+            },
+            {
+              "title": "Download News 2013/17",
+              "url": "https://www.musicweb-international.com/classrev/2013/Dec13/DL_News_2013_17.htm",
+              "publication": "MusicWeb International",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "仅补核2012年5月至6月的录音资料；不计入专业评论门槛。"
+            },
+            {
+              "title": "Classical CD review: Sibelius Symphonies Nos. 1 and 4",
+              "url": "https://www.startribune.com/classical-cd-review-sibelius-symphonies-nos-1-and-4-minnesota-orchestra-osmo-vanska/198510701",
+              "publication": "The Minnesota Star Tribune",
+              "critic": "Larry Fuchsberg",
+              "kind": "review",
+              "judgement": "肯定开场、终乐章及乐队纪律，但认为有时过于急迫；确认Orchestra Hall录音。"
+            }
+          ],
+          "completeness_risk": "低：四乐章完整；必须选Minnesota版本，勿与同指挥Lahti／BIS-CD-861旧录混淆。",
+          "spotify_queries": [
+            "Sibelius Symphony 1 Vanska Minnesota",
+            "Sibelius Symphonies 1 4 BIS 1996"
+          ],
+          "professional_sources": [
+            "The Guardian"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (The Guardian); 2 required"
+        },
+        {
+          "conductor": "John Storgårds",
+          "orchestra": "BBC Philharmonic",
+          "soloists": [],
+          "label": "Chandos",
+          "catalogue_no": "CHAN 10809(3)",
+          "recorded": "2013-06-18",
+          "venue": "MediaCityUK, Salford, England",
+          "release_title": "Sibelius: Complete Symphonies / Three Late Fragments",
+          "why": "BBC的Gillian Moore在大型比较节目中选择了这份第一交响曲，足以使它进入严肃预听名单；The Classical Source的Colin Anderson也赞赏其英雄气质、定音鼓与清楚的竖琴。依据这些判断，它能帮助你听到厚重旋律周围仍在活动的细部，并提供比Vänskä更宽阔的表达参照。它排第三是因为同刊Edward Clark对第一交响曲的慢引子和夸张收尾提出实质异议，显示细节清楚与整体推进未必一致；我未通听全盘。",
+          "sources": [
+            {
+              "title": "Building a Library factsheet: Sibelius Symphony No. 1, 12 December 2015",
+              "url": "https://downloads.bbc.co.uk/radio3/building_a_library/baL_factsheet_1999-2016.pdf",
+              "publication": "BBC Radio 3 — Building a Library",
+              "critic": "Gillian Moore",
+              "kind": "comparative survey",
+              "judgement": "正式事实表第388页将Storgårds／BBC Philharmonic／CHAN10809(3)列为第一交响曲首选；未取得节目完整论证文字。"
+            },
+            {
+              "title": "John Storgårds conducts Sibelius — Complete Symphonies / Three Late Fragments",
+              "url": "https://www.classicalsource.com/cd/john-storgards-conducts-sibelius-complete-symphonies-three-late-fragments-bbc-philharmonic-chandos/",
+              "publication": "The Classical Source",
+              "critic": "Colin Anderson；Edward Clark",
+              "kind": "review",
+              "judgement": "Anderson赞赏第一交响曲的英雄性、清楚竖琴和终乐章歌唱；Clark则批评慢引子、夸张收尾与不足的自然推进。"
+            },
+            {
+              "title": "Sibelius: Complete Symphonies — CHAN10809 booklet",
+              "url": "https://www.chandos.net/chanimages/Booklets/CH10809.pdf",
+              "publication": "Chandos",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认第一交响曲录于2013年6月18日MediaCityUK；四乐章共38分35秒。"
+            }
+          ],
+          "completeness_risk": "低：第一张唱片第1至4轨为完整第一交响曲；Three Late Fragments不属于本曲。",
+          "spotify_queries": [
+            "Sibelius Symphony 1 Storgards BBC Philharmonic",
+            "Sibelius Complete Symphonies Storgards Chandos"
+          ],
+          "professional_sources": [
+            "BBC Radio 3"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Radio 3); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "lead",
+        "candidate_rank": 1,
+        "recording": "Santtu-Matias Rouvali / Gothenburg Symphony Orchestra / Alpha Classics",
+        "why": "Gramophone的Edward Seckerson明确把这份录音作为第一选择，强调戏剧性与清晰度；BBC Music Magazine的Bayan Northcott也认可多数速度衔接，因此我把它放在Vänskä之前，保留更强的情绪幅度而仍能追踪发展。Northcott特别指出低声部丰满而清楚，对听懂弦乐底层如何支撑、改变音乐走向很有帮助。取舍是第一、第四乐章末尾拨弦被明显放慢，以及高弦和小号偶有锋利感；这是评论综合判断，我未通听全盘。",
+        "sources": [
+          {
+            "title": "Gramophone review: Sibelius Symphony No. 1 — Nézet-Séguin, with explicit Rouvali comparison",
+            "url": "https://www.edwardseckerson.biz/reviews/gramophone-review-sibelius-symphpony-no-1-orchestre-metropolitain-de-montreal-nezet-seguin/",
+            "publication": "Gramophone（评论者本人转载）",
+            "critic": "Edward Seckerson",
+            "kind": "review",
+            "judgement": "明确比较ALPHA 440，称Rouvali为当前第一选择，兼具强烈戏剧性与突出的清晰度；不是用Nézet-Séguin的评价代替它。"
+          },
+          {
+            "title": "Sibelius: Symphony No. 1; En Saga",
+            "url": "https://www.classical-music.com/reviews/orchestral/sibelius-symphony-no-1-en-saga",
+            "publication": "BBC Music Magazine",
+            "critic": "Bayan Northcott",
+            "kind": "review",
+            "judgement": "赞赏活力、风格与多数速度衔接，肯定清楚的低声部；质疑末尾拨弦过度放慢。"
+          },
+          {
+            "title": "Sibelius: Symphony No. 1 / En Saga — ALPHA 440 booklet",
+            "url": "https://www.eclassical.com/shop/17115/art89/5114689-edc48f-3760014194405_01.pdf",
+            "publication": "Alpha Classics",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认演奏者、ALPHA 440及2018年5月28日至6月1日Gothenburg Concert Hall录音。"
+          }
+        ],
+        "album": {
+          "id": "6nDePaX0Vb9q5FEovzEtLT",
+          "name": "Sibelius: Symphony No. 1 & En Saga",
+          "release_date": "2019-01-18",
+          "artists": [
+            "Jean Sibelius",
+            "Gothenburg Symphony Orchestra",
+            "Santtu-Matias Rouvali"
+          ],
+          "url": "https://open.spotify.com/album/6nDePaX0Vb9q5FEovzEtLT"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:3iPERb5UNKtvoLDOM9Sbne",
+            "name": "Symphony No. 1 in E Minor, Op. 39: I. Andante ma non troppo - Allegro energico",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 686997,
+            "artists": [
+              "Jean Sibelius",
+              "Gothenburg Symphony Orchestra",
+              "Santtu-Matias Rouvali"
+            ]
+          },
+          {
+            "uri": "spotify:track:0ZoGwUOoKjnn5iFHpJQPRc",
+            "name": "Symphony No. 1 in E Minor, Op. 39: II. Andante (Ma non troppo lento)",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 553649,
+            "artists": [
+              "Jean Sibelius",
+              "Gothenburg Symphony Orchestra",
+              "Santtu-Matias Rouvali"
+            ]
+          },
+          {
+            "uri": "spotify:track:71rUcwMrC6xQT9CEyEXaCw",
+            "name": "Symphony No. 1 in E Minor, Op. 39: III. Scherzo (Allegro)",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 328157,
+            "artists": [
+              "Jean Sibelius",
+              "Gothenburg Symphony Orchestra",
+              "Santtu-Matias Rouvali"
+            ]
+          },
+          {
+            "uri": "spotify:track:3F7O36ZryCjQuzlhHjl6FD",
+            "name": "Symphony No. 1 in E Minor, Op. 39: IV. Finale (Andante - Allegro molto - Andante assai - Allegro molo come prima - Andante)",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 812704,
+            "artists": [
+              "Jean Sibelius",
+              "Gothenburg Symphony Orchestra",
+              "Santtu-Matias Rouvali"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Andante ma non troppo – Allegro energico",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Andante ma non troppo lento",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Scherzo: Allegro",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "section": "Finale: Quasi una fantasia",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          }
+        ],
+        "total_min": 39.7,
+        "match_reason": "专辑标题、指挥和乐团均与指定录音相符。第1至4轨依序覆盖完整四乐章，共39分39秒；第四轨以内部速度标记命名，对应指定终乐章。第5轨En saga为另一作品，排除。",
+        "warnings": [
+          "unverified lead (only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required): must be confirmed from a cited source"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "所给Spotify专辑与Rouvali／哥德堡交响乐团的Alpha ALPHA 440录音相符，独立评论确认录音日期为2018年5月28日至6月1日、地点为哥德堡音乐厅。曲目表依次列出完整四乐章，时长11:26、9:13、5:28、13:32，合计39:39，与所选曲目的小数分钟时长一致；En Saga是另外一曲，无须加入。根据原版已撤回并失传的版本史，以及这份发行的常规作品标注，可判定符合所要求的通行1900年修订版；具体现代编辑版仍未确认，终乐章展开标注速度段落不代表换版或缺段。已打开Seckerson本人转载的Gramophone评论，确认他明确将Rouvali列为当时第一选择，加上Northcott的BBC Music Magazine评论，满足两份专业刊物证据要求。",
+          "sources": [
+            {
+              "title": "Presto Music — Sibelius: Symphony No.1 & En Saga, ALPHA440（四乐章曲目与时长）",
+              "url": "https://www.prestomusic.com/classical/products/8520160--sibelius-symphony-no-1-en-saga"
+            },
+            {
+              "title": "The Classical Source — Santtu-Matias Rouvali conducts Sibelius（录音日期、地点及终乐章身份）",
+              "url": "https://www.classicalsource.com/cd/santtu-matias-rouvali-conducts-sibelius-symphony-1-en-saga-gothenburg-symphony-orchestra-alpha-classics/"
+            },
+            {
+              "title": "Konserthuset Stockholm — Symphony No. 1（版本史）",
+              "url": "https://www.konserthuset.se/en/about-us/our-operation/festivals/grande-finale/liner-notes-and-curious-facts/the-symphonies/symphony-no.-1"
+            },
+            {
+              "title": "Edward Seckerson — Gramophone review（明确推荐Rouvali）",
+              "url": "https://www.edwardseckerson.biz/reviews/gramophone-review-sibelius-symphpony-no-1-orchestre-metropolitain-de-montreal-nezet-seguin/"
+            },
+            {
+              "title": "BBC Music Magazine — Sibelius: Symphony No. 1; En Saga，Bayan Northcott",
+              "url": "https://www.classical-music.com/reviews/orchestral/sibelius-symphony-no-1-en-saga"
+            }
+          ]
+        },
+        "accepted_under": "owner-standard-20261006"
+      },
+      "attempts": [
+        {
+          "tier": "lead",
+          "rank": 1,
+          "candidate": "Santtu-Matias Rouvali / Gothenburg Symphony Orchestra / Alpha Classics",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "unverified lead (only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required): must be confirmed from a cited source"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "所给Spotify专辑与Rouvali／哥德堡交响乐团的Alpha ALPHA 440录音相符，独立评论确认录音日期为2018年5月28日至6月1日、地点为哥德堡音乐厅。曲目表依次列出完整四乐章，时长11:26、9:13、5:28、13:32，合计39:39，与所选曲目的小数分钟时长一致；En Saga是另外一曲，无须加入。根据原版已撤回并失传的版本史，以及这份发行的常规作品标注，可判定符合所要求的通行1900年修订版；具体现代编辑版仍未确认，终乐章展开标注速度段落不代表换版或缺段。已打开Seckerson本人转载的Gramophone评论，确认他明确将Rouvali列为当时第一选择，加上Northcott的BBC Music Magazine评论，满足两份专业刊物证据要求。",
+            "sources": [
+              {
+                "title": "Presto Music — Sibelius: Symphony No.1 & En Saga, ALPHA440（四乐章曲目与时长）",
+                "url": "https://www.prestomusic.com/classical/products/8520160--sibelius-symphony-no-1-en-saga"
+              },
+              {
+                "title": "The Classical Source — Santtu-Matias Rouvali conducts Sibelius（录音日期、地点及终乐章身份）",
+                "url": "https://www.classicalsource.com/cd/santtu-matias-rouvali-conducts-sibelius-symphony-1-en-saga-gothenburg-symphony-orchestra-alpha-classics/"
+              },
+              {
+                "title": "Konserthuset Stockholm — Symphony No. 1（版本史）",
+                "url": "https://www.konserthuset.se/en/about-us/our-operation/festivals/grande-finale/liner-notes-and-curious-facts/the-symphonies/symphony-no.-1"
+              },
+              {
+                "title": "Edward Seckerson — Gramophone review（明确推荐Rouvali）",
+                "url": "https://www.edwardseckerson.biz/reviews/gramophone-review-sibelius-symphpony-no-1-orchestre-metropolitain-de-montreal-nezet-seguin/"
+              },
+              {
+                "title": "BBC Music Magazine — Sibelius: Symphony No. 1; En Saga，Bayan Northcott",
+                "url": "https://www.classical-music.com/reviews/orchestral/sibelius-symphony-no-1-en-saga"
+              }
+            ]
+          }
+        }
+      ],
+      "last_try": "2026-10-14T11:23:42+00:00"
+    }
+  ],
+  "matched_at": "2026-10-15T21:58:20+00:00"
+}

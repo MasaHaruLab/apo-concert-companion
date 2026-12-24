@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.example.concert-master.social</string>
+  <!-- Twice a day: has the owner published a sent article on WeChat?  Returns at once when nothing waits. -->
+  <key>ProgramArguments</key>
+  <array>
+    <string>__ROOT__/.venv/bin/cm</string>
+    <string>social</string>
+    <string>scan</string>
+  </array>
+  <key>WorkingDirectory</key><string>__ROOT__</string>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key><string>__PATH__</string>
+    <!-- Run this checkout's code: the venv may be an editable install of another checkout. -->
+    <key>PYTHONPATH</key><string>__ROOT__/src</string>
+    <key>LANG</key><string>en_US.UTF-8</string>
+    <key>LC_ALL</key><string>en_US.UTF-8</string>
+  </dict>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Hour</key><integer>9</integer><key>Minute</key><integer>10</integer></dict>
+    <dict><key>Hour</key><integer>21</integer><key>Minute</key><integer>10</integer></dict>
+  </array>
+  <key>StandardOutPath</key><string>__ROOT__/local/logs/social.out.log</string>
+  <key>StandardErrorPath</key><string>__ROOT__/local/logs/social.err.log</string>
+</dict>
+</plist>

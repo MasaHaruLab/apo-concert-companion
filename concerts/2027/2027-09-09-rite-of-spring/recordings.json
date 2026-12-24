@@ -1,0 +1,2191 @@
+{
+  "researched_at": "2026-10-14T13:07:19+00:00",
+  "program_hash": "c47a60031b1599ff",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "Claude Debussy",
+        "work": "Jeux — Poème dansé",
+        "key": null,
+        "catalogue_no": "L.126；修订目录 L.133 / CD 133",
+        "version": "完整独幕芭蕾配乐，德彪西原管弦乐编制，1913年",
+        "movements": [],
+        "typical_duration_min": [
+          16,
+          20
+        ],
+        "version_notes": "本条比较完整管弦乐配乐。音乐会资料没有明确全曲、组曲或选段，因此不能认定这些录音与2027年9月9日的现场演出版完全相同。作品另有钢琴缩编及后来的改编，不能直接套用本条时长；唱片将全曲分为一个或多个音轨，也不表示内容不同。约16分钟的布列兹与约19分钟的海廷克、拉特尔均为完整配乐，时长本身不能证明删节。",
+        "structure": {
+          "kind": "continuous",
+          "source": {
+            "title": "SLSO Program Notes: Stravinsky and Debussy — Jeux, a danced poem",
+            "url": "https://slso.org/stravinsky-debussy-january-10-11-2026/",
+            "verified": true
+          },
+          "note": "乐团的作品说明明确将《Jeux》描述为连续发展的音乐意识流；各场景通过不断变化的速度、动机和音色相接，没有一套适用于所有发行版本的独立乐章名称。"
+        },
+        "duration_evidence": {
+          "range_min": 16.1,
+          "range_max": 19.4,
+          "source": {
+            "title": "MusicBrainz: Jeux, L.126, CD 133 — recordings",
+            "url": "https://musicbrainz.org/work/2fa50190-6032-38a6-9f1a-65e2f3ff5d71",
+            "verified": true
+          },
+          "note": "这是该页代表性完整录音的实际跨度：布列兹／克利夫兰16:06，Märkl／里昂19:24；[16,20]是据此向外取整的实用预听区间，并非文献规定的绝对上下限。"
+        },
+        "identity_source": {
+          "title": "IMSLP: Jeux, CD 133 — catalogue information and scores",
+          "url": "https://imslp.org/wiki/Jeux_(Debussy,_Claude)"
+        },
+        "live_version": {
+          "status": "unknown",
+          "reason": "official programme does not state an exact live version"
+        },
+        "structure_required": true,
+        "selection_policy": "prelisten-identity-v2"
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Pierre Boulez",
+          "orchestra": "The Cleveland Orchestra",
+          "soloists": [],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "439 896-2；下载版 E4398962",
+          "recorded": "1993-03",
+          "venue": "Masonic Auditorium, Cleveland",
+          "release_title": "Debussy: La Mer, Nocturnes, Jeux & Première Rhapsodie",
+          "why": "结合BBC比较调查的选择与[Steve Schwartz对清晰而丰润录音的评价](https://www.classical.net/music/recs/reviews/d/dgg39896a.php)，我把它排在海廷克之前：它最适合作为反复追踪短动机、声部接力与整体走向的主要版本。这里的精确服务于色彩和感官吸引力，并不只是把音符拆开陈列；不过约16分钟的紧凑进程，留给你停驻、品味某个姿态的时间较少。上述声音评价来自乐评，我没有完整试听这份录音。",
+          "sources": [
+            {
+              "title": "Building a Library: Debussy — Jeux, 29 November 2003",
+              "url": "https://downloads.bbc.co.uk/radio3/classical/cdreview/bal1011.pdf",
+              "publication": "BBC Radio 3",
+              "critic": "Jonathan Swain",
+              "kind": "comparative survey",
+              "judgement": "比较调查首选布列兹／克利夫兰的DG录音；同次另荐海廷克为廉价选择。"
+            },
+            {
+              "title": "Debussy: Orchestral Works — Boulez / Cleveland",
+              "url": "https://www.classical.net/music/recs/reviews/d/dgg39896a.php",
+              "publication": "Classical Net",
+              "critic": "Steve Schwartz",
+              "kind": "review",
+              "judgement": "赞赏演奏及兼具丰润与清晰的录音，强调布列兹处理德彪西音色、织体的优势。"
+            },
+            {
+              "title": "Debussy: La Mer, Nocturnes, Jeux & Rhapsody for clarinet",
+              "url": "https://www.prestomusic.com/classical/products/7942826--debussy-la-mer-nocturnes-jeux-rhapsody-for-clarinet",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "列明DG发行编号，并将《Jeux》录音标为1993年3月、克利夫兰Masonic Auditorium；曲长16:03。"
+            }
+          ],
+          "completeness_risk": "低：完整管弦乐芭蕾配乐，单轨约16分钟；本条指1993年克利夫兰DG录音。",
+          "spotify_queries": [
+            "Debussy Jeux Boulez Cleveland",
+            "Boulez Debussy 4398962"
+          ],
+          "professional_sources": [
+            "BBC Radio 3"
+          ]
+        },
+        {
+          "rank": 2,
+          "conductor": "Bernard Haitink",
+          "orchestra": "Royal Concertgebouw Orchestra",
+          "soloists": [],
+          "label": "Philips；现以 Decca Duo 发行",
+          "catalogue_no": "438 742-2",
+          "recorded": "1979-05",
+          "venue": "Concertgebouw, Grote Zaal, Amsterdam",
+          "release_title": "Debussy: Orchestral Music",
+          "why": "相较罗斯，我更看重海廷克把转瞬即逝的片段放进连贯音乐语言中的能力：[Brian Wilson以此版为比较基准](https://www.musicweb-international.com/classrev/2017/Sep/Autumn_2017_1.pdf)，尤其赞赏它揭示《Jeux》与德彪西其他作品的联系。你可以沿着音色和乐句的呼应逐渐建立方向感，同时享受较舒展的感官流动；代价是模拟录音稍圆润的边缘，以及[J. Gordon Holt指出的小提琴偏突出、略带硬质感](https://www.stereophile.com/content/recording-january-1984-debussy-three-nocturnes-jeux)，它并非毫无保留的声音范本。",
+          "sources": [
+            {
+              "title": "Second Thoughts and Short Reviews: Autumn 2017/1 — Debussy ballets",
+              "url": "https://www.musicweb-international.com/classrev/2017/Sep/Autumn_2017_1.pdf",
+              "publication": "MusicWeb International",
+              "critic": "Brian Wilson",
+              "kind": "review",
+              "judgement": "将海廷克《Jeux》列为比较基准，赞赏其自然呈现德彪西作品间的联系。"
+            },
+            {
+              "title": "Recording of January 1984: Debussy — Three Nocturnes; Jeux",
+              "url": "https://www.stereophile.com/content/recording-january-1984-debussy-three-nocturnes-jeux",
+              "publication": "Stereophile",
+              "critic": "J. Gordon Holt",
+              "kind": "review",
+              "judgement": "肯定录音的深度、空间定位和丰润感，同时指出小提琴偏突出、略硬，以及模拟母带使部分边缘圆化。"
+            },
+            {
+              "title": "Building a Library: Debussy — Jeux, 29 November 2003",
+              "url": "https://downloads.bbc.co.uk/radio3/classical/cdreview/bal1011.pdf",
+              "publication": "BBC Radio 3",
+              "critic": "Jonathan Swain",
+              "kind": "comparative survey",
+              "judgement": "海廷克／音乐厅管弦乐团获当次廉价版本推荐。"
+            },
+            {
+              "title": "Debussy — Orchestral Music, Decca Duo 4387422",
+              "url": "https://www.prestomusic.com/classical/products/7927372--debussy-orchestral-music",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "列明发行编号、1979年录音、阿姆斯特丹音乐厅地点及《Jeux》19:00的曲长。"
+            }
+          ],
+          "completeness_risk": "低：完整《Jeux》，单轨约19分钟；合辑中的其他独奏者不参与本曲。",
+          "spotify_queries": [
+            "Debussy Jeux Haitink Concertgebouw",
+            "Haitink Debussy Orchestral Music 4387422"
+          ],
+          "professional_sources": [
+            "BBC Radio 3",
+            "MusicWeb International"
+          ]
+        },
+        {
+          "rank": 3,
+          "conductor": "François-Xavier Roth",
+          "orchestra": "Les Siècles",
+          "soloists": [],
+          "label": "Harmonia Mundi",
+          "catalogue_no": "HMM 905291",
+          "recorded": "2018-01",
+          "venue": "Philharmonie de Paris",
+          "release_title": "Debussy: Nocturnes, Jeux, Prélude à l'après-midi d'un faune",
+          "why": "我把罗斯排在水蓝之前，是因为[John Quinn所描述的透明织体、轻盈节奏与细致明暗](https://www.musicweb-international.com/classrev/2019/Jan/Debussy_nocturnes_HMM905291.htm)，更直接对应你想听清声部关系和色彩变化的目标；古乐器的价值在于这些区别，而非年代本身。Dan Morgan虽然不喜欢同碟其他作品，却同样肯定这里《Jeux》的温度、细节与现代感，Greg Keane也赞赏其木管和运动感。取舍是把注意力更多放在敏捷动作和音色转换上；若你更想长时间沉浸于丰厚、融合的弦乐声场，我仍优先推荐海廷克。",
+          "sources": [
+            {
+              "title": "Debussy: Jeux, Nocturnes — HMM905291",
+              "url": "https://www.musicweb-international.com/classrev/2019/Jan/Debussy_nocturnes_HMM905291.htm",
+              "publication": "MusicWeb International",
+              "critic": "John Quinn",
+              "kind": "review",
+              "judgement": "认为《Jeux》轻盈、灵活，具有近似布列兹的织体清晰度，节奏与明暗变化令人信服。"
+            },
+            {
+              "title": "Claude Debussy: Jeux, Nocturnes — Roth",
+              "url": "https://www.musicweb-international.com/classrev/2018/Dec/Debussy_nocturnes_HMM905291.htm",
+              "publication": "MusicWeb International",
+              "critic": "Dan Morgan",
+              "kind": "review",
+              "judgement": "虽对整张唱片有保留，却肯定《Jeux》兼具温暖、细节、清晰节奏和鲜明现代感。"
+            },
+            {
+              "title": "Debussy: Nocturnes, Jeux — Les Siècles / François-Xavier Roth",
+              "url": "https://limelight-arts.com.au/reviews/debussy-nocturnes-jeux-les-siecles-francois-xavier-roth/",
+              "publication": "Limelight",
+              "critic": "Greg Keane",
+              "kind": "review",
+              "judgement": "赞赏《Jeux》中通透的织体、世纪之交木管音色，以及同时保留的运动感。"
+            },
+            {
+              "title": "Debussy: Nocturnes, Jeux, Prélude à l'après-midi d'un faune",
+              "url": "https://www.prestomusic.com/classical/products/8497767--debussy-nocturnes-jeux-prelude-a-lapres-midi-dun-faune",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认HMM905291及演出组合；数字版《Jeux》曲长17:38。"
+            }
+          ],
+          "completeness_risk": "低：完整管弦乐配乐；此处指巴黎录音的音频版本。同号实体发行所附格拉纳达现场DVD是另一场演出。",
+          "spotify_queries": [
+            "Debussy Jeux Roth Les Siecles",
+            "Debussy HMM905291"
+          ],
+          "professional_sources": [
+            "MusicWeb International"
+          ]
+        },
+        {
+          "rank": 4,
+          "conductor": "Lan Shui",
+          "orchestra": "Singapore Symphony Orchestra",
+          "soloists": [],
+          "label": "BIS",
+          "catalogue_no": "BIS-2162 SACD",
+          "recorded": "2015-11",
+          "venue": "Esplanade Concert Hall, Singapore",
+          "release_title": "Debussy: Jeux, Khamma, La Boîte à joujoux",
+          "why": "相较拉特尔，我更优先采用[Dave Billinge对这一版结构清晰度的具体肯定](https://www.musicweb-international.com/classrev/2018/Jan/Debussy_jeux_BIS2162.htm)：他认为音乐通往结尾的过程始终可辨，精美音色没有掩盖建筑感。Gramophone的评论还肯定其戏剧张力、危险感与感官性，因此它适合把反复聆听从漂亮片段推进到整体理解；代价是BBC Music Magazine认为录音偶有轻微模糊，细线条的锐度并非始终如罗斯一般鲜明。",
+          "sources": [
+            {
+              "title": "Debussy: Jeux, Khamma, La Boîte à joujoux — BIS2162",
+              "url": "https://www.musicweb-international.com/classrev/2018/Jan/Debussy_jeux_BIS2162.htm",
+              "publication": "MusicWeb International",
+              "critic": "Dave Billinge",
+              "kind": "review",
+              "judgement": "特别赞赏《Jeux》的结构清晰度与有方向的推进，并肯定多声道录音的细节和空间。"
+            },
+            {
+              "title": "Debussy — Jeux: Gramophone October 2017 review excerpt",
+              "url": "https://www.prestomusic.com/classical/products/8314959--debussy-jeux",
+              "publication": "Gramophone；评论节录见Presto Music",
+              "critic": null,
+              "kind": "review",
+              "judgement": "认为《Jeux》戏剧性突出，起伏判断出色，兼具感官性与不安的威胁感。"
+            },
+            {
+              "title": "Debussy — Jeux: BBC Music Magazine November 2017 review excerpt",
+              "url": "https://www.prestomusic.com/classical/products/8314959--debussy-jeux",
+              "publication": "BBC Music Magazine；评论节录见Presto Music",
+              "critic": null,
+              "kind": "review",
+              "judgement": "肯定细密织体中的丰富细节，同时指出录音偶有轻微模糊。"
+            },
+            {
+              "title": "Second Thoughts and Short Reviews: Autumn 2017/1 — Debussy ballets",
+              "url": "https://www.musicweb-international.com/classrev/2017/Sep/Autumn_2017_1.pdf",
+              "publication": "MusicWeb International",
+              "critic": "Brian Wilson",
+              "kind": "identity",
+              "judgement": "列明《Jeux》于2015年11月录于新加坡滨海艺术中心，发行编号BIS-2162。"
+            }
+          ],
+          "completeness_risk": "低：完整《Jeux》，约19分钟；同碟《Khamma》及《La Boîte à joujoux》的他人配器署名不适用于《Jeux》。",
+          "spotify_queries": [
+            "Debussy Jeux Lan Shui Singapore",
+            "Debussy BIS 2162"
+          ],
+          "professional_sources": [
+            "MusicWeb International",
+            "Presto Music"
+          ]
+        },
+        {
+          "rank": 5,
+          "conductor": "Sir Simon Rattle",
+          "orchestra": "City of Birmingham Symphony Orchestra",
+          "soloists": [],
+          "label": "Warner Classics；原 EMI",
+          "catalogue_no": "9029667941",
+          "recorded": "1989-11-15至1989-11-17",
+          "venue": "Arts Centre, University of Warwick, United Kingdom",
+          "release_title": "Debussy: Images, Jeux & Musiques pour Le roi Lear",
+          "why": "[Ian Lace肯定其感官性、机锋及温暖而有细节的声音](https://www.musicweb-international.com/classrev/2008/july08/Debussy_Ravel_Rattle_5145652.htm)，BBC在2024年的比较调查也推荐这份伯明翰录音，它值得你用来体会人物关系和情绪姿态。它排在水蓝之后，是我更优先采用后者对整体结构的鲜明呈现；拉特尔更舒展、强调表情的方式则提供有价值的另一种读法。[较早的比较评论](https://www.theguardian.com/culture/2001/feb/23/classicalmusicandopera)对此有所保留，所以我没有仅凭较新的BBC推荐把它升为首选。",
+          "sources": [
+            {
+              "title": "Debussy: Images, Jeux & Musiques pour Le roi Lear — Building a Library recommendation",
+              "url": "https://www.prestomusic.com/classical/products/8918628--debussy-images-jeux-musiques-pour-le-roi-lear",
+              "publication": "BBC Radio 3；推荐结果由Presto Music记录",
+              "critic": "Flora Willson",
+              "kind": "comparative survey",
+              "judgement": "记录BBC Building a Library于2024年5月推荐此版《Jeux》。"
+            },
+            {
+              "title": "Debussy & Ravel: Orchestral Works — Rattle, EMI 5145652",
+              "url": "https://www.musicweb-international.com/classrev/2008/july08/Debussy_Ravel_Rattle_5145652.htm",
+              "publication": "MusicWeb International",
+              "critic": "Ian Lace",
+              "kind": "review",
+              "judgement": "肯定1989年《Jeux》的感官性与机锋；评价这批EMI录音温暖、宽阔而有细节。"
+            },
+            {
+              "title": "Debussy: Jeux",
+              "url": "https://www.theguardian.com/culture/2001/feb/23/classicalmusicandopera",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "comparative survey",
+              "judgement": "嫌其旋律塑形刻意。"
+            },
+            {
+              "title": "Debussy: Images, Jeux & Musiques pour Le roi Lear",
+              "url": "https://www.prestomusic.com/classical/products/8918628--debussy-images-jeux-musiques-pour-le-roi-lear",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认Warner发行编号9029667941、伯明翰演出组合及约19分半的完整《Jeux》。"
+            }
+          ],
+          "completeness_risk": "低：完整芭蕾配乐；本条指1989年伯明翰录音，非拉特尔与柏林爱乐的演出。",
+          "spotify_queries": [
+            "Debussy Jeux Rattle Birmingham",
+            "Rattle Debussy Images Jeux 9029667941"
+          ],
+          "professional_sources": [
+            "MusicWeb International",
+            "Presto Music",
+            "The Guardian"
+          ]
+        }
+      ],
+      "leads": [],
+      "policy_research": {
+        "policy": "prelisten-identity-v2",
+        "at": "2026-10-21T05:29:57+00:00",
+        "outcome": "refreshed"
+      },
+      "policy_research_history": [
+        {
+          "policy": "prelisten-identity-v1",
+          "at": "2026-10-15T22:47:22+00:00",
+          "prior_research": {
+            "spec": {
+              "composer": "Claude Debussy",
+              "work": "Jeux — poème dansé",
+              "version": "暂按作曲家原配器的完整芭蕾配乐准备；音乐会页面仅列 Jeux，未确认完整性或所用谱本。",
+              "movements": [],
+              "typical_duration_min": [
+                16,
+                20
+              ],
+              "version_notes": [
+                "这是连续作品，没有适合用来核验完整性的固定乐章列表；唱片分轨方式可以不同。",
+                "约16分钟和约19分钟均有完整录音，不能仅凭速度差判断删节。",
+                "钢琴缩谱及双钢琴改编属于不同编制，不是本轮推荐的管弦乐版本。",
+                "1988年 Boulez／Myriam Chimènes 校订版与早期出版谱存在校订差异；本场采用哪一版尚未公布。"
+              ],
+              "sources": [
+                {
+                  "title": "Rite of Spring",
+                  "url": "https://aucklandphil.nz/concert/rite-of-spring/",
+                  "publication": "Auckland Philharmonia",
+                  "critic": null,
+                  "kind": "identity",
+                  "judgement": "确认2027年9月9日节目包含 Jeux；没有说明全曲、选段或谱本。"
+                },
+                {
+                  "title": "Jeux — LA Phil",
+                  "url": "https://www.laphil.com/works/jeux",
+                  "publication": "Los Angeles Philharmonic",
+                  "critic": null,
+                  "kind": "identity",
+                  "judgement": "确认作品为 Debussy 的管弦乐芭蕾配乐，参考时长约17分钟。"
+                },
+                {
+                  "title": "Jeux : poème dansé — édition de Pierre Boulez et Myriam Chimènes",
+                  "url": "https://catalogue.bnf.fr/ark%3A/12148/cb395972268",
+                  "publication": "Bibliothèque nationale de France",
+                  "critic": null,
+                  "kind": "identity",
+                  "judgement": "确认 FL 133 及1988年管弦乐校订版的身份。"
+                }
+              ]
+            },
+            "candidates": [
+              {
+                "rank": 1,
+                "conductor": "Pierre Boulez",
+                "orchestra": "The Cleveland Orchestra",
+                "soloists": [],
+                "label": "Deutsche Grammophon",
+                "catalogue_no": "439 896-2",
+                "recorded": "1993-03",
+                "venue": "Masonic Auditorium, Cleveland",
+                "release_title": "Debussy: Nocturnes; Première Rhapsodie; Jeux; La Mer",
+                "why": "BBC 的比较节目将它选为首选，Stereo Review 则认为这次重录把既有洞察与更温暖的表达结合起来；据这些评论，我将它排在 Haitink 前面，作为反复追踪声部交接与音乐连续性的起点。约16分钟的推进很紧凑，相比 Haitink 约19分钟的演绎，留给局部停驻的空间较少；这是评论与录音资料支持的选片判断，我没有完整试听。",
+                "sources": [
+                  {
+                    "title": "Building a Library: Debussy — Jeux, 29 November 2003",
+                    "url": "https://downloads.bbc.co.uk/radio3/classical/cdreview/bal1011.pdf",
+                    "publication": "BBC Radio 3 — Building a Library",
+                    "critic": "Jonathan Swain",
+                    "kind": "comparative survey",
+                    "judgement": "将 Boulez／Cleveland 的 DG 439 896-2 列为首选；同时推荐 Haitink 和 Ansermet。"
+                  },
+                  {
+                    "title": "Debussy: Jeux",
+                    "url": "https://www.theguardian.com/culture/2001/feb/23/classicalmusicandopera",
+                    "publication": "The Guardian",
+                    "critic": "Andrew Clements",
+                    "kind": "comparative survey",
+                    "judgement": "Clements regards the Cleveland DG recording as near-definitive."
+                  },
+                  {
+                    "title": "Debussy: La Mer; Nocturnes; Jeux; Rhapsody for Clarinet — September 1995, p.106",
+                    "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-HiFI-Stereo/90s/Stereo-Review-1995-09.pdf",
+                    "publication": "Stereo Review",
+                    "critic": null,
+                    "kind": "review",
+                    "judgement": "评价演奏出色、录音宽阔；认为新版增加解释上的温暖，并保留洞察和技术精确。"
+                  },
+                  {
+                    "title": "DEBUSSY Nocturnes, La Mer, Jeux / Boulez",
+                    "url": "https://www.deutschegrammophon.com/en/catalogue/products/debussy-nocturnes-la-mer-jeux-boulez-3062",
+                    "publication": "Deutsche Grammophon",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "确认演奏者、发行标题、1995年发行及对应439896的UPC。"
+                  },
+                  {
+                    "title": "Debussy: La Mer, Nocturnes, Jeux & Rhapsody for clarinet — track metadata",
+                    "url": "https://www.prestomusic.com/classical/products/7942826--debussy-la-mer-nocturnes-jeux-rhapsody-for-clarinet",
+                    "publication": "Presto Music",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "仅用于身份核验：Jeux 为1993年3月的 Masonic Auditorium 录音，时长16:03。"
+                  }
+                ],
+                "completeness_risk": "低：发行包含完整 Jeux 单轨，16:03不代表选段。BBC旧选片表将录年列为1991，与逐曲资料不一致；本字段采用1993年，1991年属于同碟的 Première Rhapsodie。",
+                "spotify_queries": [
+                  "Debussy Jeux Boulez Cleveland",
+                  "Boulez Debussy 439896",
+                  "Debussy Nocturnes Jeux La Mer Boulez"
+                ],
+                "professional_sources": [
+                  "BBC Radio 3",
+                  "The Guardian"
+                ]
+              },
+              {
+                "rank": 2,
+                "conductor": "Bernard Haitink",
+                "orchestra": "Royal Concertgebouw Orchestra",
+                "soloists": [],
+                "label": "Decca Eloquence；原始录音为 Philips",
+                "catalogue_no": "476 8502",
+                "recorded": "1979-05",
+                "venue": "Concertgebouw, Grote Zaal, Amsterdam",
+                "release_title": "Debussy: Le Martyre de Saint Sébastien; Danses; Berceuse héroïque; Marche écossaise; Première Rapsodie; Jeux",
+                "why": "BBC 比较节目也推荐这一录音，Clements 肯定其精确与色彩，因此它不是仅供历史对照的备选。我的使用建议是将约19分钟的演绎作为另一种时间尺度，逐句追踪情绪转折，再与 Boulez 的紧凑推进比较；取舍是较宽的步幅不一定最适合你第一次把握全曲的连续运动，我没有完整试听。",
+                "sources": [
+                  {
+                    "title": "Building a Library: Debussy — Jeux, 29 November 2003",
+                    "url": "https://downloads.bbc.co.uk/radio3/classical/cdreview/bal1011.pdf",
+                    "publication": "BBC Radio 3 — Building a Library",
+                    "critic": "Jonathan Swain",
+                    "kind": "comparative survey",
+                    "judgement": "推荐 Haitink／Concertgebouw 的1979年录音；节目列出的载体为 Philips 438 742-2。"
+                  },
+                  {
+                    "title": "Debussy: Jeux",
+                    "url": "https://www.theguardian.com/culture/2001/feb/23/classicalmusicandopera",
+                    "publication": "The Guardian",
+                    "critic": "Andrew Clements",
+                    "kind": "comparative survey",
+                    "judgement": "Clements praises Haitink’s precision and colour."
+                  },
+                  {
+                    "title": "Debussy: Le Martyre de S. Sebastien; Danses; Berceuse héroïque; Marche écossaise",
+                    "url": "https://www.eloquenceclassics.com/releases-archive/le-martyre-de-s-sebastien-danse-sacree-et-danse-profane-berceuse-heroique/",
+                    "publication": "Eloquence Classics",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "仅用于身份核验：确认4768502收录 Haitink 的 Jeux，录于1979年5月阿姆斯特丹音乐厅。"
+                  },
+                  {
+                    "title": "Debussy — Orchestral Music",
+                    "url": "https://www.prestomusic.com/classical/products/7927372--debussy-orchestral-music",
+                    "publication": "Presto Music",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "仅用于身份核验：同一录音亦见4387422合集，Jeux 时长19:00。"
+                  }
+                ],
+                "completeness_risk": "低：完整 Jeux；4768502和4387422是不同搭配的发行，不能把整张专辑时长当成 Jeux 时长。该作品没有独奏者；合集中的单簧管和竖琴独奏属于其他作品。",
+                "spotify_queries": [
+                  "Debussy Jeux Haitink Concertgebouw",
+                  "Haitink Debussy Orchestral Music",
+                  "Debussy Haitink 1979 Jeux"
+                ],
+                "professional_sources": [
+                  "BBC Radio 3",
+                  "The Guardian"
+                ]
+              }
+            ],
+            "leads": [
+              {
+                "conductor": "François-Xavier Roth",
+                "orchestra": "Les Siècles",
+                "soloists": [],
+                "label": "Harmonia Mundi",
+                "catalogue_no": "HMM 905291",
+                "recorded": "2018-01",
+                "venue": "Philharmonie de Paris",
+                "release_title": "Debussy: Jeux; Nocturnes; Prélude à l’après-midi d’un faune",
+                "why": "Limelight 的 Greg Keane 认为它同时展现透明织体与舞蹈动作感，尤其肯定时代木管的表现；这使它成为值得补核的声部色彩选择。不能仅凭使用时代乐器就认为它更合适，我没有完整试听，也没有在本轮取得第二家专业刊物的可核阅原文。",
+                "sources": [
+                  {
+                    "title": "Debussy: Nocturnes, Jeux — Les Siècles/François-Xavier Roth",
+                    "url": "https://limelight-arts.com.au/reviews/debussy-nocturnes-jeux-les-siecles-francois-xavier-roth/",
+                    "publication": "Limelight",
+                    "critic": "Greg Keane",
+                    "kind": "review",
+                    "judgement": "认为 Jeux 的织体通透，时代木管色彩突出，同时传达人物动作的活力。"
+                  },
+                  {
+                    "title": "Debussy: Jeux / Nocturnes — original Harmonia Mundi booklet",
+                    "url": "https://eclassical.textalk.se/shop/17115/art84/5031784-ac6519-3149020935576_01.pdf",
+                    "publication": "Harmonia Mundi",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "确认演奏者、HMM905291及2018年1月巴黎爱乐音乐厅录音。"
+                  }
+                ],
+                "completeness_risk": "低：完整 Jeux，约17:38；不要混同 Roth／London Symphony Orchestra 的另一录音。",
+                "spotify_queries": [
+                  "Debussy Jeux Roth Les Siecles",
+                  "Roth Debussy Nocturnes 905291",
+                  "Les Siecles Jeux Nocturnes"
+                ],
+                "what_is_unverified": "录音身份已核实；Gramophone评论目前只取得图书馆摘要和零售转引，未核阅原刊或完整专业评论转载，因此不将它算作第二刊，暂不排名。"
+              }
+            ],
+            "attempts": [
+              {
+                "tier": "candidate",
+                "rank": 1,
+                "candidate": "Pierre Boulez / The Cleveland Orchestra / Deutsche Grammophon",
+                "status": "insufficient",
+                "failures": [],
+                "warnings": [
+                  "no reliable section list: completeness rests on duration and the release's track list"
+                ],
+                "evidence": {
+                  "verdict": "unknown",
+                  "findings": "所给 Spotify 元数据与 DG 439 896-2 的 Boulez／Cleveland 录音一致；DG 官方页确认演奏者及发行身份。Presto 曲目表将完整作品 Jeux 列为单轨16:03，录于1993年3月、Cleveland 的 Masonic Auditorium；所选第5轨与之对应，支持完整性，且无跨轨排序问题，16.1分钟的显示差异不足以说明删节。然而，Auckland Philharmonia 本场页面仅列 Jeux，没有公布所用谱本或明确全曲范围，因此尚不能确认录音与现场版本完全一致，也没有证据判定存在冲突。",
+                  "sources": [
+                    {
+                      "title": "DEBUSSY Nocturnes, La Mer, Jeux / Boulez — Deutsche Grammophon",
+                      "url": "https://www.deutschegrammophon.com/en/catalogue/products/debussy-nocturnes-la-mer-jeux-boulez-3062"
+                    },
+                    {
+                      "title": "Debussy: La Mer, Nocturnes, Jeux & Rhapsody for clarinet — Presto Music 曲目及录音资料",
+                      "url": "https://www.prestomusic.com/classical/products/7942826--debussy-la-mer-nocturnes-jeux-rhapsody-for-clarinet"
+                    },
+                    {
+                      "title": "Rite of Spring — Auckland Philharmonia",
+                      "url": "https://aucklandphil.nz/concert/rite-of-spring/"
+                    }
+                  ]
+                },
+                "search_expanded": false
+              },
+              {
+                "tier": "candidate",
+                "rank": 2,
+                "candidate": "Bernard Haitink / Royal Concertgebouw Orchestra / Decca Eloquence；原始录音为 Philips",
+                "status": "insufficient",
+                "failures": [],
+                "warnings": [
+                  "no reliable section list: completeness rests on duration and the release's track list"
+                ],
+                "evidence": {
+                  "verdict": "unknown",
+                  "findings": "发行资料支持这是所需的 Haitink／Royal Concertgebouw Orchestra 1979年5月录音的再版：Presto 与 Eloquence 的录音日期、地点和演出者一致。Universal 官方曲目表将 Jeux 完整列为第4轨、19:00，支持单轨选曲，无需补选其他乐章；所给 Spotify 时长18.9分钟约为18:54，这几秒差异本身不能证明删节。可是 Auckland Philharmonia 音乐会页面仅列 Jeux，未说明完整性或采用谱本，因此尚不能确认录音与现场版本完全一致，也没有足够证据判为冲突。",
+                  "sources": [
+                    {
+                      "title": "Universal Music — Debussy: Trois Nocturnes; Jeux",
+                      "url": "https://www.universalmusic.it/musica-classica/album/debussy-trois-nocturnes-jeux_36164711899/"
+                    },
+                    {
+                      "title": "Presto Music — Debussy: Trois Nocturnes & Jeux, Philips 4762604",
+                      "url": "https://www.prestomusic.com/classical/products/7932732--debussy-trois-nocturnes-jeux"
+                    },
+                    {
+                      "title": "Eloquence Classics — Debussy, 4768502",
+                      "url": "https://www.eloquenceclassics.com/releases-archive/le-martyre-de-s-sebastien-danse-sacree-et-danse-profane-berceuse-heroique/"
+                    },
+                    {
+                      "title": "Auckland Philharmonia — Rite of Spring",
+                      "url": "https://aucklandphil.nz/concert/rite-of-spring/"
+                    }
+                  ]
+                },
+                "search_expanded": false
+              },
+              {
+                "tier": "lead",
+                "rank": 1,
+                "candidate": "François-Xavier Roth / Les Siècles / Harmonia Mundi",
+                "status": "insufficient",
+                "failures": [],
+                "warnings": [
+                  "no reliable section list: completeness rests on duration and the release's track list",
+                  "unverified lead (录音身份已核实；Gramophone评论目前只取得图书馆摘要和零售转引，未核阅原刊或完整专业评论转载，因此不将它算作第二刊，暂不排名。): must be confirmed from a cited source"
+                ],
+                "evidence": {
+                  "verdict": "unknown",
+                  "findings": "所给 Spotify 演奏者、专辑名称及所选第2轨与 Harmonia Mundi HMM 905291 相符，原厂册确认是 Roth／Les Siècles 于2018年1月在巴黎爱乐音乐厅的录音。册中将 Jeux 整部独幕芭蕾列为单轨17:38，支持所选曲目完整且无分轨遗漏或错序；17.6分钟只是近似值。Auckland Philharmonia 音乐会页面仅列 Jeux，未明确完整性或采用的校订谱本，而唱片册仅注明 Universal-Durand 出版社，因此无法确认录音与现场版本完全一致，也没有证据判定冲突。",
+                  "sources": [
+                    {
+                      "title": "Harmonia Mundi — Debussy: Jeux / Nocturnes 原厂册",
+                      "url": "https://eclassical.textalk.se/shop/17115/art84/5031784-ac6519-3149020935576_01.pdf"
+                    },
+                    {
+                      "title": "Auckland Philharmonia — Rite of Spring, 9 September 2027",
+                      "url": "https://aucklandphil.nz/concert/rite-of-spring/"
+                    }
+                  ]
+                },
+                "search_expanded": false
+              }
+            ]
+          }
+        },
+        {
+          "policy": "prelisten-identity-v1",
+          "at": "2026-10-16T12:44:24+00:00",
+          "prior_research": {
+            "spec": {
+              "composer": "Claude Debussy",
+              "work": "Jeux — Poème dansé",
+              "version": "德彪西原配器的完整独幕芭蕾配乐，1912–1913",
+              "movements": [],
+              "structure": {
+                "kind": "continuous",
+                "source": {
+                  "title": "SLSO Program Notes: Stravinsky and Debussy — Jeux",
+                  "url": "https://slso.org/stravinsky-debussy-january-10-11-2026/",
+                  "verified": true
+                },
+                "note": "乐团节目说明明确将其描述为连续发展的音乐意识流；局部速度、织体和舞台动作频繁变化，但不是具有固定乐章表的作品。"
+              },
+              "typical_duration_min": [
+                16,
+                20
+              ],
+              "duration_evidence": null,
+              "duration_note": "这是依据完整录音时长给出的实用估计，并非某一来源直接公布的区间：下列布列兹版16:06，德内夫版17:32，罗斯版17:38，海廷克版19:00。身份来源中的曲目表可核对这些数字。",
+              "version_notes": [
+                "按音乐会说明，现场未明确全曲、组曲或选段；这里选择完整作品供预听，不声称与尚未公布的现场用谱等同。",
+                "存在钢琴缩编、双钢琴改编及不同校订谱；本项只比较原管弦乐全曲，未逐一确认各录音采用的具体印次或校订本。",
+                "唱片可以把全曲编为单轨，也可以依据舞台动作分轨；分轨数量不代表作品具有固定乐章，也不能单凭时长较短就判定删节。"
+              ],
+              "identity_source": {
+                "title": "Jeux, CD 133 — work information and scores",
+                "url": "https://imslp.org/wiki/Jeux%2C_CD_133_%28Debussy%2C_Claude%29"
+              },
+              "ranking_basis": "先检索比较性推荐，再交叉核对具体录音评论。以下排序是我依据评论与你的聆听目标作出的判断；我没有亲自完整试听这些录音，评论家的评价与我的用途推断分别表述。",
+              "live_version": {
+                "status": "unknown",
+                "reason": "official programme does not state an exact live version"
+              },
+              "structure_required": true,
+              "selection_policy": "prelisten-identity-v1"
+            },
+            "candidates": [
+              {
+                "rank": 2,
+                "conductor": "Bernard Haitink",
+                "orchestra": "Royal Concertgebouw Orchestra",
+                "soloists": [],
+                "label": "Philips；后由Decca再版",
+                "catalogue_no": "438 742-2；再版写作4387422",
+                "recorded": "1979年5月",
+                "venue": "Concertgebouw，Grote Zaal，阿姆斯特丹",
+                "release_title": "Debussy: Orchestral Music",
+                "why": "BBC Music Magazine 的 Ates Orga 赞赏《Jeux》富于诱惑、深思与细密明暗，以及开放而聚焦的录音；BBC比较栏目也将其列为推荐版本。相较下一位布列兹，我更看重这种细节与气氛共同成立的证据，适合从被情绪吸引逐渐听懂乐句和声部接续。取舍是其较从容的叙述：若你更想集中追踪迅速转换中的组织精度，布列兹仍是有力的补充。",
+                "sources": [
+                  {
+                    "title": "Debussy: Images; Nocturnes; La mer; Prélude à l’après-midi d’un faune; Jeux",
+                    "url": "https://www.classical-music.com/reissues/debussy-25",
+                    "publication": "BBC Music Magazine",
+                    "critic": "Ates Orga",
+                    "kind": "review",
+                    "judgement": "特别肯定《Jeux》的诱惑力、思考性、从容和细腻层次，并称声音开放而聚焦。"
+                  },
+                  {
+                    "title": "Debussy: Jeux — Building a classical library",
+                    "url": "https://www.theguardian.com/culture/2001/feb/23/classicalmusicandopera",
+                    "publication": "The Guardian",
+                    "critic": "Andrew Clements",
+                    "kind": "comparative survey",
+                    "judgement": "Praises Haitink’s precision and colour."
+                  },
+                  {
+                    "title": "Building a Library — Debussy: Jeux，2003年11月29日，PDF第107页",
+                    "url": "https://downloads.bbc.co.uk/radio3/classical/cdreview/bal1011.pdf",
+                    "publication": "BBC Radio 3 — Building a Library",
+                    "critic": "Jonathan Swain",
+                    "kind": "comparative survey",
+                    "judgement": "列为Budget-price Choice；这里只采用其推荐结论，不把价格作为本次排序依据。"
+                  },
+                  {
+                    "title": "Debussy: Orchestral Music — 4387422，逐曲身份资料",
+                    "url": "https://www.prestomusic.com/classical/products/7927372--debussy-orchestral-music",
+                    "publication": "Presto Music",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "仅用于确认目录号、演奏者、1979年5月录音、音乐厅及《Jeux》19:00；不采用零售商推荐。"
+                  }
+                ],
+                "completeness_risk": "低：完整《Jeux》19:00。合集中另有van Beinum指挥的其他作品，不能把整套唱片的所有轨道都归给海廷克。",
+                "spotify_queries": [
+                  "Debussy Jeux Haitink Concertgebouw",
+                  "Haitink Debussy Orchestral Music",
+                  "Debussy Haitink 4387422"
+                ],
+                "professional_sources": [
+                  "BBC Music Magazine",
+                  "BBC Radio 3",
+                  "The Guardian"
+                ]
+              },
+              {
+                "rank": 3,
+                "conductor": "Pierre Boulez",
+                "orchestra": "The Cleveland Orchestra",
+                "soloists": [],
+                "label": "Deutsche Grammophon",
+                "catalogue_no": "439 896-2",
+                "recorded": "1993年3月（《Jeux》；专辑另含1991年录音）",
+                "venue": "Masonic Auditorium，克利夫兰",
+                "release_title": "Debussy: La Mer; Nocturnes; Jeux; Première Rhapsodie",
+                "why": "Clements的比较文章与Jonathan Swain的BBC栏目都把这版置于首选位置，而Christopher Lambton在BBC Music Magazine肯定清晰、精确和细微动态，却批评其过于拘谨、融合整齐。相较下一位德内夫，我保留它在前，是因为跨版本比较中的支持更明确；按这些评价推断，它尤其适合反复追踪碎片之间的联系。取舍正是评论分歧所在：组织清楚未必同时带来你期待的色彩舒展与情绪流动，所以它没有排在前两位。",
+                "sources": [
+                  {
+                    "title": "Debussy: Jeux — Building a classical library",
+                    "url": "https://www.theguardian.com/culture/2001/feb/23/classicalmusicandopera",
+                    "publication": "The Guardian",
+                    "critic": "Andrew Clements",
+                    "kind": "comparative survey",
+                    "judgement": "Selects Boulez’s Cleveland DG recording as near-definitive."
+                  },
+                  {
+                    "title": "Building a Library — Debussy: Jeux，2003年11月29日，PDF第107页",
+                    "url": "https://downloads.bbc.co.uk/radio3/classical/cdreview/bal1011.pdf",
+                    "publication": "BBC Radio 3 — Building a Library",
+                    "critic": "Jonathan Swain",
+                    "kind": "comparative survey",
+                    "judgement": "将DG 439 896-2列为First Choice；该表笼统记载的1991年不用于认定《Jeux》的录音日期。"
+                  },
+                  {
+                    "title": "Debussy: Nocturnes; Jeux; La mer; Première rhapsodie",
+                    "url": "https://www.classical-music.com/reviews/orchestral/debussy-48",
+                    "publication": "BBC Music Magazine",
+                    "critic": "Christopher Lambton",
+                    "kind": "review",
+                    "judgement": "赞演奏精确、动态细腻、录音清晰，但认为表现拘谨，过度融合的合奏削弱配器的想象空间。"
+                  },
+                  {
+                    "title": "Debussy: Nocturnes, La Mer, Jeux / Boulez",
+                    "url": "https://www.deutschegrammophon.com/de/katalog/produkte/debussy-nocturnes-la-mer-jeux-boulez-3062",
+                    "publication": "Deutsche Grammophon",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "确认原发行、曲目、演奏者及UPC 00028943989626；发行日期为1995年1月6日。"
+                  },
+                  {
+                    "title": "Boulez & The Cleveland Orchestra — 同一录音再版的逐曲资料",
+                    "url": "https://www.prestomusic.com/classical/products/8306220--boulez-the-cleveland-orchestra",
+                    "publication": "Presto Music",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "仅核身份：《Jeux》16:06，标注1993年3月7日录于Masonic Auditorium；1991年属于其他曲目。"
+                  }
+                ],
+                "completeness_risk": "低：16:06为该完整录音的正常时长，不能因明显短于海廷克就判为选段。须认准克利夫兰／DG，避免混入布列兹较早的New Philharmonia／CBS录音；Franklin Cohen是同碟《第一狂想曲》的独奏者，不是《Jeux》的独奏者。",
+                "spotify_queries": [
+                  "Debussy Jeux Boulez Cleveland",
+                  "Boulez Debussy 4398962",
+                  "Debussy Jeux Boulez Deutsche Grammophon"
+                ],
+                "professional_sources": [
+                  "BBC Music Magazine",
+                  "BBC Radio 3",
+                  "The Guardian"
+                ]
+              }
+            ],
+            "leads": [
+              {
+                "rank": 1,
+                "conductor": "François-Xavier Roth",
+                "orchestra": "Les Siècles",
+                "soloists": [],
+                "label": "Harmonia Mundi",
+                "catalogue_no": "HMM 905291",
+                "recorded": "2018年1月",
+                "venue": "Philharmonie de Paris，巴黎",
+                "release_title": "Debussy: Jeux / Nocturnes / Prélude à l’après-midi d’un faune",
+                "why": "Limelight 的 Greg Keane 肯定透明织体与运动感并存；Classica 的 Jacques Bonnaure 则认为，各声部鲜明的音色使《Jeux》的复杂组织更容易把握，而且演奏自然、有生命力。按你的用途，我因此把它放在海廷克之前：反复聆听时，较容易追踪短小动机如何换手、变色，并连成情绪变化。取舍是优先选择声部个性与动作感，而把海廷克受到赞赏的从容、细密阴影放在第二位；这不是专业评论的一致排名。",
+                "sources": [
+                  {
+                    "title": "Debussy: Nocturnes, Jeux (Les Siècles/François-Xavier Roth)",
+                    "url": "https://limelight-arts.com.au/reviews/debussy-nocturnes-jeux-les-siecles-francois-xavier-roth/",
+                    "publication": "Limelight",
+                    "critic": "Greg Keane",
+                    "kind": "review",
+                    "judgement": "明确评价本版《Jeux》：尤其赞赏世纪之交木管带来的透明织体，同时保留人物活动的运动感。"
+                  },
+                  {
+                    "title": "Debussy en V.O. — Classica，2019年2月，第83页，原刊页面PDF",
+                    "url": "https://www.clicmusique.com/reviews/Classica_209_2019-02.pdf",
+                    "publication": "Classica",
+                    "critic": "Jacques Bonnaure",
+                    "kind": "review",
+                    "judgement": "认为历史乐器使各声部更有个性，《Jeux》的复杂音色甚至比布列兹的著名透明处理更易理解；同时赞其自然呼吸与强烈对比。"
+                  },
+                  {
+                    "title": "Debussy: Jeux / Nocturnes — 唱片说明书",
+                    "url": "https://eclassical.textalk.se/shop/17115/art84/5031784-ac6519-3149020935576_01.pdf",
+                    "publication": "Harmonia Mundi",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "确认演奏者、历史乐器配置、2018年1月巴黎录音及完整《Jeux》单轨17:38。"
+                  },
+                  {
+                    "title": "Harmonia Mundi selected discography — Nocturnes–Jeux",
+                    "url": "https://www.harmoniamundi.com/wp-content/uploads/2025/03/905382_booklet.pdf",
+                    "publication": "Harmonia Mundi",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "厂牌目录确认这组演奏与发行编号HMM 905291的对应关系。"
+                  }
+                ],
+                "completeness_risk": "低：CD完整《Jeux》为第2轨17:38。部分实体发行附有另一次音乐会DVD；本排名针对巴黎录制的CD音轨。",
+                "spotify_queries": [
+                  "Debussy Jeux Roth Les Siècles",
+                  "Roth Jeux Nocturnes 2018",
+                  "Debussy HMM905291"
+                ],
+                "professional_sources": [],
+                "what_is_unverified": "only 0 professional publication(s) with a working link (none); 2 required"
+              },
+              {
+                "rank": 4,
+                "conductor": "Stéphane Denève",
+                "orchestra": "Royal Scottish National Orchestra",
+                "soloists": [],
+                "label": "Chandos",
+                "catalogue_no": "CHSA 5102(2)",
+                "recorded": "2011年",
+                "venue": "Glasgow Royal Concert Hall，格拉斯哥",
+                "release_title": "Stéphane Denève conducts Debussy — Orchestral Works",
+                "why": "Fiona Maddocks肯定其精准、透明与激情；Geoffrey Norris也认为德内夫让清楚的配器、能量、克制和色彩共同服务于鲜活的音乐形象。依据这些评论，我把它视为理解舞蹈动作、乐句呼吸和气氛变化的优秀选择，但此次核到的证据主要是专辑评论，跨版本比较的支持弱于前三位。取舍是它提供更直接的鲜活感，却没有足够比较证据让我把它放到布列兹之前；这不是判定其演奏较平淡。",
+                "sources": [
+                  {
+                    "title": "Debussy: Orchestral Works – review",
+                    "url": "https://www.theguardian.com/music/2012/may/13/debussy-orchestral-works-stephan-deneve-review",
+                    "publication": "The Observer / The Guardian网站",
+                    "critic": "Fiona Maddocks",
+                    "kind": "review",
+                    "judgement": "Praises precision, transparency and passion, explicitly including Jeux."
+                  },
+                  {
+                    "title": "Debussy: Orchestral Works, CD review — 2012年6月22日原报评论存档PDF",
+                    "url": "https://www.stephanedeneve.com/wp-content/uploads/2012/06/97951407-Debussy-Orchestral-Works-CD-Review-Telegraph.pdf",
+                    "publication": "The Daily Telegraph",
+                    "critic": "Geoffrey Norris",
+                    "kind": "review",
+                    "judgement": "评论明确包括《Jeux》，认为整套演奏以精细处理及能量、克制、色彩的结合，使作品形象清楚而鲜活；链接为指挥官网保存的原报页面。"
+                  },
+                  {
+                    "title": "Stéphane Denève conducts Debussy — CHSA 5102",
+                    "url": "https://www.chandos.net/products/catalogue/CHSA%205102",
+                    "publication": "Chandos",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "仅采用厂牌身份资料：2011年录音、乐团、指挥、场地；《Jeux》合计17:32，分为十轨。"
+                  }
+                ],
+                "completeness_risk": "中等检索风险、低内容风险：完整《Jeux》是CD1第6至15轨，须连续播放十轨；第6轨只有2:12，不能单独加入预听清单后当作全曲。",
+                "spotify_queries": [
+                  "Debussy Jeux Deneve Scottish",
+                  "Stephane Deneve conducts Debussy",
+                  "Debussy CHSA5102"
+                ],
+                "professional_sources": [
+                  "The Guardian"
+                ],
+                "what_is_unverified": "only 1 professional publication(s) with a working link (The Guardian); 2 required"
+              }
+            ],
+            "attempts": [
+              {
+                "tier": "candidate",
+                "rank": 1,
+                "candidate": "Bernard Haitink / Royal Concertgebouw Orchestra / Philips；后由Decca再版",
+                "status": "reject",
+                "failures": [
+                  "source-verified duration evidence is required for a continuous work"
+                ],
+                "warnings": [],
+                "evidence": null,
+                "search_expanded": false
+              },
+              {
+                "tier": "candidate",
+                "rank": 2,
+                "candidate": "Pierre Boulez / The Cleveland Orchestra / Deutsche Grammophon",
+                "status": "reject",
+                "failures": [
+                  "source-verified duration evidence is required for a continuous work"
+                ],
+                "warnings": [],
+                "evidence": null,
+                "search_expanded": false
+              },
+              {
+                "tier": "lead",
+                "rank": 1,
+                "candidate": "François-Xavier Roth / Les Siècles / Harmonia Mundi",
+                "status": "reject",
+                "failures": [
+                  "source-verified duration evidence is required for a continuous work"
+                ],
+                "warnings": [
+                  "unverified lead (only 0 professional publication(s) with a working link (none); 2 required): must be confirmed from a cited source"
+                ],
+                "evidence": null,
+                "search_expanded": false
+              },
+              {
+                "tier": "lead",
+                "rank": 2,
+                "candidate": "Stéphane Denève / Royal Scottish National Orchestra / Chandos",
+                "status": "reject",
+                "failures": [
+                  "source-verified duration evidence is required for a continuous work"
+                ],
+                "warnings": [
+                  "unverified lead (only 1 professional publication(s) with a working link (The Guardian); 2 required): must be confirmed from a cited source"
+                ],
+                "evidence": null,
+                "search_expanded": false
+              }
+            ]
+          }
+        },
+        {
+          "policy": "prelisten-identity-v2",
+          "at": "2026-10-21T05:29:57+00:00",
+          "prior_research": {
+            "spec": {
+              "composer": "Claude Debussy",
+              "work": "Jeux — Poème dansé",
+              "version": "Complete ballet score for orchestra, orchestrated by Debussy.",
+              "movements": [],
+              "structure": {
+                "kind": "continuous",
+                "source": {
+                  "title": "Saint Louis Symphony Orchestra: Stravinsky and Debussy — program notes",
+                  "url": "https://slso.org/stravinsky-debussy-january-10-11-2026/",
+                  "verified": true
+                },
+                "note": "Yvonne Frindle explicitly describes Jeux as continuous development following the stage directions. Its changing episodes do not constitute a stable list of separately named movements."
+              },
+              "typical_duration_min": [
+                16,
+                20
+              ],
+              "duration_evidence": null,
+              "duration_notes": "The practical range is an editorial estimate, not a published range quoted from one source: Boulez's complete recording lasts approximately 16 minutes, Roth's 17:38, and IMSLP gives a nominal duration of 20 minutes.",
+              "version_notes": [
+                "The supplied concert listing does not establish whether the live performance is complete, an excerpt, or another edition. These recommendations evaluate the complete orchestral ballet without claiming equivalence to an unpublished live version.",
+                "The composer’s piano reduction and other piano arrangements are different recording identities and are excluded.",
+                "The 1913 first edition and the Boulez–Chimènes critical edition published in 1988 are documented score editions; an edition credit alone does not indicate a shortened suite.",
+                "Tempo choices and track indexing affect duration. A performance near 16 minutes is not, by itself, evidence of cuts."
+              ],
+              "assessment_basis": "This is a synthesis of professional criticism, not a claim that I have personally auditioned these recordings in full. The 2003 BBC comparison predates Roth's recording; the ranking below is my assessment for the stated listening priorities, not a consensus ranking.",
+              "sources": [
+                {
+                  "title": "IMSLP: Jeux, CD 133",
+                  "url": "https://imslp.org/wiki/Jeux,_CD_133_(Debussy,_Claude)",
+                  "supports": "Catalogue numbers, one ballet of 709 bars, score editions, piano reduction and nominal 20-minute duration."
+                },
+                {
+                  "title": "Harmonia Mundi: Nocturnes. Jeux",
+                  "url": "https://www.harmoniamundi.com/en/albums/nocturnes-jeux/",
+                  "supports": "Roth's complete Jeux track is listed as 17:38."
+                },
+                {
+                  "title": "WCLV Program Guide, 3 July 2024",
+                  "url": "https://www.ideastream.org/arts-culture/2024-07-02/wclv-program-guide-07-03-2024",
+                  "supports": "Boulez's DG 439896-2 Jeux track is listed as 16:03."
+                }
+              ],
+              "live_version": {
+                "status": "unknown",
+                "reason": "official programme does not state an exact live version"
+              },
+              "structure_required": true,
+              "selection_policy": "prelisten-identity-v1"
+            },
+            "candidates": [
+              {
+                "rank": 2,
+                "conductor": "Pierre Boulez",
+                "orchestra": "The Cleveland Orchestra",
+                "soloists": [],
+                "label": "Deutsche Grammophon",
+                "catalogue_no": "439 896-2",
+                "recorded": "1993-03",
+                "venue": "Masonic Auditorium, Cleveland, Ohio, USA",
+                "release_title": "Debussy: La Mer; Nocturnes; Jeux; Première Rhapsodie",
+                "why": "Boulez ranks above Haitink because Jonathan Swain's comparative survey selects this recording outright, corroborated by Richard Freed's judgement that its precision now carries warmth and substantial communicative power. For this listener, that combination promises a rewarding route from expressive involvement to following the connections between fleeting gestures. The trade-off against Roth is Bonnaure's specific finding that the period recording makes timbral complexity still easier to apprehend; the older BBC recommendation cannot resolve that later comparison.",
+                "sources": [
+                  {
+                    "title": "Building a Library: Debussy — Jeux, Jonathan Swain, 29 November 2003",
+                    "url": "https://downloads.bbc.co.uk/radio3/classical/cdreview/bal1011.pdf#page=107",
+                    "publication": "BBC Radio 3",
+                    "critic": "Jonathan Swain",
+                    "kind": "comparative survey",
+                    "judgement": "Names Boulez/Cleveland, DG 439 896-2, first choice; Haitink is the budget choice."
+                  },
+                  {
+                    "title": "Debussy: Jeux",
+                    "url": "https://www.theguardian.com/culture/2001/feb/23/classicalmusicandopera",
+                    "publication": "The Guardian",
+                    "critic": "Andrew Clements",
+                    "kind": "comparative survey",
+                    "judgement": "Prefers Boulez/Cleveland over Haitink."
+                  },
+                  {
+                    "title": "Debussy: La Mer; Nocturnes; Jeux; Rhapsody for Clarinet — Stereo Review, September 1995, p.106",
+                    "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-HiFI-Stereo/90s/Stereo-Review-1995-09.pdf",
+                    "publication": "Stereo Review",
+                    "critic": "Richard Freed, signed R.F.",
+                    "kind": "review",
+                    "judgement": "Finds added warmth alongside Boulez's precision, spacious recording, and a Jeux of considerable expressive communication."
+                  },
+                  {
+                    "title": "La mer; Nocturnes; Jeux — bibliographic record",
+                    "url": "https://catalogue.bnf.fr/ark:/12148/cb382961112",
+                    "publication": "Bibliothèque nationale de France",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "Identifies the Boulez/Cleveland DG release and March 1993 recording."
+                  },
+                  {
+                    "title": "Boulez & The Cleveland Orchestra — track metadata",
+                    "url": "https://www.prestomusic.com/classical/products/8306220--boulez-the-cleveland-orchestra",
+                    "publication": "Presto Music",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "The reissue identifies Jeux as recorded in March 1993 at Masonic Auditorium; retailer metadata is used only for identification."
+                  }
+                ],
+                "completeness_risk": "Low: the complete ballet occupies one approximately 16-minute track. BBC's summary says 1991, but work-specific metadata identifies March 1993; the album also contains a 1991 recording of Première Rhapsodie. Boulez's earlier New Philharmonia/CBS recording is a separate performance.",
+                "spotify_queries": [
+                  "Debussy Jeux Boulez Cleveland",
+                  "Boulez Cleveland Debussy 439896",
+                  "Boulez La Mer Nocturnes Jeux DG"
+                ],
+                "professional_sources": [
+                  "BBC Radio 3",
+                  "The Guardian"
+                ]
+              },
+              {
+                "rank": 3,
+                "conductor": "Bernard Haitink",
+                "orchestra": "Royal Concertgebouw Orchestra",
+                "soloists": [],
+                "label": "Philips; subsequently reissued by Decca",
+                "catalogue_no": "438 742-2; same Jeux recording also on Decca Eloquence 4768502",
+                "recorded": "1979-05",
+                "venue": "Grote Zaal, Concertgebouw, Amsterdam, Netherlands",
+                "release_title": "Debussy: Orchestral Music",
+                "why": "Swain's budget recommendation and J. Gordon Holt's account of a captivating performance establish a compelling alternative for sustained listening, although Holt explicitly acknowledges limited comparative experience with Jeux. His description of readily separated instruments suggests useful access to inner activity, but his reservations about prominent, occasionally rough violins are relevant to the listener's concern with balanced dialogue. I place it below Roth and Boulez because their supporting criticism offers a stronger combination of comparative authority and specifically articulated interpretive detail.",
+                "sources": [
+                  {
+                    "title": "Building a Library: Debussy — Jeux, Jonathan Swain, 29 November 2003",
+                    "url": "https://downloads.bbc.co.uk/radio3/classical/cdreview/bal1011.pdf#page=107",
+                    "publication": "BBC Radio 3",
+                    "critic": "Jonathan Swain",
+                    "kind": "comparative survey",
+                    "judgement": "Selects the 1979 Haitink/Concertgebouw recording on Philips 438 742-2 as budget-price choice."
+                  },
+                  {
+                    "title": "Debussy: Jeux",
+                    "url": "https://www.theguardian.com/culture/2001/feb/23/classicalmusicandopera",
+                    "publication": "The Guardian",
+                    "critic": "Andrew Clements",
+                    "kind": "comparative survey",
+                    "judgement": "Praises precision and colour."
+                  },
+                  {
+                    "title": "Recording of January 1984: Debussy: Three Nocturnes; Jeux",
+                    "url": "https://www.stereophile.com/content/recording-january-1984-debussy-three-nocturnes-jeux",
+                    "publication": "Stereophile",
+                    "critic": "J. Gordon Holt",
+                    "kind": "review",
+                    "judgement": "Finds Jeux captivating and inner instruments unusually audible, but criticises violin prominence and some hardness; acknowledges limited comparative experience."
+                  },
+                  {
+                    "title": "Debussy orchestral works — Eloquence 4768502",
+                    "url": "https://www.eloquenceclassics.com/releases-archive/le-martyre-de-s-sebastien-danse-sacree-et-danse-profane-berceuse-heroique/",
+                    "publication": "Decca Eloquence",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "Confirms Haitink's Jeux was recorded in May 1979 in the Concertgebouw's Grote Zaal and identifies the alternative reissue."
+                  },
+                  {
+                    "title": "Debussy — Orchestral Music",
+                    "url": "https://www.prestomusic.com/classical/products/7927372--debussy-orchestral-music",
+                    "publication": "Presto Music",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "Confirms release title, performers and catalogue 4387422; retailer material is used only for identification."
+                  }
+                ],
+                "completeness_risk": "Low: the identified 1979 recording contains the complete orchestral ballet. Reissues have different couplings and label branding; match the conductor, orchestra and recording year.",
+                "spotify_queries": [
+                  "Debussy Jeux Haitink Concertgebouw",
+                  "Haitink Debussy Orchestral Music",
+                  "Debussy Haitink 4387422"
+                ],
+                "professional_sources": [
+                  "BBC Radio 3",
+                  "The Guardian"
+                ]
+              }
+            ],
+            "leads": [
+              {
+                "rank": 1,
+                "conductor": "François-Xavier Roth",
+                "orchestra": "Les Siècles",
+                "soloists": [],
+                "label": "Harmonia Mundi",
+                "catalogue_no": "HMM905291",
+                "recorded": "2018-01",
+                "venue": "Philharmonie de Paris, Paris, France",
+                "release_title": "Debussy: Jeux; Nocturnes; Prélude à l'après-midi d'un faune",
+                "why": "I place Roth narrowly above Boulez because Jacques Bonnaure explicitly finds Jeux's complex instrumental fabric easier to grasp here, even against Boulez, while Greg Keane independently hears transparency combined with athletic energy. Their agreement on distinct colours and living movement makes this especially promising for hearing how instrumental exchanges generate the ballet's changing moods over repeated listening. The trade-off is the conspicuously differentiated period-instrument palette: this preference concerns audible relationships, whereas Boulez has the stronger documented whole-discography recommendation.",
+                "sources": [
+                  {
+                    "title": "Debussy en V.O. — Classica, February 2019, p.83",
+                    "url": "https://www.clicmusique.com/reviews/Classica_209_2019-02.pdf#page=83",
+                    "publication": "Classica",
+                    "critic": "Jacques Bonnaure",
+                    "kind": "review",
+                    "judgement": "Finds unusually intelligible instrumental differentiation in Jeux, even compared with Boulez, within an interpretation that breathes naturally and sustains strong contrasts."
+                  },
+                  {
+                    "title": "Debussy: Nocturnes, Jeux (Les Siècles/François-Xavier Roth)",
+                    "url": "https://limelight-arts.com.au/reviews/debussy-nocturnes-jeux-les-siecles-francois-xavier-roth/",
+                    "publication": "Limelight",
+                    "critic": "Greg Keane",
+                    "kind": "review",
+                    "judgement": "Praises diaphanous textures, particularly the period woodwinds, together with a convincing sense of the dancers' athleticism."
+                  },
+                  {
+                    "title": "Nocturnes. Jeux",
+                    "url": "https://www.harmoniamundi.com/en/albums/nocturnes-jeux/",
+                    "publication": "Harmonia Mundi",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "Confirms performers, catalogue HMM905291, November 2018 release and the 17:38 Jeux track."
+                  },
+                  {
+                    "title": "Jeux; Nocturnes; Prélude à l'après-midi d'un faune — library catalogue",
+                    "url": "https://www.finna.fi/Record/vaarakirjastot.11516265",
+                    "publication": "Finna / Vaara Libraries",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "Confirms January 2018 recording at Philharmonie de Paris and catalogue HMM905291."
+                  }
+                ],
+                "completeness_risk": "Low for the complete 17:38 audio track. The package's accompanying DVD preserves a different performance; this ranking evaluates the Paris audio recording.",
+                "spotify_queries": [
+                  "Debussy Jeux Roth Les Siecles",
+                  "Roth Debussy Nocturnes Jeux 2018",
+                  "Debussy HMM905291"
+                ],
+                "professional_sources": [],
+                "what_is_unverified": "only 0 professional publication(s) with a working link (none); 2 required"
+              }
+            ],
+            "attempts": [
+              {
+                "tier": "candidate",
+                "rank": 1,
+                "candidate": "Pierre Boulez / The Cleveland Orchestra / Deutsche Grammophon",
+                "status": "reject",
+                "failures": [
+                  "source-verified duration evidence is required for a continuous work"
+                ],
+                "warnings": [],
+                "evidence": null,
+                "search_expanded": false
+              },
+              {
+                "tier": "candidate",
+                "rank": 2,
+                "candidate": "Bernard Haitink / Royal Concertgebouw Orchestra / Philips; subsequently reissued by Decca",
+                "status": "reject",
+                "failures": [
+                  "source-verified duration evidence is required for a continuous work"
+                ],
+                "warnings": [],
+                "evidence": null,
+                "search_expanded": false
+              },
+              {
+                "tier": "lead",
+                "rank": 1,
+                "candidate": "François-Xavier Roth / Les Siècles / Harmonia Mundi",
+                "status": "reject",
+                "failures": [
+                  "source-verified duration evidence is required for a continuous work"
+                ],
+                "warnings": [
+                  "unverified lead (only 0 professional publication(s) with a working link (none); 2 required): must be confirmed from a cited source"
+                ],
+                "evidence": null,
+                "search_expanded": false
+              }
+            ]
+          }
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Pierre Boulez / The Cleveland Orchestra / Deutsche Grammophon",
+        "why": "结合BBC比较调查的选择与[Steve Schwartz对清晰而丰润录音的评价](https://www.classical.net/music/recs/reviews/d/dgg39896a.php)，我把它排在海廷克之前：它最适合作为反复追踪短动机、声部接力与整体走向的主要版本。这里的精确服务于色彩和感官吸引力，并不只是把音符拆开陈列；不过约16分钟的紧凑进程，留给你停驻、品味某个姿态的时间较少。上述声音评价来自乐评，我没有完整试听这份录音。",
+        "sources": [
+          {
+            "title": "Building a Library: Debussy — Jeux, 29 November 2003",
+            "url": "https://downloads.bbc.co.uk/radio3/classical/cdreview/bal1011.pdf",
+            "publication": "BBC Radio 3",
+            "critic": "Jonathan Swain",
+            "kind": "comparative survey",
+            "judgement": "比较调查首选布列兹／克利夫兰的DG录音；同次另荐海廷克为廉价选择。"
+          },
+          {
+            "title": "Debussy: Orchestral Works — Boulez / Cleveland",
+            "url": "https://www.classical.net/music/recs/reviews/d/dgg39896a.php",
+            "publication": "Classical Net",
+            "critic": "Steve Schwartz",
+            "kind": "review",
+            "judgement": "赞赏演奏及兼具丰润与清晰的录音，强调布列兹处理德彪西音色、织体的优势。"
+          },
+          {
+            "title": "Debussy: La Mer, Nocturnes, Jeux & Rhapsody for clarinet",
+            "url": "https://www.prestomusic.com/classical/products/7942826--debussy-la-mer-nocturnes-jeux-rhapsody-for-clarinet",
+            "publication": "Presto Music",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "列明DG发行编号，并将《Jeux》录音标为1993年3月、克利夫兰Masonic Auditorium；曲长16:03。"
+          }
+        ],
+        "album": {
+          "id": "6gg1Xv1PNler2SHsvFpLYI",
+          "name": "Debussy: Nocturnes; Première Rhapsodie; Jeux; La Mer",
+          "release_date": "1995-01-01",
+          "artists": [
+            "Claude Debussy",
+            "The Cleveland Orchestra",
+            "Pierre Boulez",
+            "Franklin Cohen",
+            "The Cleveland Orchestra Chorus",
+            "Gareth Morrell"
+          ],
+          "url": "https://open.spotify.com/album/6gg1Xv1PNler2SHsvFpLYI"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:5nmywZVxuRHxekpXFHkgxi",
+            "name": "Jeux (Poème dansé), L.126: Jeux, Poème dansé, CD 133",
+            "disc": 1,
+            "track": 5,
+            "duration_ms": 963000,
+            "artists": [
+              "Claude Debussy",
+              "The Cleveland Orchestra",
+              "Pierre Boulez"
+            ]
+          }
+        ],
+        "coverage": [],
+        "total_min": 16.1,
+        "match_reason": "指挥、乐团、专辑曲目组合及《Jeux》16:03的时长均与指定录音相符。第1碟第5轨为完整管弦乐配乐，连续单轨；其余音轨属于其他作品。作品未列独立乐章，因此coverage为空。候选所示1995-01-01为发行日期，不是录音日期。",
+        "warnings": [
+          "total 16.1 min outside typical 16.1-19.4 min: check version and official track list"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "该 Spotify 发行对应所需的布列兹／克利夫兰乐团 DG 4398962／E4398962 录音：Presto 与法国国家图书馆均确认《Jeux》录于1993年3月、克利夫兰 Masonic Auditorium。MusicBrainz 直接关联此 Spotify 专辑，并将第5轨列为《Jeux, Poème dansé, CD 133》，16:03；结合 Presto 将作品总长与单轨长度均列为16:03，可确认所选单轨涵盖完整原管弦乐配乐，所需内容齐全且顺序正确。16:03约为16.1分钟，与提交的时长一致，自动范围警报不能作为删节证据。官方音乐会资料未明确现场版本，因此无法比较现场版次，这不构成冲突。",
+          "sources": [
+            {
+              "title": "Presto Music — Debussy: La Mer, Nocturnes, Jeux & Rhapsody for clarinet, E4398962",
+              "url": "https://www.prestomusic.com/classical/products/7942826--debussy-la-mer-nocturnes-jeux-rhapsody-for-clarinet"
+            },
+            {
+              "title": "MusicBrainz — Debussy: Nocturnes; Première Rhapsodie; Jeux; La Mer",
+              "url": "https://musicbrainz.org/release/fa403cf6-73d9-45e7-a1f5-01535476746e"
+            },
+            {
+              "title": "Bibliothèque nationale de France — La mer; Nocturnes; Jeux, DG 4398962",
+              "url": "https://catalogue.bnf.fr/ark:/12148/cb382961112"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Pierre Boulez / The Cleveland Orchestra / Deutsche Grammophon",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "total 16.1 min outside typical 16.1-19.4 min: check version and official track list"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "该 Spotify 发行对应所需的布列兹／克利夫兰乐团 DG 4398962／E4398962 录音：Presto 与法国国家图书馆均确认《Jeux》录于1993年3月、克利夫兰 Masonic Auditorium。MusicBrainz 直接关联此 Spotify 专辑，并将第5轨列为《Jeux, Poème dansé, CD 133》，16:03；结合 Presto 将作品总长与单轨长度均列为16:03，可确认所选单轨涵盖完整原管弦乐配乐，所需内容齐全且顺序正确。16:03约为16.1分钟，与提交的时长一致，自动范围警报不能作为删节证据。官方音乐会资料未明确现场版本，因此无法比较现场版次，这不构成冲突。",
+            "sources": [
+              {
+                "title": "Presto Music — Debussy: La Mer, Nocturnes, Jeux & Rhapsody for clarinet, E4398962",
+                "url": "https://www.prestomusic.com/classical/products/7942826--debussy-la-mer-nocturnes-jeux-rhapsody-for-clarinet"
+              },
+              {
+                "title": "MusicBrainz — Debussy: Nocturnes; Première Rhapsodie; Jeux; La Mer",
+                "url": "https://musicbrainz.org/release/fa403cf6-73d9-45e7-a1f5-01535476746e"
+              },
+              {
+                "title": "Bibliothèque nationale de France — La mer; Nocturnes; Jeux, DG 4398962",
+                "url": "https://catalogue.bnf.fr/ark:/12148/cb382961112"
+              }
+            ]
+          },
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-10-21T05:30:03+00:00"
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Salina Fisher",
+        "work": "Violin Concerto",
+        "version": "小提琴与管弦乐队全曲；具体版本未公布。",
+        "movements": [],
+        "structure": {
+          "kind": "unknown",
+          "source": null,
+          "note": "未找到说明乐章划分或明确认定作品为连续结构的来源；空列表表示资料未知。"
+        },
+        "typical_duration_min": [
+          null,
+          null
+        ],
+        "duration_evidence": null,
+        "version_notes": "官方节目页确认作品为 Geneva Lewis 而作，并列出2027年9月9日的南半球首演；未注明原版、修订版、删节、乐章或时长。地域首演标记不能确定版本，也不能据此判断任何录音与届时现场版本相同。",
+        "recording_availability_note": "截至2026年10月21日，本次检索未找到这部协奏曲的可识别完整录音、比较性录音综述或针对具体录音的专业乐评，因此无法作出有依据的演绎比较与排名。也未找到足以列作录音线索的具体发行或公开录制。",
+        "sources": [
+          {
+            "title": "Rite of Spring",
+            "url": "https://aucklandphil.nz/concert/rite-of-spring/",
+            "publication": "Auckland Philharmonia",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "官方演出公告确认作品名称、为 Geneva Lewis 创作，以及2027年9月9日的南半球首演；未提供结构、时长或录音资料。"
+          },
+          {
+            "title": "Salina Fisher — Works",
+            "url": "https://www.salinafisher.com/works",
+            "publication": "Salina Fisher",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "本次查阅的作曲家作品目录未提供这部协奏曲的条目，无法据此补充乐章、版本或时长。"
+          },
+          {
+            "title": "Salina Fisher — Listen",
+            "url": "https://www.salinafisher.com/listen",
+            "publication": "Salina Fisher",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "本次查阅的作曲家聆听页面未列出这部协奏曲的录音。"
+          }
+        ],
+        "live_version": {
+          "status": "unknown",
+          "reason": "official programme does not state an exact live version"
+        },
+        "structure_required": true,
+        "selection_policy": "prelisten-identity-v2"
+      },
+      "candidates": [],
+      "leads": [],
+      "policy_research": {
+        "policy": "prelisten-identity-v2",
+        "at": "2026-10-21T05:33:15+00:00",
+        "outcome": "refreshed"
+      },
+      "policy_research_history": [
+        {
+          "policy": "prelisten-identity-v1",
+          "at": "2026-10-15T22:51:34+00:00",
+          "prior_research": {
+            "spec": {
+              "composer": "Salina Fisher",
+              "work": "Violin Concerto",
+              "version": "为 Geneva Lewis 创作的小提琴与管弦乐队协奏曲；完整演出为准备假设，具体谱本、修订状态及乐章结构尚未核实。",
+              "movements": [],
+              "typical_duration_min": [
+                null,
+                null
+              ],
+              "version_notes": [
+                "截至2026年10月15日本次检索，未找到可核验的乐章列表、作品时长或发行录音，不能填写推测数字。",
+                "音乐会标示的 Southern Hemisphere Premiere 只说明首演地域，不说明作品版本。",
+                "独奏家官方简介仍将世界首演列为即将进行的项目。",
+                "候选与线索留空表示本轮没有找到符合条件的本曲录音，不表示已经证明任何录音都不存在。"
+              ],
+              "sources": [
+                {
+                  "title": "Rite of Spring",
+                  "url": "https://aucklandphil.nz/concert/rite-of-spring/",
+                  "publication": "Auckland Philharmonia",
+                  "critic": null,
+                  "kind": "identity",
+                  "judgement": "确认 Fisher 的 Violin Concerto、Geneva Lewis 及南半球首演；未公布时长与乐章。"
+                },
+                {
+                  "title": "Geneva Lewis — official artist biography",
+                  "url": "https://www.artsmg.com/artists/geneva-lewis",
+                  "publication": "Arts Management Group",
+                  "critic": null,
+                  "kind": "identity",
+                  "judgement": "将 Fisher 协奏曲世界首演列为与 BBC National Orchestra of Wales、Auckland Philharmonia 合作的未来项目。"
+                },
+                {
+                  "title": "Salina Fisher — Works",
+                  "url": "https://www.salinafisher.com/works",
+                  "publication": "Salina Fisher",
+                  "critic": null,
+                  "kind": "identity",
+                  "judgement": "本次可见作品目录没有提供这部协奏曲的独立条目与时长。"
+                },
+                {
+                  "title": "Salina Fisher — Listen",
+                  "url": "https://www.salinafisher.com/listen",
+                  "publication": "Salina Fisher",
+                  "critic": null,
+                  "kind": "identity",
+                  "judgement": "本次可见试听目录没有列出这部协奏曲的录音。"
+                }
+              ]
+            },
+            "candidates": [],
+            "leads": [],
+            "attempts": []
+          }
+        },
+        {
+          "policy": "prelisten-identity-v1",
+          "at": "2026-10-16T12:46:05+00:00",
+          "prior_research": {
+            "spec": {
+              "composer": "Salina Fisher",
+              "work": "Violin Concerto",
+              "version": "Complete concerto for violin and orchestra; the concert listing does not identify an edition or revision.",
+              "movements": [],
+              "structure": {
+                "kind": "unknown",
+                "source": null,
+                "note": "No authoritative movement or section list was verified. The empty list indicates unavailable information, not evidence of continuous form."
+              },
+              "typical_duration_min": [
+                null,
+                null
+              ],
+              "duration_evidence": null,
+              "version_notes": "No authoritative duration, score description, cuts or alternative versions were verified. Southern Hemisphere premiere identifies the performance's geographical status, not a version. No complete recording was verified, so equivalence to the planned live edition cannot be assessed.",
+              "research_as_of": "2026-10-16",
+              "recording_availability": "No released recording of this concerto was verified, and no recording-specific assessments from two different professional publications were found. Consequently, there is no defensible ranking under the requested criteria. An announced performance is not evidence of an existing or forthcoming recording.",
+              "sources": [
+                {
+                  "title": "Rite of Spring",
+                  "url": "https://aucklandphil.nz/concert/rite-of-spring/",
+                  "publication": "Auckland Philharmonia",
+                  "critic": null,
+                  "kind": "identity",
+                  "judgement": "Official listing confirms Fisher's Violin Concerto, written for Geneva Lewis, its Southern Hemisphere premiere on 9 September 2027, and Pierre Bleuse conducting; it supplies no movement list, duration or recording."
+                },
+                {
+                  "title": "Samuel Lee — performance schedule",
+                  "url": "https://www.conductor-samuellee.com/",
+                  "publication": "Samuel Lee",
+                  "critic": null,
+                  "kind": "identity",
+                  "judgement": "The conductor's official schedule lists this concerto with Geneva Lewis and the BBC National Orchestra of Wales at BBC Hoddinott Hall on 1 July 2027; this confirms a planned performance, not a recording."
+                },
+                {
+                  "title": "Works — Catalogue",
+                  "url": "https://www.salinafisher.com/works",
+                  "publication": "Salina Fisher",
+                  "critic": null,
+                  "kind": "identity",
+                  "judgement": "The composer's catalogue as retrieved contains no entry supplying this concerto's duration, movements or version details; that omission does not establish that the work or a recording does not exist."
+                }
+              ],
+              "live_version": {
+                "status": "unknown",
+                "reason": "official programme does not state an exact live version"
+              },
+              "structure_required": true,
+              "selection_policy": "prelisten-identity-v1"
+            },
+            "candidates": [],
+            "leads": [],
+            "attempts": []
+          }
+        },
+        {
+          "policy": "prelisten-identity-v2",
+          "at": "2026-10-21T05:33:15+00:00",
+          "prior_research": {
+            "spec": {
+              "composer": "Salina Fisher",
+              "work": "Violin Concerto",
+              "version": "小提琴与管弦乐协奏曲；以完整作品为检索对象。音乐会未注明具体版本，尚无可核验录音供比对。",
+              "movements": [],
+              "structure": {
+                "kind": "unknown",
+                "source": {
+                  "title": "Rite of Spring — Auckland Philharmonia",
+                  "url": "https://aucklandphil.nz/concert/rite-of-spring/",
+                  "verified": true
+                },
+                "note": "官方节目未提供乐章或段落目录，也未说明作品为连续形式。空数组表示结构资料未核实，不表示无乐章或连续演奏。"
+              },
+              "typical_duration_min": [
+                null,
+                null
+              ],
+              "duration_evidence": null,
+              "version_notes": "尚未核实调性、作品编号、时长及修订或删节信息。“南半球首演”仅说明演出地域，不能确定版本或完整性。",
+              "sources": [
+                {
+                  "title": "Rite of Spring — Auckland Philharmonia",
+                  "url": "https://aucklandphil.nz/concert/rite-of-spring/",
+                  "publication": "Auckland Philharmonia",
+                  "kind": "identity",
+                  "judgement": "确认2027年9月9日演出、作曲家与作品名称，以及为Geneva Lewis创作；未提供乐章、时长或录音信息。"
+                },
+                {
+                  "title": "Works — Salina Fisher",
+                  "url": "https://www.salinafisher.com/works",
+                  "publication": "Salina Fisher",
+                  "kind": "identity",
+                  "judgement": "所查作品目录未列出这首协奏曲，无法据此补全结构或时长；这不证明作品或录音不存在。"
+                },
+                {
+                  "title": "Geneva Lewis I Violinist",
+                  "url": "https://moto-perpetuo.com/geneva-lewis-violinist-young-talents/",
+                  "publication": "Moto Perpetuo",
+                  "kind": "identity",
+                  "judgement": "人物报道说明该协奏曲计划于2027年7月由Geneva Lewis、BBC National Orchestra of Wales及Samuel Lee首演；此文不是录音评论。"
+                }
+              ],
+              "availability": {
+                "checked_as_of": "2026-10-17",
+                "status": "no_verified_recording_found",
+                "note": "未找到可核验的完整发行录音、比较性录音综述，或两家不同专业刊物对同一录音的评价，因此没有可排名候选。已公布的未来首演不能当作现存录音线索，也不能预先判断其演绎或录音质量。"
+              },
+              "live_version": {
+                "status": "unknown",
+                "reason": "official programme does not state an exact live version"
+              },
+              "structure_required": true,
+              "selection_policy": "prelisten-identity-v1"
+            },
+            "candidates": [],
+            "leads": [],
+            "attempts": []
+          }
+        }
+      ],
+      "chosen": null,
+      "attempts": [],
+      "last_try": "2026-10-21T05:33:15+00:00"
+    },
+    {
+      "order": 3,
+      "spec": {
+        "composer": "Igor Stravinsky",
+        "work": "Le Sacre du printemps — The Rite of Spring",
+        "version": "暂按完整管弦乐芭蕾配乐、两部分准备；本场是否采用1913原始谱、通常所称1947修订版或其他校订谱，尚未确认。",
+        "movements": [
+          "I. Introduction",
+          "Les Augures printaniers",
+          "Jeu du rapt",
+          "Rondes printanières",
+          "Jeu des cités rivales",
+          "Cortège du Sage",
+          "Le Sage",
+          "Danse de la terre",
+          "II. Introduction",
+          "Cercles mystérieux des adolescentes",
+          "Glorification de l’Élue",
+          "Évocation des ancêtres",
+          "Action rituelle des ancêtres",
+          "Danse sacrale"
+        ],
+        "typical_duration_min": [
+          30,
+          37
+        ],
+        "version_notes": [
+          "上述范围用于完整管弦乐版本的预听；本场具体谱本未明，不能宣称范围对应一个已经确认的演出版。",
+          "1913原始谱及1921、1929、1947／1948、1967出版谱存在节拍记法、配器和校订差异，均保留两部分的整体结构。",
+          "1943年单独修订的 Danse sacrale 没有并入通常使用的1967 Boosey & Hawkes 总谱；不能把1947修订版与1943终曲改写当作同一件事。",
+          "不少发行将 Le Sage 并入前一轨，或只分两大轨；完整性应按音乐内容核验，不能要求恰好14轨。",
+          "双钢琴版、钢琴四手联弹版及 Fantasia 电影中的删改编排不能替代完整管弦乐预听；普通速度差异也不能单独证明删节。"
+        ],
+        "sources": [
+          {
+            "title": "Rite of Spring",
+            "url": "https://aucklandphil.nz/concert/rite-of-spring/",
+            "publication": "Auckland Philharmonia",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认本曲及 Pierre Bleuse 指挥；未说明采用哪个谱本或是否有删节。"
+          },
+          {
+            "title": "Igor Stravinsky — The Rite of Spring",
+            "url": "https://www.boosey.com/pages/cr/catalogue/cat_detail?=&langid=1&musicid=5253",
+            "publication": "Boosey & Hawkes",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "出版方列1911—1913、1947修订，两部分，参考时长33分钟。"
+          },
+          {
+            "title": "Stravinsky — The Rite of Spring: The Masterworks Library",
+            "url": "https://www.halleonard.com/product/48011779/stravinsky--the-rite-of-spring",
+            "publication": "Hal Leonard / Boosey & Hawkes",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认常见总谱为1947修订版的1967重新制版。"
+          },
+          {
+            "title": "Stravinsky and The Rite of Spring",
+            "url": "https://publishing.cdlib.org/ucpressebooks/public/book/stravinsky-and-the-rite-of-spring.html",
+            "publication": "University of California Press",
+            "critic": "Pieter C. van den Toorn",
+            "kind": "identity",
+            "judgement": "说明1943终曲修订与1948、1965、1967 Boosey & Hawkes 出版谱的区别。"
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Vladimir Jurowski",
+          "orchestra": "London Philharmonic Orchestra",
+          "soloists": [],
+          "label": "London Philharmonic Orchestra",
+          "catalogue_no": "LPO-0123",
+          "recorded": "2008-09-24",
+          "venue": "Royal Festival Hall, Southbank Centre, London",
+          "release_title": "Jurowski Conducts Stravinsky, Vol. 1",
+          "why": "BBC Music Magazine 的 David Nice 特别肯定木管色彩和《智者的行列》中清楚的复节奏，Guardian 的 Clements 也肯定它的控制力；我因此把它排在 Boulez 前面，作为兼顾强烈冲击与声部辨识的首选。Nice 同时指出若干段落速度出人意料地快，所以反复听时需要留意舞蹈之间的比例，而不只追逐高潮；这依据专业评论，我没有完整试听。",
+          "sources": [
+            {
+              "title": "Jurowski Conducts Stravinsky, Vol. 1",
+              "url": "https://www.classical-music.com/reviews/orchestral/jurowski-conducts-stravinsky-vol-1",
+              "publication": "BBC Music Magazine",
+              "critic": "David Nice",
+              "kind": "review",
+              "judgement": "肯定木管音色与《智者的行列》的复节奏清晰度；指出《春之轮舞》和第二部分有较快的速度选择，仍愿重听。"
+            },
+            {
+              "title": "Jurowski Conducts Stravinsky Vol 1 — rich early work and a terrifying Rite",
+              "url": "https://www.theguardian.com/music/2022/jul/14/jurowski-conducts-stravinsky-vol-1-review",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "Clements praises the Rite’s controlled ferocity and sustained focus."
+            },
+            {
+              "title": "Jurowski conducts Stravinsky — Vol. 1",
+              "url": "https://lpo.org.uk/recording/jurowski-conducts-stravinsky-vol-1/",
+              "publication": "London Philharmonic Orchestra",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "仅用于身份核验：确认LPO-0123、2008年9月24日 Royal Festival Hall 录音及2022年发行。"
+            }
+          ],
+          "completeness_risk": "低：完整两部分，CD2第15—28轨。专辑还有2018年的其他作品，不能把整套录音统一标为2018；本曲具体采用哪一出版谱未核实。",
+          "spotify_queries": [
+            "Jurowski Stravinsky Vol 1 Rite",
+            "London Philharmonic Jurowski Rite Spring",
+            "Stravinsky LPO 0123"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        },
+        {
+          "rank": 3,
+          "conductor": "Péter Eötvös",
+          "orchestra": "Junge Deutsche Philharmonie",
+          "soloists": [],
+          "label": "Budapest Music Center Records",
+          "catalogue_no": "BMC CD 118",
+          "recorded": "2004-09-11–2004-09-12",
+          "venue": "Gewandhaus, Leipzig",
+          "release_title": "Eötvös Conducts Stravinsky: Mavra; Le Sacre du printemps",
+          "why": "Rob Cowan 的 BBC 比较节目将它选为首选，BBC Music Magazine 的比较文章也肯定其结构、声部可辨性与舞蹈感；它适合把注意力从重音冲击转向乐句和段落怎样组织。Christophe Huss 却认为层次虽清楚，音乐仍不足以吸引他重听，所以我把它排在 Jurowski 和 Boulez 之后：分析收益有充分支持，情感吸引力的共识较弱，我没有完整试听。",
+          "sources": [
+            {
+              "title": "Building a Library: Stravinsky — The Rite of Spring, 22 March 2008",
+              "url": "https://downloads.bbc.co.uk/radio3/classical/cdreview/bal1011.pdf",
+              "publication": "BBC Radio 3 — Building a Library",
+              "critic": "Rob Cowan",
+              "kind": "comparative survey",
+              "judgement": "将 Eötvös／Junge Deutsche Philharmonie 的BMC CD118列为首选。"
+            },
+            {
+              "title": "Stravinsky Rite of Spring — best recording and alternatives",
+              "url": "https://www.classical-music.com/features/works/stravinsky-rite-of-spring",
+              "publication": "BBC Music Magazine",
+              "critic": "Freya Parr（网页署名）",
+              "kind": "comparative survey",
+              "judgement": "推荐 Eötvös，肯定其高潮规划、结构可辨性和保持舞蹈运动的能力；并比较 Gergiev、Rattle、Markevitch。"
+            },
+            {
+              "title": "Stravinsky: Le Sacre du printemps; Mavra — BMC CD118",
+              "url": "https://bmcrecords.hu/storage/files/reviews/l118_classics_today_french.pdf",
+              "publication": "Classics Today France",
+              "critic": "Christophe Huss",
+              "kind": "review",
+              "judgement": "认可清楚的层次和自然音乐厅录音，但认为表现不够鲜明、悬念不足；偏好Sony版 Boulez。"
+            },
+            {
+              "title": "Eötvös conducts Stravinsky: Mavra, Sacre du printemps",
+              "url": "https://bmcrecords.hu/en/albums/eotvos-conducts-stravinsky-mavra-sacre-du-printemps",
+              "publication": "BMC Records",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "仅用于身份核验：确认BMC CD118、本曲乐团、2004年9月11—12日及莱比锡 Gewandhaus。"
+            }
+          ],
+          "completeness_risk": "低：完整14段，约34分钟。官网末段的时长和显示次序存在元数据错误，应核对实际曲目；同碟 Mavra 的歌手与哥德堡乐团不属于本曲，具体出版谱未核实。",
+          "spotify_queries": [
+            "Eotvos Stravinsky Rite Spring",
+            "Eotvos Stravinsky Mavra BMC",
+            "Junge Deutsche Philharmonie Sacre"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "BBC Radio 3"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "rank": 2,
+          "conductor": "Pierre Boulez",
+          "orchestra": "The Cleveland Orchestra",
+          "soloists": [],
+          "label": "Sony Classical；原始录音为 Columbia/CBS",
+          "catalogue_no": "88697714372",
+          "recorded": "1969",
+          "venue": "Severance Hall, Cleveland",
+          "release_title": "Boulez Conducts Stravinsky",
+          "why": "BBC Music Magazine 的 Erik Levi 肯定它的冲击力与演奏，Phil Kline 的十版比较则认为其张力通过持续聚集走向终结；这支持我把它放在 Eötvös 前面，用来理解秩序怎样产生压迫感，而不是把清晰理解成冷淡。取舍是它的稳定推进少于 Jurowski 的速度冒险，声音也来自较早的录音年代；这些是评论支持的选择，我没有完整试听。",
+          "sources": [
+            {
+              "title": "Boulez conducts The Rite of Spring",
+              "url": "https://www.classical-music.com/reviews/orchestral/boulez-conducts-rite-spring",
+              "publication": "BBC Music Magazine",
+              "critic": "Erik Levi",
+              "kind": "review",
+              "judgement": "给Sony 88697714372五星，肯定本曲强烈的冲击力与出色的管弦乐演奏。"
+            },
+            {
+              "title": "Stravinsky: Le Sacre du printemps; Mavra — BMC CD118",
+              "url": "https://bmcrecords.hu/storage/files/reviews/l118_classics_today_french.pdf",
+              "publication": "Classics Today France",
+              "critic": "Christophe Huss",
+              "kind": "review",
+              "judgement": "在评论 Eötvös 时明确表示，作曲家兼指挥的录音中仍会选择 Boulez 的第二版，即Sony录音。"
+            },
+            {
+              "title": "Top 10 Essential Rite of Spring Recordings",
+              "url": "https://wnyc.org/story/295455-top-10-essential-emrite-springem-recordings",
+              "publication": "Q2 Music / WNYC",
+              "critic": "Phil Kline",
+              "kind": "comparative survey",
+              "judgement": "认为1969版冷静、稳定而强劲，始终聚焦，张力逐渐累积至不可阻挡的结尾。"
+            },
+            {
+              "title": "Petrushka; Le sacre du printemps — recording catalogue",
+              "url": "https://natlib.govt.nz/records/21968837",
+              "publication": "National Library of New Zealand",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认同一 Boulez／Cleveland 母带录于1969年 Severance Hall；与1971年纽约的 Petrushka 区分。"
+            }
+          ],
+          "completeness_risk": "低：完整管弦乐录音。必须选择1969年Sony/CBS母带；Boulez后来与同一乐团录制的DG版本是另一演绎，不能互换其评论。",
+          "spotify_queries": [
+            "Boulez Cleveland Rite Spring 1969",
+            "Boulez Conducts Stravinsky Sony",
+            "Stravinsky Boulez 88697714372"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Vladimir Jurowski / London Philharmonic Orchestra / London Philharmonic Orchestra",
+        "why": "BBC Music Magazine 的 David Nice 特别肯定木管色彩和《智者的行列》中清楚的复节奏，Guardian 的 Clements 也肯定它的控制力；我因此把它排在 Boulez 前面，作为兼顾强烈冲击与声部辨识的首选。Nice 同时指出若干段落速度出人意料地快，所以反复听时需要留意舞蹈之间的比例，而不只追逐高潮；这依据专业评论，我没有完整试听。",
+        "sources": [
+          {
+            "title": "Jurowski Conducts Stravinsky, Vol. 1",
+            "url": "https://www.classical-music.com/reviews/orchestral/jurowski-conducts-stravinsky-vol-1",
+            "publication": "BBC Music Magazine",
+            "critic": "David Nice",
+            "kind": "review",
+            "judgement": "肯定木管音色与《智者的行列》的复节奏清晰度；指出《春之轮舞》和第二部分有较快的速度选择，仍愿重听。"
+          },
+          {
+            "title": "Jurowski Conducts Stravinsky Vol 1 — rich early work and a terrifying Rite",
+            "url": "https://www.theguardian.com/music/2022/jul/14/jurowski-conducts-stravinsky-vol-1-review",
+            "publication": "The Guardian",
+            "critic": "Andrew Clements",
+            "kind": "review",
+            "judgement": "Clements praises the Rite’s controlled ferocity and sustained focus."
+          },
+          {
+            "title": "Jurowski conducts Stravinsky — Vol. 1",
+            "url": "https://lpo.org.uk/recording/jurowski-conducts-stravinsky-vol-1/",
+            "publication": "London Philharmonic Orchestra",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "仅用于身份核验：确认LPO-0123、2008年9月24日 Royal Festival Hall 录音及2022年发行。"
+          }
+        ],
+        "album": {
+          "id": "3oDvYGx1fBbanAXI1BCkvw",
+          "name": "Jurowski conducts Stravinsky, Vol. 1 (Live)",
+          "release_date": "2022-07-15",
+          "artists": [
+            "Igor Stravinsky",
+            "Vladimir Jurowski",
+            "London Philharmonic Orchestra",
+            "Angharad Lyddon"
+          ],
+          "url": "https://open.spotify.com/album/3oDvYGx1fBbanAXI1BCkvw"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:0NvRswu7YhsmhZ8LbfCat6",
+            "name": "The Rite of Spring, Part One - Adoration of the Earth: Introduction - Live",
+            "disc": 2,
+            "track": 15,
+            "duration_ms": 193306,
+            "artists": [
+              "Igor Stravinsky",
+              "London Philharmonic Orchestra",
+              "Vladimir Jurowski"
+            ]
+          },
+          {
+            "uri": "spotify:track:1BJ64YLP2N6v9TBd157e9j",
+            "name": "The Rite of Spring, Part One - Adoration of the Earth: The Augurs of Spring – Dances of the Young Girls - Live",
+            "disc": 2,
+            "track": 16,
+            "duration_ms": 197173,
+            "artists": [
+              "Igor Stravinsky",
+              "London Philharmonic Orchestra",
+              "Vladimir Jurowski"
+            ]
+          },
+          {
+            "uri": "spotify:track:5WRfSLw3Cq4NKzPWoOqX2o",
+            "name": "The Rite of Spring, Part One - Adoration of the Earth: Ritual of Abduction - Live",
+            "disc": 2,
+            "track": 17,
+            "duration_ms": 73213,
+            "artists": [
+              "Igor Stravinsky",
+              "London Philharmonic Orchestra",
+              "Vladimir Jurowski"
+            ]
+          },
+          {
+            "uri": "spotify:track:2IlrTsTzExMWxSyOy383h9",
+            "name": "The Rite of Spring, Part One - Adoration of the Earth: Spring Rounds - Live",
+            "disc": 2,
+            "track": 18,
+            "duration_ms": 175200,
+            "artists": [
+              "Igor Stravinsky",
+              "London Philharmonic Orchestra",
+              "Vladimir Jurowski"
+            ]
+          },
+          {
+            "uri": "spotify:track:5XiWshJ3X5XlrTpimnuhFY",
+            "name": "The Rite of Spring, Part One - Adoration of the Earth: Ritual of the River Tribes - Live",
+            "disc": 2,
+            "track": 19,
+            "duration_ms": 98066,
+            "artists": [
+              "Igor Stravinsky",
+              "London Philharmonic Orchestra",
+              "Vladimir Jurowski"
+            ]
+          },
+          {
+            "uri": "spotify:track:4MTdQSgxOIyAXACbld38Bm",
+            "name": "The Rite of Spring, Part One - Adoration of the Earth: Procession of the Sage - Live",
+            "disc": 2,
+            "track": 20,
+            "duration_ms": 43680,
+            "artists": [
+              "Igor Stravinsky",
+              "London Philharmonic Orchestra",
+              "Vladimir Jurowski"
+            ]
+          },
+          {
+            "uri": "spotify:track:1ZHRuUAH4bSYWoTtYAFYrG",
+            "name": "The Rite of Spring, Part One - Adoration of the Earth: The Sage - Live",
+            "disc": 2,
+            "track": 21,
+            "duration_ms": 30080,
+            "artists": [
+              "Igor Stravinsky",
+              "London Philharmonic Orchestra",
+              "Vladimir Jurowski"
+            ]
+          },
+          {
+            "uri": "spotify:track:70wYhSSVpvGIpM6AoCcVP0",
+            "name": "The Rite of Spring, Part One - Adoration of the Earth: Dance of the Earth - Live",
+            "disc": 2,
+            "track": 22,
+            "duration_ms": 64599,
+            "artists": [
+              "Igor Stravinsky",
+              "London Philharmonic Orchestra",
+              "Vladimir Jurowski"
+            ]
+          },
+          {
+            "uri": "spotify:track:2MwI7UGutI6fWCbqmi9D4g",
+            "name": "The Rite of Spring, Part Two - The Sacrifice: Introduction - Live",
+            "disc": 2,
+            "track": 23,
+            "duration_ms": 223733,
+            "artists": [
+              "Igor Stravinsky",
+              "London Philharmonic Orchestra",
+              "Vladimir Jurowski"
+            ]
+          },
+          {
+            "uri": "spotify:track:7ly74NikbGMe5lRiW3vFr9",
+            "name": "The Rite of Spring, Part Two - The Sacrifice: Mystic Circles of the Young Girls - Live",
+            "disc": 2,
+            "track": 24,
+            "duration_ms": 179480,
+            "artists": [
+              "Igor Stravinsky",
+              "London Philharmonic Orchestra",
+              "Vladimir Jurowski"
+            ]
+          },
+          {
+            "uri": "spotify:track:7pBtxPP4FtbET1QRu3Nueq",
+            "name": "The Rite of Spring, Part Two - The Sacrifice: Glorification of the Chosen One - Live",
+            "disc": 2,
+            "track": 25,
+            "duration_ms": 84533,
+            "artists": [
+              "Igor Stravinsky",
+              "London Philharmonic Orchestra",
+              "Vladimir Jurowski"
+            ]
+          },
+          {
+            "uri": "spotify:track:4IT6WOMRvPvEO9mI9ZbcL3",
+            "name": "The Rite of Spring, Part Two - The Sacrifice: Evocation of the Ancestors - Live",
+            "disc": 2,
+            "track": 26,
+            "duration_ms": 43533,
+            "artists": [
+              "Igor Stravinsky",
+              "London Philharmonic Orchestra",
+              "Vladimir Jurowski"
+            ]
+          },
+          {
+            "uri": "spotify:track:6BttFeIRDKwFqJNsiUfsU9",
+            "name": "The Rite of Spring, Part Two - The Sacrifice: Ritual Action of the Ancestors - Live",
+            "disc": 2,
+            "track": 27,
+            "duration_ms": 193106,
+            "artists": [
+              "Igor Stravinsky",
+              "London Philharmonic Orchestra",
+              "Vladimir Jurowski"
+            ]
+          },
+          {
+            "uri": "spotify:track:1Ne9IubH5sc5QWPJlZy5TB",
+            "name": "The Rite of Spring, Part Two - The Sacrifice: Sacrificial Dance (The Chosen One) - Live",
+            "disc": 2,
+            "track": 28,
+            "duration_ms": 270253,
+            "artists": [
+              "Igor Stravinsky",
+              "London Philharmonic Orchestra",
+              "Vladimir Jurowski"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "I. Introduction",
+            "tracks": [
+              [
+                2,
+                15
+              ]
+            ]
+          },
+          {
+            "section": "Les Augures printaniers",
+            "tracks": [
+              [
+                2,
+                16
+              ]
+            ]
+          },
+          {
+            "section": "Jeu du rapt",
+            "tracks": [
+              [
+                2,
+                17
+              ]
+            ]
+          },
+          {
+            "section": "Rondes printanières",
+            "tracks": [
+              [
+                2,
+                18
+              ]
+            ]
+          },
+          {
+            "section": "Jeu des cités rivales",
+            "tracks": [
+              [
+                2,
+                19
+              ]
+            ]
+          },
+          {
+            "section": "Cortège du Sage",
+            "tracks": [
+              [
+                2,
+                20
+              ]
+            ]
+          },
+          {
+            "section": "Le Sage",
+            "tracks": [
+              [
+                2,
+                21
+              ]
+            ]
+          },
+          {
+            "section": "Danse de la terre",
+            "tracks": [
+              [
+                2,
+                22
+              ]
+            ]
+          },
+          {
+            "section": "II. Introduction",
+            "tracks": [
+              [
+                2,
+                23
+              ]
+            ]
+          },
+          {
+            "section": "Cercles mystérieux des adolescentes",
+            "tracks": [
+              [
+                2,
+                24
+              ]
+            ]
+          },
+          {
+            "section": "Glorification de l’Élue",
+            "tracks": [
+              [
+                2,
+                25
+              ]
+            ]
+          },
+          {
+            "section": "Évocation des ancêtres",
+            "tracks": [
+              [
+                2,
+                26
+              ]
+            ]
+          },
+          {
+            "section": "Action rituelle des ancêtres",
+            "tracks": [
+              [
+                2,
+                27
+              ]
+            ]
+          },
+          {
+            "section": "Danse sacrale",
+            "tracks": [
+              [
+                2,
+                28
+              ]
+            ]
+          }
+        ],
+        "total_min": 31.2,
+        "match_reason": "所提供的发行资料将这张2022年7月15日发行的Vol. 1对应至LPO-0123及2008年9月24日的目标现场录音；所选各轨均显示Jurowski与London Philharmonic Orchestra。CD2第15—28轨按顺序覆盖完整两部分及全部14个段落，排除其他作品与单曲节选。Angharad Lyddon参与专辑中的其他作品，不参与本曲。具体采用的谱本仍未确认。",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Vladimir Jurowski / London Philharmonic Orchestra / London Philharmonic Orchestra",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null
+        }
+      ],
+      "last_try": "2026-10-14T21:45:26+00:00"
+    }
+  ],
+  "matched_at": "2026-10-21T05:33:15+00:00"
+}

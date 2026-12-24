@@ -1,0 +1,83 @@
+{
+  "url": "https://aucklandphil.nz/concert/rite-of-spring/",
+  "title": "Rite of Spring",
+  "title_zh": "春之祭",
+  "series": "The New Zealand Herald Premier Series",
+  "series_evidence": "The New Zealand Herald Premier Series",
+  "performances": [
+    {
+      "date": "2027-09-09",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "venue_zh": "奥克兰市政厅大音乐厅"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Pierre Bleuse",
+      "role": "Conductor",
+      "name_zh": "皮埃尔·布勒兹",
+      "role_zh": "指挥"
+    },
+    {
+      "name": "Geneva Lewis",
+      "role": "Violin",
+      "name_zh": "吉妮瓦·刘易斯",
+      "role_zh": "小提琴"
+    },
+    {
+      "name": "Australian National Academy of Music (ANAM)",
+      "role": "With musicians from",
+      "name_zh": "澳大利亚国立音乐学院（ANAM）",
+      "role_zh": "该学院的音乐家参与演出"
+    }
+  ],
+  "program": [
+    {
+      "order": 1,
+      "composer": "Debussy",
+      "composer_zh": "德彪西",
+      "work": "Jeux",
+      "work_zh": "《游戏》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面称其为芭蕾作品，未注明演出版本；推定为完整芭蕾配乐，但全曲、组曲或选段均未明确说明。"
+    },
+    {
+      "order": 2,
+      "composer": "Salina Fisher",
+      "composer_zh": "萨莉娜·费舍尔",
+      "work": "Violin Concerto — Southern Hemisphere Premiere",
+      "work_zh": "《小提琴协奏曲》——南半球首演",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "小提琴协奏曲，推定为全曲；页面未注明具体版本。“南半球首演”说明首演地域，不说明作品版本。"
+    },
+    {
+      "order": 3,
+      "composer": "Stravinsky",
+      "composer_zh": "斯特拉文斯基",
+      "work": "The Rite of Spring",
+      "work_zh": "《春之祭》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "推定为完整芭蕾配乐的管弦乐演出；页面未明确注明全曲、组曲、选段或改编版本。"
+    }
+  ],
+  "pre_concert_talk": null,
+  "notes": [
+    "讲座页面摘录未列出本场音乐会，无法确认本场讲者、时间或场地；未将通用的18:45和Concert Chamber信息套用于本场。",
+    "页面仅说明ANAM的音乐家参与演出，未说明该学院整体作为演出团体参加。",
+    "Pierre Bleuse、Geneva Lewis和Salina Fisher的中文姓名采用音译。"
+  ],
+  "source": {
+    "fetched_at": "2026-10-14T09:36:02+00:00",
+    "text_hash": "ed99c8dbf55f52f3f2c37a26a0573647454fcd32615cf7026c0c99a836bfc954"
+  },
+  "history": [
+    {
+      "at": "2026-10-14T09:36:02+00:00",
+      "change": "created"
+    }
+  ]
+}

@@ -1,0 +1,1667 @@
+{
+  "researched_at": "2026-10-14T10:10:48+00:00",
+  "program_hash": "a4b4ce37298c00b8",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "Franz Schubert",
+        "work": "Symphony No. 3",
+        "key": "D major",
+        "catalogue_no": "D 200",
+        "version": "Complete four-movement orchestral symphony; completeness inferred from the concert listing.",
+        "movements": [
+          "Adagio maestoso – Allegro con brio",
+          "Allegretto",
+          "Menuetto: Vivace – Trio",
+          "Presto vivace"
+        ],
+        "typical_duration_min": [
+          21,
+          27
+        ],
+        "version_notes": "The programme specifies neither edition nor cuts. Observance of exposition and dance-section repeats, together with tempo, accounts for substantial timing differences; omitted repeats do not necessarily indicate omitted movements.",
+        "sources": [
+          {
+            "title": "Concert programme",
+            "url": "https://aucklandphil.nz/concert/mahler-4/"
+          },
+          {
+            "title": "BIS booklet: Schubert Symphonies Nos. 3–5",
+            "url": "https://stor.imslp.org/naxos/booklets/booklet-BIS-1786.pdf"
+          }
+        ]
+      },
+      "candidates": [],
+      "leads": [
+        {
+          "conductor": "Claudio Abbado",
+          "orchestra": "Chamber Orchestra of Europe",
+          "soloists": [],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "423 653-2",
+          "recorded": null,
+          "venue": null,
+          "release_title": "Schubert: Symphonies Nos. 3 & 4",
+          "why": "Erica Jeal uses Abbado's early Schubert as a benchmark for greater wit and tenderness, making it a particularly relevant lead for your criteria. The comparison is favourable, but does not establish two independent evaluations of this specific Third Symphony recording.",
+          "sources": [
+            {
+              "title": "Schubert: Symphonies Nos. 3–5",
+              "url": "https://www.classical-music.com/reviews/orchestral/schubert-symphonies-nos-3-5",
+              "publication": "BBC Music Magazine",
+              "critic": "Erica Jeal",
+              "kind": "review",
+              "judgement": "Favourably compares Abbado/COE's wit and tenderness with Dausgaard's approach."
+            },
+            {
+              "title": "Schubert: Symphonies Nos. 3 & 4",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/schubert-symphonien-no-3-4-abbado-4790",
+              "publication": "Deutsche Grammophon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms Abbado, COE, catalogue identity and January 1989 release."
+            }
+          ],
+          "completeness_risk": "Low for movement coverage; recording-session metadata remains incomplete.",
+          "spotify_queries": [
+            "Abbado Chamber Orchestra Europe Schubert 3",
+            "Abbado Schubert Symphonies 3 4"
+          ],
+          "what_is_unverified": "Two independent professional evaluations specifically supporting this D 200 recording; recording date and venue."
+        },
+        {
+          "rank": 1,
+          "conductor": "Carlos Kleiber",
+          "orchestra": "Vienna Philharmonic",
+          "soloists": [],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "449 745-2",
+          "recorded": "September 1978",
+          "venue": "Großer Saal, Musikverein, Vienna, Austria",
+          "release_title": "Schubert: Symphonies Nos. 3 & 8",
+          "why": "BBC Music Magazine judges the Third revelatory, combining rhythmic drive with charm; Hi-Fi News independently endorses its finale, giving stronger support for expressive character than Dausgaard receives. My inference is that this makes the relationship between buoyant phrasing and accumulating momentum particularly rewarding to follow. The trade-off is forceful forward motion, while the available criticism documents inner-part balance less fully than interpretative impact; I have not listened to the whole recording myself.",
+          "sources": [
+            {
+              "title": "Schubert: Symphonies Nos. 3 & 8",
+              "url": "https://www.classical-music.com/reissues/schubert-165",
+              "publication": "BBC Music Magazine",
+              "critic": null,
+              "kind": "review",
+              "judgement": "Strongly recommends the recording; finds the Third invigorating and revelatory, with drive that preserves charm."
+            },
+            {
+              "title": "Carlos Kleiber: Essential Recordings",
+              "url": "https://www.hifinews.com/content/carlos-kleiber-conductor-essential-recordings",
+              "publication": "Hi-Fi News",
+              "critic": null,
+              "kind": "review",
+              "judgement": "Selects this specific recording among Kleiber's essentials and particularly praises the Third's final Presto."
+            },
+            {
+              "title": "Schubert: Symphonies Nos. 3 & 8",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/schubert-symphonies-nos-3-8-kleiber-154",
+              "publication": "Deutsche Grammophon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms performers, label and release."
+            },
+            {
+              "title": "Spiel der Kontraste",
+              "url": "https://www.deutschegrammophon.com/de/kuenstler-innen/carloskleiber/pressestimmen/spiel-der-kontraste-66554",
+              "publication": "Deutsche Grammophon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms September 1978 sessions in the Musikverein's Great Hall; marketing judgements are not used."
+            }
+          ],
+          "completeness_risk": "Low: all four movements are present. Select the Vienna studio recording, not another Kleiber concert performance.",
+          "spotify_queries": [
+            "Kleiber Vienna Philharmonic Schubert 3",
+            "Kleiber Schubert Symphonies 3 8"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        },
+        {
+          "rank": 2,
+          "conductor": "Thomas Dausgaard",
+          "orchestra": "Swedish Chamber Orchestra",
+          "soloists": [],
+          "label": "BIS",
+          "catalogue_no": "BIS-1786 SACD",
+          "recorded": "January 2010",
+          "venue": "Örebro Concert Hall, Sweden",
+          "release_title": "Schubert: Symphonies Nos. 3, 4 & 5",
+          "why": "BBC Music Magazine and Limelight both hear a vigorous, substantial Third, with the former identifying light wind solos and telling brass contrasts; this supports a useful alternative for following instrumental roles. It ranks below Kleiber because Erica Jeal explicitly finds insufficient phrasing and individual character once some developments are underway, while McCarthy describes a heavier dance character. That reservation matters for repeated listening, making this a conditional second choice; I have not listened to the whole recording myself.",
+          "sources": [
+            {
+              "title": "Schubert: Symphonies Nos. 3–5",
+              "url": "https://www.classical-music.com/reviews/orchestral/schubert-symphonies-nos-3-5",
+              "publication": "BBC Music Magazine",
+              "critic": "Erica Jeal",
+              "kind": "review",
+              "judgement": "Praises wind lightness, brass impact and momentum, but finds propulsion sometimes shortchanges phrasing and character."
+            },
+            {
+              "title": "Schubert: Symphonies Nos. 3, 4 & 5",
+              "url": "https://limelight-arts.com.au/reviews/schubert-symphonies-no-3-4-5-swedish-chamber-orchestradausgaard/",
+              "publication": "Limelight",
+              "critic": "James McCarthy",
+              "kind": "review",
+              "judgement": "Contrasts Dausgaard's punchier Third with Beecham's lighter dancing approach; describes healthy recorded sound."
+            },
+            {
+              "title": "BIS-1786 booklet",
+              "url": "https://stor.imslp.org/naxos/booklets/booklet-BIS-1786.pdf",
+              "publication": "BIS",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms catalogue, performers, four movements and January 2010 recording at Örebro Concert Hall."
+            }
+          ],
+          "completeness_risk": "Low: complete four-movement D 200, approximately 23 minutes.",
+          "spotify_queries": [
+            "Dausgaard Swedish Chamber Orchestra Schubert 3",
+            "Schubert Symphonies 3 4 5 BIS Dausgaard"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "lead",
+        "candidate_rank": 2,
+        "recording": "Carlos Kleiber / Vienna Philharmonic / Deutsche Grammophon",
+        "why": "BBC Music Magazine judges the Third revelatory, combining rhythmic drive with charm; Hi-Fi News independently endorses its finale, giving stronger support for expressive character than Dausgaard receives. My inference is that this makes the relationship between buoyant phrasing and accumulating momentum particularly rewarding to follow. The trade-off is forceful forward motion, while the available criticism documents inner-part balance less fully than interpretative impact; I have not listened to the whole recording myself.",
+        "sources": [
+          {
+            "title": "Schubert: Symphonies Nos. 3 & 8",
+            "url": "https://www.classical-music.com/reissues/schubert-165",
+            "publication": "BBC Music Magazine",
+            "critic": null,
+            "kind": "review",
+            "judgement": "Strongly recommends the recording; finds the Third invigorating and revelatory, with drive that preserves charm."
+          },
+          {
+            "title": "Carlos Kleiber: Essential Recordings",
+            "url": "https://www.hifinews.com/content/carlos-kleiber-conductor-essential-recordings",
+            "publication": "Hi-Fi News",
+            "critic": null,
+            "kind": "review",
+            "judgement": "Selects this specific recording among Kleiber's essentials and particularly praises the Third's final Presto."
+          },
+          {
+            "title": "Schubert: Symphonies Nos. 3 & 8",
+            "url": "https://www.deutschegrammophon.com/en/catalogue/products/schubert-symphonies-nos-3-8-kleiber-154",
+            "publication": "Deutsche Grammophon",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms performers, label and release."
+          },
+          {
+            "title": "Spiel der Kontraste",
+            "url": "https://www.deutschegrammophon.com/de/kuenstler-innen/carloskleiber/pressestimmen/spiel-der-kontraste-66554",
+            "publication": "Deutsche Grammophon",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms September 1978 sessions in the Musikverein's Great Hall; marketing judgements are not used."
+          }
+        ],
+        "album": {
+          "id": "0FP717e0ZCCfNRfQPFWSOv",
+          "name": "Schubert: Symphonies Nos. 3 & 8 \"Unfinished\"",
+          "release_date": "1979-01-01",
+          "artists": [
+            "Franz Schubert",
+            "Wiener Philharmoniker",
+            "Carlos Kleiber"
+          ],
+          "url": "https://open.spotify.com/album/0FP717e0ZCCfNRfQPFWSOv"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:1E1BToJLDmP6Ewz2SG9XBP",
+            "name": "Symphony No. 3 in D Major, D. 200: I. Adagio maestoso - Allegro con brio",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 537960,
+            "artists": [
+              "Franz Schubert",
+              "Wiener Philharmoniker",
+              "Carlos Kleiber"
+            ]
+          },
+          {
+            "uri": "spotify:track:0gqIZKukuwUIrl34M61N0T",
+            "name": "Symphony No. 3 in D Major, D. 200: II. Allegretto",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 160546,
+            "artists": [
+              "Franz Schubert",
+              "Wiener Philharmoniker",
+              "Carlos Kleiber"
+            ]
+          },
+          {
+            "uri": "spotify:track:7eLqSVvvrPk1uJm1UAMjEj",
+            "name": "Symphony No. 3 in D Major, D. 200: III. Menuetto. Vivace",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 215960,
+            "artists": [
+              "Franz Schubert",
+              "Wiener Philharmoniker",
+              "Carlos Kleiber"
+            ]
+          },
+          {
+            "uri": "spotify:track:06CFD0zzbc8sFco766bkG6",
+            "name": "Symphony No. 3 in D Major, D. 200: IV. Presto. Vivace",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 361013,
+            "artists": [
+              "Franz Schubert",
+              "Wiener Philharmoniker",
+              "Carlos Kleiber"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Adagio maestoso – Allegro con brio",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Allegretto",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Menuetto: Vivace – Trio",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "section": "Presto vivace",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          }
+        ],
+        "total_min": 21.3,
+        "match_reason": "The release title and conductor/orchestra match the requested recording; Wiener Philharmoniker is the Vienna Philharmonic. Tracks 1–4 contain all four movements of Symphony No. 3, D 200, in order, totaling 21:13. The third track covers the Menuetto and Trio under an abbreviated title. Tracks 5–6 belong to Symphony No. 8 and are excluded.",
+        "warnings": [
+          "not shown in Spotify metadata: ['Vienna Philharmonic']",
+          "unverified lead (only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required): must be confirmed from a cited source"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "这是所需的 Carlos Kleiber／维也纳爱乐 DG 录音：Wiener Philharmoniker 即 Vienna Philharmonic，DG 确认录于1978年9月维也纳音乐协会大厅。所选曲目1–4对应 D 200 的四乐章，顺序正确；唱片目录明确第三乐章包含 Trio，标题省略该词不表示缺段。总长约21.3分钟，与官方完整曲目表相符；音乐会未指定版次、删节或反复处理，按所给作品级版本要求匹配，但不能进一步确认其反复处理与现场完全相同。BBC Music Magazine 与 Hi-Fi News 均直接评论 DG 449 745-2 的这份录音，因此两家专业刊物支持已核实。",
+          "sources": [
+            {
+              "title": "Deutsche Grammophon — Spiel der Kontraste",
+              "url": "https://www.deutschegrammophon.com/de/kuenstler-innen/carloskleiber/pressestimmen/spiel-der-kontraste-66554"
+            },
+            {
+              "title": "STAGE+ — Schubert: Symphonies Nos. 3 & 8",
+              "url": "https://www.stage-plus.com/audio/album_85M64TBDBSR32CG"
+            },
+            {
+              "title": "MusicBrainz — DG 449 745-2: recording credits and movement identities",
+              "url": "https://musicbrainz.org/release/82736e1e-0c7b-3e61-ae5e-1f8cd55f3058"
+            },
+            {
+              "title": "Auckland Philharmonia — Mahler 4 concert programme",
+              "url": "https://aucklandphil.nz/concert/mahler-4/"
+            },
+            {
+              "title": "BBC Music Magazine — Schubert: Symphonies Nos. 3 & 8",
+              "url": "https://www.classical-music.com/reissues/schubert-165"
+            },
+            {
+              "title": "Hi-Fi News — Carlos Kleiber: Conductor Essential Recordings",
+              "url": "https://www.hifinews.com/content/carlos-kleiber-conductor-essential-recordings"
+            }
+          ]
+        },
+        "accepted_under": "owner-standard-20261006"
+      },
+      "attempts": [
+        {
+          "tier": "lead",
+          "rank": 1,
+          "candidate": "Claudio Abbado / Chamber Orchestra of Europe / Deutsche Grammophon",
+          "status": "insufficient",
+          "failures": [],
+          "warnings": [
+            "unverified lead (Two independent professional evaluations specifically supporting this D 200 recording; recording date and venue.): must be confirmed from a cited source"
+          ],
+          "evidence": {
+            "verdict": "unknown",
+            "findings": "DG and Presto confirm the wanted Abbado/Chamber Orchestra of Europe recording, catalogue 423 653-2, with all four D 200 movements in the selected order: 9:15, 4:10, 3:56 and 6:07, totalling 23:28 and matching the supplied rounded durations. Presto documents recording on 19 August 1987 at Watford Town Hall. The concert listing supports a complete orchestral Symphony No. 3, but specifies no edition or cuts, so the match is established at work and movement level. The required two independent professional evaluations specifically supporting this Third remain unverified: Leslie Wright evaluates it directly, while Erica Jeal supplies a broader Abbado/COE comparison.",
+            "sources": [
+              {
+                "title": "Deutsche Grammophon: Schubert Symphonies Nos. 3 & 4 — Abbado",
+                "url": "https://www.deutschegrammophon.com/en/catalogue/products/schubert-symphonien-no-3-4-abbado-4790"
+              },
+              {
+                "title": "Presto Music: Schubert Symphonies Nos. 3 & 4 — track timings and recording metadata",
+                "url": "https://www.prestomusic.com/classical/products/7941427--schubert-symphonies-nos-3-4"
+              },
+              {
+                "title": "Auckland Philharmonia: Mahler 4 concert programme",
+                "url": "https://aucklandphil.nz/concert/mahler-4/"
+              },
+              {
+                "title": "MusicWeb International: Schubert — The Symphonies, reviewed by Leslie Wright",
+                "url": "https://www.musicweb-international.com/classrev/2010/Dec10/Schubert_sys_4778687.htm"
+              },
+              {
+                "title": "BBC Music Magazine: Schubert Symphonies Nos. 3–5",
+                "url": "https://www.classical-music.com/reviews/orchestral/schubert-symphonies-nos-3-5"
+              }
+            ]
+          }
+        },
+        {
+          "tier": "lead",
+          "rank": 2,
+          "candidate": "Carlos Kleiber / Vienna Philharmonic / Deutsche Grammophon",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "not shown in Spotify metadata: ['Vienna Philharmonic']",
+            "unverified lead (only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required): must be confirmed from a cited source"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "这是所需的 Carlos Kleiber／维也纳爱乐 DG 录音：Wiener Philharmoniker 即 Vienna Philharmonic，DG 确认录于1978年9月维也纳音乐协会大厅。所选曲目1–4对应 D 200 的四乐章，顺序正确；唱片目录明确第三乐章包含 Trio，标题省略该词不表示缺段。总长约21.3分钟，与官方完整曲目表相符；音乐会未指定版次、删节或反复处理，按所给作品级版本要求匹配，但不能进一步确认其反复处理与现场完全相同。BBC Music Magazine 与 Hi-Fi News 均直接评论 DG 449 745-2 的这份录音，因此两家专业刊物支持已核实。",
+            "sources": [
+              {
+                "title": "Deutsche Grammophon — Spiel der Kontraste",
+                "url": "https://www.deutschegrammophon.com/de/kuenstler-innen/carloskleiber/pressestimmen/spiel-der-kontraste-66554"
+              },
+              {
+                "title": "STAGE+ — Schubert: Symphonies Nos. 3 & 8",
+                "url": "https://www.stage-plus.com/audio/album_85M64TBDBSR32CG"
+              },
+              {
+                "title": "MusicBrainz — DG 449 745-2: recording credits and movement identities",
+                "url": "https://musicbrainz.org/release/82736e1e-0c7b-3e61-ae5e-1f8cd55f3058"
+              },
+              {
+                "title": "Auckland Philharmonia — Mahler 4 concert programme",
+                "url": "https://aucklandphil.nz/concert/mahler-4/"
+              },
+              {
+                "title": "BBC Music Magazine — Schubert: Symphonies Nos. 3 & 8",
+                "url": "https://www.classical-music.com/reissues/schubert-165"
+              },
+              {
+                "title": "Hi-Fi News — Carlos Kleiber: Conductor Essential Recordings",
+                "url": "https://www.hifinews.com/content/carlos-kleiber-conductor-essential-recordings"
+              }
+            ]
+          }
+        }
+      ],
+      "last_try": "2026-10-14T10:10:48+00:00"
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Franz Schubert",
+        "work": "Nacht und Träume (Night and Dreams)",
+        "key": "B major; concert transposition unspecified",
+        "catalogue_no": "D 827, Op. 43 No. 2",
+        "version": "Song for voice and orchestra, orchestrated by Max Reger.",
+        "movements": [],
+        "typical_duration_min": [
+          3,
+          5
+        ],
+        "version_notes": "A single continuous song. Schubert left two piano-song versions; the concert does not identify an edition or transposition. Reger's orchestration is distinct from the piano original and other composers' orchestrations; broad tempo differences can explain a longer complete performance.",
+        "sources": [
+          {
+            "title": "Concert programme",
+            "url": "https://aucklandphil.nz/concert/mahler-4/"
+          },
+          {
+            "title": "Reger orchestration catalogue",
+            "url": "https://www.breitkopf.com/work/5904/nacht-und-traeume-d-827-op.-43-2"
+          },
+          {
+            "title": "Schubert work and version catalogue",
+            "url": "https://schubert-digital.acdh-dev.oeaw.ac.at/W-00860.html"
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Claudio Abbado",
+          "orchestra": "Chamber Orchestra of Europe",
+          "soloists": [
+            "Anne Sofie von Otter (mezzo-soprano)"
+          ],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "471 586-2",
+          "recorded": "May 2002, live",
+          "venue": "Cité de la musique, Paris, France",
+          "release_title": "Schubert: Lieder with Orchestra",
+          "why": "This is the sole candidate clearing the two-publication threshold: BBC Music Magazine specifically praises von Otter's sustained concentration and attentive orchestral accompaniment. My inference is that it supports following the long vocal line against changing orchestral colour. The trade-off is an occasionally imperfect agreement over rubato between singer and woodwind; I have not listened to the whole recording myself.",
+          "sources": [
+            {
+              "title": "Schubert: Lieder with Orchestra",
+              "url": "https://www.classical-music.com/reviews/schubert-280",
+              "publication": "BBC Music Magazine",
+              "critic": null,
+              "kind": "review",
+              "judgement": "Praises sustained singing; identifies occasional singer–woodwind rubato disagreement in this song."
+            },
+            {
+              "title": "Schubert",
+              "url": "https://www.theguardian.com/music/2003/jun/27/classicalmusicandopera.artsfeatures5",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "Album praised; Reger criticised."
+            },
+            {
+              "title": "Lieder with orchestra: catalogue record",
+              "url": "https://catalog.freelibrary.org/Record/905749",
+              "publication": "Free Library of Philadelphia",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms May 2002 Paris recording, personnel, Reger arrangement and von Otter's track assignment."
+            },
+            {
+              "title": "Schubert: Lieder with Orchestra",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/schubert-lieder-with-orchestra-von-otter-quasthoff-abbado-9050",
+              "publication": "Deutsche Grammophon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms album personnel and label; this page represents the 2013 reissue, 479 1119."
+            }
+          ],
+          "completeness_risk": "Low: complete Reger-orchestrated song, approximately 3:44. Avoid von Otter's separate piano-accompanied Schubert recordings.",
+          "spotify_queries": [
+            "von Otter Nacht und Träume Abbado",
+            "Schubert Lieder with Orchestra Abbado 2003"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Werner Andreas Albert",
+          "orchestra": "Radio-Philharmonie Hannover des NDR",
+          "soloists": [
+            "Camilla Nylund (soprano)"
+          ],
+          "label": "cpo",
+          "catalogue_no": "999 510-2",
+          "recorded": "17–20 February 1997",
+          "venue": null,
+          "release_title": "Schubert: 15 Orchestral Songs, arranged by Max Reger",
+          "why": "An identity-verified soprano alternative using the required orchestration. Klassik Heute finds competent performances but little interpretative risk, so the available criticism does not yet establish an equally compelling attentive-listening choice.",
+          "sources": [
+            {
+              "title": "Orchestral songs",
+              "url": "https://ci.nii.ac.jp/ncid/BA49374042",
+              "publication": "CiNii Books",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms catalogue, performers, dates and inclusion of both required Reger songs."
+            },
+            {
+              "title": "Schubert: Orchesterlieder",
+              "url": "https://www.klassik-heute.de/4daction/www_medien_einzeln/181",
+              "publication": "Klassik Heute",
+              "critic": "Kalle Burmester",
+              "kind": "review",
+              "judgement": "Finds capable performances but limited interpretative risk; questions the orchestral arrangements."
+            }
+          ],
+          "completeness_risk": "Low: the required Reger arrangement is listed.",
+          "spotify_queries": [
+            "Nylund Albert Nacht und Träume",
+            "Schubert Reger Orchestral Songs cpo"
+          ],
+          "what_is_unverified": "A second independently inspectable professional judgement; recording venue."
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Claudio Abbado / Chamber Orchestra of Europe / Anne Sofie von Otter (mezzo-soprano) / Deutsche Grammophon",
+        "why": "This is the sole candidate clearing the two-publication threshold: BBC Music Magazine specifically praises von Otter's sustained concentration and attentive orchestral accompaniment. My inference is that it supports following the long vocal line against changing orchestral colour. The trade-off is an occasionally imperfect agreement over rubato between singer and woodwind; I have not listened to the whole recording myself.",
+        "sources": [
+          {
+            "title": "Schubert: Lieder with Orchestra",
+            "url": "https://www.classical-music.com/reviews/schubert-280",
+            "publication": "BBC Music Magazine",
+            "critic": null,
+            "kind": "review",
+            "judgement": "Praises sustained singing; identifies occasional singer–woodwind rubato disagreement in this song."
+          },
+          {
+            "title": "Schubert",
+            "url": "https://www.theguardian.com/music/2003/jun/27/classicalmusicandopera.artsfeatures5",
+            "publication": "The Guardian",
+            "critic": "Andrew Clements",
+            "kind": "review",
+            "judgement": "Album praised; Reger criticised."
+          },
+          {
+            "title": "Lieder with orchestra: catalogue record",
+            "url": "https://catalog.freelibrary.org/Record/905749",
+            "publication": "Free Library of Philadelphia",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms May 2002 Paris recording, personnel, Reger arrangement and von Otter's track assignment."
+          },
+          {
+            "title": "Schubert: Lieder with Orchestra",
+            "url": "https://www.deutschegrammophon.com/en/catalogue/products/schubert-lieder-with-orchestra-von-otter-quasthoff-abbado-9050",
+            "publication": "Deutsche Grammophon",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms album personnel and label; this page represents the 2013 reissue, 479 1119."
+          }
+        ],
+        "album": {
+          "id": "1nKvImzWwmoVhyxXXzyKfV",
+          "name": "Schubert: Lieder With Orchestra",
+          "release_date": "2013-01-01",
+          "artists": [
+            "Franz Schubert",
+            "Anne Sofie von Otter",
+            "Thomas Quasthoff",
+            "Chamber Orchestra of Europe",
+            "Claudio Abbado"
+          ],
+          "url": "https://open.spotify.com/album/1nKvImzWwmoVhyxXXzyKfV"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:2ijW2p3bq7pkmpqCro3llp",
+            "name": "Nacht und Träume, D. 827 (Orch. Reger) - Live",
+            "disc": 1,
+            "track": 7,
+            "duration_ms": 224826,
+            "artists": [
+              "Franz Schubert",
+              "Anne Sofie von Otter",
+              "Chamber Orchestra of Europe",
+              "Claudio Abbado"
+            ]
+          }
+        ],
+        "coverage": [],
+        "total_min": 3.7,
+        "match_reason": "The 2013 reissue of the requested Deutsche Grammophon recording matches all specified performers. Track 1-7, Nacht und Träume, D. 827 (Orch. Reger) - Live (3:44), contains the complete single continuous song.",
+        "warnings": [
+          "no reliable section list: completeness rests on duration and the release's track list",
+          "not shown in Spotify metadata: ['Anne Sofie von Otter (mezzo-soprano)']"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "DG’s 2013 release matches the wanted Abbado/Chamber Orchestra of Europe recording; Presto’s original-release listing confirms von Otter as the mezzo-soprano and the May 2002 Paris recording. DG’s STAGE+ track list identifies track 7 as the live Nacht und Träume, D. 827, orchestrated by Max Reger, matching the concert programme. The complete song occupies this single track, so the selection omits no separate sections and has no ordering issue; its approximately 3:44–3:45 published duration agrees with Spotify’s rounded 3.7 minutes.",
+          "sources": [
+            {
+              "title": "Deutsche Grammophon: Schubert — Lieder with Orchestra (2013)",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/schubert-lieder-with-orchestra-von-otter-quasthoff-abbado-9050"
+            },
+            {
+              "title": "Presto Music: Lieder — Deutsche Grammophon E4715862",
+              "url": "https://www.prestomusic.com/classical/products/7924436--lieder"
+            },
+            {
+              "title": "STAGE+: Schubert — Orchestrated Songs, complete track listing",
+              "url": "https://www.stage-plus.com/de/audio/album_85M64TBDBSOJ0CPL"
+            },
+            {
+              "title": "Auckland Philharmonia: Mahler 4 programme",
+              "url": "https://aucklandphil.nz/concert/mahler-4/"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Claudio Abbado / Chamber Orchestra of Europe / Anne Sofie von Otter (mezzo-soprano) / Deutsche Grammophon",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "no reliable section list: completeness rests on duration and the release's track list",
+            "not shown in Spotify metadata: ['Anne Sofie von Otter (mezzo-soprano)']"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "DG’s 2013 release matches the wanted Abbado/Chamber Orchestra of Europe recording; Presto’s original-release listing confirms von Otter as the mezzo-soprano and the May 2002 Paris recording. DG’s STAGE+ track list identifies track 7 as the live Nacht und Träume, D. 827, orchestrated by Max Reger, matching the concert programme. The complete song occupies this single track, so the selection omits no separate sections and has no ordering issue; its approximately 3:44–3:45 published duration agrees with Spotify’s rounded 3.7 minutes.",
+            "sources": [
+              {
+                "title": "Deutsche Grammophon: Schubert — Lieder with Orchestra (2013)",
+                "url": "https://www.deutschegrammophon.com/en/catalogue/products/schubert-lieder-with-orchestra-von-otter-quasthoff-abbado-9050"
+              },
+              {
+                "title": "Presto Music: Lieder — Deutsche Grammophon E4715862",
+                "url": "https://www.prestomusic.com/classical/products/7924436--lieder"
+              },
+              {
+                "title": "STAGE+: Schubert — Orchestrated Songs, complete track listing",
+                "url": "https://www.stage-plus.com/de/audio/album_85M64TBDBSOJ0CPL"
+              },
+              {
+                "title": "Auckland Philharmonia: Mahler 4 programme",
+                "url": "https://aucklandphil.nz/concert/mahler-4/"
+              }
+            ]
+          },
+          "search_expanded": true
+        }
+      ],
+      "last_try": "2026-10-15T11:29:37+00:00"
+    },
+    {
+      "order": 3,
+      "spec": {
+        "composer": "Franz Schubert",
+        "work": "Die Forelle (The Trout)",
+        "key": "D-flat major; concert transposition unspecified",
+        "catalogue_no": "D 550, Op. 32",
+        "version": "Song for voice, two clarinets and strings, orchestrated by Benjamin Britten in 1942.",
+        "movements": [],
+        "typical_duration_min": [
+          2,
+          3
+        ],
+        "version_notes": "This is the song, not the Trout Quintet, D 667. Britten originally set an English translation; the published edition also supplies the German text. The concert does not specify language, transposition or which underlying Schubert textual variant is used.",
+        "sources": [
+          {
+            "title": "Concert programme",
+            "url": "https://aucklandphil.nz/concert/mahler-4/"
+          },
+          {
+            "title": "The Trout",
+            "url": "https://www.boosey.com/cr/music/Franz-Schubert-The-Trout/2075?langid=1&sl-id=2"
+          },
+          {
+            "title": "Schubert and Schumann Song Arrangements",
+            "url": "https://www.schott-music.com/en/schubert-schumann-song-arrangements-no354454.html"
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Claudio Abbado",
+          "orchestra": "Chamber Orchestra of Europe",
+          "soloists": [
+            "Anne Sofie von Otter (mezzo-soprano)"
+          ],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "471 586-2",
+          "recorded": "May 2002, live",
+          "venue": "Cité de la musique, Paris, France",
+          "release_title": "Schubert: Lieder with Orchestra",
+          "why": "The only fully qualified candidate combines BBC Music Magazine's track-specific praise for timing and colour with independent approval of Britten's transparency. My inference is that the clarinet-and-string interplay helps reveal how the accompaniment changes the narrative's mood. The trade-off is von Otter's less youthful vocal freshness, noted by BBC; I have not listened to the whole recording myself.",
+          "sources": [
+            {
+              "title": "Schubert: Lieder with Orchestra",
+              "url": "https://www.classical-music.com/reviews/schubert-280",
+              "publication": "BBC Music Magazine",
+              "critic": null,
+              "kind": "review",
+              "judgement": "Specifically praises this song's timing and colour, alongside searching, verbally aware interpretation."
+            },
+            {
+              "title": "Schubert",
+              "url": "https://www.theguardian.com/music/2003/jun/27/classicalmusicandopera.artsfeatures5",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "Album praised; Britten transparent."
+            },
+            {
+              "title": "Lieder with orchestra: catalogue record",
+              "url": "https://catalog.freelibrary.org/Record/905749",
+              "publication": "Free Library of Philadelphia",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms recording identity, Britten orchestration and von Otter's track assignment."
+            },
+            {
+              "title": "Schubert: Lieder with Orchestra",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/schubert-lieder-with-orchestra-von-otter-quasthoff-abbado-9050",
+              "publication": "Deutsche Grammophon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms album personnel and label; identifies the 2013 reissue."
+            }
+          ],
+          "completeness_risk": "Low: complete Britten orchestration. Search with Abbado and the orchestral album title to avoid piano versions.",
+          "spotify_queries": [
+            "von Otter Die Forelle Abbado Britten",
+            "Schubert Lieder with Orchestra Abbado"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Edward Gardner",
+          "orchestra": "City of Birmingham Symphony Orchestra",
+          "soloists": [
+            "Mary Bevan (soprano)"
+          ],
+          "label": "Chandos",
+          "catalogue_no": "CHSA 5354",
+          "recorded": "18–19 July 2024",
+          "venue": "Town Hall, Birmingham, England",
+          "release_title": "Schubert: Symphonies, Volume 4 — Symphony No. 9 and Orchestral Songs",
+          "why": "A verified soprano alternative containing exactly Britten's orchestration. James Manheim finds the orchestral-song programme valuable for revealing the arrangers' personalities, but two independently checked professional assessments of this song performance were not established.",
+          "sources": [
+            {
+              "title": "CHSA 5354 booklet",
+              "url": "https://www.chandos.net/chanimages/Booklets/CH5354.pdf",
+              "publication": "Chandos",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms Britten arrangement, Bevan, Gardner, CBSO, recording dates and venue; track lasts 2:17."
+            },
+            {
+              "title": "Schubert: Symphony No. 9 and Orchestral Songs",
+              "url": "https://www.allmusic.com/album/schubert-songs-mw0004453279",
+              "publication": "AllMusic",
+              "critic": "James Manheim",
+              "kind": "review",
+              "judgement": "Values the song programme's illumination of differing orchestral personalities, including Britten's wind writing."
+            }
+          ],
+          "completeness_risk": "Low: complete song. The label identifies this as Volume 4; AllMusic's Volume 5 heading is inconsistent.",
+          "spotify_queries": [
+            "Mary Bevan Gardner Die Forelle",
+            "Schubert Gardner CHSA 5354"
+          ],
+          "what_is_unverified": "Two independently checked professional assessments supporting the actual song performance; retailer excerpts about the coupled Ninth Symphony were not counted."
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Claudio Abbado / Chamber Orchestra of Europe / Anne Sofie von Otter (mezzo-soprano) / Deutsche Grammophon",
+        "why": "The only fully qualified candidate combines BBC Music Magazine's track-specific praise for timing and colour with independent approval of Britten's transparency. My inference is that the clarinet-and-string interplay helps reveal how the accompaniment changes the narrative's mood. The trade-off is von Otter's less youthful vocal freshness, noted by BBC; I have not listened to the whole recording myself.",
+        "sources": [
+          {
+            "title": "Schubert: Lieder with Orchestra",
+            "url": "https://www.classical-music.com/reviews/schubert-280",
+            "publication": "BBC Music Magazine",
+            "critic": null,
+            "kind": "review",
+            "judgement": "Specifically praises this song's timing and colour, alongside searching, verbally aware interpretation."
+          },
+          {
+            "title": "Schubert",
+            "url": "https://www.theguardian.com/music/2003/jun/27/classicalmusicandopera.artsfeatures5",
+            "publication": "The Guardian",
+            "critic": "Andrew Clements",
+            "kind": "review",
+            "judgement": "Album praised; Britten transparent."
+          },
+          {
+            "title": "Lieder with orchestra: catalogue record",
+            "url": "https://catalog.freelibrary.org/Record/905749",
+            "publication": "Free Library of Philadelphia",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms recording identity, Britten orchestration and von Otter's track assignment."
+          },
+          {
+            "title": "Schubert: Lieder with Orchestra",
+            "url": "https://www.deutschegrammophon.com/en/catalogue/products/schubert-lieder-with-orchestra-von-otter-quasthoff-abbado-9050",
+            "publication": "Deutsche Grammophon",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms album personnel and label; identifies the 2013 reissue."
+          }
+        ],
+        "album": {
+          "id": "1nKvImzWwmoVhyxXXzyKfV",
+          "name": "Schubert: Lieder With Orchestra",
+          "release_date": "2013-01-01",
+          "artists": [
+            "Franz Schubert",
+            "Anne Sofie von Otter",
+            "Thomas Quasthoff",
+            "Chamber Orchestra of Europe",
+            "Claudio Abbado"
+          ],
+          "url": "https://open.spotify.com/album/1nKvImzWwmoVhyxXXzyKfV"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:0hlUr7Aghtm63IqMWFBed9",
+            "name": "Die Forelle, D. 550 (Orch. Britten) - Live",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 139506,
+            "artists": [
+              "Franz Schubert",
+              "Anne Sofie von Otter",
+              "Chamber Orchestra of Europe",
+              "Claudio Abbado"
+            ]
+          }
+        ],
+        "coverage": [],
+        "total_min": 2.3,
+        "match_reason": "The supplied 2013 reissue matches the wanted orchestral album and all requested performers. Disc 1, track 2, “Die Forelle, D. 550 (Orch. Britten) - Live” (2:19), contains the complete song in Britten’s orchestration. No separate movements are specified.",
+        "warnings": [
+          "no reliable section list: completeness rests on duration and the release's track list",
+          "not shown in Spotify metadata: ['Anne Sofie von Otter (mezzo-soprano)']"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "The 2013 DG release matches the wanted Abbado/Chamber Orchestra of Europe recording; MusicWeb identifies the original DG 471 586-2 as recorded live in Paris in May 2002. Apple Music Classical explicitly credits Anne Sofie von Otter as mezzo-soprano on Britten’s orchestration of D 550 and gives 2:19, consistent with the supplied rounded 2.3 minutes. The track lists present the song as one unsplit item at track 2, so the selected track covers the work without a section-order issue, matching the concert’s advertised Britten orchestration. Boosey confirms the 1942 scoring for voice, two clarinets and strings; its approximate four-minute duration does not establish a cut, and the concert specifies no language, transposition or textual variant that would demonstrate a conflict.",
+          "sources": [
+            {
+              "title": "Deutsche Grammophon: Schubert — Lieder with Orchestra",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/schubert-lieder-with-orchestra-von-otter-quasthoff-abbado-9050"
+            },
+            {
+              "title": "MusicWeb International: Schubert — Lieder with Orchestra",
+              "url": "https://musicwebinternational.com/2024/08/schubert-lieder-with-orchestra-deutsche-grammophon/"
+            },
+            {
+              "title": "Apple Music Classical: Die Forelle — von Otter, COE, Abbado",
+              "url": "https://classical.music.apple.com/ca/recording/franz-schubert-1797-pp841-1452277071"
+            },
+            {
+              "title": "Boosey & Hawkes: Schubert–Britten — The Trout",
+              "url": "https://www.boosey.com/cr/music/Franz-Schubert-The-Trout/2075?langid=1&sl-id=2"
+            },
+            {
+              "title": "Auckland Philharmonia: Mahler 4 concert programme",
+              "url": "https://aucklandphil.nz/concert/mahler-4/"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Claudio Abbado / Chamber Orchestra of Europe / Anne Sofie von Otter (mezzo-soprano) / Deutsche Grammophon",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "no reliable section list: completeness rests on duration and the release's track list",
+            "not shown in Spotify metadata: ['Anne Sofie von Otter (mezzo-soprano)']"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "The 2013 DG release matches the wanted Abbado/Chamber Orchestra of Europe recording; MusicWeb identifies the original DG 471 586-2 as recorded live in Paris in May 2002. Apple Music Classical explicitly credits Anne Sofie von Otter as mezzo-soprano on Britten’s orchestration of D 550 and gives 2:19, consistent with the supplied rounded 2.3 minutes. The track lists present the song as one unsplit item at track 2, so the selected track covers the work without a section-order issue, matching the concert’s advertised Britten orchestration. Boosey confirms the 1942 scoring for voice, two clarinets and strings; its approximate four-minute duration does not establish a cut, and the concert specifies no language, transposition or textual variant that would demonstrate a conflict.",
+            "sources": [
+              {
+                "title": "Deutsche Grammophon: Schubert — Lieder with Orchestra",
+                "url": "https://www.deutschegrammophon.com/en/catalogue/products/schubert-lieder-with-orchestra-von-otter-quasthoff-abbado-9050"
+              },
+              {
+                "title": "MusicWeb International: Schubert — Lieder with Orchestra",
+                "url": "https://musicwebinternational.com/2024/08/schubert-lieder-with-orchestra-deutsche-grammophon/"
+              },
+              {
+                "title": "Apple Music Classical: Die Forelle — von Otter, COE, Abbado",
+                "url": "https://classical.music.apple.com/ca/recording/franz-schubert-1797-pp841-1452277071"
+              },
+              {
+                "title": "Boosey & Hawkes: Schubert–Britten — The Trout",
+                "url": "https://www.boosey.com/cr/music/Franz-Schubert-The-Trout/2075?langid=1&sl-id=2"
+              },
+              {
+                "title": "Auckland Philharmonia: Mahler 4 concert programme",
+                "url": "https://aucklandphil.nz/concert/mahler-4/"
+              }
+            ]
+          }
+        }
+      ],
+      "last_try": "2026-10-14T10:21:43+00:00"
+    },
+    {
+      "order": 4,
+      "spec": {
+        "composer": "Franz Schubert",
+        "work": "Gretchen am Spinnrade (Gretchen at the Spinning Wheel)",
+        "key": "D minor in the original; Reger orchestral materials also exist in C minor; concert key unspecified",
+        "catalogue_no": "D 118, Op. 2",
+        "version": "Song for voice and orchestra, orchestrated by Max Reger.",
+        "movements": [],
+        "typical_duration_min": [
+          3,
+          4.5
+        ],
+        "version_notes": "A single continuous song with recurring refrain, not a separately numbered sequence. The piano original and Liszt's orchestration are different versions; vocal transposition and tempo can affect duration without implying cuts.",
+        "sources": [
+          {
+            "title": "Concert programme",
+            "url": "https://aucklandphil.nz/concert/mahler-4/"
+          },
+          {
+            "title": "Schubert/Reger orchestral score catalogue",
+            "url": "https://www.compofactur.com/en/compofactur-musikverlag/rental-catalogue/voices-ensemble-orchestra/"
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Claudio Abbado",
+          "orchestra": "Chamber Orchestra of Europe",
+          "soloists": [
+            "Anne Sofie von Otter (mezzo-soprano)"
+          ],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "471 586-2",
+          "recorded": "May 2002, live",
+          "venue": "Cité de la musique, Paris, France",
+          "release_title": "Schubert: Lieder with Orchestra",
+          "why": "The sole qualified candidate receives BBC Music Magazine's specific praise for the carefully judged growth of Gretchen's agitation. My inference is that this makes recurrent phrases and escalating desire intelligible as one dramatic development. The trade-off is Reger's heavier texture and von Otter's less fresh timbre; I have not listened to the whole recording myself.",
+          "sources": [
+            {
+              "title": "Schubert: Lieder with Orchestra",
+              "url": "https://www.classical-music.com/reviews/schubert-280",
+              "publication": "BBC Music Magazine",
+              "critic": null,
+              "kind": "review",
+              "judgement": "Specifically praises Gretchen's mounting agitation; admires verbal interpretation and Abbado's accompaniment."
+            },
+            {
+              "title": "Schubert",
+              "url": "https://www.theguardian.com/music/2003/jun/27/classicalmusicandopera.artsfeatures5",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "Album praised; Reger criticised."
+            },
+            {
+              "title": "Lieder with orchestra: catalogue record",
+              "url": "https://catalog.freelibrary.org/Record/905749",
+              "publication": "Free Library of Philadelphia",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms Reger arrangement, von Otter's track assignment and May 2002 Paris recording."
+            },
+            {
+              "title": "Schubert: Lieder with Orchestra",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/schubert-lieder-with-orchestra-von-otter-quasthoff-abbado-9050",
+              "publication": "Deutsche Grammophon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms album personnel and label; identifies the 2013 reissue."
+            }
+          ],
+          "completeness_risk": "Low: complete Reger arrangement, approximately 3:26. Other recordings bearing this song title may use piano or Liszt's orchestration.",
+          "spotify_queries": [
+            "von Otter Gretchen am Spinnrade Abbado",
+            "Gretchen Reger Abbado Schubert"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Werner Andreas Albert",
+          "orchestra": "Radio-Philharmonie Hannover des NDR",
+          "soloists": [
+            "Camilla Nylund (soprano)"
+          ],
+          "label": "cpo",
+          "catalogue_no": "999 510-2",
+          "recorded": "17–20 February 1997",
+          "venue": null,
+          "release_title": "Schubert: 15 Orchestral Songs, arranged by Max Reger",
+          "why": "An identity-verified soprano alternative in the required orchestration. The available Klassik Heute assessment recognises competence but limited interpretative risk, leaving its suitability for emotionally searching repeated listening insufficiently corroborated.",
+          "sources": [
+            {
+              "title": "Orchestral songs",
+              "url": "https://ci.nii.ac.jp/ncid/BA49374042",
+              "publication": "CiNii Books",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms catalogue, performers, recording dates and Reger's Gretchen."
+            },
+            {
+              "title": "Schubert: Orchesterlieder",
+              "url": "https://www.klassik-heute.de/4daction/www_medien_einzeln/181",
+              "publication": "Klassik Heute",
+              "critic": "Kalle Burmester",
+              "kind": "review",
+              "judgement": "Finds capable performances but limited interpretative risk; questions the arrangements."
+            }
+          ],
+          "completeness_risk": "Low: the required Reger arrangement is listed.",
+          "spotify_queries": [
+            "Nylund Albert Gretchen am Spinnrade",
+            "Schubert Reger Nylund cpo"
+          ],
+          "what_is_unverified": "A second independently inspectable professional judgement; recording venue."
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Claudio Abbado / Chamber Orchestra of Europe / Anne Sofie von Otter (mezzo-soprano) / Deutsche Grammophon",
+        "why": "The sole qualified candidate receives BBC Music Magazine's specific praise for the carefully judged growth of Gretchen's agitation. My inference is that this makes recurrent phrases and escalating desire intelligible as one dramatic development. The trade-off is Reger's heavier texture and von Otter's less fresh timbre; I have not listened to the whole recording myself.",
+        "sources": [
+          {
+            "title": "Schubert: Lieder with Orchestra",
+            "url": "https://www.classical-music.com/reviews/schubert-280",
+            "publication": "BBC Music Magazine",
+            "critic": null,
+            "kind": "review",
+            "judgement": "Specifically praises Gretchen's mounting agitation; admires verbal interpretation and Abbado's accompaniment."
+          },
+          {
+            "title": "Schubert",
+            "url": "https://www.theguardian.com/music/2003/jun/27/classicalmusicandopera.artsfeatures5",
+            "publication": "The Guardian",
+            "critic": "Andrew Clements",
+            "kind": "review",
+            "judgement": "Album praised; Reger criticised."
+          },
+          {
+            "title": "Lieder with orchestra: catalogue record",
+            "url": "https://catalog.freelibrary.org/Record/905749",
+            "publication": "Free Library of Philadelphia",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms Reger arrangement, von Otter's track assignment and May 2002 Paris recording."
+          },
+          {
+            "title": "Schubert: Lieder with Orchestra",
+            "url": "https://www.deutschegrammophon.com/en/catalogue/products/schubert-lieder-with-orchestra-von-otter-quasthoff-abbado-9050",
+            "publication": "Deutsche Grammophon",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms album personnel and label; identifies the 2013 reissue."
+          }
+        ],
+        "album": {
+          "id": "1nKvImzWwmoVhyxXXzyKfV",
+          "name": "Schubert: Lieder With Orchestra",
+          "release_date": "2013-01-01",
+          "artists": [
+            "Franz Schubert",
+            "Anne Sofie von Otter",
+            "Thomas Quasthoff",
+            "Chamber Orchestra of Europe",
+            "Claudio Abbado"
+          ],
+          "url": "https://open.spotify.com/album/1nKvImzWwmoVhyxXXzyKfV"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:68H5bjqPWTIguJWnk9MmLd",
+            "name": "Gretchen am Spinnrade, D. 118 (Orch. Reger) - Live",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 206000,
+            "artists": [
+              "Franz Schubert",
+              "Anne Sofie von Otter",
+              "Chamber Orchestra of Europe",
+              "Claudio Abbado"
+            ]
+          }
+        ],
+        "coverage": [],
+        "total_min": 3.4,
+        "match_reason": "The 2013 release matches the requested recording and all specified performers. Disc 1, track 4 is the complete single song, explicitly identified as Reger's orchestration, live, lasting 3:26. No separately numbered sections are specified.",
+        "warnings": [
+          "no reliable section list: completeness rests on duration and the release's track list",
+          "not shown in Spotify metadata: ['Anne Sofie von Otter (mezzo-soprano)']"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "The selected track matches the wanted May 2002 live Paris recording: MusicWeb identifies DG 471 586-2, Abbado, the Chamber Orchestra of Europe and von Otter, assigning Gretchen’s Reger arrangement a duration of 3:26. The 2013 digital release lists that performance as track 4, and Apple’s recording credits explicitly confirm von Otter as mezzo-soprano. Auckland Philharmonia’s programme specifies Reger’s orchestration, so the version matches. This single continuous song is represented by one complete catalogued track; its matching duration supports completeness, and no additional sections require ordering.",
+          "sources": [
+            {
+              "title": "MusicWeb: Schubert — Lieder with Orchestra, DG 471 586-2",
+              "url": "https://www.musicweb-international.com/classrev/2003/aug03/SCHUBERT_MotW.htm"
+            },
+            {
+              "title": "Amazon Music: Schubert — Lieder With Orchestra, 2013 track list",
+              "url": "https://music.amazon.com/albums/B00BY2CF74"
+            },
+            {
+              "title": "Apple Music Classical: Gretchen am Spinnrade — von Otter, Abbado",
+              "url": "https://classical.music.apple.com/us/recording/franz-schubert-1797-pp540-1452277071"
+            },
+            {
+              "title": "Auckland Philharmonia: Mahler 4 programme",
+              "url": "https://aucklandphil.nz/concert/mahler-4/"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Claudio Abbado / Chamber Orchestra of Europe / Anne Sofie von Otter (mezzo-soprano) / Deutsche Grammophon",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "no reliable section list: completeness rests on duration and the release's track list",
+            "not shown in Spotify metadata: ['Anne Sofie von Otter (mezzo-soprano)']"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "The selected track matches the wanted May 2002 live Paris recording: MusicWeb identifies DG 471 586-2, Abbado, the Chamber Orchestra of Europe and von Otter, assigning Gretchen’s Reger arrangement a duration of 3:26. The 2013 digital release lists that performance as track 4, and Apple’s recording credits explicitly confirm von Otter as mezzo-soprano. Auckland Philharmonia’s programme specifies Reger’s orchestration, so the version matches. This single continuous song is represented by one complete catalogued track; its matching duration supports completeness, and no additional sections require ordering.",
+            "sources": [
+              {
+                "title": "MusicWeb: Schubert — Lieder with Orchestra, DG 471 586-2",
+                "url": "https://www.musicweb-international.com/classrev/2003/aug03/SCHUBERT_MotW.htm"
+              },
+              {
+                "title": "Amazon Music: Schubert — Lieder With Orchestra, 2013 track list",
+                "url": "https://music.amazon.com/albums/B00BY2CF74"
+              },
+              {
+                "title": "Apple Music Classical: Gretchen am Spinnrade — von Otter, Abbado",
+                "url": "https://classical.music.apple.com/us/recording/franz-schubert-1797-pp540-1452277071"
+              },
+              {
+                "title": "Auckland Philharmonia: Mahler 4 programme",
+                "url": "https://aucklandphil.nz/concert/mahler-4/"
+              }
+            ]
+          },
+          "search_expanded": true
+        }
+      ],
+      "last_try": "2026-10-15T11:32:12+00:00"
+    },
+    {
+      "order": 5,
+      "spec": {
+        "composer": "Gustav Mahler",
+        "work": "Symphony No. 4",
+        "key": "G major",
+        "catalogue_no": null,
+        "version": "Complete four-movement symphony in Mahler's orchestration, with soprano in the finale; completeness inferred from the concert listing.",
+        "movements": [
+          "Bedächtig, nicht eilen",
+          "In gemächlicher Bewegung, ohne Hast",
+          "Ruhevoll, poco adagio",
+          "Sehr behaglich — Das himmlische Leben"
+        ],
+        "typical_duration_min": [
+          50,
+          65
+        ],
+        "version_notes": "The concert does not identify its edition. Mahler's later revisions, incorporated into subsequent editions, affect orchestral details and instructions without changing the four-movement design. Erwin Stein's and Klaus Simon's chamber reductions are different versions and are excluded; a separately recorded Das himmlische Leben is not the complete symphony.",
+        "sources": [
+          {
+            "title": "Concert programme",
+            "url": "https://aucklandphil.nz/concert/mahler-4/"
+          },
+          {
+            "title": "Mahler editions catalogue",
+            "url": "https://www.universaledition.com/media/45/c9/3d/1692885902/2023-EN-Mahlerfolder%20Sales.pdf"
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Iván Fischer",
+          "orchestra": "Budapest Festival Orchestra",
+          "soloists": [
+            "Miah Persson (soprano)"
+          ],
+          "label": "Channel Classics",
+          "catalogue_no": "CCS SA 26109",
+          "recorded": "September 2008",
+          "venue": "Palace of Arts, Budapest, Hungary",
+          "release_title": "Mahler: Symphony No. 4",
+          "why": "Stephen Johnson's judgement joins affectionate phrasing, disturbing detail and supple architecture, while Hi-Fi News's comparative survey independently singles out Fischer's individuality and singer. This gives the strongest documented combination of local colour and sustained development, ahead of Szell's more deliberate shaping. Ashley flags limited spectacle as the trade-off; I have not listened to the whole recording myself.",
+          "sources": [
+            {
+              "title": "Mahler: Symphony No. 4 — comparative survey",
+              "url": "https://www.hifinews.com/node/130926",
+              "publication": "Hi-Fi News",
+              "critic": null,
+              "kind": "comparative survey",
+              "judgement": "Among numerous contrasted versions, particularly endorses Fischer's individual interpretation and Persson."
+            },
+            {
+              "title": "Mahler: Symphony No. 4",
+              "url": "https://www.classical-music.com/reviews/orchestral/mahler-211",
+              "publication": "BBC Music Magazine",
+              "critic": "Stephen Johnson",
+              "kind": "review",
+              "judgement": "Five stars; finds expressive phrasing, unsettling scoring and colour integrated into supple large-scale architecture."
+            },
+            {
+              "title": "Mahler: Symphony No. 4",
+              "url": "https://www.theguardian.com/music/2009/mar/13/mahler-symphony-no-4",
+              "publication": "The Guardian",
+              "critic": "Tim Ashley",
+              "kind": "review",
+              "judgement": "Balances menace with subtlety; favours intimacy over spectacle."
+            },
+            {
+              "title": "CCS SA 26109 original booklet",
+              "url": "https://media.nativedsd.com/storage/nativedsd.com/wp-content/uploads/2020/07/02155838/26109.pdf",
+              "publication": "Channel Classics",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms performers, catalogue, September 2008 recording and Palace of Arts venue."
+            }
+          ],
+          "completeness_risk": "Low: all four movements in the full orchestration. Spotify playback does not reproduce the SACD's surround presentation.",
+          "spotify_queries": [
+            "Mahler 4 Fischer Miah Persson",
+            "Budapest Festival Orchestra Mahler Symphony 4"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Daniele Gatti",
+          "orchestra": "Royal Philharmonic Orchestra",
+          "soloists": [
+            "Ruth Ziesak (soprano)"
+          ],
+          "label": "RCA",
+          "catalogue_no": "75605 51345-2",
+          "recorded": "1999, as reported by the BBC factsheet",
+          "venue": null,
+          "release_title": "Mahler: Symphony No. 4",
+          "why": "Geoffrey Smith selected this as Building a Library's first choice in April 2000, giving it substantial comparative standing. It remains unranked because a second independently checked professional evaluation and complete session metadata were not established.",
+          "sources": [
+            {
+              "title": "Building a Library: Mahler Fourth, 29 April 2000",
+              "url": "https://downloads.bbc.co.uk/radio3/classical/cdreview/bal1011.pdf#page=11",
+              "publication": "BBC Radio 3 — Building a Library",
+              "critic": "Geoffrey Smith",
+              "kind": "comparative survey",
+              "judgement": "First choice: Gatti, Royal Philharmonic and Ruth Ziesak, RCA 75605 51345-2."
+            }
+          ],
+          "completeness_risk": "No known movement-coverage issue; distinguish this RPO recording from Gatti's later Concertgebouw recording.",
+          "spotify_queries": [
+            "Gatti Royal Philharmonic Mahler 4 Ziesak",
+            "Ruth Ziesak Mahler Symphony 4"
+          ],
+          "what_is_unverified": "Second independent professional evaluation; recording venue and precise session dates."
+        },
+        {
+          "rank": 2,
+          "conductor": "George Szell",
+          "orchestra": "The Cleveland Orchestra",
+          "soloists": [
+            "Judith Raskin (soprano)"
+          ],
+          "label": "Columbia Masterworks / Sony Classical",
+          "catalogue_no": "MS 6833; Sony CD reissue SBK 46535",
+          "recorded": "1–2 October 1965",
+          "venue": "Severance Hall, Cleveland, Ohio, USA",
+          "release_title": "Mahler: Symphony No. 4 in G major",
+          "why": "BBC's comparative survey selected this recording, and two contemporary American publications independently praised its shaping, orchestral colour and recorded definition. My inference is that its controlled, spacious unfolding makes structural joins and instrumental relationships especially traceable, with more consistent critical support for emotional fulfilment than Roth receives. It ranks below Fischer because its notably deliberate pace is a consequential interpretative choice, highlighted by High Fidelity; I have not listened to the whole recording myself.",
+          "sources": [
+            {
+              "title": "Building a Library: Mahler Fourth, 29 April 2000",
+              "url": "https://downloads.bbc.co.uk/radio3/classical/cdreview/bal1011.pdf#page=11",
+              "publication": "BBC Radio 3 — Building a Library",
+              "critic": "Geoffrey Smith",
+              "kind": "comparative survey",
+              "judgement": "Names Szell/Raskin/Cleveland, Sony SBK 46535, as the budget-price choice."
+            },
+            {
+              "title": "Mahler Fourth review, June 1966",
+              "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-HiFI-Stereo/60s/HiFi-Stereo-Review-1966-06.pdf",
+              "publication": "HiFi/Stereo Review",
+              "critic": "D. H.",
+              "kind": "review",
+              "judgement": "Awards special merit for finely fashioned performance, exceptionally successful recording and lifelike stereo."
+            },
+            {
+              "title": "Mahler Fourth review, August 1966",
+              "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-High-Fidelity/60s/High-Fidelity-1966-08.pdf",
+              "publication": "High Fidelity",
+              "critic": null,
+              "kind": "review",
+              "judgement": "Praises noble eloquence, orchestral control and colour, and spacious vivid sound; notes exceptional slowness."
+            },
+            {
+              "title": "Mahler Fourth: Essential Recordings",
+              "url": "https://www.hifinews.com/content/gustav-mahler-symphony-no-4-essential-recordings",
+              "publication": "Hi-Fi News",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Identifies the 1965 recording and its later Columbia digital reissue, G010003872253J."
+            },
+            {
+              "title": "International Gustav Mahler Society recording archive",
+              "url": "https://www.gustav-mahler.org/archiv/bibliothek/suche/gefilterte-suche?cHash=c205da6aa3b3231b71ec286c4ff80926&tx_kesearch_pi1%5Bfilter_6_404%5D=extbasetype4&tx_kesearch_pi1%5Bfilter_6_405%5D=extbasetype5&tx_kesearch_pi1%5Bpage%5D=39&tx_kesearch_pi1%5BsortByDir%5D=desc&tx_kesearch_pi1%5BsortByField%5D=title",
+              "publication": "Internationale Gustav Mahler Gesellschaft",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms Szell, Raskin, Cleveland and October 1965 Severance Hall sessions."
+            }
+          ],
+          "completeness_risk": "Low: complete symphony. The BBC factsheet's 1986 recording date is erroneous; the recording is from 1965.",
+          "spotify_queries": [
+            "Mahler 4 Szell Judith Raskin",
+            "Cleveland Orchestra Szell Mahler 1965"
+          ],
+          "professional_sources": [
+            "BBC Radio 3"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Radio 3); 2 required"
+        },
+        {
+          "rank": 3,
+          "conductor": "François-Xavier Roth",
+          "orchestra": "Les Siècles",
+          "soloists": [
+            "Sabine Devieilhe (soprano)"
+          ],
+          "label": "Harmonia Mundi",
+          "catalogue_no": "HMM 905357",
+          "recorded": "November 2021",
+          "venue": "La Seine Musicale, RIFFX Studio 1, Boulogne-Billancourt, France",
+          "release_title": "Mahler: Symphony No. 4",
+          "why": "Misha Donat and Jason Victor Serinus agree that Roth's detail and instrumental colours disclose unfamiliar aspects of the score, making this a valuable third perspective for following mood changes and buried lines. It ranks below Szell because both hesitate over the finale's innocence, while Serinus also questions the slow movement's concluding spiritual weight. The trade-off is exceptionally revealing texture against less unanimously convincing emotional arrival; I have not listened to the whole recording myself.",
+          "sources": [
+            {
+              "title": "Mahler: Symphony No. 4, Les Siècles/Roth",
+              "url": "https://www.classical-music.com/reviews/orchestral/mahler-symphony-no-4-les-siecles-roth",
+              "publication": "BBC Music Magazine",
+              "critic": "Misha Donat",
+              "kind": "review",
+              "judgement": "Five stars; praises dynamic detail, warmth and Expressionist unease, but questions the finale's innocence and wonder."
+            },
+            {
+              "title": "September 2022 Classical Record Reviews",
+              "url": "https://stereophile.com/content/september-2022-classical-record-reviews",
+              "publication": "Stereophile",
+              "critic": "Jason Victor Serinus",
+              "kind": "review",
+              "judgement": "Praises transparency and newly audible detail; reserves judgement over the slow movement's ending and the soprano's innocence."
+            },
+            {
+              "title": "HMM 905357 digital booklet",
+              "url": "https://www.harmoniamundi.com/wp-content/uploads/2022/12/5357_digitalbooklet.pdf",
+              "publication": "Harmonia Mundi",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms performers, full four-movement programme and period instrumental forces."
+            },
+            {
+              "title": "Symphony no. 4: catalogue record",
+              "url": "https://ci.nii.ac.jp/ncid/BD00661493",
+              "publication": "CiNii Books",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms catalogue, November 2021 sessions and RIFFX Studio 1 venue."
+            }
+          ],
+          "completeness_risk": "Low: full Mahler orchestration on period instruments, not a chamber reduction. Stereophile misprints the catalogue number as HMM 905347; the verified number is HMM 905357.",
+          "spotify_queries": [
+            "Mahler 4 Roth Les Siècles Devieilhe",
+            "Mahler HMM 905357"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Iván Fischer / Budapest Festival Orchestra / Miah Persson (soprano) / Channel Classics",
+        "why": "Stephen Johnson's judgement joins affectionate phrasing, disturbing detail and supple architecture, while Hi-Fi News's comparative survey independently singles out Fischer's individuality and singer. This gives the strongest documented combination of local colour and sustained development, ahead of Szell's more deliberate shaping. Ashley flags limited spectacle as the trade-off; I have not listened to the whole recording myself.",
+        "sources": [
+          {
+            "title": "Mahler: Symphony No. 4 — comparative survey",
+            "url": "https://www.hifinews.com/node/130926",
+            "publication": "Hi-Fi News",
+            "critic": null,
+            "kind": "comparative survey",
+            "judgement": "Among numerous contrasted versions, particularly endorses Fischer's individual interpretation and Persson."
+          },
+          {
+            "title": "Mahler: Symphony No. 4",
+            "url": "https://www.classical-music.com/reviews/orchestral/mahler-211",
+            "publication": "BBC Music Magazine",
+            "critic": "Stephen Johnson",
+            "kind": "review",
+            "judgement": "Five stars; finds expressive phrasing, unsettling scoring and colour integrated into supple large-scale architecture."
+          },
+          {
+            "title": "Mahler: Symphony No. 4",
+            "url": "https://www.theguardian.com/music/2009/mar/13/mahler-symphony-no-4",
+            "publication": "The Guardian",
+            "critic": "Tim Ashley",
+            "kind": "review",
+            "judgement": "Balances menace with subtlety; favours intimacy over spectacle."
+          },
+          {
+            "title": "CCS SA 26109 original booklet",
+            "url": "https://media.nativedsd.com/storage/nativedsd.com/wp-content/uploads/2020/07/02155838/26109.pdf",
+            "publication": "Channel Classics",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms performers, catalogue, September 2008 recording and Palace of Arts venue."
+          }
+        ],
+        "album": {
+          "id": "1tWlM9oCK2BZN4QlB3LZdW",
+          "name": "Mahler: Symphony No. 4",
+          "release_date": "2009-01-01",
+          "artists": [
+            "Gustav Mahler",
+            "Budapest Festival Orchestra",
+            "Iván Fischer",
+            "Miah Persson"
+          ],
+          "url": "https://open.spotify.com/album/1tWlM9oCK2BZN4QlB3LZdW"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:311AhBVJbFdObXkb5PhSeB",
+            "name": "Symphony No. 4: I. Bedächtig, nicht eilen",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 1019826,
+            "artists": [
+              "Gustav Mahler",
+              "Budapest Festival Orchestra",
+              "Iván Fischer"
+            ]
+          },
+          {
+            "uri": "spotify:track:6JxIUpipt6qcF14Um7f7K9",
+            "name": "Symphony No. 4: II. In gemächlicher Bewegung, ohne Hast",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 576653,
+            "artists": [
+              "Gustav Mahler",
+              "Budapest Festival Orchestra",
+              "Iván Fischer"
+            ]
+          },
+          {
+            "uri": "spotify:track:0zMlZlymKJaIMJdea9ah6B",
+            "name": "Symphony No. 4: III. Ruhevoll, poco adagio",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 1311106,
+            "artists": [
+              "Gustav Mahler",
+              "Budapest Festival Orchestra",
+              "Iván Fischer"
+            ]
+          },
+          {
+            "uri": "spotify:track:10dPkR1VhwylTj06CsqMJN",
+            "name": "Symphony No. 4: IV. Sehr behaglich, \"Wir geniessen die Himmlischen Freuden\" (Soprano)",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 510520,
+            "artists": [
+              "Gustav Mahler",
+              "Budapest Festival Orchestra",
+              "Iván Fischer",
+              "Miah Persson"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Bedächtig, nicht eilen",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "In gemächlicher Bewegung, ohne Hast",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Ruhevoll, poco adagio",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "section": "Sehr behaglich — Das himmlische Leben",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          }
+        ],
+        "total_min": 57.0,
+        "match_reason": "Matches the specified conductor, orchestra and soprano, with all four movements in order. Miah Persson is credited on the finale; its title quotes the opening text of Das himmlische Leben. The supplied durations total 56:56, consistent with the complete symphony.",
+        "warnings": [
+          "not shown in Spotify metadata: ['Miah Persson (soprano)']"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "MusicWeb identifies Channel Classics CCS SA 26109 as Iván Fischer conducting the Budapest Festival Orchestra with Miah Persson (soprano), recorded at Budapest’s Palace of Arts in September 2008, resolving the soloist metadata question. Presto lists all four movements in the selected order, timed 16:59, 9:36, 21:50 and 8:30 (56:55 total), closely matching the supplied Spotify durations and supporting completeness. This is the orchestral symphony with soprano finale, consistent with the concert listing; neither source identifies a Stein or Simon reduction. The concert specifies no edition, so an exact edition match cannot be established, but there is no evidenced version conflict within the supplied work specification.",
+          "sources": [
+            {
+              "title": "MusicWeb International — Mahler Symphony 4, CCS SA 26109",
+              "url": "https://www.musicweb-international.com/classrev/2010/May10/Mahler4_CCSSA26109.htm"
+            },
+            {
+              "title": "Presto Music — Mahler: Symphony No. 4, CCSSA26109, performers and track timings",
+              "url": "https://www.prestomusic.com/classical/products/7978349--mahler-symphony-no-4"
+            },
+            {
+              "title": "Auckland Philharmonia — Mahler 4",
+              "url": "https://aucklandphil.nz/concert/mahler-4/"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Iván Fischer / Budapest Festival Orchestra / Miah Persson (soprano) / Channel Classics",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "not shown in Spotify metadata: ['Miah Persson (soprano)']"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "MusicWeb identifies Channel Classics CCS SA 26109 as Iván Fischer conducting the Budapest Festival Orchestra with Miah Persson (soprano), recorded at Budapest’s Palace of Arts in September 2008, resolving the soloist metadata question. Presto lists all four movements in the selected order, timed 16:59, 9:36, 21:50 and 8:30 (56:55 total), closely matching the supplied Spotify durations and supporting completeness. This is the orchestral symphony with soprano finale, consistent with the concert listing; neither source identifies a Stein or Simon reduction. The concert specifies no edition, so an exact edition match cannot be established, but there is no evidenced version conflict within the supplied work specification.",
+            "sources": [
+              {
+                "title": "MusicWeb International — Mahler Symphony 4, CCS SA 26109",
+                "url": "https://www.musicweb-international.com/classrev/2010/May10/Mahler4_CCSSA26109.htm"
+              },
+              {
+                "title": "Presto Music — Mahler: Symphony No. 4, CCSSA26109, performers and track timings",
+                "url": "https://www.prestomusic.com/classical/products/7978349--mahler-symphony-no-4"
+              },
+              {
+                "title": "Auckland Philharmonia — Mahler 4",
+                "url": "https://aucklandphil.nz/concert/mahler-4/"
+              }
+            ]
+          }
+        }
+      ],
+      "last_try": "2026-10-14T10:24:53+00:00"
+    }
+  ],
+  "matched_at": "2026-10-15T11:34:40+00:00"
+}

@@ -1,0 +1,384 @@
+{
+  "concert_id": "2027-02-12-eroica",
+  "files": {
+    "research.md": {
+      "source_sha256": "97f63b57cc91b08f5539d9926cfdf47de7bcf6f94bc551587b246d51e716cb3a",
+      "blocks": [
+        {
+          "source_sha256": "b4429424a5c44a410cbe0fe9368fa5b2d8281111c63fdfdc531950aba0d6d8aa",
+          "source": "## 1. 安娜·克莱恩《午夜时分》 · Anna Clyne — This Midnight Hour",
+          "text": "## 1. Anna Clyne — This Midnight Hour"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "54f950ea1679ba06fd5a41b8fd3ccce82f933cbab5d4e5951de82bb5e298fc01",
+          "source": "在安娜·克莱恩（Anna Clyne）的音乐里，声音常常带着动作：突然奔跑，缓慢旋转，在半空悬停，又被另一股力量推向远处。这位英国出生、长期在美国发展的作曲家，喜欢与舞蹈家、电影创作者和视觉艺术家合作。她的作品也常从一幅画、一首诗或一个身体姿态出发，让管弦乐队把这些意象变成可以听见的空间。[[1]](https://www.annaclyne.com/about)",
+          "text": "In Anna Clyne’s music, sound often carries a physical action: suddenly running, slowly turning, hovering in mid-air, then being propelled into the distance by another force. Born in Britain and long based in the United States, she enjoys working with dancers, filmmakers and visual artists. A painting, poem or bodily gesture often provides the starting point for a piece, with the orchestra turning these images into audible space.[[1]](https://www.annaclyne.com/about)"
+        },
+        {
+          "source_sha256": "a00da5017dc906c341ff74c2736ee7eb1cde323e1b7030d77e993662c58169c1",
+          "source": "她早年的创作集中于电子声学音乐（electroacoustic music），把录制、加工过的声音与现场乐器叠在一起。后来，她将拉伸、压缩、回声与延迟的思路写进配器，让真人演奏的乐队也能产生声音被剪接、重叠和移动的效果。2015年写作《午夜时分》时，她刚走过2010至2015年的芝加哥交响乐团驻团时期，已经拥有丰富的管弦乐合作经验。[[2]](https://www.boosey.com/downloads/201710_QNotes.pdf)",
+          "text": "Her early work concentrated on electroacoustic music, layering recorded and processed sounds with live instruments. Later, she brought the ideas of stretching, compression, echo and delay into her orchestration, enabling a live orchestra to create effects of sound being spliced, superimposed and moved around. When she wrote This Midnight Hour in 2015, she had just completed her 2010–2015 residency with the Chicago Symphony Orchestra and already had extensive experience of orchestral collaboration.[[2]](https://www.boosey.com/downloads/201710_QNotes.pdf)"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and compositional background"
+        },
+        {
+          "source_sha256": "cd08af1b44378b87330666b4f3fc34f2d08853b92dad36cd4dcf6c8399192841",
+          "source": "《午夜时分》是一首约十二分钟的单乐章管弦乐作品，由法兰西岛国家管弦乐团（Orchestre national d’Île-de-France）与西雅图交响乐团（Seattle Symphony）共同委约。2015年11月13日，恩里克·马佐拉（Enrique Mazzola）指挥前者，在法国普莱西尔（Plaisir）举行首演。[[3]](https://anam.com.au/anam-blog/anna-clyne-s-this-midnight-hour)",
+          "text": "This Midnight Hour is a single-movement orchestral work lasting about twelve minutes, jointly commissioned by the Orchestre national d’Île-de-France and the Seattle Symphony. Enrique Mazzola conducted the former in its premiere in Plaisir, France, on 13 November 2015.[[3]](https://anam.com.au/anam-blog/anna-clyne-s-this-midnight-hour)"
+        },
+        {
+          "source_sha256": "8fcad135d6518faf4b310aed87c407d5620587b49c2322caeaca715843151b66",
+          "source": "写作时，克莱恩正在法兰西岛国家管弦乐团担任驻团作曲家。她尤其被这支乐团低音弦乐的性格与力量吸引，于是把大提琴和低音提琴推到开场的前景。音乐的行动从低处开始，像地面先传来震动，随后整个视野才被卷进去。[[5]](https://files.baskercdn.com/sydneysymphony/files/3693_sso_programs2025_38_shostakovichsfifthsymphony_versiona_artrev2_web_singles.pdf)",
+          "text": "While writing it, Clyne was composer in residence with the Orchestre national d’Île-de-France. She was particularly drawn to the character and power of its lower strings, and brought the cellos and double basses to the foreground at the opening. The action begins down below, as though vibrations arrive through the ground before the whole field of vision is swept into motion.[[5]](https://files.baskercdn.com/sydneysymphony/files/3693_sso_programs2025_38_shostakovichsfifthsymphony_versiona_artrev2_web_singles.pdf)"
+        },
+        {
+          "source_sha256": "85b07646ef927b931ebcd004c61906ec8183d9e11f7ec9cd151e1797bd7e7197",
+          "source": "作品的另一股动力来自两首诗。胡安·拉蒙·希梅内斯（Juan Ramón Jiménez）的《音乐》（La musica）把音乐想象成夜里奔跑的女子；夏尔·波德莱尔（Charles Baudelaire）的《黄昏的和谐》（Harmonie du soir），则让香气、声音、旋转的舞步和晕眩交织。一个意象向前冲刺，另一个在原地回旋。两种运动相遇，夜晚便有了身体，也有了令人不安的吸引力。[[2]](https://www.boosey.com/downloads/201710_QNotes.pdf)",
+          "text": "Two poems provide another source of energy. Juan Ramón Jiménez’s La musica imagines music as a woman running through the night; Charles Baudelaire’s Harmonie du soir interweaves scents, sounds, turning dance steps and dizziness. One image races forwards; the other circles on the spot. Where these movements meet, night acquires a body and an unsettling allure.[[2]](https://www.boosey.com/downloads/201710_QNotes.pdf)"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "16f0dcee17db354f5b4402b3768bc1f6896e91ea4f7f2f3ab0a38579d3ee1fe3",
+          "source": "克莱恩说，读到打动自己的诗，她会把它留在心里，等待合适的作品出现。希梅内斯笔下的奔跑，后来化成《午夜时分》中层层倾泻的弦乐音型：能量从一组乐器传到另一组，向整个乐队散开。文学意象在这里找到了一个很具体的音乐动作——听众即使不知道诗，也能感到那股无法停下的冲力。[[4]](https://www.prestomusic.com/classical/articles/6065--interview-anna-clyne-on-shorthand-and-augmented-orchestra)",
+          "text": "Clyne says that when a poem moves her, she keeps it in mind until the right piece comes along. Jiménez’s running figure eventually became the cascading string patterns of This Midnight Hour: energy passes from one group of instruments to another and spreads through the orchestra. The literary image finds a very specific musical action here—even without knowing the poem, listeners can feel that unstoppable momentum.[[4]](https://www.prestomusic.com/classical/articles/6065--interview-anna-clyne-on-shorthand-and-augmented-orchestra)"
+        },
+        {
+          "source_sha256": "2be5f0776d41bfdbc548a036e7b4f87ef3d22b2f1bbb0fc92a1851d4c859b1ea",
+          "source": "波德莱尔的华尔兹（waltz），则催生了一处更隐秘的妙笔。作品行至半途，中提琴分成两组：一组按照谱面音高演奏，另一组高出四分之一音（quarter tone），也就是半音的一半。两组声音贴得很近，却始终不能完全重合。克莱恩借这种细微的音高摩擦，模拟巴黎手风琴的音色。熟悉的圆舞曲因而有了晃动的边缘，仿佛舞者仍在转圈，脚下的地板却开始倾斜。[[5]](https://files.baskercdn.com/sydneysymphony/files/3693_sso_programs2025_38_shostakovichsfifthsymphony_versiona_artrev2_web_singles.pdf)",
+          "text": "Baudelaire’s waltz inspired a subtler stroke of invention. Halfway through the piece, the violas divide into two groups: one plays at the written pitch, the other a quarter tone higher, half the distance of a semitone. The sounds sit very close together without ever quite aligning. Clyne uses this slight friction of pitch to imitate the sound of a Parisian accordion. The familiar waltz acquires an unsteady edge, as though the dancers are still turning while the floor beneath them begins to tilt.[[5]](https://files.baskercdn.com/sydneysymphony/files/3693_sso_programs2025_38_shostakovichsfifthsymphony_versiona_artrev2_web_singles.pdf)"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### The music and how to listen"
+        },
+        {
+          "source_sha256": "8b7a1ec38ede02b2961a4dbfc180dc98340c36cfc72bc48196bae91f1a463277",
+          "source": "开场可以先把注意力放在低弦上。它们的节奏带着弹跳与推动力；接着，分成小组的弦乐奏出错开进入的下行音型，制造由左向右扩散的效果。留意每一波声音从哪里起、在哪里被接住，比急着记住旋律更容易走进这首作品。这里既有速度，也有方向：音乐在舞台上横向展开。[[4]](https://www.prestomusic.com/classical/articles/6065--interview-anna-clyne-on-shorthand-and-augmented-orchestra)[[5]](https://files.baskercdn.com/sydneysymphony/files/3693_sso_programs2025_38_shostakovichsfifthsymphony_versiona_artrev2_web_singles.pdf)",
+          "text": "Begin by focusing on the lower strings. Their rhythm has bounce and drive; then smaller string groups introduce staggered descending figures, creating an effect that spreads from left to right. Following where each wave starts and where it is taken up offers an easier way into the piece than trying immediately to remember a tune. There is direction as well as speed: the music unfolds sideways across the stage.[[4]](https://www.prestomusic.com/classical/articles/6065--interview-anna-clyne-on-shorthand-and-augmented-orchestra)[[5]](https://files.baskercdn.com/sydneysymphony/files/3693_sso_programs2025_38_shostakovichsfifthsymphony_versiona_artrev2_web_singles.pdf)"
+        },
+        {
+          "source_sha256": "27f749002c9782a4ea1a477353eaa373aef20c7ea291548d5022d70f339ec7cc",
+          "source": "在强烈的全奏之间，长笛、单簧管和低音提琴会获得独奏性的空间。景别忽然缩小，刚才庞大的声响中露出一条纤细的线。可以听这些片段如何改变音乐的距离感：密集的冲撞退开后，一件乐器的音色也能让空气充满悬念。[[6]](https://londonso-assets.s3.amazonaws.com/uploads/2024/11/21-11-Kinoshi-Web.pdf)",
+          "text": "Between the forceful orchestral tuttis, the flute, clarinet and double bass are given solo space. The scale of the scene suddenly contracts, revealing a slender thread within the huge sound. Listen to how these passages change your sense of distance: once the dense collisions recede, the timbre of a single instrument can fill the air with suspense.[[6]](https://londonso-assets.s3.amazonaws.com/uploads/2024/11/21-11-Kinoshi-Web.pdf)"
+        },
+        {
+          "source_sha256": "c4286c7eb703162fa8479ee650a53502be883f94457890818a978c8681765b53",
+          "source": "中段华尔兹出现时，听一听旋律下方的中提琴。那层略微游移的声音，会让舞曲同时具有亲近感和陌生感。也可以把它与开头的奔跑并置：一个不断向前，一个围绕重心旋转；两者都在运动，却带来截然不同的身体感受。克莱恩让诗中的动作成为乐队的动作，听众的想象便可以沿着这些动作继续生长。[[5]](https://files.baskercdn.com/sydneysymphony/files/3693_sso_programs2025_38_shostakovichsfifthsymphony_versiona_artrev2_web_singles.pdf)",
+          "text": "When the central waltz arrives, listen to the violas beneath the melody. Their slightly wavering sound makes the dance feel both familiar and strange. You can also set it against the running at the opening: one moves constantly forwards, the other revolves around a centre of gravity. Both involve movement, yet produce entirely different physical sensations. Clyne turns the poems’ actions into orchestral actions, along which the listener’s imagination can continue to grow.[[5]](https://files.baskercdn.com/sydneysymphony/files/3693_sso_programs2025_38_shostakovichsfifthsymphony_versiona_artrev2_web_singles.pdf)"
+        },
+        {
+          "source_sha256": "0f2ea87b46eb69b7fc1617b8d21be6ad325cdd2a86a4dbe425687ae4088a545b",
+          "source": "收束处，铜管吟出近乎民歌的抒情旋律，下面的和声变得较为静止。经历前面的奔涌，这一刻像视野突然拉远：声音获得古老、肃穆的轮廓。就在余韵似乎能够安顿下来时，大鼓骤然截断它，留下一个鲜明的黑场。[[6]](https://londonso-assets.s3.amazonaws.com/uploads/2024/11/21-11-Kinoshi-Web.pdf)",
+          "text": "Near the close, the brass sing a lyrical melody almost like a folk song, over harmony that becomes more static. After the earlier surging motion, the view seems suddenly to pull back: the sound takes on an ancient, solemn outline. Just as its resonance seems ready to settle, a sudden bass drum stroke cuts it off, leaving a vivid blackout.[[6]](https://londonso-assets.s3.amazonaws.com/uploads/2024/11/21-11-Kinoshi-Web.pdf)"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "afa391a23b4c353cc6d85c12817b710899a1e600c5eddbce2e83b827841ccec4",
+          "source": "2027年2月12日，乔尔达诺·贝林坎皮（Giordano Bellincampi）指挥的这场 The New Zealand Herald Premier Series 音乐会，以《午夜时分》开场，随后进入肖斯塔科维奇的协奏曲与贝多芬的《英雄》。[[7]](https://aucklandphil.nz/concert/eroica/)",
+          "text": "The New Zealand Herald Premier Series concert on 12 February 2027, conducted by Giordano Bellincampi, opens with This Midnight Hour before moving to Shostakovich’s concerto and Beethoven’s Eroica.[[7]](https://aucklandphil.nz/concert/eroica/)"
+        },
+        {
+          "source_sha256": "a6b8343feb1c8912fd9b9bd7792cf32a5b75f98f76efb824a2f1a9587d85c178",
+          "source": "这个次序让耳朵先经历一次强烈的感官唤醒。克莱恩把夜色写成奔跑、旋转与突然的静止；接下来的肖斯塔科维奇将夜晚拉进一个人的沉思。《午夜时分》结束时，那股尚未平息的能量，正好为小提琴即将展开的漫长独白留下空间。",
+          "text": "This sequence gives the ear a powerful sensory awakening. Clyne turns the night into running, spinning and sudden stillness; Shostakovich then draws it into one person’s private reflections. The energy left unsettled at the end of This Midnight Hour makes space for the violin’s long monologue to begin."
+        },
+        {
+          "source_sha256": "6fd8af1cdbe6eac7e830adb1df4083a31cc621511448b913eee475ce26964338",
+          "source": "## 2. 肖斯塔科维奇《第一小提琴协奏曲》 · Shostakovich — Violin Concerto No.1",
+          "text": "## 2. Shostakovich — Violin Concerto No. 1"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "38a4a3ecd5afefd635127c0f9a2fa5d7cffef0a22a6cef4b4bbca5a52c31281c",
+          "source": "1947年的夏天，肖斯塔科维奇（Dmitri Shostakovich，1906—1975）在芬兰湾的别墅里开始构思《第一小提琴协奏曲》。他心中已有一个具体的演奏者：大卫·奥伊斯特拉赫（David Oistrakh）。两人年龄相近，早已相识，也一起演奏过室内乐；作曲家知道，这位小提琴家能够承受怎样的技术要求，又能让一条旋律拥有怎样的情感重量。[[9]](https://www.bso.org/works/shostakovich-violin-concerto-no-1)",
+          "text": "In the summer of 1947, Dmitri Shostakovich (1906–1975) began conceiving his First Violin Concerto at his dacha on the Gulf of Finland. He already had a particular player in mind: David Oistrakh. Close in age, the two had known one another for years and played chamber music together. The composer knew what technical demands the violinist could bear, and how much emotional weight he could give a melody.[[9]](https://www.bso.org/works/shostakovich-violin-concerto-no-1)"
+        },
+        {
+          "source_sha256": "300b0c8baf4185dfeff1aaacea0fb860150d004505d3bb4dc1c8830c1cd7e20c",
+          "source": "奥伊斯特拉赫后来称这份独奏声部是一个“莎士比亚式的角色”。这个比喻很贴切：小提琴要沉思、讥讽、哀悼，也要在近乎耗尽体力的时候继续说话。技巧与耐力在这里共同服务于一部具有交响曲规模的戏剧。[[8]](https://www.boosey.com/cr/music/Dmitri-Shostakovich-Concerto-for-Violin-and-Orchestra-No-1-in-A-minor/6182)",
+          "text": "Oistrakh later called the solo part a “Shakespearean role”. The comparison is apt: the violin must reflect, mock and mourn, and keep speaking when physical strength is almost exhausted. Technique and endurance together serve a drama of symphonic proportions.[[8]](https://www.boosey.com/cr/music/Dmitri-Shostakovich-Concerto-for-Violin-and-Orchestra-No-1-in-A-minor/6182)"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and compositional background"
+        },
+        {
+          "source_sha256": "78ecc61bb2c0608049d4634f4f22198ecea19a363670cbe4d2a40cbdb6843c23",
+          "source": "作品写于1947至1948年。创作尚在进行，1948年2月针对苏联作曲家的“形式主义”批判便猛烈展开，肖斯塔科维奇受到公开斥责，随后失去莫斯科与列宁格勒音乐学院的教职。他继续写作，却将这部协奏曲留在抽屉里。它的阴暗、复杂和尖刻，在当时要求音乐明朗、易懂的文化环境中，很难获得公开演出的空间。[[9]](https://www.bso.org/works/shostakovich-violin-concerto-no-1)",
+          "text": "The work was written in 1947–1948. While composition was still underway, the fierce campaign against Soviet composers for “formalism” began in February 1948. Shostakovich was publicly condemned and subsequently lost his teaching posts at the Moscow and Leningrad conservatories. He continued writing but put the concerto away in a drawer. Its darkness, complexity and bite left little room for public performance in a cultural climate demanding bright, readily understandable music.[[9]](https://www.bso.org/works/shostakovich-violin-concerto-no-1)"
+        },
+        {
+          "source_sha256": "3c6c239eba693bedc911c3e7fef9fab15f0ab137030447fce82dcfa5ebc6b0be",
+          "source": "直到斯大林去世两年后，作品才走上舞台。1955年10月29日，奥伊斯特拉赫与叶夫根尼·穆拉文斯基（Yevgeny Mravinsky）指挥的列宁格勒爱乐举行首演。[[8]](https://www.boosey.com/cr/music/Dmitri-Shostakovich-Concerto-for-Violin-and-Orchestra-No-1-in-A-minor/6182) 首演时，肖斯塔科维奇把原来的作品77重新编为作品99，因此两种编号都出现在出版与录音资料中。[[9]](https://www.bso.org/works/shostakovich-violin-concerto-no-1)",
+          "text": "It reached the stage only two years after Stalin’s death. Oistrakh gave the premiere on 29 October 1955 with the Leningrad Philharmonic under Yevgeny Mravinsky.[[8]](https://www.boosey.com/cr/music/Dmitri-Shostakovich-Concerto-for-Violin-and-Orchestra-No-1-in-A-minor/6182) At the premiere, Shostakovich changed its original opus number, 77, to 99, which is why both numbers appear in publications and recording documentation.[[9]](https://www.bso.org/works/shostakovich-violin-concerto-no-1)"
+        },
+        {
+          "source_sha256": "224e6f2fdf94217426bfdcff8e33315d53848b2ec093951a300146728e6f4cea",
+          "source": "首演获得巨大成功。同年12月，奥伊斯特拉赫又将它带到纽约卡内基音乐厅，与迪米特里·米特罗普洛斯（Dimitri Mitropoulos）指挥的纽约爱乐合作。一部多年只能私下被听见的作品，很快成为国际音乐生活中的重要事件。[[9]](https://www.bso.org/works/shostakovich-violin-concerto-no-1)",
+          "text": "The premiere was a tremendous success. That December, Oistrakh took the concerto to Carnegie Hall in New York, performing it with the New York Philharmonic under Dimitri Mitropoulos. A work heard only in private for many years quickly became a major event in international musical life.[[9]](https://www.bso.org/works/shostakovich-violin-concerto-no-1)"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "170a44f844bb2741a2d575c098056095e4cb1d5097f77b6c978a470f164cec0f",
+          "source": "协奏曲完成后，肖斯塔科维奇曾与奥伊斯特拉赫用钢琴和小提琴私下通奏，奥伊斯特拉赫还留下了自制录音。在公众听见它之前，这部音乐已经在朋友之间获得声音。[[8]](https://www.boosey.com/cr/music/Dmitri-Shostakovich-Concerto-for-Violin-and-Orchestra-No-1-in-A-minor/6182)",
+          "text": "After completing the concerto, Shostakovich played it through privately with Oistrakh, on piano and violin; Oistrakh also made a home recording. Before the public could hear it, this music had already found its voice among friends.[[8]](https://www.boosey.com/cr/music/Dmitri-Shostakovich-Concerto-for-Violin-and-Orchestra-No-1-in-A-minor/6182)"
+        },
+        {
+          "source_sha256": "f30af7e69fff463f61f397fa4322dd6bb8a08fbd9f304a50142dce8f21877510",
+          "source": "然而，连奥伊斯特拉赫这样的演奏家，也需要为自己争取一次呼吸。第三乐章结束处有一段极长的华彩（cadenza），随即接入终曲；他请求作曲家把终曲开头交给乐队，让自己至少能够擦擦额头的汗。肖斯塔科维奇接受建议，让乐队先陈述主题，同时保留了独奏者直接接入的原写法。这个小小的请求，让人突然看见宏大音乐背后的身体：手指、弓臂、呼吸，以及一位演奏者真实的疲惫。[[11]](https://www.indianapolissymphony.org/backstage/program-notes/shostakovich-concerto-no-1-in-a-minor/)[[9]](https://www.bso.org/works/shostakovich-violin-concerto-no-1)",
+          "text": "Yet even a musician such as Oistrakh needed to secure a moment to breathe. An extremely long cadenza at the end of the third movement leads straight into the finale. He asked the composer to give the orchestra the opening of the finale so that he could at least wipe the sweat from his forehead. Shostakovich accepted, letting the orchestra state the theme first while also retaining the original option of a direct solo entry. This small request suddenly reveals the body behind the monumental music: fingers, bowing arm, breath and a performer’s real fatigue.[[11]](https://www.indianapolissymphony.org/backstage/program-notes/shostakovich-concerto-no-1-in-a-minor/)[[9]](https://www.bso.org/works/shostakovich-violin-concerto-no-1)"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### The music and how to listen"
+        },
+        {
+          "source_sha256": "a3e7e582a1e25538335640e45a591ec56f2d72610a0e3ac43147ea71a763d984",
+          "source": "全曲采用慢、快、慢、快的四乐章布局。第一乐章“夜曲”（Nocturne）从低弦摇摆的线条开始，小提琴慢慢浮到上方，像一个念头迟迟无法离开脑海。留意音乐达到强烈高潮后，独奏加上弱音器（mute），声音变得遥远而幽暗；结尾，小提琴停在极高的弱音上，下面的乐队和弦几乎冻结。这个夜晚留下的是悬而未决的沉思。[[10]](https://www.schott-music.com/en/concerto-for-violin-and-orchestra-no-1-no788008.html)[[12]](https://res.cloudinary.com/minnesota-orchestral/image/upload/v1648490039/Uploads/PDF/Program-Notes/003_April_2022_Shostakovich_Moussa_and_Ravel.pdf)",
+          "text": "The four movements follow a slow–fast–slow–fast plan. The first, Nocturne, begins with swaying lower-string lines, above which the violin slowly emerges like a thought that will not leave the mind. After the intense climax, listen for the soloist’s mute, which makes the sound distant and shadowy. At the end, the violin rests on an extremely high, quiet note while the orchestral chords beneath almost freeze. The night leaves us with unresolved reflection.[[10]](https://www.schott-music.com/en/concerto-for-violin-and-orchestra-no-1-no788008.html)[[12]](https://res.cloudinary.com/minnesota-orchestral/image/upload/v1648490039/Uploads/PDF/Program-Notes/003_April_2022_Shostakovich_Moussa_and_Ravel.pdf)"
+        },
+        {
+          "source_sha256": "e946f68c78634b53bf1107ed9083641e38f757557e3dc55d07399cabf5dd79c2",
+          "source": "第二乐章“谐谑曲”（Scherzo）突然露出锋利的边缘。木管与小提琴互相追逐，重音让舞步变得粗粝。其中也出现作曲家的音乐签名：德语音名 D—Es—C—H，对应 D、降E、C、B。它在这里经过移位与变化，像熟悉的一张脸在喧闹的人群中闪过。带有克莱兹默（klezmer）色彩的舞曲段落，则把热烈与刺痛紧紧绑在一起。[[9]](https://www.bso.org/works/shostakovich-violin-concerto-no-1)",
+          "text": "The second movement, Scherzo, suddenly reveals a sharp edge. Woodwinds and violin chase one another, their accents roughening the dance steps. The composer’s musical signature also appears: the German note names D–Es–C–H, corresponding to D, E flat, C and B. Here it is transposed and varied, like a familiar face flashing through a noisy crowd. Dance passages coloured by klezmer bind exuberance tightly to pain.[[9]](https://www.bso.org/works/shostakovich-violin-concerto-no-1)"
+        },
+        {
+          "source_sha256": "a6a30d70a63bf3fdca295859f717431c50df0c23dacb684cb61875455566ee27",
+          "source": "第三乐章“帕萨卡利亚”（Passacaglia）是全曲最沉重的中心。这种体裁以反复出现的固定低音（ground bass）支撑变化；这里的低音线长达十七小节，低弦踏出步伐，圆号在上方响起。小提琴先在这份重量之上歌唱，随后在高潮中以强烈的双音（double stops）亲自奏出低音主题。原先托住它的东西，现在仿佛被它背在身上。[[12]](https://res.cloudinary.com/minnesota-orchestral/image/upload/v1648490039/Uploads/PDF/Program-Notes/003_April_2022_Shostakovich_Moussa_and_Ravel.pdf)",
+          "text": "The third movement, Passacaglia, forms the work’s weightiest centre. This form supports variations above a recurring ground bass; here the bass line spans seventeen bars, with lower strings setting out its tread and horns sounding above. The violin first sings over this weight, then at the climax plays the bass theme itself in forceful double stops. What supported it before now seems to rest on its own shoulders.[[12]](https://res.cloudinary.com/minnesota-orchestral/image/upload/v1648490039/Uploads/PDF/Program-Notes/003_April_2022_Shostakovich_Moussa_and_Ravel.pdf)"
+        },
+        {
+          "source_sha256": "de5338373bd044fe693e77f8af475a8f00944750f472cfb3d0a95ca352c2e715",
+          "source": "乐队退去，华彩开始。奥伊斯特拉赫把它形容为一整首无伴奏小提琴奏鸣曲。听它如何从庄严的低声独白逐渐积聚速度：前面乐章的碎片重新出现，弓下的压力越来越紧，最后直冲第四乐章“滑稽曲”（Burlesca）。[[10]](https://www.schott-music.com/en/concerto-for-violin-and-orchestra-no-1-no788008.html) 终曲的舞蹈带着灼热的冲力，帕萨卡利亚主题也在奔跑中再次现身。整部作品的记忆被带进最后的狂欢，几乎不给独奏者留下松手的机会。[[11]](https://www.indianapolissymphony.org/backstage/program-notes/shostakovich-concerto-no-1-in-a-minor/)",
+          "text": "The orchestra withdraws and the cadenza begins. Oistrakh described it as an entire sonata for unaccompanied violin. Listen to its gradual acceleration from a solemn, low-voiced monologue: fragments of the earlier movements return, the pressure beneath the bow tightens, and it finally rushes straight into the fourth movement, Burlesca.[[10]](https://www.schott-music.com/en/concerto-for-violin-and-orchestra-no-1-no788008.html) The finale’s dance has a searing momentum, with the passacaglia theme reappearing amid the headlong motion. The whole work’s memory enters the final carnival, scarcely allowing the soloist a chance to let go.[[11]](https://www.indianapolissymphony.org/backstage/program-notes/shostakovich-concerto-no-1-in-a-minor/)"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "d158df2c1eda5c8c734ce266c8c07e1d377d68a1f2349eda18e13d3128997af2",
+          "source": "伊利亚·格林戈尔茨（Ilya Gringolts）很早就与这首作品相伴。2002年，他发行了与伊扎克·帕尔曼（Itzhak Perlman）指挥的以色列爱乐合作的录音，把它与柴可夫斯基的小提琴协奏曲放在一起。[[13]](https://www.deccaclassics.com/de/katalog/produkte/tchaikovskyshostakovich-violin-concertogringolts-1741)",
+          "text": "Ilya Gringolts has lived with this piece since early in his career. In 2002 he released a recording with the Israel Philharmonic conducted by Itzhak Perlman, pairing it with Tchaikovsky’s Violin Concerto.[[13]](https://www.deccaclassics.com/de/katalog/produkte/tchaikovskyshostakovich-violin-concertogringolts-1741)"
+        },
+        {
+          "source_sha256": "64814ba0b40859c7ebc99da7ded38e2eb1fc4c60835ac9692869cf9cead2cf92",
+          "source": "《DSCH Journal》的比较评论特别注意到，这次演绎既保留威胁感，也让谐谑曲真正跳起舞来；华彩则带着鲜明的呼吸与速度弹性。[[14]](https://dschjournal.com/cd-reviews-18) 这为现场聆听提供了一个动人的着眼点：关注独奏家如何在巨大的结构中维持自己的声音，如何让沉思与舞蹈、克制与爆发彼此转换。一把小提琴，要在整支乐队面前完成如此漫长的旅程。",
+          "text": "A comparative review in DSCH Journal particularly noted how this interpretation preserves the menace while allowing the scherzo really to dance; its cadenza has a distinct sense of breath and flexibility of tempo.[[14]](https://dschjournal.com/cd-reviews-18) This offers a compelling focus for live listening: how the soloist maintains an individual voice within the immense structure, and moves between reflection and dance, restraint and eruption. One violin must complete this very long journey in front of an entire orchestra."
+        },
+        {
+          "source_sha256": "e20b0367f787d0baa3ed553a1b165e242b4e34887f9da646914dab470c15a2af",
+          "source": "## 3. 贝多芬《第三交响曲“英雄”》 · Beethoven — Symphony No.3 ‘Eroica’",
+          "text": "## 3. Beethoven — Symphony No. 3, “Eroica”"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "2886f114243d5877f20b232d9dba4d27374987c394fd260b90a87266ce4fde02",
+          "source": "1802年，贝多芬（Ludwig van Beethoven，1770—1827）在维也纳近郊海利根施塔特写下一封没有寄出的信。听力恶化使他避开社交，也使这位以钢琴演奏闻名的音乐家，对自己的未来感到绝望。在后来被称为《海利根施塔特遗嘱》（Heiligenstädter Testament）的文字中，他写到，是尚未完成的艺术让他继续活下去。[[15]](https://www.kpbs.org/news/2014/08/03/beethovens-eroica-a-bizarre-revelation-of-personality)",
+          "text": "In 1802, Ludwig van Beethoven (1770–1827) wrote a letter that he never sent in Heiligenstadt, just outside Vienna. Deteriorating hearing had made him withdraw from society and left this musician, celebrated as a pianist, in despair about his future. In the text later known as the Heiligenstadt Testament, he wrote that the art he had yet to complete kept him alive.[[15]](https://www.kpbs.org/news/2014/08/03/beethovens-eroica-a-bizarre-revelation-of-personality)"
+        },
+        {
+          "source_sha256": "7964265d12bdc10d9239d655717074db6c649b31c619d27a20490697a7a264cd",
+          "source": "《第三交响曲“英雄”》就在这一人生转折附近形成。它仍然拥有古典交响曲的四乐章轮廓，但内部的尺度发生了变化：一个主题能够经历漫长的冲突，一段哀悼能够成为整个乐章的中心，一次结尾能够继续追问音乐尚未解决的问题。贝多芬把交响曲扩展成一种足以容纳强烈个人意志的形式。[[18]](https://www.berliner-philharmoniker.de/en/programme-notes/ludwig-van-beethoven-symphony-no-3-in-e-flat-major-op-55-eroica/)",
+          "text": "The Third Symphony, Eroica, took shape around this turning point in his life. It retains the four-movement outline of the Classical symphony, but its inner scale changes: a theme can undergo protracted conflict, mourning can become the centre of an entire movement, and an ending can keep questioning what the music has left unresolved. Beethoven expanded the symphony into a form capable of holding an intensely personal will.[[18]](https://www.berliner-philharmoniker.de/en/programme-notes/ludwig-van-beethoven-symphony-no-3-in-e-flat-major-op-55-eroica/)"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and compositional background"
+        },
+        {
+          "source_sha256": "b52b72126aed4d8990d9a80ef615357ccdba2ac4ee8777c169eb43f7c97d0ce5",
+          "source": "作品的早期草图可以追溯到1802年，主要写作集中在1803年，1804年初仍有修订。洛布科维茨亲王（Prince Lobkowitz）给予贝多芬支持，也提供了试奏作品的乐队。1804年初夏，交响曲在亲王的维也纳府邸演出；1805年4月7日，贝多芬在维也纳河畔剧院（Theater an der Wien）指挥公开首演。[[16]](https://www.henle.de/media/ab/c4/b9/1697725907/9810-1697725906-sync.pdf)",
+          "text": "The earliest sketches date back to 1802; most of the work was done in 1803, with revisions continuing into early 1804. Prince Lobkowitz supported Beethoven and provided an orchestra to try out the work. The symphony was performed at the prince’s Vienna palace in early summer 1804; Beethoven conducted its public premiere at the Theater an der Wien on 7 April 1805.[[16]](https://www.henle.de/media/ab/c4/b9/1697725907/9810-1697725906-sync.pdf)"
+        },
+        {
+          "source_sha256": "ac9a68e261dc3c09540a73f07694d401cda0c552cb551c53825e1f244d03a358",
+          "source": "今天听来具有必然性的宏大，当时曾让听众无所适从。早期评论有人赞赏它的大胆与力量，也有人觉得太长、太狂野，难以把握整体。直到更细致的分析性评论出现，人们才逐渐为这部陌生的作品找到聆听方式。它成为经典的过程，也是一段耳朵学习接受新尺度的历史。[[16]](https://www.henle.de/media/ab/c4/b9/1697725907/9810-1697725906-sync.pdf)",
+          "text": "The grandeur that now sounds inevitable once left audiences at a loss. Some early reviewers admired its boldness and power; others found it too long, too wild and difficult to grasp as a whole. Only as more detailed analytical reviews appeared did listeners gradually find ways into this unfamiliar work. Its journey into the canon is also a history of ears learning to accept a new scale.[[16]](https://www.henle.de/media/ab/c4/b9/1697725907/9810-1697725906-sync.pdf)"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "cb68ca4a50e202b8fa7d7ee20f5934e883efd83810d2da0975a79c024b43c3f5",
+          "source": "《英雄》最著名的故事，留在一张受伤的纸页上。贝多芬曾把“题为波拿巴”的字样写在抄谱本标题页上。学生费迪南德·里斯（Ferdinand Ries）后来回忆，贝多芬得知拿破仑·波拿巴（Napoleon Bonaparte）称帝，愤怒地撤去原来的题献。存世标题页上的名字被猛烈擦除，纸面甚至留下孔洞。[[17]](https://www.beethoven.de/en/work/view/ag9iZWV0aG92ZW4tdml1cjNyEQsSBHdvcmsYgICArO2t6QkM/Symphony%2Bno.%2B3%2B%26)",
+          "text": "Eroica’s most famous story survives on a wounded sheet of paper. Beethoven had written “entitled Bonaparte” on the title page of a copyist’s score. His pupil Ferdinand Ries later recalled that, on learning Napoleon Bonaparte had declared himself emperor, Beethoven angrily withdrew the original dedication. The name on the surviving title page was erased so violently that a hole remains in the paper.[[17]](https://www.beethoven.de/en/work/view/ag9iZWV0aG92ZW4tdml1cjNyEQsSBHdvcmsYgICArO2t6QkM/Symphony%2Bno.%2B3%2B%26)"
+        },
+        {
+          "source_sha256": "8969968decd95726f94f528bcd3e6232196ce26c90e0f9707f65081af772a263",
+          "source": "然而，贝多芬对拿破仑的态度始终夹杂着钦佩与失望。擦除名字以后，他仍曾向出版商称这部交响曲为“波拿巴”。最终出版的作品献给洛布科维茨亲王，标题则转向了对一位伟人的纪念。[[17]](https://www.beethoven.de/en/work/view/ag9iZWV0aG92ZW4tdml1cjNyEQsSBHdvcmsYgICArO2t6QkM/Symphony%2Bno.%2B3%2B%26) 这段曲折让“英雄”变得格外有张力：一个真实人物的名字可以被删掉，关于力量、理想与人的限度的问题，却继续留在音乐里。",
+          "text": "Yet Beethoven’s attitude towards Napoleon always mingled admiration with disappointment. Even after erasing the name, he still called the symphony “Bonaparte” in correspondence with a publisher. The published work was ultimately dedicated to Prince Lobkowitz, its title turning towards the memory of a great man.[[17]](https://www.beethoven.de/en/work/view/ag9iZWV0aG92ZW4tdml1cjNyEQsSBHdvcmsYgICArO2t6QkM/Symphony%2Bno.%2B3%2B%26) These twists give “heroism” a particular tension: a real person’s name can be removed, while questions about power, ideals and human limits remain in the music."
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### The music and how to listen"
+        },
+        {
+          "source_sha256": "6ded4c7860cdc2d78bbe68b4f85ca8124de85030d538c5510d0a15bdaa31c2e8",
+          "source": "第一乐章“有活力的快板”（Allegro con brio），以两记降E大调和弦直接开门，大提琴随即奏出朴素的主旋律。刚建立的安稳，很快被一枚升C打破。随后，切分与错位的强音不断扰动三拍子的重心。进入发展部（development），听主题怎样被拆开、推远，又重新聚集；这首庞大的乐章，其实不断从少量材料中生长。[[19]](https://www.esm.rochester.edu/beethoven/symphony-no-3/)",
+          "text": "The first movement, Allegro con brio, opens the door directly with two E flat major chords, followed immediately by the cellos’ simple principal melody. A C sharp soon disrupts the newly established stability. Syncopations and displaced accents continue to disturb the triple metre’s centre of gravity. In the development, listen to the theme being dismantled, pushed far afield and gathered together again. This vast movement keeps growing from a small amount of material.[[19]](https://www.esm.rochester.edu/beethoven/symphony-no-3/)"
+        },
+        {
+          "source_sha256": "3c8fd6a95585353bd588ba113e68c4635dc16306cea7ec13261a8ddbf4c32ebc",
+          "source": "临近再现部（recapitulation），圆号会提前唱出主旋律，而小提琴还停在紧张的和声上。归来的方向已经出现，脚下的地面却尚未站稳。[[20]](https://krannertcenter.com/sites/krannertcenter.com/files/1819_kcpaprogram_san_francisco_symphony_web.pdf) 乐章最后的尾声（coda）也很值得留心：它继续发展材料，把“结束”变成又一次积聚力量的过程。[[19]](https://www.esm.rochester.edu/beethoven/symphony-no-3/)",
+          "text": "As the recapitulation approaches, the horn sings the principal melody early, while the violins remain in tense harmony. The direction of homecoming is already visible, but the ground is not yet firm beneath our feet.[[20]](https://krannertcenter.com/sites/krannertcenter.com/files/1819_kcpaprogram_san_francisco_symphony_web.pdf) The final coda also deserves attention: it continues developing the material, turning “ending” into another process of gathering strength.[[19]](https://www.esm.rochester.edu/beethoven/symphony-no-3/)"
+        },
+        {
+          "source_sha256": "5ef3d24939f0ccd0070fc3f82191e531ecdc610905cd05b71b557629be660fe1",
+          "source": "第二乐章“葬礼进行曲”（Marcia funebre），把世界压低到c小调。低音的步伐托住弦乐哀歌，中段的赋格（fugue）让声部逐一进入，哀悼因而获得集体的力量。最动人的位置在接近结尾：主题逐渐碎裂，声音被停顿隔开，仿佛已经无法完整说出最初的句子。请把那些空隙也听进去；沉默在这里同样承担重量。[[19]](https://www.esm.rochester.edu/beethoven/symphony-no-3/)[[20]](https://krannertcenter.com/sites/krannertcenter.com/files/1819_kcpaprogram_san_francisco_symphony_web.pdf)",
+          "text": "The second movement, Marcia funebre, lowers the world into C minor. The bass tread supports the strings’ lament; in the central fugue, voices enter one by one, giving mourning collective force. The most moving moment comes near the end: the theme gradually breaks apart, its sounds separated by pauses, as though it can no longer speak its original sentence in full. Listen into these gaps too; silence carries weight here.[[19]](https://www.esm.rochester.edu/beethoven/symphony-no-3/)[[20]](https://krannertcenter.com/sites/krannertcenter.com/files/1819_kcpaprogram_san_francisco_symphony_web.pdf)"
+        },
+        {
+          "source_sha256": "ccd4b2b2643fc7c51db74779cfbfc5d921e8100341f0ea9a5f4d2b3912fd6c1b",
+          "source": "第三乐章的谐谑曲从轻声、迅疾的弦乐开始，木管逐渐显出轮廓。到了中部（Trio），三支圆号并肩发声，形成鲜明的狩猎号角效果。此前压低的视野突然开阔，身体重新感到空气、速度与弹性。听圆号之间如何配合，也听乐队怎样回应它们。[[19]](https://www.esm.rochester.edu/beethoven/symphony-no-3/)",
+          "text": "The third movement’s scherzo begins in quiet, rapid strings, with the woodwind outlines gradually emerging. In the central Trio, three horns sound together to create a striking hunting-call effect. The previously lowered view suddenly opens out, and the body feels air, speed and spring again. Listen both to the horns’ coordination and to the orchestra’s response.[[19]](https://www.esm.rochester.edu/beethoven/symphony-no-3/)"
+        },
+        {
+          "source_sha256": "8e6886778335dad7eb49c42f3b1528138a3a5a5dec95444f50e067f7babe1e96",
+          "source": "终曲“很快的快板”（Allegro molto）先以急促的引子卷起声浪，随后骤然露出一条简朴的拨弦低音线。旋律稍后才加入，变奏（variations）与对位逐渐把这副骨架充实起来。[[20]](https://krannertcenter.com/sites/krannertcenter.com/files/1819_kcpaprogram_san_francisco_symphony_web.pdf) 这份材料早已出现在《普罗米修斯的造物》（Die Geschöpfe des Prometheus）终曲与《“英雄”变奏曲》（Eroica Variations，作品35）中。[[16]](https://www.henle.de/media/ab/c4/b9/1697725907/9810-1697725906-sync.pdf) 临近结尾，音乐放慢，让主题获得庄严的宽度，最后再加速冲向终点。光亮来自同一份材料不断被重新塑造的过程。[[20]](https://krannertcenter.com/sites/krannertcenter.com/files/1819_kcpaprogram_san_francisco_symphony_web.pdf)",
+          "text": "The finale, Allegro molto, first raises a surge of sound in a rapid introduction, then abruptly reveals a simple plucked bass line. The melody joins later, and variations and counterpoint gradually fill out this skeleton.[[20]](https://krannertcenter.com/sites/krannertcenter.com/files/1819_kcpaprogram_san_francisco_symphony_web.pdf) The material had already appeared in the finale of Die Geschöpfe des Prometheus (The Creatures of Prometheus) and in the Eroica Variations, Op. 35.[[16]](https://www.henle.de/media/ab/c4/b9/1697725907/9810-1697725906-sync.pdf) Near the end, the music slows, giving the theme solemn breadth before accelerating towards the finish. Its radiance comes from the continual reshaping of the same material.[[20]](https://krannertcenter.com/sites/krannertcenter.com/files/1819_kcpaprogram_san_francisco_symphony_web.pdf)"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "c74d24384666d2d77b5b92c280012ce1a099936182b7d5ea5431f2056cebd96f",
+          "source": "贝林坎皮与奥克兰爱乐有一段共同深入贝多芬的经历：他们为2020年贝多芬诞辰二百五十周年展开九部交响曲的演出计划，经历疫情造成的多次延期，最终于2023年以第八、第九交响曲完成全套。乐评人西蒙·霍尔登（Simon Holden）尤其注意到贝林坎皮处理节奏、幽默与整体推进的能力。[[21]](https://bachtrack.com/review-bellincampi-beethoven-auckland-philharmonia-orchestra-march-2023)",
+          "text": "Bellincampi and the Auckland Philharmonia have shared an extended exploration of Beethoven: they embarked on performances of all nine symphonies for his 250th anniversary in 2020, and after repeated pandemic postponements completed the cycle with the Eighth and Ninth in 2023. Critic Simon Holden particularly noted Bellincampi’s command of rhythm, humour and overall momentum.[[21]](https://bachtrack.com/review-bellincampi-beethoven-auckland-philharmonia-orchestra-march-2023)"
+        },
+        {
+          "source_sha256": "04a526702596f5be7c48aa5e64d3f3cc8f1c175fec55aca33df1639119fc6e3d",
+          "source": "这份共同经验，使《英雄》成为值得期待的压轴。听过克莱恩的夜间奔跑与肖斯塔科维奇的小提琴独白，再听整支乐队承担冲突、哀悼和重建，音乐的尺度会明显改变。终曲那条起初几乎赤裸的低音线，最终撑起完整的交响世界；听众可以亲耳经历，力量怎样从最简单的东西中一点点形成。",
+          "text": "That shared experience makes Eroica an eagerly anticipated conclusion. After Clyne’s nocturnal running and Shostakovich’s violin monologue, hearing the full orchestra take on conflict, mourning and reconstruction brings a marked change of scale. The finale’s initially almost bare bass line eventually supports an entire symphonic world: listeners can hear strength forming little by little from the simplest things."
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "1d939a009f51940f29782b64c9329fe4ac3d5de6a66d0ffeeb281f73e15ac53a",
+          "source": "1. [Anna Clyne：ABOUT — https://www.annaclyne.com/about](https://www.annaclyne.com/about)\n2. [Boosey & Hawkes：《Quarterly Notes》2017年秋季，Anna Clyne访谈 — https://www.boosey.com/downloads/201710_QNotes.pdf](https://www.boosey.com/downloads/201710_QNotes.pdf)\n3. [Australian National Academy of Music：Anna Clyne’s This Midnight Hour — https://anam.com.au/anam-blog/anna-clyne-s-this-midnight-hour](https://anam.com.au/anam-blog/anna-clyne-s-this-midnight-hour)\n4. [Presto Music：Anna Clyne on SHORTHAND and Augmented Orchestra — https://www.prestomusic.com/classical/articles/6065--interview-anna-clyne-on-shorthand-and-augmented-orchestra](https://www.prestomusic.com/classical/articles/6065--interview-anna-clyne-on-shorthand-and-augmented-orchestra)\n5. [Sydney Symphony Orchestra：2025年节目册，Anna Clyne作品自述 — https://files.baskercdn.com/sydneysymphony/files/3693_sso_programs2025_38_shostakovichsfifthsymphony_versiona_artrev2_web_singles.pdf](https://files.baskercdn.com/sydneysymphony/files/3693_sso_programs2025_38_shostakovichsfifthsymphony_versiona_artrev2_web_singles.pdf)\n6. [London Symphony Orchestra：2024年11月21日节目册，Timmy Fisher作品说明 — https://londonso-assets.s3.amazonaws.com/uploads/2024/11/21-11-Kinoshi-Web.pdf](https://londonso-assets.s3.amazonaws.com/uploads/2024/11/21-11-Kinoshi-Web.pdf)\n7. [Auckland Philharmonia：Eroica演出资料 — https://aucklandphil.nz/concert/eroica/](https://aucklandphil.nz/concert/eroica/)\n8. [Boosey & Hawkes：Shostakovich第一小提琴协奏曲，Gerard McBurney作品说明 — https://www.boosey.com/cr/music/Dmitri-Shostakovich-Concerto-for-Violin-and-Orchestra-No-1-in-A-minor/6182](https://www.boosey.com/cr/music/Dmitri-Shostakovich-Concerto-for-Violin-and-Orchestra-No-1-in-A-minor/6182)\n9. [Boston Symphony Orchestra：Shostakovich第一小提琴协奏曲，Harlow Robinson作品说明 — https://www.bso.org/works/shostakovich-violin-concerto-no-1](https://www.bso.org/works/shostakovich-violin-concerto-no-1)\n10. [Schott Music／Sikorski：Concerto No.1 for Violin and Orchestra — https://www.schott-music.com/en/concerto-for-violin-and-orchestra-no-1-no788008.html](https://www.schott-music.com/en/concerto-for-violin-and-orchestra-no-1-no788008.html)\n11. [Indianapolis Symphony Orchestra：Shostakovich，Concerto No.1 in A Minor — https://www.indianapolissymphony.org/backstage/program-notes/shostakovich-concerto-no-1-in-a-minor/](https://www.indianapolissymphony.org/backstage/program-notes/shostakovich-concerto-no-1-in-a-minor/)\n12. [Minnesota Orchestra：2022年4月节目说明，Eric Bromberger作品分析 — https://res.cloudinary.com/minnesota-orchestral/image/upload/v1648490039/Uploads/PDF/Program-Notes/003_April_2022_Shostakovich_Moussa_and_Ravel.pdf](https://res.cloudinary.com/minnesota-orchestral/image/upload/v1648490039/Uploads/PDF/Program-Notes/003_April_2022_Shostakovich_Moussa_and_Ravel.pdf)\n13. [Deutsche Grammophon／Decca：Tchaikovsky，Shostakovich Violin Concertos／Gringolts — https://www.deccaclassics.com/de/katalog/produkte/tchaikovskyshostakovich-violin-concertogringolts-1741](https://www.deccaclassics.com/de/katalog/produkte/tchaikovskyshostakovich-violin-concertogringolts-1741)\n14. [DSCH Journal：CD Reviews 18，Graeme Downes对格林戈尔茨录音的比较评论 — https://dschjournal.com/cd-reviews-18](https://dschjournal.com/cd-reviews-18)\n15. [NPR／KPBS：Beethoven’s “Eroica”，A Bizarre Revelation of Personality，Jan Swafford访谈 — https://www.kpbs.org/news/2014/08/03/beethovens-eroica-a-bizarre-revelation-of-personality](https://www.kpbs.org/news/2014/08/03/beethovens-eroica-a-bizarre-revelation-of-personality)\n16. [G. Henle Verlag：Beethoven第三交响曲前言，Bathia Churgin — https://www.henle.de/media/ab/c4/b9/1697725907/9810-1697725906-sync.pdf](https://www.henle.de/media/ab/c4/b9/1697725907/9810-1697725906-sync.pdf)\n17. [Beethoven-Haus Bonn：Symphony No.3，作品档案与题献研究 — https://www.beethoven.de/en/work/view/ag9iZWV0aG92ZW4tdml1cjNyEQsSBHdvcmsYgICArO2t6QkM/Symphony%2Bno.%2B3%2B%26](https://www.beethoven.de/en/work/view/ag9iZWV0aG92ZW4tdml1cjNyEQsSBHdvcmsYgICArO2t6QkM/Symphony%2Bno.%2B3%2B%26)\n18. [Berliner Philharmoniker：Beethoven第三交响曲节目说明，Christoph Vratz — https://www.berliner-philharmoniker.de/en/programme-notes/ludwig-van-beethoven-symphony-no-3-in-e-flat-major-op-55-eroica/](https://www.berliner-philharmoniker.de/en/programme-notes/ludwig-van-beethoven-symphony-no-3-in-e-flat-major-op-55-eroica/)\n19. [Eastman School of Music：Beethoven Symphony Basics，Symphony No.3 — https://www.esm.rochester.edu/beethoven/symphony-no-3/](https://www.esm.rochester.edu/beethoven/symphony-no-3/)\n20. [San Francisco Symphony：巡演节目册，《英雄》作品说明，Michael Steinberg — https://krannertcenter.com/sites/krannertcenter.com/files/1819_kcpaprogram_san_francisco_symphony_web.pdf](https://krannertcenter.com/sites/krannertcenter.com/files/1819_kcpaprogram_san_francisco_symphony_web.pdf)\n21. [Bachtrack：A Triumphant Final Chapter in the Auckland PO’s Beethoven Cycle，Simon Holden — https://bachtrack.com/review-bellincampi-beethoven-auckland-philharmonia-orchestra-march-2023](https://bachtrack.com/review-bellincampi-beethoven-auckland-philharmonia-orchestra-march-2023)\n22. [Royal Danish Academy of Music：Giordano Bellincampi — https://www.dkdm.dk/en/employee/giordano-bellincampi](https://www.dkdm.dk/en/employee/giordano-bellincampi)\n23. [IMG Artists：Giordano Bellincampi生平 — https://imgartists.com/roster/giordano-bellincampi/](https://imgartists.com/roster/giordano-bellincampi/)\n24. [Ilya Gringolts：ABOUT，演奏者官方生平 — https://www.ilyagringolts.org/about](https://www.ilyagringolts.org/about)",
+          "text": "1. [Anna Clyne: ABOUT — https://www.annaclyne.com/about](https://www.annaclyne.com/about)\n2. [Boosey & Hawkes: Quarterly Notes, Autumn 2017, interview with Anna Clyne — https://www.boosey.com/downloads/201710_QNotes.pdf](https://www.boosey.com/downloads/201710_QNotes.pdf)\n3. [Australian National Academy of Music: Anna Clyne’s This Midnight Hour — https://anam.com.au/anam-blog/anna-clyne-s-this-midnight-hour](https://anam.com.au/anam-blog/anna-clyne-s-this-midnight-hour)\n4. [Presto Music: Anna Clyne on SHORTHAND and Augmented Orchestra — https://www.prestomusic.com/classical/articles/6065--interview-anna-clyne-on-shorthand-and-augmented-orchestra](https://www.prestomusic.com/classical/articles/6065--interview-anna-clyne-on-shorthand-and-augmented-orchestra)\n5. [Sydney Symphony Orchestra: 2025 programme, Anna Clyne’s composer note — https://files.baskercdn.com/sydneysymphony/files/3693_sso_programs2025_38_shostakovichsfifthsymphony_versiona_artrev2_web_singles.pdf](https://files.baskercdn.com/sydneysymphony/files/3693_sso_programs2025_38_shostakovichsfifthsymphony_versiona_artrev2_web_singles.pdf)\n6. [London Symphony Orchestra: 21 November 2024 programme, note by Timmy Fisher — https://londonso-assets.s3.amazonaws.com/uploads/2024/11/21-11-Kinoshi-Web.pdf](https://londonso-assets.s3.amazonaws.com/uploads/2024/11/21-11-Kinoshi-Web.pdf)\n7. [Auckland Philharmonia: Eroica concert information — https://aucklandphil.nz/concert/eroica/](https://aucklandphil.nz/concert/eroica/)\n8. [Boosey & Hawkes: Shostakovich Violin Concerto No. 1, note by Gerard McBurney — https://www.boosey.com/cr/music/Dmitri-Shostakovich-Concerto-for-Violin-and-Orchestra-No-1-in-A-minor/6182](https://www.boosey.com/cr/music/Dmitri-Shostakovich-Concerto-for-Violin-and-Orchestra-No-1-in-A-minor/6182)\n9. [Boston Symphony Orchestra: Shostakovich Violin Concerto No. 1, note by Harlow Robinson — https://www.bso.org/works/shostakovich-violin-concerto-no-1](https://www.bso.org/works/shostakovich-violin-concerto-no-1)\n10. [Schott Music / Sikorski: Concerto No. 1 for Violin and Orchestra — https://www.schott-music.com/en/concerto-for-violin-and-orchestra-no-1-no788008.html](https://www.schott-music.com/en/concerto-for-violin-and-orchestra-no-1-no788008.html)\n11. [Indianapolis Symphony Orchestra: Shostakovich, Concerto No. 1 in A Minor — https://www.indianapolissymphony.org/backstage/program-notes/shostakovich-concerto-no-1-in-a-minor/](https://www.indianapolissymphony.org/backstage/program-notes/shostakovich-concerto-no-1-in-a-minor/)\n12. [Minnesota Orchestra: April 2022 programme notes, analysis by Eric Bromberger — https://res.cloudinary.com/minnesota-orchestral/image/upload/v1648490039/Uploads/PDF/Program-Notes/003_April_2022_Shostakovich_Moussa_and_Ravel.pdf](https://res.cloudinary.com/minnesota-orchestral/image/upload/v1648490039/Uploads/PDF/Program-Notes/003_April_2022_Shostakovich_Moussa_and_Ravel.pdf)\n13. [Deutsche Grammophon / Decca: Tchaikovsky, Shostakovich Violin Concertos / Gringolts — https://www.deccaclassics.com/de/katalog/produkte/tchaikovskyshostakovich-violin-concertogringolts-1741](https://www.deccaclassics.com/de/katalog/produkte/tchaikovskyshostakovich-violin-concertogringolts-1741)\n14. [DSCH Journal: CD Reviews 18, comparative review of Gringolts’s recording by Graeme Downes — https://dschjournal.com/cd-reviews-18](https://dschjournal.com/cd-reviews-18)\n15. [NPR / KPBS: Beethoven’s “Eroica”, A Bizarre Revelation of Personality, interview with Jan Swafford — https://www.kpbs.org/news/2014/08/03/beethovens-eroica-a-bizarre-revelation-of-personality](https://www.kpbs.org/news/2014/08/03/beethovens-eroica-a-bizarre-revelation-of-personality)\n16. [G. Henle Verlag: Preface to Beethoven’s Third Symphony, Bathia Churgin — https://www.henle.de/media/ab/c4/b9/1697725907/9810-1697725906-sync.pdf](https://www.henle.de/media/ab/c4/b9/1697725907/9810-1697725906-sync.pdf)\n17. [Beethoven-Haus Bonn: Symphony No. 3, work archive and dedication research — https://www.beethoven.de/en/work/view/ag9iZWV0aG92ZW4tdml1cjNyEQsSBHdvcmsYgICArO2t6QkM/Symphony%2Bno.%2B3%2B%26](https://www.beethoven.de/en/work/view/ag9iZWV0aG92ZW4tdml1cjNyEQsSBHdvcmsYgICArO2t6QkM/Symphony%2Bno.%2B3%2B%26)\n18. [Berliner Philharmoniker: Beethoven Third Symphony programme note, Christoph Vratz — https://www.berliner-philharmoniker.de/en/programme-notes/ludwig-van-beethoven-symphony-no-3-in-e-flat-major-op-55-eroica/](https://www.berliner-philharmoniker.de/en/programme-notes/ludwig-van-beethoven-symphony-no-3-in-e-flat-major-op-55-eroica/)\n19. [Eastman School of Music: Beethoven Symphony Basics, Symphony No. 3 — https://www.esm.rochester.edu/beethoven/symphony-no-3/](https://www.esm.rochester.edu/beethoven/symphony-no-3/)\n20. [San Francisco Symphony: Tour programme, Eroica note by Michael Steinberg — https://krannertcenter.com/sites/krannertcenter.com/files/1819_kcpaprogram_san_francisco_symphony_web.pdf](https://krannertcenter.com/sites/krannertcenter.com/files/1819_kcpaprogram_san_francisco_symphony_web.pdf)\n21. [Bachtrack: A Triumphant Final Chapter in the Auckland PO’s Beethoven Cycle, Simon Holden — https://bachtrack.com/review-bellincampi-beethoven-auckland-philharmonia-orchestra-march-2023](https://bachtrack.com/review-bellincampi-beethoven-auckland-philharmonia-orchestra-march-2023)\n22. [Royal Danish Academy of Music: Giordano Bellincampi — https://www.dkdm.dk/en/employee/giordano-bellincampi](https://www.dkdm.dk/en/employee/giordano-bellincampi)\n23. [IMG Artists: Giordano Bellincampi biography — https://imgartists.com/roster/giordano-bellincampi/](https://imgartists.com/roster/giordano-bellincampi/)\n24. [Ilya Gringolts: ABOUT, official artist biography — https://www.ilyagringolts.org/about](https://www.ilyagringolts.org/about)"
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "ccc2d61dd818f75d0194ef4208dde73059cad256795781b232926b8ca3287cac",
+      "origin": "adopted_legacy_pair"
+    },
+    "listening-guide.md": {
+      "source_sha256": "9a8ec4fa304aaeabf48290532dd3882c6e7f61c769c4dde66e8081ca1390d802",
+      "blocks": [
+        {
+          "source_sha256": "41da3296d1c6cad1f155d243d3139d73a4f36180d21d2965f0cfef9f0a857298",
+          "source": "## 1. 安娜·克莱恩《午夜时分》",
+          "text": "## 1. Anna Clyne: This Midnight Hour"
+        },
+        {
+          "source_sha256": "c84436ac2ceffe12b0f4b586c89dee2c85f3a064774773809c699e2f250aaa58",
+          "source": "对应版本：Sakari Oramo 指挥 BBC Symphony Orchestra，AVIE，2020年；单曲时长12:42。",
+          "text": "Recording: Sakari Oramo conducting the BBC Symphony Orchestra, AVIE, 2020; track duration: 12:42."
+        },
+        {
+          "source_sha256": "4698ca9a892bca463efa91780f2406dc216646567653773bde67a434b767eac0",
+          "source": "- **曲目 1 · 0:00** 大提琴与低音提琴率先奔跑，短促的音型带着弹跳感。先跟住低处的节奏，听整支乐队怎样被它带动。\n- **曲目 1 · 约 0:40** 留意弦乐层层倾泻的下行音型：不同声部错开进入，声音像一道波浪，从乐队的一侧传向另一侧。[1]\n- **曲目 1 · 约 3:10** 把注意力移向声部之间的空隙。密集的全奏退开时，木管与低弦露出更细的线条，音乐的距离感也随之改变。[1]\n- **曲目 1 · 约 6:20** 寻找开始旋转的 waltz。中提琴分成两组，其中一组高出 quarter tone，贴近却无法重合的音高，让声音带上手风琴般微微晃动的边缘。[1]\n- **曲目 1 · 约 11:10** 留意逐渐舒展的铜管旋律。下方的和声趋于静止，先前的奔跑拉成宽阔的长线，音色带着古老、肃穆的意味。[1]\n- **曲目 1 · 约 12:30** 把耳朵留给最后的余韵：抒情声响尚未完全消散，大鼓便骤然落下，将夜色截断。[1]",
+          "text": "- **Track 1 · 0:00** The cellos and double basses set off at a run, their short figures full of bounce. Follow the rhythm in the lower registers first, and listen to how it sets the whole orchestra in motion.\n- **Track 1 · approx. 0:40** Listen for the cascading layers of descending string figures: the different sections enter at staggered intervals, sending a wave of sound from one side of the orchestra to the other.[1]\n- **Track 1 · approx. 3:10** Turn your attention to the spaces between the parts. As the dense tutti recedes, the woodwinds and lower strings reveal finer lines, shifting the music’s sense of distance.[1]\n- **Track 1 · approx. 6:20** Listen for the waltz beginning to turn. The violas divide into two groups, one pitched a quarter tone higher than the other. These pitches, close together yet unable to coincide, give the sound a gently wavering, accordion-like edge.[1]\n- **Track 1 · approx. 11:10** Notice the gradually unfolding brass melody. The harmony beneath it grows still, and the earlier running motion stretches into broad, sustained lines, with an ancient, solemn colouring.[1]\n- **Track 1 · approx. 12:30** Listen closely to the final resonance: before the lyrical sounds have fully faded, the bass drum strikes abruptly, cutting the night short.[1]"
+        },
+        {
+          "source_sha256": "95cb11e711e69d7877833683ef1963e7f667e5d3377e8904dd4a9892d1d12c7c",
+          "source": "## 2. 肖斯塔科维奇《第一小提琴协奏曲》",
+          "text": "## 2. Shostakovich: Violin Concerto No. 1"
+        },
+        {
+          "source_sha256": "5e9d211fb4c205d812e7dd74d0902722efe065ef01341c53da331287292881e2",
+          "source": "对应版本：Maxim Vengerov 独奏，Mstislav Rostropovich 指挥 London Symphony Orchestra，Teldec，1994年；四个曲目分别从0:00计时。",
+          "text": "Recording: Maxim Vengerov, violin, with Mstislav Rostropovich conducting the London Symphony Orchestra, Teldec, 1994; timings begin at 0:00 for each of the four tracks."
+        },
+        {
+          "source_sha256": "949e753d42dfab13cd32acb233793ceb7d6454404baa4e9a2fbd4ecb2f24e748",
+          "source": "- **曲目 1 · 0:00** Nocturne 从低弦幽暗的线条开始，小提琴随后浮现。听独奏怎样延长一句话，让旋律始终悬在伴奏上方。[2]\n- **曲目 1 · 约 6:30** 留意独奏音区的攀升，以及乐队逐渐加重的回应。开头压住的情绪正在扩大，长句内部的压力比表面的速度更值得跟随。\n- **曲目 1 · 约 11:40** 音乐走向收束，小提琴的声音变得纤细、遥远。听最后的高音怎样停在近乎凝固的乐队和声之上，迟迟没有安顿下来。[3]\n- **曲目 2 · 0:00** Scherzo 突然换上尖锐的步伐。木管与独奏互相追赶，短句、重音和急转弯，把第一乐章的长线切成碎片。[2]\n- **曲目 2 · 约 3:20** 跟住舞曲的节奏，同时留意那些不肯落稳的重音。旋律越跳越热烈，音色却带着粗粝的棱角；独奏与木管的交锋尤其醒目。[2]\n- **曲目 3 · 0:00** Passacaglia 的低弦踏出沉重步伐，圆号在上方响起。记住这条长达十七小节的 ground bass，后面的变化都围绕它展开。[3]\n- **曲目 3 · 约 1:40** 留意小提琴进入后，怎样在固定步伐上拉出更自由的歌唱。下方不断重复，上方不断延伸，两种时间感同时存在。\n- **曲目 3 · 约 7:30** 音乐逼近沉重的高潮，听独奏的 double stops 怎样增加厚度。开头由低弦承担的主题，此时也进入小提琴声部，像整份重量移到了独奏者肩上。[3]\n- **曲目 3 · 约 10:00** 乐队退下后的 cadenza，把空间交给一把小提琴。听低音、和弦与高处的旋律怎样轮流出现，让单件乐器听起来像在独自对话。[3]\n- **曲目 3 · 约 13:00** cadenza 持续积聚速度，音型越来越密。留意先前的沉思怎样变成迫切的运动，并一路冲向下一曲目。[3]\n- **曲目 4 · 0:00** Burlesque 接住华彩的冲力，乐队先抛出鲜明的舞曲主题，独奏随即加入。听那股近乎粗野的弹性，以及小提琴怎样穿过厚重的乐队声响。[4]\n- **曲目 4 · 约 4:00** 进入最后的疾驰，短促音型与全奏不断催赶。把注意力放在独奏的连续运动上，感受它怎样几乎一口气跑到终点。",
+          "text": "- **Track 1 · 0:00** The Nocturne begins with dark lines in the lower strings, and the violin then emerges. Listen to how the soloist prolongs a phrase, keeping the melody suspended above the accompaniment.[2]\n- **Track 1 · approx. 6:30** Notice the solo line climbing into a higher register and the orchestra’s increasingly weighty responses. The emotions held in check at the opening are growing in intensity; follow the pressure within the long phrases more closely than the apparent pace.\n- **Track 1 · approx. 11:40** As the music draws towards its close, the violin’s sound grows slender and distant. Listen to how the final high notes linger above the orchestra’s almost motionless harmony, taking a long time to settle.[3]\n- **Track 2 · 0:00** The Scherzo suddenly adopts a sharp-edged stride. Woodwinds and soloist chase one another, their short phrases, accents and abrupt turns breaking the first movement’s long lines into fragments.[2]\n- **Track 2 · approx. 3:20** Follow the dance rhythm while listening for accents that refuse to settle into place. The melody dances with increasing abandon, yet the tone retains a rough edge; the exchanges between soloist and woodwinds are especially striking.[2]\n- **Track 3 · 0:00** The lower strings tread heavily at the start of the Passacaglia, with horns sounding above them. Keep this seventeen-bar ground bass in mind: the variations that follow all unfold around it.[3]\n- **Track 3 · approx. 1:40** Notice how, once the violin enters, it draws a freer singing line over the steady tread. Below, the pattern keeps repeating; above, the melody keeps extending. Two different senses of time coexist.\n- **Track 3 · approx. 7:30** As the music approaches a weighty climax, listen to how the soloist’s double stops thicken the texture. The theme carried by the lower strings at the opening now enters the violin part too, as though its full weight has shifted onto the soloist’s shoulders.[3]\n- **Track 3 · approx. 10:00** Once the orchestra withdraws, the cadenza leaves the space to a single violin. Listen to how bass notes, chords and high melodic lines take turns, making one instrument sound as though it is holding a conversation with itself.[3]\n- **Track 3 · approx. 13:00** The cadenza continues to gather speed, its figures growing ever denser. Notice how the earlier contemplation becomes urgent motion, driving straight into the next track.[3]\n- **Track 4 · 0:00** The Burlesque takes up the cadenza’s momentum. The orchestra first launches a vivid dance theme, and the soloist promptly joins in. Listen to its almost wild springiness, and to how the violin cuts through the weight of the orchestral sound.[4]\n- **Track 4 · approx. 4:00** The final headlong rush begins, urged on by short figures and repeated tutti passages. Focus on the soloist’s continuous motion, and feel how it races to the finish almost in a single breath."
+        },
+        {
+          "source_sha256": "4028f3a69433007a4814e7c8406299baa9e39723c605411dc62941ccfa252eec",
+          "source": "## 3. 贝多芬《第三交响曲“英雄”》",
+          "text": "## 3. Beethoven: Symphony No. 3, “Eroica”"
+        },
+        {
+          "source_sha256": "3e0be9753ff36e5fe6b97ae6da517cd92fbc4b2fa1d635e14dbfdfb2ec23726b",
+          "source": "对应版本：Nikolaus Harnoncourt 指挥 Chamber Orchestra of Europe，Warner Classics（原 Teldec），1991年；四个曲目分别从0:00计时。",
+          "text": "Recording: Nikolaus Harnoncourt conducting the Chamber Orchestra of Europe, Warner Classics (originally Teldec), 1991; timings begin at 0:00 for each of the four tracks."
+        },
+        {
+          "source_sha256": "5467c08552bf9cb11c85dcb942810572f8a46d237d6e32d81ad0b991ef0f6051",
+          "source": "- **曲目 1 · 0:00** 两记降E大调和弦直接开门，大提琴随即唱出主旋律。留意旋律里很快出现的升C：原本平稳的线条，突然有了一处不安的弯折。[5]\n- **曲目 1 · 约 6:00** 进入 development 一带，熟悉的主题开始被拆成短小片段。听它们怎样在不同声部之间传递，以及错位的强音怎样扰动三拍子的重心。[5]\n- **曲目 1 · 约 10:10** 留心圆号提前唱出的主旋律：弦乐仍维持紧张的背景，圆号却已经指向归来。接着，整个乐队才真正踏入 recapitulation。[6]\n- **曲目 1 · 约 13:00** coda 继续扩展主题，音乐再次积聚力量。听低声部的推动、逐渐加厚的配器，以及最后那些反复强调的和弦，怎样把漫长的过程收拢。[5]\n- **曲目 2 · 0:00** Marcia funebre 压低到c小调。弦乐的哀歌带着细小停顿，下方维持缓慢步伐；先听清旋律怎样起句、怎样沉下去。[5]\n- **曲目 2 · 约 7:00** 留意 fugue 的声部接力：同一个主题先后进入，各条线逐渐叠紧。哀悼由一条旋律扩展成整个乐队共同承担的重量。[5]\n- **曲目 2 · 约 13:40** 最初的进行曲主题逐渐碎裂，短句之间露出越来越明显的空隙。把停顿也听进去，感受音乐怎样一点点失去继续说下去的力气。[6]\n- **曲目 3 · 0:00** Scherzo 从极轻、迅疾的弦乐开始，木管旋律逐渐浮出。听微小的跳动怎样突然聚成强奏，三拍子的弹性也一下变得清楚。[5]\n- **曲目 3 · 约 2:40** 中部 Trio 让三支圆号走到前景。听它们共同撑开的和声，以及彼此衔接的号角句；宽阔的呼吸与外段弦乐的轻快形成鲜明变化。[6]\n- **曲目 4 · 0:00** 急促的引子卷起声浪，随后骤然露出简朴的 pizzicato 低音。先记住这条近乎赤裸的骨架，后面丰满的音乐将从它生长出来。[6]\n- **曲目 4 · 约 1:50** 留意低音骨架上逐渐清晰的歌唱旋律。随着 variations 展开，同一份材料不断更换音色、织体与性格；可以交替追踪旋律和它脚下的低音。[6]\n- **曲目 4 · 约 8:10** Poco Andante 放宽步伐，主题获得庄严、舒展的轮廓。听木管与弦乐怎样把它逐层托起，再跟随最后的加速，冲向明亮而有力的终点。[6]",
+          "text": "- **Track 1 · 0:00** Two E-flat major chords throw the doors open, and the cellos immediately sing out the main theme. Listen for the C-sharp that soon appears in the melody: the previously steady line suddenly takes an uneasy turn.[5]\n- **Track 1 · approx. 6:00** Around the start of the development, familiar themes begin to break into short fragments. Listen to how they pass between different sections of the orchestra, and how displaced accents unsettle the centre of gravity of the triple metre.[5]\n- **Track 1 · approx. 10:10** Listen for the horn’s early statement of the main theme: the strings still sustain a tense backdrop, but the horn already points towards a return. Only then does the full orchestra truly enter the recapitulation.[6]\n- **Track 1 · approx. 13:00** The coda continues to develop the themes as the music gathers strength once more. Listen to how the drive in the lower parts, the increasingly full orchestration and the repeated, emphatic chords at the end bring this long journey to a close.[5]\n- **Track 2 · 0:00** The Marcia funebre sinks into C minor. The strings’ lament is punctuated by small pauses, with a slow tread beneath; first, listen closely to how the melody begins its phrases and how it subsides.[5]\n- **Track 2 · approx. 7:00** Listen for the successive entries in the fugue: the same subject enters in one voice after another, and the lines gradually weave more tightly together. Mourning expands from a single melody into a weight borne by the whole orchestra.[5]\n- **Track 2 · approx. 13:40** The opening march theme gradually fragments, leaving increasingly noticeable gaps between its short phrases. Listen to the pauses too, and feel how the music slowly loses the strength to go on speaking.[6]\n- **Track 3 · 0:00** The Scherzo begins with very quiet, swift-moving strings, from which a woodwind melody gradually emerges. Listen to how these tiny pulses suddenly gather into a forte, bringing the spring of the triple metre sharply into focus.[5]\n- **Track 3 · approx. 2:40** The central Trio brings three horns to the foreground. Listen to the harmonies they open out together and the horn calls they pass between them; their expansive breathing creates a striking change from the lightness of the strings in the outer sections.[6]\n- **Track 4 · 0:00** A headlong introduction whips up a surge of sound, then abruptly gives way to a simple pizzicato bass line. First, remember this almost bare skeleton: the fuller music to come will grow from it.[6]\n- **Track 4 · approx. 1:50** Listen for the singing melody gradually taking shape above the bass skeleton. As the variations unfold, the same material continually changes its colour, texture and character; try following the melody and the bass beneath it in turn.[6]\n- **Track 4 · approx. 8:10** The Poco Andante broadens the pace, giving the theme a dignified, expansive shape. Listen to how the woodwinds and strings lift it layer by layer, then follow the final acceleration towards a bright, powerful close.[6]"
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "cc8a36a8b44ea978b615083302dd3cc89a52d00dd2d8d7f67ef74a114345bf3c",
+          "source": "1. [London Symphony Orchestra：2024年11月21日节目册，《This Midnight Hour》作品说明](https://londonso-assets.s3.amazonaws.com/uploads/2024/11/21-11-Kinoshi-Web.pdf)\n2. [Boston Symphony Orchestra：肖斯塔科维奇《第一小提琴协奏曲》作品说明](https://www.bso.org/works/shostakovich-violin-concerto-no-1)\n3. [Minnesota Orchestra：2022年4月节目册，肖斯塔科维奇《第一小提琴协奏曲》作品分析](https://res.cloudinary.com/minnesota-orchestral/image/upload/v1648490039/Uploads/PDF/Program-Notes/003_April_2022_Shostakovich_Moussa_and_Ravel.pdf)\n4. [Indianapolis Symphony Orchestra：肖斯塔科维奇《第一小提琴协奏曲》作品说明](https://www.indianapolissymphony.org/backstage/program-notes/shostakovich-concerto-no-1-in-a-minor/)\n5. [Eastman School of Music：Beethoven Symphony Basics，《第三交响曲“英雄”》](https://www.esm.rochester.edu/beethoven/symphony-no-3/)\n6. [San Francisco Symphony：巡演节目册，《英雄》作品说明](https://krannertcenter.com/sites/krannertcenter.com/files/1819_kcpaprogram_san_francisco_symphony_web.pdf)",
+          "text": "1. [London Symphony Orchestra: programme booklet for 21 November 2024, programme note on This Midnight Hour](https://londonso-assets.s3.amazonaws.com/uploads/2024/11/21-11-Kinoshi-Web.pdf)\n2. [Boston Symphony Orchestra: programme note on Shostakovich’s Violin Concerto No. 1](https://www.bso.org/works/shostakovich-violin-concerto-no-1)\n3. [Minnesota Orchestra: April 2022 programme booklet, analysis of Shostakovich’s Violin Concerto No. 1](https://res.cloudinary.com/minnesota-orchestral/image/upload/v1648490039/Uploads/PDF/Program-Notes/003_April_2022_Shostakovich_Moussa_and_Ravel.pdf)\n4. [Indianapolis Symphony Orchestra: programme note on Shostakovich’s Violin Concerto No. 1](https://www.indianapolissymphony.org/backstage/program-notes/shostakovich-concerto-no-1-in-a-minor/)\n5. [Eastman School of Music: Beethoven Symphony Basics, Symphony No. 3, “Eroica”](https://www.esm.rochester.edu/beethoven/symphony-no-3/)\n6. [San Francisco Symphony: tour programme booklet, programme note on Eroica](https://krannertcenter.com/sites/krannertcenter.com/files/1819_kcpaprogram_san_francisco_symphony_web.pdf)"
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "f76f4e2dc8f7d82b3d073f797e4b2e464bdb4cf6f34ec22170cc590184b8f29f",
+      "origin": "legacy_zh_translation"
+    },
+    "selection.md": {
+      "source_sha256": "a31e1545dc06e4c5b5ed3cf0dcc818acc9c813a200a6abdf062b882b55bef39e",
+      "blocks": [
+        {
+          "source_sha256": "131df5b9db461bca1e1e78a86e77056113145ed47ca84933d6749e359c781b57",
+          "source": "Eroica 音乐会的选版，着眼于让听众听清情绪如何形成结构。Anna Clyne 的《This Midnight Hour》选用 Sakari Oramo / BBC Symphony Orchestra 的 AVIE 录音，以紧凑、猛烈而多彩的现场表现，引导听众追踪疾驰、长音、静默与音色转换；目前核实达到门槛的候选仅此一版，取舍主要在现场张力。Dmitri Shostakovich 的《Violin Concerto No. 1》选用 Maxim Vengerov / Mstislav Rostropovich / London Symphony Orchestra 的 Teldec 版：《Stereo Review》赞赏其慢段宽广而不失推进、录音清楚均衡，适合听长旋律中的痛苦如何转为快段的凶猛运动。Alina Ibragimova 的 Hyperion 版更贴近细听内部对话的目标，但未通过本次 Spotify 筛选；所选版本则突出宽广呼吸与较近的录音透视。Ludwig van Beethoven 的《Symphony No. 3 'Eroica'》选 Nikolaus Harnoncourt / Chamber Orchestra of Europe 的 Warner Classics 版，原由 Teldec 发行。《Stereo Review》的 Richard Freed 肯定其清晰而温暖的声音、葬礼进行曲的自然庄严及全曲推进，因此优先于 Monteux，帮助听众兼顾宏大结构与声部关系；代价是开篇稍平，终乐章圆号不及谐谑曲充分展开。",
+          "text": "The recordings selected for the Eroica concert aim to help listeners hear how emotion takes shape as musical structure. For Anna Clyne’s This Midnight Hour, the choice is Sakari Oramo and the BBC Symphony Orchestra’s AVIE recording: its taut, fierce and colourful live performance guides listeners through hurtling motion, sustained notes, silence and shifts in timbre. It is currently the only candidate verified as meeting the criteria, so the choice rests chiefly on the tension of the live performance. For Dmitri Shostakovich’s Violin Concerto No. 1, the choice is the Teldec recording by Maxim Vengerov, Mstislav Rostropovich and the London Symphony Orchestra. Stereo Review praised the breadth of its slow passages without any loss of momentum, and its clear, balanced recorded sound, making it well suited to hearing how the anguish of the long melodic lines turns into the ferocious motion of the fast passages. Alina Ibragimova’s Hyperion recording comes closer to the aim of listening closely to the internal dialogue, but did not pass this round of Spotify screening; the selected recording instead emphasises expansive phrasing and a relatively close recorded perspective. For Ludwig van Beethoven’s Symphony No. 3, ‘Eroica’, the choice is Nikolaus Harnoncourt and the Chamber Orchestra of Europe on Warner Classics, originally released by Teldec. Richard Freed of Stereo Review praised its clear, warm sound, the natural dignity of the funeral march and the momentum sustained throughout the symphony. It therefore takes precedence over Monteux, helping listeners attend both to the large-scale structure and to the relationships between the parts; the trade-off is a slightly subdued opening and horn playing in the finale that is less fully realised than in the scherzo."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "ea7d2e56b5d3a64fa0e6505a499b45f9d8fe38b99f5899bafff36b8af6c1c1d5",
+      "origin": "legacy_zh_translation"
+    }
+  }
+}

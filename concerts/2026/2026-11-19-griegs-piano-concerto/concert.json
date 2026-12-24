@@ -1,0 +1,99 @@
+{
+  "url": "https://aucklandphil.nz/concert/griegs-piano-concerto/",
+  "title": "Grieg’s Piano Concerto",
+  "title_zh": "格里格《钢琴协奏曲》",
+  "series": "The New Zealand Herald Premier Series",
+  "series_evidence": "The New Zealand Herald Premier Series",
+  "performances": [
+    {
+      "date": "2026-11-19",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "venue_zh": "奥克兰市政厅大礼堂"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Giordano Bellincampi",
+      "role": "Conductor",
+      "name_zh": "乔尔达诺·贝林坎皮",
+      "role_zh": "指挥"
+    },
+    {
+      "name": "Christian Ihle Hadland",
+      "role": "Piano",
+      "name_zh": "克里斯蒂安·伊勒·哈德兰",
+      "role_zh": "钢琴"
+    }
+  ],
+  "program": [
+    {
+      "order": 1,
+      "composer": "Nielsen",
+      "composer_zh": "尼尔森",
+      "work": "Helios Overture",
+      "work_zh": "《赫利俄斯序曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；推定演奏完整序曲。"
+    },
+    {
+      "order": 2,
+      "composer": "Grieg",
+      "composer_zh": "格里格",
+      "work": "Piano Concerto",
+      "work_zh": "《钢琴协奏曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本；推定演奏完整协奏曲。"
+    },
+    {
+      "order": 3,
+      "composer": "R. Strauss",
+      "composer_zh": "理查德·施特劳斯",
+      "work": "Le Bourgeois Gentilhomme:\nSuite",
+      "work_zh": "《贵人迷》组曲",
+      "orchestrator_or_arranger": null,
+      "version": "suite",
+      "version_note": "页面明确标注为组曲，未说明是否有删节。"
+    }
+  ],
+  "pre_concert_talk": {
+    "speaker": "Dr Gregory Camp",
+    "speaker_zh": "格雷戈里·坎普博士",
+    "time": "18:45",
+    "venue": "Concert Chamber, Auckland Town Hall",
+    "venue_zh": "奥克兰市政厅音乐厅",
+    "evidence": "Grieg's Piano Concerto\nThu 19 November\nDr Gregory Camp\n\nAll pre-concert talks will start at 6.45pm\n\nJoin us in the Concert Chamber and let us set the scene for the concert to come."
+  },
+  "notes": [
+    "日期和时间均为新西兰当地时间。",
+    "导赏时间及场地采用导赏页面的通用说明；本场未列出场地例外。",
+    "中文人名采用音译；英文姓名保留原文。"
+  ],
+  "source": {
+    "fetched_at": "2026-10-09T11:42:18+00:00",
+    "text_hash": "687b19efa1d1a29a8e8841a37137926f8928f1cbeee98421f3ac1edbd8bb9635"
+  },
+  "history": [
+    {
+      "at": "2026-10-06T08:59:32+00:00",
+      "change": "created"
+    },
+    {
+      "at": "2026-10-09T11:42:18+00:00",
+      "change": "updated: pre_concert_talk, wording",
+      "before": {
+        "pre_concert_talk": {
+          "speaker": "Dr Gregory Camp",
+          "time": "18:45",
+          "venue": "Concert Chamber",
+          "evidence": "Pre-concert talks page table row: 'Grieg's Piano Concerto | Thu 19 November | Dr Gregory Camp'; page states 'All pre-concert talks will start at 6.45pm' and 'Join us in the Concert Chamber'",
+          "speaker_zh": "格雷戈里·坎普博士",
+          "venue_zh": "市政厅室内音乐厅"
+        },
+        "wording": null
+      }
+    }
+  ]
+}

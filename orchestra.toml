@@ -1,0 +1,89 @@
+# Which orchestra this copy follows. This is the only file to change for another one.
+# `cm new-orchestra` writes it for you; `cm check-site` tells you whether it is right, without using a model.
+
+[orchestra]
+# --- Needed ---
+name = "Auckland Philharmonia"
+short_name = "APO"
+timezone = "Pacific/Auckland"            # names: https://data.iana.org/time-zones/tzdb/zone1970.tab
+# The page (or pages) that list the season's concerts.
+listing_urls = ["https://aucklandphil.nz/experience-akl-phil/whats-on/"]
+# What the address of one concert page looks like. "*" stands for the part that changes,
+# "{season}" for a part with a number in it, such as 2627. Keep the final "/" if the site has it.
+# Example: "/concerts/{season}/*"
+concert_pages = ["/concert/*/"]
+
+# --- Optional: which concerts ---
+# Series to follow, as written on the concert pages. Empty = every concert that lists its works.
+series = ["Classic Series", "The New Zealand Herald Premier Series"]
+# Concerts to follow whatever their series.
+explicit_urls = [
+  "https://aucklandphil.nz/concert/art-of-the-score-the-music-of-joe-hisaishi/",
+  "https://aucklandphil.nz/concert/star-wars-a-new-hope-in-concert-2/",
+  "https://aucklandphil.nz/concert/brahms-2/",
+  "https://aucklandphil.nz/concert/brahms-4/",
+]
+# Labels that may be recorded as the series of those concerts.
+extra_series = ["Film with Orchestra", "BrahmsFest"]
+# Concert years to track. Empty = this year and next.
+years = []
+# A page about pre-concert talks, if there is one.
+talks_url = "https://aucklandphil.nz/experience-akl-phil/plan-your-visit/pre-concert-talks/"
+# Also look for concert pages in the site's sitemap. Leave false unless the listing page misses concerts:
+# a sitemap often holds years of past concerts, and every page is read.
+use_sitemap = true
+# true: the daily job also looks for new concerts. Otherwise: the button on the page, or `cm run`.
+auto_monitor = false
+
+# --- Optional: what the site says ---
+name_zh = "奥克兰爱乐乐团"
+site_title = "APO Concert Companion"
+site_title_zh = "APO 音乐会伴学"
+brand_zh = "乐理大师"                     # shown before the title in Chinese; leave out if you have none
+website = "https://aucklandphil.nz/"
+venue = "Great Hall, Auckland Town Hall"
+venue_zh = "奥克兰市政厅大礼堂"
+language_tag = "en-NZ"
+# The month a season starts. 1: "2027 Season". 9: "2026–27 Season".
+season_start_month = 1
+
+[orchestra.series_zh]
+"Classic Series" = "经典系列"
+"The New Zealand Herald Premier Series" = "新西兰先驱报首席系列"
+
+# ----- Choices about single concerts. A new orchestra starts without any of these. -----
+
+# A concert given on several dates: the one you are going to.
+[performance_preferences]
+"https://aucklandphil.nz/concert/star-wars-a-new-hope-in-concert-2/" = "2027-09-18"
+
+# A named existing playlist is a listening reference, not the advertised concert repertoire.
+[listening_references."https://aucklandphil.nz/concert/art-of-the-score-the-music-of-joe-hisaishi/"]
+queries = ["Joe Hisaishi 25 Years Budokan", "久石让 25周年 武道馆"]
+name_terms = [["25 years", "25th", "25周年"], ["hisaishi", "久石让", "久石譲"], ["budokan", "武道馆"]]
+# A human says a matching fan compilation has been copied into this library; the App still must discover and read it back.
+availability_revision = "decl-hisaishi-library-ready-20261016"
+# User-supplied copied playlist: exact ID is read back before association; sharing parameters are not stored.
+playlist_ids = ["6YTNAKQAaLxWYcPElpIA4H"]
+# The listener confirmed this playlist's repertoire and order as the preferred
+# pre-listening plan.  It is not the APO programme or a Budokan live recording.
+[listening_references."https://aucklandphil.nz/concert/art-of-the-score-the-music-of-joe-hisaishi/".user_confirmation]
+record_id = "decl-hisaishi-human-curation-20261016"
+playlist_id = "6YTNAKQAaLxWYcPElpIA4H"
+repertoire_confirmed = true
+order_confirmed = true
+order_matches_25th_budokan = true
+recording_is_budokan_live = false
+recording_versions_may_differ = true
+
+[spotify]
+create_playlists_from = "2027-01-01"
+demo_concerts = ["2026-10-15"]
+
+# A human may select one Spotify album for advance listening to one exact
+# concert. The album is read and verified by the App; it is never evidence
+# that the release equals the live programme.
+[spotify.album_overrides."2027-09-18-star-wars-a-new-hope-in-concert-2"]
+album_id = "55gMu4AvAKCbCaGv3GIXgy"
+expected_track_count = 16
+purpose = "prelisten_album"

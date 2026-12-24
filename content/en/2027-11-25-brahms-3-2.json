@@ -1,0 +1,304 @@
+{
+  "files": {
+    "research.md": {
+      "source_sha256": "3a52dc4814aa9de07be2bdbf451530728807d2ccbaa3a6c9ec001819a653da90",
+      "blocks": [
+        {
+          "source_sha256": "76e87daacde62c831a10324cd4f64319b15e96e6b36105ad27db99e0a69b7483",
+          "source": "## 1. 勃拉姆斯《第三交响曲》 · Brahms — Symphony No.3",
+          "text": "## 1. Brahms’s Symphony No. 3 · Brahms — Symphony No.3"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The Composer"
+        },
+        {
+          "source_sha256": "7e179ed22c469ad7859364bd2f76814f57f46248095d46e5acefcddfd98b07dc",
+          "source": "１８８３年的夏天，约翰内斯·勃拉姆斯（Johannes Brahms）五十岁了。三十年前，罗伯特·舒曼（Robert Schumann）曾向音乐世界热情介绍这位年轻人，将巨大的期待放到他肩上。此后，勃拉姆斯用了漫长岁月，才终于走出贝多芬（Ludwig van Beethoven）交响曲投下的阴影，完成自己的《第一交响曲》。到了写《第三交响曲》时，他已经拥有声望，也拥有了选择如何使用力量的自由。[1]",
+          "text": "In the summer of 1883, Johannes Brahms was fifty. Thirty years earlier, Robert Schumann had enthusiastically introduced the young man to the musical world, placing enormous expectations on his shoulders. Brahms then spent many years finding his way out of the shadow cast by Ludwig van Beethoven’s symphonies before finally completing his own First Symphony. By the time he came to write the Third, he had both an established reputation and the freedom to choose how to use his strength.[1]"
+        },
+        {
+          "source_sha256": "6868758686868b8f900ceb3530b983df1390576346e1d2847823a366876dbf18",
+          "source": "这份自由并没有使音乐变得轻省。他仍然能写出迎面而来的巨浪，却也敢让整部交响曲最后只剩下一抹光。成熟在这里表现为一种特别的勇气：经历过如此激烈的争辩，结尾仍然可以轻声说话。",
+          "text": "That freedom did not make the music any less weighty. He could still summon great waves that rush towards us, yet he also dared to let an entire symphony end with no more than a glimmer of light. Maturity takes the form of a particular kind of courage here: after such fierce debate, the closing words can still be softly spoken."
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical Context and Composition"
+        },
+        {
+          "source_sha256": "9bb67520b9b9589473cf23fc323c1207ef788e356a5bdb6bb28734583db5be21",
+          "source": "这部Ｆ大调交响曲，作品９０，主要写于威斯巴登（Wiesbaden）。这座温泉城市靠近莱茵河，是勃拉姆斯１８８３年的夏日居所。秋天返回维也纳后，他完成管弦乐总谱；随后，又与钢琴家伊格纳茨·布吕尔（Ignaz Brüll）用双钢琴向朋友们介绍新作。指挥汉斯·里希特（Hans Richter）听过后，称它为勃拉姆斯的“英雄交响曲”。[2]",
+          "text": "This Symphony in F major, Op. 90, was composed chiefly in Wiesbaden. The spa town near the Rhine was Brahms’s summer home in 1883. After returning to Vienna in the autumn, he completed the orchestral score, then introduced the new work to friends in a performance on two pianos with the pianist Ignaz Brüll. After hearing it, the conductor Hans Richter called it Brahms’s “Eroica”.[2]"
+        },
+        {
+          "source_sha256": "cca9923dc9b7cb8350f8a19d5309e5b79b9bbd0cf613bc94581ecc6d6075dc5c",
+          "source": "１８８３年１２月２日，里希特指挥维也纳爱乐乐团首演。音乐厅里，围绕勃拉姆斯与瓦格纳（Richard Wagner）的阵营之争依然炽热，新作仍然获得成功。乐评家爱德华·汉斯立克（Eduard Hanslick）尤其赞赏它紧凑的结构、清晰的细节与鲜明的主题形态。[3]",
+          "text": "On 2 December 1883, Richter conducted the Vienna Philharmonic in the premiere. In the concert hall, the rivalry between the Brahms and Richard Wagner camps remained heated, yet the new work was a success. The critic Eduard Hanslick particularly admired its compact structure, clarity of detail and sharply defined themes.[3]"
+        },
+        {
+          "source_sha256": "be77d553471c3aec512409ef2428fc6f4368208b0105cc3f8bd3a3b77921b52b",
+          "source": "“英雄”这个称呼，容易让人期待一场胜利庆典。但勃拉姆斯把最出人意料的选择藏在结尾：四个乐章，全部安静地结束。每当音乐似乎即将作出宣言，他总会把声音收回来，留下更长的余味。[4]",
+          "text": "The name “Eroica” might lead us to expect a celebration of victory. But Brahms saves his most unexpected choice for the endings: all four movements close quietly. Whenever the music seems about to make a declaration, he draws the sound back, leaving a resonance that lingers all the longer.[4]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### An Interesting Story"
+        },
+        {
+          "source_sha256": "305d01f017d12e9ea01011d57f41afe738ef274df57d72389cbc5d972f049a4c",
+          "source": "开头三个和弦的上方，升起三个音：Ｆ、降Ａ、Ｆ。人们常把它们与勃拉姆斯的座右铭“自由而快乐”（Frei aber froh）联系起来。这又呼应了好友、小提琴家约瑟夫·约阿希姆（Joseph Joachim）的“自由而孤独”（Frei aber einsam）：两句德语的首字母，分别形成Ｆ—Ａ—Ｆ与Ｆ—Ａ—Ｅ的音乐密码。[4]",
+          "text": "Above the opening three chords rise three notes: F, A-flat, F. They are often linked to Brahms’s motto, “Free but happy” (Frei aber froh). This in turn echoes the motto of his close friend, the violinist Joseph Joachim: “Free but lonely” (Frei aber einsam). The initials of the two German phrases form the musical ciphers F—A—F and F—A—E respectively.[4]"
+        },
+        {
+          "source_sha256": "c24835b10b57ad2018a07a852346782c642c25ff69dbe6204e5dfd979778a558",
+          "source": "但真正耐人寻味的是，中间那个音偏偏是降Ａ。它把Ｆ大调的明朗染上了小调阴影。即使不知道任何密码，也能听见开场的双重表情：胸膛敞开，心里却藏着牵挂。[3]",
+          "text": "But the intriguing detail is that the middle note is A-flat. It casts a minor-key shadow over the brightness of F major. Even without knowing any cipher, you can hear the opening’s twofold expression: the chest opens wide, yet the heart harbours a lingering concern.[3]"
+        },
+        {
+          "source_sha256": "838e2a754d7dc0a9abf136019fc2e6662036b1ff89d813d8a9e70650c029ef07",
+          "source": "克拉拉·舒曼（Clara Schumann）听到的，则像是一片有生命的森林。她写信赞叹，四个乐章仿佛来自同一次心跳，彼此相连。这个比喻也提供了一把钥匙：聆听时，留意那些似曾相识的音型，它们会越过乐章之间的停顿，在另一种光线下重新出现。[4]",
+          "text": "Clara Schumann heard something like a living forest. In an admiring letter, she described the four movements as though they sprang from a single heartbeat, each connected to the others. This image also offers a key to listening: notice the familiar-sounding figures that reach across the pauses between movements and reappear in a different light.[4]"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical Features and How to Listen"
+        },
+        {
+          "source_sha256": "80c8e168545249228e487cfb18f77ecf3227a55d99c984355035c49ec96bd8ec",
+          "source": "**第一乐章，充满活力的快板（Allegro con brio）**，先让三个和弦撑开空间，随后小提琴的旋律向下奔涌。值得同时留意上下两层：上方的旋律急切向前，下方仍有开场三个音构成的支撑。音乐的重心不断移动，强拍与旋律的着力点也常常错开，产生一种宽阔而不安分的摇摆。等到木管带来较温柔的主题，空气暂时松动；但它随后也会卷入变化，平静并不能保持原样。[3][5]",
+          "text": "**The first movement, fast and spirited (Allegro con brio)**, opens with three chords that fill the space, followed by a melody that cascades down through the violins. Listen to both layers at once: the melody above presses eagerly forward, while the opening three notes continue to provide support below. The music’s centre of gravity keeps shifting, and the strong beats often fall out of alignment with the melody’s points of emphasis, creating a broad, restless sway. When the woodwinds introduce a gentler theme, the atmosphere briefly relaxes; but this theme, too, is soon drawn into the process of transformation, and the calm cannot remain as it was.[3][5]"
+        },
+        {
+          "source_sha256": "48dcd483ca8ff527e0f6360f80877f7625d2d53839dfd39b43facfe528593db2",
+          "source": "**第二乐章，行板（Andante）**，把视野收近。单簧管领出的歌声与低音弦乐相互应答，像几个人围坐交谈。这里最值得记住的，还有一段较严肃、带重复音的材料。它暂时经过，却会在终乐章回来。勃拉姆斯让记忆成为结构的一部分：后来听见的风暴，早已在宁静中埋下种子。[3][4]",
+          "text": "**The second movement, at a walking pace (Andante)**, brings the view closer. A song led by the clarinet exchanges phrases with the lower strings, like a few people sitting together in conversation. Another passage worth remembering is more solemn, with repeated notes. It passes for now, but will return in the finale. Brahms makes memory part of the structure: the seeds of the storm we hear later have already been sown in the stillness.[3][4]"
+        },
+        {
+          "source_sha256": "390dffbbf43277bc2892ae4eb283e7440cc5545102f126525e0512f0285e3299",
+          "source": "**第三乐章，稍快的小快板（Poco allegretto）**，由大提琴唱出那条著名的忧郁旋律。它的美在于不断欲言又止，乐句刚刚抬头，又柔软地落下来。中段过去后，留意主题换到圆号，再交给双簧管时的变化。同一段旋律，从弦乐的贴近肌肤，变成远处的呼唤，再变成细致而带棱角的独白；换一件乐器，便像换了一个回忆它的人。[5]",
+          "text": "**The third movement, at a gently lively pace (Poco allegretto)**, begins with the cellos singing its famous melancholy melody. Its beauty lies in the way it continually seems about to speak, then draws back: a phrase barely lifts its head before gently sinking again. After the middle section, listen to how the theme changes as it passes to the horn, then to the oboe. The same melody moves from the strings’ almost physical intimacy to a distant call, then to a finely drawn monologue with a sharper edge; a change of instrument feels like a change in the person remembering it.[5]"
+        },
+        {
+          "source_sha256": "7d21eefdfd2ff592757a52128c66f08e8b5c352681b7222ad816e4e982d1260d",
+          "source": "**第四乐章，快板（Allegro）**，从小调中的潜行开始，弦乐与巴松管低声奔走。第二乐章的材料悄然露面，随后被推向猛烈的全乐队音响。真正动人的转折发生在后段：冲力逐渐松开，音乐转向大调，开场那条昂扬的主题终于回来，却已经放下了原来的重量。可以把注意力留给最后的弦乐波纹，听最初的力量如何慢慢变成温柔。[5]",
+          "text": "**The fourth movement, Allegro**, begins stealthily in the minor, with strings and bassoons moving quietly beneath the surface. Material from the second movement slips into view, then builds into a fierce outburst from the full orchestra. The truly moving turn comes later: the momentum gradually eases, the music shifts into the major, and the stirring theme from the opening finally returns, having shed its former weight. Listen to the final ripples in the strings, and hear how the strength of the opening slowly becomes tenderness.[5]"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### How it relates to this concert"
+        },
+        {
+          "source_sha256": "357a111a4f5fac59e169d1fc2dcbe78fdf1accb0c08723e6a9137f4ecd655332",
+          "source": "２０２７年１１月２５日，奥克兰爱乐乐团（Auckland Philharmonia）的“The New Zealand Herald Premier Series”以这部交响曲开场，由乔尔达诺·贝林坎皮（Giordano Bellincampi）指挥。[6]",
+          "text": "On 25 November 2027, the Auckland Philharmonia’s “The New Zealand Herald Premier Series” opens with this symphony, conducted by Giordano Bellincampi.[6]"
+        },
+        {
+          "source_sha256": "ee98979eac7f3f4a4b39e21e142ed7242247b6afe5f588affc69bea52d5407a4",
+          "source": "贝林坎皮曾是丹麦皇家管弦乐团的长号演奏员，也长期指挥歌剧。[7] 这让人尤其期待他如何安排铜管的重量，以及旋律之间的呼吸。《第三交响曲》需要指挥把汹涌、迟疑与安静放在同一条长线上；它也会为随后登场的《第二钢琴协奏曲》打开耳朵，让人开始听见宏大音响内部，那些近乎室内乐的细密关系。",
+          "text": "Bellincampi was formerly a trombonist in the Royal Danish Orchestra and has also spent many years conducting opera.[7] This makes the prospect of hearing how he shapes the weight of the brass and the breathing space between melodic lines especially inviting. The Third Symphony asks its conductor to hold turbulence, hesitation and stillness within a single, sustained arc; it will also open our ears to the Second Piano Concerto that follows, helping us begin to hear the intricate, almost chamber-like relationships within its expansive orchestral sound."
+        },
+        {
+          "source_sha256": "922cc389c8691c98ec2bf5017e61d521112b481dd3f181eb35c777c54f06e712",
+          "source": "## 2. 勃拉姆斯《第二钢琴协奏曲》 · Brahms — Piano Concerto No.2",
+          "text": "## 2. Brahms’s Second Piano Concerto · Brahms — Piano Concerto No.2"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "8291b2bfbf5acd73d6a1badcabd38de3b25d26c28fbf5db8c3eff70d494d793a",
+          "source": "写《第二钢琴协奏曲》时，勃拉姆斯已经走过青年时代最刺痛的一次失败。１８５９年，他亲自演奏《第一钢琴协奏曲》，在莱比锡遭遇冷遇。第二天，他写信给约阿希姆，在自我鼓励中提到，下一部协奏曲要有另一番面貌。这个念头，过了二十多年才真正落地。[8]",
+          "text": "By the time he wrote his Second Piano Concerto, Brahms had moved beyond the most painful failure of his youth. In 1859, he performed his First Piano Concerto himself in Leipzig, where it met with a cold reception. The next day, he wrote to Joachim, encouraging himself with the thought that his next concerto would have a different character. More than twenty years would pass before that idea came to fruition.[8]"
+        },
+        {
+          "source_sha256": "4fd38bbe7a0a70782571f51a1e75c933d6ce1f85e7136713cc96b0ae443eae97",
+          "source": "１８８１年完成新作时，他四十八岁，前两部交响曲与《小提琴协奏曲》都已问世。他对钢琴与乐队的关系，也有了更从容的想象：独奏家可以站到最前方，也可以退进人群，在另一件乐器的歌声旁边静静倾听。",
+          "text": "When he completed the new work in 1881, he was forty-eight, and his first two symphonies and Violin Concerto had already appeared. He had also come to imagine the relationship between piano and orchestra with greater ease: the soloist could step to the fore, or draw back into the ensemble and listen quietly beside the singing voice of another instrument."
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and Compositional Background"
+        },
+        {
+          "source_sha256": "274e37e479c137f970cb426a2e832616c6e6a0a0f9378c531ebb8558a136b8d0",
+          "source": "这部降Ｂ大调协奏曲，作品８３，始于１８７８年。那年春天，勃拉姆斯第一次游历意大利；回到奥地利后，他记下新协奏曲的构思。此后，其他作品陆续占据案头，直到１８８１年的夏天，他才在维也纳附近的普雷斯鲍姆（Pressbaum）完成它。[8][9]",
+          "text": "This Concerto in B-flat major, Op. 83, was begun in 1878. That spring, Brahms made his first journey to Italy; after returning to Austria, he set down his ideas for a new concerto. Other works then took their turn on his desk, and it was not until the summer of 1881 that he completed it in Pressbaum, near Vienna.[8][9]"
+        },
+        {
+          "source_sha256": "ddd4e816e2ef07f649cb5bf417c987221e42ce8f07e110714ea54af76bfb0107",
+          "source": "作品题献给他少年时代的钢琴老师爱德华·马克森（Eduard Marxsen）。一位已经声名远播的作曲家，将成熟期最宏大的钢琴作品交还给启蒙自己的老师，这份致意里，有很长的人生距离。[10]",
+          "text": "The work is dedicated to Eduard Marxsen, his piano teacher in his youth. An already celebrated composer offering the grandest piano work of his maturity to the teacher who first guided him: a long stretch of life lies within that tribute.[10]"
+        },
+        {
+          "source_sha256": "4b9d562c970df8cec1395928737f92ad2b7029901e3a702f43b2e4bc912abb9f",
+          "source": "首演之前，他与汉斯·冯·彪罗（Hans von Bülow）指挥的迈宁根宫廷乐团试奏、修改。１８８１年１１月９日，勃拉姆斯亲任独奏，亚历山大·埃尔克尔（Alexander Erkel）指挥，在布达佩斯公开首演。此后仅同一个演出季，他又以独奏家身份演出了十九次。这部作品迅速进入他的舞台生活，也逐渐进入其他钢琴家的曲目。[8]",
+          "text": "Before the premiere, he tried out and revised the concerto with the Meiningen Court Orchestra under Hans von Bülow. On 9 November 1881, Brahms himself was the soloist at the public premiere in Budapest, conducted by Alexander Erkel. In that same concert season alone, he went on to perform it nineteen more times as soloist. The work swiftly became part of his performing life and gradually entered the repertoire of other pianists.[8]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Interesting Stories"
+        },
+        {
+          "source_sha256": "ae6ed7d7e2e74f90eac19ae28a2c7752a298a27c564b05fff81c14f8efcf4087",
+          "source": "勃拉姆斯向朋友介绍新作时，喜欢把东西说小。１８８１年７月，他写信给伊丽莎白·冯·赫尔佐根伯格（Elisabeth von Herzogenberg），说自己写了一首“小小的钢琴协奏曲”，里面还有一个“小小的、纤巧的谐谑曲（Scherzo）”。[10]",
+          "text": "When introducing a new work to friends, Brahms liked to make it sound small. In July 1881, he wrote to Elisabeth von Herzogenberg that he had composed a “little piano concerto,” with a “little, delicate scherzo” in it.[10]"
+        },
+        {
+          "source_sha256": "6501378728c0888c7d0dac645177d937ca561a60a2a09f20d0584382986a5432",
+          "source": "听到第二乐章，就会明白这个玩笑的分量。它有强悍的和弦、执拗的推进与骤然翻涌的激情；而整部协奏曲，也因为多了这个乐章，从惯常的三乐章扩展为四乐章。",
+          "text": "Once you hear the second movement, you will appreciate the weight of that joke. It has powerful chords, relentless momentum and sudden surges of passion; the addition of this movement also expands the concerto from the customary three movements to four."
+        },
+        {
+          "source_sha256": "98a36164855d94dfe5df93ac896d98ad6f2fef5e2390027380e9836a2ed91319",
+          "source": "好友、外科医生特奥多尔·比尔罗特（Theodor Billroth）读到乐谱后，热情称赞它的流畅与成熟，却也曾觉得第二乐章可以删去。勃拉姆斯保留了它：前后那些宽广、抒情的音乐，需要这一股更炽烈的力量穿过。节目中听到的这场风暴，是整座建筑不可轻易抽走的承重部分。[11]",
+          "text": "After reading the score, his close friend, the surgeon Theodor Billroth, warmly praised its fluency and maturity, yet also felt that the second movement could be omitted. Brahms kept it: the broad, lyrical music on either side needed this more fiery force to sweep through it. The storm you hear in this performance is a load-bearing part of the whole structure, not easily removed.[11]"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "15fac1a60ba57a66eaf50c5b245b2f2a8d6f34d9203b7cc89d53d10f6266bfed",
+          "source": "**第一乐章，不太快的快板（Allegro non troppo）**，从一支独奏圆号开始。钢琴轻轻回应，仿佛先接过一句尚未说完的话；随后，独奏突然扩展成横跨键盘的华彩段（Cadenza）。通常接近乐章尾声才出现的独奏展示，被勃拉姆斯放到了开门之初。接着全乐队进入，真正宽广的论述才展开。[9][12]",
+          "text": "**The first movement, Allegro non troppo (fast, but not too fast)**, begins with a solo horn. The piano responds gently, as though taking up a thought still unfinished; then its solo suddenly opens into a cadenza spanning the keyboard. Brahms places this solo display, usually heard towards the end of a movement, at the very beginning. The full orchestra then enters, and the truly expansive musical argument unfolds.[9][12]"
+        },
+        {
+          "source_sha256": "b06bbd72d7b2abd0a58840a80bc6471a8fc16aab003c7e4cf00e389a8301f1ac",
+          "source": "可以记住最初的圆号旋律，把它当作贯穿复杂段落的路标。钢琴有时以厚重和弦加入乐队，有时化成流动的线条，照亮别人的旋律。它的角色不断改变；听见独奏家何时接话、何时让路，比一直追逐最快、最响的段落更有意思。[10][12]",
+          "text": "Keep the opening horn melody in mind as a landmark through the more complex passages. Sometimes the piano joins the orchestra with weighty chords; sometimes it becomes a flowing line, illuminating another instrument’s melody. Its role keeps changing. Listening for when the soloist takes up the conversation and when he makes room for others is more rewarding than always chasing the fastest, loudest passages.[10][12]"
+        },
+        {
+          "source_sha256": "9820b0da1a601b196ecf9894cde31fbfe54badf9a0eb5ae8c0f61e8de284ce2f",
+          "source": "**第二乐章，热情的快板（Allegro appassionato）**，骤然落入Ｄ小调。钢琴与弦乐的强烈推进，使前一乐章的辽阔变得紧迫。中段转向Ｄ大调，出现宽阔、昂首的歌唱，像风暴中突然打开的一片天空。等到开头的激烈音乐卷土重来，那片明亮便成了刚刚失去的东西。[10][12]",
+          "text": "**The second movement, Allegro appassionato (fast and passionate)**, plunges abruptly into D minor. The powerful drive of piano and strings turns the previous movement’s spaciousness into urgency. The middle section moves into D major, with broad, proud singing, like a stretch of sky suddenly opening amid a storm. When the fierce opening music surges back, that brightness becomes something only just lost.[10][12]"
+        },
+        {
+          "source_sha256": "67f46859d319dcc9542687fd7a091acbcf555e7364aa9f7bd03bae45460838f9",
+          "source": "**第三乐章，行板（Andante）**，最先开口的是独奏大提琴。此时不妨把目光从钢琴移开，让这条旋律完整进入耳朵。钢琴随后织入自己的线条，音乐的亲密感来自彼此留出的空间。中段情绪激动起来，之后单簧管的长句重新铺出归途，大提琴的歌声终于回来。这个乐章让一部巨大协奏曲，拥有了几个人近距离相处的温度。[9]",
+          "text": "**In the third movement, Andante (at a walking pace)**, the solo cello is the first to speak. For now, let your attention move away from the piano and take in the melody in full. The piano then weaves in its own lines; the music’s intimacy comes from the space they leave each other. The middle section grows agitated, before the clarinet’s long phrases trace a path home and the cello’s song finally returns. This movement gives an enormous concerto the warmth of a few people sharing a close, intimate space.[9]"
+        },
+        {
+          "source_sha256": "332082d3fdfe5e60ceff69f87d3e4268428f19fbc901f6868103746c88598ad6",
+          "source": "**第四乐章，优雅的小快板（Allegretto grazioso）**，脚步明显轻了。主旋律带着弹性不断返回，途中穿插匈牙利风格的节奏与语气。经历前面三个乐章，它像终于可以自在地走进人群，谈笑、转身、起舞。结尾的亮度逐渐增加，喜悦也越来越有重量；整场音乐会最终从交响曲的低声回望，走到了协奏曲明快而饱满的收束。[9][13]",
+          "text": "**The fourth movement, Allegretto grazioso (moderately quick and graceful)**, has a noticeably lighter step. The buoyant main melody keeps returning, with Hungarian-style rhythms and inflections along the way. After the preceding three movements, it feels as though the music can finally mingle freely in a crowd, chatting, turning and dancing. The ending grows steadily brighter, and its joy gains ever greater substance. The concert has travelled from the symphony’s quiet backward glance to the concerto’s spirited, full-bodied close.[9][13]"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Connections with this performance"
+        },
+        {
+          "source_sha256": "088dbc872f5eb130cd86eb2224791ed10aaca0b46db957e36d324da025558000",
+          "source": "本场独奏家亚历山大·加夫里柳克（Alexander Gavrylyuk）出生于乌克兰，少年时代移居澳大利亚。[15] 谈到勃拉姆斯时，他曾把《帕格尼尼主题变奏曲》（Variations on a Theme of Paganini）列为自己演奏过最困难的作品，强调猛烈的技巧表面之下，还藏着深层内容；他也认为，勃拉姆斯的钢琴音乐本身就充满交响性。[14]",
+          "text": "Alexander Gavrylyuk, the soloist in this performance, was born in Ukraine and moved to Australia in his teens.[15] Speaking about Brahms, he once named Variations on a Theme of Paganini among the most difficult works he had played, stressing that beneath its fiercely demanding technical surface lies profound substance. He also considers Brahms’s piano music inherently symphonic.[14]"
+        },
+        {
+          "source_sha256": "549d7492c754c1be0847d8c477e50f1f30840b2dadc130716ea0270cd918de3b",
+          "source": "这正好切中《第二钢琴协奏曲》的核心。值得期待的，除了他如何驾驭密集的和弦与长篇幅，还包括他如何与贝林坎皮及乐队共同塑造声音：圆号开口时怎样回应，大提琴歌唱时怎样陪伴，终乐章又怎样把庞大的力量变得灵巧。独奏家的光彩，会在这些关系中显得更加丰富。",
+          "text": "This goes straight to the heart of the Second Piano Concerto. Alongside his command of its dense chords and vast span, there is much to anticipate in the way he, Bellincampi and the orchestra shape the sound together: how he responds when the horn begins, how he accompanies the cello as it sings, and how he brings a lightness of touch to the finale’s immense power. These relationships will lend greater richness to the soloist’s brilliance."
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "c024ffb4fbe4959ffdbfb6a81754587da295175468ea9c72e177fe42a71c3318",
+          "source": "1. 柏林爱乐乐团：Programme Note — Johannes Brahms，Symphony No.3 in F major，op.90 — [https://www.berliner-philharmoniker.de/en/programme-notes/johannes-brahms-symphony-no-3-in-f-major-op-90/](https://www.berliner-philharmoniker.de/en/programme-notes/johannes-brahms-symphony-no-3-in-f-major-op-90/)\n2. Robert Pascall：勃拉姆斯《第三交响曲》，Henle 原典版前言 — [https://www.henle.de/media/c8/2b/3a/1690899702/9855-1690899702-sync.pdf](https://www.henle.de/media/c8/2b/3a/1690899702/9855-1690899702-sync.pdf)\n3. 波士顿交响乐团：Brahms — Symphony No.3 — [https://www.bso.org/works/brahms-symphony-no-3](https://www.bso.org/works/brahms-symphony-no-3)\n4. Nell Flanders，普林斯顿交响乐团：Brahms — Symphony No.3 — Program Note — [https://www.princetonsymphony.org/brahms-symphony-no-3-program-note](https://www.princetonsymphony.org/brahms-symphony-no-3-program-note)\n5. 伦敦爱乐乐团：Brahms，Symphony No.3／Symphony No.4，唱片册导赏 — [https://eclassical.textalk.se/shop/17115/art18/5042318-2d76e3-5060498630771_01.pdf](https://eclassical.textalk.se/shop/17115/art18/5042318-2d76e3-5060498630771_01.pdf)\n6. 奥克兰爱乐乐团：Brahms 3，２０２７年１１月２５日演出信息 — [https://aucklandphil.nz/concert/brahms-3-2/](https://aucklandphil.nz/concert/brahms-3-2/)\n7. 丹麦皇家音乐学院：Giordano Bellincampi — [https://www.dkdm.dk/en/employee/giordano-bellincampi](https://www.dkdm.dk/en/employee/giordano-bellincampi)\n8. Johannes Behr：勃拉姆斯《第二钢琴协奏曲》，Henle 原典版前言 — [https://www.henle.de/media/f8/bb/da/1697725913/1231-1697725913-sync.pdf](https://www.henle.de/media/f8/bb/da/1697725913/1231-1697725913-sync.pdf)\n9. Richard E. Rodda，北卡罗来纳交响乐团：Brahms，Piano Concerto No.2，节目导赏 — [https://www.ncsymphony.org/wp-content/uploads/NCS-BRAHMS-NOTES.pdf](https://www.ncsymphony.org/wp-content/uploads/NCS-BRAHMS-NOTES.pdf)\n10. François Filiatrault，蒙特利尔大都会管弦乐团：Piano Concerto No.2 — [https://orchestremetropolitain.com/en/musical-work/piano-concerto-no-2-brahms/](https://orchestremetropolitain.com/en/musical-work/piano-concerto-no-2-brahms/)\n11. Michael Tegethoff：Brahms，Piano Concerto No.2，Acousence 唱片册，含书信引文 — [https://acousence.de/wp-content/uploads/2023/08/ACO41912_Brahms_Piano-Concerto-No-2_booklet.pdf](https://acousence.de/wp-content/uploads/2023/08/ACO41912_Brahms_Piano-Concerto-No-2_booklet.pdf)\n12. Herbert Glass，洛杉矶爱乐乐团：Piano Concerto No.2 in B-flat major，Op.83 — [https://www.laphil.com/works/piano-concerto-no-2-in-b-flat-major-op-83](https://www.laphil.com/works/piano-concerto-no-2-in-b-flat-major-op-83)\n13. 柏林爱乐乐团：Programme Note — Johannes Brahms，Piano Concerto No.2 — [https://www.berliner-philharmoniker.de/en/programme-notes/johannes-brahms-piano-concerto-no-2/](https://www.berliner-philharmoniker.de/en/programme-notes/johannes-brahms-piano-concerto-no-2/)\n14. Pianistique：Alexander Gavrylyuk，访谈 — [https://www.pianistique.com/home/english-interviews/alexander-gavrylyuk](https://www.pianistique.com/home/english-interviews/alexander-gavrylyuk)\n15. Alexander Gavrylyuk 官方网站：Biography — [https://alexandergavrylyuk.com/biography/](https://alexandergavrylyuk.com/biography/)",
+          "text": "1. Berliner Philharmoniker: Programme Note — Johannes Brahms, Symphony No. 3 in F major, Op. 90 — [https://www.berliner-philharmoniker.de/en/programme-notes/johannes-brahms-symphony-no-3-in-f-major-op-90/](https://www.berliner-philharmoniker.de/en/programme-notes/johannes-brahms-symphony-no-3-in-f-major-op-90/)\n2. Robert Pascall: Brahms, Symphony No. 3, preface to the Henle Urtext edition — [https://www.henle.de/media/c8/2b/3a/1690899702/9855-1690899702-sync.pdf](https://www.henle.de/media/c8/2b/3a/1690899702/9855-1690899702-sync.pdf)\n3. Boston Symphony Orchestra: Brahms — Symphony No. 3 — [https://www.bso.org/works/brahms-symphony-no-3](https://www.bso.org/works/brahms-symphony-no-3)\n4. Nell Flanders, Princeton Symphony Orchestra: Brahms — Symphony No. 3 — Program Note — [https://www.princetonsymphony.org/brahms-symphony-no-3-program-note](https://www.princetonsymphony.org/brahms-symphony-no-3-program-note)\n5. London Philharmonic Orchestra: Brahms, Symphony No. 3 / Symphony No. 4, recording booklet notes — [https://eclassical.textalk.se/shop/17115/art18/5042318-2d76e3-5060498630771_01.pdf](https://eclassical.textalk.se/shop/17115/art18/5042318-2d76e3-5060498630771_01.pdf)\n6. Auckland Philharmonia: Brahms 3, concert information for ２５ November ２０２７ — [https://aucklandphil.nz/concert/brahms-3-2/](https://aucklandphil.nz/concert/brahms-3-2/)\n7. Royal Danish Academy of Music: Giordano Bellincampi — [https://www.dkdm.dk/en/employee/giordano-bellincampi](https://www.dkdm.dk/en/employee/giordano-bellincampi)\n8. Johannes Behr: Brahms, Piano Concerto No. 2, preface to the Henle Urtext edition — [https://www.henle.de/media/f8/bb/da/1697725913/1231-1697725913-sync.pdf](https://www.henle.de/media/f8/bb/da/1697725913/1231-1697725913-sync.pdf)\n9. Richard E. Rodda, North Carolina Symphony: Brahms, Piano Concerto No. 2, programme notes — [https://www.ncsymphony.org/wp-content/uploads/NCS-BRAHMS-NOTES.pdf](https://www.ncsymphony.org/wp-content/uploads/NCS-BRAHMS-NOTES.pdf)\n10. François Filiatrault, Orchestre Métropolitain: Piano Concerto No. 2 — [https://orchestremetropolitain.com/en/musical-work/piano-concerto-no-2-brahms/](https://orchestremetropolitain.com/en/musical-work/piano-concerto-no-2-brahms/)\n11. Michael Tegethoff: Brahms, Piano Concerto No. 2, Acousence recording booklet, including quotations from letters — [https://acousence.de/wp-content/uploads/2023/08/ACO41912_Brahms_Piano-Concerto-No-2_booklet.pdf](https://acousence.de/wp-content/uploads/2023/08/ACO41912_Brahms_Piano-Concerto-No-2_booklet.pdf)\n12. Herbert Glass, Los Angeles Philharmonic: Piano Concerto No. 2 in B-flat major, Op. 83 — [https://www.laphil.com/works/piano-concerto-no-2-in-b-flat-major-op-83](https://www.laphil.com/works/piano-concerto-no-2-in-b-flat-major-op-83)\n13. Berliner Philharmoniker: Programme Note — Johannes Brahms, Piano Concerto No. 2 — [https://www.berliner-philharmoniker.de/en/programme-notes/johannes-brahms-piano-concerto-no-2/](https://www.berliner-philharmoniker.de/en/programme-notes/johannes-brahms-piano-concerto-no-2/)\n14. Pianistique: Alexander Gavrylyuk, interview — [https://www.pianistique.com/home/english-interviews/alexander-gavrylyuk](https://www.pianistique.com/home/english-interviews/alexander-gavrylyuk)\n15. Alexander Gavrylyuk’s official website: Biography — [https://alexandergavrylyuk.com/biography/](https://alexandergavrylyuk.com/biography/)"
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "f6183ef32b262cdb7c63fba602c95404bc867777d7a1bb5ac6bf9490d392aa5f",
+      "origin": "legacy_zh_translation"
+    },
+    "listening-guide.md": {
+      "source_sha256": "3243433d3a7ecf906c5f9fc9ff88f696699093c05bbdc380ab1d0cd03c07c33a",
+      "blocks": [
+        {
+          "source_sha256": "289e091d48b0079d769393911e63acc49beb2de18df43ad5ba71854e779f2804",
+          "source": "## 1. 勃拉姆斯《第三交响曲》",
+          "text": "## 1. Brahms: Symphony No. 3"
+        },
+        {
+          "source_sha256": "57c9caf7bade4f7973c58dff5114ad0164bb8c6bf1d5584a8c178057f205864c",
+          "source": "对应版本：Otto Klemperer 指挥 Philharmonia Orchestra，Warner Classics，２０１３年发行版（原录音厂牌为 EMI）；各曲目分别从 0:00 计时。",
+          "text": "Reference recording: Otto Klemperer conducting the Philharmonia Orchestra, Warner Classics, ２０１３ release (originally recorded for EMI); timings begin at 0:00 for each track."
+        },
+        {
+          "source_sha256": "a2b775aa106e99603bbffbea29d19a98b9f6b207b5aa9323b00031dbdfa264d3",
+          "source": "- **曲目 1 · 0:00** Allegro con brio。管乐撑起三个宽阔的和弦，随后小提琴向下奔涌。先记住上方的 F、A♭、F，再听这三个音怎样转入低处，托住不断向前的旋律。［[1](https://www.bso.org/works/brahms-symphony-no-3)］\n- **曲目 1 · 约 1:25** 单簧管带来柔和的第二主题，巴松管贴着它同行。刚才奔涌的步伐舒展开来，旋律轻轻摇摆，留意伴奏仍在怎样推动它。\n- **曲目 1 · 约 11:40** 留意结尾的收声：开头的下行旋律逐渐放轻，管乐与弦乐之间露出更多空隙。最初迎面而来的力量，最后可以轻轻落地。\n- **曲目 2 · 0:00** Andante。单簧管领出朴素的歌，巴松管加深音色，弦乐用短句回应。试着听清每一次句尾，怎样由另一组乐器接住。\n- **曲目 2 · 约 1:40** 留意木管中带重复音、稍有迟疑的新乐句。它比开头严肃，句子之间仿佛留着疑问；记住这个轮廓，终乐章还会让它重新开口。［[1](https://www.bso.org/works/brahms-symphony-no-3)］\n- **曲目 3 · 0:00** Poco allegretto。大提琴唱出忧郁的主旋律，上方弦乐轻轻托着它。跟随乐句的起伏：每次刚刚抬高，又柔软地回落。\n- **曲目 3 · 约 2:00** 中段换了步态，木管的短句与弦乐交替出现。留意旋律的重音怎样错开伴奏，让三拍子的摇摆多出一点犹疑。\n- **曲目 3 · 约 3:40** 圆号接回开头的旋律，随后双簧管继续歌唱。同一条线，从大提琴的温厚变成圆号的遥远，再变成双簧管较细、较清楚的声音。［[2](https://bonart.com.tw/johannes-brahms-symphony-no-3-op-90/)］\n- **曲目 4 · 0:00** Allegro。弦乐与巴松管压低声音，旋律贴着地面潜行。先听它的轮廓，再留意伴奏加入后，小调的阴影怎样逐渐显现。\n- **曲目 4 · 约 0:35** 管乐中出现缓慢、肃穆的 Chorale，呼应 Andante 那段带疑问的旋律。它刚刚露面，急促的弦乐与全乐队爆发便把音乐推向前方。\n- **曲目 4 · 约 6:45** 进入 Coda，紧绷的推进开始松开，音乐转向Ｆ大调。听弦乐连续的波纹，以及管乐长音之间越来越从容的呼吸。\n- **曲目 4 · 约 8:25** 第一乐章开头的旋律终于回来，声音已经柔和下来。把注意力留给弦乐的细密流动，听整部交响曲怎样在安静中合拢。［[1](https://www.bso.org/works/brahms-symphony-no-3)］",
+          "text": "- **Track 1 · 0:00** Allegro con brio. The winds sound three broad chords, followed by a downward surge in the violins. First, keep the upper notes F, A♭, F in mind, then listen to how these three notes move into the lower register, supporting the ever-advancing melody. ［[1](https://www.bso.org/works/brahms-symphony-no-3)］\n- **Track 1 · approx. 1:25** The clarinet introduces a gentle second theme, with the bassoon moving closely alongside it. The surging pace relaxes into a gently swaying melody; notice how the accompaniment continues to propel it.\n- **Track 1 · approx. 11:40** Listen to how the sound subsides at the close: the opening downward melody gradually grows softer, and more space opens up between winds and strings. The force that first swept towards us can finally settle gently.\n- **Track 2 · 0:00** Andante. The clarinet leads with a simple song, the bassoon deepens its colour, and the strings respond in short phrases. Try to hear how each phrase ending is taken up by another group of instruments.\n- **Track 2 · approx. 1:40** Listen for a new, slightly hesitant phrase with repeated notes in the woodwinds. More solemn than the opening, it seems to leave questions hanging between its phrases; remember its outline, for the finale will let it speak again. ［[1](https://www.bso.org/works/brahms-symphony-no-3)］\n- **Track 3 · 0:00** Poco allegretto. The cellos sing the melancholy main melody, gently supported by the strings above. Follow the rise and fall of the phrases: each barely begins to lift before softly sinking back.\n- **Track 3 · approx. 2:00** The middle section adopts a different gait, with short woodwind phrases alternating with the strings. Notice how the melody’s accents fall out of step with the accompaniment, adding a touch of hesitation to the sway of triple metre.\n- **Track 3 · approx. 3:40** The horn takes up the opening melody, followed by the oboe. The same line passes from the cellos’ warmth to the horn’s distant sound, then to the oboe’s more slender, clearer voice. ［[2](https://bonart.com.tw/johannes-brahms-symphony-no-3-op-90/)］\n- **Track 4 · 0:00** Allegro. Strings and bassoons keep their voices low as the melody steals along close to the ground. First listen to its outline, then notice how the shadows of the minor key gradually emerge as the accompaniment enters.\n- **Track 4 · approx. 0:35** A slow, solemn chorale appears in the winds, echoing the questioning melody from the Andante. It has barely appeared before urgent strings and an outburst from the full orchestra drive the music forwards.\n- **Track 4 · approx. 6:45** As the coda begins, the taut forward drive starts to relax, and the music turns to F major. Listen to the strings’ continuous ripples and the increasingly unhurried breaths between the winds’ sustained notes.\n- **Track 4 · approx. 8:25** The melody from the opening of the first movement finally returns, its sound now softened. Let your attention rest on the delicate flow of the strings, and hear how the whole symphony draws to a close in quietness. ［[1](https://www.bso.org/works/brahms-symphony-no-3)］"
+        },
+        {
+          "source_sha256": "568771436404153ceef63beb44036c113ac54fe85838364099a3a3fce2a741c8",
+          "source": "## 2. 勃拉姆斯《第二钢琴协奏曲》",
+          "text": "## 2. Brahms: Piano Concerto No. 2"
+        },
+        {
+          "source_sha256": "c33fd087a487ee5d98348d994ffbf8a84bb940b2f335b9e5880913f96ca0eb77",
+          "source": "对应版本：Emil Gilels 独奏，Eugen Jochum 指挥 Berliner Philharmoniker，Ottomar Borwitzky 担任独奏大提琴，Deutsche Grammophon，１９９５年发行版；各曲目分别从 0:00 计时。",
+          "text": "Reference recording: Emil Gilels, piano; Eugen Jochum conducting the Berliner Philharmoniker; Ottomar Borwitzky, solo cello; Deutsche Grammophon, １９９５ release; timings begin at 0:00 for each track."
+        },
+        {
+          "source_sha256": "300b52efb4bd2eafc1598faff723a5b94a78286de12b7854685781443e99670a",
+          "source": "- **曲目 1 · 0:00** Allegro non troppo。独奏圆号先唱，钢琴用柔和的琶音回应。留意钢琴怎样从低处向上展开，让圆号的句尾继续留在空气里。\n- **曲目 1 · 约 0:40** 钢琴突然扩大声势，进入 Cadenza。厚重和弦、跨越音区的跳跃与奔跑交替出现，刚才的轻声交谈迅速撑开了整个键盘。［[3](https://www.laphil.com/works/piano-concerto-no-2-in-b-flat-major-op-83)］\n- **曲目 1 · 约 12:30** 开场的主题重新成为中心。试着从钢琴流动的音型中辨认那条熟悉旋律，听独奏与乐队怎样重新分配主次，让漫长的展开找到归途。\n- **曲目 2 · 0:00** Allegro appassionato。钢琴以强硬的Ｄ小调主题起步，弦乐迅速接上。留意重音与短促停顿，每一次停顿都蓄着下一次冲出的力量。\n- **曲目 2 · 约 5:00** Trio 转向Ｄ大调，弦乐奏出宽阔、昂首的旋律，钢琴随后回应。保持对原来脉搏的感觉，便能听见这片明亮怎样仍与前面的风暴相连。［[3](https://www.laphil.com/works/piano-concerto-no-2-in-b-flat-major-op-83)］\n- **曲目 3 · 0:00** Andante。先让 Ottomar Borwitzky 的独奏大提琴完整唱出长句。钢琴暂时沉默，留意弦乐的衬托，以及大提琴与双簧管之间细小的应答。\n- **曲目 3 · 约 3:00** 钢琴轻轻进入，以自己的新乐句接续歌声。听 Gilels 怎样让和弦中的旋律浮出来，随后音乐逐渐加密，温柔里开始出现不安。\n- **曲目 3 · 约 7:25** Più adagio。激动过后，单簧管的长句与钢琴安静交织，和声转入遥远的升Ｆ大调。留意钢琴的触键与句间空隙，时间仿佛被慢慢拉长。\n- **曲目 3 · 约 9:35** 大提琴的开场旋律回来，钢琴在旁织出流动的装饰。可以同时追踪两条线：大提琴怎样呼吸，钢琴又怎样填入它留下的空间。［[4](https://feelmusic.com.tw/2020/02/16/brahms-pf-concerto-no2-op83/)］\n- **曲目 4 · 0:00** Allegretto grazioso。钢琴先迈出轻巧的舞步，乐队随即接话。记住主旋律短短的起伏与附点节奏，之后每次回来，都听听它换了什么表情。\n- **曲目 4 · 约 1:20** 木管带来更连贯的抒情旋律，钢琴在周围穿行。留意歌唱的长线条怎样与开头富有弹性的短句形成不同的步态。\n- **曲目 4 · 约 8:00** Un poco più presto。脚步加快，钢琴的轻盈逐渐积成明亮的声势。跟住独奏与乐队之间越来越紧密的接力，直到最后饱满的降Ｂ大调和弦。［[4](https://feelmusic.com.tw/2020/02/16/brahms-pf-concerto-no2-op83/)］",
+          "text": "- **Track 1 · 0:00** Allegro non troppo. The solo horn sings first, and the piano answers with gentle arpeggios. Notice how the piano unfolds upwards from the lower register, letting the end of the horn’s phrase linger in the air.\n- **Track 1 · approx. 0:40** The piano suddenly swells into a cadenza. Weighty chords alternate with leaps across the registers and rushing runs, swiftly expanding the quiet conversation across the entire keyboard. ［[3](https://www.laphil.com/works/piano-concerto-no-2-in-b-flat-major-op-83)］\n- **Track 1 · approx. 12:30** The opening theme returns to the centre of attention. Try to recognise that familiar melody within the piano’s flowing figurations, and listen to how soloist and orchestra redistribute their leading and supporting roles, bringing the long development home.\n- **Track 2 · 0:00** Allegro appassionato. The piano begins with a forceful theme in D minor, and the strings quickly join in. Notice the accents and brief pauses: each pause gathers energy for the next surge.\n- **Track 2 · approx. 5:00** The Trio turns to D major, with the strings playing a broad, proud melody that the piano then answers. Keep a sense of the original pulse, and you will hear how this brightness remains connected to the preceding storm. ［[3](https://www.laphil.com/works/piano-concerto-no-2-in-b-flat-major-op-83)］\n- **Track 3 · 0:00** Andante. First, let Ottomar Borwitzky’s solo cello sing its long phrase in full. The piano remains silent for now; notice the supporting strings and the delicate exchanges between cello and oboe.\n- **Track 3 · approx. 3:00** The piano enters gently, continuing the song with a new phrase of its own. Listen to how Gilels brings out the melody within the chords. The music then gradually grows denser, and unease begins to stir within the tenderness.\n- **Track 3 · approx. 7:25** Più adagio. After the agitation, the clarinet’s long phrases quietly intertwine with the piano, and the harmony moves into the distant key of F-sharp major. Notice the piano’s touch and the spaces between phrases: time seems slowly to stretch.\n- **Track 3 · approx. 9:35** The cello’s opening melody returns, with the piano weaving flowing ornamentation alongside it. You can follow both lines at once: how the cello breathes, and how the piano fills the spaces it leaves. ［[4](https://feelmusic.com.tw/2020/02/16/brahms-pf-concerto-no2-op83/)］\n- **Track 4 · 0:00** Allegretto grazioso. The piano takes the first light dance steps, and the orchestra promptly responds. Remember the main melody’s brief rises and falls and its dotted rhythms; each time it returns, listen for a change in its expression.\n- **Track 4 · approx. 1:20** The woodwinds introduce a more sustained lyrical melody, with the piano weaving around it. Notice how the long, singing lines move with a different gait from the springy short phrases of the opening.\n- **Track 4 · approx. 8:00** Un poco più presto. The pace quickens, and the piano’s lightness gradually gathers into a bright fullness of sound. Follow the increasingly close interplay between soloist and orchestra through to the final, full-bodied B-flat major chord. ［[4](https://feelmusic.com.tw/2020/02/16/brahms-pf-concerto-no2-op83/)］"
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "f91515d471e86a437b5c6fa5ee9f9ee53af26baacf9dd8e7a37235cee7b85264",
+          "source": "［1］[Marc Mandel，波士顿交响乐团：《第三交响曲》导赏。](https://www.bso.org/works/brahms-symphony-no-3)",
+          "text": "［1］[Marc Mandel, Boston Symphony Orchestra: A Guide to Symphony No. 3.](https://www.bso.org/works/brahms-symphony-no-3)"
+        },
+        {
+          "source_sha256": "b0ce282704c8f9aad59e9ec7bccb0511f9fdef618dbc284533af2fdd5190783a",
+          "source": "［2］[林仁斌，蹦艺术：《第三交响曲》段落分析。](https://bonart.com.tw/johannes-brahms-symphony-no-3-op-90/)",
+          "text": "［2］[Lin Renbin, Bonart: A Section-by-Section Analysis of Symphony No. 3.](https://bonart.com.tw/johannes-brahms-symphony-no-3-op-90/)"
+        },
+        {
+          "source_sha256": "45885106dc9e0c9c13a0732ee1613d61e11f8c8ce5b15f3fc403fa498d702e97",
+          "source": "［3］[Herbert Glass，洛杉矶爱乐乐团：《第二钢琴协奏曲》导赏。](https://www.laphil.com/works/piano-concerto-no-2-in-b-flat-major-op-83)",
+          "text": "［3］[Herbert Glass, Los Angeles Philharmonic: A Guide to Piano Concerto No. 2.](https://www.laphil.com/works/piano-concerto-no-2-in-b-flat-major-op-83)"
+        },
+        {
+          "source_sha256": "d1c296731f7a3ac1aab5421d2ff5da3dbfb6de0746ab18df84a26f880432b390",
+          "source": "［4］[乐品越乐：《第二钢琴协奏曲》聆听笔记与段落时间。](https://feelmusic.com.tw/2020/02/16/brahms-pf-concerto-no2-op83/)",
+          "text": "［4］[Lepin Yuele: Listening Notes and Section Timings for Piano Concerto No. 2.](https://feelmusic.com.tw/2020/02/16/brahms-pf-concerto-no2-op83/)"
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "00e53f928c16dd97141ea86c933096fdfe87a22d0e2b07c86ea765cb68b8fccc",
+      "origin": "legacy_zh_translation"
+    },
+    "selection.md": {
+      "source_sha256": "482770e44ff1f7838583abc4599d128a8bd981d3946918226c7ed25908395e4a",
+      "blocks": [
+        {
+          "source_sha256": "cad5a24b14d0c4d366516de664e62aa9b3169e920001aee6fb5a2ad385014773",
+          "source": "2027年11月25日“Brahms 3”的选版以反复聆听为重心：《第三交响曲》选Otto Klemperer与Philharmonia Orchestra的Warner Classics版（原EMI录音），看重分置小提琴、鲜明木管与清楚线条，便于追踪声部呼应。[《BBC Music Magazine》的Williams](https://www.classical-music.com/features/recordings/brahms-symphony-3)首推此版，而[《Gramophone》的Osborne](https://www.gramophone.co.uk/features/article/brahms-s-symphony-no-3-a-guide-to-the-best-recordings)更偏爱Claudio Abbado；这里选择结构的可辨性，同时接受较有棱角的历史录音质感与偏古典的表达。《第二钢琴协奏曲》则选Emil Gilels、Eugen Jochum与Berliner Philharmoniker合作的Deutsche Grammophon版，慢乐章由Ottomar Borwitzky担任大提琴独奏。[《BBC Music Magazine》的Levi](https://www.classical-music.com/miscellaneous/brahms-252)赞赏其慢乐章丰富的色彩与情感强度，以及终乐章欢悦表面下的忧郁；[《卫报》的Clements](https://www.theguardian.com/music/2013/dec/04/brahms-piano-concertos-1-and-2-review)也将这套演绎视为标杆。相较备选András Schiff版，此处优先考虑情感跨度，让听众反复辨认同一乐句中并存的明暗；代价是宽广的尺度，Andante约十四分钟，需要更耐心地跟随长线发展。",
+          "text": "The recordings chosen for “Brahms 3” on 25 November 2027 place repeated listening at the centre. For Symphony No. 3, the choice is Otto Klemperer and the Philharmonia Orchestra on Warner Classics (originally recorded for EMI), valued for the antiphonal violins, distinctive woodwinds and clear lines that make it easy to follow exchanges between the parts. [Williams in BBC Music Magazine](https://www.classical-music.com/features/recordings/brahms-symphony-3) makes this recording his first choice, while [Osborne in Gramophone](https://www.gramophone.co.uk/features/article/brahms-s-symphony-no-3-a-guide-to-the-best-recordings) favours Claudio Abbado. Here, clarity of structure takes priority, with the acceptance of a somewhat angular historical recorded sound and a more Classical approach. For Piano Concerto No. 2, the choice is the Deutsche Grammophon recording with Emil Gilels, Eugen Jochum and the Berliner Philharmoniker, with Ottomar Borwitzky as cello soloist in the slow movement. [Levi in BBC Music Magazine](https://www.classical-music.com/miscellaneous/brahms-252) praises the slow movement’s rich colours and emotional intensity, as well as the melancholy beneath the finale’s joyful surface; [Clements in The Guardian](https://www.theguardian.com/music/2013/dec/04/brahms-piano-concertos-1-and-2-review) also regards these performances as a benchmark. Compared with the alternative recording by András Schiff, the priority here is emotional range, allowing listeners to return repeatedly to the light and shade coexisting within a single phrase. The trade-off is the expansive scale: the Andante lasts about fourteen minutes and calls for greater patience in following its long unfolding lines."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "bef5d944b0d0eef2595a0f18c60ca85702a8f7153302f8ba9469346a42689815",
+      "origin": "legacy_zh_translation"
+    }
+  },
+  "concert_id": "2027-11-25-brahms-3-2"
+}

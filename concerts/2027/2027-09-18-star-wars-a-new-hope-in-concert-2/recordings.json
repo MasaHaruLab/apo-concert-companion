@@ -1,0 +1,670 @@
+{
+  "researched_at": "2026-10-14T23:14:17+00:00",
+  "program_hash": "11a399ac29e48d5a",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "John Williams",
+        "work": "Star Wars: Episode IV — A New Hope",
+        "version": "1977年电影配乐；以1997年RCA Victor完整扩充原声版为听前参考，不等同于尚未公布细节的电影同步演出版本。",
+        "movements": [
+          "Main Title / Rebel Blockade Runner",
+          "Imperial Attack",
+          "The Dune Sea of Tatooine / Jawa Sandcrawler",
+          "The Moisture Farm",
+          "The Hologram / Binary Sunset",
+          "Landspeeder Search / Attack of the Sand People",
+          "Tales of a Jedi Knight / Learn About the Force",
+          "Burning Homestead",
+          "Mos Eisley Spaceport",
+          "Cantina Band",
+          "Cantina Band #2",
+          "The Millennium Falcon / Imperial Cruiser Pursuit",
+          "Destruction of Alderaan",
+          "The Death Star / The Stormtroopers",
+          "Wookiee Prisoner / Detention Block Ambush",
+          "Shootout in the Cell Bay / Dianoga",
+          "The Trash Compactor",
+          "The Tractor Beam / Chasm Crossfire",
+          "Ben Kenobi's Death / TIE Fighter Attack",
+          "The Battle of Yavin",
+          "The Throne Room / End Title"
+        ],
+        "typical_duration_min": [
+          83,
+          85
+        ],
+        "duration_evidence": null,
+        "version_notes": [
+          "movements采用1997年扩充版的配乐主体分轨，属于合并后的电影音乐段落名称，不是交响组曲乐章，也不是2027年现场逐段清单。",
+          "83—85分钟是配乐主体的参考区间：按所引分轨时长，CD1第2—12轨与CD2第2—11轨合计约83分59秒；来源提供单轨时长，没有直接给出完整演出的时长范围。",
+          "1997年专辑另含Alfred Newman的20th Century Fox Fanfare、独立的Princess Leia's Theme音乐会段落，以及Binary Sunset替代版本和Main Title五次试录。计入隐藏试录及静默，实体双CD总长约106分钟，不能把这个数当作电影中实际配乐时长。",
+          "1977年原始双LP及2018年重制版采用约75分钟的原声专辑节目，经过选编和重新排序，不是完整电影配乐。",
+          "本次未核实到所列优先比较栏目中可用的本片完整配乐录音综述；下列排名依据具体发行评论，仅保留一项达到双刊门槛的候选。",
+          "现场逐段音乐、剪接及同步安排未知；不据原声分轨虚构电影时间点，亦不推定现场指挥或乐团。"
+        ],
+        "section_source": {
+          "title": "Star Wars: Episode IV — A New Hope (Special Edition): track listing",
+          "url": "https://filmmusic.com/album/star-wars-episode-4-a-new-hope/"
+        },
+        "live_version": {
+          "status": "confirmed",
+          "official_version": "film_with_orchestra"
+        },
+        "structure": {
+          "kind": "sectioned"
+        },
+        "structure_required": true,
+        "selection_policy": "prelisten-identity-v1"
+      },
+      "candidates": [],
+      "leads": [
+        {
+          "conductor": "John Williams",
+          "orchestra": "London Symphony Orchestra",
+          "soloists": [],
+          "label": "Walt Disney Records",
+          "catalogue_no": null,
+          "recorded": "1977年3月；2018年重新转录、重制，并非重新演奏",
+          "venue": "Anvil Studios, Denham, Buckinghamshire, England",
+          "release_title": "Star Wars: A New Hope — Remastered（2018-05-04，16轨原声专辑节目）",
+          "why": "它保留同一原始演奏，是值得继续核查的另一发行，但不能把1997年扩充版的评论直接当作对2018年重制音质的评价。约75分钟的选编节目便于反复听熟主要材料，代价是删节和重新排序会削弱对完整电影配乐发展过程的认识；目前不予排名。",
+          "sources": [
+            {
+              "title": "Disney Music Group Set To Release First 6 Remastered Star Wars Original Motion Picture Soundtracks On May 4",
+              "url": "https://www.prnewswire.com/news-releases/disney-music-group-set-to-release-first-6-remastered-star-wars-original-motion-picture-soundtracks-on-may-4-300617275.html",
+              "publication": "Walt Disney Records，PR Newswire刊载",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "唱片公司确认2018年5月4日发行，以及由Shawn Murphy和Skywalker Sound监督的新转录、重制流程；属于身份资料，不是独立音质评价。"
+            },
+            {
+              "title": "Star Wars: A New Hope — Remastered",
+              "url": "https://filmmusic.com/album/star-wars-a-new-hope-remastered/",
+              "publication": "FilmMusic.com",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认Williams／伦敦交响乐团、2018年发行、16轨节目及74分58秒总长。"
+            }
+          ],
+          "completeness_risk": "高：完整收录的是原始原声专辑节目，不是完整电影配乐；不能替代主候选，也不能等同现场同步版本。",
+          "spotify_queries": [
+            "Star Wars A New Hope Remastered 2018",
+            "John Williams A New Hope Original Motion Picture Soundtrack"
+          ],
+          "what_is_unverified": "本次未核实到两家专业刊物对2018年这一具体重制版的评价，实体目录号亦未核实；不能仅凭高解析转录规格断言其细节更清楚。"
+        },
+        {
+          "conductor": "John Williams",
+          "orchestra": "London Symphony Orchestra",
+          "soloists": [],
+          "label": "RCA Victor / BMG Classics",
+          "catalogue_no": "09026-68746-2",
+          "recorded": "1977-03-05、08—12、15—16",
+          "venue": "Anvil Studios, Denham, Buckinghamshire, England",
+          "release_title": "Star Wars: A New Hope — Special Edition: The Original Motion Picture Soundtrack（1997年限量双CD版）",
+          "why": "这是本次唯一通过双刊门槛的完整配乐候选，因此不虚设第二名：Kevin Kwong赞赏伦敦交响乐团的恢宏表现，以及《The Battle of Yavin》的戏剧力量和《Binary Sunset》《Burning Homestead》的浪漫情感；Billboard则肯定扩充、按剧情排序的呈现，两刊对其戏剧感染力与扩充价值方向一致。由此我推断，它比删节原声节目更适合反复追踪原力主题、帝国音乐与反抗军号角在不同情境中的变化，但这属于基于评论和曲目覆盖的判断，我没有完整试听本录音。取舍是电影叙事中的过渡段也全部保留，而两刊均未充分细评弦乐内声部、乐器应答或不同重制版的透明度，故不能据此宣称1997年版音质最佳。",
+          "sources": [
+            {
+              "title": "Record Review: Original Soundtrack — The Star Wars Trilogy（1997-04-11）",
+              "url": "https://www.scmp.com/article/191818/record-review",
+              "publication": "South China Morning Post",
+              "critic": "Kevin Kwong",
+              "kind": "review",
+              "judgement": "评论1997年BMG/RCA豪华扩充版，肯定伦敦交响乐团的恢宏表现，并突出Yavin战役的戏剧性及Binary Sunset、Burning Homestead的浪漫情感。"
+            },
+            {
+              "title": "Reviews & Previews — Vital Reissues: John Williams, Star Wars / The Empire Strikes Back / Return of the Jedi（1997-01-25，第59页）",
+              "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1997/Billboard-1997-01-25.pdf",
+              "publication": "Billboard",
+              "critic": "未署名单篇作者",
+              "kind": "review",
+              "judgement": "明确评论RCA Victor 68746系列，肯定完整、顺序化的配乐呈现及档案材料的价值；没有作声部清晰度的细致比较。"
+            },
+            {
+              "title": "Star Wars: Episode IV — A New Hope (Special Edition)",
+              "url": "https://filmmusic.com/album/star-wars-episode-4-a-new-hope/",
+              "publication": "FilmMusic.com",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认RCA Victor 09026-68746-2、1997年1月14日发行、Williams指挥伦敦交响乐团及双CD分轨。"
+            },
+            {
+              "title": "Recording the Star Wars Saga — Appendix F: Recording Dates and Credits",
+              "url": "https://www.malonedigital.com/starwars.pdf",
+              "publication": "Malone Digital",
+              "critic": "Chris Malone",
+              "kind": "identity",
+              "judgement": "确认1977年3月八个录音日期、Denham的Anvil录音地点及Eric Tomlinson的录音师身份；不计入专业评论门槛。"
+            }
+          ],
+          "completeness_risk": "作为1977年配乐的完整扩充原声呈现，风险低；作为2027年现场同步演出版的替代品，一致性未知。识别时应确认双CD、Main Title / Rebel Blockade Runner及Cantina Band #2，避免误取约75分钟的原声专辑；Spotify查询不保证该历史发行当前可用。",
+          "spotify_queries": [
+            "John Williams A New Hope Special Edition",
+            "Star Wars Rebel Blockade Runner Cantina Band 2",
+            "Star Wars RCA 68746"
+          ],
+          "professional_sources": [],
+          "what_is_unverified": "only 0 professional publication(s) with a working link (none); 2 required"
+        }
+      ],
+      "policy_research": {
+        "policy": "prelisten-identity-v1",
+        "at": "2026-10-15T22:57:14+00:00",
+        "outcome": "refreshed"
+      },
+      "policy_research_history": [
+        {
+          "policy": "prelisten-identity-v1",
+          "at": "2026-10-15T22:57:14+00:00",
+          "prior_research": {
+            "spec": {
+              "composer": "John Williams",
+              "work": "Star Wars: Episode IV — A New Hope (1977), film score",
+              "key": null,
+              "catalogue_no": null,
+              "version": "film_with_orchestra: the complete film screened with its orchestral score performed live in synchronisation",
+              "movements": [],
+              "typical_duration_min": [
+                121,
+                125
+              ],
+              "version_notes": [
+                "The duration range describes the complete film presentation, excluding an interval, introductions and applause; it is not the number of minutes of orchestral music.",
+                "The specific projected film cut and cue list for 2027-09-18 have not been identified from the supplied information. Original and subsequently revised film cuts differ in running time and musical placement.",
+                "There is no stable concert-movement list for this presentation. Soundtrack track titles must not be substituted for the live production's unpublished cue list.",
+                "The original soundtrack album, expanded soundtrack editions and concert suites differ in selection, sequence and editing. None should be treated as an exact recording of this live synchronised version.",
+                "Performers were not supplied, so no performer-based tie-breaker has been applied."
+              ],
+              "sources": [
+                {
+                  "title": "Available to License: Star Wars: A New Hope",
+                  "url": "https://www.disneyconcerts.com/concerts/",
+                  "publication": "Disney Concerts",
+                  "critic": null,
+                  "kind": "identity",
+                  "judgement": "Identifies the format as the entire film score performed in concert, synchronised with the feature film, dialogue and sound effects."
+                },
+                {
+                  "title": "Star Wars: Episode IV — A New Hope",
+                  "url": "https://tribecafilm.com/festival/archive/star-wars-episode-iv-a-new-hope-2019",
+                  "publication": "Tribeca Festival",
+                  "critic": null,
+                  "kind": "identity",
+                  "judgement": "Documents a 125-minute presentation of the film; this does not establish the cut selected for the forthcoming concert."
+                }
+              ]
+            },
+            "candidates": [],
+            "leads": [
+              {
+                "conductor": "John Williams",
+                "orchestra": "London Symphony Orchestra",
+                "soloists": [],
+                "label": "Sony Classical",
+                "catalogue_no": "S2K 92950",
+                "recorded": "March 1977; expanded edition released in 2004",
+                "venue": "Anvil Recording Studios, Denham, England",
+                "release_title": "Star Wars, Episode IV: A New Hope — The Original Motion Picture Soundtrack",
+                "why": "This expanded two-disc edition is promising for hearing more of the dramatic context omitted from the original album, and BBC Music Magazine explicitly recommends this catalogue number. Its broader coverage could be especially valuable for your preparation, but I have not verified a second independent professional assessment of this expanded edition and transfer, so it remains unranked.",
+                "sources": [
+                  {
+                    "title": "Four of the best John Williams recordings",
+                    "url": "https://www.classical-music.com/articles/four-best-john-williams-recordings",
+                    "publication": "BBC Music Magazine / Classical Music",
+                    "critic": "Freya Parr",
+                    "kind": "review",
+                    "judgement": "An editorial recording recommendation explicitly selects Williams/LSO on Sony S2K92950, describing its classic Hollywood style; it is not a detailed comparison of alternative transfers."
+                  },
+                  {
+                    "title": "Release: Star Wars, Episode IV: A New Hope — The Original Motion Picture Soundtrack",
+                    "url": "https://musicbrainz.org/release/6cc63a34-87ac-4834-b9a4-57289dfece54",
+                    "publication": "MusicBrainz",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "Documents Sony Classical S2K 92950 as a US two-CD release dated 21 September 2004; used only for release identification."
+                  }
+                ],
+                "completeness_risk": "Expanded soundtrack presentation, not an exact document of the forthcoming live production. Additional material and alternative versions mean its total album duration should not be interpreted as the film's amount of music.",
+                "spotify_queries": [
+                  "John Williams A New Hope S2K92950",
+                  "A New Hope Main Title Rebel Blockade Runner",
+                  "John Williams A New Hope Special Edition"
+                ],
+                "what_is_unverified": "A second independent professional review addressing this expanded two-CD edition or transfer was not verified. Reviews of the original album and later vinyl reissues establish neither this edition's transfer quality nor its equivalence to the live concert; current regional Spotify availability is also unverified."
+              },
+              {
+                "conductor": "John Williams",
+                "orchestra": "London Symphony Orchestra",
+                "soloists": [],
+                "label": "20th Century Records",
+                "catalogue_no": "T-541",
+                "recorded": "5–16 March 1977",
+                "venue": "Anvil Recording Studios, Denham, England",
+                "release_title": "Star Wars — Original Soundtrack",
+                "why": "High Fidelity's comparative review says Gerhardt's excellent excerpts cannot displace Williams's original double album because they omit too much worthwhile music, while Stereo Review also advises committed listeners to retain the original soundtracks; their agreement puts this above Gerhardt for sustained preparation across the score's changing dramatic situations. Reviewing a 2017 reissue of these same performances, Sound & Vision's Mike Mettler specifically describes audible string–brass exchanges, fanfare swells and percussion detail, providing useful targets for attentive listening, although his findings about that transfer cannot establish the sound of every other edition. The trade-off is an edited album programme rather than the complete film sequence; this ranking interprets the critics' evidence, and I have not listened to the complete recording myself.",
+                "sources": [
+                  {
+                    "title": "Theater and Film: Star Wars / Close Encounters of the Third Kind, June 1978, pp. 111–113",
+                    "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-High-Fidelity/70s/High-Fidelity-1978-06.pdf",
+                    "publication": "High Fidelity",
+                    "critic": "R.F. (initials as printed)",
+                    "kind": "comparative survey",
+                    "judgement": "Praises Gerhardt but concludes that his omissions prevent the suite from replacing Williams's original two-disc Star Wars soundtrack."
+                  },
+                  {
+                    "title": "Star Wars and Close Encounters of the Third Kind, June 1978, p. 122",
+                    "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-HiFI-Stereo/70s/HiFi-Stereo-Review-1978-06.pdf",
+                    "publication": "Stereo Review",
+                    "critic": "P.K. (initials as printed)",
+                    "kind": "comparative survey",
+                    "judgement": "Compares Gerhardt and Mehta, but ultimately advises listeners especially attached to the music to stick with the original soundtrack recordings."
+                  },
+                  {
+                    "title": "Star Wars: A New Hope — 40th Anniversary 3LP Collector's Edition",
+                    "url": "https://www.soundandvision.com/content/star-wars-new-hope-40th-anniversary-3lp-collectors-edition",
+                    "publication": "Sound & Vision",
+                    "critic": "Mike Mettler",
+                    "kind": "review",
+                    "judgement": "In the 2017 reissue of the 1977 Williams/LSO recording, praises instrumental counterplay, dynamic swells and percussion detail; this is not a review of the original T-541 pressing."
+                  },
+                  {
+                    "title": "Star Wars-Inspired Music Guide",
+                    "url": "https://www.starwars.com/news/star-wars-music-guide-including-pipe-organ-albums",
+                    "publication": "StarWars.com",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "Confirms the original soundtrack's May 1977 release as a double album on 20th Century Records."
+                  },
+                  {
+                    "title": "Record World album chart, 16 July 1977",
+                    "url": "https://www.worldradiohistory.com/Archive-All-Music/Record-World/70s/77/Record-World-1977-07-16.pdf",
+                    "publication": "Record World",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "Contemporary catalogue evidence identifies Star Wars (Original Soundtrack) as 20th Century T-541; chart position is not used in the ranking."
+                  }
+                ],
+                "completeness_risk": "Substantial: the original double album selects, combines and reorders material rather than reproducing the complete film score in screen order. The Sound & Vision review concerns a later transfer of the same performances, not the original pressing; Spotify results may supply another mastering and must be checked by track list.",
+                "spotify_queries": [
+                  "John Williams London Symphony Star Wars",
+                  "A New Hope Original Motion Picture Soundtrack",
+                  "John Williams Imperial Attack"
+                ],
+                "professional_sources": [],
+                "what_is_unverified": "only 0 professional publication(s) with a working link (none); 2 required"
+              },
+              {
+                "conductor": "Charles Gerhardt",
+                "orchestra": "National Philharmonic Orchestra",
+                "soloists": [],
+                "label": "RCA Red Seal",
+                "catalogue_no": "ARL1-2698",
+                "recorded": "23 December 1977",
+                "venue": "Kingsway Hall, London",
+                "release_title": "Star Wars / Close Encounters of the Third Kind",
+                "why": "This is a supplementary choice below Williams: High Fidelity praises Gerhardt's exuberance and sensitivity to the music's character, but explicitly finds the suite too abbreviated to replace the original soundtrack. Hi-Fi/Stereo Buyer's Guide praises the orchestra's virtuosity and the recording's dynamics and richness, whereas Stereo Review hears comparatively pinched sound and prefers Mehta's spaciousness, so the professional evidence does not support an uncontested sonic superiority claim. My inference is that these concentrated excerpts offer a worthwhile comparison of thematic phrasing and orchestral character, with the serious limitation that they remove much of the dramatic connective tissue; I have not listened to the complete recording myself.",
+                "sources": [
+                  {
+                    "title": "Theater and Film: Star Wars / Close Encounters of the Third Kind, June 1978, pp. 111–113",
+                    "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-High-Fidelity/70s/High-Fidelity-1978-06.pdf",
+                    "publication": "High Fidelity",
+                    "critic": "R.F. (initials as printed)",
+                    "kind": "comparative survey",
+                    "judgement": "Strongly favours Gerhardt's spirited interpretation over Mehta's heavier reading, while stressing the suite's omissions."
+                  },
+                  {
+                    "title": "John Williams: Symphonic Suites from Star Wars and Close Encounters of the Third Kind, July–August 1978",
+                    "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-HI-Fi-Stereo-Buyers/Hi-Fi-Stereo-Buyers-1978-07-08.pdf",
+                    "publication": "Hi-Fi/Stereo Buyer's Guide",
+                    "critic": null,
+                    "kind": "comparative survey",
+                    "judgement": "Prefers Gerhardt to Mehta for orchestral virtuosity, brilliance, dynamic range and richness."
+                  },
+                  {
+                    "title": "Star Wars and Close Encounters of the Third Kind, June 1978, p. 122",
+                    "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-HiFI-Stereo/70s/HiFi-Stereo-Review-1978-06.pdf",
+                    "publication": "Stereo Review",
+                    "critic": "P.K. (initials as printed)",
+                    "kind": "comparative survey",
+                    "judgement": "Rates Gerhardt's performance positively but finds the RCA sound slightly pinched, preferring Mehta's more spacious recording."
+                  },
+                  {
+                    "title": "Charles Gerhardt & National Philharmonic Orchestra: Star Wars & Close Encounters of the Third Kind",
+                    "url": "https://www.duttonvocalion.co.uk/proddetail.php?prod=CDLK4642",
+                    "publication": "Dutton Vocalion",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "Identifies original RCA LP ARL1-2698, the recording date and venue, and six Star Wars sections using the original large-orchestra scoring; documents reissue CDLK 4642."
+                  }
+                ],
+                "completeness_risk": "Very high: six-section concert suite, not the complete score or film-with-orchestra version. Omits extensive underscoring and the Cantina music; the album also contains Close Encounters. The historical sound judgements concern the RCA release and do not establish the quality of Dutton Vocalion's later remix.",
+                "spotify_queries": [
+                  "Charles Gerhardt Star Wars Close Encounters",
+                  "Gerhardt National Philharmonic Little People Work"
+                ],
+                "professional_sources": [],
+                "what_is_unverified": "only 0 professional publication(s) with a working link (none); 2 required"
+              }
+            ],
+            "attempts": [
+              {
+                "tier": "lead",
+                "rank": 1,
+                "candidate": "John Williams / London Symphony Orchestra / Sony Classical",
+                "status": "reject",
+                "failures": [
+                  "this recording was not found among the expanded Spotify results"
+                ],
+                "warnings": null,
+                "evidence": null,
+                "search_expanded": true
+              },
+              {
+                "tier": "lead",
+                "rank": 2,
+                "candidate": "John Williams / London Symphony Orchestra / 20th Century Records",
+                "status": "reject",
+                "failures": [
+                  "this recording was not found among the expanded Spotify results"
+                ],
+                "warnings": null,
+                "evidence": null,
+                "search_expanded": true
+              },
+              {
+                "tier": "lead",
+                "rank": 3,
+                "candidate": "Charles Gerhardt / National Philharmonic Orchestra / RCA Red Seal",
+                "status": "reject",
+                "failures": [
+                  "this recording was not found among the expanded Spotify results"
+                ],
+                "warnings": null,
+                "evidence": null,
+                "search_expanded": true
+              }
+            ]
+          }
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "selection_source": "user_specified_album",
+        "purpose": "prelisten_album",
+        "programme_equivalence": "unconfirmed",
+        "recording": "Star Wars: A New Hope (Original Motion Picture Soundtrack)",
+        "why": "Human-selected advance-listening album.",
+        "sources": [],
+        "album": {
+          "id": "55gMu4AvAKCbCaGv3GIXgy",
+          "name": "Star Wars: A New Hope (Original Motion Picture Soundtrack)",
+          "release_date": "1977-01-01",
+          "artists": [
+            "John Williams"
+          ],
+          "url": "https://open.spotify.com/album/55gMu4AvAKCbCaGv3GIXgy"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:3ZSf1TJZyRb0rnWYuUtdX4",
+            "name": "Main Title",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 324226,
+            "artists": [
+              "John Williams",
+              "London Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:3KVsq9veMUESIb3ln7Rowv",
+            "name": "Imperial Attack",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 378320,
+            "artists": [
+              "John Williams",
+              "London Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:7hlYfQpGJWdheP2quiyz8j",
+            "name": "Princess Leia's Theme",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 263226,
+            "artists": [
+              "John Williams",
+              "London Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:6I50fU69S2yz4yc96r55s2",
+            "name": "The Desert and the Robot Auction",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 172320,
+            "artists": [
+              "John Williams",
+              "London Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:4bCeqjpV9iyqM3UFJuTJf3",
+            "name": "Ben's Death and TIE Fighter Attack",
+            "disc": 1,
+            "track": 5,
+            "duration_ms": 233760,
+            "artists": [
+              "John Williams",
+              "London Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:2FMeboz4OrxtJz49sJsg4d",
+            "name": "The Little People Work",
+            "disc": 1,
+            "track": 6,
+            "duration_ms": 248333,
+            "artists": [
+              "John Williams",
+              "London Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:15VDap1Kj0FjLe1VWADhW2",
+            "name": "Rescue of the Princess",
+            "disc": 1,
+            "track": 7,
+            "duration_ms": 287506,
+            "artists": [
+              "John Williams",
+              "London Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:2FNM1hkj22dtos4SmRsjND",
+            "name": "Inner City",
+            "disc": 1,
+            "track": 8,
+            "duration_ms": 254533,
+            "artists": [
+              "John Williams",
+              "London Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:5ZSAdkQb23NPIcUGt6exdm",
+            "name": "Cantina Band",
+            "disc": 1,
+            "track": 9,
+            "duration_ms": 164306,
+            "artists": [
+              "John Williams",
+              "London Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:21n9uPZmtIKoWnuzliKwgk",
+            "name": "The Land of the Sand People",
+            "disc": 1,
+            "track": 10,
+            "duration_ms": 175786,
+            "artists": [
+              "John Williams",
+              "London Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:2Xu7MPDIsDobH3czJMAhZM",
+            "name": "Mouse Robot and Blasting Off",
+            "disc": 1,
+            "track": 11,
+            "duration_ms": 243880,
+            "artists": [
+              "John Williams",
+              "London Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:2QWIR3HjVDjP65EmfYKzBt",
+            "name": "The Return Home",
+            "disc": 1,
+            "track": 12,
+            "duration_ms": 171893,
+            "artists": [
+              "John Williams",
+              "London Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:2Nh7tGG4fQcEvKd824PNg7",
+            "name": "The Walls Converge",
+            "disc": 1,
+            "track": 13,
+            "duration_ms": 276480,
+            "artists": [
+              "John Williams",
+              "London Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:0mcjp7typ1CcpSiycHZT2E",
+            "name": "The Princess Appears",
+            "disc": 1,
+            "track": 14,
+            "duration_ms": 247493,
+            "artists": [
+              "John Williams",
+              "London Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:1S4P7FNKSozIWwmkhb9VGq",
+            "name": "The Last Battle",
+            "disc": 1,
+            "track": 15,
+            "duration_ms": 729160,
+            "artists": [
+              "John Williams",
+              "London Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:3HjDvnmiTLKaDalq4u2Hem",
+            "name": "The Throne Room and End Title",
+            "disc": 1,
+            "track": 16,
+            "duration_ms": 334426,
+            "artists": [
+              "John Williams",
+              "London Symphony Orchestra"
+            ]
+          }
+        ],
+        "coverage": null,
+        "total_min": 75.1,
+        "warnings": [
+          "This pre-listening album is not verified as the complete live film score."
+        ]
+      },
+      "attempts": [
+        {
+          "tier": "lead",
+          "rank": 1,
+          "candidate": "John Williams / London Symphony Orchestra / Walt Disney Records",
+          "status": "reject",
+          "failures": [
+            "this recording was not found among the expanded Spotify results"
+          ],
+          "warnings": null,
+          "evidence": null,
+          "search_expanded": true
+        },
+        {
+          "tier": "lead",
+          "rank": 2,
+          "candidate": "John Williams / London Symphony Orchestra / RCA Victor / BMG Classics",
+          "status": "reject",
+          "failures": [
+            "this recording was not found among the expanded Spotify results"
+          ],
+          "warnings": null,
+          "evidence": null,
+          "search_expanded": true
+        }
+      ],
+      "last_try": "2026-10-15T22:57:14+00:00"
+    }
+  ],
+  "matched_at": "2026-10-16T03:48:57+00:00",
+  "selection_history": [
+    {
+      "kind": "album_override",
+      "at": "2026-10-16T03:48:57+00:00",
+      "fingerprint": "def36e1d85e24c4fa184b24997d17be4d890514492d9fe0a6a8fc9acc75a4fe4",
+      "previous": {
+        "chosen": null,
+        "attempts": [
+          {
+            "tier": "lead",
+            "rank": 1,
+            "candidate": "John Williams / London Symphony Orchestra / Walt Disney Records",
+            "status": "reject",
+            "failures": [
+              "this recording was not found among the expanded Spotify results"
+            ],
+            "warnings": null,
+            "evidence": null,
+            "search_expanded": true
+          },
+          {
+            "tier": "lead",
+            "rank": 2,
+            "candidate": "John Williams / London Symphony Orchestra / RCA Victor / BMG Classics",
+            "status": "reject",
+            "failures": [
+              "this recording was not found among the expanded Spotify results"
+            ],
+            "warnings": null,
+            "evidence": null,
+            "search_expanded": true
+          }
+        ]
+      }
+    }
+  ],
+  "album_override": {
+    "album_id": "55gMu4AvAKCbCaGv3GIXgy",
+    "expected_track_count": 16,
+    "purpose": "prelisten_album",
+    "selection_policy": "user-prelisten-album-v1",
+    "fingerprint": "def36e1d85e24c4fa184b24997d17be4d890514492d9fe0a6a8fc9acc75a4fe4",
+    "program_hash": "11a399ac29e48d5a",
+    "applied_at": "2026-10-16T03:48:57+00:00",
+    "programme_equivalence": "unconfirmed"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "files": {
+    "research.md": {
+      "source_sha256": "ab0e5365ccef30ee3791b342132857f25c261d3be1de38a489091b1747a99dff",
+      "blocks": [
+        {
+          "source_sha256": "f34f9fdf39f4d96b14cee5bd41303cb52b5ef9443a961d36f32bbe50741a10f6",
+          "source": "# Art of the Score: The Music of Joe Hisaishi",
+          "text": "# Art of the Score: The Music of Joe Hisaishi"
+        },
+        {
+          "source_sha256": "19d9539640ebf9183cb1bab358ea34fa1bf524f9954680ac40943199999ef177",
+          "source": "目前尚未取得已确认的演出曲目。待取得官网的具体曲目与顺序后，再补齐作品研究、选版和聆听指南。",
+          "text": "We do not yet have a confirmed concert programme. Once we have the specific works and their running order from the official website, we will complete the research on the works, recording selections and listening guide."
+        },
+        {
+          "source_sha256": "c6da1b38f3c77881631e74760befede5d80049c175e539d4f6c865e7aa2afe48",
+          "source": "[乐团演出页面](https://aucklandphil.nz/concert/art-of-the-score-the-music-of-joe-hisaishi/)",
+          "text": "[Orchestra’s concert page](https://aucklandphil.nz/concert/art-of-the-score-the-music-of-joe-hisaishi/)"
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "75395587401dcb26b3541e58be93aafa8d990cf11b260247b92d886b6504c3ee",
+      "origin": "legacy_zh_translation"
+    },
+    "listening-guide.md": {
+      "source_sha256": "ab0e5365ccef30ee3791b342132857f25c261d3be1de38a489091b1747a99dff",
+      "blocks": [
+        {
+          "source_sha256": "f34f9fdf39f4d96b14cee5bd41303cb52b5ef9443a961d36f32bbe50741a10f6",
+          "source": "# Art of the Score: The Music of Joe Hisaishi",
+          "text": "# Art of the Score: The Music of Joe Hisaishi"
+        },
+        {
+          "source_sha256": "19d9539640ebf9183cb1bab358ea34fa1bf524f9954680ac40943199999ef177",
+          "source": "目前尚未取得已确认的演出曲目。待取得官网的具体曲目与顺序后，再补齐作品研究、选版和聆听指南。",
+          "text": "We do not yet have a confirmed concert programme. Once we have the specific works and their running order from the official website, we will complete the research on the works, recording selections and listening guide."
+        },
+        {
+          "source_sha256": "c6da1b38f3c77881631e74760befede5d80049c175e539d4f6c865e7aa2afe48",
+          "source": "[乐团演出页面](https://aucklandphil.nz/concert/art-of-the-score-the-music-of-joe-hisaishi/)",
+          "text": "[Orchestra’s concert page](https://aucklandphil.nz/concert/art-of-the-score-the-music-of-joe-hisaishi/)"
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "75395587401dcb26b3541e58be93aafa8d990cf11b260247b92d886b6504c3ee",
+      "origin": "legacy_zh_translation"
+    }
+  },
+  "concert_id": "2027-08-27-art-of-the-score-the-music-of-joe-hisaishi"
+}

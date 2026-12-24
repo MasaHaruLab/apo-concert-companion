@@ -1,0 +1,85 @@
+{
+  "url": "https://aucklandphil.nz/concert/sheku-plays-elgar/",
+  "title": "Sheku Plays Elgar",
+  "series": "The New Zealand Herald Premier Series",
+  "series_evidence": "Pre-concert talks page lists 'Sheku Plays Elgar | Thu 13 August | Robert Johnson' under New Zealand Herald Premier Series (concert page no longer shows the tag: 'Past Performance')",
+  "performances": [
+    {
+      "date": "2026-08-13",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "venue_zh": "奥克兰市政厅大礼堂"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Elena Schwarz",
+      "role": "Conductor",
+      "name_zh": "埃莱娜·施瓦茨",
+      "role_zh": "指挥"
+    },
+    {
+      "name": "Sheku Kanneh-Mason",
+      "role": "Cello",
+      "name_zh": "谢库·卡内-梅森",
+      "role_zh": "大提琴"
+    }
+  ],
+  "program": [
+    {
+      "order": 1,
+      "composer": "Ligeti",
+      "work": "Melodien",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "Not specified on page; presumed complete work",
+      "composer_zh": "利盖蒂",
+      "work_zh": "《旋律》"
+    },
+    {
+      "order": 2,
+      "composer": "Elgar",
+      "work": "Cello Concerto",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "Not specified on page; presumed complete work",
+      "composer_zh": "埃尔加",
+      "work_zh": "大提琴协奏曲"
+    },
+    {
+      "order": 3,
+      "composer": "Sibelius",
+      "work": "Symphony No.5",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "Not specified on page; presumed complete work",
+      "composer_zh": "西贝柳斯",
+      "work_zh": "第五交响曲"
+    }
+  ],
+  "pre_concert_talk": {
+    "speaker": "Robert Johnson",
+    "time": "18:45",
+    "venue": "Concert Chamber",
+    "evidence": "Pre-concert talks page: 'Sheku Plays Elgar | Thu 13 August | Robert Johnson'; general instructions state 'All pre-concert talks will start at 6.45pm' and 'Join us in the Concert Chamber'",
+    "speaker_zh": "罗伯特·约翰逊",
+    "venue_zh": "市政厅室内音乐厅"
+  },
+  "notes": [
+    "Concert marked as 'Past Performance' on concert page",
+    "Concert sold out",
+    "Pre-concert talks page lists this concert under 'New Zealand Herald Premier Series'",
+    "added explicitly; series not confirmed on page (model said None, markers [])"
+  ],
+  "source": {
+    "fetched_at": "2026-10-06T10:40:02+00:00",
+    "text_hash": "0543502de71acca2fc0878370f9f10604448c532f411da967584f218500f45df"
+  },
+  "history": [
+    {
+      "at": "2026-10-06T10:40:02+00:00",
+      "change": "created"
+    }
+  ],
+  "title_zh": "谢库演奏埃尔加"
+}

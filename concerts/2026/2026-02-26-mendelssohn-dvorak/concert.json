@@ -1,0 +1,60 @@
+{
+  "url": "https://aucklandphil.nz/concert/mendelssohn-dvorak/",
+  "title": "Mendelssohn & Dvořák",
+  "title_zh": "门德尔松与德沃夏克",
+  "series": "The New Zealand Herald Premier Series",
+  "performances": [
+    {
+      "date": "2026-02-26",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "venue_zh": "奥克兰市政厅大礼堂"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Giordano Bellincampi",
+      "role": "Conductor",
+      "name_zh": "乔尔达诺·贝林坎皮",
+      "role_zh": "指挥"
+    },
+    {
+      "name": "Andrea Lam",
+      "role": "Piano",
+      "name_zh": "安德里亚·林",
+      "role_zh": "钢琴"
+    }
+  ],
+  "program": [
+    {
+      "order": 1,
+      "composer": "Maria Grenfell",
+      "work": "Hinemoa",
+      "composer_zh": "玛丽亚·格伦费尔",
+      "work_zh": "希内莫阿",
+      "version": "as_listed"
+    },
+    {
+      "order": 2,
+      "composer": "Mendelssohn",
+      "work": "Piano Concerto No.1",
+      "composer_zh": "门德尔松",
+      "work_zh": "第一钢琴协奏曲",
+      "version": "as_listed"
+    },
+    {
+      "order": 3,
+      "composer": "Dvořák",
+      "work": "Symphony No.8",
+      "composer_zh": "德沃夏克",
+      "work_zh": "第八交响曲",
+      "version": "as_listed"
+    }
+  ],
+  "pre_concert_talk": {
+    "time": "18:45",
+    "venue": "Concert Chamber",
+    "venue_zh": "音乐厅"
+  },
+  "source_note": "Programme from the APO concert page."
+}

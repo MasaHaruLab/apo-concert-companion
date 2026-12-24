@@ -1,0 +1,709 @@
+{
+  "concert_id": "2027-02-18-mahler-4",
+  "files": {
+    "research.md": {
+      "source_sha256": "47c505f0924b0165df95431a3f345300d3e35dd0ad15a5ed12450405373e3ef7",
+      "blocks": [
+        {
+          "source_sha256": "6344caf04c3a99b47fb848f2a4720dbba817341c23a0bd377d1f2eeaf297b365",
+          "source": "## 1. 舒伯特《第三交响曲》 · Schubert — Symphony No.3",
+          "text": "## 1. Schubert — Symphony No. 3"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "5d6b74fbd93e2b5f57285cb12320cd941c0719f7b70dbcf50523feee79c0e009",
+          "source": "１８１５年的维也纳，一位十八岁的青年在父亲的学校里教书，同时继续向安东尼奥·萨列里（Antonio Salieri）学习作曲。他叫弗朗茨·舒伯特（Franz Schubert，１７９７—１８２８）。在这一年里，交响曲、弥撒、舞台音乐与一百多首歌曲不断从他笔下涌出。《第三交响曲》（Symphony No.3，D２００）就诞生在这股几乎没有停歇的创作洪流中。[1][2]",
+          "text": "In Vienna in 1815, an eighteen-year-old was teaching at his father’s school while continuing composition lessons with Antonio Salieri. His name was Franz Schubert (1797–1828). That year, symphonies, masses, stage music and more than a hundred songs poured from his pen. The Third Symphony, D200, was born amid this almost unceasing creative flood.[1][2]"
+        },
+        {
+          "source_sha256": "0e4b2c1899749d6bac8555b5d82fc5c642ec4bffeb1d12647cdcb892a034d8da",
+          "source": "舒伯特对乐队的认识来自亲身演奏。学生时代，他在维也纳城市寄宿学校（Stadtkonvikt）的乐队里演奏过中提琴和小提琴，从声部内部熟悉海顿（Joseph Haydn）、莫扎特（Wolfgang Amadeus Mozart）与贝多芬（Ludwig van Beethoven）的交响曲。听《第三交响曲》，可以听见这些前辈留下的语言，也能听见一个年轻人的旋律，开始用自己的方式说话。[1]",
+          "text": "Schubert’s knowledge of the orchestra came from playing in it. As a pupil, he played viola and violin in the orchestra of Vienna’s Stadtkonvikt, learning the symphonies of Joseph Haydn, Wolfgang Amadeus Mozart and Ludwig van Beethoven from inside the instrumental parts. The Third Symphony speaks their inherited language, while a young man’s melodies begin to speak in a voice of their own.[1]"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and compositional background"
+        },
+        {
+          "source_sha256": "d475ee1ba4d84c3712ce79be77bd5f7b3f87693c45847ede8d2331a5aee075e8",
+          "source": "１８１５年，维也纳会议正在重新安排拿破仑战争后的欧洲版图。宫廷、外交与政治秩序占据城市的公共舞台，舒伯特的音乐生活则围绕学校、家庭与朋友间的演奏展开。这部交响曲开始于５月２４日，完成于７月１９日；它的世界有明亮的空气、灵活的步伐，以及亲切而富于个性的木管声音。[1][3]",
+          "text": "In 1815, the Congress of Vienna was redrawing Europe after the Napoleonic Wars. Court life, diplomacy and political order occupied the city’s public stage, while Schubert’s musical life revolved around school, home and performances among friends. Begun on 24 May and completed on 19 July, the symphony inhabits a world of bright air, nimble steps and friendly, distinctive woodwind voices.[1][3]"
+        },
+        {
+          "source_sha256": "353dc1d2823630f20108955c94001c59054748de45d4b02d7ceb112594e56d4e",
+          "source": "作品沿用四乐章的古典布局，却已经悄悄调整了惯例。第二乐章采用轻巧的小快板，整部作品因而保持着一种向前流动的活力。舒伯特能够在熟悉的结构里，让旋律自由舒展，也让和声偶尔转进一条意想不到的小路。那些转弯短暂而自然，像谈话中忽然浮现的一点心事。[2][3]",
+          "text": "The work retains the Classical four-movement plan while quietly adjusting convention. Its light Allegretto second movement helps sustain a flowing vitality throughout. Within familiar structures, Schubert lets melodies stretch freely and harmonies occasionally turn down an unexpected path. These brief, natural turns resemble a private concern suddenly surfacing in conversation.[2][3]"
+        },
+        {
+          "source_sha256": "b03dff188a29fa69f46561509aa3a1717dcadcf088ed890602d83120325423d5",
+          "source": "这部作品在舒伯特生前没有公开演出。直到１８８１年２月１９日，伦敦水晶宫才迎来它的首次完整公开演出。那时，作曲家已经去世半个多世纪，十八岁时写下的青春声音，终于获得了更广阔的听众。[1]",
+          "text": "The work received no public performance during Schubert’s lifetime. Its first complete public performance finally took place at London’s Crystal Palace on 19 February 1881. The composer had been dead for over half a century before the youthful voice he set down at eighteen reached a wider audience.[1]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "d8565a1b97dbd5426ece800448e96caf1e3eda5338f66e6b57083154dda61d2b",
+          "source": "１８６７年秋天，两位英国人来到维也纳寻找舒伯特遗留下来的音乐：乔治·格罗夫（George Grove）与阿瑟·沙利文（Arthur Sullivan）。前者后来成为著名音乐辞典的创办者，后者日后以喜歌剧闻名。两人拜访与舒伯特家族有关的出版商，在遗稿中接触到多部尚未出版的交响曲，其中就有《第三交响曲》。[1]",
+          "text": "In autumn 1867, two Englishmen came to Vienna looking for the music Schubert had left behind: George Grove and Arthur Sullivan. One would found the famous musical dictionary; the other would become celebrated for comic opera. Visiting a publisher connected with the Schubert family, they encountered several unpublished symphonies among his manuscripts, including the Third.[1]"
+        },
+        {
+          "source_sha256": "b0884d5a7d6cf07de9158ea5494dcc79a3cd220b646dea5cae2b7724d2d55b4e",
+          "source": "可以想象这次相遇的震动：人们熟悉的是那位歌曲作曲家，以及《未完成交响曲》中的深沉声音；桌上这些早年的总谱，却展现出另一种舒伯特——敏捷、明朗，善于组织乐队，也乐于让音乐起舞。格罗夫随后推动这些作品进入英国的音乐会生活，使被搁置的青春重新发声。[1]",
+          "text": "Imagine the impact of that discovery. People knew the songwriter and the profound voice of the Unfinished Symphony; the early scores on the table revealed another Schubert—agile, bright, skilful in organising the orchestra, and happy to let the music dance. Grove subsequently helped bring these works into British concert life, allowing a youth long set aside to speak again.[1]"
+        },
+        {
+          "source_sha256": "0bde5ef6ece34e786b723fa9f4776e0ff2c9ac8c283ae1f687ec660fb2b73b3a",
+          "source": "早期交响曲曾长期被视作通向成熟作品的练习。它们的魅力，却恰恰藏在尚未被沉重经验压住的轻盈之中：旋律刚刚升起，就已经令人愿意跟着走；一个木管声部接过话头，整幅画面便换了光线。",
+          "text": "The early symphonies were long regarded as exercises on the way to maturity. Yet their charm lies precisely in their lightness, still unburdened by heavy experience: no sooner does a melody rise than we want to follow it; a woodwind voice takes up the conversation, and the light across the whole scene changes."
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### The music and how to listen"
+        },
+        {
+          "source_sha256": "8ba30c1d82fe1320224793eaa4299fa3f87cd40cc152e8cd866e5503c8b5167f",
+          "source": "第一乐章先以庄严慢板（Adagio maestoso）打开空间。弦乐与管乐之间有停顿、有回应，和声逐渐积蓄方向感。进入有活力的快板（Allegro con brio）后，单簧管唱出带附点节奏的第一主题，随后双簧管带来另一种轻巧语气。可以把它们听成两位谈兴正浓的人：性格不同，却都能让乐队围着自己的话题展开。[2]",
+          "text": "The first movement opens up space with an Adagio maestoso. Strings and winds pause and answer, and the harmony gradually gathers direction. In the Allegro con brio, the clarinet sings the dotted-rhythm first theme, before the oboe brings a different lightness of tone. Hear them as two engrossed conversationalists: distinct in character, yet each capable of making the orchestra develop its own subject.[2]"
+        },
+        {
+          "source_sha256": "b398554fd3de26122684b4e6acd55df6906d194ee6c30e307f4b3085d842db16",
+          "source": "这一乐章采用奏鸣曲式（sonata form）：主题亮相，进入变化与探索，再回到熟悉的地方。听觉上的乐趣在于认出那张熟悉的面孔，又察觉它回来的方式已有变化。慢引子里的材料也会重新出现，为全乐章留下细小而牢固的联系。[2][3]",
+          "text": "The movement follows sonata form: themes appear, enter a phase of change and exploration, then return to familiar ground. The pleasure is in recognising the familiar face while noticing how its manner of return has changed. Material from the slow introduction also reappears, leaving small but firm connections across the movement.[2][3]"
+        },
+        {
+          "source_sha256": "b01eea545ee6d685e30310db2c91c787bb69dca58a4e64f99c74697487924355",
+          "source": "第二乐章的小快板（Allegretto）像一次从容的散步。弦乐的旋律精巧而有分寸，中段单簧管的歌唱尤其亲切。留意旋律返回前那一点带着半音色彩的柔软：明亮的表面忽然有了深度，舒伯特后来作品中令人心动的温柔，在这里已经露出轮廓。[2]",
+          "text": "The second movement’s Allegretto resembles an unhurried walk. Its string melody is delicate and measured, and the clarinet’s singing in the middle section is especially intimate. Notice the soft, chromatic touch before the tune returns: the bright surface suddenly gains depth, already outlining the affecting tenderness of Schubert’s later music.[2]"
+        },
+        {
+          "source_sha256": "abbd95e2fcf70785ad28751e6fdd04ef9caab006a4e76aa5bf81e9260eb4509c",
+          "source": "第三乐章名为小步舞曲（Menuetto），速度却标示为活泼的（Vivace）。外段的重音带着结实的推力，中段（Trio）则让木管对话变得乡土而自在。听这两个部分的步态变化，会比只追旋律更有趣：一个迈步有力，一个像在熟悉的地方随意转身。[2][3]",
+          "text": "The third movement is called Menuetto but marked Vivace. The outer sections’ accents have a sturdy thrust, while the central Trio turns the woodwind exchanges rustic and relaxed. Following their changing gait can be more rewarding than following melody alone: one steps out firmly; the other turns casually in familiar surroundings.[2][3]"
+        },
+        {
+          "source_sha256": "7a1dc741f5b301faa47c3b8d7c86d8d4983730e268cb54ebdfad0be52946d0b7",
+          "source": "末乐章是急速的塔兰泰拉舞曲（tarantella）。六八拍把音符卷进连续的旋转，弦乐疾驰，强弱对比不断改变运动的重量。值得听的是它如何维持速度感：短小动机接连推动下一句，使终点逐渐成为身体也能感觉到的期待。[3]",
+          "text": "The finale is a rapid tarantella. Its 6/8 metre sweeps notes into continuous spinning, with racing strings and dynamic contrasts continually changing the motion’s weight. Listen to how it maintains the feeling of speed: successive short motifs propel each next phrase, making the approaching finish a physical anticipation.[3]"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "3b28b43e1b6fa258556d16b4fac69974777fd3bace9664c9afec04c0de27aae5",
+          "source": "２０２７年２月１８日，奥克兰爱乐乐团（Auckland Philharmonia）的 Classic Series 将以这部作品开场，指挥是乔尔达诺·贝林坎皮（Giordano Bellincampi）。他从丹麦皇家乐团的长号演奏员起步，１９９４年开始职业指挥生涯，自２０１６年担任奥克兰爱乐音乐总监。[4][5]",
+          "text": "The Auckland Philharmonia’s Classic Series concert on 18 February 2027 opens with this work under Giordano Bellincampi. He began as a trombonist in the Royal Danish Orchestra, started his professional conducting career in 1994, and has been the Auckland Philharmonia’s Music Director since 2016.[4][5]"
+        },
+        {
+          "source_sha256": "0e8d9f9fa94bf52187a9e9924c38c6c5baabc25c58eb497420826ab5587868d1",
+          "source": "把《第三交响曲》放在三首歌曲之前，很适合先认识舒伯特的声音：歌唱性已经流动在木管和弦乐之间。等女高音登场，这种歌唱便有了文字、有了人物。整场音乐会由此从青春的公共舞步，逐渐走进梦境、自然与内心。",
+          "text": "Placing the Third Symphony before three songs makes an apt introduction to Schubert’s voice: songfulness already flows between woodwind and strings. When the soprano appears, that singing acquires words and characters. The concert thus gradually moves from youth’s public dance steps into dreams, nature and the inner world."
+        },
+        {
+          "source_sha256": "3f590c629cb8f1d480329915edd59953493007150df2e5539cd78a122448c7e0",
+          "source": "## 2. 舒伯特《夜与梦》 · Schubert — Night and Dreams",
+          "text": "## 2. Schubert — Night and Dreams"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "a642fb37528ff83abd1109772265f5af38121ca0f3fbb4e4f59c34c3b64db3ef",
+          "source": "走到《夜与梦》（Nacht und Träume，D８２７），舒伯特已经从十八岁的交响曲青年，成长为一位善于用极少音符改变整个空间的歌曲作曲家。这首歌在１８２３年６月之前已有初稿，１８２５年出版。它的力量来自安静：伴奏持续流动，人声缓缓展开，几乎不需要提高音量，就能让人感到某种深切的渴望。[6][7]",
+          "text": "By Nacht und Träume (Night and Dreams), D827, Schubert had grown from the eighteen-year-old symphonist into a songwriter able to change an entire space with very few notes. A draft existed before June 1823, and the song was published in 1825. Its strength comes from quietness: the accompaniment flows steadily and the voice slowly unfolds, conveying a profound longing almost without raising its volume.[6][7]"
+        },
+        {
+          "source_sha256": "f661d5e4fe4a126d2193b152486dc9ec688289b77da9201b7e250f7d197bd9f1",
+          "source": "舒伯特的艺术歌曲（Lied）常让一个短小场景容纳完整的精神世界。在《夜与梦》里，这个场景只是夜色降临。人们安静下来，梦像月光一样进入胸中；当白昼重新出现，他们却请求夜与梦再回来。几分钟的音乐，便容纳了得到安慰、失去安慰，以及希望重获安慰的过程。[7][8]",
+          "text": "A Schubert Lied often gives a brief scene room for an entire spiritual world. In Nacht und Träume, the scene is simply nightfall. People grow quiet and dreams enter their hearts like moonlight; when daylight returns, they ask night and dreams to come back. A few minutes of music contain the experience of finding comfort, losing it, and hoping to regain it.[7][8]"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and compositional background"
+        },
+        {
+          "source_sha256": "d7c462d7603382aa44764f3a0fd1abaffce7fea1da6b738c2c8008e51a06ca6a",
+          "source": "歌词作者马特乌斯·冯·科林（Matthäus von Collin）属于舒伯特熟悉的文化圈。他是一位诗人、学者与富于修养的主人，舒伯特曾到他家中做客。科林也曾担任拿破仑之子赖希施塔特公爵的教师；在他的生活里，欧洲历史的余波与浪漫主义文学的思考相互交织。[7]",
+          "text": "The poet Matthäus von Collin belonged to Schubert’s familiar cultural circle. A poet, scholar and cultivated host, he welcomed Schubert into his home. He had also tutored Napoleon’s son, the Duke of Reichstadt; the aftershocks of European history intertwined with Romantic literary thought in his life.[7]"
+        },
+        {
+          "source_sha256": "d2d62670866db405450d68cb7675f8c76334f4424bbacf4e42bd0d2759b0ec4d",
+          "source": "诗中的夜有一种令人愿意亲近的神圣感。梦随夜色降下，人们倾听它，珍惜它。真正使人不安的时刻反而是天亮：日常世界恢复运转，梦中获得的完整与温柔开始散去。舒伯特把这份依恋写得十分克制，让最后的请求保留了祈祷般的姿态。[8]",
+          "text": "The poem’s night has an inviting sacredness. Dreams descend with the darkness; people listen and cherish them. Daybreak is the truly troubling moment: ordinary life resumes, and the wholeness and tenderness found in dreams begin to dissolve. Schubert sets this attachment with great restraint, preserving a prayer-like quality in the final plea.[8]"
+        },
+        {
+          "source_sha256": "b4a80bc2cca53975bff2a476d3e82ccf169eddf741fbca4d7a182da4627df460",
+          "source": "当晚演出的是马克斯·雷格（Max Reger，１８７３—１９１６）的管弦乐配器。雷格曾对交响音乐会中的一种安排感到不满：庞大的乐队演奏之后，歌者突然只能依靠钢琴在大音乐厅里传递细腻的歌曲。他因此为舒伯特的多首作品重新配置乐队，让它们在更大的空间里仍能保持完整的声响关系。[11]",
+          "text": "The concert uses the orchestration by Max Reger (1873–1916). Reger objected to a common arrangement in symphonic concerts: after a large orchestra had played, a singer was suddenly left with only a piano to communicate delicate songs in a vast hall. He therefore orchestrated several Schubert songs so their full relationships of sound could survive in larger spaces.[11]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "b91fead224e4051ad387d630493d95ae91ab00ee7019dd12fbd7e62cfac3a14f",
+          "source": "一个多世纪以后，萨缪尔·贝克特（Samuel Beckett）把这首歌带进了同名电视剧《夜与梦》。画面中的梦者低着头，头倚在双手上；音乐成为现实与梦境之间的桥梁。贝克特使用的是歌曲最后七小节，声音先以哼唱出现，再唱出对美好梦境归来的请求。[10]",
+          "text": "More than a century later, Samuel Beckett brought the song into his television play of the same name, Nacht und Träume. The dreamer in the picture bows his head and rests it on his hands; music bridges reality and dream. Beckett used the song’s final seven bars, first hummed, then sung as a plea for beautiful dreams to return.[10]"
+        },
+        {
+          "source_sha256": "e1fb01246b9bfbda4c6a9437f033dfd89009c60a31ab67d456c95bdd11cf43f7",
+          "source": "贝克特的世界常常极其贫乏：行动很少，语言很少，人仿佛被困在一种难以改变的存在里。舒伯特的这段音乐却为它打开了一个可以得到抚慰的地方。那份抚慰越短暂，归来的愿望就越迫切。[10]",
+          "text": "Beckett’s world is often extremely sparse: few actions, few words, and people seemingly trapped in an existence difficult to change. This fragment of Schubert opens a place of consolation within it. The more fleeting that comfort, the more urgent the wish for its return.[10]"
+        },
+        {
+          "source_sha256": "8ee19dae15fd6d23f277f386ba7ba50d66468ced53b8e0da5a64f121ad5a547d",
+          "source": "这也解释了《夜与梦》为什么能够跨越时代。它所触及的是一种非常具体的经验：醒来的时候，人还记得梦里曾经拥有的温暖，却已经无法伸手留住。音乐让这种失落有了声音，而且始终轻轻地说。",
+          "text": "This also explains the song’s reach across time. It touches a very particular experience: on waking, we remember the warmth we possessed in a dream but can no longer reach out and hold it. Music gives that loss a voice, always speaking softly."
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### The music and how to listen"
+        },
+        {
+          "source_sha256": "20cf54f674cb6caedaeffacac1d8e778c3d984e3e72fe6eaa39f7eeec8a4a15c",
+          "source": "先听歌声出现以前的织体。钢琴原作以缓慢、均匀的十六分音符铺出连续背景；它们像平稳的呼吸，使时间变得柔软。人声进入后，旋律展开得很长，伴奏仍维持自己的流动。两者之间的关系尤其重要：旋律可以伸向远处，因为下面始终有人托着。[7]",
+          "text": "First hear the texture before the voice enters. In the piano original, slow, even semiquavers lay down a continuous background, like steady breathing that softens time. Once the voice enters, the melody stretches into long lines while the accompaniment maintains its flow. Their relationship matters especially: the melody can reach into the distance because something is always supporting it below.[7]"
+        },
+        {
+          "source_sha256": "2e0f97abec0b475aa5c5c4a0541269fc915591c3d7aaa32d47adf5bd5336fe2d",
+          "source": "雷格为这首歌使用的乐队包括长笛、单簧管、三支圆号、定音鼓与弦乐。这样的组合提供了柔和木管、温暖铜管与弦乐之间丰富的层次。听管弦乐版本时，可以留意同一个和声怎样同时具有不同的质地，怎样让一条朴素的旋律仿佛处在更深的空气之中。[9]",
+          "text": "Reger’s orchestra for this song comprises flute, clarinet, three horns, timpani and strings. The combination provides rich layers of gentle woodwind, warm brass and strings. In the orchestral version, listen to the different textures within the same harmony, and how they seem to place a simple tune in deeper air.[9]"
+        },
+        {
+          "source_sha256": "5b254923464e5e31ff95c471dc5d46606c5dad017a250732aef7884472e32a0b",
+          "source": "中段唱到人们欣喜地倾听梦境时，和声悄悄走向一个较远的大调区域。舒伯特原作从Ｂ大调转到Ｇ大调，距离虽远，声音却异常柔软。这个转调使梦境显得更深、更亲密，像原本映在窗外的月光，终于照进了房间内部。[8]",
+          "text": "In the middle, as the words describe people listening joyfully to dreams, the harmony quietly moves to a more distant major-key region. Schubert’s original moves from B major to G major: distant keys, yet an exceptionally tender sound. The modulation makes the dream deeper and more intimate, as though moonlight once reflected beyond the window has finally entered the room.[8]"
+        },
+        {
+          "source_sha256": "61a5ffdae49f4ef3b857ab0833e9154651699aae556ed5b55c2a847307645c21",
+          "source": "随后，歌词提到白昼醒来，和声中出现一瞬刺痛。它没有扩展成戏剧性的爆发，却足以改变前面那片宁静的意义：我们开始意识到，宁静也会失去。最后对夜与梦的呼唤，因而带着挽留的重量。[7]",
+          "text": "The words then mention the awakening day, and a momentary pang enters the harmony. It never becomes a dramatic outburst, yet changes the meaning of the preceding peace: we begin to realise that peace can be lost. The final invocation of night and dreams thus carries the weight of wanting to hold on.[7]"
+        },
+        {
+          "source_sha256": "ed3a1f23eaa4417f28bb379e9db3dca4b002e89ae4eee84c21b345ba0bb1b5b2",
+          "source": "对歌者而言，真正困难的是保持长线条里的生命。连贯歌唱（legato）需要让每个字仍然清楚，同时让气息穿过整句话。可以听声音怎样在轻柔中保有核心，怎样把“归来”的愿望唱得愈来愈近，却始终没有破坏这首歌的安静。",
+          "text": "For the singer, the real difficulty is keeping the long line alive. Legato singing must keep each word clear while carrying breath through the whole sentence. Listen to how the quiet sound retains its core, bringing the wish for a “return” ever closer without breaking the song’s stillness."
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "f3a4c701e2cd1b41a0681e09ae113b8f1afaae54b437f71fffeaf7baa586176f",
+          "source": "路易丝·麦克莱兰·雅各布森（Louise McClelland Jacobsen）将在这场音乐会中演唱三首舒伯特歌曲与马勒交响曲的终乐章。她的演出经历涵盖歌剧、歌曲与室内乐，也包括莫扎特《魔笛》（Die Zauberflöte）中的帕米娜等角色。[4][31]",
+          "text": "Louise McClelland Jacobsen sings the three Schubert songs and the finale of Mahler’s symphony in this concert. Her experience encompasses opera, song and chamber music, including roles such as Pamina in Mozart’s Die Zauberflöte.[4][31]"
+        },
+        {
+          "source_sha256": "4bdf2fec9d9cc64236dfa514d616cb370915812c08d367d15c8ddae0e56ee207",
+          "source": "《夜与梦》让她先以最内敛的方式进入节目。前一首交响曲的流动仍留在耳边，整个大厅却开始向一条人声旋律集中。它也提前提出了马勒《第四交响曲》将继续追问的问题：音乐能够把我们带到怎样一个更温柔的世界？",
+          "text": "Nacht und Träume introduces her to the programme in the most inward manner. The preceding symphony’s flow still lingers in the ear, while the whole hall begins to focus on one vocal melody. It also anticipates a question Mahler’s Fourth will pursue: to what gentler world can music take us?"
+        },
+        {
+          "source_sha256": "4c2c89864d6d014e1f0efdbaffeec66b3bda49e29201039c7d5a5a1d4eac7539",
+          "source": "## 3. 舒伯特《鳟鱼》 · Schubert — The Trout",
+          "text": "## 3. Schubert — The Trout"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "ef2950be4ff75ee60cc26d69aca46b88f7feeba82bfccb5fc74e5f81da248cfb",
+          "source": "《鳟鱼》（Die Forelle，D５５０）写于１８１７年，舒伯特刚满二十岁。这一年的他正在建立一种更独立的艺术生活：朋友弗朗茨·冯·朔贝尔（Franz von Schober）为他提供过住处，诗人朋友不断带来新的文学刺激，歌唱家约翰·米夏埃尔·福格尔（Johann Michael Vogl）也进入了他的生活，逐渐成为歌曲的重要传播者。[12]",
+          "text": "Schubert wrote Die Forelle (The Trout), D550, in 1817, just after turning twenty. He was developing a more independent artistic life: his friend Franz von Schober had provided accommodation, poet friends kept bringing fresh literary stimuli, and the singer Johann Michael Vogl entered his life, gradually becoming an important advocate for the songs.[12]"
+        },
+        {
+          "source_sha256": "148890ca82639472bfdf81d1f771cd357fedd6b70f116d51acd7aa42db8d737c",
+          "source": "舒伯特能够为同一年写下的不同歌曲找到截然不同的声音。《鳟鱼》的入口尤其容易亲近：旋律明快，伴奏闪烁，仿佛一眼就能看见溪水。但这首歌的戏剧，正藏在我们刚刚接受的快乐之中。一条鱼能自由游动多久，一个旁观者对眼前世界的信任又能维持多久，音乐很快会给出答案。[13][32]",
+          "text": "Schubert could find strikingly different sounds for songs written in the same year. Die Forelle is especially approachable: a bright melody and sparkling accompaniment seem to show us the stream at a glance. Yet its drama lies within the happiness we have just accepted. How long can a fish swim freely, and how long can an observer trust the world before them? The music soon answers.[13][32]"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and compositional background"
+        },
+        {
+          "source_sha256": "de4130ace27a4cc0468031c38d7b485e4885aa601325150fa3bc578f3ef917dc",
+          "source": "歌词来自克里斯蒂安·弗里德里希·丹尼尔·舒巴特（Christian Friedrich Daniel Schubart）。故事起初非常简单：鳟鱼在清澈溪流中迅速游动，岸上的人欣喜地看着；钓鱼者也在看，却始终无法得手。观察者相信，只要溪水清澈，鱼就能避开危险。[13]",
+          "text": "The text is by Christian Friedrich Daniel Schubart. At first the story is simple: a trout darts through a clear stream, watched with delight from the bank; a fisherman watches too, but cannot catch it. The observer believes that as long as the water stays clear, the fish can evade danger.[13]"
+        },
+        {
+          "source_sha256": "00790e3b49fc911a97cb4cd2a5fe83283b955f0c537d0b5c4fee820932774712",
+          "source": "转折发生在钓鱼者失去耐心之后。他把水搅浑，鳟鱼很快上钩。旁观者看见的是一个被欺骗的生命，先前的闲适因此转成愤慨。诗中原有一节直接告诫年轻女子提防诱惑，舒伯特没有为它谱曲，使歌曲停留在鱼、钓鱼者与目击者之间，也让寓意保持开放。[13][32]",
+          "text": "The turn comes when the fisherman loses patience. He muddies the water, and the trout is soon hooked. The observer sees a life deceived, and leisure turns to indignation. Schubert omitted a stanza directly warning young women against temptation, keeping the song among fish, fisherman and witness while leaving its meaning open.[13][32]"
+        },
+        {
+          "source_sha256": "6b6b2a91f4bdc8c2417862b46df621eeeeb28ca55ef37eb65ce9705d54c0fa37",
+          "source": "当晚使用的是本杰明·布里顿（Benjamin Britten，１９１３—１９７６）１９４２年的配器。布里顿与男高音彼得·皮尔斯（Peter Pears）长期合作演唱舒伯特，他对这些歌曲的理解来自作曲家的耳朵，也来自钢琴伴奏者与歌者之间细密的交流。[14][16]",
+          "text": "The concert uses Benjamin Britten’s (1913–1976) orchestration of 1942. Britten’s long partnership performing Schubert with tenor Peter Pears informed his understanding through both a composer’s ear and the fine communication between pianist and singer.[14][16]"
+        },
+        {
+          "source_sha256": "ee3011aeb68ddbbf697ce3747fe8e7f4ebc76a73f29634654fc19929d13c1257",
+          "source": "这份改编最初采用英语译词，后来出版的乐谱也纳入了德语原词。小小一首歌曲因而跨过了语言与时代：舒伯特创造的运动和戏剧，进入了另一位歌曲大师的听觉世界。[15]",
+          "text": "The arrangement initially used an English translation; the published score later also included the original German. This small song thus crosses languages and eras: Schubert’s movement and drama enter another master songwriter’s world of hearing.[15]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "a6c910fb31943a1a750a91ccbb36cd498c403ef86e6fc35b2a9fba8d8bd8b068",
+          "source": "《鳟鱼》很快获得了独立于歌曲本身的新生命。１８１９年，舒伯特在施泰尔（Steyr）结识富有的业余大提琴家西尔维斯特·保姆加特纳（Sylvester Paumgartner）。保姆加特纳请他创作一部室内乐作品，并希望使用《鳟鱼》作为变奏主题。于是，这条溪流游进了著名的《鳟鱼五重奏》（Trout Quintet，D６６７）第四乐章。[17]",
+          "text": "Die Forelle soon acquired a life beyond the song itself. In 1819, Schubert met the wealthy amateur cellist Sylvester Paumgartner in Steyr. Paumgartner commissioned a chamber work and asked for Die Forelle as a variation theme. The stream thus swam into the fourth movement of the famous Trout Quintet, D667.[17]"
+        },
+        {
+          "source_sha256": "b7be52d3c579b746d13fd3b4cd2cf3e56a2b90bdfb6b4ee8f3997db3ffb0fe9a",
+          "source": "歌曲里的文字会带我们走向鱼被捕获的结局；在五重奏里，同一条旋律则由不同乐器接过，成为朋友之间共享的音乐。熟悉旋律的听众，因而可以在当晚重新听见它第一次拥有的故事：那份轻快里，原来一直有人在观看，也一直有人准备下手。",
+          "text": "The song’s words lead us to the fish’s capture; in the quintet, different instruments take up the same melody as music shared among friends. Listeners who know the tune can rediscover its original story in this concert: within that lightness, someone was always watching and someone was always preparing to strike."
+        },
+        {
+          "source_sha256": "2dc9b86b07cdf993d5d39a7b69c6b58c6f319cf8bb896c312713bb5604d676d9",
+          "source": "布里顿与皮尔斯留下的舒伯特乐谱，也呈现了另一种亲密关系。皮尔斯收到的一册《冬之旅》（Winterreise）生日礼物，后来满是布里顿的钢琴演奏标记；皮尔斯自己的另一册则因长年使用而需要修补。这些磨损与笔迹，使“喜爱舒伯特”变得十分具体：反复排练、不断揣摩，一个字与下一句之间的距离，都值得重新决定。[16]",
+          "text": "The Schubert scores left by Britten and Pears reveal another intimacy. A copy of Winterreise given to Pears as a birthday present became covered in Britten’s piano markings; another of Pears’s own copies needed repairs after years of use. Such wear and handwriting make “loving Schubert” concrete: repeated rehearsals, continual reflection, and the distance between one word and the next phrase all merit fresh decisions.[16]"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### The music and how to listen"
+        },
+        {
+          "source_sha256": "6283c7c047c8c02cfbfb0a5ef09dc73be24e5ee4fe3b1d0f297f7a99d818294c",
+          "source": "布里顿只使用两支单簧管与弦乐。这种小编制使伴奏的活动清楚可辨，也给歌声留下宽裕空间。可以听单簧管的灵巧与弦乐的柔软如何为水中的运动着色：清澈、轻盈，带着随时可以改变方向的弹性。[14][32]",
+          "text": "Britten uses only two clarinets and strings. These small forces make the accompaniment’s activity clearly audible and leave ample space for the voice. Hear how clarinet agility and string softness colour the movement in the water: clear, light and supple enough to change direction at any instant.[14][32]"
+        },
+        {
+          "source_sha256": "0a1235dc9681534e1f04fae7c6cb37889433e1b69349260734be66698ad36c71",
+          "source": "前两节歌词使用基本相同的音乐，这是分节歌（strophic song）的逻辑。第一节介绍自由游动的鳟鱼，第二节出现钓鱼者；旋律仍然熟悉，危险却已经进入画面。听众知道了更多事情，音乐的轻快于是也多了一层紧张。[32]",
+          "text": "The first two stanzas use essentially the same music, following the logic of strophic song. The first introduces the freely swimming trout; the second brings the fisherman. The melody remains familiar, but danger has entered the picture. With the listener now knowing more, the musical lightness acquires a layer of tension.[32]"
+        },
+        {
+          "source_sha256": "10e79882baaccb8bd182112f055abce0dd74d76753228f01cf8ca60302fca637",
+          "source": "第三节开始后，原有模式被打破。唱到溪水被搅浑，伴奏的和声与音型变得不安；水的透明度仿佛在声音中改变。随后，钓竿抽动与鱼的挣扎使歌唱更接近即时叙述，原本从容的旁观者突然被事件卷了进去。[13]",
+          "text": "The third stanza breaks the established pattern. As the stream is muddied, the harmony and accompaniment figures grow restless, as though the water’s transparency changes in sound. Then the twitching rod and struggling fish bring the singing closer to immediate narration, suddenly drawing the previously relaxed observer into events.[13]"
+        },
+        {
+          "source_sha256": "d136d6dc021cecc35be255d94ac682a6bcddab8bc4246c1a0dd054a94a4fb70a",
+          "source": "最后值得留意的是快乐音型的余韵。鱼的命运已经改变，溪流的声音却还能继续流动。听起来熟悉的轻快，此刻带着痛楚：自然仍旧美丽，发生过的伤害却无法取消。[11]",
+          "text": "Finally, notice the afterlife of the happy figure. The fish’s fate has changed, yet the stream’s sounds keep flowing. Familiar lightness now carries pain: nature remains beautiful, but the harm cannot be undone.[11]"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "bb3f4e82294c9fa14ab172725715827d06f79f1296141eca5fd6e18761f72584",
+          "source": "《鳟鱼》接在《夜与梦》之后，立即改变了呼吸与光线。前一首让人向内沉静，这一首让目光追着水中的生命移动；女高音也从长线条的祈愿，转向清晰而敏捷的讲述。[4]",
+          "text": "Following Nacht und Träume, Die Forelle immediately changes the breathing and the light. The earlier song draws us inward into stillness; this one makes our eyes follow a living thing in the water. The soprano moves from a long-lined prayer to clear, agile storytelling.[4]"
+        },
+        {
+          "source_sha256": "16a254655805c8ee8e724746241374bd8f459aebbf314b89c96c4b4d1bcd9def",
+          "source": "这个故事还会在马勒终乐章里获得奇妙回声。天堂的歌谣同样谈到食物、鱼与捕捞，快乐的叙述中也会出现无辜生命的命运。《鳟鱼》让我们提前熟悉一种听法：在悦耳的表面之下，继续听清故事究竟发生了什么。[29]",
+          "text": "The story also finds a curious echo in Mahler’s finale. Heaven’s song likewise mentions food, fish and fishing; the fate of innocent lives enters its happy narrative too. Die Forelle prepares a way of listening: beneath a pleasing surface, continue attending to what actually happens in the story.[29]"
+        },
+        {
+          "source_sha256": "b040943b8854c826c89034b07465ef6c3ca716597d230135f1b74cbf22985576",
+          "source": "## 4. 舒伯特《纺车旁的格蕾琴》 · Schubert — Gretchen at the Spinning Wheel",
+          "text": "## 4. Schubert — Gretchen at the Spinning Wheel"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "83cc31193ad2d565d67fe6ff02ebf7456c292ed320dcc4809562ccec3d079073",
+          "source": "１８１４年１０月１９日，十七岁的舒伯特写下《纺车旁的格蕾琴》（Gretchen am Spinnrade，D１１８）。这是他第一次为约翰·沃尔夫冈·冯·歌德（Johann Wolfgang von Goethe）的诗句谱曲，也是他早期歌曲中一次惊人的成熟。一个仍在父亲学校里工作的青年，已经能够把另一个人的欲望、焦虑与身体感受，写成令人难以抽身的音乐。[18][20]",
+          "text": "On 19 October 1814, seventeen-year-old Schubert wrote Gretchen am Spinnrade (Gretchen at the Spinning Wheel), D118. His first setting of Johann Wolfgang von Goethe’s verse, it displays astonishing early maturity. A young man still working at his father’s school could already turn another person’s desire, anxiety and physical sensations into music from which it is hard to pull away.[18][20]"
+        },
+        {
+          "source_sha256": "e66524a7f4c44df3e3c0d4b3af18dd988dcc9c73f9d5c927c4c41a4101c7ad09",
+          "source": "在这里，人声与伴奏共同构成一个完整人物。歌者说出格蕾琴的思绪，反复旋转的音型则让思绪具有持续的力量：她可以换一个念头，可以忆起一幅新的画面，却始终绕着同一个人转。[19]",
+          "text": "Here voice and accompaniment together create a whole person. The singer voices Gretchen’s thoughts, while the circling figure gives those thoughts sustained force. She can change her thought or recall a new image, yet keeps revolving around the same person.[19]"
+        },
+        {
+          "source_sha256": "3bb12c3d8e0e6f4d347c875ab5e9cc29210008b58aa0f4fce7fc759848bf58d0",
+          "source": "舒伯特后来创作了六百多首歌曲，这首作品很早就展现出他的核心能力——把诗中的一个情境转化为音乐自身的运动，使听众直接进入人物的时间。[20]",
+          "text": "Schubert would write over six hundred songs. This early work already shows his central gift: turning a poetic situation into the music’s own motion, drawing listeners directly into a character’s experience of time.[20]"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and compositional background"
+        },
+        {
+          "source_sha256": "8df307f7cbf73607dceb00ab0c024303d30db1d7165668ed6c2db9c464835047",
+          "source": "歌词取自歌德《浮士德》（Faust）第一部。格蕾琴独自坐在纺车旁，想念浮士德。她的安宁已经失去，周围世界都因这个人的缺席而改变；随后，她开始回想他的步态、神情、声音，以及那个吻。[18][20]",
+          "text": "The words come from Part One of Goethe’s Faust. Gretchen sits alone at her spinning wheel, thinking of Faust. Her peace has gone; his absence changes the whole world around her. She then recalls his walk, expression, voice and that kiss.[18][20]"
+        },
+        {
+          "source_sha256": "5806e48d0279f4a385a13a355052e3fef0899fa1d0f9dc5fda013e9f25435225",
+          "source": "纺织是她熟悉的日常劳动，渴望却使劳动的节奏变成内心的循环。舒伯特抓住这个联系，让反复的伴奏贯穿歌曲。歌声从低处出发，短句之间留着呼吸，感情则不断累积，直到日常动作再也无法容纳它。[19]",
+          "text": "Spinning is familiar daily labour, but longing turns its rhythm into an inner cycle. Schubert grasps this connection, sustaining the repetitive accompaniment through the song. The voice starts low, leaving breaths between short phrases, while emotion accumulates until ordinary action can no longer contain it.[19]"
+        },
+        {
+          "source_sha256": "cdf77a960452c3a9daafd5ef17909551c7d984d6c605fb3e44997ea219745f95",
+          "source": "作品于１８２１年以作品第二号出版，并成为舒伯特生前传播较广的歌曲之一。它的吸引力来自一种非常近的戏剧：听众只需要面对一个声音，就能感到人物在眼前经历变化。[18][19]",
+          "text": "Published in 1821 as Op. 2, it became one of the more widely circulated songs during Schubert’s lifetime. Its appeal lies in a drama at very close quarters: facing just one voice, listeners feel a person changing before their eyes.[18][19]"
+        },
+        {
+          "source_sha256": "e4767456ea1f8b3cf7579cf0e3fb9b8f94b2bed5e12edef034bb53820b40bebb",
+          "source": "当晚听到的是雷格的管弦乐配器。１９１３年４月，雷格在致出版商的信中已经列出计划，希望下一年度处理《纺车旁的格蕾琴》等歌曲。他还提出要从容完成这些工作，每年出版的数量不必太多。这份安排显示出，他把配器视为需要细想、细听的创作劳动。[21]",
+          "text": "This concert uses Reger’s orchestration. In an April 1913 letter to his publisher, he had already outlined plans to orchestrate Gretchen am Spinnrade and other songs the following year. He also proposed allowing time for the work, without publishing too many each year. The plan shows that he considered orchestration a creative labour requiring careful thought and listening.[21]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "99617b17c5f847b5710c638e649d9ba19d63cb17146efa63873e0e6bf9455735",
+          "source": "这首歌诞生前一天，维也纳的普拉特公园（Prater）举行了盛大的公开庆典，纪念莱比锡战役及拿破仑的失败。城市用集会、仪式与庆祝表达共同情绪；翌日，舒伯特却把音乐的全部注意力集中到一个独处的少女身上。[18]",
+          "text": "The day before the song was written, Vienna’s Prater hosted a grand public celebration commemorating the Battle of Leipzig and Napoleon’s defeat. Gatherings, ceremonies and festivities expressed the city’s collective emotion; the next day, Schubert focused music’s entire attention on one solitary girl.[18]"
+        },
+        {
+          "source_sha256": "fdf65d892dd0fa6602b9bcb7c24a8a29b9fa645b2259d0679d985d4316540325",
+          "source": "这两个相邻的日子，像一部纪录片里的远景与近景：远景是欧洲的大事件，近景是一间房、一架纺车，以及无法摆脱的思念。舒伯特给近景的力量足够大，使这个少女的感情也成为值得我们认真倾听的世界。",
+          "text": "The adjacent days resemble a documentary’s long shot and close-up: European events in the distance; a room, spinning wheel and inescapable longing up close. Schubert gives the close-up enough power to make this girl’s feelings a world deserving our serious attention."
+        },
+        {
+          "source_sha256": "6b00851f9ddc079f427612cfd7c9383b6807c104b5f24b3a0116258b6ecd3832",
+          "source": "而那个著名的吻，使这种力量忽然变得可听见。音乐此前一直旋转，格蕾琴一层层回忆所爱的人；到吻的记忆出现，运动骤然中断。日常时间像被拉开一道缺口，她重新活在相遇的那一瞬间。[20]",
+          "text": "The famous kiss makes that power suddenly audible. The music has kept turning as Gretchen recalls her beloved layer by layer; when the remembered kiss appears, motion abruptly stops. A gap seems to open in ordinary time, and she relives the instant of their encounter.[20]"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### The music and how to listen"
+        },
+        {
+          "source_sha256": "2bb393431db45a2ef977427dc868a6ac2436ca3703df0a0b252da9ac84e9ecf8",
+          "source": "先认出两个同时运行的层次。钢琴原作右手的快速音型不断回旋，左手维持规律的节奏；这种组织让纺车有了音乐中的形象，也使执念有了可以持续推动的动力。雷格把这些关系展开到乐队之后，仍应留意旋转的背景与歌唱之间怎样相互牵引。[19]",
+          "text": "First identify two simultaneous layers. In the piano original, the right hand’s fast figures continually circle while the left keeps a regular rhythm. This organisation gives the spinning wheel a musical image and obsession a continuing source of propulsion. When Reger spreads these relationships across the orchestra, keep hearing how circling background and singing pull upon one another.[19]"
+        },
+        {
+          "source_sha256": "af3e15c705fb086338856bcb0944f151a611300b3b544c580ef5f3037c6b335b",
+          "source": "雷格使用长笛、双簧管、两支单簧管、巴松管、两支圆号、定音鼓与弦乐。乐队增加了音色的层次，使一句回忆可以在更丰富的背景中改变重量。尤其值得听的是织体的紧张程度：人物越陷越深，持续运动的声音也越难以轻轻放下。[22]",
+          "text": "Reger uses flute, oboe, two clarinets, bassoon, two horns, timpani and strings. The orchestra adds layers of timbre, letting a remembered phrase change weight against a richer background. Listen especially to the tension of the texture: the deeper she becomes immersed, the harder it is for the continuously moving sound to be lightly set aside.[22]"
+        },
+        {
+          "source_sha256": "13f9e641cec907390f4f9273bff1b0353e89af68f602a6178f9c316e350d76a4",
+          "source": "开头反复出现的“我的安宁已失去”，是全曲的重要归返点。每次回到它，前面已经发生的情绪都被带了回来。相同的句子因此积累着不同重量，像一个人反复说同一句话，却一次比一次更清楚自己为何无法平静。[19]",
+          "text": "The recurring opening words, “My peace is gone”, are a major point of return. Each recurrence brings back the feelings already experienced. The same sentence thus accumulates different weight, like someone repeating the same words while understanding ever more clearly why she cannot be calm.[19]"
+        },
+        {
+          "source_sha256": "c3907c265befd730426e0ef28c24f6ddea86437fca721fd8868f454aa08ad84d",
+          "source": "第一处大高峰是“他的吻”。高音之后，音乐突然停住，再以迟疑的方式重新启动。请把注意力留在这个重新启动的过程：纺车恢复转动，格蕾琴也被带回眼前的生活，记忆却仍然支配着她。[20]",
+          "text": "The first great climax is “his kiss”. After the high note, the music suddenly stops, then hesitantly starts again. Keep your attention on that restarting: the wheel resumes turning and Gretchen returns to present life, yet memory still controls her.[20]"
+        },
+        {
+          "source_sha256": "6952f343f01a956be4b792e2b4752fe59b54870da3652764479aac79a7582452",
+          "source": "全曲随后还有第二次、更高而更持久的攀升。她想象拥抱他、亲吻他，感情再次越过前面的边界。结尾终于安静下来，舒伯特却让她只唱出开头叠句的一部分。音乐收束了，那句未完成的话仍悬着；人物的渴望继续存在于我们刚刚听见的旋转之中。[19]",
+          "text": "A second, higher and more sustained ascent follows. She imagines embracing and kissing him, and feeling again exceeds its earlier bounds. The ending finally grows quiet, but Schubert gives her only part of the opening refrain. The music closes while the unfinished sentence hangs in the air; her desire continues within the circling motion we have just heard.[19]"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "6de695e2112d10aa2d8e958cf2372585ae278be186dda1ced7aee03ed6f914c2",
+          "source": "这是三首舒伯特歌曲中戏剧张力最强的一首。麦克莱兰·雅各布森的歌剧经历，让“人物如何在一句话里改变”成为她熟悉的工作；这首歌则把全部变化浓缩到几分钟内，要求叙述、歌唱与身体冲动彼此连贯。[31]",
+          "text": "This is the most dramatically tense of the three Schubert songs. McClelland Jacobsen’s operatic experience makes a character’s change within a single phrase familiar work for her. This song compresses all its changes into a few minutes, demanding continuity among narration, singing and bodily impulse.[31]"
+        },
+        {
+          "source_sha256": "9bc462b26fd5b22d7fa876f3a9d4e64ec14cb4cad50c1e8857939fa9066e289a",
+          "source": "《夜与梦》向夜色祈愿，《鳟鱼》观察外部世界，《纺车旁的格蕾琴》终于把我们带到一个人的意识内部。走过这三个尺度，再进入马勒的交响世界，听众已经学会留意：持续的音型会怎样控制时间，一段动人的旋律又会怎样藏住不安。",
+          "text": "Nacht und Träume prays to the night; Die Forelle observes the external world; Gretchen am Spinnrade finally takes us inside a person’s consciousness. Having passed through these three scales before entering Mahler’s symphonic world, we have learned to notice how repeated figures control time and how a moving melody can conceal unease."
+        },
+        {
+          "source_sha256": "4a8927228ef742e54f2fa4cbfd54c236425e1c93d064c65b89e47d039aaaedea",
+          "source": "## 5. 马勒《第四交响曲》 · Mahler — Symphony No.4",
+          "text": "## 5. Mahler — Symphony No. 4"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "ed430ddb54020cf6f4f8dfdfd7d98fa24244d2c35be661fc301e95528a3817d0",
+          "source": "古斯塔夫·马勒（Gustav Mahler，１８６０—１９１１）写《第四交响曲》（Symphony No.4）时，已经站在指挥事业的重要位置。１８９７年，他成为维也纳宫廷歌剧院（Vienna Court Opera）的总监，推动舞台与音乐演出的改革；作曲则常常需要在繁忙的演出季之外，寻找可以专心工作的空间。[23][24]",
+          "text": "When writing his Fourth Symphony, Gustav Mahler (1860–1911) already held a major conducting position. In 1897 he became director of the Vienna Court Opera, reforming its staging and musical performances. Composition often required finding room for concentrated work outside the busy performing season.[23][24]"
+        },
+        {
+          "source_sha256": "a3642062f5d33f4e4d9e4a97a4b76f427f6bbd91154336d06daebcbbf227ad1e",
+          "source": "１８９９至１９００年的两个夏天，是《第四交响曲》形成的关键时期。相较此前两部庞大的交响曲，它恢复了四乐章布局，也缩减了乐队规模。音乐因此更容易显露细部：一个木管声音、一根独奏小提琴的线条，甚至一阵铃声，都能改变整个世界的表情。[24][28]",
+          "text": "The summers of 1899 and 1900 were crucial to the Fourth Symphony’s formation. Compared with its two immense predecessors, it returns to a four-movement plan and reduces orchestral forces. Detail becomes more exposed: a woodwind voice, a solo violin line or even a jingle of bells can change the expression of the entire world.[24][28]"
+        },
+        {
+          "source_sha256": "e6a9dceecd71ee3b9e002eee2249a948c9cd1a9bd5bca016dc82bdd0ddfdd326",
+          "source": "作品里有孩子般的清澈，也有成人才能感到的陌生。马勒曾向朋友娜塔莉·鲍尔－莱希纳（Natalie Bauer-Lechner）谈到，这种快乐来自一个我们不熟悉的更高世界，其中同时存在令人惊惧的东西。[24]",
+          "text": "The work contains a childlike clarity alongside a strangeness felt by adults. Mahler told his friend Natalie Bauer-Lechner that this happiness comes from an unfamiliar higher world, where frightening things exist too.[24]"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and compositional background"
+        },
+        {
+          "source_sha256": "54d33e52b92555d2d20c2819c94f77cf1da9cf6c7d4a07312212f0b65b4bf372",
+          "source": "全曲最早诞生的音乐，其实是最后那首歌。１８９２年，马勒为《少年魔角》（Des Knaben Wunderhorn）中的诗写下《天国的生活》（Das himmlische Leben）。这是一幅由孩子讲述的天堂图景：可以跳舞，可以歌唱，食物丰盛，圣徒也参与日常生活。[27]",
+          "text": "The first music composed for the symphony was, in fact, its final song. In 1892, Mahler set a poem from Des Knaben Wunderhorn as Das himmlische Leben (Heavenly Life). It presents heaven through a child’s eyes: dancing, singing, abundant food, and saints participating in daily life.[27]"
+        },
+        {
+          "source_sha256": "c3763be4cf30f11f6f450816743dbcab51569d4c9cc04d855d419e19a89bb5f4",
+          "source": "马勒曾考虑用它结束《第三交响曲》，后来把它留给《第四交响曲》。前三个乐章因此围绕一首已经存在的歌曲逐渐长成，听众先经历漫长的器乐旅程，最后才听见把许多线索连接起来的文字。[27][28]",
+          "text": "Mahler considered using it to end the Third Symphony, then saved it for the Fourth. The first three movements thus gradually grew around an existing song. Listeners undergo a long instrumental journey before finally hearing the words that connect many of its threads.[27][28]"
+        },
+        {
+          "source_sha256": "6a1ecfe4e35408af212f713bec6492c630e2e5afa04fd92b862b4440b6676167",
+          "source": "１９０１年１１月２５日，马勒在慕尼黑亲自指挥首演，演出并没有获得普遍欢迎。作品刻意朴素的语气，使一些听众感到被戏弄；他们面对的是一部不断改变表情的音乐，却还没有找到跟随它的方法。[25][27]",
+          "text": "Mahler conducted the premiere himself in Munich on 25 November 1901, but it was not universally welcomed. Some listeners felt mocked by the deliberately simple tone. They faced music that kept changing expression without yet having found a way to follow it.[25][27]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "c5aae1c34d2220d43eb55a9105abf7ff077192a8b0be36addf6273ebe8796ea2",
+          "source": "１９０４年１０月２３日，阿姆斯特丹的一场音乐会采用了一个罕见办法：《第四交响曲》连续演奏两遍，两遍都由马勒指挥。威廉·门格尔贝格（Willem Mengelberg）提出这样的安排，也在排练中把马勒的意见记入自己的总谱。[26]",
+          "text": "At an Amsterdam concert on 23 October 1904, an unusual solution was adopted: the Fourth Symphony was played twice in succession, both times conducted by Mahler. Willem Mengelberg proposed the arrangement and noted Mahler’s comments in his own score during rehearsals.[26]"
+        },
+        {
+          "source_sha256": "1e65dd7f069efce0dcda560df2872646d135bd9009281e0ff2a664afabbc5fe7",
+          "source": "这个故事特别适合《第四交响曲》。第一次听，铃声可能只是有趣的开场，小提琴独奏可能只是奇异的音色；等最后那首歌出现，再回头听，许多先前的细节便有了归属。马勒给那晚的听众一个机会，让刚刚经历过的音乐立刻成为记忆，再带着记忆重新进入。",
+          "text": "The story particularly suits the Fourth. On first hearing, bells may be merely an interesting opening and the solo violin merely an odd timbre; once the final song arrives, many earlier details find a home in retrospect. Mahler gave that evening’s audience the chance to turn newly experienced music immediately into memory, and re-enter it with that memory."
+        },
+        {
+          "source_sha256": "4998a0c7c61ef5af3300309522bb18e09ce9c5df3590d4278b5f880a49eb789b",
+          "source": "我们今天也可以在一次演出里做类似的事：把开头的铃声记在耳中，等它后来回来，听它已经变成了什么。",
+          "text": "We can do something similar within one performance today: keep the opening bells in mind, and when they return, hear what they have become."
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### The music and how to listen"
+        },
+        {
+          "source_sha256": "048a249e81eea4944f49602d7f42dc3329198272dc4b78d816523112ae12a686",
+          "source": "第一乐章从铃声与木管开始，随后弦乐带来仿佛十分熟悉的古典旋律。速度标记要求从容，不要赶。可是在优雅的表面之下，动机不断交错，重音与声部关系时常改变方向。听到中段音乐愈来愈拥挤时，可以留意：最初那份自然的秩序，是怎样被一步步推向不稳定的。[28]",
+          "text": "Bells and woodwind begin the first movement, followed by strings with an apparently familiar Classical melody. The tempo direction asks for ease, without haste. Beneath the elegance, however, motifs continually intertwine, and accents and relationships between parts often change direction. As the middle section grows more crowded, notice how that initial natural order is pushed step by step towards instability.[28]"
+        },
+        {
+          "source_sha256": "e78ae6b9593df4589419159904aa4eb59ce5ef2d06f8d788537a900dd6435a89",
+          "source": "乐队没有长号与大号，却仍能形成强烈的声响。木管、圆号、小号、弦乐、竖琴与打击乐之间的清楚分工，让力量具有很多不同形状。马勒常以一个具体声音制造转折，使细部具有改变全局的能力。[29]",
+          "text": "There are no trombones or tuba, yet the orchestra can still make a powerful sound. Clear division of labour among woodwind, horns, trumpets, strings, harp and percussion gives strength many shapes. Mahler often turns the music through a specific sound, giving detail the power to transform the whole.[29]"
+        },
+        {
+          "source_sha256": "d9ddb2b136debfc5c6a71970322c64aed8850b27706fdde4340fd7268d8292b7",
+          "source": "第二乐章最醒目的声音来自独奏小提琴。它的四根弦都比通常调弦升高一个全音，这种特殊调弦（scordatura）使音色更紧、更尖。马勒把这段音乐与“死神拉起琴来”联系在一起，并要求独奏带着乡间提琴的粗砺感。两次温柔的中段穿插其间，让舞步时而亲切，时而令人背后发凉。[24][27]",
+          "text": "The second movement’s most striking voice is the solo violin. All four strings are tuned a whole tone above normal; this scordatura makes the sound tighter and sharper. Mahler associated it with Death taking up the fiddle, and asked for the roughness of a country fiddle. Two gentle Trio episodes intervene, making the dance steps alternately friendly and chilling.[24][27]"
+        },
+        {
+          "source_sha256": "4e0bb6e3a5cd4a7a9fad14e82cbc58eb80823a262be3c1db092497864192aa09",
+          "source": "第三乐章从极其安宁的歌唱展开。柔和主题与带着哀伤的音乐交替返回，在变奏中逐渐改变速度、密度与情绪。接近结尾时，Ｅ大调突然以明亮的全奏出现，仿佛一道门在眼前打开；随后声音重新退入宁静，让这次照耀留在记忆里。[27]",
+          "text": "The third movement unfolds from profoundly peaceful singing. A gentle theme and sorrowful music alternate, changing tempo, density and feeling through variations. Near the end, a sudden radiant E major tutti seems to open a door before us. The sound then retreats into peace, leaving that illumination in memory.[27]"
+        },
+        {
+          "source_sha256": "47396bf497c66987e1ef8b6e127f9d79604a66776f1117b3003b8c9054073f5a",
+          "source": "第四乐章终于迎来女高音。马勒要求童真而平静的表情，并明确排除戏仿式的唱法。孩子认真描述自己的天堂，歌声因此需要相信正在说出的每一个细节。[29]",
+          "text": "The soprano finally arrives in the fourth movement. Mahler asks for a childlike, calm expression and explicitly rules out parody. The child describes heaven in earnest, so the singer must believe every detail she tells.[29]"
+        },
+        {
+          "source_sha256": "f9cf3c9148f29fdf3835c6039958e0b981e9e8514c7e195b73b682e02415da2f",
+          "source": "也正因为这种认真，歌词中的残酷格外动人。丰盛的食物来自被宰杀的牛羊，温顺的小羊被带向死亡；孩子的讲述却继续保持快乐。开头的铃声也在歌节之间重新出现，带着更急切、更剧烈的性格。纯真与不安共同存在，听众可以让两种感受都留在耳中。[28]",
+          "text": "That earnestness makes the cruelty in the words especially affecting. Abundant food comes from slaughtered cattle and sheep; a gentle lamb is led to its death, yet the child’s narrative stays happy. The opening bells also return between stanzas, more urgent and violent in character. Innocence and unease coexist; let both feelings remain in your hearing.[28]"
+        },
+        {
+          "source_sha256": "a73f35bbf1c87ac28ef4e76c341c55c3ab7465dbbc4a15997f922a830416819e",
+          "source": "最后一节转向天堂的音乐。全曲最终停留在Ｅ大调，歌声离去，竖琴与低音声部渐渐消失。这里最值得听的是声音如何变得越来越远：一部交响曲用极轻的结束，把最后的空间交给了听众。[29]",
+          "text": "The last stanza turns to heavenly music. The symphony finally rests in E major; the voice leaves and harp and bass gradually disappear. Listen especially to the increasing distance of the sound: with an extremely quiet ending, a symphony leaves the final space to its listeners.[29]"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "4c121c91fdcdaf77a40f3549bb5442e6b3cef172f629359936565b81bcf70d66",
+          "source": "麦克莱兰·雅各布森是一位丹麦与新西兰背景的女高音，受训于丹麦皇家音乐学院与汉堡音乐及戏剧学院，角色经历包括《魔笛》的帕米娜和汉斯·阿布拉哈姆森（Hans Abrahamsen）《冰雪女王》（The Snow Queen）的格尔达。２０２５年，她获得奥尔堡歌剧奖。[30]",
+          "text": "McClelland Jacobsen is a soprano of Danish and New Zealand background, trained at the Royal Danish Academy of Music and Hamburg’s Hochschule für Musik und Theater. Her roles include Pamina in Die Zauberflöte and Gerda in Hans Abrahamsen’s The Snow Queen. She received the Aalborg Opera Prize in 2025.[30]"
+        },
+        {
+          "source_sha256": "e0160b0baeec1e42cee7d8639b8aa3c8567a10edd802e16982c3c9e7e0a1335f",
+          "source": "在这个节目中，同一位歌者先让我们听见梦的依恋、鱼的遭遇与格蕾琴的渴望，最后才讲述天堂。舒伯特与马勒之间由此有了一条可以亲身听见的道路：人怎样需要安慰，快乐怎样包含阴影，音乐又怎样把一个短小声音，展开成足以让我们暂时居住的世界。[4]",
+          "text": "In this programme, the same singer first conveys attachment to dreams, the fish’s experience and Gretchen’s longing, before finally describing heaven. This creates an audible path between Schubert and Mahler: how people need comfort, how happiness contains shadows, and how music expands one brief voice into a world we can inhabit for a while.[4]"
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "f25e329759b597f430a9d847a9610a11fa2760d99292c6e0b15079ffc4dba336",
+          "source": "1. Tobias Bleek：Programme Note，Schubert，Symphonie Nr. 3 D-Dur，柏林爱乐乐团 — [原文](https://www.berliner-philharmoniker.de/en/programme-notes/franz-schubert-symphonie-nr-3-d-dur/)\n2. Bayan Northcott：Schubert，Symphonies Nos. 3，5 & 8，Chandos 唱片说明册 — [原文](https://www.chandos.net/chanimages/Booklets/CH5234.pdf)\n3. Schubert，Symphonies Nos. 3 & 4，Harmonia Mundi 唱片说明册 — [原文](https://eclassical.textalk.se/shop/17115/art6/4791806-6ed23f-3149020215425_01.pdf)\n4. Mahler 4，奥克兰爱乐乐团演出页面 — [原文](https://aucklandphil.nz/concert/mahler-4/)\n5. Giordano Bellincampi，IMG Artists 艺术家简介 — [原文](https://imgartists.com/roster/giordano-bellincampi/)\n6. Nacht und Träume，Schubert-digital 作品研究记录 — [原文](https://schubert-digital.acdh-dev.oeaw.ac.at/W-00860.html)\n7. Graham Johnson：Nacht und Träume，D827，Hyperion 作品说明 — [原文](https://www.hyperion-records.co.uk/dw.asp?dc=W2334_GBAJY8900313)\n8. Richard Wigmore：Schubert，21 Songs，Hyperion 唱片说明 — [原文](https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA68169)\n9. Schubert／Reger：Nacht und Träume，D827，Breitkopf & Härtel 乐谱与配器资料 — [原文](https://www.breitkopf.com/work/5904/nacht-und-traeume-d-827-op.-43-2)\n10. Schubert und Beethoven，雷根斯堡大学图书馆贝克特研究专题 — [原文](https://www.uni-regensburg.de/bibliothek/ub/veranstaltungen/samuel-beckett/beckett-und-die-deutsche-literatur/schubert-und-beethoven)\n11. Schubert，Lieder with Orchestra，Benjamin Appl 与慕尼黑广播乐团，BR Klassik 唱片说明册 — [原文](https://cdn.naxosmusiclibrary.com/sharedfiles/booklets/BRK/booklet-900346.pdf)\n12. Graham Johnson：The Hyperion Schubert Edition，Vol. 21，１８１７至１８１８年创作背景 — [原文](https://www.hyperion-records.co.uk/dc.asp?dc=D_CDJ33021)\n13. Graham Johnson：Die Forelle，D550，Hyperion 作品说明 — [原文](https://www.hyperion-records.co.uk/dw.asp?dc=W2008_GBAJY8614908)\n14. Schubert／Britten：The Trout，Boosey & Hawkes 作品与配器资料 — [原文](https://www.boosey.com/cr/music/Franz-Schubert-The-Trout/2075?langid=1&sl-id=2)\n15. Schubert & Schumann Song Arrangements，Boosey & Hawkes 乐谱介绍与 Nicholas Clark 前言摘要 — [原文](https://www.halleonard.com/product/48024129/schubert-schumann-song-arrangements)\n16. Nicholas Clark：Archive Treasures，Peter Pears’ Gift of Winterreise，Britten Pears Arts — [原文](https://www.brittenpearsarts.org/news/archive-treasures-peter-pears-gift-of-winterreise)\n17. Schubert & Hummel，Piano Quintets，Hyperion 唱片说明 — [原文](https://www.hyperion-records.co.uk/dc.asp?dc=D_CDH88010)\n18. Graham Johnson：Gretchen am Spinnrade，D118，Hyperion 作品说明 — [原文](https://www.hyperion-records.co.uk/dw.asp?dc=W2157_USY3P2409163)\n19. Schubert’s Lieder，Settings of Goethe’s Poems，Gretchen am Spinnrade，英国开放大学 — [原文](https://www.open.edu/openlearn/history-the-arts/history-art/schuberts-lieder-settings-goethes-poems/content-section-4.3.1)\n20. Now Hear This，The Schubert Generation，PBS《Great Performances》，含 Kara 与 Peter Dugan 的演奏讲解 — [原文](https://www.pbs.org/video/now-hear-this-the-schubert-generation-qlokff/)\n21. Max Reger 致 Breitkopf & Härtel，１９１３年４月２２日，Reger-Werkausgabe 书信档案 — [原文](https://www.reger-werkausgabe.de/mri_postObj_01007303.html)\n22. Schubert／Reger：Gretchen am Spinnrade，Compofactur MusikVerlag 配器目录 — [原文](https://www.compofactur.com/en/compofactur-musikverlag/rental-catalogue/voices-ensemble-orchestra/)\n23. Prelude，Mahler and the Vienna Court Opera，奥地利媒体档案馆 — [原文](https://www.mediathek.at/en/mahler/prelude)\n24. Bettie Jo Basinger：Mahler Listening Guide，Symphony No. 4，犹他交响乐团 — [原文](https://usuo.org/explore/2015/05/mahler-4-listening-guide/)\n25. Mahler，Symphonie Nr. 4 G-Dur，慕尼黑爱乐乐团 — [原文](https://www.mphil.de/konzerte-und-karten/werke/symphonie-nr-4-g-dur-2687)\n26. 1904 Concert Amsterdam，23 October，Symphony No. 4 Twice，Mahler Foundation — [原文](https://mahlerfoundation.org/mahler/locations/netherlands/amsterdam/1904-concert-amsterdam-23-10-1904/)\n27. Michael Steinberg：Mahler，Symphony No. 4，波士顿交响乐团 — [原文](https://www.bso.org/works/mahler-symphony-no-4)\n28. Programme Note，Mahler，Symphony No. 4 in G Major，柏林爱乐乐团 — [原文](https://www.berliner-philharmoniker.de/en/programme-notes/gustav-mahler-symphony-no-4-in-g-major/)\n29. Alicia Mastromonaco：Mahler，Symphony No. 4，旧金山交响乐团２０２６年３月节目册 — [原文](https://encorespotlight.com/wp-content/uploads/2026/02/MarA2026-SFSymphony-Encore.pdf)\n30. Louise McClelland Jacobsen，Dacapo Records 艺术家简介 — [原文](https://www.dacapo-records.dk/en/artists/louise-mcclelland-jacobsen)\n31. Louise McClelland Jacobsen，德累斯顿爱乐乐团艺术家简介 — [原文](https://www.dresdnerphilharmonie.de/en/dresdner-philharmonie/biographies/louise-mcclelland-jacobsen/)\n32. Laura Tunbridge：Schubert’s Die Forelle，How a Classical Music Piece Changes over Time，英国国家学术院 — [原文](https://www.thebritishacademy.ac.uk/blog/schuberts-die-forelle-how-a-classical-music-piece-changes-over-time/)",
+          "text": "1. Tobias Bleek: Programme Note, Schubert, Symphonie Nr. 3 D-Dur, Berliner Philharmoniker — [Original](https://www.berliner-philharmoniker.de/en/programme-notes/franz-schubert-symphonie-nr-3-d-dur/).\n2. Bayan Northcott: Schubert, Symphonies Nos. 3, 5 & 8, Chandos booklet — [Original](https://www.chandos.net/chanimages/Booklets/CH5234.pdf).\n3. Schubert, Symphonies Nos. 3 & 4, Harmonia Mundi booklet — [Original](https://eclassical.textalk.se/shop/17115/art6/4791806-6ed23f-3149020215425_01.pdf).\n4. Mahler 4, Auckland Philharmonia concert page — [Original](https://aucklandphil.nz/concert/mahler-4/).\n5. Giordano Bellincampi, IMG Artists biography — [Original](https://imgartists.com/roster/giordano-bellincampi/).\n6. Nacht und Träume, Schubert-digital work research record — [Original](https://schubert-digital.acdh-dev.oeaw.ac.at/W-00860.html).\n7. Graham Johnson: Nacht und Träume, D827, Hyperion work note — [Original](https://www.hyperion-records.co.uk/dw.asp?dc=W2334_GBAJY8900313).\n8. Richard Wigmore: Schubert, 21 Songs, Hyperion recording notes — [Original](https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA68169).\n9. Schubert / Reger: Nacht und Träume, D827, Breitkopf & Härtel score and orchestration information — [Original](https://www.breitkopf.com/work/5904/nacht-und-traeume-d-827-op.-43-2).\n10. Schubert und Beethoven, University of Regensburg Library Beckett research feature — [Original](https://www.uni-regensburg.de/bibliothek/ub/veranstaltungen/samuel-beckett/beckett-und-die-deutsche-literatur/schubert-und-beethoven).\n11. Schubert, Lieder with Orchestra, Benjamin Appl and Munich Radio Orchestra, BR Klassik booklet — [Original](https://cdn.naxosmusiclibrary.com/sharedfiles/booklets/BRK/booklet-900346.pdf).\n12. Graham Johnson: The Hyperion Schubert Edition, Vol. 21, compositional background, 1817–1818 — [Original](https://www.hyperion-records.co.uk/dc.asp?dc=D_CDJ33021).\n13. Graham Johnson: Die Forelle, D550, Hyperion work note — [Original](https://www.hyperion-records.co.uk/dw.asp?dc=W2008_GBAJY8614908).\n14. Schubert / Britten: The Trout, Boosey & Hawkes work and orchestration information — [Original](https://www.boosey.com/cr/music/Franz-Schubert-The-Trout/2075?langid=1&sl-id=2).\n15. Schubert & Schumann Song Arrangements, Boosey & Hawkes score introduction and summary of Nicholas Clark’s preface — [Original](https://www.halleonard.com/product/48024129/schubert-schumann-song-arrangements).\n16. Nicholas Clark: Archive Treasures, Peter Pears’ Gift of Winterreise, Britten Pears Arts — [Original](https://www.brittenpearsarts.org/news/archive-treasures-peter-pears-gift-of-winterreise).\n17. Schubert & Hummel, Piano Quintets, Hyperion recording notes — [Original](https://www.hyperion-records.co.uk/dc.asp?dc=D_CDH88010).\n18. Graham Johnson: Gretchen am Spinnrade, D118, Hyperion work note — [Original](https://www.hyperion-records.co.uk/dw.asp?dc=W2157_USY3P2409163).\n19. Schubert’s Lieder, Settings of Goethe’s Poems, Gretchen am Spinnrade, The Open University — [Original](https://www.open.edu/openlearn/history-the-arts/history-art/schuberts-lieder-settings-goethes-poems/content-section-4.3.1).\n20. Now Hear This, The Schubert Generation, PBS Great Performances, including performance and commentary by Kara and Peter Dugan — [Original](https://www.pbs.org/video/now-hear-this-the-schubert-generation-qlokff/).\n21. Max Reger to Breitkopf & Härtel, 22 April 1913, Reger-Werkausgabe correspondence archive — [Original](https://www.reger-werkausgabe.de/mri_postObj_01007303.html).\n22. Schubert / Reger: Gretchen am Spinnrade, Compofactur MusikVerlag orchestration catalogue — [Original](https://www.compofactur.com/en/compofactur-musikverlag/rental-catalogue/voices-ensemble-orchestra/).\n23. Prelude, Mahler and the Vienna Court Opera, Austrian Media Archive — [Original](https://www.mediathek.at/en/mahler/prelude).\n24. Bettie Jo Basinger: Mahler Listening Guide, Symphony No. 4, Utah Symphony — [Original](https://usuo.org/explore/2015/05/mahler-4-listening-guide/).\n25. Mahler, Symphonie Nr. 4 G-Dur, Munich Philharmonic — [Original](https://www.mphil.de/konzerte-und-karten/werke/symphonie-nr-4-g-dur-2687).\n26. 1904 Concert Amsterdam, 23 October, Symphony No. 4 Twice, Mahler Foundation — [Original](https://mahlerfoundation.org/mahler/locations/netherlands/amsterdam/1904-concert-amsterdam-23-10-1904/).\n27. Michael Steinberg: Mahler, Symphony No. 4, Boston Symphony Orchestra — [Original](https://www.bso.org/works/mahler-symphony-no-4).\n28. Programme Note, Mahler, Symphony No. 4 in G Major, Berliner Philharmoniker — [Original](https://www.berliner-philharmoniker.de/en/programme-notes/gustav-mahler-symphony-no-4-in-g-major/).\n29. Alicia Mastromonaco: Mahler, Symphony No. 4, San Francisco Symphony March 2026 programme — [Original](https://encorespotlight.com/wp-content/uploads/2026/02/MarA2026-SFSymphony-Encore.pdf).\n30. Louise McClelland Jacobsen, Dacapo Records artist biography — [Original](https://www.dacapo-records.dk/en/artists/louise-mcclelland-jacobsen).\n31. Louise McClelland Jacobsen, Dresden Philharmonic artist biography — [Original](https://www.dresdnerphilharmonie.de/en/dresdner-philharmonie/biographies/louise-mcclelland-jacobsen/).\n32. Laura Tunbridge: Schubert’s Die Forelle, How a Classical Music Piece Changes over Time, British Academy — [Original](https://www.thebritishacademy.ac.uk/blog/schuberts-die-forelle-how-a-classical-music-piece-changes-over-time/)."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "c624872784dd0c67fbf0a35efb6a56789fd723beb88bc81120ad3f1dbf37397c",
+      "origin": "adopted_legacy_pair"
+    },
+    "listening-guide.md": {
+      "source_sha256": "5872dd07ab0287b805a0a8105ac8e5d501523c4d9a56d5bac5fffe131b74eeb4",
+      "blocks": [
+        {
+          "source_sha256": "d840d154f297f590e95d6281327b1e3ff43ea387114b3386eb3693c13b671ff5",
+          "source": "## 1. 舒伯特《第三交响曲》",
+          "text": "## 1. Schubert: Symphony No. 3"
+        },
+        {
+          "source_sha256": "5cfcea3e8478fbbea2bd06eba316ea2916e2db23dd4e4448a95a9a68cf4b80ca",
+          "source": "对应版本：Carlos Kleiber 指挥 Vienna Philharmonic，Deutsche Grammophon，１９７９年发行。",
+          "text": "Recording used: Carlos Kleiber conducting the Vienna Philharmonic, Deutsche Grammophon, released in 1979."
+        },
+        {
+          "source_sha256": "9b6cf2fba984c48f8b41bc1c33a69e92a0cb88a477faabe61465a10c50094eb6",
+          "source": "- **曲目 1 · 0:00** Adagio maestoso 以庄严的强奏开场，随后留下停顿，让弦乐的上行音阶与管乐回应逐渐填满空间。先记住这种宽阔、带悬念的呼吸。\n- **曲目 1 · 约 1:30** 留意进入 Allegro con brio 时步伐怎样突然变轻：单簧管唱出带附点节奏的主题，弦乐在下面迅速运动；接着双簧管带来另一种俏皮语气。[1]\n- **曲目 1 · 约 6:00** 熟悉的短句开始被拆开、转移，木管与弦乐接连接话，和声也离开最初的明亮。随后认一认单簧管主题的归来，听音乐怎样重新找到方向。\n- **曲目 2 · 0:00** Allegretto 的弦乐旋律轻巧而整齐，短句之间有清楚的落脚点。跟着下面的伴奏听，能感觉到 Kleiber 让这段音乐保持着敏捷的步伐。\n- **曲目 2 · 约 0:55** 留意中段单簧管的歌唱：旋律线条舒展开来，弦乐退到背景，同一支乐队忽然像缩成了几个人的室内乐。[1]\n- **曲目 2 · 约 1:55** 开头的弦乐旋律重新进入耳中。留意返回前后那一点柔软的半音变化，随后轻巧的节奏又把音乐带回日常步态。[1]\n- **曲目 3 · 0:00** Menuetto 标着 Vivace，重音结实，乐句带着向前冲的劲头。听强拍怎样牵动身体，比默数三拍更容易抓住这支舞的性格。\n- **曲目 3 · 约 1:25** Trio 附近，声音变得松软，木管的对话浮到前面。把它与开头比较：这里的舞步更圆，句子也更愿意从容转身。[1]\n- **曲目 3 · 约 2:45** 外段的有力重音回来，刚才舒展的乡间舞步重新收紧。留意相同材料在 Trio 之后，听起来怎样更有棱角。\n- **曲目 4 · 0:00** Presto vivace 立即卷起连续运动。跟着六八拍中两大拍的摆动听，弦乐的快速音型会显出 tarantella 般的旋转感。[1]\n- **曲目 4 · 约 2:40** 把注意力放到短动机的接力：一句尚未完全落地，下一句已经追上来；强弱变化不断改变同一股运动的重量。\n- **曲目 4 · 约 5:30** 进入最后的冲刺，听全奏重音怎样给飞驰的弦乐划出边界。末尾的和弦把一直向前滚动的节奏牢牢收住。",
+          "text": "- **Track 1 · 0:00** The Adagio maestoso opens with a stately forte, then leaves a pause, allowing rising scales in the strings and responses from the winds gradually to fill the space. Keep this broad, expectant breathing in mind.\n- **Track 1 · approx. 1:30** Notice how the music suddenly becomes lighter on its feet as the Allegro con brio begins: the clarinet sings a theme with dotted rhythms over rapidly moving strings; the oboe then introduces a different kind of playfulness.[1]\n- **Track 1 · approx. 6:00** Familiar phrases begin to break apart and shift, with woodwinds and strings taking up one another’s ideas as the harmony moves away from its initial brightness. Listen for the return of the clarinet theme, and hear how the music finds its bearings again.\n- **Track 2 · 0:00** The Allegretto’s string melody is light and neatly shaped, with clear points of arrival between phrases. Follow the accompaniment beneath it to sense how Kleiber keeps the music moving nimbly.\n- **Track 2 · approx. 0:55** Listen for the clarinet’s singing line in the middle section: the melody opens out, the strings recede into the background, and the same orchestra suddenly seems to shrink to a handful of chamber musicians.[1]\n- **Track 2 · approx. 1:55** The opening string melody returns. Notice the gentle chromatic inflection around its return, before the light rhythm brings the music back to an everyday gait.[1]\n- **Track 3 · 0:00** The Menuetto is marked Vivace, with firm accents and phrases that press eagerly forward. Feel how the strong beats set your body in motion; this makes the dance’s character easier to grasp than silently counting three beats.\n- **Track 3 · approx. 1:25** Around the Trio, the sound softens and relaxes, and the woodwind dialogue comes to the fore. Compare it with the opening: the dance steps are more rounded here, and the phrases turn more leisurely.[1]\n- **Track 3 · approx. 2:45** The forceful accents of the outer section return, tightening the relaxed country-dance steps. Notice how the same material sounds more angular after the Trio.\n- **Track 4 · 0:00** The Presto vivace immediately sets a continuous whirl of motion in progress. Follow the swing of the two main beats in 6/8, and the rapid string figures reveal a tarantella-like swirl.[1]\n- **Track 4 · approx. 2:40** Focus on the relay of short motifs: before one phrase has quite landed, the next is already catching up; changes in dynamics continually alter the weight of the same onward motion.\n- **Track 4 · approx. 5:30** As the final dash begins, listen to how the tutti accents give definition to the racing strings. The closing chords bring the relentlessly rolling rhythm to a firm halt."
+        },
+        {
+          "source_sha256": "e48a5f274ea0dce775abebc1a2343242216c8d43286734c96eb906f65d9edc69",
+          "source": "## 2. 舒伯特《夜与梦》",
+          "text": "## 2. Schubert: Night and Dreams"
+        },
+        {
+          "source_sha256": "f822835bf0f3dd0953a51811ac94ed4dfa000396a62f8b2a3358de4a7246d535",
+          "source": "对应版本：Anne Sofie von Otter 演唱，Claudio Abbado 指挥 Chamber Orchestra of Europe，Max Reger 配器，Deutsche Grammophon，２０１３年所选发行版。",
+          "text": "Recording used: Anne Sofie von Otter, with Claudio Abbado conducting the Chamber Orchestra of Europe, orchestrated by Max Reger, Deutsche Grammophon, selected 2013 release."
+        },
+        {
+          "source_sha256": "2bfe5918b4f9a819a1c83d72c1642862ccccdd096ce55517dc503a2fd72f0939",
+          "source": "- **曲目 1 · 0:00** 先听弦乐细密、均匀的流动：音符不断更换，整个声场却十分安静。接下来，人声的长句会一直浮在这层背景之上。\n- **曲目 1 · 约 0:30** 留意“Heil’ge Nacht”的进入。von Otter 把字句连成长线，旋律缓缓展开；听 legato 怎样让几个词仿佛共用一次呼吸。\n- **曲目 1 · 约 1:45** 听到“Die belauschen sie mit Lust”附近，和声忽然换了一层光线，梦境仿佛更深了一步。原作这里从 B major 转向 G major，变化很远，衔接却柔软。[2]\n- **曲目 1 · 约 2:20** “Rufen，wenn der Tag erwacht”提到白昼醒来。留意和声短暂收紧的地方：伴奏仍在平稳流动，歌声里的安宁已经带上失落。[2]\n- **曲目 1 · 约 2:40** “Kehre wieder，heil’ge Nacht”开始挽留夜色。听旋律怎样再次伸长，原先对夜的描绘逐渐变成请求。\n- **曲目 1 · 约 3:10** 最后的“Holde Träume，kehret wieder”把请求留给梦。跟随歌声的长音，再把耳朵移向乐队的余韵，听持续的流动怎样终于安静下来。",
+          "text": "- **Track 1 · 0:00** Begin by listening to the fine, even flow of the strings: the notes keep changing, yet the whole sound remains hushed. The voice’s long phrases will float above this backdrop.\n- **Track 1 · approx. 0:30** Notice the entrance of “Heil’ge Nacht”. Von Otter joins the words into a long line as the melody slowly unfolds; listen to how legato makes several words seem to share a single breath.\n- **Track 1 · approx. 1:45** Around “Die belauschen sie mit Lust”, the harmony suddenly takes on a different light, as though the dream has deepened. Here, the original moves from B major to G major: a distant shift, yet gently joined.[2]\n- **Track 1 · approx. 2:20** “Rufen, wenn der Tag erwacht” speaks of the awakening day. Notice where the harmony briefly tightens: the accompaniment continues its steady flow, but the tranquillity of the voice is already tinged with loss.[2]\n- **Track 1 · approx. 2:40** With “Kehre wieder, heil’ge Nacht”, the singer begins to plead for the night’s return. Hear how the melody stretches out once more, as the earlier description of night gradually becomes a plea.\n- **Track 1 · approx. 3:10** The final “Holde Träume, kehret wieder” addresses that plea to dreams. Follow the voice’s sustained notes, then turn your ear to the orchestra’s lingering resonance, hearing how the continuous flow finally comes to rest."
+        },
+        {
+          "source_sha256": "295d3db1b5b55c6ba344231a6421666712c12adaec8d1563e6f8620412f205a7",
+          "source": "## 3. 舒伯特《鳟鱼》",
+          "text": "## 3. Schubert: The Trout"
+        },
+        {
+          "source_sha256": "3dd650db63015bbf237f0a82d2f55c920f23c44f8168ca97e2aec5998ad8febf",
+          "source": "对应版本：Anne Sofie von Otter 演唱，Claudio Abbado 指挥 Chamber Orchestra of Europe，Benjamin Britten 配器，Deutsche Grammophon，２０１３年所选发行版。",
+          "text": "Recording used: Anne Sofie von Otter, with Claudio Abbado conducting the Chamber Orchestra of Europe, orchestrated by Benjamin Britten, Deutsche Grammophon, selected 2013 release."
+        },
+        {
+          "source_sha256": "c8c040a57c77c9ae8d7221300d17284b83bd2b0b1f2517403b2fcfcddc5866b5",
+          "source": "- **曲目 1 · 0:00** 伴奏先让溪水动起来：快速音型轻轻翻转，方向灵活。Britten 使用两支单簧管与弦乐，声部之间留着清楚的空隙。[3]\n- **曲目 1 · 约 0:08** “In einem Bächlein helle”引出清澈的小溪。听歌声平顺的旋律与下面跳动的音型：一个负责讲故事，一个让水和鱼始终在移动。\n- **曲目 1 · 约 0:45** 第二节出现钓鱼者，旋律却仍与第一节相熟。留意“Ein Fischer mit der Rute”：人物已经改变，音乐暂时保留着原来的轻快。\n- **曲目 1 · 约 1:20** “Doch endlich”附近，第三节开始打破前面的规律。歌声更像紧跟事件的讲述，伴奏也逐渐失去最初的从容。\n- **曲目 1 · 约 1:40** 留意“Das Bächlein tückisch trübe”前后的变化：溪水被搅浑，和声与快速音型一起变得紧张；随后钓竿抽动，鱼的挣扎进入歌声。\n- **曲目 1 · 约 2:05** 旁观者唱出最后的反应，熟悉的流水音型随后留下余韵。再听一次这份轻快，会发现鱼被捕获之后，同样的声音已经有了不同意味。",
+          "text": "- **Track 1 · 0:00** The accompaniment sets the brook in motion first: rapid figures turn lightly, shifting direction with ease. Britten uses two clarinets and strings, leaving clear space between the parts.[3]\n- **Track 1 · approx. 0:08** “In einem Bächlein helle” introduces the clear little brook. Listen to the voice’s flowing melody and the darting figures beneath it: one tells the story, while the other keeps the water and the fish in constant motion.\n- **Track 1 · approx. 0:45** The fisherman appears in the second stanza, yet the melody remains familiar from the first. Listen for “Ein Fischer mit der Rute”: the characters have changed, but for now the music retains its original lightness.\n- **Track 1 · approx. 1:20** Around “Doch endlich”, the third stanza begins to break the earlier pattern. The vocal line becomes more like narration closely following the events, while the accompaniment gradually loses its initial ease.\n- **Track 1 · approx. 1:40** Notice the changes around “Das Bächlein tückisch trübe”: the brook is muddied, and both the harmony and the rapid figures grow tense; then the fishing rod jerks, and the fish’s struggle enters the vocal line.\n- **Track 1 · approx. 2:05** The onlooker sings the final reaction, and the familiar flowing-water figures linger afterwards. Listen again to this lightness: once the fish has been caught, the same sounds carry a different meaning."
+        },
+        {
+          "source_sha256": "2b06d0e8a64dc6beeff30cb08bdaad5cf4ab1abf6e1b4398725744157549d408",
+          "source": "## 4. 舒伯特《纺车旁的格蕾琴》",
+          "text": "## 4. Schubert: Gretchen at the Spinning Wheel"
+        },
+        {
+          "source_sha256": "f822835bf0f3dd0953a51811ac94ed4dfa000396a62f8b2a3358de4a7246d535",
+          "source": "对应版本：Anne Sofie von Otter 演唱，Claudio Abbado 指挥 Chamber Orchestra of Europe，Max Reger 配器，Deutsche Grammophon，２０１３年所选发行版。",
+          "text": "Reference recording: Anne Sofie von Otter, with Claudio Abbado conducting the Chamber Orchestra of Europe; orchestration by Max Reger; Deutsche Grammophon, selected 2013 release."
+        },
+        {
+          "source_sha256": "cdd414bab8aa6216351b29076a9fc050758d3b88cf9c71f540d5f314388a3ed8",
+          "source": "- **曲目 1 · 0:00** 先抓住伴奏中不断回旋的快速音型，再听下面规律的脉动。这两层运动一起维持着纺车，也让格蕾琴的思绪始终绕着同一个人转。[4]\n- **曲目 1 · 约 0:30** 歌声从“我的安宁已失去”走向对周围世界的描述。短句一口接一口，伴奏持续转动；留意旋律和和声怎样逐渐加重她的不安。\n- **曲目 1 · 约 0:55** 开头的“Meine Ruh’ ist hin”再次回来。旋律可以辨认，前面累积的情绪却已经跟了进来，听它怎样比第一次更难平静。\n- **曲目 1 · 约 1:45** 留意“Und ach，sein Kuss”的高峰：唱到那个吻，持续转动的音乐突然停住。接下来尤其值得听，伴奏怎样迟疑地重新启动，仿佛她终于回过神来。[4]\n- **曲目 1 · 约 2:40** 后半段再次攀升，拥抱与亲吻的想象把歌声推向更高、更持久的高峰。听反复的字句怎样继续加压，乐队的旋转也越来越难以挣脱。[4]\n- **曲目 1 · 约 3:10** 高峰退下，开头的叠句最后一次出现，却只留下前两行。伴奏收束了，她的愿望仍悬在那句没有唱完整的话里。[4]",
+          "text": "- **Track 1 · 0:00** First catch the endlessly circling rapid figures in the accompaniment, then listen to the steady pulse beneath them. Together, these two layers of motion keep the spinning wheel turning—and Gretchen’s thoughts circling around the same person.[4]\n- **Track 1 · approx. 0:30** The voice moves from “My peace is gone” to a description of the world around her. Short phrases follow one another as the accompaniment keeps turning; notice how the melody and harmony gradually deepen her unease.\n- **Track 1 · approx. 0:55** The opening “Meine Ruh’ ist hin” returns. The melody is recognisable, but it now carries the emotions that have accumulated since its first appearance. Listen to how much harder it is for her to find calm this time.\n- **Track 1 · approx. 1:45** Listen for the climax at “Und ach, sein Kuss”: as she sings of that kiss, the ceaselessly turning music suddenly stops. What follows is especially worth hearing: the accompaniment starts up again hesitantly, as though she has finally come back to herself.[4]\n- **Track 1 · approx. 2:40** The second half builds again, as imagined embraces and kisses drive the voice towards a higher, more sustained climax. Listen to how the repeated words keep increasing the pressure, while the orchestra’s circling motion becomes ever harder to escape.[4]\n- **Track 1 · approx. 3:10** The climax subsides, and the opening refrain appears for the last time, reduced to its first two lines. The accompaniment comes to a close, but her longing remains suspended in the words left unsung.[4]"
+        },
+        {
+          "source_sha256": "210a3a58d41e5171749540f8664fa109b558929fd75b957b19929f4e9394af08",
+          "source": "## 5. 马勒《第四交响曲》",
+          "text": "## 5. Mahler: Symphony No. 4"
+        },
+        {
+          "source_sha256": "9712873611be369cedbdd1050c426d23d491d2d90c2171b2327355f8782393b9",
+          "source": "对应版本：Iván Fischer 指挥 Budapest Festival Orchestra，Miah Persson 演唱，Channel Classics，２００９年发行。",
+          "text": "Reference recording: Iván Fischer conducting the Budapest Festival Orchestra, with Miah Persson; Channel Classics, released in 2009."
+        },
+        {
+          "source_sha256": "8cb495dbb951637ae637bf1e231fa9c95df401b2d0addb8efa7437b86b350c04",
+          "source": "- **曲目 1 · 0:00** 铃声与长笛先带来一阵细碎的闪动，小提琴随后唱出从容的旋律。记住开头的铃声，它还会在终乐章的歌节之间回来。[5]\n- **曲目 1 · 约 5:30** 留意音乐逐渐离开开头的安稳：主题碎片在木管、圆号与弦乐之间交错，背景里也有新的活动。试着同时追踪两个声部，能听见秩序怎样变得拥挤。[5][6]\n- **曲目 1 · 约 10:30** 这一带的紧张逐渐逼近高峰，铜管信号从密集的织体中突出。随后听音乐怎样松开，重新接近开头熟悉的旋律与步伐。[6]\n- **曲目 2 · 0:00** 圆号先发出短促的招呼，接着留意独奏小提琴尖细、带棱角的声音。它采用 scordatura，四根弦全部升高一个全音，让这支舞带上陌生的寒意。[7]\n- **曲目 2 · 约 2:30** Trio 附近，旋律变得温柔，木管与弦乐的句子舒展开来。记住这份松弛，再听独奏小提琴回来时，舞步怎样重新变得古怪。[7]\n- **曲目 3 · 0:00** Ruhevoll，poco adagio 从低音的安稳步伐与弦乐长线条展开。听旋律缓缓上升时，下面的支撑怎样始终保持平静。\n- **曲目 3 · 约 4:30** 留意双簧管带来的哀伤语气，以及随后更紧张的回应。这个乐章会让安宁与悲伤轮流返回，每次回来，配器、速度与情绪都会有所改变。[7]\n- **曲目 3 · 约 18:30** 向全乐章最明亮的爆发靠近：E major 的全奏突然打开，铜管与定音鼓让空间骤然扩大。把这一刻与开头的轻声歌唱放在一起听，冲击尤其鲜明。[7]\n- **曲目 3 · 约 20:30** 爆发之后，声音重新变轻，弦乐与管乐把长句拉向远处。留意最后的宁静怎样承接刚才的强光，并为人声腾出空间。\n- **曲目 4 · 0:00** 单簧管与轻盈的伴奏先铺好歌谣的步态，随后 Miah Persson 唱出“Wir genießen die himmlischen Freuden”。听歌声怎样自然地讲述天堂，让文字清楚地落在旋律里。\n- **曲目 4 · 约 2:30** 留意“Johannes das Lämmlein auslasset”一带，歌词开始讲到小羊与屠宰。歌声仍认真而平静；歌节之间，开头的铃声却以更急促、更剧烈的姿态闯入。[5]\n- **曲目 4 · 约 6:00** 最后一节转向天堂的音乐，“Kein’ Musik ist ja nicht auf Erden”带来新的安宁。此后一直听到结尾：歌声退去，E major 中的竖琴与低音渐渐消失，最后的空间由极轻的余音撑开。[5][7]",
+          "text": "- **Track 1 · 0:00** Bells and flutes bring a delicate flurry of movement before the violins sing an unhurried melody. Remember the opening bells: they will return between the stanzas of the finale.[5]\n- **Track 1 · approx. 5:30** Notice how the music gradually moves away from the opening’s stability: fragments of themes interweave among the woodwinds, horns and strings, while new activity emerges in the background. Try following two parts at once to hear how the orderly texture grows crowded.[5][6]\n- **Track 1 · approx. 10:30** Around this point, the mounting tension approaches a climax, with brass signals cutting through the dense texture. Then listen to how the music relaxes, drawing close again to the familiar melody and tread of the opening.[6]\n- **Track 2 · 0:00** The horn gives a brief greeting; then listen for the solo violin’s thin, piercing, angular sound. It uses scordatura, with all four strings tuned a whole tone higher, lending the dance an unfamiliar chill.[7]\n- **Track 2 · approx. 2:30** Around the Trio, the melody grows tender, and the woodwind and string phrases open out. Remember this sense of ease, then listen to how the dance steps turn strange again when the solo violin returns.[7]\n- **Track 3 · 0:00** Ruhevoll, poco adagio unfolds from a steady tread in the bass and long lines in the strings. As the melody slowly rises, listen to how the support beneath it remains calm throughout.\n- **Track 3 · approx. 4:30** Listen for the sorrowful tone of the oboe and the more tense response that follows. Throughout this movement, serenity and sorrow return in turn, with changes in orchestration, tempo and mood each time.[7]\n- **Track 3 · approx. 18:30** The music approaches the movement’s most radiant outburst: an E major tutti suddenly opens up, with brass and timpani abruptly expanding the sense of space. Hear this moment alongside the quiet singing of the opening, and its impact is especially vivid.[7]\n- **Track 3 · approx. 20:30** After the outburst, the sound softens again, as strings and winds draw long phrases into the distance. Notice how the final stillness takes over from that blaze of light, making room for the voice.\n- **Track 4 · 0:00** Clarinet and light accompaniment first establish the song’s lilting gait, before Miah Persson sings “Wir genießen die himmlischen Freuden”. Listen to how naturally the voice tells of heaven, with the words falling clearly into the melody.\n- **Track 4 · approx. 2:30** Around “Johannes das Lämmlein auslasset”, notice how the words begin to speak of the lamb and its slaughter. The voice remains earnest and calm; between the stanzas, however, the opening bells break in with greater haste and force.[5]\n- **Track 4 · approx. 6:00** The final stanza turns to the music of heaven, and “Kein’ Musik ist ja nicht auf Erden” brings a new serenity. Listen from here to the very end: the voice falls silent, the harp and bass in E major gradually fade, and the faintest lingering sounds open out the final space.[5][7]"
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "29ec1ea533e5818e26a49a7db99cff139686d362e8045e8146a0368add69f6db",
+          "source": "[1] Bayan Northcott：[《Schubert：Symphonies Nos. 3，5 & 8》唱片说明册](https://www.chandos.net/chanimages/Booklets/CH5234.pdf)，Chandos。",
+          "text": "[1] Bayan Northcott: [Liner notes for *Schubert: Symphonies Nos. 3, 5 & 8*](https://www.chandos.net/chanimages/Booklets/CH5234.pdf), Chandos."
+        },
+        {
+          "source_sha256": "8dfbbda6d5ca0a862ec5fd8edbab814c823851170df9a2f4209bf9f59eeb6568",
+          "source": "[2] Graham Johnson：[《Nacht und Träume，D827》作品说明](https://www.hyperion-records.co.uk/dw.asp?dc=W2334_GBAJY8900313)，Hyperion。",
+          "text": "[2] Graham Johnson: [Notes on *Nacht und Träume, D827*](https://www.hyperion-records.co.uk/dw.asp?dc=W2334_GBAJY8900313), Hyperion."
+        },
+        {
+          "source_sha256": "c3a1d9968fbc1caf22048d52c321365b52ec4b3e167554b6352fa99f04e933ef",
+          "source": "[3] Boosey & Hawkes：[《The Trout》作品与配器资料](https://www.boosey.com/cr/music/Franz-Schubert-The-Trout/2075?langid=1&sl-id=2)。",
+          "text": "[3] Boosey & Hawkes: [Work and orchestration details for *The Trout*](https://www.boosey.com/cr/music/Franz-Schubert-The-Trout/2075?langid=1&sl-id=2)."
+        },
+        {
+          "source_sha256": "3ff6054b40ced2ed19b7be3b9dc8f9ee930bd6af86502ee43172acad9e36a735",
+          "source": "[4] 英国开放大学：[《Gretchen am Spinnrade》聆听与分析](https://www.open.edu/openlearn/history-the-arts/history-art/schuberts-lieder-settings-goethes-poems/content-section-4.3.1)。",
+          "text": "[4] The Open University: [Listening and analysis: *Gretchen am Spinnrade*](https://www.open.edu/openlearn/history-the-arts/history-art/schuberts-lieder-settings-goethes-poems/content-section-4.3.1)."
+        },
+        {
+          "source_sha256": "a76d72d445de9d9fab103b1cb178fab93f43cee79e2301837f05625dd3f611e7",
+          "source": "[5] Benedikt von Berntstorff：[《Symphony No. 4 in G major》节目说明](https://www.berliner-philharmoniker.de/en/programme-notes/gustav-mahler-symphony-no-4-in-g-major/)，柏林爱乐乐团。",
+          "text": "[5] Benedikt von Berntstorff: [Programme notes for *Symphony No. 4 in G major*](https://www.berliner-philharmoniker.de/en/programme-notes/gustav-mahler-symphony-no-4-in-g-major/), Berliner Philharmoniker."
+        },
+        {
+          "source_sha256": "b9f3e91cc4093b2a9990a0bf46d0efe79d8accc9c71dfdcba77edb3b95b5e8bf",
+          "source": "[6] Bettie Jo Basinger：[《Mahler Listening Guide：Symphony No. 4》](https://usuo.org/explore/2015/05/mahler-4-listening-guide/)，犹他交响乐团。",
+          "text": "[6] Bettie Jo Basinger: [*Mahler Listening Guide: Symphony No. 4*](https://usuo.org/explore/2015/05/mahler-4-listening-guide/), Utah Symphony."
+        },
+        {
+          "source_sha256": "a415dfe66b52c7839510675cf0245488334b7145558f34e7c7dde823db07e145",
+          "source": "[7] Michael Steinberg：[《Mahler：Symphony No. 4》作品说明](https://www.bso.org/works/mahler-symphony-no-4)，波士顿交响乐团。",
+          "text": "[7] Michael Steinberg: [Notes on *Mahler: Symphony No. 4*](https://www.bso.org/works/mahler-symphony-no-4), Boston Symphony Orchestra."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "71ed187f9e7b9841ce4768167546859396bc00dd4b8924376286eaa66d1c98a8",
+      "origin": "legacy_zh_translation"
+    },
+    "selection.md": {
+      "source_sha256": "8446264036af9f8d5ead01b2ef2db340ba8e6856707cd4f8ef3fbb3607c48755",
+      "blocks": [
+        {
+          "source_sha256": "758292b44167f9ba9b16948716e979ce8ca75583084fc01afdcd3a0a6c406a51",
+          "source": "2027年2月18日这场「Mahler 4」音乐会，Schubert 第三交响曲选 Carlos Kleiber／Vienna Philharmonic 的 Deutsche Grammophon 录音：BBC Music Magazine 赞其节奏动力与魅力，Hi-Fi News 亦推许终乐章，适合追踪轻盈乐句如何积成推进力；相较 Dausgaard，其表现力获得更充分的评论支持，取舍是前冲较强，内声部平衡的评述较少。三首歌曲均选 Claudio Abbado／Chamber Orchestra of Europe／Anne Sofie von Otter 的《Schubert: Lieder with Orchestra》：它们是记录中唯一达到两家刊物支持门槛的版本。BBC Music Magazine 赞《Nacht und Träume》的专注与伴奏，可听长线歌唱与管弦色彩流转，但声乐与木管的伸缩偶有分歧；赞《Die Forelle》的时机与色彩，可循单簧管、弦乐交织听叙事转向，代价是嗓音青春感稍减；赞《Gretchen am Spinnrade》焦灼情绪的递增，可听反复乐句如何累积欲望，但 Reger 配器较厚。Mahler 第四选 Iván Fischer／Budapest Festival Orchestra／Miah Persson 的 Channel Classics 录音，Hi-Fi News 特别肯定其个性与独唱；相较 Szell 较审慎的塑形，这版更便于兼听亲切乐句中的不安细节与全曲发展，取舍是壮观感较少。",
+          "text": "For the “Mahler 4” concert on 18 February 2027, the choice for Schubert’s Third Symphony is Carlos Kleiber’s Deutsche Grammophon recording with the Vienna Philharmonic. BBC Music Magazine praises its rhythmic drive and charm, while Hi-Fi News also commends the finale, making it a good choice for following how light, buoyant phrases build momentum. Compared with Dausgaard’s recording, its expressive qualities have fuller support in the reviews; the trade-off is a stronger forward thrust, with less critical discussion of the balance of the inner voices. For all three songs, the choice is Claudio Abbado, the Chamber Orchestra of Europe and Anne Sofie von Otter’s *Schubert: Lieder with Orchestra*: these are the only versions in the record that meet the threshold of support from two publications. BBC Music Magazine praises the concentration and accompaniment in *Nacht und Träume*, inviting attention to the long vocal lines and shifting orchestral colours, though voice and woodwinds occasionally differ in their rhythmic flexibility. It praises the timing and colour in *Die Forelle*, where the interplay of clarinet and strings offers a way to follow the narrative’s change of direction; the trade-off is a slightly less youthful vocal quality. It also praises the mounting agitation in *Gretchen am Spinnrade*, where one can hear how repeated phrases accumulate longing, though Reger’s orchestration is rather dense. For Mahler’s Fourth, the choice is Iván Fischer’s Channel Classics recording with the Budapest Festival Orchestra and Miah Persson; Hi-Fi News singles out its character and solo singing for praise. Compared with Szell’s more measured shaping, this version makes it easier to attend both to the unsettling details within the genial phrases and to the unfolding of the work as a whole; the trade-off is a less spectacular effect."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "72f912a5d76f82a81fab8eadffd1fe97a93bce9bf7fa39c5e1c16725fb05a61e",
+      "origin": "legacy_zh_translation"
+    }
+  }
+}

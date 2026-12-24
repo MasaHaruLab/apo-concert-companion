@@ -1,0 +1,21 @@
+{
+  "tagline_en": "Hear Beethoven’s quiet piano transform an orchestra, then enter Bartók’s enchanted forest, where a wooden prince tests the meaning of love.",
+  "tagline_zh": "听贝多芬轻声的钢琴改变乐团，再走进巴托克的魔法森林，看木刻王子如何考验爱情的意义。",
+  "people": [
+    {
+      "name": "Karl-Heinz Steffens",
+      "bio_zh": "卡尔－海因茨·施特芬斯是德国指挥家与单簧管演奏家。他曾任巴伐利亚广播交响乐团和柏林爱乐乐团的单簧管首席，随后转向指挥事业。他曾执掌莱茵兰－普法尔茨德国国家爱乐乐团，并担任布拉格国家歌剧院音乐总监，演出经历涵盖交响乐与歌剧。",
+      "bio_en": "Karl-Heinz Steffens is a German conductor and clarinettist who formerly served as principal clarinet of the Bavarian Radio Symphony Orchestra and the Berliner Philharmoniker. His subsequent conducting career has included leadership of the Deutsche Staatsphilharmonie Rheinland-Pfalz and the Prague State Opera, spanning both symphonic and operatic repertoire."
+    },
+    {
+      "name": "Sophia Liu",
+      "bio_zh": "索菲娅·刘是加拿大钢琴家，出生于上海，在日本长大，七岁移居蒙特利尔，随邓泰山学习。她曾获得埃特林根国际钢琴比赛及托马斯与埃文·库珀国际比赛一等奖，并在米凯兰杰利国际钢琴比赛获得二等奖与观众奖。她已与克利夫兰管弦乐团等乐团合作，并于２０２５年推出首张录音室独奏专辑，收录李斯特与肖邦作品。",
+      "bio_en": "Canadian pianist Sophia Liu was born in Shanghai, raised in Japan and moved to Montreal at seven to study with Dang Thai Son. Her competition honours include first prizes at Ettlingen and the Thomas & Evon Cooper International Competition, together with second prize and the audience prize at the Michelangeli competition. She has performed with orchestras including the Cleveland Orchestra and released her debut studio recital album of Liszt and Chopin in 2025."
+    },
+    {
+      "name": "Robert Johnson",
+      "bio_zh": "罗伯特·约翰逊为新西兰音乐演出撰写节目说明。他参与了２０２３年迈克尔·希尔国际小提琴比赛节目册的撰稿。本场音乐会由他担任演前讲者，讲座于１８：４５在市政厅室内音乐厅举行。",
+      "bio_en": "Robert Johnson writes programme notes for musical performances in New Zealand, including contributions to the 2023 Michael Hill International Violin Competition programme. He gives this concert’s pre-concert talk at 6.45pm in the Concert Chamber."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "url": "https://aucklandphil.nz/concert/inextinguishable/",
+  "title": "Inextinguishable",
+  "title_zh": "不灭",
+  "series": "The New Zealand Herald Premier Series",
+  "series_evidence": "The New Zealand Herald Premier Series",
+  "performances": [
+    {
+      "date": "2027-02-25",
+      "time": "19:30",
+      "venue": "Great Hall, Auckland Town Hall",
+      "venue_zh": "奥克兰市政厅大礼堂"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Giordano Bellincampi",
+      "role": "Conductor",
+      "name_zh": "乔尔达诺·贝林坎皮",
+      "role_zh": "指挥"
+    },
+    {
+      "name": "Paul Lewis",
+      "role": "Piano",
+      "name_zh": "保罗·刘易斯",
+      "role_zh": "钢琴"
+    }
+  ],
+  "program": [
+    {
+      "order": 1,
+      "composer": "Rossini",
+      "composer_zh": "罗西尼",
+      "work": "The Thieving Magpie: Overture",
+      "work_zh": "《贼鹊》序曲",
+      "orchestrator_or_arranger": null,
+      "version": "overture",
+      "version_note": "页面明确列出序曲；未注明进一步的版本信息。"
+    },
+    {
+      "order": 2,
+      "composer": "Mozart",
+      "composer_zh": "莫扎特",
+      "work": "Piano Concerto No.23",
+      "work_zh": "《第二十三钢琴协奏曲》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本或节选；推定演奏完整协奏曲。"
+    },
+    {
+      "order": 3,
+      "composer": "Nielsen",
+      "composer_zh": "尼尔森",
+      "work": "Symphony No.4, ‘The Inextinguishable’",
+      "work_zh": "《第四交响曲“不灭”》",
+      "orchestrator_or_arranger": null,
+      "version": "as_listed",
+      "version_note": "页面未注明版本或节选；推定演奏完整交响曲。"
+    }
+  ],
+  "pre_concert_talk": null,
+  "notes": [
+    "时间为新西兰当地时间。",
+    "演前讲座页面节选未列出本场音乐会，无法确认本场讲座的主讲人、时间或场地。"
+  ],
+  "source": {
+    "fetched_at": "2026-10-14T09:26:08+00:00",
+    "text_hash": "520de275e551ffd329d16c6ba068935d43c95b4fa703702878c69987563ddf0e"
+  },
+  "history": [
+    {
+      "at": "2026-10-14T09:26:08+00:00",
+      "change": "created"
+    }
+  ]
+}

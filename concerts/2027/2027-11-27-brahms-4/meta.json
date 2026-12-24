@@ -1,0 +1,16 @@
+{
+  "tagline_en": "With Bellincampi and Ehnes, follow Brahms from student revelry through the concerto’s intimate dialogues to the Fourth Symphony’s unyielding finale.",
+  "tagline_zh": "随贝林坎皮与埃内斯，从学生的欢歌，经过协奏曲的亲密对话，走向《第四交响曲》不屈的终章。",
+  "people": [
+    {
+      "name": "Giordano Bellincampi",
+      "bio_zh": "乔尔达诺·贝林坎皮是意大利出生的丹麦指挥家，１９６５年生于罗马，曾在丹麦皇家音乐学院学习长号与指挥。他早年担任丹麦皇家管弦乐团长号演奏员，１９９４年与欧登塞交响乐团合作，首次以职业指挥身份登台。他曾领导丹麦国家歌剧院、哥本哈根爱乐乐团及杜伊斯堡爱乐乐团，自２０１６年起担任奥克兰爱乐乐团音乐总监。他将在２０２７乐季结束后转任乐团荣誉音乐总监。[17][18]",
+      "bio_en": "Born in Rome in 1965, Italian-Danish conductor Giordano Bellincampi studied trombone and conducting at the Royal Danish Academy of Music, played trombone in the Royal Danish Orchestra, and made his professional conducting debut with the Odense Symphony Orchestra in 1994. His previous leadership posts include the Danish National Opera, Copenhagen Philharmonic and Duisburg Philharmonic. Music Director of the Auckland Philharmonia since 2016, he will become Music Director Laureate following the 2027 season."
+    },
+    {
+      "name": "James Ehnes",
+      "bio_zh": "詹姆斯·埃内斯是加拿大小提琴家，１９７６年生于马尼托巴省布兰登，十三岁时与蒙特利尔交响乐团合作完成管弦乐独奏首演。他师从萨莉·托马斯，１９９７年毕业于茱莉亚音乐学院，并获彼得·门宁奖。他兼顾独奏与室内乐，创立埃内斯四重奏，并担任西雅图室内乐协会艺术总监。他的录音曾获格莱美奖，演奏用琴为１７１５年的“马尔西克”斯特拉迪瓦里小提琴。[19][20]",
+      "bio_en": "Canadian violinist James Ehnes was born in Brandon, Manitoba, in 1976 and made his orchestral solo debut with the Orchestre symphonique de Montréal at thirteen. He studied with Sally Thomas and graduated from Juilliard in 1997 with the Peter Mennin Prize. A Grammy-winning recording artist, founder of the Ehnes Quartet and Artistic Director of the Seattle Chamber Music Society, he plays the 1715 “Marsick” Stradivarius."
+    }
+  ]
+}

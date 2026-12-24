@@ -1,0 +1,32 @@
+{
+  "reference_only": true,
+  "checked_at": "2026-10-16T07:20:36+00:00",
+  "status": "user_confirmed_plan_saved",
+  "limits": {
+    "query_limit": 4,
+    "candidate_limit": 12
+  },
+  "queries": [],
+  "candidates": [
+    {
+      "id": "6YTNAKQAaLxWYcPElpIA4H",
+      "source": "explicit:user_supplied_link",
+      "selector": "user_supplied_link",
+      "metadata": {
+        "id": "6YTNAKQAaLxWYcPElpIA4H",
+        "name": "久石讓 in 武道館",
+        "public": true,
+        "collaborative": false
+      },
+      "result": "user_confirmed_plan_saved",
+      "items_readback": "not_requested_for_prelistening"
+    }
+  ],
+  "source_errors": [],
+  "preference_policy": "reference-preference-v1",
+  "preference_fingerprint": "aa2809dd52b66d12a89014f0812b096c14771d83053cc5e8c49b635db6162171",
+  "human_confirmation_record": "decl-hisaishi-human-curation-20261016",
+  "api_verified": false,
+  "items_readback": "not_requested_for_prelistening",
+  "confirmation_record": "decl-hisaishi-human-curation-20261016"
+}

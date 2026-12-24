@@ -1,0 +1,1119 @@
+{
+  "researched_at": "2026-10-14T10:48:38+00:00",
+  "program_hash": "ef1ff6aaa3f07876",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "Gioachino Rossini",
+        "work": "La gazza ladra（The Thieving Magpie／《贼鹊》）：序曲",
+        "key": "E major",
+        "catalogue_no": null,
+        "version": "完整管弦乐序曲；音乐会公告未指定校订版。",
+        "movements": [
+          "Maestoso marziale",
+          "Allegro"
+        ],
+        "typical_duration_min": [
+          8,
+          11
+        ],
+        "version_notes": "两个速度段连续演奏。只收录快板或主题节选、钢琴及管乐团改编均不等于本场版本；不同演奏材料的配器细节和速度选择，也可能造成听感及长度差异。",
+        "sources": [
+          {
+            "title": "Inextinguishable — Auckland Philharmonia",
+            "url": "https://aucklandphil.nz/concert/inextinguishable/",
+            "publication": "Auckland Philharmonia",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认2027年2月25日节目明确列出《贼鹊》序曲，未注明进一步版本。"
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "conductor": "Riccardo Chailly",
+          "orchestra": "National Philharmonic Orchestra",
+          "soloists": [],
+          "label": "Decca",
+          "catalogue_no": "443 850-2；同一录音亦见400 049-2",
+          "recorded": "1981年1月",
+          "venue": "Kingsway Hall, London",
+          "release_title": "Rossini: Overtures",
+          "why": "我把它排在Gamba之前，因为George Hall的评论同时肯定其推进力与能显出配器细节的清晰声音，更贴合你从兴奋逐渐听懂声部关系的目标；据此，反复听时可特别追踪弦乐主题怎样交给木管，以及渐强怎样靠增加声部积累力量。Robert J Farr也长期偏爱这套，但《Scherzo》的比较认为它不及若干名版精致、辉煌，所以取舍是均衡而有戏剧感，未必拥有最鲜明的个性。这是综合评论作出的排序，我未亲自完整试听。",
+          "sources": [
+            {
+              "title": "Rossini: Torvaldo e Dorliska Overture; Siege of Corinth Overture; Otello Overture",
+              "url": "https://www.classical-music.com/reissues/rossini-56",
+              "publication": "BBC Music Magazine",
+              "critic": "George Hall",
+              "kind": "review",
+              "judgement": "五星；赞演奏出色、声音清澈，呈现配器细节，指挥富于活力。"
+            },
+            {
+              "title": "Rossini: Overtures——Pappano评介中的录音比较",
+              "url": "https://www.musicweb-international.com/classrev/2015/Jan/Rossini_overtures_2564624344.htm",
+              "publication": "MusicWeb International",
+              "critic": "Robert J Farr",
+              "kind": "review",
+              "judgement": "比较多套序曲录音后，仍将Chailly的Double Decca称为个人长期首选。"
+            },
+            {
+              "title": "Scherzo，第94期，1995年5月",
+              "url": "https://scherzo.es/wp-content/uploads/2020/06/1995-05-094.pdf",
+              "publication": "Scherzo",
+              "critic": null,
+              "kind": "review",
+              "judgement": "肯定趣味与舞台感，但认为精致和辉煌程度逊于Abbado、Reiner、Marriner、Giulini等。"
+            },
+            {
+              "title": "Rossini: Overtures, Decca 4000492",
+              "url": "https://www.prestomusic.com/classical/products/8188850--rossini-overtures",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认乐团、指挥、1981年1月Kingsway Hall录音；序曲约9:28。"
+            }
+          ],
+          "completeness_risk": "低：所指为独立发行的完整序曲；不要以电影配乐或主题剪辑替代。",
+          "spotify_queries": [
+            "Rossini La gazza ladra Chailly National Philharmonic",
+            "Chailly Rossini Overtures Decca 4438502"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "MusicWeb International",
+            "Scherzo"
+          ]
+        },
+        {
+          "conductor": "Piero Gamba（亦署Pierino Gamba）",
+          "orchestra": "London Symphony Orchestra",
+          "soloists": [],
+          "label": "Decca Eloquence",
+          "catalogue_no": "480 3899",
+          "recorded": "1960-11-15至1960-11-16",
+          "venue": "Kingsway Hall, London",
+          "release_title": "Romantic Overtures, Vol. 2",
+          "why": "排在Giulini之前，是因为它提供了更鲜活的节奏刺激，而Brian Wilson明确偏爱Gamba胜过Reiner，并认为这批立体声录音经得起时间考验；可据此留意快速运动中的句法，以及重复材料怎样持续增加压力。Ates Orga也承认其活力和细节，却认为其他名版更能持久打动人，因此我保留它的强烈性格，同时把它放在Chailly之后：这里更容易先被冲击力抓住，细听需要主动把注意力移回乐句。这是评论综合判断，我未亲自完整试听。",
+          "sources": [
+            {
+              "title": "Reissues from Ricercar, Eloquence and Beulah——January 2018，第7页",
+              "url": "https://www.musicweb-international.com/classrev/2018/Jan/Reissues_Jan18.pdf",
+              "publication": "MusicWeb International",
+              "critic": "Brian Wilson",
+              "kind": "review",
+              "judgement": "热情推荐4803899，认为立体声录音保存良好，并明确偏爱Gamba胜过Reiner。"
+            },
+            {
+              "title": "Rossini: Overtures",
+              "url": "https://www.classical-music.com/reissues/rossini-67",
+              "publication": "BBC Music Magazine",
+              "critic": "Ates Orga",
+              "kind": "review",
+              "judgement": "肯定活力与细节，但认为Reiner、Giulini、Abbado等更有持续感染力。"
+            },
+            {
+              "title": "Romantic Overtures: Vol. 2",
+              "url": "https://www.eloquenceclassics.com/releases-archive/romantic-overtures-vol-2/",
+              "publication": "Eloquence Classics",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认4803899及《贼鹊》1960年11月15—16日Kingsway Hall录音；与1955年单声道曲目区分。"
+            }
+          ],
+          "completeness_risk": "低：《贼鹊》为1960年立体声完整序曲，约8:58；此合集同时收有其他作品的1955年录音，检索时应对应具体曲目。",
+          "spotify_queries": [
+            "Rossini La gazza ladra Gamba London Symphony",
+            "Gamba Romantic Overtures Volume 2"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "MusicWeb International"
+          ]
+        },
+        {
+          "conductor": "Fritz Reiner",
+          "orchestra": "Chicago Symphony Orchestra",
+          "soloists": [],
+          "label": "RCA",
+          "catalogue_no": "82876 65844 2",
+          "recorded": "1958-11-22",
+          "venue": "Orchestra Hall, Chicago",
+          "release_title": "Rossini: Overtures",
+          "why": "它值得作为强烈性格的对照：Peter J Lawson赞其动态、演奏技巧和戏剧冲劲，并特别讨论《贼鹊》相互应答的鼓声，可帮助你把开头的军事气氛与后续欢腾听成有张力的整体。排在这里的原因也是他的保留：边缘略粗、爆发较猛，录音同时偏亮和偏重低音，未必最利于持续追踪细微的音色过渡；Brian Wilson的比较也更偏爱Gamba。这是评论综合判断，我未亲自完整试听。",
+          "sources": [
+            {
+              "title": "Rossini: Overtures (RCA)",
+              "url": "https://musicwebinternational.com/2023/06/rossini-overtures-rca/",
+              "publication": "MusicWeb International",
+              "critic": "Peter J Lawson",
+              "kind": "review",
+              "judgement": "赞动态与技巧，也指出粗粝、过于爆发及偏亮、低频偏重的录音平衡；确认录音日期、地点和发行号。"
+            },
+            {
+              "title": "Reissues from Ricercar, Eloquence and Beulah——January 2018，第7页",
+              "url": "https://www.musicweb-international.com/classrev/2018/Jan/Reissues_Jan18.pdf",
+              "publication": "MusicWeb International",
+              "critic": "Brian Wilson",
+              "kind": "review",
+              "judgement": "认为Reiner同样令人愉快，但直接比较时偏爱Gamba。"
+            }
+          ],
+          "completeness_risk": "低：完整序曲约9:16；整张专辑较短不表示这首作品有删节。",
+          "spotify_queries": [
+            "Rossini La gazza ladra Reiner Chicago",
+            "Reiner Rossini Overtures Living Stereo"
+          ],
+          "professional_sources": [
+            "MusicWeb International"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Claudio Abbado",
+          "orchestra": "London Symphony Orchestra",
+          "soloists": [],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "419 869-2",
+          "recorded": "1975-02-18",
+          "venue": "Walthamstow Town Hall, London",
+          "release_title": "Rossini: Overtures",
+          "why": "这是值得继续纳入比较的另一条方向，可重点比较主题交接的灵活性与渐强过程中声部的独立性。与Gamba和Giulini并听时，尤其适合把注意力放在速度、乐句呼吸和整体推进之间的关系。",
+          "sources": [
+            {
+              "title": "Rossini: Overtures, DG 4198692",
+              "url": "https://www.prestomusic.com/classical/products/8048476--rossini-overtures",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认《贼鹊》的乐团、指挥、1975年2月18日录音及地点，曲目约9:20。"
+            },
+            {
+              "title": "Rossini Ouvertüren——London Symphony Orchestra, Abbado",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/rossini-ouvertueren-london-symph-abbado-6860",
+              "publication": "Deutsche Grammophon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认发行及《贼鹊》曲目；页面1987年日期为再版发行日期。"
+            }
+          ],
+          "completeness_risk": "低：发行列作完整序曲；须与Abbado后来的欧洲室内乐团录音区分。",
+          "spotify_queries": [
+            "Rossini La gazza ladra Abbado London Symphony",
+            "Abbado Rossini Overtures 4198692"
+          ],
+          "what_is_unverified": "录音身份已明确；本次未取得可直接归属于这份1975年LSO录音的合格原始乐评。其他Abbado录音的评论不移用于此，因此不排名。"
+        },
+        {
+          "conductor": "Carlo Maria Giulini",
+          "orchestra": "Philharmonia Orchestra",
+          "soloists": [],
+          "label": "EMI Classics for Pleasure",
+          "catalogue_no": "2282812",
+          "recorded": "1964-04-01至1964-04-03",
+          "venue": "Kingsway Hall, London",
+          "release_title": "Rossini: Overtures",
+          "why": "我把它排在Reiner之前，因为Tim Perry特别肯定《贼鹊》的进行曲性格、高潮布局和长号独奏，并指出Giulini以准确咬字而非单纯提速产生动力；这使它成为辨认乐句重量、呼吸和长线积累的有益对照。代价是乐队质地较厚、录音距离较远，弦乐内部层次未必像Chailly那样容易分辨，因此它的价值更偏向结构与措辞。这是依据评论作出的判断，我未亲自完整试听。",
+          "sources": [
+            {
+              "title": "Rossini: Overtures (Classics for Pleasure)",
+              "url": "https://musicwebinternational.com/2025/10/rossini-overtures-emi-classics-for-pleasure/",
+              "publication": "MusicWeb International",
+              "critic": "Tim Perry",
+              "kind": "review",
+              "judgement": "特别赞《贼鹊》的高潮与长号；肯定从容而有咬字的推进，也指出声音偏厚、距离稍远。"
+            },
+            {
+              "title": "Rossini: Overtures——Giulini录音资料",
+              "url": "https://www.prestomusic.com/classical/products/8001848--rossini-overtures",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "另一再版确认《贼鹊》录于1964年4月1—3日Kingsway Hall，时长10:31。"
+            }
+          ],
+          "completeness_risk": "低：完整序曲约10:31；较长时长主要与从容的演奏有关，不应误判为包含额外歌剧片段。",
+          "spotify_queries": [
+            "Rossini La gazza ladra Giulini Philharmonia",
+            "Giulini Rossini Overtures EMI"
+          ],
+          "professional_sources": [],
+          "what_is_unverified": "no review with a working link"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Riccardo Chailly / National Philharmonic Orchestra / Decca",
+        "why": "我把它排在Gamba之前，因为George Hall的评论同时肯定其推进力与能显出配器细节的清晰声音，更贴合你从兴奋逐渐听懂声部关系的目标；据此，反复听时可特别追踪弦乐主题怎样交给木管，以及渐强怎样靠增加声部积累力量。Robert J Farr也长期偏爱这套，但《Scherzo》的比较认为它不及若干名版精致、辉煌，所以取舍是均衡而有戏剧感，未必拥有最鲜明的个性。这是综合评论作出的排序，我未亲自完整试听。",
+        "sources": [
+          {
+            "title": "Rossini: Torvaldo e Dorliska Overture; Siege of Corinth Overture; Otello Overture",
+            "url": "https://www.classical-music.com/reissues/rossini-56",
+            "publication": "BBC Music Magazine",
+            "critic": "George Hall",
+            "kind": "review",
+            "judgement": "五星；赞演奏出色、声音清澈，呈现配器细节，指挥富于活力。"
+          },
+          {
+            "title": "Rossini: Overtures——Pappano评介中的录音比较",
+            "url": "https://www.musicweb-international.com/classrev/2015/Jan/Rossini_overtures_2564624344.htm",
+            "publication": "MusicWeb International",
+            "critic": "Robert J Farr",
+            "kind": "review",
+            "judgement": "比较多套序曲录音后，仍将Chailly的Double Decca称为个人长期首选。"
+          },
+          {
+            "title": "Scherzo，第94期，1995年5月",
+            "url": "https://scherzo.es/wp-content/uploads/2020/06/1995-05-094.pdf",
+            "publication": "Scherzo",
+            "critic": null,
+            "kind": "review",
+            "judgement": "肯定趣味与舞台感，但认为精致和辉煌程度逊于Abbado、Reiner、Marriner、Giulini等。"
+          },
+          {
+            "title": "Rossini: Overtures, Decca 4000492",
+            "url": "https://www.prestomusic.com/classical/products/8188850--rossini-overtures",
+            "publication": "Presto Music",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认乐团、指挥、1981年1月Kingsway Hall录音；序曲约9:28。"
+          }
+        ],
+        "accepted_under": "owner-standard-20261006",
+        "album": {
+          "id": "2nluBQMdZrjv9R1nPyhFOZ",
+          "name": "Rossini: Overtures",
+          "release_date": "1981-10-01",
+          "artists": [
+            "Gioachino Rossini",
+            "Riccardo Chailly",
+            "National Philharmonic Orchestra"
+          ],
+          "url": "https://open.spotify.com/album/2nluBQMdZrjv9R1nPyhFOZ"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:0BnAKIRKKR8NxHVyNS8Qv8",
+            "name": "La gazza ladra: Overture",
+            "disc": 1,
+            "track": 5,
+            "duration_ms": 568133,
+            "artists": [
+              "Gioachino Rossini",
+              "National Philharmonic Orchestra",
+              "Riccardo Chailly"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Maestoso marziale",
+            "tracks": [
+              [
+                1,
+                5
+              ]
+            ]
+          },
+          {
+            "section": "Allegro",
+            "tracks": [
+              [
+                1,
+                5
+              ]
+            ]
+          }
+        ],
+        "total_min": 9.5,
+        "match_reason": "《Rossini: Overtures》的指挥、乐团、发行年份及9:28时长均与指定录音吻合。第1碟第5轨“La gazza ladra: Overture”完整包含两个连续速度段；5:07的电影主题版本不符合完整性要求。",
+        "warnings": [
+          "coverage map does not account for each selected track exactly once"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "所给 Spotify 艺人、曲名、第5轨位置及约9分半时长，与 Presto 所列 Decca 4000492 一致：Chailly 指挥 National Philharmonic Orchestra，1981年1月录于伦敦 Kingsway Hall；MusicWeb 亦确认这批录音后来收入443 850-2。所选单轨对应完整管弦乐序曲，连续涵盖 Maestoso marziale → Allegro，应将第1碟第5轨作为一个覆盖项登记一次；Presto 的“Excerpt”指从整部歌剧抽出序曲，并非序曲本身遭到节选。官方音乐会公告仅列《贼鹊》序曲，未注明校订版，因此现场版次无法比较，这不构成冲突。",
+          "sources": [
+            {
+              "title": "Rossini: Overtures — Decca 4000492（曲目、时长及录音资料）",
+              "url": "https://www.prestomusic.com/classical/products/8188850--rossini-overtures"
+            },
+            {
+              "title": "Rossini Overtures — Robert J Farr，MusicWeb International",
+              "url": "https://www.musicweb-international.com/classrev/2015/Jan/Rossini_overtures_2564624344.htm"
+            },
+            {
+              "title": "Inextinguishable — Auckland Philharmonia",
+              "url": "https://aucklandphil.nz/concert/inextinguishable/"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "lead",
+          "rank": 1,
+          "candidate": "Riccardo Chailly / National Philharmonic Orchestra / Decca",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "coverage map does not account for each selected track exactly once",
+            "unverified lead (缺第二家专业刊物的具体评价；《贼鹊》所属录音场次及场地尚未核实，故未把整套年份填成该曲录音日期。): must be confirmed from a cited source"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "证据支持这是所需的 Chailly／National Philharmonic Orchestra 的 Decca 录音：Spotify 对应1981年的单碟发行，而443 850-2是包含该录音的后续双碟合辑。所选第1碟第5轨在发行曲目表中为完整《La gazza ladra》序曲，时长9:28–9:29，与所报9.5分钟吻合；覆盖关系应只登记该轨一次，连续包含 Maestoso marziale → Allegro，无须另选第二轨。Auckland Philharmonia公告仅指定《贼鹊》序曲，未限定校订版，现有曲目及配器信息支持匹配，未发现节选、改编或版本冲突。George Hall对443 850-2的五星评价已核实，Presto另将该曲录音列为1981-01-11、伦敦Kingsway Hall；第二家专业刊物评价仍未核实，因此不据此提升推荐排名。",
+            "sources": [
+              {
+                "title": "Rossini: Overtures — Universal Music Italia",
+                "url": "https://www.universalmusic.it/musica-classica/album/rossini-overtures_31930997197/"
+              },
+              {
+                "title": "Rossini: Overtures — Apple Music",
+                "url": "https://music.apple.com/us/album/rossini-overtures/1452585624"
+              },
+              {
+                "title": "ROSSINI 14 Overtures / Chailly — Decca Classics",
+                "url": "https://www.deccaclassics.com/en/catalogue/products/rossini-14-overtures-chailly-3792"
+              },
+              {
+                "title": "Rossini: Overtures — Presto Music",
+                "url": "https://www.prestomusic.com/classical/products/8188850--rossini-overtures"
+              },
+              {
+                "title": "Inextinguishable — Auckland Philharmonia",
+                "url": "https://aucklandphil.nz/concert/inextinguishable/"
+              },
+              {
+                "title": "Rossini: Torvaldo e Dorliska Overture; Siege of Corinth Overture; Otello Overture — BBC Music Magazine",
+                "url": "https://www.classical-music.com/reissues/rossini-56"
+              }
+            ]
+          }
+        }
+      ],
+      "last_try": "2026-10-14T10:48:38+00:00",
+      "recompare": {
+        "standard": "owner-standard-20261006",
+        "at": "2026-10-21T04:02:39+00:00",
+        "previous": {
+          "recording": "Riccardo Chailly / National Philharmonic Orchestra / Decca",
+          "album": "2nluBQMdZrjv9R1nPyhFOZ",
+          "why": "George Hall认为演奏优秀、声音清澈，能呈现配器细节，同时具有充沛推进力，非常贴合这次预听目标。暂不排名，因为还未核实第二家专业刊物对这一具体录音的评价。"
+        },
+        "attempts": [
+          {
+            "rank": 1,
+            "candidate": "Riccardo Chailly / National Philharmonic Orchestra / Decca",
+            "status": "pass",
+            "failures": [],
+            "warnings": [
+              "coverage map does not account for each selected track exactly once"
+            ]
+          }
+        ],
+        "outcome": "confirmed"
+      }
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Wolfgang Amadeus Mozart",
+        "work": "Piano Concerto No. 23 in A major",
+        "key": "A major",
+        "catalogue_no": "K. 488",
+        "version": "完整钢琴与管弦乐协奏曲；按未注明节选的节目推定，现场华彩与装饰选择未公布。",
+        "movements": [
+          "Allegro",
+          "Adagio",
+          "Allegro assai"
+        ],
+        "typical_duration_min": [
+          24,
+          30
+        ],
+        "version_notes": "第二乐章为F-sharp minor。莫扎特留下第一乐章华彩，但演奏者也可能采用其他华彩或加入装饰，略微改变长度；钢琴与室内乐编制的后世改编不是本场所列管弦乐版本。",
+        "sources": [
+          {
+            "title": "Inextinguishable — Auckland Philharmonia",
+            "url": "https://aucklandphil.nz/concert/inextinguishable/",
+            "publication": "Auckland Philharmonia",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "列出第23号钢琴协奏曲及独奏Paul Lewis，未注明节选或改编。"
+          },
+          {
+            "title": "Mozart Momentum 1786 — Sony booklet",
+            "url": "https://static.qobuz.com/goodies/60/000148406.pdf",
+            "publication": "Sony Classical",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认K.488的调性、三个乐章名称及莫扎特第一乐章华彩。"
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "conductor": "Mitsuko Uchida（从键盘指挥）",
+          "orchestra": "The Cleveland Orchestra",
+          "soloists": [
+            "Mitsuko Uchida — piano"
+          ],
+          "label": "Decca",
+          "catalogue_no": "478 1524",
+          "recorded": "2008-12-04 至 2008-12-05，现场",
+          "venue": "Severance Hall, Cleveland",
+          "release_title": "Mozart: Piano Concertos Nos. 23 & 24",
+          "why": "Michael Tanner特别赞赏K.488慢乐章敢于深入悲伤、终乐章充分释放的处理；我据此把它排在安德斯内斯之前，因为情绪转换的解释力更突出，而我未完整试听这些录音。Guardian也肯定其室内乐透明度，适合反复留意钢琴与管乐怎样共同塑造乐句。取舍是真实的音质分歧：Tanner认为录音偏柔、处理不一致，因此若优先研究细小音色变化，下一版值得并听。",
+          "sources": [
+            {
+              "title": "Mozart — Piano Concertos Nos. 23 & 24",
+              "url": "https://www.classical-music.com/reviews/orchestral/mozart-piano-concertos-nos-23-24",
+              "publication": "BBC Music Magazine",
+              "critic": "Michael Tanner",
+              "kind": "review",
+              "judgement": "赞赏K.488慢乐章的深切悲伤和终乐章的释放；对偏柔且不一致的录音有保留。"
+            },
+            {
+              "title": "Mozart: Piano Concertos in A K488 & C minor K491; Uchida/Cleveland O",
+              "url": "https://www.theguardian.com/music/2009/oct/01/mozart-piano-concertos-review",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "肯定室内乐透明度和精细乐句，偶嫌速度偏慢。"
+            },
+            {
+              "title": "Mozart K488 & K491/Mitsuko Uchida",
+              "url": "https://www.classicalsource.com/cd/mozart-k488-k491-mitsuko-uchida/",
+              "publication": "The Classical Source",
+              "critic": "Graham Rogers",
+              "kind": "review",
+              "judgement": "认为这对熟悉协奏曲仍获得值得欢迎的新见解；同时核实日期、场地及唱片编号。"
+            },
+            {
+              "title": "Mozart Piano Concertos Nos. 24 & 23",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/mozart-piano-concertos-nos-24-23-5044",
+              "publication": "Decca／Universal Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认Decca发行、演奏者及4781524发行标识；2009年是发行年份。"
+            }
+          ],
+          "completeness_risk": "低：K.488约26:46，三个乐章齐全；专辑另有K.491，不属于今晚节目。",
+          "spotify_queries": [
+            "Mozart 23 Uchida Cleveland",
+            "Mozart K488 Uchida 4781524"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        },
+        {
+          "conductor": "Leif Ove Andsnes（从键盘指挥）",
+          "orchestra": "Mahler Chamber Orchestra",
+          "soloists": [
+            "Leif Ove Andsnes — piano"
+          ],
+          "label": "Sony Classical",
+          "catalogue_no": "19439854512",
+          "recorded": "2021-11-15 至 2021-11-18",
+          "venue": "Musikverein, Vienna",
+          "release_title": "Mozart Momentum 1786",
+          "why": "Sebastian Scotney赞赏自然的录音及钢琴、弦乐、性格鲜明管乐之间的对话，适合把K.488当作不断转换关系的室内乐来听。排在内田之后，是因为Malcolm Hayes虽肯定合作与克制，却觉得整张专辑较少传达莫扎特的创造自由，并对古乐风格弦乐与现代钢琴的融合有所保留。它的优势是录音空间自然，代价是按这两篇评论判断，情感冒险程度较低。",
+          "sources": [
+            {
+              "title": "Classical CDs: Toyshops, begging gods and a good year for Austrian music",
+              "url": "https://theartsdesk.com/classical-music/classical-cds-toyshops-begging-gods-and-good-year-austrian-music",
+              "publication": "The Arts Desk",
+              "critic": "Sebastian Scotney（Mozart段落）",
+              "kind": "review",
+              "judgement": "肯定自然的协奏曲录音、清楚而富性格的管乐，以及不强求效果的情绪变化。"
+            },
+            {
+              "title": "Mozart Momentum 1786",
+              "url": "https://www.classical-music.com/reviews/concerto/mozart-momentum-1786",
+              "publication": "BBC Music Magazine",
+              "critic": "Malcolm Hayes",
+              "kind": "review",
+              "judgement": "赞赏合作和避免刻意做效果；对创造自由及琴弦音色融合有所保留；四星。"
+            },
+            {
+              "title": "Critics' Choice: our favourite classical albums of 2022",
+              "url": "https://www.gramophone.co.uk/features/article/critics-choice-our-favourite-classical-albums-of-2022",
+              "publication": "Gramophone",
+              "critic": "Harriet Smith",
+              "kind": "award",
+              "judgement": "选为个人年度推荐，称赞其慷慨、充满合作精神的音乐表达。"
+            },
+            {
+              "title": "Mozart Momentum 1786 — Sony booklet",
+              "url": "https://static.qobuz.com/goodies/60/000148406.pdf",
+              "publication": "Sony Classical",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认K.488录于2021年11月维也纳；2020年不来梅场次属于专辑中的室内乐。"
+            }
+          ],
+          "completeness_risk": "低：第一张前三轨为完整K.488，共25:47；歌唱及室内乐曲目只是专辑搭配。",
+          "spotify_queries": [
+            "Mozart Momentum 1786 Andsnes",
+            "Mozart K488 Andsnes Mahler Chamber"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "Gramophone",
+            "The Arts Desk"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Murray Perahia（从键盘指挥）",
+          "orchestra": "English Chamber Orchestra",
+          "soloists": [
+            "Murray Perahia — piano"
+          ],
+          "label": "Sony Classical",
+          "catalogue_no": "88697757852",
+          "recorded": null,
+          "venue": null,
+          "release_title": "Mozart: Piano Concertos Nos. 21 & 23; Rondos K.382 & K.386",
+          "why": "Julian Haylock的全集比较特别赞赏佩拉希亚对内声部及细微表情的照顾，是非常值得继续核查的方向。零售资料还标注其K.488获2024年Building a Library推荐，但我未取得节目原始推荐结果，因此不据此授予排名。",
+          "sources": [
+            {
+              "title": "Mozart Piano Concertos: the best recordings",
+              "url": "https://www.classical-music.com/features/recordings/mozart-piano-concertos-best-recordings",
+              "publication": "BBC Music Magazine",
+              "critic": "Julian Haylock",
+              "kind": "comparative survey",
+              "judgement": "全集比较肯定佩拉希亚的诗意、内声部呈现及管弦乐处理；不是单独针对K.488的详细评论。"
+            },
+            {
+              "title": "Mozart: Piano Concertos Nos. 21 & 23",
+              "url": "https://www.prestomusic.com/classical/products/7996284--mozart-piano-concertos-nos-21-23",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "仅核实Sony编号、演奏者及K.488三个完整乐章；不把零售推荐标记计作专业评论。"
+            }
+          ],
+          "completeness_risk": "低：该发行K.488三个乐章合计约27:27；录音日期与发行日期需分开。",
+          "spotify_queries": [
+            "Mozart 23 Perahia English Chamber",
+            "Mozart 21 23 Perahia 88697757852"
+          ],
+          "what_is_unverified": "缺两家专业刊物对这一K.488录音的具体评价；2024年BBC推荐结果未从原始节目核实，录音日期和场地也未完成可靠核对。"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Mitsuko Uchida（从键盘指挥） / The Cleveland Orchestra / Mitsuko Uchida — piano / Decca",
+        "why": "Michael Tanner特别赞赏K.488慢乐章敢于深入悲伤、终乐章充分释放的处理；我据此把它排在安德斯内斯之前，因为情绪转换的解释力更突出，而我未完整试听这些录音。Guardian也肯定其室内乐透明度，适合反复留意钢琴与管乐怎样共同塑造乐句。取舍是真实的音质分歧：Tanner认为录音偏柔、处理不一致，因此若优先研究细小音色变化，下一版值得并听。",
+        "sources": [
+          {
+            "title": "Mozart — Piano Concertos Nos. 23 & 24",
+            "url": "https://www.classical-music.com/reviews/orchestral/mozart-piano-concertos-nos-23-24",
+            "publication": "BBC Music Magazine",
+            "critic": "Michael Tanner",
+            "kind": "review",
+            "judgement": "赞赏K.488慢乐章的深切悲伤和终乐章的释放；对偏柔且不一致的录音有保留。"
+          },
+          {
+            "title": "Mozart: Piano Concertos in A K488 & C minor K491; Uchida/Cleveland O",
+            "url": "https://www.theguardian.com/music/2009/oct/01/mozart-piano-concertos-review",
+            "publication": "The Guardian",
+            "critic": "Andrew Clements",
+            "kind": "review",
+            "judgement": "肯定室内乐透明度和精细乐句，偶嫌速度偏慢。"
+          },
+          {
+            "title": "Mozart K488 & K491/Mitsuko Uchida",
+            "url": "https://www.classicalsource.com/cd/mozart-k488-k491-mitsuko-uchida/",
+            "publication": "The Classical Source",
+            "critic": "Graham Rogers",
+            "kind": "review",
+            "judgement": "认为这对熟悉协奏曲仍获得值得欢迎的新见解；同时核实日期、场地及唱片编号。"
+          },
+          {
+            "title": "Mozart Piano Concertos Nos. 24 & 23",
+            "url": "https://www.deutschegrammophon.com/en/catalogue/products/mozart-piano-concertos-nos-24-23-5044",
+            "publication": "Decca／Universal Music",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认Decca发行、演奏者及4781524发行标识；2009年是发行年份。"
+          }
+        ],
+        "album": {
+          "id": "0mFcxHR9QQJkGj5MUjTrwK",
+          "name": "Mozart: Piano Concertos Nos. 24 & 23 (Live in Cleveland, 2008)",
+          "release_date": "2009-01-01",
+          "artists": [
+            "Wolfgang Amadeus Mozart",
+            "Mitsuko Uchida",
+            "The Cleveland Orchestra"
+          ],
+          "url": "https://open.spotify.com/album/0mFcxHR9QQJkGj5MUjTrwK"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:1IV2xPrv2mbHxSesXTBttX",
+            "name": "Piano Concerto No. 23 in A Major, K. 488: I. Allegro - Live at Severance Hall, Cleveland, 2008",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 702293,
+            "artists": [
+              "Wolfgang Amadeus Mozart",
+              "Mitsuko Uchida",
+              "The Cleveland Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:7CX6t6CR4LpkFkIDjJNQCl",
+            "name": "Piano Concerto No. 23 in A Major, K. 488: II. Adagio - Live at Severance Hall, Cleveland, 2008",
+            "disc": 1,
+            "track": 5,
+            "duration_ms": 407346,
+            "artists": [
+              "Wolfgang Amadeus Mozart",
+              "Mitsuko Uchida",
+              "The Cleveland Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:4guvapGAYMvUkrbpoLFgL9",
+            "name": "Piano Concerto No. 23 in A Major, K. 488: III. Allegro assai - Live at Severance Hall, Cleveland, 2008",
+            "disc": 1,
+            "track": 6,
+            "duration_ms": 497506,
+            "artists": [
+              "Wolfgang Amadeus Mozart",
+              "Mitsuko Uchida",
+              "The Cleveland Orchestra"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Allegro",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          },
+          {
+            "section": "Adagio",
+            "tracks": [
+              [
+                1,
+                5
+              ]
+            ]
+          },
+          {
+            "section": "Allegro assai",
+            "tracks": [
+              [
+                1,
+                6
+              ]
+            ]
+          }
+        ],
+        "total_min": 26.8,
+        "match_reason": "演奏者及曲目注明的2008年克利夫兰Severance Hall现场录音与目标一致；艺人栏未单独注明Mitsuko Uchida从键盘指挥的身份。第4–6轨依次完整覆盖K.488三个乐章，合计26:46；排除第1–3轨的K.491。",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Mitsuko Uchida（从键盘指挥） / The Cleveland Orchestra / Mitsuko Uchida — piano / Decca",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null
+        }
+      ],
+      "last_try": "2026-10-14T10:50:54+00:00"
+    },
+    {
+      "order": 3,
+      "spec": {
+        "composer": "Carl Nielsen",
+        "work": "Symphony No. 4, Det uudslukkelige（The Inextinguishable／《不灭》）",
+        "key": "采用发展性的调性布局，终结于E major；作品标题通常不附主调。",
+        "catalogue_no": "Op.29；FS76；CNW28",
+        "version": "完整原管弦乐交响曲，1914–1916；音乐会公告未指定旧版或现代校订版。",
+        "movements": [
+          "Allegro",
+          "Poco allegretto",
+          "Poco adagio quasi andante",
+          "Allegro"
+        ],
+        "typical_duration_min": [
+          31,
+          39
+        ],
+        "version_notes": "四个乐章连续演奏；发行划成一轨、两轨或四轨不自动意味着内容不同。现代Carl Nielsen Edition校正旧版细节，并不构成另一个通常独立演出的修订版本；速度与衔接处理足以造成数分钟差异。",
+        "sources": [
+          {
+            "title": "Symfoni nr.4, opus29 — CNW28",
+            "url": "https://www.kb.dk/dcm/cnw/document.xq?doc=cnw0028.xml",
+            "publication": "Royal Danish Library",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认作品编号、原管弦乐编制及四个有序乐章名称。"
+          },
+          {
+            "title": "Symphony No.4, The Inextinguishable",
+            "url": "https://www.laphil.com/works/symphony-no-4-the-inextinguishable",
+            "publication": "Los Angeles Philharmonic",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "列出约36分钟常规时长及两组定音鼓编制。"
+          },
+          {
+            "title": "Inextinguishable — Auckland Philharmonia",
+            "url": "https://aucklandphil.nz/concert/inextinguishable/",
+            "publication": "Auckland Philharmonia",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认演出第四交响曲，未注明节选或改编。"
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "conductor": "Sir Colin Davis",
+          "orchestra": "London Symphony Orchestra",
+          "soloists": [],
+          "label": "LSO Live",
+          "catalogue_no": "LSO0694",
+          "recorded": "2009-05，现场",
+          "venue": "Barbican, London",
+          "release_title": "Nielsen: Symphonies Nos.4 & 5",
+          "why": "Stephen Johnson将戴维斯与Vänskä、Blomstedt比较，认为它兼具严谨、强度、长线条和更丰富的人性变化；据此我把它排在卢伊西之前，而我未完整试听这些录音。它尤其适合理解开场冲突、木管间奏、弦乐悲剧性段落和终曲重现为何属于同一个持续变化的过程。取舍是快速而紧迫的推进，以及Guardian指出的偶发指挥哼唱，可能影响你专注细部。",
+          "sources": [
+            {
+              "title": "Nielsen: Symphonies Nos.4 & 5",
+              "url": "https://www.classical-music.com/reviews/orchestral/nielsen-symphonies-nos-4-5",
+              "publication": "BBC Music Magazine",
+              "critic": "Stephen Johnson",
+              "kind": "review",
+              "judgement": "比较Vänskä、Blomstedt，肯定强度、长线条和表情范围，并赞赏终曲重现保持推进；五星。"
+            },
+            {
+              "title": "Nielsen: Symphonies 4 and 5 — review",
+              "url": "https://www.theguardian.com/music/2011/jan/13/nielsen-symphonies-classical-cd-review",
+              "publication": "The Guardian",
+              "critic": "Tim Ashley",
+              "kind": "review",
+              "judgement": "肯定演奏与录音，但指出偶有哼唱。"
+            },
+            {
+              "title": "Symphony guide: Nielsen's Fourth",
+              "url": "https://www.theguardian.com/music/tomserviceblog/2014/mar/04/symphony-guide-nielsen-fourth-tom-service",
+              "publication": "The Guardian",
+              "critic": "Tom Service",
+              "kind": "comparative survey",
+              "judgement": "五版比较将戴维斯列为快速、爆发力强的关键版本。"
+            },
+            {
+              "title": "Nielsen: Symphonies Nos.4 & 5 — LSO Live",
+              "url": "https://lsolive.lso.co.uk/collections/all-products/products/lso0694-nielsen",
+              "publication": "LSO Live",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认LSO0694；第四录于2009年5月，不能误用同盘第五的2010年日期。"
+            }
+          ],
+          "completeness_risk": "低：四个连续乐章齐全，使用现代校订版；专辑中的第五交响曲不是本场节目。",
+          "spotify_queries": [
+            "Nielsen 4 Colin Davis LSO",
+            "Nielsen Inextinguishable LSO0694"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        },
+        {
+          "conductor": "Sakari Oramo",
+          "orchestra": "Royal Stockholm Philharmonic Orchestra",
+          "soloists": [],
+          "label": "BIS",
+          "catalogue_no": "BIS-2028 SACD",
+          "recorded": "2012-08",
+          "venue": "Stockholm Concert Hall",
+          "release_title": "Nielsen: Symphonies Nos.4 & 5",
+          "why": "Stephen Johnson特别肯定奥拉莫对长旋律和整体方向的掌握，以及终曲主题重现时不拖慢速度；它适合反复追踪主题怎样穿过冲突继续生长。排在前两版之后，是因为Johnson同时认为它尚欠最原始的抓人力量，而Guardian的年度推荐更强调自然推进，显示评价分歧集中在冲击力而非结构能力。它是适合细读的选择，但不应仅因BIS的录音名声就假定情感表现同样最强。",
+          "sources": [
+            {
+              "title": "Nielsen: Symphonies Nos.4 & 5",
+              "url": "https://www.classical-music.com/reviews/orchestral/nielsen-symphonies-nos-4-5-2",
+              "publication": "BBC Music Magazine",
+              "critic": "Stephen Johnson",
+              "kind": "review",
+              "judgement": "肯定长线条、整体方向和终曲速度处理，但认为原始冲击力仍稍欠；四星。"
+            },
+            {
+              "title": "The best classical CDs of 2014",
+              "url": "https://www.theguardian.com/music/musicblog/2014/dec/19/best-classical-cds-of-2014",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "award",
+              "judgement": "入选个人年度十佳，赞赏推进及慢乐章自然成长。"
+            },
+            {
+              "title": "Nielsen — Symphonies Nos.4 and 5",
+              "url": "https://bis.eclassical.com/label/bis/nielsen-symphonies-nos-4-and-5.html",
+              "publication": "BIS",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认BIS-2028、演奏者和完整曲目；不采用页面上的宣传引语作为独立评价。"
+            },
+            {
+              "title": "Nielsen: Symphonies Nos.4 & 5 — recording metadata",
+              "url": "https://www.prestomusic.com/classical/products/8037020--nielsen-symphonies-nos-4-5",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "核实第四录于2012年8月、Stockholm Concert Hall；同盘第五录于2013年。"
+            }
+          ],
+          "completeness_risk": "低：完整四乐章，约35分钟；各平台少量时间差可能来自曲目边界或元数据，不自动表示删节。",
+          "spotify_queries": [
+            "Nielsen 4 Oramo Stockholm",
+            "Nielsen Inextinguishable BIS 2028"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Fabio Luisi",
+          "orchestra": "Danish National Symphony Orchestra",
+          "soloists": [],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "486 3475（数字双曲发行）；486 3471（全集3CD，含同一录音）",
+          "recorded": "2022-01-31 至 2022-02-01",
+          "venue": "DR Koncerthuset, Copenhagen，主音乐厅",
+          "release_title": "Nielsen: Symphonies Nos.4 & 5",
+          "why": "Ted Libbey认为此版既有力量又能阐明作品，特别肯定慢乐章弦乐和终曲两组定音鼓的空间对立；这是把高潮听成声部冲突、而不只是音量增长的有力选择。排在戴维斯之后，是因为戴维斯获得更具体的长线条与多层表情比较支持；卢伊西则排在奥拉莫之前，因为现有评价更明确支持其强烈戏剧性。取舍是较宽大的厅堂声，Libbey也指出场地本身容易偏轰鸣；Gramophone大奖只作交叉支持，不单独决定排名。",
+          "sources": [
+            {
+              "title": "Carl Nielsen: Symphonies Nos.4 (The Inextinguishable) and 5",
+              "url": "https://www.theabsolutesound.com/articles/carl-nielsen-symphonies-nos-4-the-inextinguishable-and-5/",
+              "publication": "The Absolute Sound",
+              "critic": "Ted Libbey",
+              "kind": "review",
+              "judgement": "与Karajan、Martinon比较后高度肯定；特别称赞弦乐表达和左右定音鼓的空间关系。"
+            },
+            {
+              "title": "Gramophone Classical Music Awards 2023",
+              "url": "https://www.gramophone.co.uk/awards/gramophone-classical-music-awards-2023",
+              "publication": "Gramophone",
+              "critic": "Gramophone评审团",
+              "kind": "award",
+              "judgement": "这一第四、第五组合获得Orchestral奖及Recording of the Year。"
+            },
+            {
+              "title": "Nielsen Symphonies Nos.4 & 5",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/nielsen-symphonies-nos-4-5-12804",
+              "publication": "Deutsche Grammophon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认数字发行标识4863475、演奏者及2022年发行；录音日期由Libbey正文核实。"
+            },
+            {
+              "title": "Nielsen The Symphonies",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/nielsen-the-symphonies-12919",
+              "publication": "Deutsche Grammophon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认全集3CD编号4863471；2023年是全集发行年份。"
+            }
+          ],
+          "completeness_risk": "低：完整四乐章；不要混淆数字双曲发行与全集编号，也不要把另一场视频演出视为同一录音。",
+          "spotify_queries": [
+            "Nielsen 4 Luisi Danish National",
+            "Nielsen Symphonies 4 5 Fabio Luisi"
+          ],
+          "professional_sources": [
+            "Gramophone"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (Gramophone); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Sir Colin Davis / London Symphony Orchestra / LSO Live",
+        "why": "Stephen Johnson将戴维斯与Vänskä、Blomstedt比较，认为它兼具严谨、强度、长线条和更丰富的人性变化；据此我把它排在卢伊西之前，而我未完整试听这些录音。它尤其适合理解开场冲突、木管间奏、弦乐悲剧性段落和终曲重现为何属于同一个持续变化的过程。取舍是快速而紧迫的推进，以及Guardian指出的偶发指挥哼唱，可能影响你专注细部。",
+        "sources": [
+          {
+            "title": "Nielsen: Symphonies Nos.4 & 5",
+            "url": "https://www.classical-music.com/reviews/orchestral/nielsen-symphonies-nos-4-5",
+            "publication": "BBC Music Magazine",
+            "critic": "Stephen Johnson",
+            "kind": "review",
+            "judgement": "比较Vänskä、Blomstedt，肯定强度、长线条和表情范围，并赞赏终曲重现保持推进；五星。"
+          },
+          {
+            "title": "Nielsen: Symphonies 4 and 5 — review",
+            "url": "https://www.theguardian.com/music/2011/jan/13/nielsen-symphonies-classical-cd-review",
+            "publication": "The Guardian",
+            "critic": "Tim Ashley",
+            "kind": "review",
+            "judgement": "肯定演奏与录音，但指出偶有哼唱。"
+          },
+          {
+            "title": "Symphony guide: Nielsen's Fourth",
+            "url": "https://www.theguardian.com/music/tomserviceblog/2014/mar/04/symphony-guide-nielsen-fourth-tom-service",
+            "publication": "The Guardian",
+            "critic": "Tom Service",
+            "kind": "comparative survey",
+            "judgement": "五版比较将戴维斯列为快速、爆发力强的关键版本。"
+          },
+          {
+            "title": "Nielsen: Symphonies Nos.4 & 5 — LSO Live",
+            "url": "https://lsolive.lso.co.uk/collections/all-products/products/lso0694-nielsen",
+            "publication": "LSO Live",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认LSO0694；第四录于2009年5月，不能误用同盘第五的2010年日期。"
+          }
+        ],
+        "album": {
+          "id": "5bbIyNmwADLGhdpWXUKR30",
+          "name": "Nielsen: Symphonies Nos. 4 & 5",
+          "release_date": "2011-01-11",
+          "artists": [
+            "Carl Nielsen",
+            "London Symphony Orchestra",
+            "Sir Colin Davis"
+          ],
+          "url": "https://open.spotify.com/album/5bbIyNmwADLGhdpWXUKR30"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:3FmIrfXI2kt8CaR6oKWTOU",
+            "name": "Symphony No. 4, Op. 29, FS 76 \"The Inextinguishable\": I. Allegro",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 596229,
+            "artists": [
+              "Carl Nielsen",
+              "Sir Colin Davis",
+              "London Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:0GqJ2DhlRPQ5SHuZBHYzhW",
+            "name": "Symphony No. 4, Op. 29, FS 76 \"The Inextinguishable\": II. Poco allegretto",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 271186,
+            "artists": [
+              "Carl Nielsen",
+              "Sir Colin Davis",
+              "London Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:5SpljkLx8uXZ0dPU1e8QI8",
+            "name": "Symphony No. 4, Op. 29, FS 76 \"The Inextinguishable\": III. Poco adagio quasi andante",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 516493,
+            "artists": [
+              "Carl Nielsen",
+              "Sir Colin Davis",
+              "London Symphony Orchestra"
+            ]
+          },
+          {
+            "uri": "spotify:track:2UJgEu7xrGwEvFqGD7Tnoy",
+            "name": "Symphony No. 4, Op. 29, FS 76 \"The Inextinguishable\": IV. Allegro",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 496333,
+            "artists": [
+              "Carl Nielsen",
+              "Sir Colin Davis",
+              "London Symphony Orchestra"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Allegro",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Poco allegretto",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Poco adagio quasi andante",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "section": "Allegro",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          }
+        ],
+        "total_min": 31.3,
+        "match_reason": "根据所给候选资料，指挥、乐团、专辑标题及发行日期均匹配；第1–4轨按序构成完整第四交响曲，总时长31:19。排除第五交响曲的第5–7轨。另一候选2FUstK3JRfeFp6hSbwKebk亦显示相同录音的匹配信息，此处选定一个发行条目。",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Sir Colin Davis / London Symphony Orchestra / LSO Live",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null
+        }
+      ],
+      "last_try": "2026-10-14T10:51:42+00:00"
+    }
+  ],
+  "matched_at": "2026-10-14T10:52:21+00:00"
+}

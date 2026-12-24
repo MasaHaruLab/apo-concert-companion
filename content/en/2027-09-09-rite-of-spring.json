@@ -1,0 +1,474 @@
+{
+  "concert_id": "2027-09-09-rite-of-spring",
+  "files": {
+    "research.md": {
+      "source_sha256": "b527fa53709ebd5619ebfccf4d418d7011399b6d7a0194f057a7ccc3b470da88",
+      "blocks": [
+        {
+          "source_sha256": "c1b0074cbf7c0406a3840882e8f711c9dff4fdc15ea9eee06ab43249926deffe",
+          "source": "## 1. 德彪西《游戏》 · Debussy — Jeux",
+          "text": "## 1. Debussy — Jeux"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "3c8385a42d59c88bd05fa282358a95729a704d003c09b8e3bb60b3c212edfeac",
+          "source": "黄昏，一只网球滚进花园。寻找它的一男两女停下脚步，试探、追逐、赌气，又彼此靠近。德彪西（Claude Debussy，１８６２—１９１８）把这样轻得几乎没有重量的情节，写成了晚年最大胆的管弦乐作品之一。",
+          "text": "At dusk, a tennis ball rolls into a garden. A man and two women searching for it stop, test one another, chase, sulk and draw close again. Claude Debussy (1862–1918) made this almost weightless plot into one of his boldest late orchestral works."
+        },
+        {
+          "source_sha256": "1ca2db748c1c9596adb7093f7da0a0fc59f514894e1c16f26f5e16c10569de58",
+          "source": "创作《游戏》时，他已年届五十。《牧神午后前奏曲》（Prélude à l’après-midi d’un faune）、歌剧《佩利亚斯与梅丽桑德》（Pelléas et Mélisande）和《大海》（La Mer），早已改变了人们对音乐如何流动的想象。他让和声不必急着抵达终点，让音色能够组织故事；到了《游戏》，连故事本身也变得难以捉摸。一个姿态刚刚出现，便被另一个姿态接走，音乐仿佛始终生活在“下一秒会怎样”的期待里。[1]",
+          "text": "He was fifty when he composed Jeux. Prélude à l’après-midi d’un faune, the opera Pelléas et Mélisande and La Mer had already changed ideas of how music could flow. Harmony need not hurry to a destination, and timbre could organise a story; in Jeux, even the story becomes elusive. One gesture barely appears before another takes over, as though music lives perpetually in anticipation of the next second.[1]"
+        },
+        {
+          "source_sha256": "808e12eda5b54c06839dd65fb958c66f5cf445c50ecbce9ab0b4be9a31537dab",
+          "source": "那时的德彪西承受着经济压力，健康也逐渐恶化。然而，这部作品听起来异常年轻：敏捷、好奇，带着一点不肯把心意说透的顽皮。晚年的他仍在寻找新的音乐形状。[2]",
+          "text": "Debussy was then under financial pressure and his health was deteriorating. Yet the work sounds unusually young: agile, curious and mischievously unwilling to reveal its feelings fully. Late in life he was still searching for new musical shapes.[2]"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "3eb44dafb1f1350d229c8467ac33b3ad0a8916084d87fc9754a0b795cc049af7",
+          "source": "委约来自谢尔盖·佳吉列夫（Sergei Diaghilev）的俄罗斯芭蕾舞团（Ballets Russes）。这支舞团把作曲、绘画、服装与舞蹈聚集在同一舞台上，让巴黎观众不断遭遇新的审美刺激。《游戏》的情节和编舞由瓦斯拉夫·尼金斯基（Vaslav Nijinsky）构思，舞台设计出自莱昂·巴克斯特（Léon Bakst）。[2]",
+          "text": "The commission came from Sergei Diaghilev’s Ballets Russes. Bringing composition, painting, costume and dance onto one stage, the company continually exposed Parisian audiences to new aesthetic experiences. Vaslav Nijinsky devised Jeux’s scenario and choreography, with designs by Léon Bakst.[2]"
+        },
+        {
+          "source_sha256": "e2d049b6254a693390cf3ed8b7bc45d79716546989d450f7869abc894a70a4ac",
+          "source": "它的现代感藏在看似普通的细节里。舞台上没有神话英雄，只有穿运动服的年轻人；花园由电灯照亮，网球成为偶遇的契机。人工照明延长了白昼，也让夜色中的身体、目光和欲望获得新的活动空间。舞蹈研究者汉娜·耶尔维宁（Hanna Järvinen）指出，作品对当代生活的呈现，正是当时观众感到不自在的重要原因。[3]",
+          "text": "Its modernity hides in apparently ordinary details. The stage has young people in sportswear rather than mythological heroes; electric lights illuminate the garden and a tennis ball occasions an encounter. Artificial light extends daylight, giving bodies, glances and desires new room to move after dark. Dance scholar Hanna Järvinen argues that this presentation of contemporary life was an important source of the original audience’s discomfort.[3]"
+        },
+        {
+          "source_sha256": "20913aa9e3eb7cfb0105610f411d6e6ca4e00111be05275ba6ddaf9a649bbb47",
+          "source": "１９１３年５月１５日，《游戏》在巴黎香榭丽舍剧院（Théâtre des Champs-Élysées）首演，由皮埃尔·蒙特（Pierre Monteux）指挥。两周之后，《春之祭》的首演风波席卷巴黎，《游戏》随之被挤到了聚光灯之外。直到２０世纪中叶，皮埃尔·布列兹（Pierre Boulez）等作曲家重新倾听它，才发现这部轻盈的作品已经打开了通往未来的门。[2]",
+          "text": "Jeux premiered at Paris’s Théâtre des Champs-Élysées on 15 May 1913 under Pierre Monteux. Two weeks later the uproar surrounding The Rite of Spring swept Paris and pushed Jeux out of the spotlight. Only in the mid-twentieth century, when composers including Pierre Boulez listened afresh, was this light work recognised as a door into the future.[2]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "f0765b7f9d9f84f4bbd2625e6abc435a42ba2d61d951984ec9a6592ce43023ed",
+          "source": "德彪西最初并不喜欢这个题材；佳吉列夫提高酬金之后，他才接受委约。真正动笔时，他却迅速投入，约一个月便写出了初稿。他给安德烈·卡普莱（André Caplet）写信，说自己要为这部音乐找到一支“没有脚”的乐队。[4]",
+          "text": "Debussy initially disliked the subject, accepting only after Diaghilev raised the fee. Once writing, however, he quickly became absorbed, completing a first draft in about a month. He wrote to André Caplet that he wanted an orchestra “without feet” for this music.[4]"
+        },
+        {
+          "source_sha256": "2aa6f5c6c36076ac76f685e08f628937f03e04e2cb691d9467554e07cf3a7275",
+          "source": "这个奇妙的愿望几乎可以直接拿来指导聆听。舞台上的人需要脚步，音乐却想摆脱沉重的踏地感：动作可以发生，重心可以移动，声音仍然像悬浮在空气中。德彪西对尼金斯基的编舞颇有怨言，觉得自己的节奏被踩坏了；两位艺术家对身体与音乐的关系，有着不同的理解。[4]",
+          "text": "That extraordinary wish can guide listening directly. The people onstage need footsteps, but music seeks freedom from heavy contact with the ground: gestures occur and centres of gravity shift while sound remains suspended in air. Debussy complained considerably about Nijinsky’s choreography, feeling his rhythms were being trampled; the artists understood the relationship between body and music differently.[4]"
+        },
+        {
+          "source_sha256": "91f4cc92f68cef4dd3b2cb498f1ded42ec31d24e55b08eb81e4911e7f3ecd06c",
+          "source": "布列兹后来把《游戏》比作穿着运动服的《牧神午后》。这个比喻很传神：牧神与仙女的欲望来到现代花园，神话的距离消失了，留下人际关系中那些细小、尴尬而诱人的瞬间。[4]",
+          "text": "Boulez later compared Jeux to Afternoon of a Faun in sportswear. It is a telling image: the faun’s and nymphs’ desires enter a modern garden, mythological distance disappears, and the small, awkward, enticing moments of human relationships remain.[4]"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical features and how to listen"
+        },
+        {
+          "source_sha256": "0b9634507655687741b87f70ffe6c6b096b9886bf4f0cc8c97230c785d2d2a94",
+          "source": "开头先听“空间”。缓慢的引子里，木管奏出向下移动的全音和声（whole-tone harmony），弦乐维持细长的背景，圆号、竖琴与钢片琴（celesta）点亮另一些细节。全音音阶的音与音等距排列，削弱了传统调性中明确的引力，像一条看不见尽头的花园小径。[5]",
+          "text": "Hear “space” first at the opening. In the slow introduction, woodwinds descend through whole-tone harmony, strings maintain a slender background, and horns, harps and celesta illuminate other details. The whole-tone scale spaces notes evenly, weakening traditional tonality’s clear pull, like a garden path with no visible end.[5]"
+        },
+        {
+          "source_sha256": "270ce78ead1d02936d28eb32e3baf2516cfc20b653c2666db8da60af99888e84",
+          "source": "随后进入谐谑的段落（scherzando），短音和快速音型让空气忽然活动起来。这里值得追踪的是一个小动作怎样改变：同一轮廓换了乐器，力度稍稍收敛，速度有所调整，情绪便从嬉戏转向犹疑。全曲有六十余次速度变化，但许多变化细微得像说话时的停顿与转念。[4][5]",
+          "text": "The scherzando then sets the air moving with short notes and rapid figures. Follow how a small gesture changes: the same contour moves to another instrument, dynamics soften slightly, tempo adjusts and play turns to hesitation. There are more than sixty tempo changes, many as subtle as a pause or change of mind in speech.[4][5]"
+        },
+        {
+          "source_sha256": "dc20b357b94e843ce57c9146acf77053e4c0faa47391e7161c220d762c15756b",
+          "source": "也要听声音之间的交接。旋律常常只说半句话，便让另一个声部续上；几种节奏同时活动，使乐队像一群彼此观察的人。音色的变化因此承担了结构作用：你可以通过“谁接过了这个动作”，听见音乐正在往哪里走。[6]",
+          "text": "Hear handovers between sounds too. A melody often speaks only half a sentence before another part continues; several simultaneous rhythms make the orchestra resemble people watching one another. Timbre thus helps shape the structure: following who takes over a gesture tells you where the music is going.[6]"
+        },
+        {
+          "source_sha256": "afbc72459c0c256788c1991080fe7e783c6e59c3bd1239a51569b9ef12a2a3b0",
+          "source": "接近后段，三人舞（pas de trois）与圆舞曲般的段落让线条逐渐舒展开来。前面短促的材料长成更宽的旋律，亲密感也随之增加。留意这些较完整的句子怎样仍与早先的碎片相连：德彪西让你感到关系正在成熟，却始终保留随时转身的可能。[6]",
+          "text": "Later, the pas de trois and waltz-like passages gradually broaden the lines. Earlier short material grows into wider melody, increasing intimacy. Notice how more complete sentences remain connected to earlier fragments: Debussy makes a relationship feel as though it is maturing while preserving the possibility of turning away at any moment.[6]"
+        },
+        {
+          "source_sha256": "bcc384eee00174bc5077b633479a93d80294326971ce7067fb34a41ee3e71890",
+          "source": "最后，另一只网球打破了三人的拥抱，他们消失在夜色中。把这个情节留在耳边，结尾的撤退便格外动人：灯还亮着，花园还在，刚才发生的事情已经无法抓住。[2]",
+          "text": "Finally another tennis ball interrupts the three figures’ embrace and they disappear into the night. Keep this plot in your ear and the ending’s retreat becomes moving: lights remain on, the garden remains, but what just happened can no longer be grasped.[2]"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Connections with this concert"
+        },
+        {
+          "source_sha256": "3317965f622a43c45e310efadd5ef037d09e22ade133d2eb71cbdbacda2397cf",
+          "source": "皮埃尔·布勒兹（Pierre Bleuse）自２０２３年起担任当代乐团（Ensemble intercontemporain）音乐总监，长期投入新音乐的演奏。他的工作背景，使这场节目中“现代声音怎样诞生”的联系尤其值得期待。[7]",
+          "text": "Pierre Bleuse has been Music Director of Ensemble intercontemporain since 2023 and is deeply involved in new music. His background makes the programme’s connections around the birth of modern sound especially inviting.[7]"
+        },
+        {
+          "source_sha256": "55b099cd41014ba7a945b7fcee0bea27704618bef6ecc6bf0019d7e6b8ad3fb9",
+          "source": "《游戏》作为开场，会先把耳朵调得敏锐：注意轻微的变化，注意一句话尚未完成时已经发生的转折。等《春之祭》到来，同样来自１９１３年的节奏与音色实验，将展现另一种规模和重量。一个从人与人之间的距离出发，一个把整片大地带上舞台。[2][8]",
+          "text": "As the opening, Jeux sharpens our ears for slight changes and turns that happen before a sentence is finished. When The Rite of Spring arrives, experiments in rhythm and timbre from the same year, 1913, take on a different scale and weight. One begins with distances between people; the other brings the whole earth onto the stage.[2][8]"
+        },
+        {
+          "source_sha256": "8091fcaeee59f38c83c8efad39eaa88275680f326d9abca65eb96d73c552b4f4",
+          "source": "## 2. 萨莉娜·费舍尔《小提琴协奏曲》 · Salina Fisher — Violin Concerto",
+          "text": "## 2. Salina Fisher — Violin Concerto"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "c3d35427df3a16f55ee5e1c4019bfa3b5db859eec462a0fa7da23c2c2357fbe4",
+          "source": "惠灵顿的雨落在不同表面上，声音也随之改变。水滴敲击屋顶、街道与积水，密集起来便形成无数节奏的叠合。萨莉娜·费舍尔（Salina Fisher）曾把这样的经验写进管弦乐作品《雨相》（Rainphase）：雨的形状与无形、透明与浓密、躁动与平静，都成为她组织声音的材料。[9]",
+          "text": "Wellington rain changes sound as it lands on different surfaces. Drops strike roofs, streets and puddles, their density creating countless overlapping rhythms. Salina Fisher put this experience into her orchestral Rainphase: rain’s shaped and shapeless qualities, transparency and thickness, restlessness and calm all became materials for organising sound.[9]"
+        },
+        {
+          "source_sha256": "cd1beb2ec9ba9dba84cd2660ed09add0f24681c84d6a4a35396c71eb10f5cbea",
+          "source": "这位新西兰作曲家同时也是小提琴演奏者。她学习过作曲与小提琴，获得富布赖特奖学金赴纽约曼哈顿音乐学院（Manhattan School of Music）深造，并在２０１６、２０１７年连续获得ＳＯＵＮＺ当代音乐奖（SOUNZ Contemporary Award）。她也参与新西兰交响乐团的演奏，熟悉坐在乐队内部时声音如何相互影响。[10][11]",
+          "text": "This New Zealand composer is also a violinist. She studied both composition and violin, went to New York’s Manhattan School of Music on a Fulbright scholarship and won the SOUNZ Contemporary Award in successive years, 2016 and 2017. She has played with the New Zealand Symphony Orchestra too, understanding how sounds interact from inside an ensemble.[10][11]"
+        },
+        {
+          "source_sha256": "feff23be142a02aa9adb53e05e66bf9ed43bfe5e409664ca52aaf5d5feac12c0",
+          "source": "她的音乐常从特殊音色中寻找抒情性。日本文化背景、小提琴与筝（koto）的演奏经验，以及与毛利传统乐器（taonga pūoro）演奏者的合作，共同构成了她的创作生活。到了这部《小提琴协奏曲》，一种自己亲手演奏的乐器，成为她与另一位演奏者交流的中心。[10]",
+          "text": "Her music often finds lyricism in unusual timbres. Her Japanese cultural background, experience playing violin and koto, and collaborations with taonga pūoro (Māori traditional instruments) performers together shape her creative life. In this Violin Concerto, an instrument she plays herself becomes the centre of communication with another performer.[10]"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "86db27d04a240569a51d54ff1682bdb5e3366b42aa06bb87e88f47faaa7fbf84",
+          "source": "这部协奏曲为日内瓦·刘易斯（Geneva Lewis）而作，获得博尔莱蒂—布伊托尼基金会（Borletti-Buitoni Trust）的支持。刘易斯是该基金会２０２２年的获奖音乐家；基金会的年度报告把费舍尔为她创作的协奏曲列入支持的新作项目。[12]",
+          "text": "The concerto was written for Geneva Lewis with support from the Borletti-Buitoni Trust. Lewis was a 2022 award recipient; the Trust’s annual report lists Fisher’s concerto for her among its supported new-work projects.[12]"
+        },
+        {
+          "source_sha256": "6d830a7c753d18fe8166ee48cb955c2a72699de10a86aaf34a012a1b8ebd4ab9",
+          "source": "这让作品拥有一个具体而鲜活的起点：作曲家面对的是一位真实的演奏者，一双手、一种呼吸、一种组织乐句的方式。协奏曲传统中，那种“一个人站在许多人面前”的戏剧关系，也由此获得了个人尺度。",
+          "text": "This gives the work a specific, living starting point: the composer faces a real performer, a pair of hands, a breath and a way of shaping phrases. The concerto tradition’s drama of one person standing before many thus acquires a personal scale."
+        },
+        {
+          "source_sha256": "71f3e305155a361e337a8ab867f72fc68abff91d3cf415cf14200f2c1a5c677e",
+          "source": "刘易斯拥有新西兰与美国的成长背景，曾师从米丽娅姆·弗里德（Miriam Fried）和米哈埃拉·马丁（Mihaela Martin）。她既演奏协奏曲，也长期参与室内乐。２０２３年，她与ＢＢＣ威尔士国家管弦乐团合作，在皇家阿尔伯特音乐厅完成逍遥音乐节（BBC Proms）首演。２０２７年７月的卡迪夫演出计划，又将她与这支乐团带到费舍尔的协奏曲面前。[13][14]",
+          "text": "Lewis grew up with New Zealand and American backgrounds and studied with Miriam Fried and Mihaela Martin. She performs concertos and is deeply involved in chamber music. In 2023 she made her BBC Proms debut at the Royal Albert Hall with the BBC National Orchestra of Wales; a planned Cardiff concert in July 2027 brings her and that orchestra to Fisher’s concerto.[13][14]"
+        },
+        {
+          "source_sha256": "b55c5bf6ce6ed4627994753d37e1cd73900e3e57f8af4542d60e9ef22b8890d8",
+          "source": "９月９日的奥克兰演出，将由她担任这部作品南半球首演的独奏。对于当地听众，这是一位从新西兰走向国际舞台的音乐家，把另一位新西兰音乐家的新声音带回来的时刻。[8]",
+          "text": "In Auckland on 9 September she is the soloist for its Southern Hemisphere premiere. For local listeners, a musician who has travelled from New Zealand onto the international stage brings back another New Zealand musician’s new voice.[8]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "4053a9c090690777725ea970c85330e8362435b8083c184cdec97ef156eca1ec",
+          "source": "费舍尔七岁时，钢琴老师教她把自己编出的音乐写下来。后来，来访的荷兰管乐合奏团（Nederlands Blazers Ensemble）让她有机会参与演奏自己的第一首作品。纸上的想法突然成为真实声音，那种兴奋让她从此迷上作曲。[15]",
+          "text": "At seven, Fisher’s piano teacher taught her to write down music she invented. Later a visit from the Nederlands Blazers Ensemble gave her the opportunity to participate in performing her first composition. Ideas on paper suddenly became actual sound; the excitement made her fall in love with composing.[15]"
+        },
+        {
+          "source_sha256": "92f7171a1307170def245fbdbc424c4606c6235c75c6697c182b2ebab32fdfd2",
+          "source": "多年后，另一场相遇发生在汽车收音机旁。编舞家杰西卡·朗（Jessica Lang）正在筹划一部与金缮有关的芭蕾，偶然听见费舍尔的钢琴三重奏《金缮》（Kintsugi），便找到了音乐上的伙伴。２０２４年，太平洋西北芭蕾舞团（Pacific Northwest Ballet）的《黑浪》（Black Wave）采用了她的《金缮》《雨相》和《疗愈》（Heal）。[10][15]",
+          "text": "Years later another encounter happened through a car radio. Choreographer Jessica Lang was planning a ballet connected with kintsugi when she happened to hear Fisher’s piano trio Kintsugi, finding a musical partner. Pacific Northwest Ballet’s Black Wave used Fisher’s Kintsugi, Rainphase and Heal in 2024.[10][15]"
+        },
+        {
+          "source_sha256": "4bc2fade7ced27e89eb23fac4e9411c3fac70329585bc1293d1ce7f13c6e5ee2",
+          "source": "金缮修补破裂的器物，让裂痕成为可见的纹理。费舍尔被其中脆弱与坚韧并存的意味打动。这种兴趣也帮助我们认识她：细微的声音可以承载很重的感情，一次停顿、一道音色的改变，都可能成为表达的关键。[15]",
+          "text": "Kintsugi repairs broken objects while making cracks into visible patterns. Fisher was drawn to its coexistence of fragility and resilience. That interest helps us understand her: small sounds can carry heavy feelings, and a pause or timbral change can become an expressive key.[15]"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical features and how to listen"
+        },
+        {
+          "source_sha256": "72e8ae08dc5243afa887afb3c0c99443f47db468ff39609b71ad1f6c0bb0a215",
+          "source": "认识费舍尔的小提琴语言，可以从她另一首作品《光》（Hikari）进入。这首２０２３年的独奏作品为阿莱克西·肯尼（Alexi Kenney）而作，探索小提琴温暖的歌唱性与透明音色之间的关系；其中的空弦跨弦写法，向巴赫《恰空》（Chaconne）致意。[16]",
+          "text": "An entrance to Fisher’s violin language is another work, Hikari (Light). Written for Alexi Kenney in 2023, this solo piece explores the relationship between the violin’s warm singing and transparent timbres; its open-string crossings pay homage to Bach’s Chaconne.[16]"
+        },
+        {
+          "source_sha256": "6dba0509f9450a3f17cde529179ae92267597d9d44400f996b991cfbf0c0da74",
+          "source": "带着这种对共鸣的兴趣听协奏曲，首先留意独奏第一次进入时，乐队与它之间的距离。你可以把注意力放在声音的边缘：弓弦接触的质感、一个音怎样延长、乐句怎样获得呼吸。听见这些细节，便容易从“欣赏技巧”进入“听见一个人在说话”。",
+          "text": "Bring this interest in resonance to the concerto, first noticing the distance between soloist and orchestra at the initial entrance. Attend to sound’s edges: bow-string contact, the way a note extends, how a phrase breathes. Such details help move from admiring technique to hearing someone speak."
+        },
+        {
+          "source_sha256": "f0450da0ca7baaf6bdd8559fb09115ff60825cf0d5333b91c228179938dc6e6b",
+          "source": "作品向前展开时，再追踪独奏与乐队如何交换主动权。一个独奏乐句结束以后，听听周围的声部怎样回应；当声音变密，留意小提琴是否仍保持自己的轮廓。协奏曲的戏剧性，往往就存在于这些关系的变化中。",
+          "text": "As the piece unfolds, track the exchange of initiative between soloist and orchestra. After a solo phrase, hear the surrounding responses; when sound thickens, notice whether the violin keeps its own outline. A concerto’s drama often lives in such changing relationships."
+        },
+        {
+          "source_sha256": "d3ad2087c6be4f703887821da717f13f3c1571bfd193fcfd6ec3e54c34702f7f",
+          "source": "还可以把“抒情”听得更宽一些。歌唱感可能来自连贯的旋律，也可能来自音色缓慢变亮、张力逐渐松开，或者一句话停下后留下的余韵。费舍尔在《雨相》中曾特别关注雨滴汇成复杂纹理的过程；这种对细小声音与整体关系的敏感，是进入她音乐世界的一条有用路径。[9]",
+          "text": "Let lyricism have a wider meaning too. Songfulness may come from continuous melody, but also from slowly brightening timbre, gradually relaxing tension or resonance after a sentence stops. In Rainphase, Fisher paid particular attention to drops gathering into complex textures; this sensitivity to small sounds and the whole offers a useful path into her musical world.[9]"
+        },
+        {
+          "source_sha256": "6ca099d7a927a66887433abfc228a33830a2e4f0b72dacfa78f0c84cf9a16a32",
+          "source": "临近结尾，回想独奏最初给你的印象：同一种音色经过整段旅程，是否已经有了不同的情感重量？让这个问题陪着最后的收束，你会开始听见新作如何建立自己的记忆。",
+          "text": "Near the ending, recall your first impression of the solo voice: has the same timbre acquired different emotional weight through the journey? Carry that question through the close and you begin to hear how a new work establishes its own memory."
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Connections with this concert"
+        },
+        {
+          "source_sha256": "d5ee8ac1284230d7047381fd75409bbb5a0aef3bac00cc18900c911dc3774caf",
+          "source": "费舍尔与奥克兰爱乐已有创作联系。她与杰罗姆·卡瓦纳·波乌塔马（Jerome Kavanagh Poutama）共同创作的《帕帕图阿努库》（Papatūānuku），由乐团委约，并于２０２３年在这里首演。[17]",
+          "text": "Fisher already has a creative connection with Auckland Philharmonia. Papatūānuku, co-composed with Jerome Kavanagh Poutama, was commissioned by the orchestra and premiered here in 2023.[17]"
+        },
+        {
+          "source_sha256": "38fb6f75d89568618a2dab4b914cb60c4ec5e35ca1c7b6fb079cd01de8adb61c",
+          "source": "这次，刘易斯把《小提琴协奏曲》带到德彪西与斯特拉文斯基之间，使整晚的音乐史继续向现在延伸。听完《游戏》，你已经开始注意音色与细小动作；这些敏锐的耳朵，可以帮助你进入费舍尔的世界。随后《春之祭》将把个人声音推向群体的巨大能量，而协奏曲让这一变化有了一个清晰的人类尺度。[8]",
+          "text": "This time Lewis places the Violin Concerto between Debussy and Stravinsky, extending the evening’s music history into the present. Jeux has already alerted you to timbre and small gestures; those sharpened ears can help you enter Fisher’s world. The Rite of Spring then takes individual voices towards immense collective energy, and the concerto gives that change a clear human scale.[8]"
+        },
+        {
+          "source_sha256": "77138726d1f2f8324b0d29531e423789ad1c6e0c8fb66f65f77533f30d5cf793",
+          "source": "## 3. 斯特拉文斯基《春之祭》 · Stravinsky — The Rite of Spring",
+          "text": "## 3. Stravinsky — The Rite of Spring"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "82d10fcb3bdc0727be61d224e3a468f9cfea22e91b37e5291eeab69b21888d1d",
+          "source": "一支巴松管（bassoon）在高音区独自吹响。它的声音纤细、带着压力，像某种刚刚苏醒的生命，试探着寒冷的空气。随后，越来越多的木管加入，声音缠绕、生长。很难想象，这样一个开头会把整支乐队带向最后的牺牲。",
+          "text": "A bassoon sounds alone in its high register, thin and strained, like a newly awakened creature testing cold air. More woodwinds join, sounds entwining and growing. It is hard to imagine such an opening taking the entire orchestra towards the final sacrifice."
+        },
+        {
+          "source_sha256": "6b17d09bb303a03768f3716867905382a0df9f8594c6cf8460fd43e136674d54",
+          "source": "伊戈尔·斯特拉文斯基（Igor Stravinsky，１８８２—１９７１）创作《春之祭》时，刚刚凭《火鸟》（The Firebird，１９１０）和《彼得鲁什卡》（Petrushka，１９１１）在巴黎成名。他曾跟随尼古拉·里姆斯基—科萨科夫（Nikolai Rimsky-Korsakov）学习，继承了俄罗斯音乐丰富的管弦乐色彩。《春之祭》却让这些色彩获得惊人的新用途：弦乐能够猛烈敲击，木管能够纠缠嘶鸣，铜管与打击乐共同制造巨大压力。[18]",
+          "text": "Igor Stravinsky (1882–1971) wrote The Rite of Spring soon after The Firebird (1910) and Petrushka (1911) made him famous in Paris. A pupil of Nikolai Rimsky-Korsakov, he inherited Russian music’s rich orchestral palette. The Rite gives those colours startling new purposes: strings strike violently, woodwinds twist and shriek, and brass and percussion create immense pressure.[18]"
+        },
+        {
+          "source_sha256": "ef5d94726b1c28fec5333efd270718ccd68083a6278f5958655351816eef884e",
+          "source": "这位三十岁上下的作曲家，让节奏站到了前景。音乐不断重复，却不断改变重心；身体想跟上它，总会遭遇下一次意料之外的撞击。",
+          "text": "The composer, around thirty, brought rhythm to the foreground. Music repeats constantly while constantly shifting its weight; the body tries to follow and meets another unexpected collision."
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "fe8e377344cb2d3271ef6853019cc06644fb9f7e7cb935d313d5d583ae92b1c9",
+          "source": "《春之祭》同样出自俄罗斯芭蕾舞团的委约。斯特拉文斯基与画家、古代文化研究者尼古拉·罗里奇（Nicolas Roerich）共同构思情节，罗里奇负责布景与服装，尼金斯基编舞。[19]",
+          "text": "The Rite was also commissioned by the Ballets Russes. Stravinsky devised the scenario with painter and scholar of ancient cultures Nicolas Roerich, who designed sets and costumes; Nijinsky choreographed.[19]"
+        },
+        {
+          "source_sha256": "e4bc5c68a11ba9b8b48bb580a26a54f214cad2f9258313eff9517c26d25c3845",
+          "source": "作品分为“对大地的崇拜”（The Adoration of the Earth）与“献祭”（The Sacrifice）两大部分。村落迎接春天，举行舞蹈与仪式；随后，一名少女被选中，在众人围观下跳舞至死。春天的复苏因此带着残酷的代价，群体的生命力与个人的消耗纠缠在一起。[19]",
+          "text": "The work has two parts, The Adoration of the Earth and The Sacrifice. Villagers welcome spring with dances and rituals; a girl is then chosen to dance herself to death before the community. Spring’s rebirth carries a cruel price, collective vitality entangled with an individual’s exhaustion.[19]"
+        },
+        {
+          "source_sha256": "fea6268d44259a1ef8327555a0254d3d97636be0a6eddcd8ae91cc88acc91f6e",
+          "source": "斯特拉文斯基后来回忆，少女献祭的景象最初出现在自己的想象中；也有人认为，罗里奇对古代仪式的研究在构思中起了更关键的作用。[19]",
+          "text": "Stravinsky later recalled that the vision of a girl’s sacrifice first came to his imagination; others have argued that Roerich’s study of ancient ritual played a more decisive role in the conception.[19]"
+        },
+        {
+          "source_sha256": "c8b718d8d095e7f8f99a2a8cde59884bd54daaf51077d0dac45cdcc2eeea92b3",
+          "source": "音乐也深深连接着民间材料。开头的巴松管旋律来自立陶宛民歌；研究者还在草稿和谱面中辨认出其他民歌来源。斯特拉文斯基把这些材料截短、重复、重新排列，使原本可以歌唱的旋律成为具有强烈推动力的音乐细胞。[20]",
+          "text": "The music is also deeply connected with folk material. The opening bassoon melody comes from a Lithuanian folk song, and researchers have identified further folk sources in sketches and score. Stravinsky cuts, repeats and rearranges them, making singable melodies into strongly propulsive musical cells.[20]"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "505e6c0bdbaac8a4a59940b69fb0d27f630a9442e8da79bf15e671b0615ae04f",
+          "source": "１９１２年，在音乐评论家路易·拉卢瓦（Louis Laloy）的家中，斯特拉文斯基与德彪西坐到同一架钢琴前，弹奏《春之祭》的四手联弹稿。德彪西负责低声部，两位作曲家共同释放出这部新作的力量。[21]",
+          "text": "In 1912, at critic Louis Laloy’s home, Stravinsky and Debussy sat at one piano to play the four-hand version of The Rite. Debussy took the lower part; together the composers released the new work’s power.[21]"
+        },
+        {
+          "source_sha256": "600de2a56fedc4445fc7a598cae97e709763ad5f65cf406128dd5234a10ca62b",
+          "source": "后来，德彪西写信说，这次弹奏像一个“美丽的噩梦”留在记忆中。那是十分亲密的理解：他听到了震撼，也听到了美。１９１３年６月，斯特拉文斯基送给他一份钢琴谱，题献纪念５月２９日的那场“战斗”。[21]",
+          "text": "Debussy later wrote that the play-through remained in memory like a “beautiful nightmare”. This was intimate understanding: he heard both shock and beauty. In June 1913 Stravinsky gave him a piano score inscribed in memory of the “battle” of 29 May.[21]"
+        },
+        {
+          "source_sha256": "d9b8bcc59020dd9731a57ecacbbbd91d24454e715eb5443dd20fc52afb69f75a",
+          "source": "“战斗”发生在香榭丽舍剧院的首演夜。嘲笑、抗议和支持者的反击混在一起，尼金斯基在侧台大声数拍，蒙特继续指挥。观众面对的不只是陌生的和声：舞者内转的双脚、沉重的跺地和群体动作，也冲撞了他们对于芭蕾优雅的期待。声音与舞台形象共同触发了这场著名风波。[18][22]",
+          "text": "That “battle” was the premiere at the Théâtre des Champs-Élysées. Mockery, protest and supporters’ counterattacks mingled; Nijinsky shouted counts from the wings while Monteux kept conducting. Audiences faced more than unfamiliar harmony: turned-in feet, heavy stamping and group movements challenged expectations of balletic elegance. Sound and stage image together triggered the celebrated uproar.[18][22]"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical features and how to listen"
+        },
+        {
+          "source_sha256": "3673a529625963f30623d84bb92d3c5832206987e2befce427bb9911dfbb9978",
+          "source": "第一部分的引子，先听巴松管怎样从孤独走向拥挤。旋律没有立即交给整齐的弦乐歌唱，而是让木管逐层加入，形成仿佛各自活动、又彼此牵连的声响环境。[19][20]",
+          "text": "In Part I’s Introduction, hear the bassoon move from solitude towards crowding. Rather than immediately giving the melody to orderly singing strings, woodwinds join in layers, creating a soundscape of seemingly independent yet interconnected activity.[19][20]"
+        },
+        {
+          "source_sha256": "4c2c21da1b96ab1b2d86d98752dd9a8deddeebf008739c25ad2d65362ae2c41e",
+          "source": "进入“春之预兆——少女之舞”（The Augurs of Spring），弦乐开始反复敲击同一个厚重和弦。这里可以用身体感受两件事：底层脉搏相当稳定，强重音的位置却不断变化。你的耳朵刚刚建立预期，音乐便从另一个位置猛击过来。推动力由此产生，熟悉的拍子变成了不安稳的地面。[22]",
+          "text": "In The Augurs of Spring — Dances of the Young Girls, strings repeatedly strike the same thick chord. Feel two things physically: the underlying pulse is fairly steady, but strong accents continually shift position. Just as your ear forms an expectation, music hits from elsewhere. This creates propulsion, turning familiar metre into unstable ground.[22]"
+        },
+        {
+          "source_sha256": "99d12eb123fb073c6db91ee2630ec16bdde253937ef7e5f53cf0f5883a19b638",
+          "source": "“春之轮舞”（Spring Rounds）放慢脚步，狭窄音域中的旋律带着古老、哀恸的气息，逐渐积聚成沉重的高潮。“贤者”（The Sage）附近短暂的停顿尤其值得听：巨大的活动突然收住，寂静本身获得重量，接着“大地之舞”（Dance of the Earth）释放出更猛烈的能量。[23]",
+          "text": "Spring Rounds slows the steps; a narrow-range melody has an ancient, mournful character, gradually gathering into a heavy climax. Notice especially the brief pause around The Sage: immense activity suddenly contracts, silence itself gains weight, then Dance of the Earth releases fiercer energy.[23]"
+        },
+        {
+          "source_sha256": "780e4d6cecde1f78c49b33d51c3e692de062e31ae6b51b8fc0b77f80a7bf1bcf",
+          "source": "第二部分的引子把我们带入夜间。漂浮的和声与柔弱的声音，使刚才的热烈变得遥远。“少女的神秘圆圈”（Mystic Circles of the Young Girls）之后，十一下强烈的和弦把音乐推向“被选中者的赞颂”（Glorification of the Chosen One）。仪式从此围绕一个人收紧。[23]",
+          "text": "Part II’s Introduction takes us into night. Floating harmonies and fragile sounds distance us from the earlier heat. After Mystic Circles of the Young Girls, eleven strong chords drive the music into Glorification of the Chosen One. From here the ritual tightens around one person.[23]"
+        },
+        {
+          "source_sha256": "1be94d834cc164fa3485713fc3468ddc77feaabedffcb67fedb3147b5fe8433a",
+          "source": "最后的“祭献之舞”（Sacrificial Dance）频繁改变拍号。别急着逐小节数拍，先听短促的攻击如何组合成更大的动作，再听这些组合怎样被截断、重来。旋律、和弦与节奏的重复，使你能够辨认材料；不断移动的重心，又让辨认伴随着惊险。最后一下落下时，音乐以骤然的终止完成这场耗尽生命的舞蹈。[20][23]",
+          "text": "The final Sacrificial Dance frequently changes metre. Before trying to count every bar, hear short attacks combining into larger gestures, then those combinations being cut off and restarted. Repeating melodies, chords and rhythms lets us recognise material; continually shifting weight makes recognition perilous. With the final stroke, an abrupt ending completes the life-exhausting dance.[20][23]"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Connections with this concert"
+        },
+        {
+          "source_sha256": "cd756f5b9952a1630c13a50676ba4936537c4e21676908b42b885cdc3b12844d",
+          "source": "《春之祭》把整晚的声音规模推向顶点。它的管弦乐写作包括庞大的木管组、八支圆号以及丰富的铜管和打击乐，却也保留了极其细致的独奏与弱奏。现场最值得期待的，正是这两种尺度之间的转换：一支乐器的陌生声音，如何成为整个群体的震动。[19]",
+          "text": "The Rite of Spring brings the evening’s sound to its largest scale. Its orchestration includes huge woodwind forces, eight horns and rich brass and percussion, yet preserves exquisite solos and quiet playing. Live, the changes between these scales are especially inviting: how one instrument’s unfamiliar voice becomes an entire community’s vibration.[19]"
+        },
+        {
+          "source_sha256": "33092c21f43177221862efe7029207fd406a3479b07d7a829a433f0394d81b26",
+          "source": "这场演出由布勒兹指挥，并有澳大利亚国家音乐学院（Australian National Academy of Music，ANAM）的音乐家加入。[8] 看着台上不同声部彼此接续、共同完成那些突变，节奏会获得可见的身体。",
+          "text": "Bleuse conducts, joined by musicians from the Australian National Academy of Music (ANAM).[8] Watching sections hand over and accomplish abrupt changes together gives rhythm a visible body."
+        },
+        {
+          "source_sha256": "f62d480eb605748719e605a74cb755fcc932ed8f23faa287788c13fc8225a060",
+          "source": "《游戏》与《春之祭》曾在同一座剧院、相隔两周问世。如今，费舍尔的新作置于它们之间，让这场音乐会有了一条跨越百年的线索：声音怎样改变我们的注意力，又怎样改变身体的感受。到最后，１９１３年的震撼仍然会发生在当下的一次呼吸里。",
+          "text": "Jeux and The Rite of Spring were born in the same theatre, two weeks apart. Fisher’s new work between them creates a thread across more than a century: how sound changes our attention and our bodily sensations. At the end, 1913’s shock still happens within a breath taken now."
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "e6010a948c3b3d1a2507af8b61f2cb01d344c59261397f981aa8221c3daae542",
+          "source": "1. Claude Debussy — [Larousse 音乐百科](https://www.larousse.fr/encyclopedie/musdico/Debussy/167142)。\n2. Jean-Pascal Vachon：Debussy — Jeux，Khamma，La boîte à joujoux，唱片内页 — [BIS](https://www.eclassical.com/shop/17115/art68/5008168-0d2ffa-BIS-2162_booklet.pdf)。\n3. Hanna Järvinen：Critical Silence：The Unseemly Games of Love in Jeux（１９１３） — [芬兰艺术大学研究库](https://taju.uniarts.fi/items/6067c77c-bcc3-408b-a908-09e6083c1d81)。\n4. Christopher Dingle：The story of… Debussy’s Jeux — [BBC Music Magazine／Classical Music](https://www.classical-music.com/articles/story-debussy-s-jeux)。\n5. Jann Pasler：Debussy，Jeux：Playing with Time and Form — [作者学术文献库](https://music-web2.ucsd.edu/~jpasler/wp/wp-content/uploads/2023/02/Debussy-Jeux-Playing-with-Time-and-Form.pdf)。\n6. Jeux — eine Werkanalyse — [德国音乐理论学会期刊 ZGMTH](https://www.gmth.de/zeitschrift/artikel/711.aspx)。\n7. Music Director — Pierre Bleuse — [Ensemble intercontemporain](https://www.ensembleintercontemporain.com/en/a-soloists-ensemble/music-director-matthias-pintscher/)。\n8. Rite of Spring，２０２７年９月９日演出资料 — [Auckland Philharmonia](https://aucklandphil.nz/concert/rite-of-spring/)。\n9. Rainphase：作曲家作品说明 — [Salina Fisher](https://www.salinafisher.com/works/rainphase)。\n10. Salina Fisher：About — [作曲家官网](https://www.salinafisher.com/about)。\n11. Georgeanne Banke：Kintsugi，Juilliard Orchestra 节目说明 — [The Juilliard School](https://www.juilliard.edu/sites/default/files/12.14_juilliard_orchestra_2.pdf)。\n12. Borletti-Buitoni Trust：Trustees’ Report for year ending ３１ July ２０２５ — [英国慈善委员会年度报告](https://register-of-charities.charitycommission.gov.uk/en/charity-search?_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_objectiveId=A18180297&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_mvcRenderCommandName=%2Ffull-print&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=5080424&p_p_cacheability=cacheLevelPage&p_p_id=uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=%2Faccounts-resource&p_p_state=maximized)。\n13. Geneva Lewis：Biography — [Arts Management Group](https://www.artsmg.com/artists/geneva-lewis)。\n14. Samuel Lee：演出日程，２０２７年７月１日卡迪夫音乐会 — [指挥官网](https://www.conductor-samuellee.com/)。\n15. Interview with Salina Fisher，Composer for Black Wave — [Pacific Northwest Ballet](https://www.pnb.org/blog/interview-with-salina-fisher-composer-for-black-wave/)。\n16. Hikari：作曲家作品说明 — [Salina Fisher](https://www.salinafisher.com/hikari)。\n17. Papatūānuku：作品资料与演出历史 — [Salina Fisher](https://www.salinafisher.com/papatuanuku)。\n18. Elizabeth Seitz：Stravinsky — The Rite of Spring — [Boston Symphony Orchestra](https://www.bso.org/works/the-rite-of-spring)。\n19. Igor Stravinsky：The Rite of Spring，作品目录与说明 — [Boosey & Hawkes](https://www.boosey.com/pages/cr/catalogue/cat_detail?=&langid=1&musicid=5253)。\n20. Pieter C. van den Toorn：Stravinsky and the Rite of Spring — [University of California Press](https://publishing.cdlib.org/ucpressebooks/public/book/stravinsky-and-the-rite-of-spring.html)。\n21. Le Sacre du printemps，四手联弹版唱片内页，含德彪西书信与拉卢瓦回忆 — [Harmonia Mundi](https://eclassical.textalk.se/shop/17115/art35/5162135-1f8edb-3149020954201.pdf)。\n22. The Rite of Spring，２０２５年１０月２２日节目说明 — [London Philharmonic Orchestra](https://lpo.org.uk/wp-content/uploads/2025/10/LPO-programme-22-Oct-2025-WEB.pdf)。\n23. Masterworks IV：The Rite of Spring，节目说明与聆听指南 — [Quad City Symphony Orchestra](https://qcso.org/programs/mwiv-pn-25-26/)。",
+          "text": "1. Claude Debussy — [Larousse music encyclopaedia](https://www.larousse.fr/encyclopedie/musdico/Debussy/167142).\n2. Jean-Pascal Vachon: Debussy — Jeux, Khamma, La boîte à joujoux, recording booklet — [BIS](https://www.eclassical.com/shop/17115/art68/5008168-0d2ffa-BIS-2162_booklet.pdf).\n3. Hanna Järvinen: Critical Silence: The Unseemly Games of Love in Jeux (1913) — [University of the Arts Helsinki research repository](https://taju.uniarts.fi/items/6067c77c-bcc3-408b-a908-09e6083c1d81).\n4. Christopher Dingle: The story of… Debussy’s Jeux — [BBC Music Magazine / Classical Music](https://www.classical-music.com/articles/story-debussy-s-jeux).\n5. Jann Pasler: Debussy, Jeux: Playing with Time and Form — [author’s academic archive](https://music-web2.ucsd.edu/~jpasler/wp/wp-content/uploads/2023/02/Debussy-Jeux-Playing-with-Time-and-Form.pdf).\n6. Jeux — eine Werkanalyse (Jeux — an analysis) — [ZGMTH, journal of the German-speaking Society for Music Theory](https://www.gmth.de/zeitschrift/artikel/711.aspx).\n7. Music Director — Pierre Bleuse — [Ensemble intercontemporain](https://www.ensembleintercontemporain.com/en/a-soloists-ensemble/music-director-matthias-pintscher/).\n8. Rite of Spring, concert information for 9 September 2027 — [Auckland Philharmonia](https://aucklandphil.nz/concert/rite-of-spring/).\n9. Rainphase: composer’s work note — [Salina Fisher](https://www.salinafisher.com/works/rainphase).\n10. Salina Fisher: About — [composer’s official website](https://www.salinafisher.com/about).\n11. Georgeanne Banke: Kintsugi, Juilliard Orchestra programme notes — [The Juilliard School](https://www.juilliard.edu/sites/default/files/12.14_juilliard_orchestra_2.pdf).\n12. Borletti-Buitoni Trust: Trustees’ Report for year ending 31 July 2025 — [UK Charity Commission annual report](https://register-of-charities.charitycommission.gov.uk/en/charity-search?_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_objectiveId=A18180297&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_mvcRenderCommandName=%2Ffull-print&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=5080424&p_p_cacheability=cacheLevelPage&p_p_id=uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=%2Faccounts-resource&p_p_state=maximized).\n13. Geneva Lewis: Biography — [Arts Management Group](https://www.artsmg.com/artists/geneva-lewis).\n14. Samuel Lee: performance schedule, Cardiff concert on 1 July 2027 — [conductor’s official website](https://www.conductor-samuellee.com/).\n15. Interview with Salina Fisher, Composer for Black Wave — [Pacific Northwest Ballet](https://www.pnb.org/blog/interview-with-salina-fisher-composer-for-black-wave/).\n16. Hikari: composer’s work note — [Salina Fisher](https://www.salinafisher.com/hikari).\n17. Papatūānuku: work information and performance history — [Salina Fisher](https://www.salinafisher.com/papatuanuku).\n18. Elizabeth Seitz: Stravinsky — The Rite of Spring — [Boston Symphony Orchestra](https://www.bso.org/works/the-rite-of-spring).\n19. Igor Stravinsky: The Rite of Spring, work catalogue and notes — [Boosey & Hawkes](https://www.boosey.com/pages/cr/catalogue/cat_detail?=&langid=1&musicid=5253).\n20. Pieter C. van den Toorn: Stravinsky and the Rite of Spring — [University of California Press](https://publishing.cdlib.org/ucpressebooks/public/book/stravinsky-and-the-rite-of-spring.html).\n21. Le Sacre du printemps, four-hand recording booklet, including Debussy’s letters and Laloy’s recollections — [Harmonia Mundi](https://eclassical.textalk.se/shop/17115/art35/5162135-1f8edb-3149020954201.pdf).\n22. The Rite of Spring, programme notes for 22 October 2025 — [London Philharmonic Orchestra](https://lpo.org.uk/wp-content/uploads/2025/10/LPO-programme-22-Oct-2025-WEB.pdf).\n23. Masterworks IV: The Rite of Spring, programme notes and listening guide — [Quad City Symphony Orchestra](https://qcso.org/programs/mwiv-pn-25-26/)."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "bb799f25e32d7aa30ce7e32ac4bfbc72c56b232cc0fa3a37df287b5d109e1568",
+      "origin": "adopted_legacy_pair"
+    },
+    "listening-guide.md": {
+      "source_sha256": "1fc40b21cee3d61103e8922ec1c53930eff121358568f3f65c581d0acd02037a",
+      "blocks": [
+        {
+          "source_sha256": "608a9c9a72e9b1908849b9d6cf5421f3d039a7e738bb412c50a034852e00f19b",
+          "source": "## 1. 克洛德·德彪西 —《游戏》— 舞蹈诗",
+          "text": "## 1. Claude Debussy — Jeux — Poème dansé"
+        },
+        {
+          "source_sha256": "6a3a18148c68f8f8ce17ec331c8c3948e2b867f921c7acd42f44c030e629ef56",
+          "source": "皮埃尔·布列兹指挥克利夫兰管弦乐团，德国留声机唱片公司，1995年，选自《德彪西：夜曲；第一狂想曲；游戏；大海》。[1]",
+          "text": "Pierre Boulez conducts The Cleveland Orchestra on Deutsche Grammophon, 1995, from Debussy: Nocturnes; Première Rhapsodie; Jeux; La Mer.[1]"
+        },
+        {
+          "source_sha256": "f8e153cd593131a62e5c9e5b51720bc604d499fd68ed8779133d6c5e894f55e0",
+          "source": "每个时间戳都从对应曲目的开头算起。《游戏》中段的时间戳是按其16:03总时长等比例划分的聆听定位点。",
+          "text": "Each timestamp starts from the beginning of its track. Interior timestamps for Jeux are proportional landmarks within its 16:03 span."
+        },
+        {
+          "source_sha256": "3adcb9cff7cf160af68db2d7df235bd1598f5f16755bc372ba1bb60d6f820b06",
+          "source": "- **曲目1 · 0:00** 聆听开头悬浮未定的氛围：轻柔的管弦乐音色与全音阶和声，淡化了音乐明确趋向某个调性归宿的感觉。[2]\n- **曲目1 · 约3:13** 跟随短促、轻捷的音乐姿态。留意乐器与奏法的变化，如何让熟悉的形态听起来像一次新的回应。[2]\n- **曲目1 · 约6:25** 留意弦乐与木管之间的交接：乐句尚未完整呈现，就可能在演奏者之间传递，让对话始终躁动不安。[2]\n- **曲目1 · 约9:38** 聆听舞蹈律动与迟疑之间的关系。速度的细微变化不断改变音乐的平衡与走向。[2]\n- **曲目1 · 约12:50** 随着后段舞蹈展开，跟随更为绵长的旋律。留意先前的片段如何成为更连贯线条的一部分。[2]\n- **曲目1 · 约15:15** 继续聆听退去之前最后一次能量的汇聚。花园中的相遇以打断与消失告终，而非安定从容的告别。[2]",
+          "text": "- **Track 1 · 0:00** Hear the opening's suspended atmosphere: quiet orchestral colours and whole-tone harmony soften the sense of a firm tonal destination.[2]\n- **Track 1 · approx. 3:13** Follow the short, darting gestures. Listen for changes of instrument and articulation that make a familiar shape sound like a new response.[2]\n- **Track 1 · approx. 6:25** Attend to the exchanges between strings and woodwinds: phrases can pass between players before sounding complete, keeping the conversation restless.[2]\n- **Track 1 · approx. 9:38** Listen for the relationship between dance pulse and hesitation. Small changes of pace continually alter the music's balance and direction.[2]\n- **Track 1 · approx. 12:50** Follow the longer melodic spans as the later dances unfold. Notice how earlier fragments can become parts of a more continuous line.[2]\n- **Track 1 · approx. 15:15** Keep listening through the final gathering of energy towards the retreat. The garden encounter ends with interruption and disappearance rather than a settled farewell.[2]"
+        },
+        {
+          "source_sha256": "7111da7706b22327b2a30245a2cafc3ad7526b3bdf55f2f9a82e2e7fd399c4f5",
+          "source": "## 2. 萨莉娜·费舍尔 — 小提琴协奏曲",
+          "text": "## 2. Salina Fisher — Violin Concerto"
+        },
+        {
+          "source_sha256": "b6a5c9ca6b2321ccfffff168cf33d375286467448679dcd7ac00193b4bf093fa",
+          "source": "《小提琴协奏曲》尚未选定合适的Spotify版本，因此这部作品没有基于录音的时间戳序列。[1]",
+          "text": "No suitable Spotify edition is selected for Violin Concerto, so there is no recording-based timestamp sequence for this work.[1]"
+        },
+        {
+          "source_sha256": "73bf3075ec67f210d914c8f7f9236c985a19e6152e1ff6f3a731affc939ac98a",
+          "source": "## 3. 伊戈尔·斯特拉文斯基 —《春之祭》— 春天的祭典",
+          "text": "## 3. Igor Stravinsky — Le Sacre du printemps — The Rite of Spring"
+        },
+        {
+          "source_sha256": "07c128d1b6f371444f969eed43cdd7bf6dc3f66e38f60e7d42394aff1c241dd2",
+          "source": "弗拉基米尔·尤洛夫斯基指挥伦敦爱乐乐团，伦敦爱乐乐团自有唱片厂牌，2022年，选自《尤洛夫斯基指挥斯特拉文斯基，第1辑（现场录音）》。[1]",
+          "text": "Vladimir Jurowski conducts the London Philharmonic Orchestra on the London Philharmonic Orchestra label, 2022, from Jurowski conducts Stravinsky, Vol. 1 (Live).[1]"
+        },
+        {
+          "source_sha256": "e1d347f693f54d6ad88954d0ef839ee81a8389b954da9b1e0cf1a2ebccce902f",
+          "source": "- **曲目1 · 0:00** 在《引子》中，跟随巴松管异乎寻常的高音独奏，进入逐渐叠加的木管声部；各自独立的声音逐渐汇成拥挤的声景。[3]\n- **曲目2 · 0:00** 在《春之预兆——少女之舞》中，感受弦乐反复和弦的稳定脉动，以及不断改变其重心的重音。[3]\n- **曲目3 · 0:00** 《劫掠仪式》带来突如其来的管弦乐碰撞：聆听打击乐与轮廓鲜明的器乐层次，如何将舞蹈化为追逐。[4]\n- **曲目4 · 0:00** 在《春之轮舞》中，跟随克制的旋律进入厚重的管弦乐音块，再留意高潮过后较为轻柔的音乐材料如何回归。[4]\n- **曲目5 · 0:00；曲目6 · 0:00** 从《河流部族的仪式》一路听入《圣贤的行列》：逐渐叠加的层次让行进的队伍愈发厚重。[3]\n- **曲目7 · 0:00；曲目8 · 0:00** 《圣贤》短暂地将声音收束于庄严的静止之中；《大地之舞》则让紧密反复的音型在整个乐队中迸发。[4]\n- **曲目9 · 0:00** 第二部分的《引子》开启一片更为冷冽的空间。聆听木管与圆号飘移的和声，如何取代第一部分充满身体动感的推进力。[4]\n- **曲目10 · 0:00** 在《少女的神秘圆圈》中，留意克制的织体里独特的中提琴音色，以及中音长笛的低音。[4]\n- **曲目11 · 0:00** 《赞颂被选中者》将遴选化为公开的仪式：强劲的和弦起奏与高音木管持续迫切的声音，使压力不断增强。[4]\n- **曲目12 · 0:00** 《召唤祖先》让速度短暂缓和。留意音乐如何从狂乱的庆祝转向祖先在仪式中的降临。[4]\n- **曲目13 · 0:00** 在《祖先的仪式行动》中，跟随蜿蜒的木管独奏下方反复的伴奏，直至低音单簧管以轻柔而令人不安的声音收尾。[4]\n- **曲目14 · 0:00** 在《献祭之舞（被选中者）》中，聆听短促的起奏如何随节拍变化重新组合。可辨认的模式一再失去立足点，直至最后突如其来的一击。[3]",
+          "text": "- **Track 1 · 0:00** In Introduction, follow the bassoon's unusually high solo into the accumulating woodwind lines; separate voices gradually become a crowded soundscape.[3]\n- **Track 2 · 0:00** In The Augurs of Spring – Dances of the Young Girls, feel the repeated string chord's steady pulse against accents that continually shift its weight.[3]\n- **Track 3 · 0:00** Ritual of Abduction brings sudden orchestral collisions: hear percussion and sharply etched instrumental layers turn dancing into pursuit.[4]\n- **Track 4 · 0:00** In Spring Rounds, follow the restrained melody into heavy orchestral blocks, then listen for the quieter material's return after the climax.[4]\n- **Track 5 · 0:00; Track 6 · 0:00** Follow Ritual of the River Tribes into Procession of the Sage: accumulating layers give the procession increasing weight.[3]\n- **Track 7 · 0:00; Track 8 · 0:00** The Sage briefly contracts the sound into solemn stillness; Dance of the Earth releases tightly repeated figures across the orchestra.[4]\n- **Track 9 · 0:00** Part Two's Introduction opens a colder space. Hear drifting woodwind and horn harmonies replace the first part's physical momentum.[4]\n- **Track 10 · 0:00** In Mystic Circles of the Young Girls, listen for the distinctive viola colour and low alto flute within the restrained texture.[4]\n- **Track 11 · 0:00** Glorification of the Chosen One turns selection into public ceremony: forceful chordal attacks and insistent high woodwinds intensify the pressure.[4]\n- **Track 12 · 0:00** Evocation of the Ancestors briefly moderates the pace. Listen for the change from frantic celebration towards the ancestors' ritual presence.[4]\n- **Track 13 · 0:00** In Ritual Action of the Ancestors, follow the repetitive accompaniment beneath winding woodwind solos, ending with the bass clarinet's quiet, unsettling voice.[4]\n- **Track 14 · 0:00** In Sacrificial Dance (The Chosen One), hear short attacks regroup as metres change. Recognisable patterns repeatedly lose their footing before the abrupt final stroke.[3]"
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "7627ac759d050a6ab51253f023e821f3d08bddf72a620d7d327c938844db9ca8",
+          "source": "[1] Spotify 上的录音信息：演出者、专辑名称、发行日期、曲目顺序与时长。",
+          "text": "[1] Recording details on Spotify: performers, album names, release dates, track order and durations."
+        },
+        {
+          "source_sha256": "26527668ad7550e24d174318d82df52c138110b3598f6065a7770e75733cae9f",
+          "source": "[2] Andreas Winkler，[《游戏》分析](https://www.gmth.de/zeitschrift/artikel/711.aspx)，*《德语区音乐理论学会期刊》*。",
+          "text": "[2] Andreas Winkler, [Analysis of Jeux](https://www.gmth.de/zeitschrift/artikel/711.aspx), *Journal of the German-speaking Society for Music Theory*."
+        },
+        {
+          "source_sha256": "29e8d342a6b6fb341beb1090c4b7827bbf4f7397d609d985cf608fd0fc1aa290",
+          "source": "[3] Pieter C. van den Toorn，[斯特拉文斯基与《春之祭》](https://publishing.cdlib.org/ucpressebooks/public/book/stravinsky-and-the-rite-of-spring.html)，加利福尼亚大学出版社。",
+          "text": "[3] Pieter C. van den Toorn, [Stravinsky and The Rite of Spring](https://publishing.cdlib.org/ucpressebooks/public/book/stravinsky-and-the-rite-of-spring.html), University of California Press."
+        },
+        {
+          "source_sha256": "0711749afd7bb7d86240eaf58f6cf5700ddae35ed5cda12c963eb79269c60010",
+          "source": "[4] Jacob Bancks，[《春之祭》：节目说明与聆听指南](https://qcso.org/programs/mwiv-pn-25-26/)，四城交响乐团。",
+          "text": "[4] Jacob Bancks, [The Rite of Spring: programme notes and listening guide](https://qcso.org/programs/mwiv-pn-25-26/), Quad City Symphony Orchestra."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "35b4b67584566f148eb8ff3009acaf2a8cbce73612f552297b8ca8635ea2eade",
+      "origin": "authored_from_english_sources"
+    },
+    "selection.md": {
+      "source_sha256": "61a3063e3f2bd776010e86248d53fa7e8ad018febe835fa56ce0b6abd88442af",
+      "blocks": [
+        {
+          "source_sha256": "375b23d149baed210d6207e278b08daa5d2638eadcb00f2d519cae80ca726761",
+          "source": "为2027年9月9日的《春之祭》音乐会提前聆听时，这些录音提供了相互补充的入门路径，帮助听众走近这些作品：其中不断变化的织体，初听时可能会掩盖音乐的整体走向。皮埃尔·布列兹指挥的德彪西，让转瞬即逝的音乐姿态在乐队各声部间的流转更容易追踪；弗拉基米尔·朱洛夫斯基指挥的斯特拉文斯基，则将直击感官的冲击力与足够清晰的层次结合起来，揭示其节奏机制如何运作。这两个选择都值得听众越过最先攫住耳朵的音色与高潮，继续深入聆听。",
+          "text": "For pre-listening ahead of the September 9, 2027 Rite of Spring concert, these recordings offer complementary ways into music whose changing textures can initially obscure its larger direction. Pierre Boulez’s Debussy makes fleeting gestures easier to follow across the orchestra, while Vladimir Jurowski’s Stravinsky combines visceral impact with enough definition to reveal how its rhythmic machinery works. Both choices reward listening beyond the most immediately striking colours and climaxes."
+        },
+        {
+          "source_sha256": "d0fb35f05a48d568b8a38692eb9ac3bebe5e18a7da3685ee4b46d9ac3d149052",
+          "source": "德彪西的《游戏》选择了布列兹与克利夫兰管弦乐团在德意志留声机发行的录音，因为它兼具清晰度、丰润感和对结构的专注。这一选择参考了BBC的“Building a Library”版本比较，以及史蒂夫·施瓦茨在Classical Net发表的乐评；后者赞赏这份录音清晰而又华美的音响。对于一部由短小动机、突然的方向转变和乐器组间的交接构成的芭蕾舞剧而言，这种平衡十分重要。反复出现的音型在不同音色间流转时，听众能够逐渐辨认出它，从而听见音乐难以捉摸的表层之下的连贯性。这里的精准支撑着感官之美：它让管弦乐细节既易于理解，也引人入胜。对于以动机及其联系为重点的反复聆听，这些特质让布列兹略胜海廷克。取舍在于，全曲约十六分钟的紧凑进程，留给听众驻足于某个音乐姿态、或在下一刻到来前细品当下的余地较少。",
+          "text": "For Debussy’s Jeux, Boulez and the Cleveland Orchestra on Deutsche Grammophon were selected for the combination of clarity, richness and structural focus. The choice draws on BBC’s Building a Library comparison and Steve Schwartz’s review in Classical Net, which praises the recording’s clear yet sumptuous sound. That balance matters in a ballet built from brief motifs, sudden changes of direction and exchanges between instrumental groups. A recurring figure becomes something to recognise as it passes through different colours, helping the listener hear continuity beneath the music’s elusive surface. Precision here supports sensuousness: it makes the orchestral detail inviting as well as intelligible. Those qualities give Boulez the edge over Haitink for repeated listening focused on motifs and their connections. The trade-off is the compact, roughly sixteen-minute trajectory, which leaves less room to linger over an individual gesture or savour a moment before the next arrives."
+        },
+        {
+          "source_sha256": "4e15ec8e4ac9e82075b3b7510a266fe46d6582f523749a8bfc81a39edd22a246",
+          "source": "《春之祭》选择了朱洛夫斯基与伦敦爱乐乐团的录音，因为它在力量感与各乐器声部的鲜明度之间取得了平衡。戴维·尼斯在《BBC音乐杂志》中特别赞赏木管音色，以及“智者的行列”中清晰分明的复节奏；安德鲁·克莱门茨在《卫报》也称赞了朱洛夫斯基的掌控力。这些特质使这场演奏有助于听清不同节奏层次如何共同产生音乐的压迫感，而不只是通过乐队的厚重音响感受这种压力。",
+          "text": "For The Rite of Spring, Jurowski and the London Philharmonic Orchestra were chosen for their balance of force and instrumental distinction. David Nice in BBC Music Magazine particularly praises the woodwind colours and the clearly articulated polyrhythms in the Procession of the Sage; Andrew Clements in The Guardian also commends Jurowski’s control. These qualities make the performance useful for hearing how separate rhythmic layers generate the music’s pressure, rather than experiencing that pressure only as orchestral weight."
+        },
+        {
+          "source_sha256": "c99763bd847b1bfaf8933051c2ea11a2d4f21fd31decda65286ccb7ff3a6c259",
+          "source": "按照这次选录的聆听重点，这一组合让朱洛夫斯基领先于布列兹。保留意见在于速度：尼斯指出，有几处段落的速度快得出人意料。这种紧迫感可以十分吸引人，但也促使听众留意各段舞蹈之间的比例关系。追踪这些过渡，同时聆听个性鲜明的管乐与彼此叠加的节奏，有助于听众既把握作品逐步累积形成的整体轮廓，也感受到那些爆发的瞬间。",
+          "text": "That combination places Jurowski ahead of Boulez for this selection’s listening priorities. The reservation is pace: Nice notes unexpectedly fast speeds in several passages. Their urgency can be compelling, but it also invites attention to the proportions between dances. Following those transitions, alongside the sharply characterised winds and overlapping rhythms, helps the listener hear the work’s cumulative shape as well as its explosive moments."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "fbae6a19356664dee4d511d4c9b50c347783079b55d94d4421df0a953f49a8ed",
+      "origin": "authored_from_english_sources"
+    }
+  }
+}

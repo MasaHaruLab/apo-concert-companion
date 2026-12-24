@@ -1,0 +1,419 @@
+{
+  "concert_id": "2027-09-02-lugansky-plays-rach-2",
+  "files": {
+    "research.md": {
+      "source_sha256": "ba4da907b5fb7916b450d9a0aa5bdbe41c6183b34ba6ffe2d429c1bf82e9b52d",
+      "blocks": [
+        {
+          "source_sha256": "4f5eeded81323de00338ae72d6d927fae412fcea093f04d33107e0a311ff21c6",
+          "source": "## 1. 巴伯《第二管弦乐随想曲》 · Barber — Essay No.2",
+          "text": "## 1. Barber — Essay No.2"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "b14d2ce4339ad9fdb4d21b49fc276d8ca6b491c16390b78645eea24f5e99610b",
+          "source": "塞缪尔·巴伯（Samuel Barber，１９１０—１９８１）的音乐，常常像一个人终于找到合适的声音，把藏在心里的话唱出来。他在费城柯蒂斯音乐学院（Curtis Institute of Music）同时学习作曲、钢琴和声乐；这种训练使他的旋律具有鲜明的呼吸感。即使没有歌词，也能听见乐句怎样起身、伸展，怎样在一句话的末尾稍稍停留。[[1]](https://curtisarchives.libraryhost.com/agents/people/314)",
+          "text": "Samuel Barber’s (1910–1981) music often sounds like someone finally finding the right voice to sing what has been held inside. At Philadelphia’s Curtis Institute of Music he studied composition, piano and voice together; that training gives his melodies a distinctive sense of breathing. Even without words, we hear phrases rise and stretch, then linger slightly at the end of a sentence.[[1]](https://curtisarchives.libraryhost.com/agents/people/314)"
+        },
+        {
+          "source_sha256": "2faec693c1e225ac122e6628975332a8dec1d910acbcdcc2edef458f198fd1ba",
+          "source": "写《第二管弦乐随想曲》（Second Essay for Orchestra，作品１７）时，他刚过三十二岁，已经拥有国际声望。１９３８年，阿尔图罗·托斯卡尼尼（Arturo Toscanini）在同一场广播音乐会中首演了他的《弦乐柔板》（Adagio for Strings）和《第一管弦乐随想曲》（First Essay for Orchestra）。前者让世界认识了巴伯绵长、动人的歌唱，后者则显露出另一种本领：只用少量材料，构造一座紧密的音乐建筑。《第二管弦乐随想曲》把这两种才能放进了同一束光里。[[2]](https://www.laphil.com/works/second-essay-for-orchestra-op-17)",
+          "text": "When he wrote the Second Essay for Orchestra, Op.17, he had just turned 32 and already had an international reputation. In 1938 Arturo Toscanini premiered his Adagio for Strings and First Essay for Orchestra in the same broadcast concert. The former introduced the world to Barber’s long, moving song; the latter revealed another gift: building a tightly knit musical structure from little material. The Second Essay brings these two talents into the same light.[[2]](https://www.laphil.com/works/second-essay-for-orchestra-op-17)"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "9c882820cc8b14c5b20e68359f5efe92df988562d99cb049e06c568aa6d168ef",
+          "source": "１９４２年春，美国已经进入第二次世界大战。巴伯在写给友人的信中说，自己的创作进展如此顺利，与这样的时代竟有些不相称；在征兵委员会作出决定之前，他选择全力继续自己的工作。战争没有成为一套具体情节，却进入了音乐的重量：沉暗的低音、反复敲击的鼓点，以及越来越难以保持平静的旋律。[[3]](https://benjaminpesetsky.com/samuel-barber-second-essay-for-orchestra/)",
+          "text": "By spring 1942, America had entered the Second World War. Writing to a friend, Barber said his composing was going so well that it seemed oddly at variance with the times; until the draft board decided his future, he chose to devote himself fully to his work. War did not become a specific plot, but entered the music’s weight: dark bass, repeated drumbeats and melodies finding it increasingly hard to remain calm.[[3]](https://benjaminpesetsky.com/samuel-barber-second-essay-for-orchestra/)"
+        },
+        {
+          "source_sha256": "e90e77898a38ba6ca4188dcf624eba70f59a719da9e63dcb7a4e34f9b06155bd",
+          "source": "作品为纽约爱乐乐团（New York Philharmonic）的百年庆典而作，由布鲁诺·瓦尔特（Bruno Walter）于１９４２年４月１６日在卡内基音乐厅（Carnegie Hall）指挥首演。它获得良好反响，很快进入演出曲目。巴伯还用上了几年前创作《小提琴协奏曲》（Violin Concerto）时留下的音乐构想，让此前尚未找到归宿的念头，在新作品中继续生长。[[2]](https://www.laphil.com/works/second-essay-for-orchestra-op-17)[[4]](https://www.kcsymphony.org/wp-content/uploads/2021/11/Program-Notes-Nov-25-28.pdf)",
+          "text": "Written for the New York Philharmonic’s centenary, the work premiered at Carnegie Hall on 16 April 1942 under Bruno Walter. Well received, it soon entered the repertoire. Barber also used musical ideas left over from composing his Violin Concerto a few years earlier, giving thoughts that had yet to find a home room to grow in a new work.[[2]](https://www.laphil.com/works/second-essay-for-orchestra-op-17)[[4]](https://www.kcsymphony.org/wp-content/uploads/2021/11/Program-Notes-Nov-25-28.pdf)"
+        },
+        {
+          "source_sha256": "7ecd39da90c6a2fa37d630881e6f0d58bd4f229faf8d1ede1085ebf49201efc8",
+          "source": "英文标题中的“Essay”，保留着文学随笔的意味：提出一个想法，换几个角度思索，让结论从思索中浮现。全曲只有一个乐章，约十分钟，但内部经历了沉思、运动和庄严收束，具有一部浓缩交响曲的幅度。巴伯承认，人们可以听出它写于战争时期；他仍让音乐依靠自身的主题关系说话。[[2]](https://www.laphil.com/works/second-essay-for-orchestra-op-17)",
+          "text": "The English title “Essay” retains its literary implication: propose an idea, consider it from several angles and allow a conclusion to emerge from reflection. Though a single movement lasting about ten minutes, the work moves through contemplation, activity and a solemn close, with the breadth of a compressed symphony. Barber acknowledged that listeners could hear its wartime origins, while allowing the music to speak through its own thematic relationships.[[2]](https://www.laphil.com/works/second-essay-for-orchestra-op-17)"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "8cd1839b9c6c76f95700021b36d2f75426a6855f84a4d46232d6268fb182de3c",
+          "source": "乐谱题献给诗人罗伯特·霍兰（Robert Horan）。几年后，霍兰又把自己的诗集《一个开始》（A Beginning）献给巴伯与作曲家吉安·卡洛·梅诺蒂（Gian Carlo Menotti）。一部管弦乐作品和一本诗集，就这样隔着几年互相致意。[[4]](https://www.kcsymphony.org/wp-content/uploads/2021/11/Program-Notes-Nov-25-28.pdf)",
+          "text": "The score is dedicated to poet Robert Horan. A few years later, Horan dedicated his poetry collection A Beginning to Barber and composer Gian Carlo Menotti. An orchestral work and a book of poems thus saluted one another across several years.[[4]](https://www.kcsymphony.org/wp-content/uploads/2021/11/Program-Notes-Nov-25-28.pdf)"
+        },
+        {
+          "source_sha256": "b28c6c4262d451bfd736bfac09188c6df52caa7f36c6b32546ad5130e1b809e2",
+          "source": "这份联系也帮助我们理解巴伯的标题。他喜欢文字所拥有的节制：一段话可以很短，却在读完以后留下很长的回声。听这首作品时，可以把最初的长笛旋律当作一行尚未写完的句子。随着其他乐器加入，它的意思逐渐改变；同一个念头，先像疑问，后来像争论，最终获得足以向整个大厅说出的力量。",
+          "text": "This connection also helps us understand Barber’s title. He liked the restraint available to words: a passage can be short yet leave a long echo after reading. Hear the initial flute melody as an unfinished line. As other instruments join, its meaning changes; the same thought first resembles a question, then an argument, finally gaining enough force to address the whole hall."
+        },
+        {
+          "source_sha256": "b17d281d756721914e0ae73847d733cf55efc26ad4e3bd41cbf70714586c7976",
+          "source": "而那封战时书信，让这种力量有了人的尺度。外面的世界正在剧变，作曲家仍坐在桌前，处理一个音怎样通往下一个音。坚持工作本身，也成为一种回应时代的方式。",
+          "text": "That wartime letter also gives this strength a human scale. While the outside world changed radically, the composer still sat at his desk, working out how one note could lead to another. Persisting in work became a response to the times in itself."
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "e5f4243a6cc19a988528c19810c5caa71a9391957cf4f162659d7e2dc316ddf9",
+          "source": "开头先听长笛。它唱出一条疏朗、带有宽阔音程的旋律，其他木管接过话头；下方的低铜管与大鼓投下阴影。这里最值得留意的是距离：上方的声音清晰而孤单，低处的声音沉重而遥远，乐队尚未拥挤起来，空间却已经很深。[[2]](https://www.laphil.com/works/second-essay-for-orchestra-op-17)",
+          "text": "Begin with the flute. It sings a spacious melody with wide intervals, other woodwind taking up the conversation; low brass and bass drum cast shadows below. Notice especially the distance: the upper voice is clear and solitary, lower sounds heavy and remote. The orchestra is not yet crowded, but the space is already deep.[[2]](https://www.laphil.com/works/second-essay-for-orchestra-op-17)"
+        },
+        {
+          "source_sha256": "83b7b3fdc7376fa9d14dfdeadc4d6d4726f36aa72de932d9b66e6f40c3cd805e",
+          "source": "随后，弦乐加入起伏的伴奏，旋律获得更丰厚的身体。中提琴引出一个与开头材料有关的新主题，音乐变得更加流动。定音鼓的节奏不断提醒耳朵：柔美的表面之下，有一股持续向前的压力。可以特别听旋律换到不同声部时的变化——木管的独白，到了弦乐那里成为倾诉，交给圆号时又有了公共宣告的气度。[[4]](https://www.kcsymphony.org/wp-content/uploads/2021/11/Program-Notes-Nov-25-28.pdf)",
+          "text": "Strings then add an undulating accompaniment, giving the melody a fuller body. Violas introduce a new theme related to the opening material and the music grows more fluid. Timpani rhythms keep reminding us of the persistent forward pressure beneath the beautiful surface. Listen especially to the melody changing parts: the woodwind soliloquy becomes an outpouring in the strings, then takes on the bearing of a public declaration in the horns.[[4]](https://www.kcsymphony.org/wp-content/uploads/2021/11/Program-Notes-Nov-25-28.pdf)"
+        },
+        {
+          "source_sha256": "c869ee825ec27fbce0a70ada975ef42ff7b26cbdce2575570f8c2e9e7b852c8d",
+          "source": "中段的转折十分鲜明：一个突然的和弦，打开了更快的音乐。单簧管与巴松参与引出赋格（fugue），短小的主题由不同声部先后进入，像一个意见不断得到回应。听这一段，可以跟住“同一句话从哪里再次出现”：木管说过以后，弦乐怎样加入，新的线条怎样与旧旋律重叠。速度加快了，思路却仍然清楚。[[3]](https://benjaminpesetsky.com/samuel-barber-second-essay-for-orchestra/)",
+          "text": "The central turn is unmistakable: a sudden chord opens faster music. Clarinet and bassoon help introduce a fugue, its short theme entering successively in different parts, like an opinion repeatedly answered. Follow where the “same sentence” reappears: after the woodwind have spoken, how do strings join, and how do new lines overlap older melodies? The pace quickens, but the thinking stays clear.[[3]](https://benjaminpesetsky.com/samuel-barber-second-essay-for-orchestra/)"
+        },
+        {
+          "source_sha256": "3382a2d1ea6e9cf08859fa3d061a5e7aa57c4095da3599f82ae613088ff6ec00",
+          "source": "最后，开头的材料在铜管中获得更坚定的形态，音乐转向具有圣咏（chorale）气质的庄严陈述。鼓声、弦乐和铜管逐渐汇合，早先的犹疑被带入一个更宽阔的结尾。这里的震撼来自记忆：你已经听过那些音，现在能感到它们走了多远。[[2]](https://www.laphil.com/works/second-essay-for-orchestra-op-17)[[4]](https://www.kcsymphony.org/wp-content/uploads/2021/11/Program-Notes-Nov-25-28.pdf)",
+          "text": "Finally the opening material takes a firmer shape in the brass, and the music turns towards a solemn, chorale-like declaration. Drums, strings and brass gradually converge, carrying earlier hesitation into a broader close. Its impact comes from memory: having heard these notes before, we can feel how far they have travelled.[[2]](https://www.laphil.com/works/second-essay-for-orchestra-op-17)[[4]](https://www.kcsymphony.org/wp-content/uploads/2021/11/Program-Notes-Nov-25-28.pdf)"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "0d242db73c3557e5875c5ddd9fec9da73dce987967248d3373f44a45b2e01c24",
+          "source": "９月２日的节目由皮埃尔·布勒斯（Pierre Bleuse）指挥，以这首作品开场。它先让耳朵适应一个重要过程：旋律怎样经过重复、变形和配器，累积情感力量；随后，拉赫玛尼诺夫会把这个过程展开到更大的尺度。[[6]](https://aucklandphil.nz/concert/lugansky-plays-rach-2/)",
+          "text": "Pierre Bleuse conducts the 2 September programme, opening with this work. It acquaints our ears with an important process: a melody accumulating emotional force through repetition, transformation and orchestration. Rachmaninov then unfolds that process on a larger scale.[[6]](https://aucklandphil.nz/concert/lugansky-plays-rach-2/)"
+        },
+        {
+          "source_sha256": "e0937f42565dfa0f7c5e3e0f9c4b6b441e342432e57d8c7ec8683c36308e52a3",
+          "source": "布勒斯在谈论自己的音乐工作时，强调传承与开拓之间的联系，也强调进入一部作品需要时间。巴伯这十分钟恰好提供一次集中的聆听练习：沿着一条旋律走，留意它怎样逐渐成为整个乐队的声音。[[5]](https://www.ensembleintercontemporain.com/en/2023/08/pierre-bleuse-pour-aller-de-lavant-il-faut-savoir-dou-lon-vient/)",
+          "text": "Discussing his musical work, Bleuse emphasises the connection between inheritance and exploration, and the time needed to enter a piece. Barber’s ten minutes offer a concentrated listening exercise: follow a melody and notice how it gradually becomes the entire orchestra’s voice.[[5]](https://www.ensembleintercontemporain.com/en/2023/08/pierre-bleuse-pour-aller-de-lavant-il-faut-savoir-dou-lon-vient/)"
+        },
+        {
+          "source_sha256": "9f17349e7ea014dc413b8dcd575a49b346e852e2cb727d8169607f747f22032b",
+          "source": "## 2. 拉赫玛尼诺夫《第二钢琴协奏曲》 · Rachmaninov — Piano Concerto No.2",
+          "text": "## 2. Rachmaninov — Piano Concerto No.2"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "7faa0de2e3261decbb08be0fd7c74e7a46c0c701c56ace3df505e2273d529938",
+          "source": "谢尔盖·拉赫玛尼诺夫（Sergei Rachmaninov，１８７３—１９４３）把钢琴写得像一片拥有许多层次的风景：低音支撑地面，流动的音型形成空气，旋律在其中获得人的声音。他同时是作曲家、钢琴家和指挥家，深知独奏者与乐队之间可以建立多么细密的关系。[[11]](https://bachtrack.com/interview-nikolai-lugansky-rachmaninov-january-2023)",
+          "text": "Sergei Rachmaninov (1873–1943) wrote for the piano as though it were a landscape of many layers: bass supports the ground, flowing figures form the air, and melody gains a human voice within it. Composer, pianist and conductor, he understood the intricate relationships soloist and orchestra could establish.[[11]](https://bachtrack.com/interview-nikolai-lugansky-rachmaninov-january-2023)"
+        },
+        {
+          "source_sha256": "92d19482aea2d9448d9d90fa7f3c94d49cfe2c92c4c5282c34d4c5684a3d1da2",
+          "source": "《第二钢琴协奏曲》（Piano Concerto No.2，作品１８）完成于１９０１年，作曲家只有二十八岁。那时，成名的希望与对自己的怀疑已经纠缠多年：他的《升Ｃ小调前奏曲》（Prelude in C-sharp minor）广为流传，一部更有野心的交响曲却遭遇惨痛失败。这首协奏曲诞生在他重新建立创作信心的时刻。[[7]](https://www.bso.org/works/piano-concerto-no-2-6)",
+          "text": "The Piano Concerto No.2, Op.18, was completed in 1901, when he was only 28. Hopes of fame and self-doubt had already been entwined for years: his Prelude in C-sharp minor was widely known, but a more ambitious symphony had met a painful failure. The concerto emerged as he rebuilt his creative confidence.[[7]](https://www.bso.org/works/piano-concerto-no-2-6)"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "47a488f149ef678437d33b65180666f3006f6315954a6b90078c9c4440b916bc",
+          "source": "１８９７年，《第一交响曲》（Symphony No.1）的首演遭到猛烈批评，拉赫玛尼诺夫陷入深刻的低落。此后，他仍有音乐工作，却越来越难以相信自己能够完成新的重要作品。他曾向伦敦方面许诺一首新协奏曲，迟迟无法兑现；那份许诺也成了压在心上的重量。[[7]](https://www.bso.org/works/piano-concerto-no-2-6)",
+          "text": "The First Symphony’s 1897 premiere attracted fierce criticism, plunging Rachmaninov into profound despondency. He continued musical work afterwards but found it increasingly difficult to believe he could complete a major new composition. He had promised London a new concerto and could not deliver it; the promise itself became a burden.[[7]](https://www.bso.org/works/piano-concerto-no-2-6)"
+        },
+        {
+          "source_sha256": "d5c16a43f2201670799f7e3ebaef0778664982d40a94f1d2eeaa49393ef7ef13",
+          "source": "１９００年初，他开始接受尼古拉·达尔（Nikolai Dahl）的治疗。达尔也是热爱室内乐的业余音乐家，治疗中包含对睡眠、情绪与创作信心的帮助。拉赫玛尼诺夫后来回忆，新的音乐想法终于重新出现，甚至多得超过一首协奏曲所需。他把作品题献给达尔，让这份感谢留在乐谱首页。[[7]](https://www.bso.org/works/piano-concerto-no-2-6)",
+          "text": "Early in 1900 he began treatment with Nikolai Dahl. Dahl was also an amateur musician who loved chamber music; his treatment helped with sleep, mood and confidence in composing. Rachmaninov later recalled that new musical ideas finally returned, even exceeding what a single concerto required. He dedicated the work to Dahl, preserving his gratitude on the score’s first page.[[7]](https://www.bso.org/works/piano-concerto-no-2-6)"
+        },
+        {
+          "source_sha256": "1b8d06a757188d227902f93a00d8de2571a3fa0349499ed8522699906b88b384",
+          "source": "１９００年１２月，第二、第三乐章先在莫斯科演出。完整协奏曲于１９０１年１１月９日首演，拉赫玛尼诺夫担任独奏，他的表兄、钢琴导师亚历山大·西洛蒂（Alexander Siloti）指挥。成功使他重新确认了自己作为作曲家的能力，也让这部作品开始走向世界的音乐厅。[[7]](https://www.bso.org/works/piano-concerto-no-2-6)",
+          "text": "The second and third movements were performed in Moscow in December 1900. The complete concerto premiered on 9 November 1901, with Rachmaninov as soloist and his cousin and piano mentor Alexander Siloti conducting. Its success reaffirmed his abilities as a composer and began the work’s journey into concert halls around the world.[[7]](https://www.bso.org/works/piano-concerto-no-2-6)"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "f42d2dfe2aba0781a57d4665ff7c3b80656cf5a52fcc3831f85b3b24be358e20",
+          "source": "人们常把这首协奏曲记成“经过治疗，天才重新作曲”的故事。乐谱里还有一种更细腻的时间感：新作品也容纳着更早的自己。慢乐章的一部分材料，可以追溯到１８９１年写下的六手联弹《浪漫曲》（Romance）。十年前留下的音乐，在新的处境中重新开花。[[8]](https://lcweb2.loc.gov/static/programs/national-recording-preservation-board/documents/Rachman.pdf)",
+          "text": "The concerto is often remembered as the story of a genius returning to composition after treatment. The score holds a subtler sense of time too: the new work also embraces an earlier self. Some slow-movement material can be traced to the Romance for piano six hands written in 1891. Music left from ten years earlier blooms again in new circumstances.[[8]](https://lcweb2.loc.gov/static/programs/national-recording-preservation-board/documents/Rachman.pdf)"
+        },
+        {
+          "source_sha256": "2bcb4aa7988c09e2a8cec63cc3edba362fcbdac3d31f1b4e7a93af30d011186b",
+          "source": "拉赫玛尼诺夫的对位老师谢尔盖·塔涅耶夫（Sergei Taneyev）第一次听到慢乐章时，被它感动得流泪。尤其在结尾，音乐经过激动之后逐渐安静，仿佛终于有人愿意把一句话听到最后。这里的温柔有着特别的分量：它经历了波动，仍然能够恢复平静。[[8]](https://lcweb2.loc.gov/static/programs/national-recording-preservation-board/documents/Rachman.pdf)",
+          "text": "Rachmaninov’s counterpoint teacher Sergei Taneyev was moved to tears when he first heard the slow movement. Especially at the end, the music gradually quietens after agitation, as though someone were finally willing to hear a sentence through. Its tenderness has particular weight: having experienced upheaval, it can still recover calm.[[8]](https://lcweb2.loc.gov/static/programs/national-recording-preservation-board/documents/Rachman.pdf)"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "c8cf4aa2243eb3ec8e97954e1e255687d445265bb3ecb6ac95f919680ec4b8a8",
+          "source": "**第一乐章，中板（Moderato）。** 钢琴独自敲响逐渐增强的和弦，低音像钟声向外扩散。随后，宽广的第一主题由乐队唱出，钢琴转入奔流的伴奏。这个开头立即建立了全曲的亲密关系：独奏者先打开空间，让乐队在其中呼吸。等到第二主题出现，钢琴才把更柔软、更私人的旋律带到前景。[[9]](https://aso.lbcdn.io/uploads/2022/11/web-ASO-rachmaninov-concertos-program-44pp-text-FA.pdf)",
+          "text": "**First movement, Moderato.** Alone, the piano sounds chords that grow in strength, bass resonance spreading like bells. The orchestra then sings the broad first theme while the piano turns to flowing accompaniment. This opening immediately establishes the work’s intimate relationship: the soloist first opens a space for the orchestra to breathe. Only with the second theme does the piano bring a softer, more private melody to the foreground.[[9]](https://aso.lbcdn.io/uploads/2022/11/web-ASO-rachmaninov-concertos-program-44pp-text-FA.pdf)"
+        },
+        {
+          "source_sha256": "1a92308387b1fca145ebc8418d94042dbe42c509761d5d122d5315febab15842",
+          "source": "留意再现部的庄严高潮：乐队重新唱出主旋律，钢琴用带有进行曲气质的和弦加强它的步伐。同一条旋律，起初像从阴影里走来，此时已经能够承担更强的力量。这个乐章没有独立的大段华彩（cadenza），钢琴的炫技始终嵌在共同推进的音乐中。[[10]](https://www.laphil.com/works/piano-concerto-no-2-in-c-minor-op-18)",
+          "text": "Notice the solemn climax in the recapitulation: the orchestra sings the main melody again, with the piano reinforcing its tread through march-like chords. Initially seeming to emerge from shadow, the same melody can now carry greater force. There is no large independent cadenza in this movement; pianistic virtuosity remains embedded in the music’s shared advance.[[10]](https://www.laphil.com/works/piano-concerto-no-2-in-c-minor-op-18)"
+        },
+        {
+          "source_sha256": "33d5ebb07b7b4a40fab863fdcf26acde23972280c70030e23b2b888b509d8bf9",
+          "source": "**第二乐章，持续的柔板（Adagio sostenuto）。** 弦乐把音乐引向Ｅ大调，钢琴铺开琶音（arpeggio），长笛先唱出旋律，单簧管随后接续。请听这几种声音的质地：长笛透亮，单簧管温暖，钢琴则让和声持续流动。旋律与伴奏之间的轻微错落，使音乐像在同一口呼吸里缓缓摇动。[[9]](https://aso.lbcdn.io/uploads/2022/11/web-ASO-rachmaninov-concertos-program-44pp-text-FA.pdf)",
+          "text": "**Second movement, Adagio sostenuto.** Strings guide the music towards E major, the piano spreads arpeggios, and flute introduces a melody taken up by clarinet. Hear these textures: the flute clear, clarinet warm, piano keeping the harmony flowing. Slight misalignments between melody and accompaniment make the music rock slowly within a single breath.[[9]](https://aso.lbcdn.io/uploads/2022/11/web-ASO-rachmaninov-concertos-program-44pp-text-FA.pdf)"
+        },
+        {
+          "source_sha256": "b27193ec4f4d922fddaf102944f4ea231e6c6fd24b75acadf7edf0b0b2da8f0c",
+          "source": "中段会变得活跃，钢琴迎来更强烈的表达与华彩，随后音乐重新收拢。最值得等待的是最后的安静：经历过高潮，再次出现的温柔已经带着记忆。让耳朵跟随音响逐层退去，便能感到这一乐章怎样把强烈情绪安放下来。[[8]](https://lcweb2.loc.gov/static/programs/national-recording-preservation-board/documents/Rachman.pdf)",
+          "text": "The central section becomes active, bringing more intense piano expression and a cadenza before the music draws together again. Wait especially for the final quiet: tenderness returning after a climax now carries memory. Follow the sound withdrawing layer by layer to feel how the movement lays intense emotion to rest.[[8]](https://lcweb2.loc.gov/static/programs/national-recording-preservation-board/documents/Rachman.pdf)"
+        },
+        {
+          "source_sha256": "ae4b14b3410567f16782cb4c31117ba9607dabcefefb14ef7a9683a8ad0a5268",
+          "source": "**第三乐章，诙谐的快板（Allegro scherzando）。** 开头恢复鲜明的节奏，钢琴迅速进入奔跑。那条著名的宽广旋律，最初由双簧管与中提琴引出，随后在独奏与乐队之间传递。中间的赋格性段落让短小动机彼此追逐；到最后，这条歌唱旋律在Ｃ大调中充分展开，钢琴和乐队共同把它推向辉煌。结尾的光亮，是一路运动、累积和等待的结果。[[9]](https://aso.lbcdn.io/uploads/2022/11/web-ASO-rachmaninov-concertos-program-44pp-text-FA.pdf)[[10]](https://www.laphil.com/works/piano-concerto-no-2-in-c-minor-op-18)",
+          "text": "**Third movement, Allegro scherzando.** Vivid rhythm returns at the opening and the piano quickly starts running. The famous broad melody first comes from oboe and violas before passing between soloist and orchestra. A central fugal passage sends short motifs in pursuit of one another; at the end the singing melody opens fully in C major, piano and orchestra together driving it towards splendour. The final light results from all the movement, accumulation and waiting along the way.[[9]](https://aso.lbcdn.io/uploads/2022/11/web-ASO-rachmaninov-concertos-program-44pp-text-FA.pdf)[[10]](https://www.laphil.com/works/piano-concerto-no-2-in-c-minor-op-18)"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "5a4136598196e75a328d53b478d32fd2dbfdad3302af0c031e5c1eb62f7d0a0e",
+          "source": "尼古拉·鲁甘斯基（Nikolai Lugansky）从十二岁学习《音画练习曲》（Études-tableaux）开始，便持续深入拉赫玛尼诺夫的钢琴世界。他在访谈中指出，真正的挑战在于复调（polyphony）：厚重的和弦和快速音型中，每一条声部都应该像独立的歌者，被清楚地听见。[[11]](https://bachtrack.com/interview-nikolai-lugansky-rachmaninov-january-2023)",
+          "text": "Nikolai Lugansky has explored Rachmaninov’s piano world continuously since learning the Études-tableaux at twelve. In an interview he identified polyphony as the real challenge: within heavy chords and fast figures, each part should be clearly audible as an independent singer.[[11]](https://bachtrack.com/interview-nikolai-lugansky-rachmaninov-january-2023)"
+        },
+        {
+          "source_sha256": "ce1428ec3ac58ef8e36e94d100a3a603543751dbd9c549dd17ab888ca45a5ce8",
+          "source": "他也特别欣赏作曲家本人演奏中，强烈情感与严格结构的结合。带着这个线索听本场演出，可以在熟悉的大旋律之外，多听一层：钢琴内部有哪些声音正在回应彼此，伴奏怎样悄悄推动下一次高潮。鲁甘斯基长期演奏、录制拉赫玛尼诺夫，并在２０２３年以系列专场纪念其诞辰一百五十周年；这场协奏曲演出延续着他与这位作曲家的长期对话。[[12]](https://www.pianistique.com/home/english-interviews/15-interviews/101-nikolai-lugansky)[[13]](https://nikolaylugansky.com/biography/)",
+          "text": "He also particularly admires the combination of intense feeling and strict structure in the composer’s own playing. Listen with this clue and hear beyond the familiar big melodies: which voices answer one another inside the piano, and how does the accompaniment quietly propel the next climax? Lugansky has long performed and recorded Rachmaninov, marking the composer’s 150th birthday in 2023 with a series of recitals; this concerto performance continues their long dialogue.[[12]](https://www.pianistique.com/home/english-interviews/15-interviews/101-nikolai-lugansky)[[13]](https://nikolaylugansky.com/biography/)"
+        },
+        {
+          "source_sha256": "c2ff70a2fa219be2d790e3bec8bef755bd2f16a282cb642dd4ae45d8f0519137",
+          "source": "## 3. 艾夫斯《第二交响曲》 · Ives — Symphony No.2",
+          "text": "## 3. Ives — Symphony No.2"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "f82f0c698ada71ad5b25ede9691394c5646fa06e7424f6425b6a309fb842cc74",
+          "source": "查尔斯·艾夫斯（Charles Ives，１８７４—１９５４）成长于康涅狄格州丹伯里（Danbury）。他的父亲乔治·艾夫斯（George Ives）是乐队指挥，也是喜欢实验的音乐家：让孩子唱一个调，自己用另一个调伴奏；让不同乐队同时奏出不同的曲子，观察声音相遇时会发生什么。对小艾夫斯而言，音乐从一开始就包含教堂、街道、庆典，以及人们未经修饰的歌声。[[14]](https://charlesives.org/ives-man-his-life)",
+          "text": "Charles Ives (1874–1954) grew up in Danbury, Connecticut. His father George Ives was a bandleader and experimental musician: he had the child sing in one key while accompanying in another, or different bands play different tunes simultaneously to discover what happened when sounds met. From the beginning, music for young Ives included churches, streets, festivities and people’s unvarnished singing.[[14]](https://charlesives.org/ives-man-his-life)"
+        },
+        {
+          "source_sha256": "b8817cb524497e4d88a33a00c888bf3e40c3ee56ef9f84e4a8ac444fffbbebbd",
+          "source": "后来，他在耶鲁大学（Yale University）师从霍雷肖·帕克（Horatio Parker），学习欧洲传统中的和声、对位与曲式。毕业后，他进入纽约的保险业工作，同时继续作曲。《第二交响曲》（Symphony No.2）写于这两种生活交叠的早期：白天处理现实事务，音乐里却不断浮现童年留下的声音。[[14]](https://charlesives.org/ives-man-his-life)",
+          "text": "At Yale University he later studied European harmony, counterpoint and form with Horatio Parker. After graduating he entered New York’s insurance business while continuing to compose. The Second Symphony belongs to the early overlap of these two lives: practical business by day, childhood sounds constantly emerging in music.[[14]](https://charlesives.org/ives-man-his-life)"
+        },
+        {
+          "source_sha256": "dffe920fbea9e9aa59a023befc6448d962e571e6c0c195ba6826d14969f18382",
+          "source": "### 时代与创作背景",
+          "text": "### Historical and creative background"
+        },
+        {
+          "source_sha256": "3e475e16d14364381ad7b228e0af1588ff2a24dee020fc06e2163cc6d6b5a621",
+          "source": "作品的主体写于１９００至１９０２年，吸收了更早的材料，艾夫斯此后又多次修改。完整首演却一直等到１９５１年２月２２日，由伦纳德·伯恩斯坦（Leonard Bernstein）指挥纽约爱乐乐团，在卡内基音乐厅演出。青年时代的音乐，终于在作曲家七十六岁时获得整个乐队的声音。[[16]](https://res.cloudinary.com/nyphil/image/upload/v1757090589/pdfs/program/2526/09-11_Dudamel-Lim)",
+          "text": "The main body was composed between 1900 and 1902, incorporating earlier material, and Ives revised it repeatedly afterwards. The complete premiere, however, waited until 22 February 1951, when Leonard Bernstein conducted the New York Philharmonic at Carnegie Hall. Music from his youth finally acquired a whole orchestra’s voice when the composer was 76.[[16]](https://res.cloudinary.com/nyphil/image/upload/v1757090589/pdfs/program/2526/09-11_Dudamel-Lim)"
+        },
+        {
+          "source_sha256": "e1491f1582252532694de8ba962a5195a1eb1b9f1def9610f429e1d09caf51c0",
+          "source": "这首交响曲站在艾夫斯创作的一道门槛上。欧洲浪漫主义提供了宽广的旋律、发展方式和交响曲框架，美国赞美诗、舞曲、流行歌与爱国歌曲则进入了它的内部。音乐学家彼得·伯克霍尔德（J. Peter Burkholder）指出，许多所谓“引用”其实经过改写：熟悉的曲调被延长、变形，成为适合交响发展的主题。生活中的声音由此获得新的规模。[[15]](https://www.researchgate.net/publication/303456643_Quotation_and_Paraphrase_in_Ives%27s_Second_Symphony)",
+          "text": "The symphony stands at a threshold in Ives’s work. European Romanticism provides broad melodies, developmental methods and the symphonic framework; American hymns, dances, popular and patriotic songs enter within it. Musicologist J. Peter Burkholder notes that many supposed “quotations” are actually reworkings: familiar tunes are extended and transformed into themes suitable for symphonic development. Everyday sounds thereby acquire a new scale.[[15]](https://www.researchgate.net/publication/303456643_Quotation_and_Paraphrase_in_Ives%27s_Second_Symphony)"
+        },
+        {
+          "source_sha256": "f98aa2af723748255e0b63a0efe6c9161897c46cb0215a25ec148362dd82dfde",
+          "source": "### 有意思的故事",
+          "text": "### Stories behind the music"
+        },
+        {
+          "source_sha256": "5664e5f911f2833722dca99aaa325187869607334ad3826886006229ffad9af2",
+          "source": "艾夫斯曾告诉朋友，如果纽约爱乐真的在卡内基音乐厅演奏这首作品，他会去听。等到愿望实现，他却越来越紧张。伯恩斯坦甚至提出，可以按他方便的时间安排排练，让他独自在昏暗的大厅中聆听；艾夫斯最终仍没有到场。[[16]](https://res.cloudinary.com/nyphil/image/upload/v1757090589/pdfs/program/2526/09-11_Dudamel-Lim)",
+          "text": "Ives once told friends that if the New York Philharmonic really played the work at Carnegie Hall, he would attend. When the wish came true, he grew increasingly nervous. Bernstein even offered to schedule a rehearsal at his convenience so that he could listen alone in the darkened hall; Ives still did not come.[[16]](https://res.cloudinary.com/nyphil/image/upload/v1757090589/pdfs/program/2526/09-11_Dudamel-Lim)"
+        },
+        {
+          "source_sha256": "af9a8dc06fef195d25b188156be88f0634f5154be291cb139497c1c4a8f7b450",
+          "source": "妻子哈莫妮（Harmony Ives）替他坐在包厢里。演出结束，掌声长久不息，有人轻轻提醒她回头看一看观众。她这才意识到满厅的热情，惊讶地说：“原来，他们喜欢它啊！”多年相伴的人，竟也需要这一刻，才能相信那些长期留在纸上的音乐，已经被陌生人接住。[[16]](https://res.cloudinary.com/nyphil/image/upload/v1757090589/pdfs/program/2526/09-11_Dudamel-Lim)",
+          "text": "His wife Harmony Ives sat in a box for him. When prolonged applause followed the performance, someone gently suggested she turn to look at the audience. Only then did she register the hall’s enthusiasm, exclaiming in surprise, “Why, they like it!” Even the person who had accompanied him for years needed this moment to believe that strangers had embraced music so long confined to paper.[[16]](https://res.cloudinary.com/nyphil/image/upload/v1757090589/pdfs/program/2526/09-11_Dudamel-Lim)"
+        },
+        {
+          "source_sha256": "89bb47ba129e291dcfb3dc7017ff24c0a6898823919d63983901328c92e6a508",
+          "source": "还有一个故事藏在最后的和弦里。终曲即将以熟悉的辉煌结束时，艾夫斯忽然送来一个刺耳的十一音和弦。音乐学家默文·库克（Mervyn Cooke）把它联系到乡间舞会乐队的收场习惯：最后一下，大家可以各奏各的音，只要响亮。于是，整座交响建筑的门口，突然响起了小镇乐手带着笑意的告别。[[18]](https://www.chandos.net/chanimages/Booklets/CH5152.pdf)",
+          "text": "Another story hides in the last chord. Just as the finale is about to end in familiar splendour, Ives delivers an abrasive eleven-note chord. Musicologist Mervyn Cooke connects it to country dance bands’ closing custom: on the final stroke, everyone can play their own note, provided it is loud. At the doorway of this entire symphonic edifice, small-town musicians suddenly sound a smiling farewell.[[18]](https://www.chandos.net/chanimages/Booklets/CH5152.pdf)"
+        },
+        {
+          "source_sha256": "1c7d19502ab5c3601fe8ebccd544e974fef7c6816181c20a015e73791234fbcc",
+          "source": "### 音乐特点与怎么听",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "67f54957be2b2b9e416e78f9a844095b7ec03895680fd117dd064715c91c7b5f",
+          "source": "全曲有五个乐章，但可以先把它听成三大段：第一、第二乐章组成一次由慢到快的展开；第三乐章居中沉思；第四、第五乐章再次从庄严引向活跃。第一和第四乐章分别承担慢引子的作用，这种安排让全曲具有两次打开景象的呼吸。[[15]](https://www.researchgate.net/publication/303456643_Quotation_and_Paraphrase_in_Ives%27s_Second_Symphony)",
+          "text": "There are five movements, but first hear three larger spans: the first and second form a slow-to-fast unfolding; the third reflects at the centre; the fourth and fifth lead again from solemnity to activity. The first and fourth movements serve as slow introductions, allowing the work to breathe through two openings of a landscape.[[15]](https://www.researchgate.net/publication/303456643_Quotation_and_Paraphrase_in_Ives%27s_Second_Symphony)"
+        },
+        {
+          "source_sha256": "db18f3b7d896ed81bb6d9c60d3d33f06d6ff5bc4b74a90906d251eba0849fd4d",
+          "source": "**第一乐章，中庸的行板（Andante moderato）。** 大提琴唱出带着哀愁的主题，其他线条逐渐加入。先听它的耐心：旋律在不同声部间生长，有一种古老而严肃的叙述气质。爱国歌曲《哥伦比亚，海洋的瑰宝》（Columbia，the Gem of the Ocean）的片段短暂出现，像远处熟悉的声音进入视野。[[17]](https://www.laphil.com/works/symphony-no-2-ives)",
+          "text": "**First movement, Andante moderato.** Cellos sing a sorrowful theme and other lines gradually join. Hear its patience: the melody grows through different parts with an old, serious narrative quality. A fragment of the patriotic song Columbia, the Gem of the Ocean appears briefly, like a familiar distant sound entering view.[[17]](https://www.laphil.com/works/symphony-no-2-ives)"
+        },
+        {
+          "source_sha256": "fa22bed5277617f99a5b8b7116352e3b72c8f027d4eb554541c70821c27faaea",
+          "source": "**第二乐章，快板（Allegro）。** 脚步突然轻快起来，音乐中有爽朗的户外气息，也会转入弦乐和木管的抒情段落。赞美诗《收禾捆》（Bringing in the Sheaves）是较容易辨认的来源之一。即使从未听过原曲，也可以感受旋律的性格：有些适合齐声歌唱，有些带着舞步，有些仿佛在讲一个亲切的故事。[[17]](https://www.laphil.com/works/symphony-no-2-ives)",
+          "text": "**Second movement, Allegro.** The tread suddenly quickens, with a cheerful outdoor atmosphere and lyrical passages for strings and woodwind. The hymn Bringing in the Sheaves is among the more recognisable sources. Even without knowing the originals, feel the melodies’ characters: some invite collective singing, some dance, some seem to tell a friendly story.[[17]](https://www.laphil.com/works/symphony-no-2-ives)"
+        },
+        {
+          "source_sha256": "b48ebe10f5380b5c0031ecf51251225236a7157425a3a446f1b52356d5cb58b1",
+          "source": "**第三乐章，如歌的柔板（Adagio cantabile）。** 音乐来到中央的宁静处，具有牧歌般的色彩。把注意力放在长旋律的呼吸，以及声部怎样温柔地托住彼此。这里的抒情有一种共同记忆的气息，像人们熟知的歌曲，在多年以后仍能够安慰人。[[17]](https://www.laphil.com/works/symphony-no-2-ives)",
+          "text": "**Third movement, Adagio cantabile.** The music reaches its quiet centre, with a pastoral colour. Attend to the long melody’s breathing and the parts gently supporting one another. The lyricism has the feeling of shared memory, like familiar songs still offering comfort many years later.[[17]](https://www.laphil.com/works/symphony-no-2-ives)"
+        },
+        {
+          "source_sha256": "3a61ee1bd0551ece1245da3cac5fdab9d4677710d8b3ad34d225ad5197af4950",
+          "source": "**第四乐章，庄严的慢板（Lento maestoso）。** 色调重新转深，短小的段落为终曲准备重量。《哥伦比亚，海洋的瑰宝》的片段再次出现，使先前听过的声音与将要到来的音乐建立联系。留意这里怎样蓄势：速度缓慢，方向已经越来越明确。[[17]](https://www.laphil.com/works/symphony-no-2-ives)",
+          "text": "**Fourth movement, Lento maestoso.** The colours darken again as this brief movement prepares weight for the finale. Fragments of Columbia, the Gem of the Ocean reappear, linking earlier sounds to what is coming. Notice the gathering momentum: the pace is slow, but the direction grows clearer.[[17]](https://www.laphil.com/works/symphony-no-2-ives)"
+        },
+        {
+          "source_sha256": "e51cc7ccb70e2a8f33679ef4843b5b2262dc3639e4d6722dc80e1e85af570c64",
+          "source": "**第五乐章，很活泼的快板（Allegro molto vivace）。** 乐队终于奔跑起来。《康普敦赛马》（Camptown Races）、《稻草中的火鸡》（Turkey in the Straw）等曲调的材料，在灵活的对位中相遇。旋律越来越多，音乐仍有清晰的推进力。可以听高低声部怎样追赶，铜管怎样把歌唱推成庆典，以及那份热闹中始终保留的亲切感。[[17]](https://www.laphil.com/works/symphony-no-2-ives)",
+          "text": "**Fifth movement, Allegro molto vivace.** The orchestra finally runs. Material from tunes including Camptown Races and Turkey in the Straw meets in agile counterpoint. Melodies multiply while forward drive remains clear. Hear high and low parts pursue one another, brass turn song into celebration, and the friendliness retained amid all the bustle.[[17]](https://www.laphil.com/works/symphony-no-2-ives)"
+        },
+        {
+          "source_sha256": "6ccd467eb3489b93b7bf2f0ed038a683bf1fffe614071fbb6a212e43a7e79d48",
+          "source": "最后，请把耳朵留给那个突然闯入的不协和和弦。整首作品一路证明，日常生活中的歌声足以进入交响曲；这一下又让生活本身，带着粗粝、幽默和不肯端坐的活力，重新走了进来。[[18]](https://www.chandos.net/chanimages/Booklets/CH5152.pdf)",
+          "text": "Finally, save your ears for the dissonant chord that suddenly intrudes. The work has demonstrated throughout that everyday singing belongs in a symphony; this stroke lets life itself enter again, with roughness, humour and an energy unwilling to sit still.[[18]](https://www.chandos.net/chanimages/Booklets/CH5152.pdf)"
+        },
+        {
+          "source_sha256": "c0db16fe5a1de94e3877f549b13acd52d8fed8db5304c3423e14a5368aa56638",
+          "source": "### 和这场演出的关系",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "3a0b7a31fa6b8bc294832258f953c3762e5be0c8a675593b91ca08a2880d2ba8",
+          "source": "布勒斯从小提琴演奏走向指挥，长期投入当代音乐，并于２０２３年开始担任巴黎当代乐团（Ensemble intercontemporain）音乐总监。这种同时接触传统与新音乐的经历，与艾夫斯在不同音乐语言之间搭桥的作品形成了有趣的呼应。[[19]](https://www.oprl.be/fr/pierre-bleuse)",
+          "text": "Bleuse moved from violin performance to conducting, has long devoted himself to contemporary music and became music director of Ensemble intercontemporain in Paris in 2023. This experience of both traditional and new music offers an interesting echo of Ives’s bridges between musical languages.[[19]](https://www.oprl.be/fr/pierre-bleuse)"
+        },
+        {
+          "source_sha256": "d34b724ad81187c1359de9eaf7c0468c5537d83446c091ff0f7efbb33f0e3c31",
+          "source": "把它放在拉赫玛尼诺夫之后，听觉的视野也随之扩大：协奏曲让钢琴与乐队共同承担深切的个人情感，艾夫斯让更多人的歌曲、舞步和记忆进入音乐厅。巴伯以一条凝练的思绪开启这晚，艾夫斯则让整座小镇的声音成为最后的回响。",
+          "text": "After Rachmaninov, the listening perspective widens: the concerto has piano and orchestra share profound personal emotion, while Ives invites more people’s songs, dances and memories into the hall. Barber opens the evening with a concentrated thought; Ives makes a whole town’s sounds its final echo."
+        },
+        {
+          "source_sha256": "54c9ea098806f5980692b2e9da701b914daa7caa491c7c218b3ad4ba2de62b2a",
+          "source": "## 来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "fd30be057f19ae77622379cedda65bd7cf219f40c27f1e41a1044de888674f1a",
+          "source": "1. Curtis Library and Archives，Samuel Barber 生平与档案 — [原文](https://curtisarchives.libraryhost.com/agents/people/314)\n2. Los Angeles Philharmonic，Second Essay for Orchestra，Op.17 — [原文](https://www.laphil.com/works/second-essay-for-orchestra-op-17)\n3. Benjamin Pesetsky，Samuel Barber：Second Essay for Orchestra，为圣路易斯交响乐团撰写的节目说明 — [原文](https://benjaminpesetsky.com/samuel-barber-second-essay-for-orchestra/)\n4. Kansas City Symphony，巴伯《第二管弦乐随想曲》节目说明，Eric T. Williams — [原文](https://www.kcsymphony.org/wp-content/uploads/2021/11/Program-Notes-Nov-25-28.pdf)\n5. Ensemble intercontemporain，Pierre Bleuse：Pour aller de l’avant，il faut savoir d’où l’on vient — [原文](https://www.ensembleintercontemporain.com/en/2023/08/pierre-bleuse-pour-aller-de-lavant-il-faut-savoir-dou-lon-vient/)\n6. Auckland Philharmonia，Lugansky Plays Rach 2，演出日期、场地、演出者及节目 — [原文](https://aucklandphil.nz/concert/lugansky-plays-rach-2/)\n7. Boston Symphony Orchestra，Piano Concerto No.2，Marc Mandel — [原文](https://www.bso.org/works/piano-concerto-no-2-6)\n8. Library of Congress，Piano Concerto No.2 in C Minor，David B. Cannata — [原文](https://lcweb2.loc.gov/static/programs/national-recording-preservation-board/documents/Rachman.pdf)\n9. Adelaide Symphony Orchestra，Rachmaninov Concertos 节目册 — [原文](https://aso.lbcdn.io/uploads/2022/11/web-ASO-rachmaninov-concertos-program-44pp-text-FA.pdf)\n10. Los Angeles Philharmonic，Piano Concerto No.2 in C minor，Op.18 — [原文](https://www.laphil.com/works/piano-concerto-no-2-in-c-minor-op-18)\n11. Bachtrack，Painting pictures at the keyboard：Nikolai Lugansky on Rachmaninov，访谈 — [原文](https://bachtrack.com/interview-nikolai-lugansky-rachmaninov-january-2023)\n12. Pianistique，Nikolai Lugansky，访谈 — [原文](https://www.pianistique.com/home/english-interviews/15-interviews/101-nikolai-lugansky)\n13. Nikolai Lugansky 官方网站，Biography — [原文](https://nikolaylugansky.com/biography/)\n14. Charles Ives Society，Ives The Man：His Life，Jan Swafford — [原文](https://charlesives.org/ives-man-his-life)\n15. J. Peter Burkholder，“Quotation” and Paraphrase in Ives’s Second Symphony，《１９世纪音乐》，１９８７年 — [原文](https://www.researchgate.net/publication/303456643_Quotation_and_Paraphrase_in_Ives%27s_Second_Symphony)\n16. New York Philharmonic，２０２５年９月节目册，艾夫斯《第二交响曲》说明及首演回忆 — [原文](https://res.cloudinary.com/nyphil/image/upload/v1757090589/pdfs/program/2526/09-11_Dudamel-Lim)\n17. Los Angeles Philharmonic，Symphony No.2，Steve Lacoste — [原文](https://www.laphil.com/works/symphony-no-2-ives)\n18. Chandos，Ives：Symphonies Nos 1 and 2，Mervyn Cooke 唱片说明 — [原文](https://www.chandos.net/chanimages/Booklets/CH5152.pdf)\n19. Orchestre Philharmonique Royal de Liège，Pierre Bleuse 生平 — [原文](https://www.oprl.be/fr/pierre-bleuse)\n20. Nikolai Lugansky 官方网站，俄文生平与求学经历 — [原文](https://nikolaylugansky.com/ru/biography/)",
+          "text": "1. Curtis Library and Archives, Samuel Barber biography and archives — [Original](https://curtisarchives.libraryhost.com/agents/people/314)\n2. Los Angeles Philharmonic, Second Essay for Orchestra, Op.17 — [Original](https://www.laphil.com/works/second-essay-for-orchestra-op-17)\n3. Benjamin Pesetsky, “Samuel Barber: Second Essay for Orchestra”, programme note for the St Louis Symphony Orchestra — [Original](https://benjaminpesetsky.com/samuel-barber-second-essay-for-orchestra/)\n4. Kansas City Symphony, Barber Second Essay for Orchestra programme note, Eric T. Williams — [Original](https://www.kcsymphony.org/wp-content/uploads/2021/11/Program-Notes-Nov-25-28.pdf)\n5. Ensemble intercontemporain, “Pierre Bleuse: Pour aller de l’avant, il faut savoir d’où l’on vient” — [Original](https://www.ensembleintercontemporain.com/en/2023/08/pierre-bleuse-pour-aller-de-lavant-il-faut-savoir-dou-lon-vient/)\n6. Auckland Philharmonia, Lugansky Plays Rach 2, date, venue, performers and programme — [Original](https://aucklandphil.nz/concert/lugansky-plays-rach-2/)\n7. Boston Symphony Orchestra, Piano Concerto No.2, Marc Mandel — [Original](https://www.bso.org/works/piano-concerto-no-2-6)\n8. Library of Congress, Piano Concerto No.2 in C Minor, David B. Cannata — [Original](https://lcweb2.loc.gov/static/programs/national-recording-preservation-board/documents/Rachman.pdf)\n9. Adelaide Symphony Orchestra, Rachmaninov Concertos programme — [Original](https://aso.lbcdn.io/uploads/2022/11/web-ASO-rachmaninov-concertos-program-44pp-text-FA.pdf)\n10. Los Angeles Philharmonic, Piano Concerto No.2 in C minor, Op.18 — [Original](https://www.laphil.com/works/piano-concerto-no-2-in-c-minor-op-18)\n11. Bachtrack, “Painting pictures at the keyboard: Nikolai Lugansky on Rachmaninov”, interview — [Original](https://bachtrack.com/interview-nikolai-lugansky-rachmaninov-january-2023)\n12. Pianistique, “Nikolai Lugansky”, interview — [Original](https://www.pianistique.com/home/english-interviews/15-interviews/101-nikolai-lugansky)\n13. Nikolai Lugansky official website, Biography — [Original](https://nikolaylugansky.com/biography/)\n14. Charles Ives Society, “Ives The Man: His Life”, Jan Swafford — [Original](https://charlesives.org/ives-man-his-life)\n15. J. Peter Burkholder, “‘Quotation’ and Paraphrase in Ives’s Second Symphony”, 19th-Century Music, 1987 — [Original](https://www.researchgate.net/publication/303456643_Quotation_and_Paraphrase_in_Ives%27s_Second_Symphony)\n16. New York Philharmonic, September 2025 programme, Ives Second Symphony note and premiere recollections — [Original](https://res.cloudinary.com/nyphil/image/upload/v1757090589/pdfs/program/2526/09-11_Dudamel-Lim)\n17. Los Angeles Philharmonic, Symphony No.2, Steve Lacoste — [Original](https://www.laphil.com/works/symphony-no-2-ives)\n18. Chandos, Ives: Symphonies Nos 1 and 2, liner notes by Mervyn Cooke — [Original](https://www.chandos.net/chanimages/Booklets/CH5152.pdf)\n19. Orchestre Philharmonique Royal de Liège, Pierre Bleuse biography — [Original](https://www.oprl.be/fr/pierre-bleuse)\n20. Nikolai Lugansky official website, Russian biography and education — [Original](https://nikolaylugansky.com/ru/biography/)"
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "a0c20810121040b6458020fdfa0aef6750797b126f22d79e0c56f5542bc055b6",
+      "origin": "adopted_legacy_pair"
+    },
+    "listening-guide.md": {
+      "source_sha256": "2ec8ea062b5cd0a00fd414746bf763aecfa36141d90b5d93e4a6a32b8fb970a2",
+      "blocks": [
+        {
+          "source_sha256": "e7755881072821579591169d583b7ca471a5bf7a10f5019c9cf058a9a903aa38",
+          "source": "## 1. 塞缪尔·巴伯 — 第二管弦乐随笔，Op. 17",
+          "text": "## 1. Samuel Barber — Second Essay for Orchestra, Op. 17"
+        },
+        {
+          "source_sha256": "690f9f4dcc3af71857153ad47dce69b6783b9f497aa89486bbc3f132555a8f8f",
+          "source": "大卫·津曼指挥巴尔的摩交响乐团，录于 Argo / Decca 1992 年发行的专辑 *《巴伯：柔板；第一交响曲等》*。",
+          "text": "David Zinman conducts the Baltimore Symphony Orchestra on Argo / Decca's 1992 album *Barber: Adagio; Symphony No.1 etc.*"
+        },
+        {
+          "source_sha256": "490b224f23ac14d173f80cbc0add65a063600f19de7e2b33bc0604142ac2b0e7",
+          "source": "- **音轨 1 · 0:00** 跟随开篇的长笛旋律，聆听其他木管乐器如何接过它；低音铜管与大鼓为开阔的织体增添了更暗沉的深度。[1]\n- **音轨 1 · 约 1:45** 聆听弦乐逐渐增添的暖意，并留意随着管弦乐音色不断叠加，旋律如何变得更加舒展。[1]\n- **音轨 1 · 约 3:30** 留意抒情乐句下方反复出现的定音鼓节奏；与之形成对比的旋律素材，仍与开篇的乐思保持联系。[1]\n- **音轨 1 · 约 5:15** 聆听突然奏响的管弦乐和弦，以及随后速度更快的赋格，单簧管与巴松管在其中交替奏出一个紧凑的音乐主题。[1][2]\n- **音轨 1 · 约 6:45** 试着在愈加繁忙的对位织体中追踪一条声部线条，再将注意力转向从它上方或下方进入的另一条线。[1]\n- **音轨 1 · 约 8:15** 聆听相互重叠的主题如何汇聚起管弦乐的分量，为音乐从快速的辩论转向更宏阔的宣告作好准备。[1]\n- **音轨 1 · 约 9:30** 持续聆听庄严、如众赞歌般的结尾：凝聚的音响使先前带有探索意味的素材获得更坚定的解决。[1][2]",
+          "text": "- **Track 1 · 0:00** Follow the opening flute melody as other woodwinds take it up; low brass and bass drum give the spacious texture a darker depth. [1]\n- **Track 1 · approx. 1:45** Listen for the growing warmth of the strings, and notice how the melody becomes more expansive as the orchestral colours accumulate. [1]\n- **Track 1 · approx. 3:30** Attend to the timpani's recurring rhythm beneath the lyrical writing; the contrasting melodic material remains connected to the opening idea. [1]\n- **Track 1 · approx. 5:15** Listen for the abrupt orchestral chord and the faster fugue that follows, with clarinet and bassoon exchanging a compact musical subject. [1][2]\n- **Track 1 · approx. 6:45** Try following one line through the increasingly busy counterpoint, then switch your attention to another entering above or below it. [1]\n- **Track 1 · approx. 8:15** Hear how the overlapping themes gather orchestral weight, preparing the change from quick argument to a broader declaration. [1]\n- **Track 1 · approx. 9:30** Stay with the stately, chorale-like conclusion: the concentrated sound gives the earlier, searching material a firmer resolution. [1][2]"
+        },
+        {
+          "source_sha256": "32e555ce88a83b683af5c12d0b32c96252a5e669fb28190770d263aa9bf555df",
+          "source": "## 2. 谢尔盖·拉赫玛尼诺夫 — C 小调第二钢琴协奏曲，Op. 18",
+          "text": "## 2. Sergei Rachmaninov — Piano Concerto No. 2 in C minor, Op. 18"
+        },
+        {
+          "source_sha256": "b7dd1558592ebfbbd2d02dc0b3d619c33d05ad57380fc717feac8a6c7dbaa672",
+          "source": "斯蒂芬·霍夫与达拉斯交响乐团及指挥安德鲁·利顿合作，录于 Hyperion 2004 年发行的专辑 *《拉赫玛尼诺夫：第一至第四钢琴协奏曲；帕格尼尼主题狂想曲》*。",
+          "text": "Stephen Hough joins the Dallas Symphony Orchestra and conductor Andrew Litton on Hyperion's 2004 album *Rachmaninoff: Piano Concertos 1-4; Paganini Rhapsody.*"
+        },
+        {
+          "source_sha256": "791465f03da938421fc13771b2be38ef4a0d49398370d815848da4f6b9221dd8",
+          "source": "- **音轨 1 · 0:00** 在中板乐章中，钢琴钟声般的和弦逐渐增强，随后乐队在流动的钢琴伴奏上奏出宽广的主主题。[3]\n- **音轨 1 · 约 2:30** 聆听更为亲密的第二主题；分辨钢琴如歌的旋律线与围绕它的装饰音型。[3][4]\n- **音轨 1 · 约 6:00** 留意逐渐积聚的进行曲节奏，以及主主题强有力的回归，此时铿锵的钢琴和弦支撑着乐队的旋律。[3]\n- **音轨 1 · 约 8:30** 跟随独奏与乐队持续的交流走向结尾；这一乐章没有独立的独奏华彩段，音乐的推进力始终延续。[4]\n- **音轨 2 · 0:00** 绵延的柔板以一段从 C 小调通向 E 大调的管弦乐过渡开始，在钢琴琶音趋于安定之前，和声的光色已发生变化。[4]\n- **音轨 2 · 约 1:30** 跟随流动的钢琴伴奏上方从长笛传至单簧管的旋律，留意这两件管乐器在温暖感与清晰度上的差异。[3]\n- **音轨 2 · 约 5:30** 聆听音乐如何逐渐活跃起来：随着乐章向中段高潮推进，钢琴音型变得愈加急切。[4]\n- **音轨 2 · 约 9:00** 聆听较慢、抒情的氛围如何回归，并跟随绵长旋律与轻柔流动的伴奏之间的平衡，走向宁静的结尾。[4]\n- **音轨 3 · 0:00** 谐谑的快板重新带来鲜明有力的节奏；随着 C 小调回归，聆听乐队的开场与钢琴充满活力的进入。[3][4]\n- **音轨 3 · 约 2:00** 聆听由双簧管与中提琴引出的宽广的第二旋律；在它于乐队和钢琴之间传递时，记住它的轮廓。[3]\n- **音轨 3 · 约 5:30** 跟随中段对位段落中短小动机的快速交接，在奔涌的织体中听出各条独立的声部线条。\n- **音轨 3 · 约 9:30** 聆听这段宽广旋律在 C 大调中的最后一次铺展，随后感受重新增强的节奏动力，如何推动钢琴与乐队奔向华丽的收尾。",
+          "text": "- **Track 1 · 0:00** In the Moderato, the piano's bell-like chords grow stronger before the orchestra introduces the broad main theme over flowing piano accompaniment. [3]\n- **Track 1 · approx. 2:30** Listen for the more intimate second theme; distinguish the piano's singing line from the decorative figures surrounding it. [3][4]\n- **Track 1 · approx. 6:00** Attend to the accumulating march rhythm and the main theme's powerful return, with orchestral melody supported by emphatic piano chords. [3]\n- **Track 1 · approx. 8:30** Follow the continuing exchange between soloist and orchestra towards the close; the movement maintains its momentum without a separate solo cadenza. [4]\n- **Track 2 · 0:00** The Adagio sostenuto begins with an orchestral bridge from C minor towards E major, changing the harmonic light before the piano's arpeggios settle. [4]\n- **Track 2 · approx. 1:30** Follow the melody from flute to clarinet above the piano's flowing accompaniment, noticing the different warmth and clarity of the two wind instruments. [3]\n- **Track 2 · approx. 5:30** Listen to the gradual increase in activity: the piano's figures become more urgent as the movement presses towards its central climax. [4]\n- **Track 2 · approx. 9:00** Hear the return of the slower, lyrical atmosphere, and follow the balance between sustained melody and gently moving accompaniment towards the quiet ending. [4]\n- **Track 3 · 0:00** The Allegro scherzando restores rhythmic bite; listen to the orchestral opening and the piano's energetic entrance as C minor returns. [3][4]\n- **Track 3 · approx. 2:00** Listen for the broad second melody, introduced by oboe and violas; remember its shape as it passes between orchestra and piano. [3]\n- **Track 3 · approx. 5:30** Follow the quick exchanges of short motifs through the central contrapuntal writing, hearing separate lines within the rushing texture.\n- **Track 3 · approx. 9:30** Listen towards the broad melody's final expansion in C major, then feel the renewed rhythmic drive carrying piano and orchestra into the closing flourish."
+        },
+        {
+          "source_sha256": "2f301429f1cece5bfceb1946e3c78c2f37846182e45ac08ab868694fa62ab27e",
+          "source": "## 3. 查尔斯·艾夫斯 — 第二交响曲，S. 2",
+          "text": "## 3. Charles Ives — Symphony No. 2, S. 2"
+        },
+        {
+          "source_sha256": "954e9c1ce2bbaa8fc3df26f1e56ef848ef10a48369fd7c8b37a468b8469069e6",
+          "source": "古斯塔沃·杜达梅尔指挥洛杉矶爱乐乐团，录于德意志留声机 2020 年发行的专辑 *《查尔斯·艾夫斯：交响曲全集》*。",
+          "text": "Gustavo Dudamel conducts the Los Angeles Philharmonic on Deutsche Grammophon's 2020 album *Charles Ives: Complete Symphonies.*"
+        },
+        {
+          "source_sha256": "e2d3e8ea0750b94236d25164f96e9af2d7527f1b1485901215d59db262abab69",
+          "source": "- **音轨 1 · 0:00** 在中庸的行板中，跟随哀婉的大提琴主题，聆听其他声部逐一加入，使开篇仿佛一场缓缓展开的交谈。[5]\n- **音轨 1 · 约 3:00** 聆听开篇素材周围不断变化的音乐环境，其中短暂隐约浮现出 *《哥伦比亚，海洋之宝》*。[5]\n- **音轨 2 · 0:00** 快板带来更为轻快的步伐；留意其活泼的节奏与第一乐章从容展开的过程之间的对比。[5]\n- **音轨 2 · 约 3:15** 跟随充满活力的段落与弦乐、长笛和双簧管较柔和的段落之间的交替；*《收禾捆》* 为这一乐章增添了亲切、富有集体共鸣的气质。[5]\n- **音轨 3 · 0:00** 如歌的柔板开启了这部交响曲沉思的核心部分；让绵长的旋律乐句逐渐确立自身的呼吸与田园色彩。[5]\n- **音轨 3 · 约 4:20** 跟随旋律下方的伴奏声部，留意管弦乐分量的变化，如何重新塑造同一种绵延、抒情的氛围。\n- **音轨 4 · 0:00** 庄严的慢板使音响再次暗沉下来；将这个短小乐章听作终乐章之前的庄重铺垫。[5]\n- **音轨 4 · 约 1:30** 聆听 *《哥伦比亚，海洋之宝》* 的再现，它将引子中的庄重与即将到来的、更具公众庆典意味的音乐连接起来。[5]\n- **音轨 5 · 0:00** 十分活泼的快板释放了积聚的能量；跟随敏捷的对位，聆听音乐线条如何相互追逐。[5]\n- **音轨 5 · 约 4:45** 在繁忙的织体中聆听交织于这一交响乐章的歌曲与舞曲素材，包括 *《坎普敦赛马》* 和 *《稻草中的火鸡》*。[5]\n- **音轨 5 · 约 9:00** 在结尾的欢庆中继续聆听，等待最后那个令人惊愕的不协和音：十一音相撞的音响，让人想起乡村舞蹈乐队热烈奔放的收尾。[6]",
+          "text": "- **Track 1 · 0:00** In the Andante moderato, follow the plaintive cello theme as additional lines join, giving the opening the character of a slowly unfolding conversation. [5]\n- **Track 1 · approx. 3:00** Listen for the opening material's changing surroundings, including a brief suggestion of *Columbia, the Gem of the Ocean*. [5]\n- **Track 2 · 0:00** The Allegro brings a livelier tread; notice the contrast between its buoyant rhythms and the first movement's patient unfolding. [5]\n- **Track 2 · approx. 3:15** Follow the alternation between energetic passages and gentler writing for strings, flutes and oboes; *Bringing in the Sheaves* contributes to the movement's familiar, communal character. [5]\n- **Track 3 · 0:00** The Adagio cantabile opens the symphony's reflective centre; let the long melodic phrases establish their breathing and pastoral colour. [5]\n- **Track 3 · approx. 4:20** Follow the accompanying voices beneath the melody, noticing how changes in orchestral weight reshape the same sustained, lyrical atmosphere.\n- **Track 4 · 0:00** The Lento maestoso darkens the sound again; hear this short movement as a solemn preparation for the finale. [5]\n- **Track 4 · approx. 1:30** Listen for the reappearance of *Columbia, the Gem of the Ocean*, connecting the introduction's gravity with the more public celebration ahead. [5]\n- **Track 5 · 0:00** The Allegro molto vivace releases the accumulated energy; follow the agile counterpoint as musical lines pursue one another. [5]\n- **Track 5 · approx. 4:45** Listen across the busy texture for song and dance material, including *Camptown Races* and *Turkey in the Straw*, woven into the symphonic movement. [5]\n- **Track 5 · approx. 9:00** Keep listening through the closing celebration for the startling final dissonance: its eleven-note clash recalls the exuberant endings of country dance bands. [6]"
+        },
+        {
+          "source_sha256": "b2b463b9ca554a3d1c1762266766be899104ce6a4e9273787e127a93feae4730",
+          "source": "## 资料来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "50a6103203e48897efe0a421b4a06272095d10371f30f6e15faebabb1a3ba9b9",
+          "source": "1. 托马斯·梅，洛杉矶爱乐乐团：[第二管弦乐随笔，Op. 17](https://www.laphil.com/works/second-essay-for-orchestra-op-17)。\n2. 本杰明·佩塞茨基，圣路易斯交响乐团节目说明：[塞缪尔·巴伯：第二管弦乐随笔](https://benjaminpesetsky.com/samuel-barber-second-essay-for-orchestra/)。\n3. 哈洛·罗宾逊，洛杉矶爱乐乐团：[C 小调第二钢琴协奏曲，Op. 18](https://www.laphil.com/works/piano-concerto-no-2-in-c-minor-op-18)。\n4. 大卫·范宁与斯蒂芬·霍夫，Hyperion：[拉赫玛尼诺夫：钢琴协奏曲，录音与唱片册说明](https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67501/2)。\n5. 洛杉矶爱乐乐团：[艾夫斯：第二交响曲](https://www.laphil.com/works/symphony-no-2-ives)。\n6. 默文·库克，Chandos：[艾夫斯：第一、第二交响曲，唱片册说明](https://www.chandos.net/chanimages/Booklets/CH5152.pdf)。",
+          "text": "1. Thomas May, Los Angeles Philharmonic: [Second Essay for Orchestra, Op. 17](https://www.laphil.com/works/second-essay-for-orchestra-op-17).\n2. Benjamin Pesetsky, St. Louis Symphony Orchestra programme note: [Samuel Barber: Second Essay for Orchestra](https://benjaminpesetsky.com/samuel-barber-second-essay-for-orchestra/).\n3. Harlow Robinson, Los Angeles Philharmonic: [Piano Concerto No. 2 in C minor, Op. 18](https://www.laphil.com/works/piano-concerto-no-2-in-c-minor-op-18).\n4. David Fanning and Stephen Hough, Hyperion: [Rachmaninov: The Piano Concertos, recording and booklet notes](https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67501/2).\n5. Los Angeles Philharmonic: [Ives: Symphony No. 2](https://www.laphil.com/works/symphony-no-2-ives).\n6. Mervyn Cooke, Chandos: [Ives: Symphonies Nos 1 and 2, booklet notes](https://www.chandos.net/chanimages/Booklets/CH5152.pdf)."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "c9ea6f3f22e71adc0db0edb41f4b8a7f7603486a8c1c79bc2f09cdfb45af37db",
+      "origin": "authored_from_english_sources"
+    },
+    "selection.md": {
+      "source_sha256": "fa760b48cbcaeaaee3bcafbcb5f7b1571932fbdae9baef02b24549ae4c39b5ec",
+      "blocks": [
+        {
+          "source_sha256": "80907df91a3dc9fa29eb100efb16410424d6d79a010c43341dc4583ad1edda1d",
+          "source": "这些录音通过凸显管弦乐细节、音乐的推进力以及旋律线条之间的互动，为聆听“卢甘斯基演奏拉赫玛尼诺夫第二钢琴协奏曲”做好听觉准备。大卫·津曼与巴尔的摩交响乐团由 Argo/Decca 发行的巴伯《第二管弦乐随想曲》录音，在戏剧活力、温暖与清晰度之间取得了尤为动人的平衡。大卫·霍尔赞赏其细致的管弦乐织体，BBC《音乐杂志》的大卫·迈克尔斯则对演奏和录音技术都给予肯定。这些特质使它成为理解作品音乐论述如何展开的良好入门：先聆听开篇木管乐器之间的对答，再循着各条声部线索，听它们如何汇入更密集的对位，并逐步推向结尾的坚定宣示。津曼略胜斯拉特金之处，正在于表现力与清晰可辨的细节相结合。相应的取舍是，整体呈现更直接、更有冲击力，而斯拉特金演绎中备受赞赏的那些细微表情变化，在这里得到的强调较少。",
+          "text": "These recordings prepare the ear for “Lugansky Plays Rach 2” by bringing orchestral detail, musical momentum and the interplay of melodic lines into focus. David Zinman and the Baltimore Symphony Orchestra’s Argo/Decca recording of Barber’s Second Essay for Orchestra offers a particularly compelling balance of dramatic vitality, warmth and clarity. David Hall praises its detailed orchestral textures, while BBC Music Magazine’s David Michaels endorses both the performances and the engineering. Those qualities make this a useful introduction to the work’s unfolding argument: listen to the opening woodwind exchanges, then follow individual lines as they gather into denser counterpoint and build towards the final affirmation. Zinman’s narrow advantage over Slatkin rests on that combination of expressive energy and audible detail. The trade-off is a more direct, forceful presentation, with less emphasis on the subtle expressive inflections praised in Slatkin’s interpretation."
+        },
+        {
+          "source_sha256": "b1b264ff82a9a1cebfb17de7cff89ebca5077f9a617df40f4a8be539feb0bcc2",
+          "source": "斯蒂芬·霍夫与安德鲁·利顿、达拉斯交响乐团合作、由 Hyperion 发行的拉赫玛尼诺夫《第二钢琴协奏曲》录音，延续了对音乐内部关系的关注。杰德·迪斯特勒在 BBC 乐评中赞赏其严谨的交响性布局，安德鲁·克莱门茨则着重指出钢琴家与乐团之间的相互支撑。相较于里赫特而选中的这版演绎，提供了一种颇有收获的聆听方式：将协奏曲听作一场钢琴参与其中、持续展开的管弦乐论述——伴奏音型维系着音乐的流动，旋律在演奏者之间传递，局部的音乐姿态共同构成更宏观的形态。它的推进力使这些联系格外值得在聆听卢甘斯基之前重温。而同样的推进力，也是这版演绎影响最显著的取舍所在。布莱斯·莫里森认为霍夫的开篇过于急促，因此，这种推动整体结构向前发展的力量，也伴随着一种诠释选择：有些听众可能会觉得，它不如自己期望的那样舒展。",
+          "text": "Stephen Hough’s Hyperion recording of Rachmaninov’s Second Piano Concerto, with Andrew Litton and the Dallas Symphony Orchestra, extends that attention to musical relationships. Jed Distler’s BBC review praises its rigorous symphonic direction, and Andrew Clements highlights the reciprocal support between pianist and orchestra. Selected over Richter, this performance offers a rewarding way to hear the concerto as a continuous orchestral argument involving the piano: accompaniment patterns sustain movement, melodies pass between players, and local gestures contribute to the larger shape. Its momentum makes those connections especially useful to revisit before hearing Lugansky. That same momentum is also its most consequential compromise. Bryce Morrison finds Hough’s opening too brisk, so the performance’s structural drive comes with an interpretive choice that listeners may find less spacious than they want."
+        },
+        {
+          "source_sha256": "1a1e92c8d739d2a96447757376a6b838589a9dfd12d464b22cb36166ba931b68",
+          "source": "古斯塔沃·杜达梅尔与洛杉矶爱乐乐团由 Deutsche Grammophon 发行的艾夫斯《第二交响曲》录音，将注意力重新带回管弦乐团中众多彼此互动的声部。杰夫·布朗在 BBC 乐评中赞赏其温暖、鲜明的节奏个性以及清晰可辨的音乐层次——这些特质引导听众循着熟悉的曲调，听它们如何成为交响织体中的活跃参与者。这版演绎为理解音乐在情感上的连贯性与对位活动，提供了一条引人入胜的路径。另一种侧重点，则是更鲜明地呈现艾夫斯那些打破常规的细节。爱德华·塞克森在《留声机》中认为，某些小号的插入不够清晰可闻，并指出末尾和弦被拉长。因此，杜达梅尔的吸引力在于整个音乐历程的温暖与连贯，而沿途也牺牲了部分尖锐的细节，以及音乐姿态的精准度。",
+          "text": "Gustavo Dudamel and the Los Angeles Philharmonic’s Deutsche Grammophon recording of Ives’s Second Symphony returns the focus to the orchestra’s many interacting voices. Geoff Brown’s BBC review praises its warmth, rhythmic character and intelligible musical layers—qualities that invite the listener to follow familiar tunes as they become active participants in a symphonic texture. It offers an inviting route into both the music’s emotional continuity and its contrapuntal activity. The alternative priority would be sharper exposure of Ives’s disruptive details. In Gramophone, Edward Seckerson finds some trumpet interventions insufficiently audible and notes the elongated final chord. Dudamel’s appeal therefore lies in the warmth and coherence of the journey, with some abrasive detail and precision of gesture sacrificed along the way."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "a729d93d9488fc7b588f2c4509e19622fb4ce5b55faf2dfeef7c8de8a059c193",
+      "origin": "authored_from_english_sources"
+    }
+  }
+}

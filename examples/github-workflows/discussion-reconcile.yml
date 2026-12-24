@@ -1,0 +1,60 @@
+name: 讨论确认同步 · Discussion reconcile
+
+run-name: cm-discussion-${{ inputs.request_id || github.sha }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      request_id:
+        description: Request correlation id
+        default: manual
+        type: string
+      concert_id:
+        description: Existing concert archive id
+        required: true
+        type: string
+  # ChatGPT writes discussion files straight to GitHub; each such push is reconciled once.
+  push:
+    branches: [main]
+    paths: ['concerts/**/discussion/**']
+
+concurrency:
+  group: concert-master-content
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  discussion-reconcile:
+    # Only the owner's own account may start work on the Mac runner (model and Spotify quota).
+    if: github.actor == github.repository_owner
+    runs-on: [self-hosted, macOS, concert-master]
+    timeout-minutes: 60
+    steps:
+      - name: Apply an explicit user confirmation from the archived discussion
+        env:
+          CM_CONCERT_ID: ${{ inputs.concert_id }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          target=()
+          if [ -n "${CM_CONCERT_ID:-}" ]; then
+            [[ "$CM_CONCERT_ID" =~ ^20[0-9]{2}-[0-9]{2}-[0-9]{2}-[a-z0-9][a-z0-9-]{1,100}$ ]] || exit 2
+            target=(--concert "$CM_CONCERT_ID")
+          fi
+          export PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$PATH"
+          export CM_GIT_REMOTE="git@github.com:${GITHUB_REPOSITORY}.git"
+          export CM_GIT_BRANCH="$GITHUB_REF_NAME"
+          workspace="$HOME/actions-runner/concert-workspace"
+          if [ ! -f "$workspace/.git" ]; then
+            git -C "$HOME/concert-master" fetch "$CM_GIT_REMOTE" "$GITHUB_REF_NAME"
+            git -C "$HOME/concert-master" worktree add --detach "$workspace" FETCH_HEAD
+          fi
+          [ -e "$workspace/config.toml" ] || ln -s "$HOME/concert-master/config.toml" "$workspace/config.toml"
+          [ -e "$workspace/.venv" ] || ln -s "$HOME/concert-master/.venv" "$workspace/.venv"
+          [ -e "$workspace/local" ] || ln -s "$HOME/concert-master/local" "$workspace/local"
+          cd "$workspace"
+          export PYTHONPATH="$workspace/src"
+          git pull --ff-only --no-rebase --autostash "$CM_GIT_REMOTE" "$GITHUB_REF_NAME"
+          .venv/bin/cm discussion reconcile ${target[@]+"${target[@]}"} --deploy

@@ -1,0 +1,93 @@
+# How the program runs on your computer. Which orchestra it follows is in orchestra.toml.
+# Copy to config.toml (gitignored) and adjust. Secrets never go here:
+# put them in ~/.config/concert-master/secrets.env (chmod 600) or the environment.
+
+[llm]
+# "claude_cli" uses the local `claude -p` (Claude Code subscription);
+# "anthropic_api" uses ANTHROPIC_API_KEY with server-side web search.
+# "claude_cli" (local Claude Code), "codex" (local Codex CLI, `codex exec`), or "anthropic_api".
+backend = "claude_cli"
+claude_bin = "claude"
+codex_bin = "codex"
+codex_model = ""          # empty = Codex's default model
+codex_extra_args = []
+model_extract = "claude-haiku-5-5"
+model_research = "claude-sonnet-5-6"
+timeout_seconds = 1800
+
+[spotify]
+# Default "{ymd} {name} No.{seq}" -> "2027.10.15 Beethoven's Piano No. 4 No.01".
+# Placeholders: {ymd} {year} {dd} {mm} {date} {yyyymmdd} {mmdd} {name} {seq}. Empty = default.
+name_template = ""
+# Concerts before this date get no playlist;
+# recordings are still researched and matched so the listening guide has a concrete version.
+create_playlists_from = "2000-01-01"
+# Extra concerts that get a playlist named "<YYYY.MM.DD> <name> test demo".
+demo_concerts = []
+# Two-digit sequence: seq = base + rank of the concert within the year (1-based).
+# Set per year so numbering continues from playlists you already have.
+[spotify.seq_base]
+# "2026" = 0
+
+[github]
+repo = "your-name/concert-master"   # your own repository
+# Empty = the branch currently checked out on this Mac.
+branch = ""
+# Optional legacy channel: one issue per concert that a custom GPT appends turns to.
+# The primary channel is ChatGPT writing files into discussion/ directly; issues are not required.
+discussion_issues = false
+
+[reminders]
+# Days before the concert for the "start preparing" reminder (2-4 weeks).
+prep_days_before = 21
+review_hour = 9          # next-morning review reminder, 9 or 10
+# Channels: "macos_calendar", "smtp", "macos_notification", "stdout"
+channels = ["macos_calendar"]
+macos_calendar_name = "Calendar"
+smtp_to = ""
+
+[writing]
+# Concert articles: concert-master writes a handoff file ({handoff}) with the material and a brief;
+# write_command is your own command that turns it into an article and prints one JSON line
+# {"state": "written", "article": "<path>"}; publish_command then sends {article} to your
+# drafts and prints {"state": "sent_to_draft_box", "readback": true}.  Empty = off.
+# {date} is the latest selected concert date.
+write_command = ""
+publish_command = ""
+# Folder with your own daily notes named "YYYY-MM-DD 复盘.md"; the concert day and the next day are offered.
+recap_dir = ""
+# Your own published articles, given to the writer as style references (files or folders of .md).
+exemplars = []
+timeout_seconds = 5400
+
+[social]
+# After you publish a concert article on WeChat: one English and one Chinese post on
+# X (linking only the concert's English page) and on LinkedIn (English page + WeChat article).
+# Credentials stay outside the repo: X_API_KEY / X_API_SECRET / X_ACCESS_TOKEN / X_ACCESS_TOKEN_SECRET and
+# LINKEDIN_CLIENT_ID / LINKEDIN_CLIENT_SECRET in secrets.env; `cm social linkedin-auth` stores the member token.
+enabled = false
+site_url = "https://your-site.example"
+# Your command that writes the four posts and prints one JSON line {"posts": {...}, "preview": "<path>"}.
+# Placeholders: {article} {en_page} {wechat_url} {preview}
+writer_command = ""
+# Optional: run once after publication, e.g. to keep the published text.  Placeholders: {article} {wechat_url}
+learn_command = ""
+# Optional: run on every scan.
+voice_command = ""
+# false: every batch waits for `cm social approve <collection>` after you read the preview.
+auto_post = false
+# Stop checking for publication this many days after the draft was sent.
+watch_days = 30
+# LinkedIn retires API versions after about a year; YYYYMM.
+linkedin_version = "202609"
+
+[site]
+# Static, read-only copy of the viewer for a web host (`cm site --deploy`; also run by `cm daily` when set).
+# Only public content goes out: programme, playlist link, research / listening guide / selection notes.
+# out_dir = "~/Sites/concert-master"     # default: local/site
+# Command run inside the export folder after each export, e.g. "npx vercel deploy --prod --yes"
+deploy_command = ""
+# The Vercel project this checkout may deploy to; ops/deploy-site.py refuses any other target.
+vercel_project_id = ""
+# Where the "continue in ChatGPT" button goes once you are signed in on your own site.
+chatgpt_project_url = ""

@@ -1,0 +1,829 @@
+{
+  "files": {
+    "research.md": {
+      "source_sha256": "b4d56e80cd53dc15ec5322a0eff1ecb98f036077a6fc32e95ebca7570d2d6607",
+      "blocks": [
+        {
+          "source_sha256": "25f53c8149f845e8ffa70d3bf032bc7c2060100525b0ed0be51edfeb83df42ce",
+          "source": "## 1. 拉赫玛尼诺夫 —— 第三钢琴协奏曲",
+          "text": "## 1. Rachmaninov — Piano Concerto No.3"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "293dc2bc432038fdf1583f9fea213d83a083f2b6e939fac31d9b178ce493469a",
+          "source": "想象一下，大西洋中央，一个男人坐在一架键盘前。他的手指以惊人的速度飞舞着。琴键却没有发出一丝声响。",
+          "text": "Imagine a man sitting at a keyboard in the middle of the Atlantic Ocean. His fingers are moving at extraordinary speed. The keys make no sound."
+        },
+        {
+          "source_sha256": "c8f9be4a040c1a2752c880d32d4e661c14f0f9e28ee2f7126d8ec9bd0635b80b",
+          "source": "那是1909年10月。谢尔盖·拉赫玛尼诺夫正横渡大西洋，前往美国进行他的首次巡回演出，随身带着一部刚刚完成的协奏曲手稿。在欧洲与美洲之间的某处，他正用一架无声的练习键盘，学习演奏这部日后将成为钢琴音乐史上最具挑战性的作品之一的协奏曲。[1]",
+          "text": "It is October 1909. Sergei Rachmaninov is crossing the Atlantic for his first American concert tour, carrying the manuscript of a concerto he has only just finished. Somewhere between Europe and America, on a silent practice keyboard, he is learning to play what will become one of the most formidable works ever written for the piano.[1]"
+        },
+        {
+          "source_sha256": "d2b65a17644e24a7fd04e24c1ce8fe86f159c6239b1ecd5ba4e515c8420edf32",
+          "source": "这一年，他三十六岁。",
+          "text": "He is thirty-six years old."
+        },
+        {
+          "source_sha256": "07af92fb50c3c441e0fe2deca7b8c15c00274eb080f51c0ad1e88e7820cfaf82",
+          "source": "此时的拉赫玛尼诺夫，作为作曲家，已经历过两段截然不同的人生。1897年，第一交响曲首演惨败，给他的自信心带来了如此沉重的打击，以至于此后数年，他都难以作曲。在医生尼古拉·达尔的治疗帮助下，他逐渐走出低谷，最终写出了第二钢琴协奏曲，几乎一经问世便大获成功。[2]",
+          "text": "By now, Rachmaninov has lived through two remarkably different lives as a composer. The disastrous premiere of his First Symphony in 1897 had shaken his confidence so profoundly that he struggled to compose for several years. His recovery, assisted by treatment from the physician Nikolai Dahl, culminated in the Second Piano Concerto, an almost immediate triumph.[2]"
+        },
+        {
+          "source_sha256": "8770bb1a84e42690ac5f9e2d5f64063640fe14f16c7309f495e989a7c9adf65e",
+          "source": "从那部协奏曲到第三钢琴协奏曲，相隔八年。在这八年里，拉赫玛尼诺夫创作了两部歌剧、大提琴奏鸣曲、第二交响曲，以及那首萦绕心头、挥之不去的交响诗*《死之岛》*。他越来越深刻地领悟到，管弦乐队能够做到什么，一条旋律如何撑起庞大的音乐结构，一抹几乎让人无从察觉的音色，又如何在很久之后显现出压倒一切的分量。[1]",
+          "text": "Eight years separate that concerto from the Third. In those intervening years, Rachmaninov had written two operas, the Cello Sonata, the Second Symphony and the haunting symphonic poem *The Isle of the Dead*. He had developed an increasingly sophisticated understanding of what an orchestra could do, how a melody could sustain an enormous musical structure, how a colour introduced almost imperceptibly might acquire overwhelming significance much later.[1]"
+        },
+        {
+          "source_sha256": "f13a3f29881827a50e3d02349a146e067ec3b016e54653363bd254ba6cb1197e",
+          "source": "作为钢琴家，他一直拥有一双非凡的手。作为作曲家，他正在发现，怎样让整支管弦乐队呼吸。",
+          "text": "The pianist had always possessed extraordinary hands. The composer was discovering how to make an entire orchestra breathe."
+        },
+        {
+          "source_sha256": "af8722a8f30cf91488df2879e5faced481ca7d72ea5738565f11ae3446bfc7ac",
+          "source": "第三钢琴协奏曲开头的几秒钟里，你就能听出这种变化。",
+          "text": "You can hear the difference in the very first seconds of the Third Concerto."
+        },
+        {
+          "source_sha256": "5424be5bea0e330b8ed90567cae03d0cdaf0f46cddaf5c861ca11d059d8a558b",
+          "source": "### 历史与创作背景",
+          "text": "### Historical and creative context"
+        },
+        {
+          "source_sha256": "ff29f4109ac2289ef77c1dd2a86e2471f1b24452553aa5b5808bda5f064a8608",
+          "source": "美国正翘首以盼拉赫玛尼诺夫的到来。他的第二钢琴协奏曲在那里早已广受欢迎，一场长途巡演也将带来相当可观的收入。同时，这次巡演还给他带来了一道颇让人为难的艺术难题。他得拿出一部新作，呈现在一群已经深爱着他最成功的作品之一的听众面前。[2][3]",
+          "text": "America was waiting for Rachmaninov. His Second Concerto was already popular there, and an extended tour offered considerable financial rewards. It also presented him with a rather uncomfortable artistic challenge. He would have to introduce something new to audiences who already loved one of his most successful compositions.[2][3]"
+        },
+        {
+          "source_sha256": "00d9a1a38fb10c7437be404a18ea3ce4fd4aa98e47b36272abc1af194c4a7aa7",
+          "source": "1909年夏天，他在伊万诺夫卡埋头创作，那是妻子家族位于俄罗斯乡间的庄园。他写给朋友尼基塔·莫罗佐夫的信里，流露出那种熟悉的、焦虑与不满中夹杂着冷幽默的口吻。交稿日期越来越近，作品还没写完，已经写出来的部分又有许多让他不满意。说完这些难处，他用一句妙极了的无奈之语收尾：“老样子！”[1]",
+          "text": "During the summer of 1909, he worked at Ivanovka, his wife's family estate in the Russian countryside. The letters he wrote to his friend Nikita Morozov reveal a familiar mixture of anxiety, dissatisfaction and dry humour. The deadline was approaching, the work remained unfinished, and much of what he had written displeased him. He concluded his account of these difficulties with two wonderfully resigned words, “The usual story!”[1]"
+        },
+        {
+          "source_sha256": "4d624140e73e32083e77d193be6d651a45987cb6d241242aef841bb3d99a5d51",
+          "source": "按现行公历计算，他于10月6日在莫斯科完成了手稿。几周后，他已身在海上。[1]",
+          "text": "He completed the manuscript in Moscow on 6 October, according to the modern calendar. Within weeks he was at sea.[1]"
+        },
+        {
+          "source_sha256": "279a25a78817b09733dafd65a1fe48d80e9049640338baf137d5a610becc4962",
+          "source": "1909年11月28日，作品在纽约新剧院首演，由拉赫玛尼诺夫亲自担任钢琴独奏，沃尔特·达姆罗施指挥纽约交响协会乐团。两天后，他们又在卡内基音乐厅演出了一场。1910年1月16日，拉赫玛尼诺夫再次演奏这部协奏曲，这一次与他合作的是古斯塔夫·马勒指挥的纽约爱乐乐团。[1][2]",
+          "text": "The premiere took place on 28 November 1909 at the New Theatre in New York, with Rachmaninov himself at the piano and Walter Damrosch conducting the New York Symphony Society. The performance was repeated two days later at Carnegie Hall. On 16 January 1910, Rachmaninov played the concerto again, this time with the New York Philharmonic under Gustav Mahler.[1][2]"
+        },
+        {
+          "source_sha256": "db7ddea23b2124390a4bb780fbccaf8b4d15d32c2caa521b799f1a292f26229b",
+          "source": "乐评人对作品颇为敬重，意见却不尽一致。他们赞叹音乐之美，同时又不免怀疑，这音乐是不是实在太多了。其中有一条顾虑尤其有见地，这部协奏曲对演奏技巧的要求如此之高，恐怕能胜任的钢琴家将寥寥无几。[2]",
+          "text": "The critics were respectful but divided. They admired the beauty of the music while wondering whether there was simply too much of it. One particularly perceptive concern was that the concerto's extraordinary technical demands might severely limit the number of pianists capable of performing it.[2]"
+        },
+        {
+          "source_sha256": "9e722d8cff23a535902e7eff9812b5d6e507352f16a09775153571d8df51e91e",
+          "source": "他们大概很难想象，恰恰是这些要求，日后会成为这部作品魅力经久不衰的原因之一。",
+          "text": "They could hardly have imagined that those very demands would become part of its enduring fascination."
+        },
+        {
+          "source_sha256": "28d25841b6c513270225f4efc07aa2a28f94949822dd837d436f4778d1d1d881",
+          "source": "出版的乐谱上印着献给约瑟夫·霍夫曼的题献。这位波兰裔美国钢琴家深受拉赫玛尼诺夫敬仰。不过，构思这部作品时，拉赫玛尼诺夫心中所依据的，还是他自己那几种非凡才能的结合——对身体的驾驭、对节奏的精准把握，以及歌唱家般感受旋律的本能。[1]",
+          "text": "The published score bears a dedication to Józef Hofmann, the Polish-American pianist whom Rachmaninov admired enormously. But the work had been conceived for Rachmaninov's own extraordinary combination of physical command, rhythmic precision and a singer's instinct for melody.[1]"
+        },
+        {
+          "source_sha256": "e07c30cc884e276998eec4d94987882e6181aa6765495fb16816dd8a3c9401b8",
+          "source": "### 一个值得知道的故事",
+          "text": "### A story worth knowing"
+        },
+        {
+          "source_sha256": "2c67b7d5e4b4ded22f6761ad285235e8152eaef7c4877fefd4a7cb4ecd1037ae",
+          "source": "多年来，音乐家们一直好奇，开头那条旋律究竟从何而来。",
+          "text": "For years, musicians wondered where the opening melody had come from."
+        },
+        {
+          "source_sha256": "185b77cf45c0906a78d80f47621e5f51b8c409ebe482cb7e04e45a1969e391ec",
+          "source": "它听起来十分古老。它从容不迫地行进，围绕一个中心音回旋，一小步一小步地向前，隐约带着宗教仪式的气息。出生于俄罗斯的音乐学家约瑟夫·亚瑟越来越确信，它的源头或许可以追溯到东正教圣咏。",
+          "text": "It sounds ancient. There is something almost liturgical about its unhurried movement, the way it circles a central note and advances in small steps. The Russian-born musicologist Joseph Yasser became convinced that its origins might lie in Orthodox church chant."
+        },
+        {
+          "source_sha256": "61c23314c863316d6a529c80fa8281119a63e30fe85d36afe28d5e075c4b6e66",
+          "source": "1935年，他为此写信给拉赫玛尼诺夫。",
+          "text": "In 1935, he wrote to Rachmaninov about it."
+        },
+        {
+          "source_sha256": "1eb6733cd455fab550e17eb76ce3a7025f2961ddfceac9b3a01afa06f30cd154",
+          "source": "作曲家的回信，是我们手中最能揭示这部协奏曲创作奥秘的材料之一。他否认这条旋律取自民间音乐或宗教音乐。他解释说，旋律就这么自然而然地写出来了。真正萦绕在他脑海中的，是声音的质感。他想在钢琴上像人声那样唱出这条旋律，再为它找到一种能让这歌声清晰传入耳中的管弦乐伴奏。[1]",
+          "text": "The composer's reply is one of the most revealing things we possess about this concerto. He denied borrowing the melody from either folk music or religious sources. It had simply written itself, he explained. What had occupied his imagination was the quality of the sound. He had wanted to sing the melody on the piano as a human singer would, finding an orchestral accompaniment that would allow the singing to be heard.[1]"
+        },
+        {
+          "source_sha256": "8bc73937c0276b28ad4e1cbe2e43c5dbf938ef427941447dc0e44a3b2adf32d8",
+          "source": "当音乐变得繁复到几乎令人难以置信时，请记得这封信。",
+          "text": "Keep that letter in mind when the music becomes almost impossibly elaborate."
+        },
+        {
+          "source_sha256": "dad27b0ee231fdda81c5ab9f365b787fe4260b588aaa52b196c07bacce20e985",
+          "source": "钢琴家按下琴键时，可以极其精妙地控制一个音如何开始。然而，琴槌一旦击中琴弦，声音便开始消逝。歌唱家却可以让一个持续的长音渐渐饱满起来，赋予它温度，改变它的音色，带着它一路走向下一次呼吸。",
+          "text": "A pianist striking a key can control the beginning of a note magnificently. Once the hammer has struck the string, however, the sound begins to disappear. A singer can swell through a sustained note, give it warmth, change its colour and carry it towards the next breath."
+        },
+        {
+          "source_sha256": "e06164ecc9bb6dcf3c0f1fca653549d9d04fadbbdaaa7d35ce8d91e25deaa400",
+          "source": "在这部协奏曲的大部分篇幅里，拉赫玛尼诺夫都在让我们相信，钢琴也能做到几乎同样的事。",
+          "text": "Rachmaninov spends much of this concerto persuading us that the piano can do something very similar."
+        },
+        {
+          "source_sha256": "890380b621b64dbda8bb29dc2e990e99c5d33d0901355ed74ac87814b06a6ea1",
+          "source": "环绕在旋律周围的成千上万个音符，往往正是他用来营造这种生命绵延不息的幻觉的手段。",
+          "text": "The thousands of notes surrounding his melodies are often the means by which he creates that illusion of continuous life."
+        },
+        {
+          "source_sha256": "c6047e4426ebc38ced66462b94495afe3608c01d567c2a5b0692b62fb57ff546",
+          "source": "### 音乐特色与聆听指南",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "c729bc8917147f1df78d7abd597373e41db73a1e934fa7041e5c54561a7a6fff",
+          "source": "**I. Allegro ma non tanto（不太快的快板）—— 记得一切的旋律**",
+          "text": "**I. Allegro ma non tanto — The melody that remembers everything**"
+        },
+        {
+          "source_sha256": "39d4d28f49bd2345ac79d5531df51bb8771fc4eb41804e95fd32ec8870d99e92",
+          "source": "管弦乐队轻轻搏动了两个小节，钢琴随即进入。双手相隔一个八度，弹奏着基本相同的旋律。下面没有华美的和弦伴奏，前面没有炫技的引子，几乎没有任何东西来掩饰它的脆弱。[2][3]",
+          "text": "After two quiet bars of orchestral pulsation, the piano enters. Both hands play essentially the same melody an octave apart. There are no sumptuous accompanying chords beneath it, no introductory flourish, scarcely anything to disguise its vulnerability.[2][3]"
+        },
+        {
+          "source_sha256": "164efeb274eca211a217712b9c0859b388ac281bcc4f718195b5223980fcc1fd",
+          "source": "试着记住它的轮廓。它陪伴你的时间，会比你想象的长得多。",
+          "text": "Try to remember its shape. You will be living with it for much longer than you might expect."
+        },
+        {
+          "source_sha256": "9fa60a970188c4c20ae23ce81690a5d7ec36cd248ff7e0b6bc9be8f544709ab1",
+          "source": "当管弦乐队接过旋律，钢琴便开始围绕它游走。短小的音型不断繁衍，和声渐渐丰厚起来，很快，钢琴仿佛能同时活跃在几个不同的层次上。第二个主题浮现了，浪漫情怀流露得更为直率，协奏曲中第一次铺展开大段温暖的抒情乐章。[2]",
+          "text": "As the orchestra takes possession of the melody, the piano begins to move around it. Little figures multiply, the harmony grows richer, and soon the instrument seems capable of occupying several different planes at once. A second, more openly romantic theme emerges, offering the first of the concerto's great expanses of lyrical warmth.[2]"
+        },
+        {
+          "source_sha256": "cfd11f3f20888ac8d8724e0945b7e8a109b33a0b88a63d84c634e6e9228e2619",
+          "source": "这个乐章在结构上最非凡的构思之一，出现在接近尾声的地方。",
+          "text": "One of the movement's most extraordinary structural decisions comes towards its end."
+        },
+        {
+          "source_sha256": "511a066306910c99bc946254c0bbeb413f695eab687771ff2b4090d0a22bbbec",
+          "source": "按照传统协奏曲的惯例，我们或许会期待管弦乐队在宏大的再现部中带回开头的主题。拉赫玛尼诺夫却把这项重任的大半交给了钢琴家一人，让他在一段规模庞大的华彩段中完成。独奏者必须凭十根手指，唤出整支管弦乐队的力量、变化与厚度。[2]",
+          "text": "In a conventional concerto, we might expect the orchestra to bring back the opening themes in a grand recapitulation. Rachmaninov entrusts much of that responsibility to the pianist alone, in an immense cadenza. The soloist has to summon up the power, variety and density of an orchestra with ten fingers.[2]"
+        },
+        {
+          "source_sha256": "2cad541f6616f2b8e3bb71ca362432deac082ace10a7ad43f0f8841367858971",
+          "source": "拉赫玛尼诺夫为此写了两个可供选择的版本。一个轻捷、躁动，精巧繁复得令人目眩。另一个通常称为*ossia*（备选版本），用和弦筑起一座座宏伟的建筑。两个版本最终汇合。[3]",
+          "text": "Rachmaninov provided two alternatives. One is fleet, restless and brilliantly intricate. The other, generally known as the *ossia*, builds great architectural masses of chords. Both eventually converge.[3]"
+        },
+        {
+          "source_sha256": "ad0b0b453a24b53c1f090626f14b46ad7141ae34c4773629eed97be42dd0eefa",
+          "source": "无论钢琴家选择哪条路，请留意周围的世界开始重新浮现的那一刻。管弦乐队里一个个独立的声部，从钢琴的音型之间透了出来。在如此巨大的能量消耗之后，第一乐章竟又回到了一种令人惊讶的亲密感中。",
+          "text": "Whichever route the pianist takes, listen for the moment when the surrounding world begins to reappear. Individual orchestral voices emerge through the piano's figuration. After such an enormous expenditure of energy, the first movement finds its way back to an astonishing intimacy."
+        },
+        {
+          "source_sha256": "232ec0c251e2c3c0218cb989893cd121865c9cdf9d2dd2db1dd3a2eece1a1612",
+          "source": "最初的旋律回来了。我们忽然想起，一切开始时是多么安静。",
+          "text": "The original melody returns. Suddenly we remember how quietly everything began."
+        },
+        {
+          "source_sha256": "a5793cfa07539a70b45d9484cb8dc6f6e24c43c8a0eb88ec65f6b9b4d14d8b99",
+          "source": "**II. Intermezzo: Adagio（间奏曲：柔板）—— 乔装的记忆**",
+          "text": "**II. Intermezzo: Adagio — A memory in disguise**"
+        },
+        {
+          "source_sha256": "023a97e7d0bba609dfce0a37c0c299f5d6b90cf50932348d42b632a06900b588",
+          "source": "管弦乐队展开一片忧郁沉思的空间。请特别留意双簧管，它那哀婉的声音，赋予音乐一种近乎人的脆弱。钢琴一进入，便打破了这份静谧，以层层叠叠、丰厚的和弦，将音乐带入一片遥远的和声天地。[2][3]",
+          "text": "The orchestra opens a space of melancholy contemplation. Listen particularly to the oboe, whose plaintive sound gives the music an almost human fragility. When the piano enters, it disturbs that stillness, carrying the music into a distant harmonic landscape of richly layered chords.[2][3]"
+        },
+        {
+          "source_sha256": "98a991f0676141fa8adf14587a754776d733f5f0b3a23e5ee6fca3d191902559",
+          "source": "这个乐章的中间，藏着一个妙趣横生的秘密。",
+          "text": "There is a delicious secret hidden in the middle of this movement."
+        },
+        {
+          "source_sha256": "e3939a380fc60b480c32085a4aa1cb64c43be00ddf11af01ccbb2e255040715f",
+          "source": "一支小圆舞曲出现了。单簧管和巴松管奏起一支听来全新的曲调，钢琴在它们周围闪闪发光。那份轻盈或许会让你会心一笑。然而，这些音符勾勒出的，正是整部协奏曲开头的旋律。它换了一个起音，节奏也改头换面，变得让人几乎听不出两者的相似之处。[2]",
+          "text": "A little waltz appears. The clarinet and bassoon begin a seemingly fresh tune while the piano sparkles around them. Its lightness might make you smile. Yet the notes trace the opening melody of the entire concerto, starting at a different pitch and dressed in a rhythm so thoroughly transformed that the resemblance is remarkably difficult to detect.[2]"
+        },
+        {
+          "source_sha256": "e82978bbc1b0d90b5b1438f7f923af3e97c968f88d44f631a56f948a6b3a9f9c",
+          "source": "那感觉，就像从一张童年照片里，认出了一个你认识了一辈子的人。",
+          "text": "It is like recognising someone you have known all your life in a photograph of their childhood."
+        },
+        {
+          "source_sha256": "9f72b59f387d15bfec16a79eed21753cc46b6aa9a57231d1a9afdaed29e36277",
+          "source": "缓慢的音乐回来了。就在它似乎要安定下来的时候，钢琴突然插入一小段急不可耐的华丽乐句。终乐章已经来到眼前。",
+          "text": "The slow music returns. Just as it seems ready to settle, the piano interrupts with a short, impatient flourish. The finale is already upon us."
+        },
+        {
+          "source_sha256": "cb0fdb4b8497745b494876f73df507f0844f004549dcb64d9512e8681978afac",
+          "source": "**III. Finale: Alla breve（终曲：二二拍）—— 释放**",
+          "text": "**III. Finale: Alla breve — The release**"
+        },
+        {
+          "source_sha256": "deec7728184ef624e3d0a2a7a557c04d1fe86e115e5e33854e839c19e8d05cdf",
+          "source": "音乐带着一股对节奏的强烈渴望，猛然向前跃去。留意那些重音，重音位置的突然挪移，还有钢琴与管弦乐队之间的你来我往。在这股强健的力量之中，藏着机智，甚至还有几分顽皮。",
+          "text": "The music springs forward with tremendous rhythmic appetite. Listen to the accents, the sudden displacements of emphasis, the exchanges between piano and orchestra. There is wit here, even mischief, amid all that muscular energy."
+        },
+        {
+          "source_sha256": "e5c4a479f17deb1668bcba599c2f43e3aaa5579ce8650e9d6f49ecd378e00762",
+          "source": "到了中段，音乐变得更加轻盈，也更难捉摸。一连串小巧的变奏依次展开，第一乐章两个主要主题的片段，又悄悄回到了这场对话中。[2]",
+          "text": "In the central section, the music becomes lighter and more elusive. A series of miniature variations unfolds, and fragments of both principal themes from the first movement find their way back into the conversation.[2]"
+        },
+        {
+          "source_sha256": "edbd38b0e8c530c5112d4f0cd42a99c15a50587435c970613215f02b345b5ff6",
+          "source": "此时，我们离协奏曲的开头已经很远了。然而，它始终没有完全消失。",
+          "text": "By now, the opening of the concerto is a long way behind us. Yet it has never quite disappeared."
+        },
+        {
+          "source_sha256": "001b2d8dc8b495d87f04c84be0749ce0bc52146dc2be233aea3b18ce21c77fa4",
+          "source": "接着，音乐进入D大调，迎来最后一次壮阔的舒展。音乐的呼吸仿佛有了全然不同的尺度。开头还独自唱着一条旋律的钢琴，如今身后已有整支管弦乐队的力量可供调动。",
+          "text": "Then comes the great final expansion into D major. The music seems to acquire a different scale of breathing. The piano, which began by singing a solitary line, now has the resources of the entire orchestra behind it."
+        },
+        {
+          "source_sha256": "ff6a46e432b98f8b06324bb0f984c9ea604b1e9b821a2c83534b4cc786dd1cfc",
+          "source": "请听最后那条旋律有多么宽广。经历了那么多疾驰、繁复与阻力之后，最深的愉悦，或许来自这样一种感觉——音乐终于有了足够的时间，可以放声歌唱。",
+          "text": "Listen for the breadth of that final melody. After so much speed, complexity and resistance, the deepest pleasure may come from the sensation that there is finally enough time for the music to sing."
+        },
+        {
+          "source_sha256": "debc4786ce692e97cf3ee0d9f43c4c75a22dcdc9542ec7a8f8c0081d32d625a2",
+          "source": "### 这部作品在本场音乐会中的位置",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "6567ff8763993cc6052b4d750099075006dfaa784a6e2d05429fd76da6844732",
+          "source": "亚历山大·加夫里柳克对这部协奏曲有一番格外富有启发性的描述。",
+          "text": "Alexander Gavrylyuk has a particularly revealing way of describing this concerto."
+        },
+        {
+          "source_sha256": "f1918716866a1d16823780c4982c8a3f8c595800b6ca0a25028564dbfe6c6c04",
+          "source": "2017年，在首次登上英国广播公司逍遥音乐节的舞台之前，他把这部作品形容为一段穿越绝望、纯真以及黑暗与光明之间的挣扎的旅程。在作品的宏大尺度中，他听出了某种近乎末日降临的气息，最终，一切在对无条件的爱与活着的喜悦的礼赞中得到化解。[4]",
+          "text": "Speaking before his BBC Proms debut in 2017, he characterised the work as a journey through despair, innocence and the struggle between darkness and light. He heard something almost apocalyptic in its dimensions, ultimately resolved in a celebration of unconditional love and the joy of being alive.[4]"
+        },
+        {
+          "source_sha256": "5e25baf92668069aec80c0136d743a9e24dab73bc93acd5dc084f3d858364659",
+          "source": "这样的解读，赋予乐谱最后几页全然不同的情感分量。那份狂喜有它的来路。我们一路经历了许多，才抵达这里。",
+          "text": "That interpretation gives the final pages a very different emotional weight. The exhilaration has a history. We have travelled through something to reach it."
+        },
+        {
+          "source_sha256": "fa9704e12447f6c7f13ae4cb3346401333352e9c033d7613d9ca1dc058125b57",
+          "source": "加夫里柳克在逍遥音乐节上演奏的第三钢琴协奏曲，赢得了乐评界极高的赞誉。他将惊人的技巧与直抒胸臆的表达融为一体，使这部作品尤其能够展现他独具个人色彩的音乐才华。[5]",
+          "text": "Gavrylyuk's Proms performance of the Third Concerto earned exceptional critical acclaim. His combination of formidable technique and emotional directness makes this work a particularly personal vehicle for his musicianship.[5]"
+        },
+        {
+          "source_sha256": "9120bd62c0705060311966b6cdb5254882950355892378fe07a0869f38b264e9",
+          "source": "在奥克兰，由乔尔达诺·贝林坎皮执棒的这场音乐会，还有一个理由值得我们仔细聆听独奏者与管弦乐队之间的关系。到了下半场，钢琴将完全退场，另一个问题随之而来——一支管弦乐队，能否呈现一个内心充满迫切渴望的人的精神世界？[6]",
+          "text": "In Auckland, with Giordano Bellincampi conducting, there is another reason to listen closely to the relationship between the soloist and the orchestra. The second half of this programme will take away the piano altogether and ask whether an orchestra can embody the inner life of a single, desperately yearning individual.[6]"
+        },
+        {
+          "source_sha256": "f4f1c4a0be3f14afdbaf52dbb45be517428eef5689ea5a7a213a89119cbda2a1",
+          "source": "拉赫玛尼诺夫让我们看见一个想让钢琴歌唱的男人。",
+          "text": "Rachmaninov gives us a man who wants his piano to sing."
+        },
+        {
+          "source_sha256": "810ef6e0b3da42330dd219bacedadb4c016bcb6ef943e1ea03d6b4b5fa47b6c3",
+          "source": "策姆林斯基让我们看见一个交出了自己声音的女人。",
+          "text": "Zemlinsky gives us a woman who has surrendered her voice."
+        },
+        {
+          "source_sha256": "d3443cf4aef50327f08976d0f5c57e6de51aed3193d32607a7ec7dd41d67c5e2",
+          "source": "## 2. 策姆林斯基 —— 美人鱼",
+          "text": "## 2. Zemlinsky — The Mermaid"
+        },
+        {
+          "source_sha256": "a3d6f3291e6d8f31768bbd1e6726d7874ac787d1fb0fa275eb9f970e25f2b28f",
+          "source": "### 作曲家",
+          "text": "### The composer"
+        },
+        {
+          "source_sha256": "3f09c072fab43939ba31ff58a70f71aeba98f4d0a5debe428f9404495fb7afd0",
+          "source": "在二十世纪之交的维也纳，亚历山大·策姆林斯基离音乐史的中心近得惊人。",
+          "text": "In Vienna, around the turn of the twentieth century, Alexander Zemlinsky stood remarkably close to the centre of musical history."
+        },
+        {
+          "source_sha256": "e97f1a48355421f0ebada317275988ee9e09963c3a88c88a032b2131bdf24a62",
+          "source": "他教过阿诺德·勋伯格，后者日后将改变西方音乐的语言。他认识古斯塔夫·马勒，马勒的交响曲正在拓展管弦乐队的情感表现范围与实际规模。他爱上了一位才华横溢的年轻作曲家，名叫阿尔玛·辛德勒，她日后将成为欧洲文化生活中最引人入胜、也最具争议的人物之一。[7][8]",
+          "text": "He taught Arnold Schoenberg, who would later transform the language of Western music. He knew Gustav Mahler, whose symphonies were expanding the emotional and physical dimensions of the orchestra. He fell in love with a gifted young composer named Alma Schindler, who would become one of the most fascinating and controversial figures in European cultural life.[7][8]"
+        },
+        {
+          "source_sha256": "6e9a997ec6f9dcecde7454bc790230fa543c9f348fedd1d927549992c15ac756",
+          "source": "在二十世纪的大部分时间里，这些交往几乎成了人们记得他的主要原因。",
+          "text": "For much of the twentieth century, these connections threatened to become the principal reason anyone remembered him."
+        },
+        {
+          "source_sha256": "7efd7cd31ae668272e69472204f6e7bfad68e07ee34f3006736234ea5d4b04a5",
+          "source": "勋伯格本人深知，这样的评价有多么欠缺。回首往事时，他说，自己对作曲技艺以及作曲中种种难题的认识，很大一部分都得益于策姆林斯基。他也始终视昔日的老师为一位伟大的作曲家。[8]",
+          "text": "Schoenberg himself understood how inadequate that judgment was. Looking back, he credited Zemlinsky with much of what he knew about the craft and problems of composition, and continued to regard his former teacher as a great composer.[8]"
+        },
+        {
+          "source_sha256": "b692753108bb337e116e4ddb0088e3a133cbc1647d2e17687fad3181430901b6",
+          "source": "策姆林斯基于1871年出生在维也纳。对他那一代人来说，伟大的浪漫主义传统依然鲜活。他后来成为一名卓有成就的指挥家，尤其在布拉格，凭借对莫扎特、瓦格纳、马勒和勋伯格作品的演绎而声名卓著。他自己的音乐，则处在一片格外丰饶的地带，一边是晚期浪漫主义华美的管弦乐世界，一边是新世纪日益动荡不安的和声。[7]",
+          "text": "Born in Vienna in 1871, Zemlinsky belonged to a generation for whom the great Romantic traditions were still living things. He became an accomplished conductor, eventually achieving particular distinction in Prague through performances of Mozart, Wagner, Mahler and Schoenberg. His own music occupies an extraordinarily fertile territory between the sumptuous orchestral world of late Romanticism and the increasingly unsettled harmonies of the new century.[7]"
+        },
+        {
+          "source_sha256": "8f282ef5a17336140b2843cbf672ef858e56d685e930bd3d16720dead5c6777a",
+          "source": "1902年，开始创作*《美人鱼》*时，他三十岁。他在音乐界的声望与日俱增。",
+          "text": "When he began *The Mermaid* in 1902, he was thirty years old. His professional reputation was growing."
+        },
+        {
+          "source_sha256": "ec83ed7815d27683580314fb73ed203237a5545ec0090470deee747c32854bb4",
+          "source": "他的私人世界却刚刚分崩离析。",
+          "text": "His private world had just fallen apart."
+        },
+        {
+          "source_sha256": "5424be5bea0e330b8ed90567cae03d0cdaf0f46cddaf5c861ca11d059d8a558b",
+          "source": "### 历史与创作背景",
+          "text": "### Historical and creative context"
+        },
+        {
+          "source_sha256": "351e07aea367a469560c48db37da4e0f1be2af89015436e2d73d35cbdbb1d0a2",
+          "source": "1900年2月，策姆林斯基在一次晚宴上结识了阿尔玛·辛德勒。她年轻、聪慧、志向远大，对音乐满怀热情。当她说出自己最喜爱的歌剧是瓦格纳的*《特里斯坦与伊索尔德》*时，策姆林斯基欣喜不已。后来，她跟随他学习作曲，两人的关系也逐渐发展成一段恋情。[9]",
+          "text": "Zemlinsky met Alma Schindler at a dinner party in February 1900. She was young, brilliant, ambitious and passionately interested in music. When she revealed that Wagner's *Tristan und Isolde* was her favourite opera, Zemlinsky was delighted. She subsequently became his composition pupil, and their relationship developed into a love affair.[9]"
+        },
+        {
+          "source_sha256": "cced5069b658d1b445af9d08bb605b12d3bc0aba853b7e15adf276bbf3c02d10",
+          "source": "将近两年后，阿尔玛选择嫁给古斯塔夫·马勒。",
+          "text": "Nearly two years later, Alma chose to marry Gustav Mahler."
+        },
+        {
+          "source_sha256": "44869cdea33b6d881bd0335e43aa5936182137a2269526c4372d2c8522e44ba1",
+          "source": "1902年2月，就在他们婚礼前不久，策姆林斯基开始根据汉斯·克里斯蒂安·安徒生的*《海的女儿》*，创作一部大型管弦乐幻想曲。[8][9]",
+          "text": "In February 1902, shortly before their wedding, Zemlinsky began composing a large orchestral fantasy based on Hans Christian Andersen's *The Little Mermaid*.[8][9]"
+        },
+        {
+          "source_sha256": "42441409a86f70b6a4eff2b07461f081ccd0b7c64e287c7e1e7487d4d6bc4e84",
+          "source": "值得回想一下，安徒生的原作有多么残酷。",
+          "text": "It is worth remembering the cruelty of Andersen's original tale."
+        },
+        {
+          "source_sha256": "c9a335fef82cc76a1ae5808cdebdba93c28b5b11b2cc2d97ed72f221620cf81c",
+          "source": "一位年轻的美人鱼救起了一个险些溺水的人类王子，并爱上了他。她渴望进入他的世界，得到他的爱，也渴望获得人类所拥有的不灭的灵魂。海巫婆向她提出了一笔可怕的交易。她可以用鱼尾换来人类的双腿，但必须交出自己美妙的嗓音。此后，她每走一步，都将承受钻心的疼痛。[8][9]",
+          "text": "A young mermaid rescues a human prince from drowning and falls in love with him. She longs to enter his world, to be loved by him and to acquire the immortal soul that human beings possess. A sea witch offers her a terrible bargain. She may exchange her tail for human legs, but she must surrender her beautiful voice. Every step she takes will cause agonising pain.[8][9]"
+        },
+        {
+          "source_sha256": "cc671b7e8c37015daefdaa56e39adbcd85a70b88bdc602532174a3cd19e5858a",
+          "source": "王子渐渐喜欢上了她。他娶了别人。",
+          "text": "The prince grows fond of her. He marries someone else."
+        },
+        {
+          "source_sha256": "d20883ee62dd100810823d7acdecce3f5ecae8c9ac34dd9b0aa92f22d71b128a",
+          "source": "她得到了最后一次重返大海、逃脱死亡的机会。她必须把一把刀刺进熟睡中王子的心脏。",
+          "text": "She is given one final opportunity to return to the sea and escape death. She must plunge a knife into the sleeping prince's heart."
+        },
+        {
+          "source_sha256": "ce131b73a1ac1a8186e8ccf0af0f621fa0a2c84bbaf6eaa8909d99be1d7bfbbd",
+          "source": "她下不了手。",
+          "text": "She cannot do it."
+        },
+        {
+          "source_sha256": "e5cff148c8ce774c390bce6094f9d17a2908397b17ab043d7631c2829682966d",
+          "source": "研究策姆林斯基的学者、传记作家安东尼·博蒙特，对作曲家如何将自己代入这个故事，有着具体得令人惊讶的解读。策姆林斯基在美人鱼身上看到了自己，在王子身上看到了阿尔玛。写下这部音乐，成了他努力熬过被拒绝的痛苦的一部分。[9]",
+          "text": "The Zemlinsky scholar and biographer Antony Beaumont understood the composer's identification with this story in strikingly specific terms. Zemlinsky saw himself in the mermaid, and Alma in the prince. The music became part of his attempt to live through the experience of rejection.[9]"
+        },
+        {
+          "source_sha256": "b6996568f32379f0e3578bd8b52936b76470412c77b77e353a60e73401befe7e",
+          "source": "这个想法改变了我们聆听这则童话的方式。在海底宫殿与神奇变身的背后，藏着一个属于成年人的、令人痛彻心扉的问题。",
+          "text": "The idea changes how we hear the fairy tale. Behind its underwater palaces and magical transformations lies a painfully adult question."
+        },
+        {
+          "source_sha256": "f09d1febcf05ae20d96400d24f5a6b03e738e1ed47ea2c9c48d3995973c9a354",
+          "source": "为了盼得一个人的爱，你愿意舍弃多少自我？",
+          "text": "How much of yourself are you willing to surrender in the hope that somebody will love you?"
+        },
+        {
+          "source_sha256": "47faa6b2b2653548601fc7bc51232e9075bf6c1c342659a31e00a3dd2ea9b154",
+          "source": "策姆林斯基于1903年3月完成总谱。1905年1月25日，作品在维也纳首演，由作曲家亲自指挥。音乐会由他和勋伯格参与创立的创作音乐家协会主办。同一晚，勋伯格篇幅庞大的交响诗*《佩利亚斯与梅丽桑德》*也首次亮相。[8][10]",
+          "text": "Zemlinsky completed the score in March 1903. Its premiere came on 25 January 1905 in Vienna, with the composer conducting, at a concert organised by the Society of Creative Musicians, which he and Schoenberg had helped establish. The same evening introduced Schoenberg's enormous symphonic poem *Pelleas und Melisande*.[8][10]"
+        },
+        {
+          "source_sha256": "10d8c4bfd385b7948e0144a767ccd77dd8fb4f8367a001014e8d8814fff09553",
+          "source": "两位朋友各自写下了一部关于爱情、求而不得与灾难的管弦乐作品。为了凑齐演奏这两部作品所需的庞大阵容并组织排练，协会花费不菲，这也使这个成立不久的音乐团体陷入了严重的财务困境。[8]",
+          "text": "Two friends had written orchestral works about love, impossibility and catastrophe. The expense of assembling and rehearsing the forces required for their music helped bring the young concert society into serious financial difficulty.[8]"
+        },
+        {
+          "source_sha256": "75cbc8f9e5458b7a5975ab676fd7de6e3687b393db738ca2c5e941f9f437a58c",
+          "source": "两部作品中，策姆林斯基的那一部获得了乐评界更为热烈的回应。",
+          "text": "Of the two works, Zemlinsky's received the warmer critical response."
+        },
+        {
+          "source_sha256": "50407a8bc3918f471da42858e47abfcf3ee2b99bbd3a86ed4fb152bd730ce39b",
+          "source": "随后，它几乎销声匿迹。",
+          "text": "Then it almost vanished."
+        },
+        {
+          "source_sha256": "e07c30cc884e276998eec4d94987882e6181aa6765495fb16816dd8a3c9401b8",
+          "source": "### 一个值得知道的故事",
+          "text": "### A story worth knowing"
+        },
+        {
+          "source_sha256": "646b98b2c168b8bc192fc41b170b818ee7874ef69c148c6f683d168fee17cda3",
+          "source": "这份手稿的身世，听起来竟像是安徒生笔下的另一个故事。",
+          "text": "The history of the manuscript sounds uncannily like another Andersen story."
+        },
+        {
+          "source_sha256": "09ed6396fcb138695a2aa61ef547b218f449ab44138ff51302f253659d3a00f9",
+          "source": "在柏林和布拉格又有过几次演出之后，策姆林斯基撤回了*《美人鱼》*。总谱一直没有出版，不知从什么时候起，三个乐章的手稿也被拆散了。[8][10]",
+          "text": "After further performances in Berlin and Prague, Zemlinsky withdrew *The Mermaid*. The score remained unpublished, and at some point its three movements were physically separated.[8][10]"
+        },
+        {
+          "source_sha256": "c9ed9ca792ac467d4dcd397cf17f76c19736ae90c60566f9f6618662f0976145",
+          "source": "他把第一乐章的手稿送给了作家玛丽·帕彭海姆，她后来为勋伯格的*《期待》*撰写了剧本。1938年，策姆林斯基为躲避纳粹迫害，从欧洲逃往美国，余下两个乐章的手稿随他漂洋过海。[8]",
+          "text": "He gave the manuscript of the first movement to Marie Pappenheim, the writer who would later provide the text for Schoenberg's *Erwartung*. When Zemlinsky fled Europe for America in 1938, escaping Nazi persecution, the remaining two movements travelled with him.[8]"
+        },
+        {
+          "source_sha256": "6ce3ea637d9b6f6e00b8670401c0dfeba143823f5b9d580338bf05f821aed185",
+          "source": "1942年，他在纽约去世。此后数十年间，人们都无缘一睹作品的全貌。",
+          "text": "He died in New York in 1942. For decades, the complete work was inaccessible."
+        },
+        {
+          "source_sha256": "ff21c664788b891a2561434b1757880d07b4f4b8acc72685625f8a90325a6e48",
+          "source": "直到20世纪80年代，在彼得·居尔克、恩斯特·希尔马和阿尔弗雷德·克莱顿等几位学者的努力下，散落各处的手稿才重新聚到了一起。1984年，居尔克指挥奥地利青年管弦乐团，让这部作品在现代音乐舞台上重获新生。[8]",
+          "text": "Only in the 1980s did the work of several scholars, including Peter Gülke, Ernst Hilmar and Alfred Clayton, bring the separated manuscripts together again. In 1984, Gülke conducted the Austrian Youth Orchestra in the work's modern revival.[8]"
+        },
+        {
+          "source_sha256": "cdb41f324877d48907597c1f415c8bd251941b7af743eb0818eb1835749384b5",
+          "source": "还有一个发现，仍在后面等着人们。",
+          "text": "There was still another discovery to come."
+        },
+        {
+          "source_sha256": "5d813cd713ce844d28eda2f890b5d18b4bda56d1b6cc8d6a9512bad7cda97211",
+          "source": "当年首演之前，策姆林斯基曾大幅删减第二乐章。被删去的段落中，有一段极不寻常的音乐，描写美人鱼与海巫婆的相遇。安东尼·博蒙特后来编订的考订版乐谱收录了这个乐章的两种版本，让指挥家可以在篇幅更为舒展的原始构思与策姆林斯基为演出准备的修订版之间作出选择。[10][11]",
+          "text": "Before the original premiere, Zemlinsky had substantially shortened the second movement. Among the passages removed was an extraordinary encounter with the sea witch. Antony Beaumont's subsequent critical edition presents both forms of the movement, allowing conductors to choose between the more expansive original conception and the revision Zemlinsky prepared for performance.[10][11]"
+        },
+        {
+          "source_sha256": "37c2b72a76b1bf10a836d5e683279b0285498dedd4de5f1283970572f24b140a",
+          "source": "两者在情感上有着显著的差异。原版让这场相遇逐步发展成令人胆寒的高潮。修订版则更快地带过美人鱼遭受的磨难，把更多的恐怖留给听众去想象。[11]",
+          "text": "The difference is emotionally significant. The original version allows the encounter to develop into a terrifying climax. The revised version moves more swiftly past the mermaid's ordeal, leaving more of its horror to the imagination.[11]"
+        },
+        {
+          "source_sha256": "8f1af42c997e7742a0877a7221f7f2a600951107a7d19d6496d0894349dc6c42",
+          "source": "把里卡尔多·夏伊开创性的录音，与马克·阿尔布雷希特后来采用复原段落的演绎放在一起比较，就能听出这种差异带来的影响。约翰·奎因在评论这两版录音时，颇有说服力地说明了为什么两个版本至今都各有其艺术价值。[10]",
+          "text": "One can hear the consequences by comparing Riccardo Chailly's pioneering recording with Marc Albrecht's later account using the restored material. Reviewing the two, John Quinn made a persuasive case for the continuing artistic validity of both versions.[10]"
+        },
+        {
+          "source_sha256": "3da779691478723947a4f66061d309166db552b3f01eb08bc00a57ddcfdf59de",
+          "source": "作为一部讲述一个生灵失去声音的作品，*《美人鱼》*为了让自己的声音被听见，经历了一场格外漫长的挣扎。",
+          "text": "For a work about a creature who loses her voice, *The Mermaid* has had an extraordinarily long struggle to be heard."
+        },
+        {
+          "source_sha256": "c6047e4426ebc38ced66462b94495afe3608c01d567c2a5b0692b62fb57ff546",
+          "source": "### 音乐特色与聆听指南",
+          "text": "### Musical character and how to listen"
+        },
+        {
+          "source_sha256": "c5bf3c213cc488d11d23be29f557e75295169bfda6e96fffa8c637ea1d8971a7",
+          "source": "策姆林斯基称这部作品为三乐章幻想曲。他早期的草稿和写给勋伯格的信，透露出一份细致得令人惊讶的叙事构想，不过，随着音乐向前推进，它也变得越来越自由。到了最后一个乐章，美人鱼的内心感受似乎已经比事情发生的确切顺序更为重要。[8]",
+          "text": "Zemlinsky called the work a fantasy in three movements. His early sketches and letters to Schoenberg reveal a surprisingly detailed narrative plan, although the music becomes increasingly free as it progresses. By the final movement, the mermaid's emotional experience seems to matter more than the precise sequence of events.[8]"
+        },
+        {
+          "source_sha256": "50993e9096004dabcf443802b4d6968a839ff0a33f4f7bd47191904bd6bc38e1",
+          "source": "没有歌唱家，没有旁白，也没有一句台词。一切都必须通过管弦乐队来呈现。",
+          "text": "There is no singer, narrator or spoken text. Everything must happen through the orchestra."
+        },
+        {
+          "source_sha256": "97e353bb259f6532816a532c4e87e098a23f12418fedcf3e1dc071814ee800a0",
+          "source": "而这是一支多么壮观的乐队。六支圆号、庞大的铜管声部、音色丰富多变的木管乐器、两架竖琴、钟琴、钟，以及规模庞大的弦乐组，为策姆林斯基提供了极其丰富的音色。[9]",
+          "text": "And what an orchestra. Six horns, an extensive brass section, richly varied woodwinds, two harps, glockenspiel, bells and a large body of strings give Zemlinsky an immense range of colours.[9]"
+        },
+        {
+          "source_sha256": "35f4a4c8d4c0eef83970a43049e95bb873119247329a8e0a9b4a614caaa2248b",
+          "source": "**I. Sehr mässig bewegt（以十分适中的速度行进）—— 海面之下**",
+          "text": "**I. Sehr mässig bewegt — Beneath the surface**"
+        },
+        {
+          "source_sha256": "90101f85043dba3cd5bb342722c9117207f58b1b646720bde656577e6b7d85a2",
+          "source": "起初，海里几乎一片漆黑。",
+          "text": "At first, the sea is almost entirely darkness."
+        },
+        {
+          "source_sha256": "5951a10af1caf3ed59959969c956ae98ead960f9ce8d481924ed7b6e291f8736",
+          "source": "试着往下听，听向管弦乐队最低沉的声音。一个上行音型开始勾勒出海底世界的深度。音乐仿佛化作一股股洋流，各个层次各自流动，渐渐有光透入音乐的织体。[9]",
+          "text": "Listen downwards, towards the lowest sounds of the orchestra. A rising figure begins to establish the depth of the underwater world. The music seems to move in currents, one layer travelling independently of another, gradually admitting light into the texture.[9]"
+        },
+        {
+          "source_sha256": "8a50ace6008cd4b2c1e42a1c2d721aa71426a29d7e5c2541945b21fb83447ba7",
+          "source": "接着，一把独奏小提琴浮现出来。",
+          "text": "Then a solo violin emerges."
+        },
+        {
+          "source_sha256": "c5df566b8b62b9a00ab90d2d3d16a03cd7f396ce91e495b3243dbef5ca8440b9",
+          "source": "这是美人鱼的主题。在周围那片浩瀚的衬托下，它的个性鲜明得让人绝不会认错。一条孤单而纤细的旋律线，出现在一个毫不费力就能将它吞没的世界里。[9][10]",
+          "text": "This is the mermaid's theme. Its individuality is unmistakable against the vastness surrounding it. A single, delicate line has appeared in a world that could swallow it without effort.[9][10]"
+        },
+        {
+          "source_sha256": "3d700ba922801788fdcec4a77f2fcd29f499631d1c75cb3369ae6168bed2bea0",
+          "source": "试着记住那把小提琴的声音。即使后来主题转到其他乐器上，扩展成气势恢宏的管弦乐陈述，只要记得它初次出现时的模样，你依然能从音乐中感受到一个人的尺度。",
+          "text": "Try to hold on to the sound of that violin. Even as the theme passes into other instruments and expands into great orchestral statements, remembering its first appearance will give the music a human scale."
+        },
+        {
+          "source_sha256": "2f5bcbd89bf36fc426a0137333181ca4666e0df19a10f7e45cf807bd460b2528",
+          "source": "海面上的世界渐渐近了。风暴正在酝酿，管弦乐队愈发动荡，王子被卷入海中。",
+          "text": "The surface world approaches. The storm gathers, the orchestra grows increasingly turbulent, and the prince is swept into the sea."
+        },
+        {
+          "source_sha256": "f5e632812872cc416ab4b86d90c3c7cccf5731fb38f85bf880212041008b07b3",
+          "source": "几乎就在我们以为风暴即将达到最狂暴的那一刻，策姆林斯基让美人鱼的旋律以一种无比温柔的姿态浮现出来。[9]",
+          "text": "At almost the very point where we expect the storm to reach its greatest violence, Zemlinsky allows the mermaid's melody to emerge in a version of extraordinary tenderness.[9]"
+        },
+        {
+          "source_sha256": "b572fc1fccdd2eae2836f6236359834d70297f54a025615cf098d1fcfa2f9970",
+          "source": "这效果很有电影感。我们的注意力突然从灾难的浩大，转向一个生命发现另一个生命时的亲密瞬间。",
+          "text": "The effect is cinematic. Our attention moves suddenly from the immensity of the disaster to the intimacy of one creature discovering another."
+        },
+        {
+          "source_sha256": "911a5007c9a4f53df987c026d088341410701fa18a234373d12b0ceba6284fcc",
+          "source": "大海成了一个因爱而生的举动发生的地方。",
+          "text": "The sea has become the setting for an act of love."
+        },
+        {
+          "source_sha256": "cd573524527d2532098112c437132121d0dbd48829add1110cb8e712375533f2",
+          "source": "**II. Sehr bewegt（十分活跃）—— 渴望的代价**",
+          "text": "**II. Sehr bewegt — The price of desire**"
+        },
+        {
+          "source_sha256": "0a5267d1592abe668f66ad8216c70857640a435a97bdbde122fb1aab40199683",
+          "source": "中间乐章一开始，就把我们带入一个色彩与动势全然不同的世界。海底王国正在举行盛大的庆典，一首璀璨夺目的谐谑曲随之响起，它的华彩让人想起理查德·施特劳斯在管弦乐写作上的想象力。[9]",
+          "text": "The middle movement begins in a different world of colour and motion. There is a great celebration in the underwater kingdom, a glittering scherzo whose brilliance recalls the orchestral imagination of Richard Strauss.[9]"
+        },
+        {
+          "source_sha256": "7cab70ad73400f8665955f2365ce75842c8c6575162e0766594bb2ac7e1e2907",
+          "source": "听听光是怎样落在乐队的不同角落的。金属的光芒一闪，竖琴泛起一圈涟漪，木管的音型忽明忽暗，弦乐华美地铺展而过。声音本身带来的纯粹愉悦，也是戏剧的一部分。",
+          "text": "Listen to the way the light catches different parts of the orchestra. A flash of metal, a ripple from the harps, a flickering woodwind figure, a luxuriant sweep of strings. The sheer pleasure of the sound is part of the drama."
+        },
+        {
+          "source_sha256": "af0a06671770180b461708e0cdf197cdb77619418194e18a948a037a0ce648fc",
+          "source": "因为，这正是美人鱼准备舍弃的世界。",
+          "text": "For this is the world the mermaid is prepared to abandon."
+        },
+        {
+          "source_sha256": "d0f7f3187fae018896dae0781bcb8086c8230e71a1b461082a9438e3533acef3",
+          "source": "庆典之中，音乐渐渐透出几分隐秘。美人鱼悄然离去，走向海巫婆的领地。和声变得幽微而充满诱惑，音乐织体中隐现更阴暗的意味，迷人的海底王国显露出它令人恐惧的一面。[9][11]",
+          "text": "Within the festivities, the music becomes more secretive. The mermaid withdraws towards the realm of the sea witch. The harmony grows insinuating, the textures acquire darker implications, and the enchanting underwater kingdom reveals its capacity for terror.[9][11]"
+        },
+        {
+          "source_sha256": "91eeae0eb894a5a4e802f15fd8d554ebc18340380ed8283182a8e675b817c77b",
+          "source": "这里还有一个乐思特别值得留意。策姆林斯基把一个宽广、高贵的音型与不灭的灵魂联系在一起。随着乐章接近尾声，庆典的音乐以更轻盈、更明亮的色彩重现。[9]",
+          "text": "Another idea deserves particular attention here. Zemlinsky associated a broad, noble musical figure with the immortal soul. As the movement approaches its conclusion, the music of celebration returns in lighter, more luminous colours.[9]"
+        },
+        {
+          "source_sha256": "a5c149c14ac195bf754b404223b1e4339fd5bccd1b80f36fdbbe4f58941a9f6f",
+          "source": "美人鱼想得到的，不只有王子。她还想进入另一种存在状态。",
+          "text": "The mermaid wants more than the prince. She wants access to a different form of existence."
+        },
+        {
+          "source_sha256": "7a07ec068250f60a5b10632a7473ddde666d0a91998be778bcde7da0d87173fe",
+          "source": "到了结尾，这一点将变得至关重要。",
+          "text": "That distinction will become crucial at the end."
+        },
+        {
+          "source_sha256": "cde019b80e574da770165c382bdb051492d27e3ab8f38c453d5f302655b98108",
+          "source": "**III. Sehr gedehnt, mit schmerzvollem Ausdruck（极为舒缓，带着痛苦的表情）—— 放下占有之后依然存在的爱**",
+          "text": "**III. Sehr gedehnt, mit schmerzvollem Ausdruck — A love that survives possession**"
+        },
+        {
+          "source_sha256": "19a559331a7060445431599c5ee9c546b51bb3d40e6a84587034885988bca3f3",
+          "source": "乐章开头的德语演奏指示，要求把音乐大幅拉长，表现出痛苦的神情。",
+          "text": "The German instruction at the beginning of the movement asks for music that is greatly drawn out, with an expression of pain."
+        },
+        {
+          "source_sha256": "d9425bb975919bf4ed836d389e62ea57683295468877ac8251123bf2e382f1ef",
+          "source": "在一封告知勋伯格总谱已经完成的信中，策姆林斯基说，他认为这第三部分是三者中最深入内心的。[8]",
+          "text": "In a letter announcing the completion of the score, Zemlinsky told Schoenberg that he considered this third part the most inward of the three.[8]"
+        },
+        {
+          "source_sha256": "34b2011959249cab3050d55d5dbf4981cf8c2a6521091f8999b4ad1ab4059d30",
+          "source": "我们来到了人间。美人鱼有了双腿，每走一步却都疼痛难忍。她终于能靠近自己所爱的人，却失去了告诉他自己是谁的能力。",
+          "text": "We have reached the human world. The mermaid has her legs, but each step hurts. She has gained proximity to the person she loves and lost the means of telling him who she is."
+        },
+        {
+          "source_sha256": "c68ca713977825a5feb853668dbb1c87309bae97b4f659587d8ad8cf0aad4600",
+          "source": "留意前两个乐章中的旋律如何归来。它们带着我们对它们往昔模样的全部记忆而来。曾经听来充满可能性的音乐，如今听起来或许已让人几乎无法承受。",
+          "text": "Listen for the return of melodies from the earlier movements. They arrive carrying everything we remember about their former lives. What once sounded like possibility can now sound almost unbearable."
+        },
+        {
+          "source_sha256": "f3b96a7f14d740cb9b543744767a9bdedb2c3f251d96bdb9ed4baab42ea0136a",
+          "source": "当美人鱼发现王子与他的新娘时，音乐走向一场巨大的情感高潮。[9]",
+          "text": "The discovery of the prince and his bride brings the music towards an enormous emotional climax.[9]"
+        },
+        {
+          "source_sha256": "e6e34cbd0b89a58e29d8364fb5061c7b0aebfea54cfe14a95bf84ed4785683c6",
+          "source": "然而，整部作品最非凡的部分，还在这之后。",
+          "text": "But the most remarkable part of the work comes afterwards."
+        },
+        {
+          "source_sha256": "82b36eb420337a16ad8f9d47b0256b976ae44bcf52dd7cc9fe09762b39e8e258",
+          "source": "在安徒生的故事里，美人鱼扔掉了刀，纵身跃入水中。她的身体化作泡沫。随后，她发现自己已经成为天空的女儿们中的一员。这些精灵可以通过行善，获得一个不灭的灵魂。[9][10]",
+          "text": "In Andersen's story, the mermaid throws away the knife and plunges into the water. Her body dissolves into foam. Then she discovers that she has joined the daughters of the air, spirits who may earn an immortal soul through acts of goodness.[9][10]"
+        },
+        {
+          "source_sha256": "8c9cc2a9f668d291879ab83f88a58dc66ba794d1dc09853e6b8f8db8f21bb048",
+          "source": "策姆林斯基用一段悠长的管弦乐尾声来描绘这场蜕变。音乐从极致的细腻轻柔开始，渐渐舒展开来，变得饱满而光芒四射，最后归于温暖、安静的结尾。[10]",
+          "text": "Zemlinsky gives this transformation an extended orchestral coda. It begins with exquisite delicacy, gradually opens into music of radiant fullness, and finally settles into a warm, quiet conclusion.[10]"
+        },
+        {
+          "source_sha256": "b8156e8097e39936e7426ec2b1c036b15c31afaf22c7e8cc61fec8f752a8adf1",
+          "source": "请听声音的重量发生了怎样的变化。曾经让我们感受到深海重压的那支管弦乐队，此刻仿佛能够漂浮起来。",
+          "text": "Listen to what happens to the weight of the sound. The orchestra that once made us feel the crushing depth of the ocean now seems capable of floating."
+        },
+        {
+          "source_sha256": "376fb4acf105a2e349b5703c042e260d754cb016dc73ae429fdd6f296fa2f32a",
+          "source": "她失去了自己想象中的未来。",
+          "text": "She has lost the future she imagined."
+        },
+        {
+          "source_sha256": "4c2d0b19a936737daa6890a5f399078310ae032ec8407b02210eff76e7bcbfca",
+          "source": "她内心有些东西，却活了下来。",
+          "text": "Something in her has survived."
+        },
+        {
+          "source_sha256": "debc4786ce692e97cf3ee0d9f43c4c75a22dcdc9542ec7a8f8c0081d32d625a2",
+          "source": "### 这部作品在本场音乐会中的位置",
+          "text": "### Its place in this concert"
+        },
+        {
+          "source_sha256": "5c2a7b44bf36cb8a0a0141341ff6081169373d918a5caa3b2ed597ecee6ba46e",
+          "source": "乔尔达诺·贝林坎皮最初以长号演奏者的身份接受音乐训练，指挥生涯中有很长一段时间在剧院度过，执棒过普契尼、威尔第等作曲家的歌剧。面对这样一部必须由管弦乐队独力撑起整出戏剧、又没有一字台词相助的作品，这段经历尤其有意义。[12]",
+          "text": "Giordano Bellincampi began his musical training as a trombonist and has spent much of his conducting career in the theatre, directing operas by Puccini, Verdi and other composers. That experience has particular relevance to a score in which the orchestra must carry an entire drama without the assistance of a single word.[12]"
+        },
+        {
+          "source_sha256": "8a3d7333c51947c04a2d659461376fe56e6be0009e6dab57e97f1d1ad26cbc7f",
+          "source": "请留意指挥家在这里必须作出的种种戏剧性选择。一个犹豫的瞬间，可以维持多久？独奏小提琴周围的声音可以有多强，才不至于淹没它的脆弱？悲伤可以多么缓慢地化为慰藉？",
+          "text": "Listen for the theatrical decisions that a conductor must make here. How long can a moment of hesitation be sustained? How much sound can surround the solo violin before its vulnerability disappears? How gradually can grief become consolation?"
+        },
+        {
+          "source_sha256": "c0cc8841f158d2aad58486aeef8542d709cff4f95e7f1e00851b13c3116d8604",
+          "source": "这部作品与拉赫玛尼诺夫的协奏曲搭配在一起，格外动人，因为两位作曲家对何为圆满，有着如此不同的理解。",
+          "text": "The pairing with Rachmaninov is especially beautiful because the two composers arrive at such different understandings of fulfilment."
+        },
+        {
+          "source_sha256": "321b31093a772ab60c446d85df8682eb63c56dda06972d8dd8e7ea289815e0f1",
+          "source": "在协奏曲中，一条孤单的旋律逐渐获得了整支管弦乐队的力量。结尾向所有人敞开，充满肯定的力量，震撼得几乎让身体都难以承受。",
+          "text": "In the concerto, a solitary melody gradually acquires the strength of an entire orchestra. The ending is public, affirmative, almost physically overwhelming."
+        },
+        {
+          "source_sha256": "4558d550abcaa60ad612e8c047b30e1a0ea20fe26469822ca5480958acc7a932",
+          "source": "在*《美人鱼》*中，一个孤单的声音从庞大的管弦乐队中浮现，消失在其中，最终找到另一种存在的方式。它最后的成就，是懂得了放手。",
+          "text": "In *The Mermaid*, a solitary voice emerges from an immense orchestra, disappears into it and eventually finds another way to exist. Its final achievement is an act of relinquishment."
+        },
+        {
+          "source_sha256": "0b97e1008ebd609aa5faeb7cdf0271c969eccbe41d16de52cb1fc38a0d2aa751",
+          "source": "还有一位非凡的人物，将这一晚的上下半场联系在一起。第三钢琴协奏曲早期的一次演出中，古斯塔夫·马勒曾为拉赫玛尼诺夫执棒。七年前，他与阿尔玛·辛德勒的婚姻促使策姆林斯基陷入了一场个人危机，而这部幻想曲正是从那场危机中诞生的。[1][9]",
+          "text": "There is also a remarkable human presence connecting both halves of the evening. Gustav Mahler conducted Rachmaninov in an early performance of the Third Concerto. Seven years earlier, his marriage to Alma Schindler had helped precipitate the personal crisis from which Zemlinsky's fantasy emerged.[1][9]"
+        },
+        {
+          "source_sha256": "4a637a2beb7ff526b7dca47f4dbdc822afd7dd78c25cb692cb80eda96d85a66b",
+          "source": "节目单上始终没有马勒的名字。他却静静地站在两部作品的身后。",
+          "text": "Mahler never appears on the programme. Yet he stands quietly behind both works."
+        },
+        {
+          "source_sha256": "87f18d37e798699d724749e7dabd6e733aeff38e2751b5348eb6802f992d2ce3",
+          "source": "2026年2月12日，奥克兰爱乐乐团将以**加夫里柳克与拉三**音乐会，为《新西兰先驱报》旗舰系列揭幕。音乐会前讲座将于18:45在奥克兰市政厅的晚宴厅（Supper Room）举行，随后于19:30在大礼堂（Great Hall）正式演出。主讲人文森特·哈达克曾在丹麦皇家音乐学院跟随贝林坎皮学习指挥。[6][13][14]",
+          "text": "For the Auckland Philharmonia's **Gavrylyuk & Rach 3**, opening The New Zealand Herald Premier Series on 12 February 2026, the pre-concert talk takes place at 18:45 in the Supper Room of Auckland Town Hall, ahead of the 19:30 performance in the Great Hall. The speaker, Vincent Hardaker, studied conducting with Bellincampi at the Royal Danish Academy of Music.[6][13][14]"
+        },
+        {
+          "source_sha256": "cfabd305054781db08c66faa6f4ffe5fbedd651094e0daba60708709bbc6bf73",
+          "source": "有一个问题，值得从上半场一直带到下半场。",
+          "text": "There is one question worth carrying from the first half into the second."
+        },
+        {
+          "source_sha256": "bd4840584a841542d622f22015502d655e95a2f7a847bdc3d36d329d93bd2a67",
+          "source": "当音乐终于抵达它所能表达的极限时，自由意味着什么？",
+          "text": "When the music finally reaches the limits of what it can express, what does it mean to be free?"
+        },
+        {
+          "source_sha256": "5aa79d79a6bf87b9f103523d29767ce733ce13f0964f6188d695d2a156f064ca",
+          "source": "拉赫玛尼诺夫的回答，是让声音倾泻而出。",
+          "text": "Rachmaninov answers with an outpouring of sound."
+        },
+        {
+          "source_sha256": "5523e685c500c3696e769af97bb21e5af3d3e64eb6b1006b33c66923728f1491",
+          "source": "策姆林斯基的回答，是放手让它离去。",
+          "text": "Zemlinsky answers by letting it go."
+        },
+        {
+          "source_sha256": "d3139efa9eb212e63b381f2922926497f514c50740b039c38ed19596a27e06f3",
+          "source": "## 参考来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "93c44881870f59bb5975e3195c842836b47b67fb5ce559c0df01d8a3ab522967",
+          "source": "1. G. 亨乐出版社，*《拉赫玛尼诺夫：D小调第三钢琴协奏曲，作品30》*，原典版，前言及作曲家书信 — https://www.henle.de/media/1f/45/80/1750225296/1452.pdf\n2. 史蒂文·莱德贝特，*《拉赫玛尼诺夫：D小调第三钢琴协奏曲，作品30》*，阿斯彭音乐节暨音乐学院 — https://www.aspenmusicfestival.com/program_notes/view/rachmaninoff-piano-concerto-no.-3-in-d-minor-op.-30\n3. 杰克逊维尔交响乐团，*《拉赫玛尼诺夫第三钢琴协奏曲节目解说》* — https://www.jaxsymphony.org/rachmaninoffs-third-program-notes/\n4. 《Limelight》，*《亚历山大·加夫里柳克谈首次亮相逍遥音乐节》*，艺术家访谈 — https://limelight-arts.com.au/features/alexander-gavrylyuk-on-his-proms-debut/\n5. 亚历山大·加夫里柳克，*《个人简介》* — https://alexandergavrylyuk.com/biography/\n6. 奥克兰爱乐乐团，*《加夫里柳克与拉三》*，音乐会信息 — https://aucklandphil.nz/concert/gavrylyuk-rach-3/\n7. 环球音乐出版社，*《亚历山大·策姆林斯基》*，作曲家生平 — https://www.universaledition.com/en/Contacts/Alexander-Zemlinsky/\n8. 美国交响乐团，*《Die Seejungfrau［美人鱼］（1903）》*，历史背景资料及与勋伯格的通信 — https://americansymphony.org/concert-notes/die-seejungfrau-the-mermaid-1903/\n9. 洛杉矶爱乐乐团，*《美人鱼》*，参考安东尼·博蒙特传记研究撰写的节目解说 — https://www.laphil.com/works/the-mermaid\n10. 约翰·奎因，*《策姆林斯基：美人鱼》*，录音比较评论，MusicWeb International，2020年11月 — https://www.musicweb-international.com/classrev/2020/Nov/Zemlinsky-PTC5186740.htm\n11. 欧美音乐发行公司，*《亚历山大·策姆林斯基〈美人鱼〉全新考订版首演》* — https://www.eamdc.com/news/Alexander-Zemlinskys-Die-Seejungfrau-Premieres-in-New-Critical-Edition/\n12. 丹麦皇家音乐学院，*《乔尔达诺·贝林坎皮》*，艺术家简介 — https://www.dkdm.dk/en/employee/giordano-bellincampi\n13. 奥克兰爱乐乐团，*《音乐会前讲座》*，活动日程 — https://aucklandphil.nz/experience-akl-phil/plan-your-visit/pre-concert-talks/\n14. 昆士兰交响乐团，*《文森特·哈达克》*，指挥家简介 — https://qso.com.au/about/artists/vincent-hardaker",
+          "text": "1. G. Henle Verlag, *Rachmaninoff: Piano Concerto No. 3 in D minor, Op. 30*, Urtext edition, Preface and composer's correspondence — https://www.henle.de/media/1f/45/80/1750225296/1452.pdf\n2. Steven Ledbetter, *Rachmaninoff: Piano Concerto No. 3 in D minor, Op. 30*, Aspen Music Festival and School — https://www.aspenmusicfestival.com/program_notes/view/rachmaninoff-piano-concerto-no.-3-in-d-minor-op.-30\n3. Jacksonville Symphony, *Rachmaninoff's Third Program Notes* — https://www.jaxsymphony.org/rachmaninoffs-third-program-notes/\n4. Limelight, *Alexander Gavrylyuk on his Proms debut*, artist interview — https://limelight-arts.com.au/features/alexander-gavrylyuk-on-his-proms-debut/\n5. Alexander Gavrylyuk, *Biography* — https://alexandergavrylyuk.com/biography/\n6. Auckland Philharmonia, *Gavrylyuk & Rach 3*, concert listing — https://aucklandphil.nz/concert/gavrylyuk-rach-3/\n7. Universal Edition, *Alexander Zemlinsky*, composer biography — https://www.universaledition.com/en/Contacts/Alexander-Zemlinsky/\n8. American Symphony Orchestra, *Die Seejungfrau [The Mermaid] (1903)*, historical notes and correspondence with Schoenberg — https://americansymphony.org/concert-notes/die-seejungfrau-the-mermaid-1903/\n9. Los Angeles Philharmonic, *The Mermaid*, programme notes drawing on Antony Beaumont's biographical research — https://www.laphil.com/works/the-mermaid\n10. John Quinn, *Zemlinsky: Die Seejungfrau*, comparative recording review, MusicWeb International, November 2020 — https://www.musicweb-international.com/classrev/2020/Nov/Zemlinsky-PTC5186740.htm\n11. European American Music Distributors, *Alexander Zemlinsky's Die Seejungfrau Premieres in New Critical Edition* — https://www.eamdc.com/news/Alexander-Zemlinskys-Die-Seejungfrau-Premieres-in-New-Critical-Edition/\n12. Royal Danish Academy of Music, *Giordano Bellincampi*, artist biography — https://www.dkdm.dk/en/employee/giordano-bellincampi\n13. Auckland Philharmonia, *Pre-concert talks*, event schedule — https://aucklandphil.nz/experience-akl-phil/plan-your-visit/pre-concert-talks/\n14. Queensland Symphony Orchestra, *Vincent Hardaker*, conductor biography — https://qso.com.au/about/artists/vincent-hardaker"
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "5ddfe4bb6d7ebcf73e35901b82cf9369ab33a1fd5dad3524a624920a9aba0d29",
+      "origin": "authored_from_english_sources"
+    },
+    "listening-guide.md": {
+      "source_sha256": "3ccff56cfcfbcbca6c3e03bd61986483576c042d6fa4707c63c6176efba7eee2",
+      "blocks": [
+        {
+          "source_sha256": "a67e213ba34a429c9b43b86cb37246f17b81c4d569940a4cf5c011e94f221fa1",
+          "source": "## 1. 谢尔盖·拉赫玛尼诺夫 — D小调第三钢琴协奏曲，作品30",
+          "text": "## 1. Sergei Rachmaninov — Piano Concerto No. 3 in D minor, Op. 30"
+        },
+        {
+          "source_sha256": "3b4491001241f04470410e6939ce244ccc6472ec1fb922634d6e345a7107756f",
+          "source": "西蒙·特尔普切斯基（钢琴），皇家利物浦爱乐乐团，瓦西里·彼得连科指挥，选自*《拉赫玛尼诺夫：第二、第三钢琴协奏曲》*（Avie，2010年）。[1]",
+          "text": "Simon Trpčeski (piano), Royal Liverpool Philharmonic Orchestra, conducted by Vasily Petrenko, from *Rachmaninov: Piano Concertos 2 & 3* (Avie, 2010).[1]"
+        },
+        {
+          "source_sha256": "18f82ec830be5354b70f7e3f03075149f91c5904406ae7e13dcdf8b60bc43cbe",
+          "source": "- **第1轨 · 0:00** 乐队轻轻奏出两小节富有脉动的节奏后，钢琴双手相隔八度，奏起一段异常质朴的旋律。记住它轻柔蜿蜒的走向。这段旋律将伴随你走过全部三个乐章。[2]\n- **第1轨 · 约1:30** 留意钢琴与乐队如何互换角色。乐队接过开场的旋律，钢琴则用越来越繁复的音型将它环绕。试着在纷飞的音符中追踪这段旋律。[2]\n- **第1轨 · 约3:20** 一个更为舒展的第二主题浮现出来。听听特尔普切斯基如何让旋律在伴奏和弦之上歌唱，又如何拉长乐句的尾音，仿佛歌者在换气。[2]\n- **第1轨 · 约10:40** 乐队渐渐退去，迎来气势恢宏的钢琴独奏华彩段。特尔普切斯基演奏的是篇幅较长、以和弦为主的版本，称为 *ossia*（另选版本）。听听开场的旋律如何在他指下逐渐化作一根根巨大的音响支柱。[2][3]\n- **第1轨 · 约14:10** 在钢琴波光粼粼的音型中，木管乐器的声音开始一一浮现。经历了华彩段那般厚重的音响之后，留意拉赫玛尼诺夫只需用多么轻微的声响，就能重新吸引你的注意。[2]\n- **第2轨 · 0:00** *《间奏曲：柔板》*由乐队单独奏响。留意弦乐映衬下双簧管哀婉的声音，以及伴奏乐句轻柔的起伏。[2]\n- **第2轨 · 约2:10** 钢琴以一连串倾泻而下的音符打断了乐队的遐想。和声出人意料地转变，旋律下方，层次丰富的和弦展开了一片新的景象。[2]\n- **第2轨 · 约7:30** 一段轻快的小圆舞曲出现了。在钢琴闪闪发亮的快速乐句下方，单簧管和大管正奏着乔装改扮的协奏曲开场主题。听听那串熟悉的、上下起伏的音符。[2]\n- **第2轨 · 约10:15** 就在舒缓的音乐似乎即将平静下来时，钢琴以一串急不可耐的华丽音符闯了进来。让下一轨紧接着播放。这两个乐章之间没有停顿。[2]\n- **第3轨 · 0:00** *《终曲：二二拍》*骤然展开。跟随钢琴和乐队之间重音鲜明的交锋，尤其留意那些出人意料的重音如何一次次打破节奏的平衡。[2]\n- **第3轨 · 约5:20** 音乐变得更加轻盈、俏皮。一连串快速的变奏带来了第一乐章各个主题的回响。留意那些熟悉的旋律轮廓如何在不断变化的节奏中悄然闪现。[2]\n- **第3轨 · 约12:00** 音乐豁然开朗，进入D大调。听听在整个乐队和钢琴汹涌的和弦托举下，最后的旋律是何等辽阔。回想一下，开头那段钢琴旋律初次响起时，听来是多么孤单。[2]",
+          "text": "- **Track 1 · 0:00** After two quiet bars of orchestral pulse, the piano begins a remarkably simple melody, both hands moving an octave apart. Remember its gently winding shape. It will follow you through all three movements.[2]\n- **Track 1 · approx. 1:30** Listen for the exchange of roles. The orchestra takes up the opening melody while the piano surrounds it with increasingly elaborate patterns. Try following the tune through the flurry of notes.[2]\n- **Track 1 · approx. 3:20** A more expansive second theme emerges. Listen to how Trpčeski allows the melody to sing above the accompanying chords, stretching the ends of phrases almost like a singer taking breath.[2]\n- **Track 1 · approx. 10:40** The orchestra falls away for the great solo cadenza. Trpčeski plays the longer, chordal version, known as the *ossia*. Listen for the opening melody growing into enormous pillars of sound beneath his hands.[2][3]\n- **Track 1 · approx. 14:10** Individual woodwind voices begin to emerge through the piano's rippling figures. After the sheer weight of the cadenza, notice how little sound Rachmaninov needs to recapture your attention.[2]\n- **Track 2 · 0:00** The *Intermezzo: Adagio* opens with the orchestra alone. Listen for the oboe's plaintive voice against the strings and the gentle rise and fall of the accompanying phrases.[2]\n- **Track 2 · approx. 2:10** The piano interrupts the orchestral reverie with cascading notes. The harmony shifts unexpectedly, and a new landscape of richly layered chords opens up beneath the melody.[2]\n- **Track 2 · approx. 7:30** A quick little waltz appears. Beneath the piano's sparkling passagework, the clarinet and bassoon are playing a disguised version of the concerto's opening theme. Listen for the familiar sequence of rising and falling notes.[2]\n- **Track 2 · approx. 10:15** Just when the slow music seems ready to settle, the piano breaks in with an impatient flourish. Let the next track follow immediately. The two movements are joined without a pause.[2]\n- **Track 3 · 0:00** The *Finale: Alla breve* springs into action. Follow the sharply accented exchanges between piano and orchestra, particularly the way unexpected emphases keep throwing the rhythm off balance.[2]\n- **Track 3 · approx. 5:20** The music turns lighter and more playful. A succession of quick variations introduces echoes of the first movement's themes. Listen for familiar melodic shapes slipping through the changing rhythms.[2]\n- **Track 3 · approx. 12:00** The music opens out into D major. Listen to the extraordinary breadth of the final melody, supported by the full orchestra and surging piano chords. Remember how alone that first piano melody sounded at the beginning.[2]"
+        },
+        {
+          "source_sha256": "bf47227317c6f60e653dd5198f37820754c6429221107f8b4d0e37b5c84bf732",
+          "source": "## 2. 亚历山大·冯·策姆林斯基 — 《美人鱼》（Die Seejungfrau），根据汉斯·克里斯蒂安·安徒生的童话创作的三乐章大型管弦乐幻想曲，无作品编号",
+          "text": "## 2. Alexander von Zemlinsky — Die Seejungfrau (The Mermaid), fantasy in three movements for large orchestra after Hans Christian Andersen, without opus number"
+        },
+        {
+          "source_sha256": "7f9179112851b6ce1a51ba26de9dfa66f81c11d13913b02554f3fa93e6c30066",
+          "source": "皇家利物浦爱乐乐团，瓦西里·彼得连科指挥，选自*《策姆林斯基：美人鱼；施雷克尔：公主的生日》*（Onyx，2021年），采用恢复了海巫婆段落的扩充版总谱。[4][5]",
+          "text": "Royal Liverpool Philharmonic Orchestra, conducted by Vasily Petrenko, from *Zemlinsky: Die Seejungfrau, Schreker: Der Geburtstag der Infantin* (Onyx, 2021), using the expanded score with the restored sea-witch episode.[4][5]"
+        },
+        {
+          "source_sha256": "bf6d7f8197aa34846fed70e9dcf3e41eb36712e7400d535790ec679a323c482d",
+          "source": "- **第1轨 · 0:00** 凝神倾听乐队最低音区的声音。一个缓缓上行的音型勾勒出海洋的幽深。较高音区的各种乐器音色渐渐清晰可辨，仿佛光线穿透海水。[6]\n- **第1轨 · 约2:00** 留意一把独奏小提琴如何从周围的管弦乐织体中浮现。这是美人鱼的主题。记住它细腻而富于表情的旋律轮廓，也记住在浩瀚的大海映衬下，一把小提琴的声音显得多么渺小。[6]\n- **第1轨 · 约7:30** 海面愈发动荡。随着风暴逼近、王子被卷入海中，跟随奔涌的弦乐，感受铜管乐器的声音如何愈发厚重。[6]\n- **第1轨 · 约10:30** 留意狂暴的风雨中，音乐的情感重心如何转移。美人鱼的主题带着异乎寻常的温柔再度响起。在救起王子的那一刻，一个生灵的情感走到了前景。[6]\n- **第2轨 · 0:00** 一段流光溢彩的谐谑曲将我们带到海底宫殿的庆典上。听听管弦乐的音色如何迅速变换，从忽闪的木管、泛着微光的竖琴，到舒展奔放的弦乐和辉煌的铜管。[6]\n- **第2轨 · 约5:00** 美人鱼悄悄离开，朝海巫婆那里走去，庆典的喧闹渐渐远去。听听和声中日益加深的不安，以及乐器之间愈发隐秘的交谈。[6]\n- **第2轨 · 约8:30** 美人鱼与海巫婆相遇，气氛愈发紧张，令人胆寒。彼得连科的这版录音收录了策姆林斯基在首演前删去的音乐。美人鱼即将做成一笔以自己的声音为代价的交易，听听乐队营造的压迫感如何步步增强。[5]\n- **第2轨 · 约14:30** 留意一个宽广而高贵的音乐动机，它与美人鱼渴望拥有的不朽灵魂相联系。庆典的音乐再度响起，管弦乐的音色更加轻盈、明亮。[6]\n- **第3轨 · 0:00** 音乐的速度放慢到了几乎令人痛苦的地步。在人类的世界里，美人鱼每走一步都要忍受疼痛。听听乐句如何迟疑地向前推进，以及每次和声解决之前如何积聚起紧张感。[6]\n- **第3轨 · 约4:30** 前两个乐章的旋律开始再度浮现。试着从不断变化的管弦乐音色中辨认出美人鱼的主题。曾经听来充满无限可能的旋律，如今承载着回忆的重量。[6]\n- **第3轨 · 约9:30** 当美人鱼发现王子和他的新娘在一起时，乐队逐步推向一个震撼人心的高潮。听听绵长而满含渴望的旋律线条，如何与周围乐队压倒一切的力量相撞。[6]\n- **第3轨 · 约12:00** 痛苦渐渐消退，音乐进入明亮的尾声。在安徒生的童话里，美人鱼成了天空的女儿。听听策姆林斯基如何将渴望的声音化作一片轻盈而宁静的音响。[6]",
+          "text": "- **Track 1 · 0:00** Listen down into the lowest registers of the orchestra. A slowly ascending figure establishes the depth of the ocean. Higher instrumental colours gradually become distinguishable, like light penetrating the water.[6]\n- **Track 1 · approx. 2:00** Listen for a solo violin emerging from the surrounding orchestral texture. This is the Mermaid's theme. Remember its delicate, expressive contour and how small one violin sounds against the vastness of the sea.[6]\n- **Track 1 · approx. 7:30** The sea becomes increasingly turbulent. Follow the rushing strings and the growing weight of the brass as the storm gathers and the Prince is swept overboard.[6]\n- **Track 1 · approx. 10:30** Listen for a change of emotional focus amid the violence of the storm. The Mermaid's theme returns with extraordinary tenderness. The moment of rescue brings a single creature's feelings into the foreground.[6]\n- **Track 2 · 0:00** A glittering scherzo takes us to a celebration in the underwater palace. Listen for the rapid changes of orchestral colour, from flickering woodwinds and shimmering harps to sweeping strings and brilliant brass.[6]\n- **Track 2 · approx. 5:00** The festivities recede as the Mermaid slips away towards the sea witch. Listen to the growing uneasiness of the harmony and the increasingly secretive exchanges between instruments.[6]\n- **Track 2 · approx. 8:30** The encounter with the sea witch gathers frightening intensity. Petrenko's recording includes music that Zemlinsky removed before the premiere. Listen to how the orchestral pressure builds as the Mermaid approaches the bargain that will cost her voice.[5]\n- **Track 2 · approx. 14:30** Listen for a broad, noble musical idea associated with the immortal soul the Mermaid longs to possess. The festivities return in lighter, more luminous orchestral colours.[6]\n- **Track 3 · 0:00** The tempo stretches almost painfully. In the human world, every step the Mermaid takes causes her suffering. Listen to the hesitant movement of the phrases and the tension that gathers before each resolution.[6]\n- **Track 3 · approx. 4:30** Melodies from the earlier movements begin to surface again. Try recognising the Mermaid's theme through its changing orchestral colours. What once sounded full of possibility now carries the weight of memory.[6]\n- **Track 3 · approx. 9:30** The orchestra builds towards a tremendous climax as the Mermaid discovers the Prince with his bride. Listen for the collision between the long, yearning melodic lines and the overwhelming force of the surrounding orchestra.[6]\n- **Track 3 · approx. 12:00** The anguish gradually gives way to a luminous closing passage. In Andersen's tale, the Mermaid becomes a Daughter of the Air. Listen to how Zemlinsky transforms the sound of longing into something weightless and serene.[6]"
+        },
+        {
+          "source_sha256": "b2b463b9ca554a3d1c1762266766be899104ce6a4e9273787e127a93feae4730",
+          "source": "## 资料来源",
+          "text": "## Sources"
+        },
+        {
+          "source_sha256": "d883c2c0f1e468a362faf8f47fdeb681f695fc67764cd7d97e989db0096f28f0",
+          "source": "标为约数的时间点根据 Spotify 各乐章时长按比例估算。",
+          "text": "Approximate timestamps are proportional estimates based on Spotify movement durations."
+        },
+        {
+          "source_sha256": "1410498baa0bdda68f52751457570cc8760866b093613ae1bd996274ba0bc175",
+          "source": "[1] [Avie 唱片 — 拉赫玛尼诺夫：第二、第三钢琴协奏曲](https://www.avie-records.com/releases/concertos-nos-2-and-3-2/)",
+          "text": "[1] [Avie Records — Rachmaninov: Piano Concertos Nos. 2 & 3](https://www.avie-records.com/releases/concertos-nos-2-and-3-2/)"
+        },
+        {
+          "source_sha256": "c9313ecd26310e98d185c9caa1f4f82cc8711b294d46b8a445429c0386baa509",
+          "source": "[2] [圣罗莎交响乐团 — 《扣人心弦的拉赫玛尼诺夫》节目册导赏](https://www.srsymphony.org/event/riveting-rachmaninoff/)",
+          "text": "[2] [Santa Rosa Symphony — Riveting Rachmaninoff, programme notes](https://www.srsymphony.org/event/riveting-rachmaninoff/)"
+        },
+        {
+          "source_sha256": "fefb9ad42aba33d1bb7e2aa56487e87b6201075e027c0149a059a2cecd246d32",
+          "source": "[3] [ClassicsToday — 拉赫玛尼诺夫：第二、第三钢琴协奏曲，特尔普切斯基与彼得连科](https://www.classicstoday.com/review/review-15500/)",
+          "text": "[3] [ClassicsToday — Rachmaninov: Piano Concertos Nos. 2 & 3, Trpčeski and Petrenko](https://www.classicstoday.com/review/review-15500/)"
+        },
+        {
+          "source_sha256": "41dc82d696f6ca0f7e28d9548497ab3dc428486c3fb6b01b99275eb0ae2bd21b",
+          "source": "[4] [IDAGIO — 《美人鱼》，瓦西里·彼得连科与皇家利物浦爱乐乐团](https://app.idagio.com/recordings/40363408)",
+          "text": "[4] [IDAGIO — Die Seejungfrau, Vasily Petrenko and the Royal Liverpool Philharmonic Orchestra](https://app.idagio.com/recordings/40363408)"
+        },
+        {
+          "source_sha256": "ba4b2ca74fee27a444ef81573a71686ad04e977d7f38c54def643f7d3a441036",
+          "source": "[5] [BBC 音乐杂志 — 策姆林斯基：《美人鱼》，Onyx 版录音乐评](https://www.classical-music.com/reviews/orchestral/zemlinsky-die-seejungfrau-etc)",
+          "text": "[5] [BBC Music Magazine — Zemlinsky: Die Seejungfrau, Onyx recording review](https://www.classical-music.com/reviews/orchestral/zemlinsky-die-seejungfrau-etc)"
+        },
+        {
+          "source_sha256": "f4e60a3005b31de35ed1f00632f90d32cd0ac553a4a7b5cea19b083cef5f7811",
+          "source": "[6] [洛杉矶爱乐乐团 — 《美人鱼》，约翰·曼格姆撰写的节目册导赏](https://www.laphil.com/works/the-mermaid)",
+          "text": "[6] [Los Angeles Philharmonic — The Mermaid, programme notes by John Mangum](https://www.laphil.com/works/the-mermaid)"
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "ef7dad15a114676aa227ea7e7699d7e65f073e58d7573c0b32d6ac2327cc16f2",
+      "origin": "authored_from_english_sources"
+    },
+    "selection.md": {
+      "source_sha256": "400f257050c7cc3ede19ea874fc85b3ecbc8cd7d79bf1b1e699bf96a1f6822b6",
+      "blocks": [
+        {
+          "source_sha256": "a53ed98ef4c325f8b49aa5392b5c16a31f2696b44bfd0373e6d9b319b11eadd6",
+          "source": "听瓦西里·彼得连科与皇家利物浦爱乐乐团演绎这两部作品，乐趣之一在于发现，乐曲中的情感故事有多大一部分是靠乐团音响的变化讲述的。在拉赫玛尼诺夫的《第三钢琴协奏曲》中，从开头几个小节就能听出来。",
+          "text": "One of the pleasures of hearing Vasily Petrenko and the Royal Liverpool Philharmonic Orchestra in both these works is discovering how much of the emotional storytelling lies in the changing sound of the orchestra. In Rachmaninov’s Third Piano Concerto, you can hear it from the very first bars."
+        },
+        {
+          "source_sha256": "fb8624cd869d2ddfb567fd7ed807bb3be02d8e0b018d8ce20bc5df1294d343f4",
+          "source": "听听他们与西蒙·特尔普切斯基为 Avie 录制的版本，留意钢琴奏出那段看似简单的开场旋律时，底下那几乎有些鬼鬼祟祟的伴奏。埃里克·莱维尤其欣赏彼得连科不断调整乐队织体、配合钢琴家演奏的方式。随着音乐愈发动荡，彼得连科的这份敏锐让人更容易听出，开篇的温柔与随后那股阴郁而强烈的情绪，原来同属一个情感世界。等到特尔普切斯基奏至第一乐章那段篇幅宏大的另一版华彩时，你便能体会到，那段安静的旋律一路走来，已经走了多远。",
+          "text": "On their Avie recording with Simon Trpčeski, listen to the almost furtive accompaniment beneath the piano’s deceptively simple opening melody. Erik Levi particularly admires the way Petrenko continually adjusts the orchestral texture to match what the pianist is doing. As the music grows more turbulent, that sensitivity makes it easier to hear how the tenderness of the opening and the brooding intensity of what follows belong to the same emotional world. By the time Trpčeski reaches the enormous alternative cadenza in the first movement, you can appreciate just how far that quiet melody has travelled."
+        },
+        {
+          "source_sha256": "19b1633d13446000c8eebdcf22178ffdd5e451205c008190d14227d608b9383b",
+          "source": "若想听清双方配合的每一处细微变化，录音里钢琴的声音稍稍突出了一点。即便如此，单凭特尔普切斯基演奏中情感跨度之广，若是初听这部协奏曲，我还是会把这个版本排在叶夫根尼·苏德宾与萨卡里·奥拉莫合作的版本之前，略胜一筹。这个版本也很值得重听。约翰·奎因发现，反复聆听之下，特尔普切斯基与彼得连科对音乐节奏张弛的把握，比斯蒂芬·霍夫的版本更耐人寻味。",
+          "text": "The recording gives the piano a little more prominence than is ideal for hearing every nuance of that partnership. Even so, the sheer emotional range of Trpčeski’s playing puts this performance just ahead of Yevgeny Sudbin’s with Sakari Oramo for a first acquaintance with the concerto. There’s also a good reason to come back to it. John Quinn found that the pacing of Trpčeski and Petrenko’s account grew more rewarding on repeated listening than Stephen Hough’s."
+        },
+        {
+          "source_sha256": "19497538cdd4cea9acded7e16ac4f91525015c7606be47ea7a7a10ee7a150305",
+          "source": "到了策姆林斯基的《*美人鱼*》，整个故事就由乐团独自讲述了。作品的配器丰富得惊人，让人忍不住想把三个乐章都用来细听那些美妙的器乐音响效果。若想从这片华美的音响中分辨出各个声部，马克·阿尔布雷希特的录音尤其值得一听。这里之所以首选彼得连科为 Onyx 录制的版本，是因为循着乐队音色的变化，你很容易就能跟上美人鱼的心绪起伏。",
+          "text": "In Zemlinsky’s *The Mermaid*, the orchestra has the whole story to itself. The extraordinary richness of the writing makes it tempting to spend all three movements listening for beautiful instrumental effects. Marc Albrecht’s recording is especially rewarding if you want to pick out individual voices within that sumptuous sound. What makes Petrenko’s Onyx recording the choice here is how readily you can follow the mermaid’s changing feelings through those shifts of orchestral colour."
+        },
+        {
+          "source_sha256": "9149c8e57a2924994d1849ca0d8e4a8c730ddfae9ee409f8c580797a23e4fe5d",
+          "source": "在现有录音中，埃里克·莱维将这个版本列为首选。他欣赏彼得连科能让各种音色徐徐展开，同时又让音乐始终朝着明确的方向推进。阿尔特·范德瓦尔也对录音音质赞赏有加。不妨留意乐团那辉煌的音响开始消退的时刻。随着乐声渐弱，你对美人鱼的感情也悄然发生了变化。从中你多少能体会到，彼得连科是如何让人觉得，她的故事从头到尾注定会这样发展下去。",
+          "text": "Erik Levi places this performance first among the available recordings, admiring Petrenko’s ability to let the colours unfold while keeping the music moving purposefully forward. Aart van der Wal also praises the recorded sound. Try listening for the moments when the orchestra’s splendour begins to recede. The change in what you feel for the mermaid as the sound falls away gives some sense of how Petrenko makes the whole course of her story feel inevitable."
+        }
+      ],
+      "canonical_language": "en",
+      "en_sha256": "f3ec43c06c54f4bdf24cc1fa2c8cee85830972f595e378bfa145657726164f72",
+      "origin": "authored_from_english_sources"
+    }
+  },
+  "concert_id": "2026-02-12-gavrylyuk-rach-3"
+}

@@ -1,0 +1,1261 @@
+{
+  "researched_at": "2026-10-14T22:54:10+00:00",
+  "program_hash": "40cfb2de9030d364",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "Johannes Brahms",
+        "work": "Tragic Overture in D minor, Op. 81",
+        "version": "Complete orchestral concert overture; standard published version presumed.",
+        "movements": [
+          "Allegro ma non troppo"
+        ],
+        "typical_duration_min": [
+          11,
+          16
+        ],
+        "version_notes": "The concert page confirms the title but specifies no edition or cuts. This is one continuous movement, containing contrasting tempo sections. There is no routinely performed alternative orchestral version that would explain a substantially shorter recording; tempo alone nevertheless produces considerable variation in duration.",
+        "source_urls": [
+          "https://aucklandphil.nz/concert/brahms-1/",
+          "https://www.boosey.com/pages/teaching/catalogue/cat_detail?musicid=27659"
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Riccardo Chailly",
+          "orchestra": "Gewandhausorchester Leipzig",
+          "soloists": [],
+          "label": "Decca",
+          "catalogue_no": "478 5344",
+          "recorded": "2013; the booklet groups the overture with the March and May sessions",
+          "venue": "Gewandhaus, Leipzig",
+          "release_title": "Brahms: The Symphonies — Orchestral Works",
+          "why": "Simon Thompson describes this overture as supple and threatening beneath its lighter texture: on that assessment, I favour it over Ančerl as the clearest starting point for tracing inner activity while feeling the argument move forward. Ančerl offers a broader emotional journey, but Chailly's combination of transparency and tension particularly suits repeated, attentive listening. The trade-off is tragic weight: Brian Wilson explicitly prefers Klemperer's more weighty interpretation.",
+          "sources": [
+            {
+              "title": "Brahms: The Symphonies and Orchestral Works",
+              "url": "https://www.musicweb-international.com/classrev/2014/Apr14/Brahms_sys_4785344.htm",
+              "publication": "MusicWeb International",
+              "critic": "Simon Thompson",
+              "kind": "review",
+              "judgement": "Praises the overture's light textures, flexibility and underlying menace, alongside the set's clear recorded sound."
+            },
+            {
+              "title": "Download News 2013/16: The Art of Johannes Brahms",
+              "url": "https://www.musicweb-international.com/classrev/2013/Dec13/DL_News_2013_16.htm",
+              "publication": "MusicWeb International",
+              "critic": "Brian Wilson",
+              "kind": "review",
+              "judgement": "Directly compares the overtures and prefers Klemperer's tragic weight to Chailly's sprightlier opening."
+            },
+            {
+              "title": "Brahms: The Symphonies — recording catalogue",
+              "url": "https://ci.nii.ac.jp/ncid/BB15614390?l=en",
+              "publication": "CiNii Books, National Institute of Informatics",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Transcribes booklet session information, venue, contents and catalogue number 478 5344."
+            },
+            {
+              "title": "Brahms: The Symphonies / Riccardo Chailly",
+              "url": "https://www.deccaclassics.com/en/catalogue/products/brahms-the-symphonies-riccardo-chailly-11682",
+              "publication": "Decca Classics",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the artists, label, release title and October 2013 release."
+            }
+          ],
+          "completeness_risk": "Low: the complete overture is listed at approximately 12:45. The alternative symphony passages elsewhere in the collection are separate tracks.",
+          "spotify_queries": [
+            "Brahms Tragic Overture Chailly Gewandhaus",
+            "Chailly Brahms The Symphonies Decca 2013"
+          ],
+          "professional_sources": [
+            "MusicWeb International"
+          ]
+        },
+        {
+          "rank": 2,
+          "conductor": "Karel Ančerl",
+          "orchestra": "Czech Philharmonic Orchestra",
+          "soloists": [],
+          "label": "Supraphon",
+          "catalogue_no": "SU 3675-2 001",
+          "recorded": "October 1963",
+          "venue": "Dvořák Hall, Rudolfinum, Prague",
+          "release_title": "Ančerl Gold Edition 15: Brahms — Piano Concerto No. 1; Tragic Overture",
+          "why": "Christopher Howell's comparison finds an exceptional span of despair, tragedy and tenderness within Ančerl's firm structural control; Jonathan Woolf independently praises the overture's expressive phrasing. I place it above Blomstedt because that combination promises especially rewarding study of how the contrasting moods belong to one developing argument. The trade-off is its broader pacing and less immediate propulsion than either Leipzig account, although Howell specifically finds it intense rather than heavy.",
+          "sources": [
+            {
+              "title": "Brahms: Symphonies and orchestral works — Klemperer",
+              "url": "https://www.musicweb-international.com/classRev/2004/Mar04/Brahms_Klemperer.htm",
+              "publication": "MusicWeb International",
+              "critic": "Christopher Howell",
+              "kind": "review",
+              "judgement": "In a comparison with Klemperer, Boult and Kempe, favours Ančerl's wider emotional range and taut control despite his slower tempo."
+            },
+            {
+              "title": "Brahms: Piano Concerto No. 1; Tragic Overture — Ančerl Gold Edition 15",
+              "url": "https://musicweb-international.com/classRev/2004/Jan04/Brahmspc1_ancerl.htm",
+              "publication": "MusicWeb International",
+              "critic": "Jonathan Woolf",
+              "kind": "review",
+              "judgement": "Finds the overture expressive and warmly phrased, with substantially better recording quality than the coupled concerto."
+            },
+            {
+              "title": "Ančerl Gold Edition 15: Brahms",
+              "url": "https://www.supraphonline.cz/album/235-ancerl-gold-edition-15-brahms-koncert-pro-klavir-d-moll-trag?v=1",
+              "publication": "Supraphonline",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms Supraphon SU 3675-2, the performers and the complete overture's 14:09 timing."
+            }
+          ],
+          "completeness_risk": "Low: the complete overture is track 4, approximately 14:09. Erik Then-Bergh plays only in the coupled concerto.",
+          "spotify_queries": [
+            "Brahms Tragic Overture Ancerl Czech Philharmonic",
+            "Ancerl Gold Edition 15 Brahms"
+          ],
+          "professional_sources": [
+            "MusicWeb International"
+          ]
+        },
+        {
+          "rank": 3,
+          "conductor": "Herbert Blomstedt",
+          "orchestra": "Gewandhausorchester Leipzig",
+          "soloists": [],
+          "label": "Pentatone",
+          "catalogue_no": "PTC 5186 850",
+          "recorded": "2019; the album was recorded live in September and October",
+          "venue": "Gewandhaus, Leipzig",
+          "release_title": "Brahms: Symphony No. 1 & Tragic Overture",
+          "why": "John Quinn hears forceful drama, reflective passages and finely differentiated dynamics, while Simon Thompson finds an unusually athletic overture with sharply defined textures. Their accounts place it above Klemperer for your purposes: orchestral weight comes with natural recorded space, making colour and dynamic changes particularly inviting to follow. Its appeal is a richly integrated orchestral picture; I give Ančerl the edge for the more searching emotional contrasts described in Howell's comparison.",
+          "sources": [
+            {
+              "title": "Brahms: Symphony No. 1; Tragic Overture",
+              "url": "https://www.musicweb-international.com/classrev/2020/Nov/Brahms-sy1-PTC5186850.htm",
+              "publication": "MusicWeb International",
+              "critic": "John Quinn",
+              "kind": "review",
+              "judgement": "Praises the overture's expressive contrasts and the recording's successful balance of instrumental clarity, warmth and natural resonance."
+            },
+            {
+              "title": "Brahms: Symphony No. 1; Tragic Overture",
+              "url": "https://www.musicweb-international.com/classrev/2020/Oct/Brahms-sy1-PTC5186850.htm",
+              "publication": "MusicWeb International",
+              "critic": "Simon Thompson",
+              "kind": "review",
+              "judgement": "Finds the overture energetic and incisive, with outstanding recorded sound."
+            },
+            {
+              "title": "Brahms: Symphony No. 1; Tragic Overture",
+              "url": "https://www.classical-music.com/reviews/orchestral/brahms-symphony-no-1-tragic-overture",
+              "publication": "BBC Music Magazine",
+              "critic": "Misha Donat",
+              "kind": "review",
+              "judgement": "Praises the performances' warmth, attentive detail and control despite the music's darkness."
+            },
+            {
+              "title": "Brahms: Symphony No. 1 & Tragic Overture",
+              "url": "https://www.pentatonemusic.com/product/brahms-symphony-no-1-tragic-overture/",
+              "publication": "Pentatone",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the artists, catalogue number and full overture timing of 12:25."
+            }
+          ],
+          "completeness_risk": "Low: the complete overture occupies track 5, approximately 12:25; the recording is live.",
+          "spotify_queries": [
+            "Brahms Tragic Overture Blomstedt Gewandhaus",
+            "Blomstedt Brahms Symphony 1 Pentatone 2020"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "MusicWeb International"
+          ]
+        },
+        {
+          "rank": 4,
+          "conductor": "Otto Klemperer",
+          "orchestra": "Philharmonia Orchestra",
+          "soloists": [],
+          "label": "EMI Classics",
+          "catalogue_no": "5 62742 2",
+          "recorded": "1957-03-29",
+          "venue": "Kingsway Hall, London",
+          "release_title": "Brahms: Symphonies Nos. 1–4; Overtures; Haydn Variations; Alto Rhapsody",
+          "why": "Howell finds fierce muscular tension here, and Wilson prefers its tragic gravity to Chailly's lighter approach: this is a valuable choice for understanding how sharply articulated pressure can hold the overture together. I rank it below Blomstedt because its sonic limitations matter for following layered orchestral detail, rather than because its interpretation is too forceful. Martin Bookspan's broad comparative survey likewise admires the performance but finds its early stereo acoustics more cavernous than Giulini's.",
+          "sources": [
+            {
+              "title": "Brahms: Symphonies and orchestral works — Klemperer",
+              "url": "https://www.musicweb-international.com/classRev/2004/Mar04/Brahms_Klemperer.htm",
+              "publication": "MusicWeb International",
+              "critic": "Christopher Howell",
+              "kind": "review",
+              "judgement": "Praises the overture's concentrated intensity while preferring Ančerl's emotional breadth; supplies the recording date, venue and EMI catalogue number."
+            },
+            {
+              "title": "The Basic Repertoire 173: Brahms' Tragic Overture",
+              "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-HiFI-Stereo/70s/HiFi-Stereo-Review-1974-09.pdf",
+              "publication": "Stereo Review, September 1974, page 61",
+              "critic": "Martin Bookspan",
+              "kind": "comparative survey",
+              "judgement": "Surveys more than a dozen alternatives; admires Klemperer's power but criticises the cavernous early stereo sound, ultimately preferring Szell."
+            },
+            {
+              "title": "Download News 2013/16: The Art of Johannes Brahms",
+              "url": "https://www.musicweb-international.com/classrev/2013/Dec13/DL_News_2013_16.htm",
+              "publication": "MusicWeb International",
+              "critic": "Brian Wilson",
+              "kind": "review",
+              "judgement": "Prefers Klemperer to Chailly in this overture, valuing weight without ponderousness."
+            }
+          ],
+          "completeness_risk": "Low: the complete overture lasts approximately 12:32. Later EMI/Warner reissues may display slightly different timings.",
+          "spotify_queries": [
+            "Brahms Tragic Overture Klemperer Philharmonia",
+            "Klemperer Brahms Overtures 1957 EMI"
+          ],
+          "professional_sources": [
+            "MusicWeb International"
+          ]
+        }
+      ],
+      "leads": [],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Riccardo Chailly / Gewandhausorchester Leipzig / Decca",
+        "why": "Simon Thompson describes this overture as supple and threatening beneath its lighter texture: on that assessment, I favour it over Ančerl as the clearest starting point for tracing inner activity while feeling the argument move forward. Ančerl offers a broader emotional journey, but Chailly's combination of transparency and tension particularly suits repeated, attentive listening. The trade-off is tragic weight: Brian Wilson explicitly prefers Klemperer's more weighty interpretation.",
+        "sources": [
+          {
+            "title": "Brahms: The Symphonies and Orchestral Works",
+            "url": "https://www.musicweb-international.com/classrev/2014/Apr14/Brahms_sys_4785344.htm",
+            "publication": "MusicWeb International",
+            "critic": "Simon Thompson",
+            "kind": "review",
+            "judgement": "Praises the overture's light textures, flexibility and underlying menace, alongside the set's clear recorded sound."
+          },
+          {
+            "title": "Download News 2013/16: The Art of Johannes Brahms",
+            "url": "https://www.musicweb-international.com/classrev/2013/Dec13/DL_News_2013_16.htm",
+            "publication": "MusicWeb International",
+            "critic": "Brian Wilson",
+            "kind": "review",
+            "judgement": "Directly compares the overtures and prefers Klemperer's tragic weight to Chailly's sprightlier opening."
+          },
+          {
+            "title": "Brahms: The Symphonies — recording catalogue",
+            "url": "https://ci.nii.ac.jp/ncid/BB15614390?l=en",
+            "publication": "CiNii Books, National Institute of Informatics",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Transcribes booklet session information, venue, contents and catalogue number 478 5344."
+          },
+          {
+            "title": "Brahms: The Symphonies / Riccardo Chailly",
+            "url": "https://www.deccaclassics.com/en/catalogue/products/brahms-the-symphonies-riccardo-chailly-11682",
+            "publication": "Decca Classics",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms the artists, label, release title and October 2013 release."
+          }
+        ],
+        "accepted_under": "owner-standard-20261006",
+        "album": {
+          "id": "0D8FPBeT77NdsjiwuSd103",
+          "name": "Brahms: The Symphonies",
+          "release_date": "2013-01-01",
+          "artists": [
+            "Johannes Brahms",
+            "Gewandhausorchester",
+            "Riccardo Chailly"
+          ],
+          "url": "https://open.spotify.com/album/0D8FPBeT77NdsjiwuSd103"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:3OgpyrbLJ3eOvUiLQyvUKv",
+            "name": "Tragic Overture, Op. 81",
+            "disc": 3,
+            "track": 1,
+            "duration_ms": 765773,
+            "artists": [
+              "Johannes Brahms",
+              "Gewandhausorchester",
+              "Riccardo Chailly"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Allegro ma non troppo",
+            "tracks": [
+              [
+                3,
+                1
+              ]
+            ]
+          }
+        ],
+        "total_min": 12.8,
+        "match_reason": "The supplied listing matches the requested Chailly/Gewandhaus recording on Brahms: The Symphonies (2013). Disc 3, track 1, Tragic Overture, Op. 81 (12:45), contains the complete single-movement work.",
+        "warnings": [
+          "not shown in Spotify metadata: ['Gewandhausorchester Leipzig']"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "The supplied Spotify selection matches Chailly’s Leipzig Gewandhausorchester recording on Decca 478 5344: MusicWeb identifies those performers and catalogue number, while Universal’s official listing uses the shortened name Gewandhausorchester. Universal lists the complete Tragic Overture, Op. 81 as one 12:45 track, consistent with the supplied rounded duration of 12.8 minutes; the single selected track therefore covers the required continuous movement in order, with no evidence of an excerpt, cut or alternative version. Auckland Philharmonia’s official listing specifies no edition or cuts, so the live edition cannot be compared from that listing; this is not a conflict.",
+          "sources": [
+            {
+              "title": "Universal Music Italia — Brahms: The Symphonies",
+              "url": "https://www.universalmusic.it/musica-classica/album/brahms-the-symphonies_30784504546/"
+            },
+            {
+              "title": "MusicWeb International — Brahms: The Symphonies and Orchestral Works, Decca 478 5344",
+              "url": "https://www.musicweb-international.com/classrev/2014/Apr14/Brahms_sys_4785344.htm"
+            },
+            {
+              "title": "Auckland Philharmonia — Brahms 1",
+              "url": "https://aucklandphil.nz/concert/brahms-1/"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "lead",
+          "rank": 1,
+          "candidate": "Kirill Petrenko / Berliner Philharmoniker / Berliner Philharmoniker Recordings",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "unverified lead (Identity is verified. BBC Music Magazine's March 2026 work-specific praise was found reproduced by a retailer, but its original review page was not verified; therefore it is not counted as the required second publication here.): must be confirmed from a cited source"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "所选单曲与目标录音相符：Petrenko 指挥柏林爱乐，时长 13:31，与 BPHR250561 的序曲曲目一致；MusicWeb 原文确认录于 2024 年 2 月 14–16 日柏林爱乐厅现场。完整序曲收在一个连续音轨内，所给 13.5 分钟是其约数，评论亦明确描述开头、慢速中段及回归结尾，没有缺段或顺序问题的证据。音乐会页面未指定特殊版本，现有资料支持其符合所要求的标准管弦乐版本。BBC Music Magazine 的评价仍仅核实到零售商转载，但已打开的 MusicWeb 原评提供了独立、针对本序曲的评价。",
+            "sources": [
+              {
+                "title": "Spotify — Tragic Overture in D Minor, Op. 81",
+                "url": "https://open.spotify.com/track/4l8An1QwOGgEWoT1nKQ0hz"
+              },
+              {
+                "title": "Presto Music — Brahms: Symphony No. 1, BPHR250561，含曲目时长",
+                "url": "https://www.prestomusic.com/classical/products/9828297--brahms-symphony-no-1-in-c-minor-op-68"
+              },
+              {
+                "title": "MusicWeb International — Brahms: Symphony 1，John Quinn 原评",
+                "url": "https://musicwebinternational.com/2025/12/brahms-symphony-no-1-tragic-overture-berliner-philharmoniker/"
+              },
+              {
+                "title": "Auckland Philharmonia — Brahms 1",
+                "url": "https://aucklandphil.nz/concert/brahms-1/"
+              }
+            ]
+          },
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-10-15T12:24:05+00:00",
+      "recompare": {
+        "standard": "owner-standard-20261006",
+        "at": "2026-10-21T04:41:31+00:00",
+        "previous": {
+          "recording": "Kirill Petrenko / Berliner Philharmoniker / Berliner Philharmoniker Recordings",
+          "album": "5oPVyk009QQw7ZCUn9Qa9z",
+          "why": "A particularly promising high-tension alternative: Paget praises urgency and a coherent dramatic arc. I have not auditioned it completely, and leave it unranked because the second work-specific professional judgement was located only as a reproduced review excerpt."
+        },
+        "attempts": [
+          {
+            "rank": 1,
+            "candidate": "Riccardo Chailly / Gewandhausorchester Leipzig / Decca",
+            "status": "pass",
+            "failures": [],
+            "warnings": [
+              "not shown in Spotify metadata: ['Gewandhausorchester Leipzig']"
+            ]
+          }
+        ],
+        "outcome": "replaced"
+      }
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Johannes Brahms",
+        "work": "Variations on a Theme by Joseph Haydn in B-flat major, Op. 56a",
+        "version": "Complete orchestral version, provisionally identified from the orchestral concert context.",
+        "movements": [
+          "Thema: Chorale St. Antoni",
+          "Variation I: Poco più animato",
+          "Variation II: Più vivace",
+          "Variation III: Con moto",
+          "Variation IV: Andante con moto",
+          "Variation V: Vivace",
+          "Variation VI: Vivace",
+          "Variation VII: Grazioso",
+          "Variation VIII: Presto non troppo",
+          "Finale: Andante"
+        ],
+        "typical_duration_min": [
+          16,
+          21
+        ],
+        "version_notes": "The concert page does not explicitly specify instrumentation, so Op. 56a is a well-supported inference rather than a confirmed edition statement. Brahms also composed the two-piano version, Op. 56b, which is a distinct version. A complete orchestral performance contains the theme, eight variations and finale; track divisions and observance of internal repeats can affect apparent duration.",
+        "source_urls": [
+          "https://aucklandphil.nz/concert/brahms-1/",
+          "https://www.breitkopf.com/work/1322/variationen-ueber-ein-thema-von-joseph-haydn-b-dur-op.-56a"
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Pierre Monteux",
+          "orchestra": "London Symphony Orchestra",
+          "soloists": [],
+          "label": "Decca Eloquence",
+          "catalogue_no": "4808913",
+          "recorded": "1958-12-08至1958-12-09",
+          "venue": "Kingsway Hall, London",
+          "release_title": "Brahms: Symphony No. 2; Haydn Variations",
+          "why": "综合乐评，我把蒙特排在沙伊之前，重在自然流动、鲜明性格与整体方向之间的平衡：Greenhalgh 与巴比罗利逐段比较，特别肯定其第四变奏的旋律走向及第七变奏舒展而不松懈的处理。评论描述的低音大管存在感、变奏间的明暗转换，以及终曲在弦乐低音之上的展开，很适合你从感受气氛逐渐听懂结构。代价是轻微底噪，而且同一评论认为终曲收束仍略显紧张，巴比罗利在这里更有从容满足感。",
+          "sources": [
+            {
+              "title": "Haydn Symphonies; Brahms Haydn Variations — Monteux",
+              "url": "https://www.musicweb-international.com/classrev/2007/may07/Haydn_Monteux_ArkivCD_lon452893.htm",
+              "publication": "MusicWeb International",
+              "critic": "Michael Greenhalgh",
+              "kind": "review",
+              "judgement": "与巴比罗利比较，赞赏蒙特的推进、旋律形状和性格变化；同时指出终曲稍欠从容，录音仍鲜活而有轻微底噪。"
+            },
+            {
+              "title": "Brahms: Symphony No. 2; Haydn Variations",
+              "url": "https://www.eloquenceclassics.com/releases-archive/brahms-symphony-no-2-variations-on-a-theme-by-haydn/",
+              "publication": "Decca Eloquence",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认目录号、伦敦交响乐团及1958年12月8—9日 Kingsway Hall 录音资料。"
+            }
+          ],
+          "completeness_risk": "低：评论逐节覆盖主题、八个变奏和终曲，所评发行约17:00；不要把同张唱片中维也纳爱乐演奏的第二交响曲误认作本曲的乐团。",
+          "spotify_queries": [
+            "Brahms Haydn Variations Monteux London Symphony",
+            "Monteux Brahms 4808913"
+          ],
+          "professional_sources": [
+            "MusicWeb International"
+          ]
+        },
+        {
+          "rank": 2,
+          "conductor": "Riccardo Chailly",
+          "orchestra": "Gewandhausorchester Leipzig",
+          "soloists": [],
+          "label": "Decca",
+          "catalogue_no": "4785344",
+          "recorded": "2013；本曲所属录音场次为3月8—9日及5月9—10日",
+          "venue": "Gewandhaus, Leipzig",
+          "release_title": "Brahms: The Symphonies — Orchestral Works",
+          "why": "我把沙伊排在塞尔之前，是因为它兼有内声部的显露、较丰富的音色和大胆的速度对照；Thompson 尤其赞赏第一变奏的活力，以及第六变奏的迅捷与第七变奏的舒展相互映照。对你而言，这有助于把每段的节奏性格和情绪转折听成鲜明的变化，而不是一串相似的旋律装饰。取舍在整体连贯感：Hi-Fi News 的评论虽然承认内声部突出，却认为本曲有时像被放大观看的马赛克碎片，因此没有越过蒙特排到第一。",
+          "sources": [
+            {
+              "title": "Brahms: The Symphonies and Orchestral Works — Chailly",
+              "url": "https://musicweb-international.com/classrev/2014/Apr14/Brahms_sys_4785344.htm",
+              "publication": "MusicWeb International",
+              "critic": "Simon Thompson",
+              "kind": "review",
+              "judgement": "称本曲生动可喜，特别赞赏第一变奏的劲头，以及快速变奏与舒展的第七变奏之间的呼吸。"
+            },
+            {
+              "title": "Classical album reviews, April 2014",
+              "url": "https://longkft.hu/audioblog/wp-content/uploads/2020/04/Hi-Fi-News-Record-Review-2014-04.pdf",
+              "publication": "Hi-Fi News & Record Review",
+              "critic": "C. B.",
+              "kind": "review",
+              "judgement": "认为内声部鲜明，但《海顿变奏曲》尤其呈现局部过度突出、整体趋于碎片化的问题。"
+            },
+            {
+              "title": "Brahms: The Symphonies — Decca catalogue",
+              "url": "https://www.deccaclassics.com/en/catalogue/products/brahms-the-symphonies-riccardo-chailly-11682",
+              "publication": "Decca Classics",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认沙伊、莱比锡布商大厦管弦乐团及2013年发行。"
+            },
+            {
+              "title": "The Symphonies — library catalogue and recording credits",
+              "url": "https://ci.nii.ac.jp/ncid/BB15614390.amp",
+              "publication": "CiNii Books",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "列出 Gewandhaus 录音地点及本曲所在第三碟曲目的2013年录音场次。"
+            }
+          ],
+          "completeness_risk": "低：完整 Op.56a，约16:46；套装另附的交响曲早期版本片段不属于本曲。",
+          "spotify_queries": [
+            "Brahms Haydn Variations Chailly Gewandhaus",
+            "Chailly Brahms Symphonies 2013"
+          ],
+          "professional_sources": [
+            "MusicWeb International"
+          ]
+        },
+        {
+          "rank": 3,
+          "conductor": "George Szell",
+          "orchestra": "The Cleveland Orchestra",
+          "soloists": [],
+          "label": "Sony Classical",
+          "catalogue_no": "82876 78764 2",
+          "recorded": "1964-10-24",
+          "venue": "Severance Hall, Cleveland",
+          "release_title": "Brahms: Symphony No. 1; Haydn Variations; Hungarian Dances",
+          "why": "我把塞尔排在阿尔索普之前，主要看重节奏轮廓与乐句组织：Classical Net 的评论认为，这个版本通过整齐而有弹性的发音、细致的力度及优雅分句，让主题在变奏中重新出现时格外鲜明。它也明确认为快速变奏充满火花，因此这种清晰并不等于情绪保守，适合你反复辨认节奏怎样制造力量。分歧值得保留：Dunsmore 虽赞叹演奏，却觉得解释稍显平实，并指出声音偶有锋利感，所以它不是温暖、宽广一路的首选。",
+          "sources": [
+            {
+              "title": "Brahms: Symphony No. 1, Haydn Variations, Hungarian Dances — Szell",
+              "url": "https://www.classical.net/music/recs/reviews/s/sny78764a.php",
+              "publication": "Classical Net",
+              "critic": null,
+              "kind": "review",
+              "judgement": "赞赏本曲紧凑而细腻的分句、力度控制与节奏活力，认为其清晰和克制之中仍有强烈生命力。"
+            },
+            {
+              "title": "Brahms: Symphony No. 1 — Sony Great Performances 82876787642",
+              "url": "https://www.musicweb-international.com/classrev/2006/Sept06/Brahms1_Szell_82876787642.htm",
+              "publication": "MusicWeb International",
+              "critic": "David R. Dunsmore",
+              "kind": "review",
+              "judgement": "认可《海顿变奏曲》的出色演奏，但觉得略显平实，更偏爱卡拉扬、富特文格勒和瓦尔特；同时确认本曲录音日期与地点。"
+            }
+          ],
+          "completeness_risk": "低：本曲约17:03，所选发行将全曲合为一轨，不能据轨数判作节选；同碟匈牙利舞曲由奥曼迪与费城管弦乐团演奏。",
+          "spotify_queries": [
+            "Brahms Haydn Variations Szell Cleveland",
+            "Szell Brahms Great Performances 78764"
+          ],
+          "professional_sources": [
+            "MusicWeb International"
+          ]
+        },
+        {
+          "rank": 4,
+          "conductor": "Marin Alsop",
+          "orchestra": "London Philharmonic Orchestra",
+          "soloists": [],
+          "label": "Naxos",
+          "catalogue_no": "8.557430",
+          "recorded": "2006-04-22至2006-04-23",
+          "venue": "The Colosseum, Town Hall, Watford",
+          "release_title": "Brahms: Symphony No. 3; Haydn Variations",
+          "why": "阿尔索普排在富特文格勒之前，是把慢变奏的情感深度、终曲的累积与较容易辨认的立体声层次合在一起考虑：BBC Music Magazine 特别赞赏第七变奏的深沉，以及终曲高贵的高潮。它适合你追踪舒展的舞曲如何改变全曲重心，再听终曲把前面的变化收拢；Classical Net 也肯定本曲演奏及录音。相对塞尔，选择它更多是为了宽阔的呼吸与抒情重量，代价是较少那种锐利、绷紧的节奏冲击。",
+          "sources": [
+            {
+              "title": "Brahms: Symphony No. 3; Haydn Variations",
+              "url": "https://www.classical-music.com/miscellaneous/brahms-symphony-no-3-haydn-variations",
+              "publication": "BBC Music Magazine",
+              "critic": null,
+              "kind": "review",
+              "judgement": "将本曲列为当时优秀版本之一，特别肯定第七变奏的深度与终曲高潮的高贵感。"
+            },
+            {
+              "title": "Brahms: Symphony No. 3, Haydn Variations — Alsop",
+              "url": "https://www.classical.net/music/recs/reviews/n/nxs57430a.php",
+              "publication": "Classical Net",
+              "critic": "Robert Cummings",
+              "kind": "review",
+              "judgement": "认为《海顿变奏曲》演奏出色，并肯定两部作品的录音效果。"
+            },
+            {
+              "title": "Naxos 8.557430 official booklet",
+              "url": "https://cdn.naxosmusiclibrary.com/sharedfiles/booklets/NAC/booklet-8.557430.pdf",
+              "publication": "Naxos",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认本曲为 Op.56a、十个分轨、总长19:23，并列明2006年沃特福德录音资料。"
+            }
+          ],
+          "completeness_risk": "低：官方册页完整列出主题、八个变奏与终曲，共19:23；不要把同碟第三交响曲的2005年 Blackheath 场次套用于本曲。",
+          "spotify_queries": [
+            "Brahms Haydn Variations Alsop London Philharmonic",
+            "Alsop Brahms 8.557430"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ]
+        },
+        {
+          "rank": 5,
+          "conductor": "Wilhelm Furtwängler",
+          "orchestra": "Wiener Philharmoniker",
+          "soloists": [],
+          "label": "Pristine Classical",
+          "catalogue_no": "PASC340",
+          "recorded": "1952-01-27，现场",
+          "venue": "Großer Musikvereinssaal, Vienna",
+          "release_title": "Furtwängler conducts Brahms: Symphony No. 1, Haydn Variations, 3 Hungarian Dances",
+          "why": "这是前四版之外最值得保留的强烈个性读法：Moore 比较1943年与1952年版本时，赞赏后者的分量、亲切感和终曲庄严气度，后来与1951年汉堡版比较，又略偏爱维也纳版更强的紧迫感与宏伟感。这样的处理适合你反复体会慢变奏如何增加情感重量，以及终曲的满足感怎样由此前的积累产生，而不只是追求即时刺激。它列第五主要因为同一评论也承认步伐偶显沉重、音响略厚，对辨认密集声部及细微色彩而言，前面的版本更适合作为日常主听。",
+          "sources": [
+            {
+              "title": "Furtwängler conducts Brahms — Pristine PASC340, 341, 342, 344",
+              "url": "https://www.musicweb-international.com/classrev/2012/Sept12/Brahms_Furtwangler_PASC340.htm",
+              "publication": "MusicWeb International",
+              "critic": "Ralph Moore",
+              "kind": "review",
+              "judgement": "比较1943年及1952年录音，偏爱后者较好的声音和庄严气度，但指出它更沉重、偶显迟滞，音响略厚。"
+            },
+            {
+              "title": "Brahms: Haydn Variations; Symphony No. 1 — PASC563",
+              "url": "https://musicweb-international.com/classrev/2019/Jul/Brahms_Furtwangler_PASC563.html",
+              "publication": "MusicWeb International",
+              "critic": "Ralph Moore",
+              "kind": "review",
+              "judgement": "直接比较1951年汉堡版与1952年维也纳版，略偏爱维也纳版《海顿变奏曲》的紧迫感与宏伟感。"
+            },
+            {
+              "title": "Furtwängler: Brahms Symphony No. 1 and Haydn Variations — PASC340",
+              "url": "https://www.pristineclassical.com/products/pasc340",
+              "publication": "Pristine Classical",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认1952年1月27日维也纳现场、乐团、场地及全曲十段分轨；本发行采用 XR Ambient Stereo 处理。"
+            }
+          ],
+          "completeness_risk": "低：官方逐段列齐主题、八个变奏与终曲，合计约20:45；原始录音为单声道，Ambient Stereo 是后期处理，不是原生立体声。",
+          "spotify_queries": [
+            "Brahms Haydn Variations Furtwangler Vienna 1952",
+            "Furtwangler Brahms PASC340"
+          ],
+          "professional_sources": [
+            "MusicWeb International"
+          ]
+        }
+      ],
+      "leads": [],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Pierre Monteux / London Symphony Orchestra / Decca Eloquence",
+        "why": "综合乐评，我把蒙特排在沙伊之前，重在自然流动、鲜明性格与整体方向之间的平衡：Greenhalgh 与巴比罗利逐段比较，特别肯定其第四变奏的旋律走向及第七变奏舒展而不松懈的处理。评论描述的低音大管存在感、变奏间的明暗转换，以及终曲在弦乐低音之上的展开，很适合你从感受气氛逐渐听懂结构。代价是轻微底噪，而且同一评论认为终曲收束仍略显紧张，巴比罗利在这里更有从容满足感。",
+        "sources": [
+          {
+            "title": "Haydn Symphonies; Brahms Haydn Variations — Monteux",
+            "url": "https://www.musicweb-international.com/classrev/2007/may07/Haydn_Monteux_ArkivCD_lon452893.htm",
+            "publication": "MusicWeb International",
+            "critic": "Michael Greenhalgh",
+            "kind": "review",
+            "judgement": "与巴比罗利比较，赞赏蒙特的推进、旋律形状和性格变化；同时指出终曲稍欠从容，录音仍鲜活而有轻微底噪。"
+          },
+          {
+            "title": "Brahms: Symphony No. 2; Haydn Variations",
+            "url": "https://www.eloquenceclassics.com/releases-archive/brahms-symphony-no-2-variations-on-a-theme-by-haydn/",
+            "publication": "Decca Eloquence",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "确认目录号、伦敦交响乐团及1958年12月8—9日 Kingsway Hall 录音资料。"
+          }
+        ],
+        "accepted_under": "owner-standard-20261006",
+        "album": {
+          "id": "0gcpk4lolHySTX9QZ672Yw",
+          "name": "Brahms: Symphony No. 2; Variations On A Theme By Haydn",
+          "release_date": "2015-07-17",
+          "artists": [
+            "Johannes Brahms",
+            "Pierre Monteux",
+            "Wiener Philharmoniker",
+            "London Symphony Orchestra"
+          ],
+          "url": "https://open.spotify.com/album/0gcpk4lolHySTX9QZ672Yw"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:73B8wXIIN5uBb8Fiole04j",
+            "name": "Variations on a Theme by Haydn, Op. 56a",
+            "disc": 1,
+            "track": 5,
+            "duration_ms": 1020746,
+            "artists": [
+              "Johannes Brahms",
+              "London Symphony Orchestra",
+              "Pierre Monteux"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Thema: Chorale St. Antoni",
+            "tracks": [
+              [
+                1,
+                5
+              ]
+            ]
+          },
+          {
+            "section": "Variation I: Poco più animato",
+            "tracks": [
+              [
+                1,
+                5
+              ]
+            ]
+          },
+          {
+            "section": "Variation II: Più vivace",
+            "tracks": [
+              [
+                1,
+                5
+              ]
+            ]
+          },
+          {
+            "section": "Variation III: Con moto",
+            "tracks": [
+              [
+                1,
+                5
+              ]
+            ]
+          },
+          {
+            "section": "Variation IV: Andante con moto",
+            "tracks": [
+              [
+                1,
+                5
+              ]
+            ]
+          },
+          {
+            "section": "Variation V: Vivace",
+            "tracks": [
+              [
+                1,
+                5
+              ]
+            ]
+          },
+          {
+            "section": "Variation VI: Vivace",
+            "tracks": [
+              [
+                1,
+                5
+              ]
+            ]
+          },
+          {
+            "section": "Variation VII: Grazioso",
+            "tracks": [
+              [
+                1,
+                5
+              ]
+            ]
+          },
+          {
+            "section": "Variation VIII: Presto non troppo",
+            "tracks": [
+              [
+                1,
+                5
+              ]
+            ]
+          },
+          {
+            "section": "Finale: Andante",
+            "tracks": [
+              [
+                1,
+                5
+              ]
+            ]
+          }
+        ],
+        "total_min": 17.0,
+        "match_reason": "专辑标题与指定的 Decca Eloquence 4808913 发行相符；第5轨明确列出蒙特与伦敦交响乐团，Op. 56a 全曲合为一轨，时长17:00，涵盖主题、八个变奏和终曲。维也纳爱乐仅演奏同专辑的第二交响曲，已排除。2015-07-17为发行日期，不是录音日期。",
+        "warnings": [
+          "coverage map does not account for each selected track exactly once"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "The supplied Spotify release and selected 17:00 track match Eloquence 4808913: Pierre Monteux conducting the London Symphony Orchestra, recorded at Kingsway Hall on 8–9 December 1958, as confirmed by the label. MusicWeb identifies this recording as orchestral Op. 56a and documents the complete sequence: theme, variations I–VIII beginning at 1:54, 3:10, 4:11, 5:48, 7:55, 8:50, 9:56 and 12:24, then finale at 13:27. Thus selected track 5 covers all ten required sections in order within one continuous track; the coverage-map warning does not indicate missing music. The live edition cannot be compared from the official concert listing, which specifies neither instrumentation nor edition; that uncertainty is not a conflict.",
+          "sources": [
+            {
+              "title": "Eloquence Classics — Brahms: Symphony No. 2; Haydn Variations",
+              "url": "https://www.eloquenceclassics.com/releases-archive/brahms-symphony-no-2-variations-on-a-theme-by-haydn/"
+            },
+            {
+              "title": "MusicWeb International — Monteux: Haydn Symphonies; Brahms Haydn Variations",
+              "url": "https://www.musicweb-international.com/classrev/2007/may07/Haydn_Monteux_ArkivCD_lon452893.htm"
+            },
+            {
+              "title": "Auckland Philharmonia — Brahms 1",
+              "url": "https://aucklandphil.nz/concert/brahms-1/"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "lead",
+          "rank": 1,
+          "candidate": "Riccardo Chailly / Gewandhausorchester Leipzig / Decca",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "not shown in Spotify metadata: ['Gewandhausorchester Leipzig']",
+            "unverified lead (Identity and completeness are verified. A second independent professional assessment specifically judging these Variations was not verified; general praise of the symphonies is not counted.): must be confirmed from a cited source"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "The supplied Spotify selection matches Chailly’s Decca recording with Gewandhausorchester Leipzig: Presto explicitly identifies these performers, the Gewandhaus venue and the recording date of 8 March 2013, resolving the shortened orchestra name. All ten selected sections match its complete orchestral Op. 56a track list in order, with individual timings consistent with the supplied rounded durations and a published total of 16:42. This matches the provisionally specified concert version, although Auckland Philharmonia’s programme does not explicitly state instrumentation or opus suffix. A second work-specific assessment is now verified: Simon Thompson’s MusicWeb review praises these Variations and discusses the contrasting tempos of variations VI and VII.",
+            "sources": [
+              {
+                "title": "Brahms: The Symphonies — Decca 4787471, complete track list and recording metadata",
+                "url": "https://www.prestomusic.com/classical/products/8042086--brahms-the-symphonies"
+              },
+              {
+                "title": "Brahms: The Symphonies / Riccardo Chailly — official Decca catalogue",
+                "url": "https://www.deutschegrammophon.com/en/catalogue/products/brahms-the-symphonies-riccardo-chailly-11682"
+              },
+              {
+                "title": "Brahms 1 — Auckland Philharmonia",
+                "url": "https://aucklandphil.nz/concert/brahms-1/"
+              },
+              {
+                "title": "Brahms Symphonies and Orchestral Works — Simon Thompson, MusicWeb International",
+                "url": "https://www.musicweb-international.com/classrev/2014/Apr14/Brahms_sys_4785344.htm"
+              }
+            ]
+          },
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-10-15T12:26:16+00:00",
+      "recompare": {
+        "standard": "owner-standard-20261006",
+        "at": "2026-10-21T04:48:07+00:00",
+        "previous": {
+          "recording": "Riccardo Chailly / Gewandhausorchester Leipzig / Decca",
+          "album": "0D8FPBeT77NdsjiwuSd103",
+          "why": "Rickson explicitly welcomes the colourful orchestral couplings, including these Variations, making this a promising companion to the ranked symphony recording. I have not auditioned it completely and do not transfer the symphony cycle's awards into a second work-specific endorsement of the Variations."
+        },
+        "attempts": [
+          {
+            "rank": 1,
+            "candidate": "Pierre Monteux / London Symphony Orchestra / Decca Eloquence",
+            "status": "pass",
+            "failures": [],
+            "warnings": [
+              "coverage map does not account for each selected track exactly once"
+            ]
+          }
+        ],
+        "outcome": "replaced"
+      }
+    },
+    {
+      "order": 3,
+      "spec": {
+        "composer": "Johannes Brahms",
+        "work": "Symphony No. 1 in C minor, Op. 68",
+        "version": "Complete orchestral symphony; standard published version incorporating Brahms's 1877 revision of the slow movement presumed.",
+        "movements": [
+          "Un poco sostenuto – Allegro",
+          "Andante sostenuto",
+          "Un poco allegretto e grazioso",
+          "Adagio – Più andante – Allegro non troppo, ma con brio"
+        ],
+        "typical_duration_min": [
+          40,
+          52
+        ],
+        "version_notes": "The concert page specifies neither edition nor repeat policy. Taking the first movement's exposition repeat adds roughly two to three minutes, depending on tempo; its omission does not establish that other music has been cut. The original 1876 slow movement differs structurally from the published revision: recordings by Mackerras and Chailly include reconstructions separately, which should not be added to the normal four-movement listening sequence.",
+        "source_urls": [
+          "https://aucklandphil.nz/concert/brahms-1/",
+          "https://www.henle.de/media/97/5d/49/1690899702/9851-1690899702-sync.pdf"
+        ]
+      },
+      "candidates": [
+        {
+          "conductor": "Riccardo Chailly",
+          "orchestra": "Gewandhausorchester Leipzig",
+          "soloists": [],
+          "label": "Decca",
+          "catalogue_no": "478 7471; originally 478 5344",
+          "recorded": "2012",
+          "venue": "Gewandhaus, Leipzig",
+          "release_title": "Brahms: The Symphonies; Orchestral Works",
+          "why": "MacDonald and Rickson independently emphasise purposeful momentum and sustained architecture, giving this a narrow advantage over Fischer as the principal recording for repeated study. Their descriptions suggest a compelling connection between the opening conflict, the lyrical inner movements and the finale's chorale and release; the trade-off is less overt expressive inflection than Fischer offers. This ordering is my inference from professional criticism, not a complete audition of my own.",
+          "sources": [
+            {
+              "title": "Brahms: The Symphonies",
+              "url": "https://www.classical-music.com/reviews/orchestral/brahms-symphonies-orchestral-dec-13",
+              "publication": "BBC Music Magazine",
+              "critic": "Calum MacDonald",
+              "kind": "review",
+              "judgement": "Praises dramatic, rhythmically alert readings with firm architecture, singling out the First's poetic finale and trombone chorale."
+            },
+            {
+              "title": "Classical CDs Weekly: Brahms, Janáček, John Harle",
+              "url": "https://theartsdesk.com/classical-music/classical-cds-weekly-brahms-janacek-john-harle",
+              "publication": "The Arts Desk",
+              "critic": "Graham Rickson",
+              "kind": "review",
+              "judgement": "Praises uninterrupted flow, unforced swift tempos, the First's propulsive Allegro and radiant slow-movement strings."
+            },
+            {
+              "title": "Chailly's Brahms Redux: Luminous Via Blu-ray Audio",
+              "url": "https://classicalvoiceamerica.org/2015/01/07/chaillys-brahms-redux-luminous-via-blu-ray-audio/",
+              "publication": "Classical Voice North America",
+              "critic": "Lawrence B. Johnson",
+              "kind": "review",
+              "judgement": "Praises narrative turning points and restraint in building the First's finale; assesses the same performances in Blu-ray mastering."
+            },
+            {
+              "title": "Brahms: The Symphonies",
+              "url": "https://www.prestomusic.com/classical/products/8042086--brahms-the-symphonies",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms catalogue number, 2012 Leipzig recording and the four-movement 43:51 symphony."
+            },
+            {
+              "title": "Brahms: The Symphonies / Riccardo Chailly",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/brahms-the-symphonies-riccardo-chailly-11682",
+              "publication": "Universal Music / Decca",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the Decca release and performers."
+            }
+          ],
+          "completeness_risk": "Low, provided the normal four movements are selected. The separate bonus reconstruction of the original Andante is an alternative, not a fifth movement; the first-movement exposition repeat is observed.",
+          "spotify_queries": [
+            "Brahms Symphony 1 Chailly Gewandhaus 2013",
+            "Brahms The Symphonies Chailly Leipzig"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Arts Desk"
+          ]
+        },
+        {
+          "conductor": "Yannick Nézet-Séguin",
+          "orchestra": "Chamber Orchestra of Europe",
+          "soloists": [],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "486 6000",
+          "recorded": "July 2022, live",
+          "venue": "Festspielhaus, Baden-Baden",
+          "release_title": "Johannes Brahms: The Symphonies",
+          "why": "Katy Hamilton's comparative-survey choice gives this substantial standing, and Clements endorses its clarity and power. I retain it below Fischer because Friédérich's objections to fragmented phrasing and exaggerated local contrasts directly challenge the listener's aim of understanding continuous structural development, making it a valuable but more contested alternative. That weighting synthesises conflicting criticism; I have not auditioned the entire recording.",
+          "sources": [
+            {
+              "title": "Building a Library: Brahms Symphony No. 1, 5 October 2024",
+              "url": "https://www.bbc.co.uk/programmes/m0023dzg",
+              "publication": "BBC Radio 3 Record Review",
+              "critic": "Katy Hamilton",
+              "kind": "comparative survey",
+              "judgement": "Selected this recording after surveying alternatives."
+            },
+            {
+              "title": "Brahms: The Symphonies",
+              "url": "https://www.theguardian.com/music/article/2024/jul/11/brahms-the-symphonies-album-review-chamber-orchestra-of-europe-nezet-seguin",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "Praises clarity, agility and retained symphonic power."
+            },
+            {
+              "title": "Les symphonies de Brahms selon Nézet-Séguin: un éparpillement sonore façon puzzle",
+              "url": "https://www.resmusica.com/2024/11/08/les-symphonies-de-brahms-selon-nezet-seguin-un-eparpillement-sonore-facon-puzzle-deutsche-grammophon/",
+              "publication": "ResMusica",
+              "critic": "Stéphane Friédérich",
+              "kind": "review",
+              "judgement": "Strongly dissents, hearing excessive speed, fractured phrasing and local effects that undermine the First's coherence."
+            },
+            {
+              "title": "Brahms: The Symphonies / Yannick Nézet-Séguin",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/brahms-the-symphonies-yannick-nezet-seguin-13508",
+              "publication": "Deutsche Grammophon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the 2024 release and Baden-Baden recording project."
+            },
+            {
+              "title": "Johannes Brahms: The Symphonies",
+              "url": "https://www.prestomusic.com/classical/products/9637072--brahms-symphonies",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms catalogue 4866000, July 2022 recording of the First, venue and complete four-movement tracklist."
+            }
+          ],
+          "completeness_risk": "Low. All four movements are present, approximately 44:34; the first-movement exposition repeat is included.",
+          "spotify_queries": [
+            "Brahms Symphony 1 Nezet Seguin Chamber Orchestra Europe",
+            "Johannes Brahms The Symphonies Nezet Seguin 2024"
+          ],
+          "professional_sources": [
+            "BBC Radio 3",
+            "The Guardian"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Iván Fischer",
+          "orchestra": "Budapest Festival Orchestra",
+          "soloists": [],
+          "label": "Channel Classics",
+          "catalogue_no": "CCS SA 28309",
+          "recorded": "January 2009",
+          "venue": "Palace of Arts, Budapest",
+          "release_title": "Brahms: Symphony No. 1; Variations on a Theme by Haydn",
+          "why": "Levi and Picard agree on expressive involvement, while Levi also supplies concrete evidence of flexible phrasing, transparent textures and a convincingly paced finale; that combination places Fischer ahead of the more disputed Nézet-Séguin. His account should help connect the consoling second subject and intimate inner movements with the finale's movement from despair to affirmation, although the prominent portamento makes this a more strongly inflected alternative to Chailly. These are conclusions drawn from the critics, not from my own complete audition.",
+          "sources": [
+            {
+              "title": "Brahms: Hungarian Dance",
+              "url": "https://www.classical-music.com/reviews/orchestral/brahms-hungarian-dance",
+              "publication": "BBC Music Magazine",
+              "critic": "Erik Levi",
+              "kind": "review",
+              "judgement": "Praises urgent but flexible phrasing, sensitive inner movements and the finale's carefully paced emotional transformation."
+            },
+            {
+              "title": "Brahms, Symphony No. 1/Variations",
+              "url": "https://www.independent.co.uk/arts-entertainment/classical/reviews/album-brahms-symphony-no-1-variations-channel-classics-1805039.html",
+              "publication": "The Independent",
+              "critic": "Anna Picard",
+              "kind": "review",
+              "judgement": "Praises the symphony's emotional intensity."
+            },
+            {
+              "title": "Channel Classics Brahms box: original CCS SA 28309 booklet",
+              "url": "https://media.nativedsd.com/storage/nativedsd.com/wp-content/uploads/2021/06/09115122/7221_Brahmsbox_booklet_pages.pdf#page=16",
+              "publication": "Channel Classics",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the original release, performers, January 2009 sessions and Palace of Arts venue."
+            }
+          ],
+          "completeness_risk": "Low. Select the four Symphony No. 1 movements rather than the complete mixed programme containing the Hungarian Dance and Haydn Variations.",
+          "spotify_queries": [
+            "Brahms Symphony 1 Ivan Fischer Budapest 2009",
+            "Brahms Fischer Channel Classics 28309"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Riccardo Chailly / Gewandhausorchester Leipzig / Decca",
+        "why": "MacDonald and Rickson independently emphasise purposeful momentum and sustained architecture, giving this a narrow advantage over Fischer as the principal recording for repeated study. Their descriptions suggest a compelling connection between the opening conflict, the lyrical inner movements and the finale's chorale and release; the trade-off is less overt expressive inflection than Fischer offers. This ordering is my inference from professional criticism, not a complete audition of my own.",
+        "sources": [
+          {
+            "title": "Brahms: The Symphonies",
+            "url": "https://www.classical-music.com/reviews/orchestral/brahms-symphonies-orchestral-dec-13",
+            "publication": "BBC Music Magazine",
+            "critic": "Calum MacDonald",
+            "kind": "review",
+            "judgement": "Praises dramatic, rhythmically alert readings with firm architecture, singling out the First's poetic finale and trombone chorale."
+          },
+          {
+            "title": "Classical CDs Weekly: Brahms, Janáček, John Harle",
+            "url": "https://theartsdesk.com/classical-music/classical-cds-weekly-brahms-janacek-john-harle",
+            "publication": "The Arts Desk",
+            "critic": "Graham Rickson",
+            "kind": "review",
+            "judgement": "Praises uninterrupted flow, unforced swift tempos, the First's propulsive Allegro and radiant slow-movement strings."
+          },
+          {
+            "title": "Chailly's Brahms Redux: Luminous Via Blu-ray Audio",
+            "url": "https://classicalvoiceamerica.org/2015/01/07/chaillys-brahms-redux-luminous-via-blu-ray-audio/",
+            "publication": "Classical Voice North America",
+            "critic": "Lawrence B. Johnson",
+            "kind": "review",
+            "judgement": "Praises narrative turning points and restraint in building the First's finale; assesses the same performances in Blu-ray mastering."
+          },
+          {
+            "title": "Brahms: The Symphonies",
+            "url": "https://www.prestomusic.com/classical/products/8042086--brahms-the-symphonies",
+            "publication": "Presto Music",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms catalogue number, 2012 Leipzig recording and the four-movement 43:51 symphony."
+          },
+          {
+            "title": "Brahms: The Symphonies / Riccardo Chailly",
+            "url": "https://www.deutschegrammophon.com/en/catalogue/products/brahms-the-symphonies-riccardo-chailly-11682",
+            "publication": "Universal Music / Decca",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms the Decca release and performers."
+          }
+        ],
+        "album": {
+          "id": "0D8FPBeT77NdsjiwuSd103",
+          "name": "Brahms: The Symphonies",
+          "release_date": "2013-01-01",
+          "artists": [
+            "Johannes Brahms",
+            "Gewandhausorchester",
+            "Riccardo Chailly"
+          ],
+          "url": "https://open.spotify.com/album/0D8FPBeT77NdsjiwuSd103"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:6jWrXbhQcKEN7Zhzh84iTL",
+            "name": "Symphony No. 1 in C Minor, Op. 68: I. Un poco sostenuto - Allegro - Meno allegro",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 926660,
+            "artists": [
+              "Johannes Brahms",
+              "Gewandhausorchester",
+              "Riccardo Chailly"
+            ]
+          },
+          {
+            "uri": "spotify:track:6WW2p40G8dUl7f6Rd70imJ",
+            "name": "Symphony No. 1 in C Minor, Op. 68: II. Andante sostenuto",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 501680,
+            "artists": [
+              "Johannes Brahms",
+              "Gewandhausorchester",
+              "Riccardo Chailly"
+            ]
+          },
+          {
+            "uri": "spotify:track:4GL7i6vDV5GpurtD84HnlI",
+            "name": "Symphony No. 1 in C Minor, Op. 68: III. Un poco allegretto e grazioso",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 264680,
+            "artists": [
+              "Johannes Brahms",
+              "Gewandhausorchester",
+              "Riccardo Chailly"
+            ]
+          },
+          {
+            "uri": "spotify:track:5G0rSV6s9wPTlW7SOP4Gzi",
+            "name": "Symphony No. 1 in C Minor, Op. 68: IV. Adagio - Piu andante - Allegro non troppo, ma con brio - Piu allegro",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 940293,
+            "artists": [
+              "Johannes Brahms",
+              "Gewandhausorchester",
+              "Riccardo Chailly"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Un poco sostenuto – Allegro",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Andante sostenuto",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Un poco allegretto e grazioso",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "section": "Adagio – Più andante – Allegro non troppo, ma con brio",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          }
+        ],
+        "total_min": 43.9,
+        "match_reason": "Brahms: The Symphonies (2013) matches the requested Chailly/Gewandhaus recording. Disc 1, tracks 1–4 contain the complete standard four-movement Symphony No. 1, totaling 43:51. Exclude disc 3, track 23, the separate original slow-movement alternative, and all other works.",
+        "warnings": [
+          "not shown in Spotify metadata: ['Gewandhausorchester Leipzig']"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "The supplied Spotify selection matches Chailly’s Decca recording with the Gewandhausorchester Leipzig, recorded at the Gewandhaus in October 2012; Spotify’s shorter orchestra name is not a conflicting credit. Presto lists the same four movements in the selected order, timed 15:26, 8:21, 4:24 and 15:40 (43:51 total), consistent with the supplied rounded durations and the complete symphony. The original first-performance Andante is listed separately as a bonus alternative, so the selected sequence matches the presumed standard published version incorporating the revised slow movement, with no evidence of missing sections.",
+          "sources": [
+            {
+              "title": "Brahms: The Symphonies — Decca 4787471, recording details and track list",
+              "url": "https://www.prestomusic.com/classical/products/8042086--brahms-the-symphonies"
+            },
+            {
+              "title": "BRAHMS The Symphonies / Riccardo Chailly — official Decca catalogue",
+              "url": "https://www.deutschegrammophon.com/en/catalogue/products/brahms-the-symphonies-riccardo-chailly-11682"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Riccardo Chailly / Gewandhausorchester Leipzig / Decca",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "not shown in Spotify metadata: ['Gewandhausorchester Leipzig']"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "The supplied Spotify selection matches Chailly’s Decca recording with the Gewandhausorchester Leipzig, recorded at the Gewandhaus in October 2012; Spotify’s shorter orchestra name is not a conflicting credit. Presto lists the same four movements in the selected order, timed 15:26, 8:21, 4:24 and 15:40 (43:51 total), consistent with the supplied rounded durations and the complete symphony. The original first-performance Andante is listed separately as a bonus alternative, so the selected sequence matches the presumed standard published version incorporating the revised slow movement, with no evidence of missing sections.",
+            "sources": [
+              {
+                "title": "Brahms: The Symphonies — Decca 4787471, recording details and track list",
+                "url": "https://www.prestomusic.com/classical/products/8042086--brahms-the-symphonies"
+              },
+              {
+                "title": "BRAHMS The Symphonies / Riccardo Chailly — official Decca catalogue",
+                "url": "https://www.deutschegrammophon.com/en/catalogue/products/brahms-the-symphonies-riccardo-chailly-11682"
+              }
+            ]
+          },
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-10-15T12:28:34+00:00"
+    }
+  ],
+  "matched_at": "2026-10-15T12:30:27+00:00"
+}

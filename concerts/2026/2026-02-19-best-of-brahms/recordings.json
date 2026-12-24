@@ -1,0 +1,944 @@
+{
+  "researched_at": "2026-12-24T02:45:51+00:00",
+  "program_hash": "656064c2e38b70da",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "Johannes Brahms",
+        "work": "Academic Festival Overture in C minor, Op. 80",
+        "version": "Complete original orchestral version (1880)",
+        "movements": [
+          "Allegro"
+        ],
+        "typical_duration_min": [
+          9,
+          11
+        ],
+        "version_notes": "A single movement incorporating four student songs, culminating in Gaudeamus igitur. The changes of tempo are internal to the overture. Exclude arrangements for piano, wind ensemble and shortened extracts. The Auckland Philharmonia programme specifies approximately 10 minutes.",
+        "duration_evidence": null,
+        "sources": [
+          {
+            "title": "Academic Festival Overture, Op. 80",
+            "url": "https://imslp.org/wiki/Academic_Festival_Overture,_Op.80_(Brahms,_Johannes)"
+          },
+          {
+            "title": "Best of Brahms — Auckland Philharmonia concert programme",
+            "url": "https://aucklandphil.nz/wp-content/uploads/AP_Q1_2026_Single_Concert_Programmes_Feb26_CS1.pdf"
+          }
+        ],
+        "live_version": {
+          "status": "unknown",
+          "reason": "official programme does not state an exact live version"
+        },
+        "structure": {
+          "kind": "sectioned"
+        },
+        "structure_required": true,
+        "selection_policy": "prelisten-identity-v2"
+      },
+      "candidates": [
+        {
+          "conductor": "Herbert Blomstedt",
+          "orchestra": "Gewandhausorchester Leipzig",
+          "soloists": [],
+          "label": "Pentatone",
+          "catalogue_no": "PTC 5186 851",
+          "recorded": "October 2019",
+          "venue": "Gewandhaus, Leipzig, Germany",
+          "release_title": "Brahms: Symphony No. 2 & Academic Festival Overture",
+          "why": "Geoffrey Molyneux hears an infectious youthful exuberance, while Classics Today particularly admires the combination of warmth and clarity. That makes this my first choice for following the transformation of the opening's subdued, mischievous impulses into a collective celebration, especially the changing relationship between the bassoons, strings and brass. The substantial Leipzig string sound gives the festivities considerable weight, with slightly less rhythmic cheek than Alsop.",
+          "sources": [
+            {
+              "title": "Johannes Brahms: Symphony No. 2, Academic Festival Overture",
+              "url": "https://www.musicweb-international.com/classrev/2021/May/Brahms-sym2-PTC5186851.htm",
+              "publication": "MusicWeb International",
+              "critic": "Geoffrey Molyneux",
+              "kind": "review",
+              "judgement": "Finds the overture vigorous, exuberant and exceptionally well played, with a palpable sense of enjoyment."
+            },
+            {
+              "title": "Blomstedt's New Brahms 2 Improves on 1",
+              "url": "https://www.classicstoday.com/review/blomstedts-new-brahms-2-improves-on-1/",
+              "publication": "Classics Today",
+              "critic": "David Hurwitz",
+              "kind": "review",
+              "judgement": "Extends his praise for the symphony's exhilarating finale to the overture and commends the recording's clarity and warmth."
+            },
+            {
+              "title": "Brahms: Symphony No. 2 & Academic Festival Overture",
+              "url": "https://www.prestomusic.com/classical/products/8896446--brahms-symphony-no-2-academic-festival-overture",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the Pentatone issue, performers and complete 9:58 overture."
+            }
+          ],
+          "completeness_risk": "Low. The complete overture occupies one 9:58 track, following Symphony No. 2.",
+          "spotify_queries": [
+            "Brahms Academic Festival Blomstedt Leipzig",
+            "Brahms Op 80 Blomstedt Gewandhaus",
+            "Blomstedt Akademische Festouvertüre Pentatone"
+          ],
+          "professional_sources": [
+            "Classics Today",
+            "MusicWeb International"
+          ]
+        },
+        {
+          "conductor": "Marin Alsop",
+          "orchestra": "London Philharmonic Orchestra",
+          "soloists": [],
+          "label": "Naxos",
+          "catalogue_no": "8.557428",
+          "recorded": "January 2004",
+          "venue": "Watford Colosseum, Watford, England",
+          "release_title": "Brahms: Symphony No. 1 / Tragic Overture / Academic Festival Overture",
+          "why": "David Hurwitz particularly admires Alsop's rhythmic articulation and the humour it releases from the familiar melodies. Try following the slightly unexpected accents underneath each tune and hearing how Brahms keeps a succession of popular songs moving as one orchestral argument. This is an especially good alternative for understanding the comedy, although the recording's prominent strings and reverberation make Blomstedt the more attractive first choice for exploring instrumental layers.",
+          "sources": [
+            {
+              "title": "Brahms: Symphony No. 1/Alsop",
+              "url": "https://www.classicstoday.com/review/review-11248/",
+              "publication": "Classics Today",
+              "critic": "David Hurwitz",
+              "kind": "review",
+              "judgement": "Praises the overture's pointed rhythmic character and humour, awarding the album 9/10 for both interpretation and sound."
+            },
+            {
+              "title": "Brahms Symphony No. 1, Tragic Overture, Academic Festival Overture",
+              "url": "https://musicweb-international.com/classRev/2005/Feb05/Brahms_Alsop_PSh.htm",
+              "publication": "MusicWeb International",
+              "critic": "Paul Shoemaker",
+              "kind": "identity",
+              "judgement": "Identifies the Watford sessions and the standard Naxos CD issue among the available audio formats."
+            },
+            {
+              "title": "Brahms: Symphony No. 1 / Tragic Overture / Academic Festival Overture",
+              "url": "https://www.naxos.com/CatalogueDetail/?id=8.557428",
+              "publication": "Naxos",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the catalogue number, orchestra, conductor and programme."
+            }
+          ],
+          "completeness_risk": "Low. Select the complete Academic Festival Overture on this album, distinguishing it from the accompanying Tragic Overture.",
+          "spotify_queries": [
+            "Brahms Academic Festival Alsop London Philharmonic",
+            "Brahms Op 80 Marin Alsop Naxos"
+          ],
+          "professional_sources": [
+            "Classics Today"
+          ]
+        }
+      ],
+      "leads": [],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Herbert Blomstedt / Gewandhausorchester Leipzig / Pentatone",
+        "why": "Geoffrey Molyneux hears an infectious youthful exuberance, while Classics Today particularly admires the combination of warmth and clarity. That makes this my first choice for following the transformation of the opening's subdued, mischievous impulses into a collective celebration, especially the changing relationship between the bassoons, strings and brass. The substantial Leipzig string sound gives the festivities considerable weight, with slightly less rhythmic cheek than Alsop.",
+        "sources": [
+          {
+            "title": "Johannes Brahms: Symphony No. 2, Academic Festival Overture",
+            "url": "https://www.musicweb-international.com/classrev/2021/May/Brahms-sym2-PTC5186851.htm",
+            "publication": "MusicWeb International",
+            "critic": "Geoffrey Molyneux",
+            "kind": "review",
+            "judgement": "Finds the overture vigorous, exuberant and exceptionally well played, with a palpable sense of enjoyment."
+          },
+          {
+            "title": "Blomstedt's New Brahms 2 Improves on 1",
+            "url": "https://www.classicstoday.com/review/blomstedts-new-brahms-2-improves-on-1/",
+            "publication": "Classics Today",
+            "critic": "David Hurwitz",
+            "kind": "review",
+            "judgement": "Extends his praise for the symphony's exhilarating finale to the overture and commends the recording's clarity and warmth."
+          },
+          {
+            "title": "Brahms: Symphony No. 2 & Academic Festival Overture",
+            "url": "https://www.prestomusic.com/classical/products/8896446--brahms-symphony-no-2-academic-festival-overture",
+            "publication": "Presto Music",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms the Pentatone issue, performers and complete 9:58 overture."
+          }
+        ],
+        "album": {
+          "id": "1DDWmlfRq7urVfiVo2nB73",
+          "name": "Brahms: Symphony No. 2 & Academic Festival Overture",
+          "release_date": "2021-04-23",
+          "artists": [
+            "Johannes Brahms",
+            "Gewandhausorchester",
+            "Herbert Blomstedt"
+          ],
+          "url": "https://open.spotify.com/album/1DDWmlfRq7urVfiVo2nB73"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:4wRbmxGyZoeIxnZzHeeVjk",
+            "name": "Academic Festival Overture in C Minor, Op. 80",
+            "disc": 1,
+            "track": 5,
+            "duration_ms": 598053,
+            "artists": [
+              "Johannes Brahms",
+              "Gewandhausorchester",
+              "Herbert Blomstedt"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Allegro",
+            "tracks": [
+              [
+                1,
+                5
+              ]
+            ]
+          }
+        ],
+        "total_min": 10.0,
+        "match_reason": "The conductor, Leipzig Gewandhausorchester, album title, 2021 release and 9:58 duration match the requested Pentatone recording. Disc 1, track 5 contains the complete single-movement orchestral overture, Op. 80. Tracks 1–4 belong to Symphony No. 2 and are excluded.",
+        "warnings": [
+          "not shown in Spotify metadata: ['Gewandhausorchester Leipzig']"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "Pentatone PTC 5186 851 confirms Herbert Blomstedt and the Gewandhausorchester Leipzig, resolving Spotify’s abbreviated orchestra credit. MusicWeb International confirms the October 2019 recording at the Gewandhaus, Leipzig. Track 5 contains the complete original orchestral overture in one 9:58 track, with all internal tempo sections in order (Allegro–Maestoso–Animato–Maestoso), matching Spotify’s rounded duration. The live edition cannot be compared from the official concert listing.",
+          "sources": [
+            {
+              "title": "Pentatone — Brahms: Symphony No. 2 & Academic Festival Overture",
+              "url": "https://www.pentatonemusic.com/product/brahms-symphony-no-2-academic-festival-overture/"
+            },
+            {
+              "title": "MusicWeb International — Johannes Brahms: Symphony No. 2, Academic Festival Overture, PTC5186851",
+              "url": "https://www.musicweb-international.com/classrev/2021/May/Brahms-sym2-PTC5186851.htm"
+            },
+            {
+              "title": "Presto Music — Brahms: Symphony No. 2 & Academic Festival Overture",
+              "url": "https://www.prestomusic.com/classical/products/8896446--brahms-symphony-no-2-academic-festival-overture"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Herbert Blomstedt / Gewandhausorchester Leipzig / Pentatone",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "not shown in Spotify metadata: ['Gewandhausorchester Leipzig']"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "Pentatone PTC 5186 851 confirms Herbert Blomstedt and the Gewandhausorchester Leipzig, resolving Spotify’s abbreviated orchestra credit. MusicWeb International confirms the October 2019 recording at the Gewandhaus, Leipzig. Track 5 contains the complete original orchestral overture in one 9:58 track, with all internal tempo sections in order (Allegro–Maestoso–Animato–Maestoso), matching Spotify’s rounded duration. The live edition cannot be compared from the official concert listing.",
+            "sources": [
+              {
+                "title": "Pentatone — Brahms: Symphony No. 2 & Academic Festival Overture",
+                "url": "https://www.pentatonemusic.com/product/brahms-symphony-no-2-academic-festival-overture/"
+              },
+              {
+                "title": "MusicWeb International — Johannes Brahms: Symphony No. 2, Academic Festival Overture, PTC5186851",
+                "url": "https://www.musicweb-international.com/classrev/2021/May/Brahms-sym2-PTC5186851.htm"
+              },
+              {
+                "title": "Presto Music — Brahms: Symphony No. 2 & Academic Festival Overture",
+                "url": "https://www.prestomusic.com/classical/products/8896446--brahms-symphony-no-2-academic-festival-overture"
+              }
+            ]
+          },
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-12-24T02:45:51+00:00"
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Johannes Brahms",
+        "work": "Concerto for Violin and Cello in A minor, Op. 102 (Double Concerto)",
+        "version": "Complete original version for violin, cello and orchestra (1887)",
+        "movements": [
+          "Allegro",
+          "Andante",
+          "Vivace non troppo"
+        ],
+        "typical_duration_min": [
+          30,
+          35
+        ],
+        "version_notes": "The opening instrumental cadenzas form part of the first movement. The Poco meno allegro belongs within the finale. Differences in pacing, particularly in the first movement, account for substantial variation between complete performances. The Auckland Philharmonia programme gives approximately 32 minutes.",
+        "duration_evidence": {
+          "range_min": 30,
+          "range_max": 35,
+          "source": {
+            "title": "Brahms: Double Concerto in A minor, Op. 102",
+            "url": "https://orchestrafinder.com/works/brahms-double-concerto-in-a-minor-op-102",
+            "verified": true
+          }
+        },
+        "sources": [
+          {
+            "title": "Best of Brahms — Auckland Philharmonia concert programme",
+            "url": "https://aucklandphil.nz/wp-content/uploads/AP_Q1_2026_Single_Concert_Programmes_Feb26_CS1.pdf"
+          }
+        ],
+        "live_version": {
+          "status": "unknown",
+          "reason": "official programme does not state an exact live version"
+        },
+        "structure": {
+          "kind": "sectioned"
+        },
+        "structure_required": true,
+        "selection_policy": "prelisten-identity-v2"
+      },
+      "candidates": [
+        {
+          "conductor": "Myung-Whun Chung",
+          "orchestra": "Gustav Mahler Jugendorchester",
+          "soloists": [
+            "Renaud Capuçon (violin)",
+            "Gautier Capuçon (cello)"
+          ],
+          "label": "Virgin Classics / Erato",
+          "catalogue_no": "3951472",
+          "recorded": "8–10 April 2007",
+          "venue": "Grosses Festspielhaus, Salzburg; Stefaniensaal, Graz; Musikverein, Vienna, Austria",
+          "release_title": "Brahms: Double Concerto & Clarinet Quintet",
+          "why": "James Inverne particularly values the brothers' conversational freedom, and Andrew Clements hears the opening cello solo gradually draw the violin and orchestra into its expressive world. I would start here because the generous pacing lets you follow exactly how two independent voices discover a shared phrase, especially when the Andante turns their dialogue into a single singing line. Fischer and Müller-Schott offer a tighter first movement, but the Capuçons' greater expressive latitude makes the changing relationship between the instruments especially rewarding.",
+          "sources": [
+            {
+              "title": "Building a Library — Brahms: Double Concerto, October 2022",
+              "url": "https://www.prestomusic.com/classical/products/7959995--brahms-double-concerto-clarinet-quintet",
+              "publication": "BBC Radio 3 — Building a Library, result documented by Presto Music",
+              "critic": null,
+              "kind": "comparative survey",
+              "judgement": "Selected as the recommended recording in the October 2022 comparison."
+            },
+            {
+              "title": "Brahms: Double Concerto & Clarinet Quintet — Gramophone reviews",
+              "url": "https://www.prestomusic.com/classical/products/7959995--brahms-double-concerto-clarinet-quintet",
+              "publication": "Gramophone, reproduced by Presto Music",
+              "critic": "James Inverne",
+              "kind": "review",
+              "judgement": "Values the exploratory chamber-music interplay and places this interpretation alongside Fischer and Müller-Schott."
+            },
+            {
+              "title": "Brahms: Double Concerto; Clarinet Quintet, Capuçon/Capuçon/Gustav Mahler JO/Chung",
+              "url": "https://www.theguardian.com/music/2007/nov/02/classicalmusicandopera.shopping2",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "Finds the performance exceptionally compelling, from the spontaneous opening cello statement through the ecstatic Andante and exuberant finale."
+            },
+            {
+              "title": "Brahms Double Concerto — Virgin Classics 3951472",
+              "url": "https://www.musicweb-international.com/classrev/2007/Nov07/Brahms_capucon_3951472.htm",
+              "publication": "MusicWeb International",
+              "critic": "Tim Perry",
+              "kind": "review",
+              "judgement": "Emphasises the bold, improvisatory opening and unsentimental character, and supplies the recording dates and venues."
+            },
+            {
+              "title": "Double Concerto in A Minor, Op. 102 — Gustav Mahler Jugendorchester",
+              "url": "https://classical.music.apple.com/be/recording/johannes-brahms-1833-pp14-693533740",
+              "publication": "Apple Music Classical",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Documents the complete three movements at 18:05, 7:48 and 8:32, totalling 34:25."
+            }
+          ],
+          "completeness_risk": "Moderate for digital editions. The complete performance lasts 34:25. Presto's download listing displays a 2:56 finale, whereas the complete Apple Music Classical listing gives 8:32. Choose the edition with all three complete movements.",
+          "spotify_queries": [
+            "Brahms Double Concerto Capuçon Chung",
+            "Renaud Gautier Capuçon Brahms Op 102",
+            "Brahms Double Concerto Gustav Mahler Jugendorchester"
+          ],
+          "professional_sources": [
+            "MusicWeb International",
+            "Presto Music",
+            "The Guardian"
+          ]
+        },
+        {
+          "conductor": "Yakov Kreizberg",
+          "orchestra": "Netherlands Philharmonic Orchestra",
+          "soloists": [
+            "Julia Fischer (violin)",
+            "Daniel Müller-Schott (cello)"
+          ],
+          "label": "Pentatone",
+          "catalogue_no": "PTC 5186 066",
+          "recorded": "December 2005",
+          "venue": "Yakult Hall, Beurs van Berlage, Amsterdam, Netherlands",
+          "release_title": "Brahms: Violin Concerto & Double Concerto",
+          "why": "BBC Music Magazine hears exceptional intensity and responsiveness, while David Hurwitz singles out the unusually equitable relationship between the soloists, despite finding their characterisation somewhat restrained. This is particularly useful for following the cello's introduction of ideas and the violin's subsequent changes of register, articulation and emphasis. The more concentrated first movement makes the architecture easier to hold in mind, although Jonathan Woolf's reservations about orchestral weight and tonal variety give the Capuçons the edge for repeated emotional discovery.",
+          "sources": [
+            {
+              "title": "Brahms: Violin Concerto & Double Concerto — Proms 2007 review",
+              "url": "https://www.prestomusic.com/classical/products/7954375--brahms-violin-concerto-double-concerto",
+              "publication": "BBC Music Magazine, reproduced by Presto Music",
+              "critic": null,
+              "kind": "review",
+              "judgement": "Awards five stars and specifically admires the Double Concerto's intensity, partnership and responsive orchestral playing."
+            },
+            {
+              "title": "Brahms: Violin Concerto & Double Concerto — Gramophone Classical Music Guide 2010",
+              "url": "https://www.prestomusic.com/classical/products/7954375--brahms-violin-concerto-double-concerto",
+              "publication": "Gramophone Classical Music Guide, reproduced by Presto Music",
+              "critic": null,
+              "kind": "review",
+              "judgement": "Highlights Müller-Schott's thematic leadership and the matching brilliance and warmth of the two performers."
+            },
+            {
+              "title": "Brahms: Violin concerto; Double concerto/Fischer",
+              "url": "https://www.classicstoday.com/review/review-13652/",
+              "publication": "Classics Today",
+              "critic": "David Hurwitz",
+              "kind": "review",
+              "judgement": "Praises the equality of the soloists and excellent sound, while finding some expressive individuality missing."
+            },
+            {
+              "title": "Brahms Violin Concerto, Double Concerto — PTC5186066",
+              "url": "https://www.musicweb-international.com/classrev/2007/june07/Brahms_Fischer_PTC5186066.htm",
+              "publication": "MusicWeb International",
+              "critic": "Jonathan Woolf",
+              "kind": "review",
+              "judgement": "Admires the cellist's sensitive responses but questions the weight of the orchestral tuttis and breadth of tonal colour."
+            }
+          ],
+          "completeness_risk": "Low. The three movements last 16:08, 7:39 and 8:16, totalling 32:03. The accompanying Violin Concerto was recorded separately in December 2006.",
+          "spotify_queries": [
+            "Brahms Double Concerto Fischer Müller-Schott",
+            "Brahms Op 102 Julia Fischer Kreizberg",
+            "Brahms Double Concerto Pentatone Netherlands"
+          ],
+          "professional_sources": [
+            "Classics Today",
+            "MusicWeb International",
+            "Presto Music"
+          ]
+        }
+      ],
+      "leads": [],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Myung-Whun Chung / Gustav Mahler Jugendorchester / Renaud Capuçon (violin), Gautier Capuçon (cello) / Virgin Classics / Erato",
+        "why": "James Inverne particularly values the brothers' conversational freedom, and Andrew Clements hears the opening cello solo gradually draw the violin and orchestra into its expressive world. I would start here because the generous pacing lets you follow exactly how two independent voices discover a shared phrase, especially when the Andante turns their dialogue into a single singing line. Fischer and Müller-Schott offer a tighter first movement, but the Capuçons' greater expressive latitude makes the changing relationship between the instruments especially rewarding.",
+        "sources": [
+          {
+            "title": "Building a Library — Brahms: Double Concerto, October 2022",
+            "url": "https://www.prestomusic.com/classical/products/7959995--brahms-double-concerto-clarinet-quintet",
+            "publication": "BBC Radio 3 — Building a Library, result documented by Presto Music",
+            "critic": null,
+            "kind": "comparative survey",
+            "judgement": "Selected as the recommended recording in the October 2022 comparison."
+          },
+          {
+            "title": "Brahms: Double Concerto & Clarinet Quintet — Gramophone reviews",
+            "url": "https://www.prestomusic.com/classical/products/7959995--brahms-double-concerto-clarinet-quintet",
+            "publication": "Gramophone, reproduced by Presto Music",
+            "critic": "James Inverne",
+            "kind": "review",
+            "judgement": "Values the exploratory chamber-music interplay and places this interpretation alongside Fischer and Müller-Schott."
+          },
+          {
+            "title": "Brahms: Double Concerto; Clarinet Quintet, Capuçon/Capuçon/Gustav Mahler JO/Chung",
+            "url": "https://www.theguardian.com/music/2007/nov/02/classicalmusicandopera.shopping2",
+            "publication": "The Guardian",
+            "critic": "Andrew Clements",
+            "kind": "review",
+            "judgement": "Finds the performance exceptionally compelling, from the spontaneous opening cello statement through the ecstatic Andante and exuberant finale."
+          },
+          {
+            "title": "Brahms Double Concerto — Virgin Classics 3951472",
+            "url": "https://www.musicweb-international.com/classrev/2007/Nov07/Brahms_capucon_3951472.htm",
+            "publication": "MusicWeb International",
+            "critic": "Tim Perry",
+            "kind": "review",
+            "judgement": "Emphasises the bold, improvisatory opening and unsentimental character, and supplies the recording dates and venues."
+          },
+          {
+            "title": "Double Concerto in A Minor, Op. 102 — Gustav Mahler Jugendorchester",
+            "url": "https://classical.music.apple.com/be/recording/johannes-brahms-1833-pp14-693533740",
+            "publication": "Apple Music Classical",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Documents the complete three movements at 18:05, 7:48 and 8:32, totalling 34:25."
+          }
+        ],
+        "album": {
+          "id": "7sWossih935oGlyNqT9Mgv",
+          "name": "Brahms: Double Concerto, Op. 102 & Clarinet Quintet, Op. 115",
+          "release_date": "2007-11-02",
+          "artists": [
+            "Johannes Brahms",
+            "Renaud Capuçon",
+            "Gautier Capuçon",
+            "Paul Meyer",
+            "Myung-Whun Chung",
+            "Gustav Mahler Jugendorchester"
+          ],
+          "url": "https://open.spotify.com/album/7sWossih935oGlyNqT9Mgv"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:7rgtw2xfq32vD35ZZ6r05U",
+            "name": "Brahms: Double Concerto for Violin and Cello in A Minor, Op. 102: I. Allegro",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 1085706,
+            "artists": [
+              "Johannes Brahms",
+              "Renaud Capuçon",
+              "Gautier Capuçon",
+              "Gustav Mahler Jugendorchester",
+              "Myung-Whun Chung"
+            ]
+          },
+          {
+            "uri": "spotify:track:7nyQdF1q9uXHxugs3J9sTb",
+            "name": "Brahms: Double Concerto for Violin and Cello in A Minor, Op. 102: II. Andante",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 475920,
+            "artists": [
+              "Johannes Brahms",
+              "Renaud Capuçon",
+              "Gautier Capuçon",
+              "Gustav Mahler Jugendorchester",
+              "Myung-Whun Chung"
+            ]
+          },
+          {
+            "uri": "spotify:track:3XigeCyh5UWugh1ttRUggf",
+            "name": "Brahms: Double Concerto for Violin and Cello in A Minor, Op. 102: III. Vivace non troppo",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 519093,
+            "artists": [
+              "Johannes Brahms",
+              "Renaud Capuçon",
+              "Gautier Capuçon",
+              "Gustav Mahler Jugendorchester",
+              "Myung-Whun Chung"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Allegro",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Andante",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Vivace non troppo",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          }
+        ],
+        "total_min": 34.7,
+        "match_reason": "The 2007 release matches all requested performers, the original album title and the Clarinet Quintet coupling. All three movements are present in order, lasting 18:05, 7:55 and 8:39, totalling 34:39. The small timing differences from the reference are consistent with a complete performance, including the full-length finale. Tracks 4–7 belong to the separate Clarinet Quintet and are excluded.",
+        "warnings": [
+          "not shown in Spotify metadata: ['Renaud Capuçon (violin)', 'Gautier Capuçon (cello)']"
+        ],
+        "evidence": {
+          "verdict": "confirmed",
+          "findings": "The Classical Source confirms Virgin Classics 3951472, recorded 8–10 April 2007, with Renaud Capuçon on violin, Gautier Capuçon on cello, and Myung-Whun Chung conducting the Gustav Mahler Jugendorchester. Spotify tracks 1–3 contain the complete original orchestral concerto in the correct order, with durations consistent with the documented 18:05, 7:48 and 8:32 movements. The selected finale is full-length, resolving the concern about Presto's shortened listing. The live edition cannot be compared from the official Auckland Philharmonia listing.",
+          "sources": [
+            {
+              "title": "Brahms’s Double Concerto & Clarinet Quintet — The Classical Source",
+              "url": "https://www.classicalsource.com/cd/brahmss-double-concerto-clarinet-quintet/"
+            },
+            {
+              "title": "Double Concerto in A Minor, Op. 102 — Apple Music Classical",
+              "url": "https://classical.music.apple.com/be/recording/johannes-brahms-1833-pp14-693533740"
+            },
+            {
+              "title": "Brahms: Double Concerto & Clarinet Quintet — Erato 3951472, Presto Music",
+              "url": "https://www.prestomusic.com/classical/products/7959995--brahms-double-concerto-clarinet-quintet"
+            }
+          ]
+        }
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Myung-Whun Chung / Gustav Mahler Jugendorchester / Renaud Capuçon (violin), Gautier Capuçon (cello) / Virgin Classics / Erato",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "not shown in Spotify metadata: ['Renaud Capuçon (violin)', 'Gautier Capuçon (cello)']"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "The Classical Source confirms Virgin Classics 3951472, recorded 8–10 April 2007, with Renaud Capuçon on violin, Gautier Capuçon on cello, and Myung-Whun Chung conducting the Gustav Mahler Jugendorchester. Spotify tracks 1–3 contain the complete original orchestral concerto in the correct order, with durations consistent with the documented 18:05, 7:48 and 8:32 movements. The selected finale is full-length, resolving the concern about Presto's shortened listing. The live edition cannot be compared from the official Auckland Philharmonia listing.",
+            "sources": [
+              {
+                "title": "Brahms’s Double Concerto & Clarinet Quintet — The Classical Source",
+                "url": "https://www.classicalsource.com/cd/brahmss-double-concerto-clarinet-quintet/"
+              },
+              {
+                "title": "Double Concerto in A Minor, Op. 102 — Apple Music Classical",
+                "url": "https://classical.music.apple.com/be/recording/johannes-brahms-1833-pp14-693533740"
+              },
+              {
+                "title": "Brahms: Double Concerto & Clarinet Quintet — Erato 3951472, Presto Music",
+                "url": "https://www.prestomusic.com/classical/products/7959995--brahms-double-concerto-clarinet-quintet"
+              }
+            ]
+          },
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-12-24T02:46:49+00:00"
+    },
+    {
+      "order": 3,
+      "spec": {
+        "composer": "Johannes Brahms",
+        "work": "Symphony No. 4 in E minor, Op. 98",
+        "version": "Complete original orchestral symphony in its published four-movement form (1885)",
+        "movements": [
+          "Allegro non troppo",
+          "Andante moderato",
+          "Allegro giocoso",
+          "Allegro energico e passionato"
+        ],
+        "typical_duration_min": [
+          37,
+          45
+        ],
+        "version_notes": "The standard published version begins directly with the first movement's descending melodic intervals. Brahms discarded an introductory passage before publication. The third movement's slower episode and the finale's concluding acceleration belong within their respective movements. The finale is a continuous set of variations culminating in a coda. The Auckland Philharmonia programme gives approximately 39 minutes.",
+        "duration_evidence": null,
+        "sources": [
+          {
+            "title": "Best of Brahms — Auckland Philharmonia concert programme",
+            "url": "https://aucklandphil.nz/wp-content/uploads/AP_Q1_2026_Single_Concert_Programmes_Feb26_CS1.pdf"
+          }
+        ],
+        "live_version": {
+          "status": "unknown",
+          "reason": "official programme does not state an exact live version"
+        },
+        "structure": {
+          "kind": "sectioned"
+        },
+        "structure_required": true,
+        "selection_policy": "prelisten-identity-v2"
+      },
+      "candidates": [
+        {
+          "conductor": "Manfred Honeck",
+          "orchestra": "Pittsburgh Symphony Orchestra",
+          "soloists": [],
+          "label": "Reference Recordings — FRESH!",
+          "catalogue_no": "FR-744",
+          "recorded": "20–22 April 2018",
+          "venue": "Heinz Hall for the Performing Arts, Pittsburgh, Pennsylvania, USA",
+          "release_title": "Brahms: Symphony No. 4; James MacMillan: Larghetto for Orchestra",
+          "why": "Erik Levi identifies two revealing decisions in Honeck's interpretation, the lingering first note and an unexpected crescendo early in the finale. They make this my first choice for discovering how seemingly tiny changes of emphasis can alter an entire movement's emotional trajectory, supported by exceptionally differentiated orchestral colours. Kleiber offers a more direct sweep, whereas Honeck's conspicuous expressive interventions invite closer examination each time the music returns.",
+          "sources": [
+            {
+              "title": "Building a Library — Brahms Symphony No. 4, October 2025",
+              "url": "https://www.prestomusic.com/classical/products/9247221--brahms-symphony-no-4-macmillan-larghetto-for-orchestra",
+              "publication": "BBC Radio 3 — Building a Library, result documented by Presto Music",
+              "critic": null,
+              "kind": "comparative survey",
+              "judgement": "Selected as the top choice for Brahms's Fourth Symphony in the October 2025 survey."
+            },
+            {
+              "title": "Brahms • James MacMillan: Symphony No. 4 etc",
+              "url": "https://www.classical-music.com/reviews/orchestral/brahms-james-macmillan-symphony-no-4-etc",
+              "publication": "BBC Music Magazine",
+              "critic": "Erik Levi",
+              "kind": "review",
+              "judgement": "Awards five stars, praising the orchestral colours, expressive articulation and unusually compelling escalation of the finale."
+            },
+            {
+              "title": "Brahms Symphony No. 4 — Reference Recordings FR744",
+              "url": "https://www.musicweb-international.com/classrev/2022/Feb/Brahms-sy4-FR744.htm",
+              "publication": "MusicWeb International",
+              "critic": "Philip R Buttall",
+              "kind": "review",
+              "judgement": "Highlights the orchestra's disciplined ensemble, legato, dynamic range and particularly fine wind playing."
+            },
+            {
+              "title": "Brahms: Symphony No. 4; MacMillan: Larghetto for Orchestra",
+              "url": "https://referencerecordings.com/recording/brahms-symphony-4-macmillan-larghetto/",
+              "publication": "Reference Recordings",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the release, conductor, orchestra and four-movement programme."
+            },
+            {
+              "title": "New Recording from Manfred Honeck and the Pittsburgh Symphony Orchestra",
+              "url": "https://www.pittsburghsymphony.org/pso_home/press-room/press-releases/2021-2022/new-recording-from-manfred-honeck-and-the-pittsburgh-symphony-orchestra",
+              "publication": "Pittsburgh Symphony Orchestra",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms the April 2018 live Brahms recording at Heinz Hall."
+            }
+          ],
+          "completeness_risk": "Low. All four movements are present, totalling 39:09. The subsequent MacMillan Larghetto is an independent work.",
+          "spotify_queries": [
+            "Brahms Symphony 4 Honeck Pittsburgh",
+            "Brahms Op 98 Manfred Honeck",
+            "Honeck Brahms MacMillan Reference Recordings"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "MusicWeb International",
+            "Presto Music"
+          ]
+        },
+        {
+          "conductor": "Carlos Kleiber",
+          "orchestra": "Wiener Philharmoniker",
+          "soloists": [],
+          "label": "Deutsche Grammophon",
+          "catalogue_no": "457 706-2",
+          "recorded": "March 1980",
+          "venue": "Grosser Saal, Musikverein, Vienna, Austria",
+          "release_title": "Brahms: Symphony No. 4 in E minor, Op. 98",
+          "why": "BBC Music Magazine admires Kleiber's combination of intellectual discipline and passion, and Gramophone identifies particularly illuminating horn and timpani detail. Follow the gathering pressure in the first movement's coda, then listen for how the third movement's accented figures and sharply defined percussion generate its swagger. Its momentum is tremendously persuasive, although Gramophone's reservations about the opening of the slow movement help explain why I would choose Honeck first for exploring the full range of emotional transitions.",
+          "sources": [
+            {
+              "title": "Building a Library — Brahms Symphony No. 4, July 2006",
+              "url": "https://www.prestomusic.com/classical/products/7924270--brahms-symphony-no-4-in-e-minor-op-98",
+              "publication": "BBC Radio 3 — Building a Library, result documented by Presto Music",
+              "critic": null,
+              "kind": "comparative survey",
+              "judgement": "Recommended as the mid-price choice in the July 2006 comparison."
+            },
+            {
+              "title": "Brahms: Symphony No. 4 — January 2012 review",
+              "url": "https://www.prestomusic.com/classical/products/7924270--brahms-symphony-no-4-in-e-minor-op-98",
+              "publication": "BBC Music Magazine, reproduced by Presto Music",
+              "critic": null,
+              "kind": "review",
+              "judgement": "Admires the performance's combination of precision, passion and intellectual control."
+            },
+            {
+              "title": "Brahms: Symphony No. 4 — Gramophone Classical Music Guide 2010",
+              "url": "https://www.prestomusic.com/classical/products/7924270--brahms-symphony-no-4-in-e-minor-op-98",
+              "publication": "Gramophone Classical Music Guide, reproduced by Presto Music",
+              "critic": null,
+              "kind": "review",
+              "judgement": "Praises the recording quality, horn prominence, cello tone and exceptionally clear scherzo detail, while questioning some expressive depth."
+            },
+            {
+              "title": "Brahms: Symphony No. 4 in E minor, Op. 98 — DG 4577062",
+              "url": "https://www.prestomusic.com/classical/products/7924270--brahms-symphony-no-4-in-e-minor-op-98",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Identifies the March 1980 Musikverein recording and its four complete tracks. The frequently cited 1981 date refers to its original release."
+            }
+          ],
+          "completeness_risk": "Low. The four movements total 39:43. Choose the Vienna Philharmonic Deutsche Grammophon studio recording, distinguishing it from Kleiber's separately issued live performances.",
+          "spotify_queries": [
+            "Brahms Symphony 4 Carlos Kleiber Vienna",
+            "Brahms Op 98 Kleiber Wiener Philharmoniker",
+            "Kleiber Brahms Fourth Deutsche Grammophon"
+          ],
+          "professional_sources": [
+            "Presto Music"
+          ]
+        }
+      ],
+      "leads": [],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Manfred Honeck / Pittsburgh Symphony Orchestra / Reference Recordings — FRESH!",
+        "why": "Erik Levi identifies two revealing decisions in Honeck's interpretation, the lingering first note and an unexpected crescendo early in the finale. They make this my first choice for discovering how seemingly tiny changes of emphasis can alter an entire movement's emotional trajectory, supported by exceptionally differentiated orchestral colours. Kleiber offers a more direct sweep, whereas Honeck's conspicuous expressive interventions invite closer examination each time the music returns.",
+        "sources": [
+          {
+            "title": "Building a Library — Brahms Symphony No. 4, October 2025",
+            "url": "https://www.prestomusic.com/classical/products/9247221--brahms-symphony-no-4-macmillan-larghetto-for-orchestra",
+            "publication": "BBC Radio 3 — Building a Library, result documented by Presto Music",
+            "critic": null,
+            "kind": "comparative survey",
+            "judgement": "Selected as the top choice for Brahms's Fourth Symphony in the October 2025 survey."
+          },
+          {
+            "title": "Brahms • James MacMillan: Symphony No. 4 etc",
+            "url": "https://www.classical-music.com/reviews/orchestral/brahms-james-macmillan-symphony-no-4-etc",
+            "publication": "BBC Music Magazine",
+            "critic": "Erik Levi",
+            "kind": "review",
+            "judgement": "Awards five stars, praising the orchestral colours, expressive articulation and unusually compelling escalation of the finale."
+          },
+          {
+            "title": "Brahms Symphony No. 4 — Reference Recordings FR744",
+            "url": "https://www.musicweb-international.com/classrev/2022/Feb/Brahms-sy4-FR744.htm",
+            "publication": "MusicWeb International",
+            "critic": "Philip R Buttall",
+            "kind": "review",
+            "judgement": "Highlights the orchestra's disciplined ensemble, legato, dynamic range and particularly fine wind playing."
+          },
+          {
+            "title": "Brahms: Symphony No. 4; MacMillan: Larghetto for Orchestra",
+            "url": "https://referencerecordings.com/recording/brahms-symphony-4-macmillan-larghetto/",
+            "publication": "Reference Recordings",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms the release, conductor, orchestra and four-movement programme."
+          },
+          {
+            "title": "New Recording from Manfred Honeck and the Pittsburgh Symphony Orchestra",
+            "url": "https://www.pittsburghsymphony.org/pso_home/press-room/press-releases/2021-2022/new-recording-from-manfred-honeck-and-the-pittsburgh-symphony-orchestra",
+            "publication": "Pittsburgh Symphony Orchestra",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms the April 2018 live Brahms recording at Heinz Hall."
+          }
+        ],
+        "album": {
+          "id": "16SFAVkyRSGCkAHBnnPnQn",
+          "name": "Brahms: Symphony No. 4 in E Minor, Op. 98 - MacMillan: Larghetto for Orchestra (Live)",
+          "release_date": "2021-10-22",
+          "artists": [
+            "Johannes Brahms",
+            "Manfred Honeck"
+          ],
+          "url": "https://open.spotify.com/album/16SFAVkyRSGCkAHBnnPnQn"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:7y8sskpFrTrqAy48MhKy5V",
+            "name": "Symphony No. 4 in E Minor, Op. 98: I. Allegro non troppo (Live)",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 755893,
+            "artists": [
+              "Johannes Brahms",
+              "Pittsburgh Symphony Orchestra",
+              "Manfred Honeck"
+            ]
+          },
+          {
+            "uri": "spotify:track:0nO9zOfzx2VmFycvVBIrS5",
+            "name": "Symphony No. 4 in E Minor, Op. 98: II. Andante moderato (Live)",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 666213,
+            "artists": [
+              "Johannes Brahms",
+              "Pittsburgh Symphony Orchestra",
+              "Manfred Honeck"
+            ]
+          },
+          {
+            "uri": "spotify:track:7CWGuIK9wJqGXipNN2PmmK",
+            "name": "Symphony No. 4 in E Minor, Op. 98: III. Allegro giocoso (Live)",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 354013,
+            "artists": [
+              "Johannes Brahms",
+              "Pittsburgh Symphony Orchestra",
+              "Manfred Honeck"
+            ]
+          },
+          {
+            "uri": "spotify:track:5hbzEju1IxO3rtzvjJTxdm",
+            "name": "Symphony No. 4 in E Minor, Op. 98: IV. Allegro energico e passionato (Live)",
+            "disc": 1,
+            "track": 4,
+            "duration_ms": 574320,
+            "artists": [
+              "Johannes Brahms",
+              "Pittsburgh Symphony Orchestra",
+              "Manfred Honeck"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Allegro non troppo",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Andante moderato",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Allegro giocoso",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "section": "Allegro energico e passionato",
+            "tracks": [
+              [
+                1,
+                4
+              ]
+            ]
+          }
+        ],
+        "total_min": 39.2,
+        "match_reason": "Exact match for the conductor, orchestra, live recording, 2021 release and MacMillan coupling. All four movements appear in order and total 39:09, matching the specified recording. Track 5 is MacMillan's separate Larghetto for Orchestra and is excluded.",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Manfred Honeck / Pittsburgh Symphony Orchestra / Reference Recordings — FRESH!",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null,
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-12-24T02:47:54+00:00"
+    }
+  ],
+  "matched_at": "2026-12-24T02:48:09+00:00"
+}

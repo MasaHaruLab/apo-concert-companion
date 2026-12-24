@@ -1,0 +1,1363 @@
+{
+  "researched_at": "2026-10-14T12:42:14+00:00",
+  "program_hash": "eea77d9858513fc7",
+  "criteria": 2,
+  "works": [
+    {
+      "order": 1,
+      "spec": {
+        "composer": "Bedřich Smetana",
+        "work": "Vltava (The Moldau), from Má vlast",
+        "version": "Complete symphonic poem in Smetana's original orchestration; the second poem of Má vlast, performed independently.",
+        "movements": [],
+        "structure": {
+          "kind": "continuous",
+          "source": {
+            "title": "National Youth Orchestra: Má vlast — Vltava, programme note by Joanna Wyld",
+            "url": "https://www.nyo.org.uk/wp-content/uploads/NYO_AscentProgramme.pdf",
+            "verified": true
+          },
+          "note": "The source identifies the poems as single-movement orchestral works. The river's successive scenes are episodes within one movement, not a standardized sequence of separate movements."
+        },
+        "typical_duration_min": [
+          11,
+          14
+        ],
+        "duration_evidence": {
+          "range_min": 11.65,
+          "range_max": 13.15,
+          "source": {
+            "title": "David A. McConnell: Review — Smetana, Má Vlast, Czech Philharmonic/Bychkov",
+            "url": "https://theclassicreview.com/album-reviews/review-smetana-ma-vlast-czech-philharmonic-semyon-bychkov/",
+            "verified": true
+          }
+        },
+        "version_notes": "The approximate 11–14-minute bracket is a practical listening estimate. The duration evidence gives the span of specific complete recordings compared by McConnell, from Kuchar's 11:39 to Bychkov's 13:09, rather than universal limits. Piano arrangements, reduced orchestrations and abridged educational editions are different identities. Playing only Vltava from a complete Má vlast album does not constitute an abridgement of Vltava. The supplied concert listing does not identify an edition; these recommendations do not establish equivalence to an unpublished concert version.",
+        "identity_source": {
+          "title": "IMSLP: Vltava, JB 1:112/2",
+          "url": "https://imslp.org/wiki/Vltava%2C%20JB%201%3A112/2%20%28Smetana%2C%20Bed%C5%99ich%29"
+        },
+        "live_version": {
+          "status": "unknown",
+          "reason": "official programme does not state an exact live version"
+        },
+        "structure_required": true,
+        "selection_policy": "prelisten-identity-v1"
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Jakub Hrůša",
+          "orchestra": "Bamberger Symphoniker",
+          "soloists": [],
+          "label": "Tudor",
+          "catalogue_no": "TUD7196",
+          "recorded": "7–8 September 2015 for Vltava; the remaining album sessions also include 21–23 March 2016.",
+          "venue": "Joseph-Keilberth-Saal, Konzerthalle Bamberg, Germany",
+          "release_title": "Smetana: Má vlast",
+          "why": "BBC Music Magazine's comparative survey praises the singing river melody and unusually delicate brass, while Graham Rickson independently singles out the moonlight episode's translucent strings and winds. On those critics' reports, I place this above Hrůša's Prague recording because it promises similarly revealing detail with greater orchestral weight, helping repeated listening connect changing colours to the river's larger journey. The trade-off is an expansive approach rather than the most headlong current; I have not independently auditioned the complete recording.",
+          "sources": [
+            {
+              "title": "Má vlast: the patriotic Czech masterpiece that the Nazis tried to ban",
+              "url": "https://www.classical-music.com/features/works/ma-vlast",
+              "publication": "BBC Music Magazine",
+              "critic": "BBC Music Magazine; individual byline not supplied",
+              "kind": "comparative survey",
+              "judgement": "Selects the Tudor recording as its top choice, emphasizing Vltava's fresh phrasing, delicate brass and audible orchestral shading."
+            },
+            {
+              "title": "Classical CDs Weekly: Debussy, Smetana, Cincinnati Symphony Orchestra",
+              "url": "https://theartsdesk.com/classical-music/classical-cds-weekly-debussy-smetana-cincinnati-symphony-orchestra",
+              "publication": "The Arts Desk",
+              "critic": "Graham Rickson",
+              "kind": "review",
+              "judgement": "Finds the performance expansive and exceptionally recorded, with particularly magical strings and soft winds in Vltava's central idyll."
+            },
+            {
+              "title": "Má vlast — Tudor Recording, TUDOR7196",
+              "url": "https://ge.nii.ac.jp/ncid/BB25976365",
+              "publication": "CiNii Books",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Library catalogue identifies the performers, catalogue number, venue and separate recording dates for poems 1–3 and 4–6."
+            }
+          ],
+          "completeness_risk": "Low: select the complete second track, Vltava, approximately 12:39. Do not confuse this with Hrůša's separate 2019 Accentus direct-to-disc recording or his 2010 Supraphon recording.",
+          "spotify_queries": [
+            "Smetana Vltava Hrusa Bamberg Tudor",
+            "Hrusa Ma Vlast 7196"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Arts Desk"
+          ]
+        },
+        {
+          "rank": 2,
+          "conductor": "Jakub Hrůša",
+          "orchestra": "Prague Philharmonia",
+          "soloists": [],
+          "label": "Supraphon",
+          "catalogue_no": "SU 4032-2",
+          "recorded": "13–14 May 2010, live",
+          "venue": "Dvořák Hall, Rudolfinum, Prague, Czech Republic",
+          "release_title": "Smetana: My Country. A Cycle of Symphonic Poems",
+          "why": "Anna Picard selected this recording in BBC Radio 3's comparative survey, and Petr Veber praises its exposed inner voices, finely judged transitions and lyrical Vltava. I place it above Bychkov for this listener because those qualities offer a particularly direct route into accompaniment, counterpoint and phrase connections, although Bychkov provides greater breadth and orchestral richness. The trade-off is the smaller string body and some congestion reported elsewhere in the cycle; this assessment synthesizes criticism rather than my own complete audition.",
+          "sources": [
+            {
+              "title": "Record Review: Smetana Má Vlast in Building a Library, 8 May 2021",
+              "url": "https://www.bbc.co.uk/programmes/m000vwn5",
+              "publication": "BBC Radio 3",
+              "critic": "Anna Picard",
+              "kind": "comparative survey",
+              "judgement": "Selects Hrůša/Prague Philharmonia, Supraphon SU 4032-2."
+            },
+            {
+              "title": "Smetana: Ma Vlast — review",
+              "url": "https://www.theguardian.com/music/2010/oct/14/smetana-va-vlast-hrusa-review",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "Finds revealing detail in Vltava but congestion at some climaxes elsewhere."
+            },
+            {
+              "title": "Bedřich Smetana — Má vlast",
+              "url": "https://www.casopisharmonie.cz/recenze/bedrich-smetana-ma-vlast/",
+              "publication": "Harmonie",
+              "critic": "Petr Veber",
+              "kind": "review",
+              "judgement": "Praises lyrical Vltava, subtle expressive transitions and a smaller ensemble that reveals inner voices and counterpoint."
+            },
+            {
+              "title": "Smetana: My Country. A Cycle of Symphonic Poems",
+              "url": "https://www.supraphon.com/album/2679",
+              "publication": "Supraphon",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms Prague Philharmonia, Hrůša and catalogue SU 4032-2; Veber's review supplies the session dates and hall."
+            }
+          ],
+          "completeness_risk": "Low: the album contains the complete poem as track 2. Prague Philharmonia is a different ensemble from the Czech Philharmonic; do not substitute a similarly titled recording.",
+          "spotify_queries": [
+            "Smetana Vltava Hrusa Prague Philharmonia",
+            "Hrusa My Country Supraphon 2010"
+          ],
+          "professional_sources": [
+            "BBC Radio 3",
+            "The Guardian"
+          ]
+        },
+        {
+          "rank": 3,
+          "conductor": "Semyon Bychkov",
+          "orchestra": "Czech Philharmonic",
+          "soloists": [],
+          "label": "Pentatone",
+          "catalogue_no": "PTC5187203",
+          "recorded": "25–29 January 2021",
+          "venue": "Dvořák Hall, Rudolfinum, Prague, Czech Republic",
+          "release_title": "Smetana: Má Vlast",
+          "why": "John Allison finds meticulous preparation compatible with spontaneity, while David A. McConnell praises the moonlight scene, rapids and engineering but questions Vltava's relatively slow flow. I rank it above Mackerras because this combination offers especially strong evidence for emotional involvement alongside carefully differentiated detail, helping the listener follow how the same river changes character. The trade-off is its broad 13:09 span, which may weaken forward motion for some listeners; these are critics' assessments and my resulting inference, not a claim of complete personal audition.",
+          "sources": [
+            {
+              "title": "Smetana: Má Vlast",
+              "url": "https://www.classical-music.com/reviews/orchestral/smetana-ma-vlast",
+              "publication": "BBC Music Magazine",
+              "critic": "John Allison",
+              "kind": "review",
+              "judgement": "Awards five stars, praising detailed musical mapping without loss of spontaneity and the orchestra's distinctive warmth."
+            },
+            {
+              "title": "Classical home listening: Má vlast with the Czech Phil; Andreas Scholl revisits Vivaldi’s Stabat Mater",
+              "url": "https://www.theguardian.com/music/2024/mar/02/classical-home-listening-smetana-ma-vlast-czech-philharmonic-semyon-bychkov-review-invocazioni-mariane-andreas-scholl-accademia-bizantina-alessandro-tampieri-vivaldi-stabat-mater",
+              "publication": "The Guardian",
+              "critic": "Fiona Maddocks",
+              "kind": "review",
+              "judgement": "Maddocks praises the orchestra's character and understanding, including vivid flute interplay in Vltava."
+            },
+            {
+              "title": "Review: Smetana — Má Vlast — Czech Philharmonic, Semyon Bychkov",
+              "url": "https://theclassicreview.com/album-reviews/review-smetana-ma-vlast-czech-philharmonic-semyon-bychkov/",
+              "publication": "The Classic Review",
+              "critic": "David A. McConnell",
+              "kind": "review",
+              "judgement": "Praises exceptional engineering, enchanting moonlight and formidable rapids, while finding the river's overall pace slightly slow."
+            },
+            {
+              "title": "Smetana: Má Vlast",
+              "url": "https://www.pentatonemusic.com/product/smetana-ma-vlast/",
+              "publication": "Pentatone",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms performers, catalogue PTC5187203, release date and the complete 13:09 Vltava track."
+            },
+            {
+              "title": "PTC5187203: original album booklet",
+              "url": "https://media.nativedsd.com/storage/nativedsd.com/wp-content/uploads/2024/03/28172921/PTC5187203.pdf",
+              "publication": "Pentatone",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms recording on 25–29 January 2021 in the Rudolfinum's Dvořák Hall."
+            }
+          ],
+          "completeness_risk": "Low: track 2 is the complete Vltava, 13:09. The 2024 release date should not be mistaken for the 2021 recording date.",
+          "spotify_queries": [
+            "Smetana Vltava Bychkov Czech Philharmonic",
+            "Bychkov Ma Vlast Pentatone 2024"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "conductor": "Rafael Kubelík",
+          "orchestra": "Czech Philharmonic Orchestra",
+          "soloists": [],
+          "label": "Supraphon",
+          "catalogue_no": "SU 1910-2",
+          "recorded": "12 May 1990, live",
+          "venue": "Smetana Hall, Municipal House, Prague, Czech Republic",
+          "release_title": "Smetana: Má vlast / My Country",
+          "why": "Smaczny's comparison identifies this specific 1990 performance as exceptionally compelling, making it an important lead for investigating emotionally intense phrasing rather than assuming clarity requires restraint. I leave it unranked because I did not secure two sufficiently substantive, independently inspected professional assessments for this exact recording.",
+          "sources": [
+            {
+              "title": "Smetana: Má vlast — Mackerras review with comparison to Kubelík 1990",
+              "url": "https://www.classical-music.com/reviews/orchestral/smetana-1",
+              "publication": "BBC Music Magazine",
+              "critic": "Jan Smaczny",
+              "kind": "review",
+              "judgement": "Uses Kubelík's post-Velvet Revolution recording as the benchmark for passionate motivation and emotional communication."
+            },
+            {
+              "title": "Smetana: Má vlast — Czech Philharmonic, Rafael Kubelík",
+              "url": "https://www.supraphonline.cz/album/227372-smetana-ma-vlast-cyklus-symfonickych-basni/cd?autoplay=1&trackId=2705469&v=1",
+              "publication": "Supraphon / Supraphonline",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms catalogue SU 1910-2, performers, recording date and Smetana Hall venue."
+            }
+          ],
+          "completeness_risk": "Low for the identified album; distinguish the Prague 1990 recording from Kubelík's Boston, Vienna, Chicago and Bavarian recordings.",
+          "spotify_queries": [
+            "Smetana Vltava Kubelik Czech Philharmonic 1990",
+            "Kubelik Ma Vlast Supraphon 1910"
+          ],
+          "what_is_unverified": "A second substantive professional review of this exact recording was not independently verified; detailed claims about its recorded instrumental separation remain insufficiently established."
+        },
+        {
+          "conductor": "Sir Roger Norrington",
+          "orchestra": "London Classical Players",
+          "soloists": [],
+          "label": "Erato",
+          "catalogue_no": "2435453015, as identified in the BBC Music Magazine survey",
+          "recorded": null,
+          "venue": null,
+          "release_title": "Smetana: Má vlast",
+          "why": "BBC Music Magazine's survey specifically praises the clarity of the opening water figures and moonlight episode on period instruments, while acknowledging reduced weight in heavily scored passages. That makes it a promising alternative perspective on instrumental dialogue, but one verified professional assessment is insufficient for admission to the ranking.",
+          "sources": [
+            {
+              "title": "Má vlast: the patriotic Czech masterpiece that the Nazis tried to ban",
+              "url": "https://www.classical-music.com/features/works/ma-vlast",
+              "publication": "BBC Music Magazine",
+              "critic": "BBC Music Magazine; individual byline not supplied",
+              "kind": "comparative survey",
+              "judgement": "Recommends its limpid lighter winds in Vltava, with reservations about orchestral mass and its suitability as a first interpretation."
+            }
+          ],
+          "completeness_risk": "The survey discusses a complete Má vlast release, but exact session details and the target reissue's track metadata were not independently confirmed.",
+          "spotify_queries": [
+            "Smetana Vltava Norrington London Classical Players",
+            "Norrington Ma Vlast Erato"
+          ],
+          "what_is_unverified": "Exact recording dates, venue and label-level reissue identity remain unconfirmed; the survey calls it a 1997 recording. A second professional publication assessing this recording was not verified."
+        },
+        {
+          "rank": 4,
+          "conductor": "Sir Charles Mackerras",
+          "orchestra": "Czech Philharmonic Orchestra",
+          "soloists": [],
+          "label": "Supraphon",
+          "catalogue_no": "SU 3465-2",
+          "recorded": "12 May 1999, live",
+          "venue": "Rudolfinum, Prague, Czech Republic, as identified by Supraphon's metadata and Mackerras's official discography",
+          "release_title": "Smetana: Má vlast. A Cycle of Symphonic Poems",
+          "why": "Mark Swed praises clarity, vibrancy and symphonic purpose, while Jan Smaczny admires the unusually audible orchestral colours but finds less emotional ignition than in Kubelík's 1990 performance. That disagreement makes this a valuable fourth choice for tracing instrumental relationships and structural direction, with a clearer reservation about emotional impact than the three recordings above. I infer its suitability from those reviews and have not independently auditioned the complete recording.",
+          "sources": [
+            {
+              "title": "SMETANA: Ma Vlast — Czech Philharmonic Orchestra; Charles Mackerras",
+              "url": "https://www.latimes.com/archives/la-xpm-2001-feb-04-ca-20853-story.html",
+              "publication": "Los Angeles Times",
+              "critic": "Mark Swed",
+              "kind": "review",
+              "judgement": "Swed praises clarity, vibrancy and gripping symphonic purpose."
+            },
+            {
+              "title": "Smetana: Má vlast",
+              "url": "https://www.classical-music.com/reviews/orchestral/smetana-1",
+              "publication": "BBC Music Magazine",
+              "critic": "Jan Smaczny",
+              "kind": "review",
+              "judgement": "Praises exceptional recorded clarity and orchestral colour, but finds the interpretation emotionally more restrained than Kubelík's 1990 account."
+            },
+            {
+              "title": "Smetana: Má vlast. Cyklus symfonických básní",
+              "url": "https://www.supraphonline.cz/album/2522-smetana-ma-vlast-cyklus-symfonickych-basni?trackId=40663",
+              "publication": "Supraphon / Supraphonline",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Confirms catalogue SU 3465-2, performers and recording metadata dated 12 May 1999 at the Rudolfinum."
+            },
+            {
+              "title": "Charles Mackerras: official discography",
+              "url": "https://charlesmackerras.com/wp-content/uploads/2016/02/mackerras-discography.pdf",
+              "publication": "Charles Mackerras official website",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Lists the live Czech Philharmonic recording of 12 May 1999 as Supraphon SU 3465-2."
+            }
+          ],
+          "completeness_risk": "Low for content: select the complete Vltava track. Published timings differ between releases and listings, approximately 11:57–12:05; that discrepancy alone does not demonstrate a cut.",
+          "spotify_queries": [
+            "Smetana Vltava Mackerras Czech Philharmonic",
+            "Mackerras Ma Vlast Supraphon 3465"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        }
+      ],
+      "policy_research": {
+        "policy": "prelisten-identity-v1",
+        "at": "2026-10-15T22:34:35+00:00",
+        "outcome": "refreshed"
+      },
+      "policy_research_history": [
+        {
+          "policy": "prelisten-identity-v1",
+          "at": "2026-10-15T22:34:35+00:00",
+          "prior_research": {
+            "spec": {
+              "composer": "Bedřich Smetana",
+              "work": "Vltava (The Moldau), No. 2 from Má vlast",
+              "key": "E minor",
+              "catalogue_no": "JB 1:112/2",
+              "version": "Complete symphonic poem in Smetana's original orchestration; inferred from the concert listing.",
+              "movements": [],
+              "typical_duration_min": [
+                11,
+                14
+              ],
+              "version_notes": [
+                "One continuous movement. Its descriptive episodes are not separate numbered movements.",
+                "The concert lists Vltava alone, not the complete six-poem Má vlast cycle.",
+                "Piano arrangements, reduced orchestrations and abridged anthology tracks are different listening material. The concert listing specifies no arrangement or cuts."
+              ],
+              "sources": [
+                {
+                  "title": "Haydn & Prokofiev — concert listing",
+                  "url": "https://aucklandphil.nz/concert/haydn-prokofiev/",
+                  "publication": "Auckland Philharmonia",
+                  "critic": null,
+                  "kind": "identity",
+                  "judgement": "Confirms the programme, performers and 19 August 2027 date; describes The Moldau as a tone poem."
+                },
+                {
+                  "title": "Vltava, JB 1:112/2",
+                  "url": "https://imslp.org/wiki/Vltava%2C%20JB%201%3A112/2%20%28Smetana%2C%20Bed%C5%99ich%29",
+                  "publication": "IMSLP",
+                  "critic": null,
+                  "kind": "identity",
+                  "judgement": "Confirms the catalogue number, E-minor key and original orchestral work."
+                }
+              ]
+            },
+            "candidates": [
+              {
+                "rank": 1,
+                "conductor": "Jakub Hrůša",
+                "orchestra": "Bamberger Symphoniker",
+                "soloists": [],
+                "label": "Tudor",
+                "catalogue_no": "7196",
+                "recorded": "September 2015 for Vltava; the remaining cycle sessions continued in March 2016",
+                "venue": "Joseph-Keilberth-Saal, Konzerthalle Bamberg, Germany",
+                "release_title": "Smetana: Má vlast",
+                "why": "I rank this above Mackerras because BBC Music Magazine's comparative recommendation and Graham Rickson's description of Vltava's delicate strings and winds jointly support both architectural understanding and emotional absorption; I have not auditioned the complete recording myself. Their assessments suggest particularly rewarding listening through the transition from flowing river music into the moonlit episode, with colour serving the unfolding narrative. The trade-off is a more cultivated, spacious character: Matthias Corvin admires the shading and phrasing but finds the wedding polka's exuberance controlled.",
+                "sources": [
+                  {
+                    "title": "Má vlast: best recordings",
+                    "url": "https://www.classical-music.com/features/works/ma-vlast",
+                    "publication": "BBC Music Magazine",
+                    "critic": "BBC Music Magazine editorial byline",
+                    "kind": "comparative survey",
+                    "judgement": "Selects Hrůša/Bamberg as its top recording, praising the handling of changing textures, moods and overall architecture."
+                  },
+                  {
+                    "title": "Classical CDs Weekly: Debussy, Smetana, Cincinnati Symphony Orchestra",
+                    "url": "https://www.theartsdesk.com/classical-music/classical-cds-weekly-debussy-smetana-cincinnati-symphony-orchestra",
+                    "publication": "The Arts Desk",
+                    "critic": "Graham Rickson",
+                    "kind": "review",
+                    "judgement": "Finds the expansive interpretation compelling and specifically admires the translucent strings and quiet winds in Vltava."
+                  },
+                  {
+                    "title": "Má vlast — Tudor 7196",
+                    "url": "https://dasorchester.de/artikel/ma-vlast/",
+                    "publication": "das Orchester",
+                    "critic": "Matthias Corvin",
+                    "kind": "review",
+                    "judgement": "Praises fine shading, woodwinds and string phrasing, while finding Vltava's wedding dance comparatively restrained."
+                  },
+                  {
+                    "title": "Smetana: Má vlast — recording details",
+                    "url": "https://www.musicweb-international.com/classrev/2017/Jan/Smetana_vlast_7196.htm",
+                    "publication": "MusicWeb International",
+                    "critic": "John Quinn",
+                    "kind": "identity",
+                    "judgement": "Confirms catalogue, venue and session months; used for identification, not counted toward professional corroboration."
+                  }
+                ],
+                "completeness_risk": "Low. Select the complete Vltava track, approximately 12:33, from Tudor 7196. Do not confuse this with Hrůša's Prague Philharmonia recording or his later Bamberg direct-to-disc release.",
+                "spotify_queries": [
+                  "Smetana Vltava Hrusa Bamberg Tudor",
+                  "Hrůša Má vlast 7196"
+                ],
+                "professional_sources": [
+                  "BBC Music Magazine",
+                  "The Arts Desk"
+                ]
+              }
+            ],
+            "leads": [
+              {
+                "rank": 2,
+                "conductor": "Sir Charles Mackerras",
+                "orchestra": "Czech Philharmonic Orchestra",
+                "soloists": [],
+                "label": "Supraphon",
+                "catalogue_no": "SU 3465-2 031",
+                "recorded": "12 May 1999, live",
+                "venue": "Rudolfinum, Prague, Czech Republic",
+                "release_title": "Smetana: Má vlast",
+                "why": "Scherzo's assessment of rhythmic definition, clear sonority and distinctive Czech orchestral colour makes this a strong complementary choice for following the river theme through its changing surroundings. Mark Swed likewise praises its clarity and symphonic direction. It follows Hrůša because the latter has stronger comparative support for this listener's priorities; Mackerras offers a more compact alternative, with less expansive contemplation.",
+                "sources": [
+                  {
+                    "title": "Smetana: Mi patria — March 2001 record review",
+                    "url": "https://scherzo.es/wp-content/uploads/2001/03/2001-03-152.pdf",
+                    "publication": "Scherzo",
+                    "critic": null,
+                    "kind": "review",
+                    "judgement": "Praises clean rhythmic execution, vigour and clear orchestral colour, comparing the interpretation with Ančerl and Kubelík."
+                  },
+                  {
+                    "title": "Smetana: Ma Vlast — Czech Philharmonic/Mackerras",
+                    "url": "https://www.latimes.com/archives/la-xpm-2001-feb-04-ca-20853-story.html",
+                    "publication": "Los Angeles Times",
+                    "critic": "Mark Swed",
+                    "kind": "review",
+                    "judgement": "Praises clarity, vibrancy and persuasive symphonic direction."
+                  },
+                  {
+                    "title": "Smetana: Má vlast — SU 3465-2",
+                    "url": "https://www.supraphonline.cz/album/2522-smetana-ma-vlast-cyklus-symfonickych-basni?trackId=40663",
+                    "publication": "Supraphon / Supraphonline",
+                    "critic": null,
+                    "kind": "identity",
+                    "judgement": "Confirms the release, orchestra, conductor, 1999 live provenance and Rudolfinum recording location."
+                  }
+                ],
+                "completeness_risk": "Low. Vltava is the second track, approximately 11:57. The approximately 76-minute album duration refers to the entire Má vlast cycle.",
+                "spotify_queries": [
+                  "Smetana Vltava Mackerras Czech Philharmonic",
+                  "Mackerras Ma vlast 1999 Supraphon"
+                ],
+                "professional_sources": [],
+                "what_is_unverified": "only 0 professional publication(s) with a working link (none); 2 required"
+              }
+            ],
+            "attempts": [
+              {
+                "tier": "candidate",
+                "rank": 1,
+                "candidate": "Jakub Hrůša / Bamberger Symphoniker / Tudor",
+                "status": "reject",
+                "failures": [
+                  "this recording was not found among the expanded Spotify results"
+                ],
+                "warnings": null,
+                "evidence": null,
+                "search_expanded": true
+              },
+              {
+                "tier": "lead",
+                "rank": 1,
+                "candidate": "Sir Charles Mackerras / Czech Philharmonic Orchestra / Supraphon",
+                "status": "reject",
+                "failures": [
+                  "this recording was not found among the expanded Spotify results"
+                ],
+                "warnings": null,
+                "evidence": null,
+                "search_expanded": true
+              }
+            ]
+          }
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 2,
+        "recording": "Jakub Hrůša / Prague Philharmonia / Supraphon",
+        "why": "Anna Picard selected this recording in BBC Radio 3's comparative survey, and Petr Veber praises its exposed inner voices, finely judged transitions and lyrical Vltava. I place it above Bychkov for this listener because those qualities offer a particularly direct route into accompaniment, counterpoint and phrase connections, although Bychkov provides greater breadth and orchestral richness. The trade-off is the smaller string body and some congestion reported elsewhere in the cycle; this assessment synthesizes criticism rather than my own complete audition.",
+        "sources": [
+          {
+            "title": "Record Review: Smetana Má Vlast in Building a Library, 8 May 2021",
+            "url": "https://www.bbc.co.uk/programmes/m000vwn5",
+            "publication": "BBC Radio 3",
+            "critic": "Anna Picard",
+            "kind": "comparative survey",
+            "judgement": "Selects Hrůša/Prague Philharmonia, Supraphon SU 4032-2."
+          },
+          {
+            "title": "Smetana: Ma Vlast — review",
+            "url": "https://www.theguardian.com/music/2010/oct/14/smetana-va-vlast-hrusa-review",
+            "publication": "The Guardian",
+            "critic": "Andrew Clements",
+            "kind": "review",
+            "judgement": "Finds revealing detail in Vltava but congestion at some climaxes elsewhere."
+          },
+          {
+            "title": "Bedřich Smetana — Má vlast",
+            "url": "https://www.casopisharmonie.cz/recenze/bedrich-smetana-ma-vlast/",
+            "publication": "Harmonie",
+            "critic": "Petr Veber",
+            "kind": "review",
+            "judgement": "Praises lyrical Vltava, subtle expressive transitions and a smaller ensemble that reveals inner voices and counterpoint."
+          },
+          {
+            "title": "Smetana: My Country. A Cycle of Symphonic Poems",
+            "url": "https://www.supraphon.com/album/2679",
+            "publication": "Supraphon",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Confirms Prague Philharmonia, Hrůša and catalogue SU 4032-2; Veber's review supplies the session dates and hall."
+          }
+        ],
+        "album": {
+          "id": "4t2HP03MF6zeNe1Gv5k91A",
+          "name": "Smetana: My Country",
+          "release_date": "2010-08-27",
+          "artists": [
+            "Bedřich Smetana",
+            "Jakub Hrůša",
+            "Prague Philharmonia"
+          ],
+          "url": "https://open.spotify.com/album/4t2HP03MF6zeNe1Gv5k91A"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:1NdoBDiqQaRpzaFmoN5GIQ",
+            "name": "My Country, JB 1:112: No. 2, Vltava",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 729333,
+            "artists": [
+              "Bedřich Smetana",
+              "Prague Philharmonia",
+              "Jakub Hrůša"
+            ]
+          }
+        ],
+        "coverage": [],
+        "total_min": 12.2,
+        "match_reason": "Smetana: My Country (2010-08-27) matches the requested conductor and orchestra. Track 1-2, My Country, JB 1:112: No. 2, Vltava (12:09), contains the complete continuous symphonic poem. The supplied Spotify metadata does not show the label, catalogue number or recording dates.",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Jakub Hrůša / Bamberger Symphoniker / Tudor",
+          "status": "reject",
+          "failures": [
+            "this recording was not found among the expanded Spotify results"
+          ],
+          "warnings": null,
+          "evidence": null,
+          "search_expanded": true
+        },
+        {
+          "tier": "candidate",
+          "rank": 2,
+          "candidate": "Jakub Hrůša / Prague Philharmonia / Supraphon",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null,
+          "search_expanded": false
+        }
+      ],
+      "last_try": "2026-10-15T22:34:52+00:00"
+    },
+    {
+      "order": 2,
+      "spec": {
+        "composer": "Joseph Haydn",
+        "work": "Symphony No. 80",
+        "key": "D minor",
+        "catalogue_no": "Hob. I:80",
+        "version": "Complete four-movement symphony in its original orchestration; inferred from the concert listing.",
+        "movements": [
+          "Allegro spiritoso",
+          "Adagio",
+          "Menuetto – Trio",
+          "Finale: Presto"
+        ],
+        "typical_duration_min": [
+          20,
+          28
+        ],
+        "version_notes": [
+          "Observance of exposition and second-half repeats substantially affects duration without changing the four-movement identity.",
+          "The concert announcement does not specify repeat policy, edition or keyboard continuo.",
+          "Period instruments and modern instruments represent performance choices, not separate compositional versions."
+        ],
+        "sources": [
+          {
+            "title": "Haydn & Prokofiev — concert listing",
+            "url": "https://aucklandphil.nz/concert/haydn-prokofiev/",
+            "publication": "Auckland Philharmonia",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Lists Symphony No. 80 without an arrangement or excerpt designation."
+          },
+          {
+            "title": "Haydn2032 — Symphony No. 80",
+            "url": "https://www.haydn2032.com/en/timeline",
+            "publication": "Joseph Haydn Stiftung / Haydn2032",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Identifies Hob. I:80 and supplies the four movements and original instrumentation."
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Ottavio Dantone",
+          "orchestra": "Accademia Bizantina",
+          "soloists": [],
+          "label": "Decca",
+          "catalogue_no": "4788837",
+          "recorded": "2015",
+          "venue": "Teatro Goldoni, Bagnacavallo, Italy",
+          "release_title": "Haydn: Symphonies Nos. 78, 79, 80 & 81",
+          "why": "I narrowly place Dantone above Antonini because Misha Donat's praise of expressive character and imaginatively varied repeats, reinforced by David Barmby's assessment of phrasing and rhetorical detail, fits repeated structural listening especially well; I have not auditioned the complete recording myself. Their accounts suggest a revealing way to hear the first movement's collision of agitation and apparently innocent dance, and the finale's rhythmic misdirection. The reservation is that Andrew Clements finds the interpretations somewhat sober, so the preference rests on articulation and unfolding detail rather than maximum dramatic volatility.",
+          "sources": [
+            {
+              "title": "Ottavio Dantone conducts Haydn Symphonies Nos 78–81",
+              "url": "https://www.classical-music.com/reviews/orchestral/ottavio-dantone-conducts-haydn-symphonies-nos-78-81",
+              "publication": "BBC Music Magazine",
+              "critic": "Misha Donat",
+              "kind": "review",
+              "judgement": "Awards five stars, praising expressive vigour and subtle variation when the observed repeats return."
+            },
+            {
+              "title": "Haydn Symphonies 78–81 — Accademia Bizantina/Ottavio Dantone",
+              "url": "https://www.artshub.com.au/news/reviews/haydn-symphonies-78-81-accademia-bizantina-ottavio-dantone-252935-2354879/",
+              "publication": "ArtsHub",
+              "critic": "David Barmby",
+              "kind": "review",
+              "judgement": "Praises lucid phrasing, rhetorical gesture, expressive range and ensemble rapport; particularly admires No. 80's Adagio."
+            },
+            {
+              "title": "Haydn: Symphonies Nos 78, 79, 80 and 81",
+              "url": "https://www.theguardian.com/music/2016/mar/02/haydn-symphonies-nos-78-79-80-and-81-review-accademia-bizantina-dantone",
+              "publication": "The Guardian",
+              "critic": "Andrew Clements",
+              "kind": "review",
+              "judgement": "Admires transparency but wants greater exuberance."
+            },
+            {
+              "title": "Haydn Symphonies 78–81 — session details",
+              "url": "https://www.musicweb-international.com/classrev/2016/Apr/DL_News_2016_5.htm",
+              "publication": "MusicWeb International",
+              "critic": "Brian Wilson",
+              "kind": "identity",
+              "judgement": "Confirms the 2015 Bagnacavallo sessions, catalogue number and approximately 26:14 duration for No. 80."
+            }
+          ],
+          "completeness_risk": "Low. All four movements and the repeats are present; approximately 26:14 is consequently plausible. Select No. 80's four tracks from the two-disc collection.",
+          "spotify_queries": [
+            "Haydn Symphony 80 Dantone",
+            "Accademia Bizantina Haydn 78 81"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine",
+            "The Guardian"
+          ]
+        }
+      ],
+      "leads": [
+        {
+          "rank": 2,
+          "conductor": "Giovanni Antonini",
+          "orchestra": "Kammerorchester Basel",
+          "soloists": [],
+          "label": "Alpha Classics",
+          "catalogue_no": "ALPHA676",
+          "recorded": "24–25 October 2016",
+          "venue": "Landgasthof Riehen, Switzerland",
+          "release_title": "Haydn 2032, Vol. 5: L'homme de génie",
+          "why": "Brian Robins hears exceptional characterisation, dramatic urgency and balance, making this an attractive alternative for understanding how Haydn lets comedy destabilise apparent tragedy. However, Bayan Northcott hears excessive pressure, piercing strings and insufficient bass, a material disagreement about the presentation of orchestral layers that prevents my placing it above Dantone. Choose it for a more insistent dramatic argument, accepting that its tonal edge may prove less comfortable during repeated scrutiny.",
+          "sources": [
+            {
+              "title": "Haydn 2032 — No. 5: L'homme de génie",
+              "url": "https://earlymusicreview.com/haydn-2032-no-5-lhomme-de-genie/",
+              "publication": "Early Music Review",
+              "critic": "Brian Robins",
+              "kind": "review",
+              "judgement": "Finds the performances exceptionally spirited and balanced, specifically praising No. 80's dramatic and comic contrasts."
+            },
+            {
+              "title": "Antonini and Basel Chamber Orchestra perform Haydn and Kraus symphonies",
+              "url": "https://www.classical-music.com/reviews/orchestral/antonini-and-basel-chamber-orchestra-perform-haydn-and-kraus-symphonies",
+              "publication": "BBC Music Magazine",
+              "critic": "Bayan Northcott",
+              "kind": "review",
+              "judgement": "Objects to hard-driven interpretation, sharp string tone and bass-light recording balance despite the four-star rating."
+            },
+            {
+              "title": "Haydn 2032 Volume 5 — recording metadata",
+              "url": "https://www.prestomusic.com/classical/products/8366613--haydn-2032-volume-5-l-homme-de-genie",
+              "publication": "Presto Music",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "Identifies ALPHA676 and assigns No. 80 specifically to the October 2016 Riehen sessions."
+            }
+          ],
+          "completeness_risk": "Low for movement completeness: all four movements are present, approximately 23:06. Repeat treatment differs from Dantone; the shorter duration does not mean a movement is missing.",
+          "spotify_queries": [
+            "Haydn 80 Antonini Basel",
+            "Haydn 2032 L'homme de genie"
+          ],
+          "professional_sources": [
+            "BBC Music Magazine"
+          ],
+          "what_is_unverified": "only 1 professional publication(s) with a working link (BBC Music Magazine); 2 required"
+        }
+      ],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Ottavio Dantone / Accademia Bizantina / Decca",
+        "why": "I narrowly place Dantone above Antonini because Misha Donat's praise of expressive character and imaginatively varied repeats, reinforced by David Barmby's assessment of phrasing and rhetorical detail, fits repeated structural listening especially well; I have not auditioned the complete recording myself. Their accounts suggest a revealing way to hear the first movement's collision of agitation and apparently innocent dance, and the finale's rhythmic misdirection. The reservation is that Andrew Clements finds the interpretations somewhat sober, so the preference rests on articulation and unfolding detail rather than maximum dramatic volatility.",
+        "sources": [
+          {
+            "title": "Ottavio Dantone conducts Haydn Symphonies Nos 78–81",
+            "url": "https://www.classical-music.com/reviews/orchestral/ottavio-dantone-conducts-haydn-symphonies-nos-78-81",
+            "publication": "BBC Music Magazine",
+            "critic": "Misha Donat",
+            "kind": "review",
+            "judgement": "Awards five stars, praising expressive vigour and subtle variation when the observed repeats return."
+          },
+          {
+            "title": "Haydn Symphonies 78–81 — Accademia Bizantina/Ottavio Dantone",
+            "url": "https://www.artshub.com.au/news/reviews/haydn-symphonies-78-81-accademia-bizantina-ottavio-dantone-252935-2354879/",
+            "publication": "ArtsHub",
+            "critic": "David Barmby",
+            "kind": "review",
+            "judgement": "Praises lucid phrasing, rhetorical gesture, expressive range and ensemble rapport; particularly admires No. 80's Adagio."
+          },
+          {
+            "title": "Haydn: Symphonies Nos 78, 79, 80 and 81",
+            "url": "https://www.theguardian.com/music/2016/mar/02/haydn-symphonies-nos-78-79-80-and-81-review-accademia-bizantina-dantone",
+            "publication": "The Guardian",
+            "critic": "Andrew Clements",
+            "kind": "review",
+            "judgement": "Admires transparency but wants greater exuberance."
+          },
+          {
+            "title": "Haydn Symphonies 78–81 — session details",
+            "url": "https://www.musicweb-international.com/classrev/2016/Apr/DL_News_2016_5.htm",
+            "publication": "MusicWeb International",
+            "critic": "Brian Wilson",
+            "kind": "identity",
+            "judgement": "Confirms the 2015 Bagnacavallo sessions, catalogue number and approximately 26:14 duration for No. 80."
+          }
+        ],
+        "album": {
+          "id": "3ZM0nLNWeTl8BgTXEvngfo",
+          "name": "Haydn: Symphonies 78, 79, 80, 81",
+          "release_date": "2016-02-05",
+          "artists": [
+            "Joseph Haydn",
+            "Accademia Bizantina",
+            "Ottavio Dantone"
+          ],
+          "url": "https://open.spotify.com/album/3ZM0nLNWeTl8BgTXEvngfo"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:3Q2C5EWt0bqQ9PC8971P72",
+            "name": "Symphony No. 80 in D Minor, Hob.I:80 - Edited H.C. Robbins Landon: 1. Allegro spiritoso",
+            "disc": 1,
+            "track": 9,
+            "duration_ms": 309874,
+            "artists": [
+              "Joseph Haydn",
+              "Accademia Bizantina",
+              "Ottavio Dantone"
+            ]
+          },
+          {
+            "uri": "spotify:track:7obIyXh6VDF7Rtq2iAnVOY",
+            "name": "Symphony No. 80 in D Minor, Hob.I:80 - Edited H.C. Robbins Landon: 2. Adagio",
+            "disc": 1,
+            "track": 10,
+            "duration_ms": 627516,
+            "artists": [
+              "Joseph Haydn",
+              "Accademia Bizantina",
+              "Ottavio Dantone"
+            ]
+          },
+          {
+            "uri": "spotify:track:75yQG3ABKpeKGR8xiolyjv",
+            "name": "Symphony No. 80 in D Minor, Hob.I:80 - Edited H.C. Robbins Landon: 3. Menuetto",
+            "disc": 1,
+            "track": 11,
+            "duration_ms": 201472,
+            "artists": [
+              "Joseph Haydn",
+              "Accademia Bizantina",
+              "Ottavio Dantone"
+            ]
+          },
+          {
+            "uri": "spotify:track:62fZcpcafEhpypqHBrgnXU",
+            "name": "Symphony No. 80 in D Minor, Hob.I:80 - Edited H.C. Robbins Landon: 4. Finale (Presto)",
+            "disc": 1,
+            "track": 12,
+            "duration_ms": 432979,
+            "artists": [
+              "Joseph Haydn",
+              "Accademia Bizantina",
+              "Ottavio Dantone"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Allegro spiritoso",
+            "tracks": [
+              [
+                1,
+                9
+              ]
+            ]
+          },
+          {
+            "section": "Adagio",
+            "tracks": [
+              [
+                1,
+                10
+              ]
+            ]
+          },
+          {
+            "section": "Menuetto – Trio",
+            "tracks": [
+              [
+                1,
+                11
+              ]
+            ]
+          },
+          {
+            "section": "Finale: Presto",
+            "tracks": [
+              [
+                1,
+                12
+              ]
+            ]
+          }
+        ],
+        "total_min": 26.2,
+        "match_reason": "The album matches the requested Dantone/Accademia Bizantina release. Tracks 9–12 contain all four movements of Symphony No. 80 in D minor, Hob. I:80, in order; the third movement is titled simply Menuetto. Other symphonies are excluded.",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "candidate",
+          "rank": 1,
+          "candidate": "Ottavio Dantone / Accademia Bizantina / Decca",
+          "status": "pass",
+          "failures": [],
+          "warnings": [],
+          "evidence": null
+        }
+      ],
+      "last_try": "2026-10-14T21:23:34+00:00"
+    },
+    {
+      "order": 3,
+      "spec": {
+        "composer": "Sergei Prokofiev",
+        "work": "Symphony-Concerto (Sinfonia concertante) for cello and orchestra",
+        "key": "E minor",
+        "catalogue_no": "Op. 125",
+        "version": "Complete final revised Symphony-Concerto, normally dated 1952; inferred from the concert's title and cello designation.",
+        "movements": [
+          "Andante",
+          "Allegro giusto",
+          "Andante con moto"
+        ],
+        "typical_duration_min": [
+          35,
+          42
+        ],
+        "version_notes": [
+          "Op. 125 substantially reworks the Cello Concerto in E minor, Op. 58; Op. 58 is a distinct work and cannot substitute for this programme item.",
+          "The intermediate revision was premiered in 1952 as Cello Concerto No. 2; further revision produced the final Symphony-Concerto, first performed after Prokofiev's death.",
+          "An alternative passage exists for the finale's disputed popular-song parody. The concert announcement does not identify its choice or any solo-part modifications.",
+          "The finale's additional tempo markings describe sections within its third movement, not additional movements."
+        ],
+        "sources": [
+          {
+            "title": "Haydn & Prokofiev — concert listing",
+            "url": "https://aucklandphil.nz/concert/haydn-prokofiev/",
+            "publication": "Auckland Philharmonia",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Identifies Sinfonia concertante as the cello-and-orchestra work played by Jean-Guihen Queyras."
+          },
+          {
+            "title": "Symphony-Concerto in E minor, Op. 125",
+            "url": "https://www.hyperion-records.co.uk/dw.asp?dc=W12533_67705",
+            "publication": "Hyperion Records",
+            "critic": null,
+            "kind": "identity",
+            "judgement": "Documents the work's relationship to Op. 58, revision history and alternative finale passage."
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "conductor": "Vassily Sinaisky",
+          "orchestra": "Rotterdam Philharmonic Orchestra",
+          "soloists": [
+            "Pieter Wispelwey（大提琴）"
+          ],
+          "label": "Channel Classics",
+          "catalogue_no": "CCS SA 27909",
+          "recorded": "2007-11",
+          "venue": "De Doelen, Rotterdam, Netherlands（现场）",
+          "release_title": "Prokofiev: Sinfonia Concertante; Tcherepnin: Suite for Cello Solo; Crumb: Sonata for Solo Cello",
+          "why": "我把它略置于 Gerhardt 之前，是因为 Gramophone 对抒情段落与情绪转换的赞赏、BBC Music Magazine 对叙事说服力的肯定，与 Cookson 所说的清楚均衡录音相互吻合，尤其适合反复追踪中乐章从温柔、怀想到焦虑与攻击性的转折。取舍是它较为宽展、情绪表达更克制；Gerhardt 的推进更紧迫，Capuçon 则更外露。",
+          "sources": [
+            {
+              "title": "Prokofiev – Sinfonia Concertante：BBC Music Magazine，2009年9月乐评摘录",
+              "url": "https://www.prestomusic.com/classical/products/7980536--prokofiev-sinfonia-concertante",
+              "publication": "BBC Music Magazine（Presto Music转载）",
+              "critic": null,
+              "kind": "review",
+              "judgement": "肯定其叙事说服力，以及温柔、怀想、攻击性与痛苦之间的转换。"
+            },
+            {
+              "title": "Prokofiev – Sinfonia Concertante：Gramophone，2009年 Awards Issue 乐评摘录",
+              "url": "https://www.prestomusic.com/classical/products/7980536--prokofiev-sinfonia-concertante",
+              "publication": "Gramophone（Presto Music转载）",
+              "critic": null,
+              "kind": "review",
+              "judgement": "认为它在竞争中格外令人享受，赞抒情主题及独奏与乐队的一致步调。"
+            },
+            {
+              "title": "Prokofiev Sinfonia Concertante：Capuçon 与 Wispelwey 比较乐评",
+              "url": "https://www.musicweb-international.com/classrev/2010/May10/Prokofiev_CCSSA27909_6944860.htm",
+              "publication": "MusicWeb International",
+              "critic": "Michael Cookson",
+              "kind": "review",
+              "judgement": "赞清楚均衡的录音与敏感控制，但个人更偏爱 Capuçon 的激情；并列明录制资料。"
+            }
+          ],
+          "completeness_risk": "低：发行收录 Op.125 全部三乐章，约40分钟；不同页面的合计时长略有出入。",
+          "spotify_queries": [
+            "Prokofiev Wispelwey Sinaisky",
+            "Wispelwey Sinfonia Concertante Rotterdam",
+            "Prokofiev Tcherepnin Crumb Wispelwey"
+          ],
+          "professional_sources": [
+            "MusicWeb International",
+            "Presto Music"
+          ]
+        },
+        {
+          "rank": 2,
+          "conductor": "Andrew Litton",
+          "orchestra": "Bergen Philharmonic Orchestra",
+          "soloists": [
+            "Alban Gerhardt（大提琴）"
+          ],
+          "label": "Hyperion",
+          "catalogue_no": "CDA67705",
+          "recorded": "2008-09-01至2008-09-05",
+          "venue": "Grieghallen, Bergen, Norway",
+          "release_title": "Prokofiev: Cello Concerto & Symphony-Concerto",
+          "why": "BBC Music Magazine 特别肯定开篇紧迫的独奏与乐队对话，以及中乐章没有因抒情插段而松弛的推进；John Quinn 同样赞其长线歌唱、乐队回应与录音，因此我把它排在 Sargent 版之前，作为更便于追踪配器色彩的选择。取舍是它的组织与控制感更鲜明，若你更看重近乎即兴的宣叙力度与灼热歌唱，下一版更有吸引力。",
+          "sources": [
+            {
+              "title": "Prokofiev – Cello Concerto & Symphony-Concerto：BBC Music Magazine，2009年10月乐评摘录",
+              "url": "https://www.prestomusic.com/classical/products/7981517--prokofiev-cello-concerto-symphony-concerto",
+              "publication": "BBC Music Magazine（Presto Music转载）",
+              "critic": null,
+              "kind": "review",
+              "judgement": "赞紧张的音乐对话、锋利的谐谑段落与不失推进的温暖抒情。"
+            },
+            {
+              "title": "Prokofiev Cello Concertos — Gerhardt, CDA67705",
+              "url": "https://www.musicweb-international.com/classrev/2010/Jan10/Prokofiev_cello_CDA67705.htm",
+              "publication": "MusicWeb International",
+              "critic": "John Quinn",
+              "kind": "review",
+              "judgement": "赞持续的歌唱线条、从容应对技巧难关、敏锐伴奏与出色录音。"
+            },
+            {
+              "title": "Prokofiev: Cello Concerto & Symphony-Concerto — CDA67705",
+              "url": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67705",
+              "publication": "Hyperion",
+              "critic": null,
+              "kind": "identity",
+              "judgement": "确认演奏阵容、目录号、2008年9月 Bergen 录制资料及终乐章旋律选择。"
+            }
+          ],
+          "completeness_risk": "低：Op.125 三乐章全曲约37分钟；同专辑另收 Op.58，播放时应选择 Symphony-Concerto 的三轨。",
+          "spotify_queries": [
+            "Prokofiev Gerhardt Litton Symphony Concerto",
+            "Gerhardt Bergen Prokofiev CDA67705"
+          ],
+          "professional_sources": [
+            "MusicWeb International",
+            "Presto Music"
+          ]
+        },
+        {
+          "rank": 3,
+          "conductor": "Sir Malcolm Sargent",
+          "orchestra": "Royal Philharmonic Orchestra",
+          "soloists": [
+            "Mstislav Rostropovich（大提琴）"
+          ],
+          "label": "EMI Classics — Great Recordings of the Century",
+          "catalogue_no": "3800132",
+          "recorded": "1957-04-15",
+          "venue": "Abbey Road Studios, London, United Kingdom",
+          "release_title": "Prokofiev: Sinfonia Concertante; Myaskovsky: Cello Concerto; Rachmaninov: Vocalise",
+          "why": "Colin Clarke 赞其炽烈强度、如歌连奏、木管独奏及恰当的协奏平衡；这些具体优点使我把它放在独奏录得较前的张汉娜版之前，而不只是因为 Rostropovich 参与过作品诞生。Stephen Greenbank 也认为它比小泽征尔合作版更动人；取舍是若你的首要目标是辨认细密的空间与音色层次，前两版的录音条件更有利。",
+          "sources": [
+            {
+              "title": "Prokofiev & Myaskovsky Cello Concertos — EMI 3800132",
+              "url": "https://www.musicweb-international.com/classrev/2007/June07/Prokofiev_3800132.htm",
+              "publication": "MusicWeb International",
+              "critic": "Colin Clarke",
+              "kind": "review",
+              "judgement": "赞强烈投入、歌唱性、木管与协奏平衡，并肯定 Ian Jones 转录；列明录制日期及地点。"
+            },
+            {
+              "title": "Rostropovich: Cellist of the Century — The Complete Warner Recordings",
+              "url": "https://www.musicweb-international.com/classrev/2017/May/Rostropovich_collection_9029589230.htm",
+              "publication": "MusicWeb International",
+              "critic": "Stephen Greenbank",
+              "kind": "review",
+              "judgement": "直接比较后，仍认为1957年 Sargent 版比后来 Ozawa 版更富激情、更吸引人。"
+            }
+          ],
+          "completeness_risk": "低：所列2007年转录发行收录三乐章全曲，约38分24秒；检索时以 Sargent 与 Royal Philharmonic 区分其他 Rostropovich 录音。",
+          "spotify_queries": [
+            "Prokofiev Rostropovich Sargent Sinfonia",
+            "Rostropovich Sargent Prokofiev Myaskovsky"
+          ],
+          "professional_sources": [
+            "MusicWeb International"
+          ]
+        },
+        {
+          "rank": 4,
+          "conductor": "Antonio Pappano",
+          "orchestra": "London Symphony Orchestra",
+          "soloists": [
+            "Han-Na Chang（大提琴）"
+          ],
+          "label": "EMI Classics（现由 Warner Classics发行）",
+          "catalogue_no": "5 57438 2",
+          "recorded": "2002-03",
+          "venue": "Studio 1, Abbey Road Studios, London, United Kingdom",
+          "release_title": "Prokofiev: Sinfonia Concertante; Cello Sonata",
+          "why": "Gramophone 赞其紧凑而热烈的构思，Terry Barfoot 则指出快速中乐章仍吐字清晰、铜管插话锋利，因此我把它排在 Capuçon 之前：它更适合从强烈刺激中抓住音乐论述的方向。评论并非一致，James Leonard 认为技巧胜过深度，而 Barfoot 也指出大提琴位置偏前；这是以鲜明独奏细节换取较少自然协奏距离感的选择。",
+          "sources": [
+            {
+              "title": "Prokofiev: Sinfonia Concertante — Gramophone Classical Music Guide 2010 乐评摘录",
+              "url": "https://www.prestomusic.com/classical/products/7925107--prokofiev-sinfonia-concertante-in-e-minor-for-cello-orchestra-op-125-etc",
+              "publication": "Gramophone（Presto Music转载）",
+              "critic": null,
+              "kind": "review",
+              "judgement": "赞紧凑热烈的整体构思，以及有呼吸、有脆弱感的抒情表达。"
+            },
+            {
+              "title": "Prokofiev — Han-Na Chang / Antonio Pappano",
+              "url": "https://www.musicweb-international.com/classrev/2003/may03/Prokofiev_chang.htm",
+              "publication": "MusicWeb International",
+              "critic": "Terry Barfoot",
+              "kind": "review",
+              "judgement": "赞结构控制、快速吐字与铜管力度，但认为独奏偏前；列明 Abbey Road 录制资料。"
+            },
+            {
+              "title": "Prokofiev: Sinfonia concertante — Han-Na Chang / Antonio Pappano",
+              "url": "https://www.allmusic.com/album/prokofiev-sinfonia-concertante-mw0001847573",
+              "publication": "AllMusic",
+              "critic": "James Leonard",
+              "kind": "review",
+              "judgement": "承认技巧出色，但认为诠释未充分揭示作品深度，与上述正面评价分歧明显。"
+            }
+          ],
+          "completeness_risk": "低：Op.125 三乐章全曲约37分01秒；专辑另含大提琴奏鸣曲 Op.119。",
+          "spotify_queries": [
+            "Prokofiev Han Na Chang Pappano",
+            "Chang Pappano Sinfonia Concertante",
+            "Prokofiev Chang London Symphony"
+          ],
+          "professional_sources": [
+            "MusicWeb International",
+            "Presto Music"
+          ]
+        },
+        {
+          "rank": 5,
+          "conductor": "Valery Gergiev",
+          "orchestra": "Orchestra of the Mariinsky Theatre",
+          "soloists": [
+            "Gautier Capuçon（大提琴）"
+          ],
+          "label": "Virgin Classics（现由 Erato发行）",
+          "catalogue_no": "50999 694486 0 7",
+          "recorded": "2008-12-24",
+          "venue": "Concert Hall of the Mariinsky Theatre, St Petersburg, Russia（现场）",
+          "release_title": "Gautier Capuçon plays Tchaikovsky & Prokofiev",
+          "why": "它值得保留为更宽广、浓烈的另一种理解：Cookson 偏爱其自发性与情绪投入，BBC Music Magazine 特别赞第一乐章弱奏弦乐营造的梦境，这些都给反复辨认情绪与音色转折提供了入口。录音被 Cookson 评价为温暖清楚，但木管稍亮、呼吸声等现场痕迹较明显；Ashley 仍觉散漫，因此在结构线索的说服力上，我把它放在前四版之后。",
+          "sources": [
+            {
+              "title": "Prokofiev Sinfonia Concertante：Capuçon 与 Wispelwey 比较乐评",
+              "url": "https://www.musicweb-international.com/classrev/2010/May10/Prokofiev_CCSSA27909_6944860.htm",
+              "publication": "MusicWeb International",
+              "critic": "Michael Cookson",
+              "kind": "review",
+              "judgement": "偏爱 Capuçon 的激情与自发性，赞温暖清楚的音响，但指出木管稍亮；列明录制资料。"
+            },
+            {
+              "title": "Gautier Capuçon plays Tchaikovsky & Prokofiev：BBC Music Magazine，2010年2月乐评摘录",
+              "url": "https://www.prestomusic.com/classical/products/7983124--gautier-capucon-plays-tchaikovsky-prokofiev",
+              "publication": "BBC Music Magazine（Presto Music转载）",
+              "critic": null,
+              "kind": "review",
+              "judgement": "赞严肃深沉的处理，尤其第一乐章弱奏弦乐与沉思的独奏。"
+            },
+            {
+              "title": "Capuçon/Mariinsky Theatre Orchestra/Gergiev: Tchaikovsky; Prokofiev",
+              "url": "https://www.theguardian.com/music/2010/feb/11/gautier-capucon-prokofiev-sinfonia-concertante-review",
+              "publication": "The Guardian",
+              "critic": "Tim Ashley",
+              "kind": "review",
+              "judgement": "赞演奏，疑结构；亦提到呼吸与哼唱声。"
+            }
+          ],
+          "completeness_risk": "低：三乐章全曲41分40秒；时长较长不能据此判为不同作品或增补版，专辑另含柴可夫斯基《洛可可主题变奏曲》。",
+          "spotify_queries": [
+            "Prokofiev Capucon Gergiev Sinfonia",
+            "Gautier Capucon Tchaikovsky Prokofiev Mariinsky",
+            "Capucon Gergiev 6944860"
+          ],
+          "professional_sources": [
+            "MusicWeb International",
+            "Presto Music",
+            "The Guardian"
+          ]
+        }
+      ],
+      "leads": [],
+      "chosen": {
+        "status": "pass",
+        "tier": "candidate",
+        "candidate_rank": 1,
+        "recording": "Vassily Sinaisky / Rotterdam Philharmonic Orchestra / Pieter Wispelwey（大提琴） / Channel Classics",
+        "why": "我把它略置于 Gerhardt 之前，是因为 Gramophone 对抒情段落与情绪转换的赞赏、BBC Music Magazine 对叙事说服力的肯定，与 Cookson 所说的清楚均衡录音相互吻合，尤其适合反复追踪中乐章从温柔、怀想到焦虑与攻击性的转折。取舍是它较为宽展、情绪表达更克制；Gerhardt 的推进更紧迫，Capuçon 则更外露。",
+        "sources": [
+          {
+            "title": "Prokofiev – Sinfonia Concertante：BBC Music Magazine，2009年9月乐评摘录",
+            "url": "https://www.prestomusic.com/classical/products/7980536--prokofiev-sinfonia-concertante",
+            "publication": "BBC Music Magazine（Presto Music转载）",
+            "critic": null,
+            "kind": "review",
+            "judgement": "肯定其叙事说服力，以及温柔、怀想、攻击性与痛苦之间的转换。"
+          },
+          {
+            "title": "Prokofiev – Sinfonia Concertante：Gramophone，2009年 Awards Issue 乐评摘录",
+            "url": "https://www.prestomusic.com/classical/products/7980536--prokofiev-sinfonia-concertante",
+            "publication": "Gramophone（Presto Music转载）",
+            "critic": null,
+            "kind": "review",
+            "judgement": "认为它在竞争中格外令人享受，赞抒情主题及独奏与乐队的一致步调。"
+          },
+          {
+            "title": "Prokofiev Sinfonia Concertante：Capuçon 与 Wispelwey 比较乐评",
+            "url": "https://www.musicweb-international.com/classrev/2010/May10/Prokofiev_CCSSA27909_6944860.htm",
+            "publication": "MusicWeb International",
+            "critic": "Michael Cookson",
+            "kind": "review",
+            "judgement": "赞清楚均衡的录音与敏感控制，但个人更偏爱 Capuçon 的激情；并列明录制资料。"
+          }
+        ],
+        "accepted_under": "owner-standard-20261006",
+        "album": {
+          "id": "7kIVUuAfASrAcP1zDFo3yr",
+          "name": "Prokofiev: Sinfonia concertante - Tcherepnin: Suite for Cello Solo - Crumb: Sonata for Solo Cello",
+          "release_date": "2009-01-01",
+          "artists": [
+            "Rotterdam Philharmonic Orchestra",
+            "Vassily Sinaisky",
+            "Pieter Wispelwey"
+          ],
+          "url": "https://open.spotify.com/album/7kIVUuAfASrAcP1zDFo3yr"
+        },
+        "tracks": [
+          {
+            "uri": "spotify:track:4cESvg7YramYpmfvuwyx7B",
+            "name": "Sinfonia concertante in E Minor, Op. 125: I. Andante",
+            "disc": 1,
+            "track": 1,
+            "duration_ms": 658706,
+            "artists": [
+              "Sergei Prokofiev",
+              "Pieter Wispelwey",
+              "Rotterdam Philharmonic Orchestra",
+              "Vassily Sinaisky"
+            ]
+          },
+          {
+            "uri": "spotify:track:5wSmcrb0pgYNzJJYdrsFT9",
+            "name": "Sinfonia concertante in E Minor, Op. 125: II. Allegro giusto",
+            "disc": 1,
+            "track": 2,
+            "duration_ms": 1126000,
+            "artists": [
+              "Sergei Prokofiev",
+              "Pieter Wispelwey",
+              "Rotterdam Philharmonic Orchestra",
+              "Vassily Sinaisky"
+            ]
+          },
+          {
+            "uri": "spotify:track:1QJ37EE2wBYvgHHiod6rEx",
+            "name": "Sinfonia concertante in E Minor, Op. 125: III. Andante con moto",
+            "disc": 1,
+            "track": 3,
+            "duration_ms": 640680,
+            "artists": [
+              "Sergei Prokofiev",
+              "Pieter Wispelwey",
+              "Rotterdam Philharmonic Orchestra",
+              "Vassily Sinaisky"
+            ]
+          }
+        ],
+        "coverage": [
+          {
+            "section": "Andante",
+            "tracks": [
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "section": "Allegro giusto",
+            "tracks": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "section": "Andante con moto",
+            "tracks": [
+              [
+                1,
+                3
+              ]
+            ]
+          }
+        ],
+        "total_min": 40.4,
+        "match_reason": "The supplied metadata matches the requested soloist, conductor, orchestra and release programme. Tracks 1–3 contain all three movements of Op. 125 in order, totalling 40:24. Tracks 4–13 are other works and are excluded. Label, catalogue number and recording date are not shown in the candidate metadata.",
+        "warnings": []
+      },
+      "attempts": [
+        {
+          "tier": "lead",
+          "rank": 1,
+          "candidate": "Andrew Litton / Bergen Philharmonic Orchestra / Alban Gerhardt / Hyperion",
+          "status": "pass",
+          "failures": [],
+          "warnings": [
+            "unverified lead (Recording identity is verified. A second professional publication's original review page was not verified; BBC Music Magazine, Gramophone and Telegraph excerpts encountered through label or retailer pages were excluded from the qualifying count.): must be confirmed from a cited source"
+          ],
+          "evidence": {
+            "verdict": "confirmed",
+            "findings": "Hyperion confirms CDA67705 as Gerhardt with Litton and the Bergen Philharmonic, recorded at Grieghallen in September 2008, matching the supplied Spotify release. Its official booklet identifies tracks 4–6 as the complete revised Symphony-Concerto Op. 125 in the selected order, with timings 9:53, 16:55 and 9:58, consistent with the supplied rounded durations. The notes identify Gerhardt’s use of the original popular-song passage within the finale; the concert specifies no alternative, so no version conflict is established. A second original professional review remains unverified, but this does not affect recording identity or completeness.",
+            "sources": [
+              {
+                "title": "Hyperion: Prokofiev — Cello Concerto & Symphony-Concerto, CDA67705",
+                "url": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67705"
+              },
+              {
+                "title": "Hyperion CDA67705 official booklet: track listing and David Nice's notes",
+                "url": "https://www.hyperion-records.co.uk/notes/67705-B.pdf"
+              }
+            ]
+          }
+        }
+      ],
+      "last_try": "2026-10-14T21:24:09+00:00",
+      "recompare": {
+        "standard": "owner-standard-20261006",
+        "at": "2026-10-21T04:24:20+00:00",
+        "previous": {
+          "recording": "Andrew Litton / Bergen Philharmonic Orchestra / Alban Gerhardt / Hyperion",
+          "album": "0SKaQV29yBGBn2eroGmTOv",
+          "why": "Santiago Martín Bermúdez praises singing virtuosity and sustained musical tension, making this a promising option for attentive listening. It remains unranked because the other favourable professional assessments located during this search were reproduced by commercial intermediaries, rather than verified on the publications' own pages. The coupling is useful for comparing Prokofiev's structural revisions, but requires care to select Op. 125."
+        },
+        "attempts": [
+          {
+            "rank": 1,
+            "candidate": "Vassily Sinaisky / Rotterdam Philharmonic Orchestra / Pieter Wispelwey（大提琴） / Channel Classics",
+            "status": "pass",
+            "failures": [],
+            "warnings": []
+          }
+        ],
+        "outcome": "replaced"
+      }
+    }
+  ],
+  "matched_at": "2026-10-15T22:36:28+00:00"
+}

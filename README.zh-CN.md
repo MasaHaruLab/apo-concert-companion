@@ -16,13 +16,13 @@
 - 这 30 场都有 Spotify 歌单。22 份是程序建的;另外 8 份是我自己动手排的,录音和指南里写的不一定是同一版。
 - 做出这些内容的程序:读乐团官网的节目单,让模型查乐评、挑录音、写资料,再到 Spotify 建歌单并逐轨核对。
 
-两件事先说清楚。研究资料、指南和选版理由是 AI 写的,附了出处,仍然可能有错。选录音靠的是乐评人的文字,AI 没有听过这些录音。
+研究资料、指南和选版理由是 AI 写的,附了出处。录音是照乐评人的文字选的,不是听出来的。
 
 和 ChatGPT 的讨论原文、我自己写的听感不在这里。程序里存讨论的部分留着,你可以用在自己的讨论上。
 
 ## 在自己电脑上看
 
-不需要任何账号或密钥。要有 Python 3.11 或更新的版本(`python3 --version` 看一下)。把仓库克隆下来,或者点 Code → Download ZIP 解压,在那个文件夹里运行:
+Python 3.11 或更新。在克隆下来的文件夹里:
 
 ```bash
 python3 -m venv .venv
@@ -40,7 +40,7 @@ python3 -m venv .venv
 
 改的是参数,不用改程序。2026 年 12 月 24 日拿四家美国乐团试过:休斯敦、俄勒冈、纽约、底特律。
 
-先照上面装好,要用 `git clone` 下来的那份。然后:
+照上面装好以后:
 
 ```bash
 .venv/bin/cm new-orchestra \
@@ -50,7 +50,7 @@ python3 -m venv .venv
 .venv/bin/cm check-site
 ```
 
-要给的是四样,都从乐团官网上抄:
+四样参数,都在乐团官网上:
 
 1. 乐团名字
 2. [时区](https://data.iana.org/time-zones/tzdb/zone1970.tab)
@@ -59,14 +59,14 @@ python3 -m venv .venv
 
 `new-orchestra` 把它们写进 `orchestra.toml`,把我的音乐会挪到 `local/previous-orchestra/`,网页换成你那家的名字。`check-site` 打开列表页和三场音乐会,用大白话说读不读得了,不用模型,也不用密钥。这两条命令,四家各用了 5 到 8 秒。
 
-没有 ❌ 了,再接上模型(下一节第 1、2 步),先读三场:
+接上模型(下一节第 1、2 步),读三场:
 
 ```bash
 .venv/bin/cm monitor --limit 3
 .venv/bin/cm serve
 ```
 
-拿这三场和官网对一遍。对得上,再运行 `.venv/bin/cm monitor` 读完整季:一场约 35 秒,30 场不到 20 分钟。研究资料、录音和歌单在那之后做,命令在下一节。这一步慢得多:休斯敦一场的研究资料花了 10 分钟,用的是你自己的模型额度。
+`.venv/bin/cm monitor` 读完整季,一场约 35 秒。研究资料、录音和歌单的命令在下一节;休斯敦一场的研究资料花了 10 分钟。
 
 `orchestra.toml` 里其余的都可以不填,每一项旁边有说明:只跟哪几个系列、场地、中文名、乐季从几月开始。
 
@@ -81,9 +81,9 @@ python3 -m venv .venv
 - **芝加哥**:填 `https://chicagosymphony.org/concerts-tickets/on-stage/chicago-symphony-orchestra/`,旧的 `cso.org` 会被拦下。这一页只列最近的几场,那天是 8 场。
 - **洛杉矶**:填乐季页 `https://www.laphil.com/campaigns/walt-disney-concert-hall-202627`,单场网址从这一页的链接里抄(开头得是 `https://laphil.mybasker.com/events/instances/`,别的是音乐节介绍页)。列出 12 场,不是整季,缺的写进 `explicit_urls`。
 
-三家抽的三场都读得到,再往后我没有做。
+三家抽的三场都读得到,后面的步骤没试。
 
-旧金山把程序送进排队页,明尼苏达回 403,亚特兰大回 406,匹兹堡的单场页回 403。这四家要用存网页的办法,我没有替哪一家走完过。
+旧金山把程序送进排队页,明尼苏达回 403,亚特兰大回 406,匹兹堡的单场页回 403。这四家可以用存网页的办法,没试。
 
 ### 换了也不会变的
 
@@ -93,12 +93,12 @@ python3 -m venv .venv
 
 ## 接自己的 Spotify 和模型
 
-想让它替你挑录音、建歌单,才需要这一步。
+用来挑录音、写资料、建歌单。
 
 1. `cp config.example.toml config.toml`,改 `config.toml`。这个文件不会进 git。
-2. **模型**:`[llm]` 里的 `backend` 三选一。`claude_cli` 用本机登录好的 Claude Code,`codex` 用本机登录好的 Codex,`anthropic_api` 用 API 密钥(按量收费)。
-3. **Spotify**:账号要是 Premium 会员,Spotify 的 Web API [要求这个](https://developer.spotify.com/documentation/web-api/concepts/apps)。在 [Spotify 开发者后台](https://developer.spotify.com/dashboard) 建一个应用,Redirect URI 填 `http://127.0.0.1:8888/callback`。
-4. 密钥写进 `~/.config/concert-master/secrets.env`,不要写进仓库:
+2. **模型**:`[llm]` 里的 `backend` 三选一。`claude_cli` 用 Claude Code,`codex` 用 Codex,`anthropic_api` 用 API 密钥。
+3. **Spotify**:在[开发者后台](https://developer.spotify.com/dashboard)建一个应用,Redirect URI 填 `http://127.0.0.1:8888/callback`。Spotify 的 Web API [只对 Premium 账号开放](https://developer.spotify.com/documentation/web-api/concepts/apps)。
+4. 密钥写在 `~/.config/concert-master/secrets.env`:
 
    ```
    SPOTIFY_CLIENT_ID=你的
@@ -139,4 +139,4 @@ tests/         自带测试
 
 程序是 [MIT](LICENSE)。文字内容是 [CC BY-NC 4.0](CONTENT-LICENSE.md):可以转载、改编,要署名,不能拿去卖。
 
-这是个人项目,和 Auckland Philharmonia、Spotify 都没有关系。时间、场地和票务以[乐团官网](https://aucklandphil.nz)为准。
+这是个人项目,和 Auckland Philharmonia、Spotify 都没有关系。时间、场地和票务见[乐团官网](https://aucklandphil.nz)。

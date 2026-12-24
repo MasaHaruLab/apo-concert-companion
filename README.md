@@ -16,13 +16,13 @@ Listening preparation for Auckland Philharmonia (APO) concerts. Each concert has
 - The same 30 have a Spotify playlist. The program built 22 of them. I made the other eight by hand, and their recordings may differ from the ones in the guide.
 - The program that produced all this. It reads the orchestra's concert pages, has a model search reviews, pick recordings and write the notes, then builds the Spotify playlist and checks it track by track.
 
-Two things to know. The notes, guides and recording choices were written by AI. Sources are listed, and there can still be mistakes. The recordings were picked from what critics wrote; the AI has not heard them.
+The notes, guides and recording choices are written by AI, with sources listed. The recordings are picked from what critics wrote, not by listening.
 
 My discussions with ChatGPT and my own notes after concerts are not included. The code that saves discussions is here for you to use on your own.
 
 ## Run it on your computer
 
-No account or key needed. You need Python 3.11 or newer (check with `python3 --version`). Clone the repository, or use Code → Download ZIP, then run this inside the folder:
+Python 3.11 or newer. In the cloned folder:
 
 ```bash
 python3 -m venv .venv
@@ -38,9 +38,9 @@ For a static copy you can host anywhere, run `.venv/bin/cm site` and look in `lo
 
 ## Use it for your orchestra
 
-You change settings, not code. Tried on 24 December 2026 with four American orchestras: Houston, Oregon, New York and Detroit.
+Settings only, no code. Tried on 24 December 2026 with four American orchestras: Houston, Oregon, New York and Detroit.
 
-First install it as above, from a `git clone` copy. Then:
+After the install above:
 
 ```bash
 .venv/bin/cm new-orchestra \
@@ -50,7 +50,7 @@ First install it as above, from a `git clone` copy. Then:
 .venv/bin/cm check-site
 ```
 
-You give four things, all copied from the orchestra's website:
+The four settings, from the orchestra's website:
 
 1. the orchestra's name
 2. its [time zone](https://data.iana.org/time-zones/tzdb/zone1970.tab)
@@ -59,14 +59,14 @@ You give four things, all copied from the orchestra's website:
 
 `new-orchestra` writes them to `orchestra.toml`, moves my concerts to `local/previous-orchestra/`, and puts your orchestra's name on the page. `check-site` opens the listing and three concerts and says in plain words whether they can be read. It uses no model and no key. The two commands took 5 to 8 seconds for each of the four orchestras.
 
-When there is no ❌ left, connect a model (next section, steps 1 and 2) and read three concerts:
+With a model connected (next section, steps 1 and 2), read three concerts:
 
 ```bash
 .venv/bin/cm monitor --limit 3
 .venv/bin/cm serve
 ```
 
-Compare the three with the orchestra's own pages. If they are right, run `.venv/bin/cm monitor` for the rest of the season: about 35 seconds a concert, so 30 concerts take under 20 minutes. Research notes, recordings and playlists come after that, with the commands in the next section. They take much longer: the research notes for one Houston concert took 10 minutes, and use your model's quota.
+`.venv/bin/cm monitor` reads the whole season, about 35 seconds a concert. Research notes, recordings and playlists use the commands in the next section; the research notes for one Houston concert took 10 minutes.
 
 Everything else in `orchestra.toml` is optional and explained there: which series to follow, the hall, a Chinese name, the month your season starts.
 
@@ -81,9 +81,9 @@ Three orchestras whose calendar page did not work, and what `check-site` could r
 - **Chicago**: give `https://chicagosymphony.org/concerts-tickets/on-stage/chicago-symphony-orchestra/`. The old `cso.org` address is refused. That page lists only the next concerts, 8 on that day.
 - **Los Angeles**: give the season page, `https://www.laphil.com/campaigns/walt-disney-concert-hall-202627`, and copy a concert's address from a link on it (one that starts with `https://laphil.mybasker.com/events/instances/`; the others there are festival pages). 12 concerts listed, not the whole season. Add others in `explicit_urls`.
 
-For each, the three concerts it opened were readable. I went no further with them.
+For each, the three concerts it opened were readable. Later steps were not tried.
 
-San Francisco sent programs to a waiting room, Minnesota answered 403, Atlanta 406, and Pittsburgh's concert pages 403. Those four need the saved page. I have not taken any of them through.
+San Francisco sent programs to a waiting room, Minnesota answered 403, Atlanta 406, and Pittsburgh's concert pages 403. For those four there is the saved page, not tried.
 
 ### What stays as it is
 
@@ -93,12 +93,12 @@ San Francisco sent programs to a waiting room, Minnesota answered 403, Atlanta 4
 
 ## Connect your own Spotify and model
 
-You only need this if you want it to pick recordings and build playlists for you.
+For picking recordings, writing the notes and building playlists.
 
 1. `cp config.example.toml config.toml`, then edit `config.toml`. Git ignores this file.
-2. **Model**: set `backend` under `[llm]`. `claude_cli` uses Claude Code signed in on your machine, `codex` uses the Codex CLI signed in on your machine, and `anthropic_api` uses an API key and is billed by usage.
-3. **Spotify**: you need a Premium account; Spotify [requires it](https://developer.spotify.com/documentation/web-api/concepts/apps) for its Web API. Create an app in the [Spotify developer dashboard](https://developer.spotify.com/dashboard) with the redirect URI `http://127.0.0.1:8888/callback`.
-4. Put the keys in `~/.config/concert-master/secrets.env`, never in the repository:
+2. **Model**: set `backend` under `[llm]`. `claude_cli` uses Claude Code, `codex` uses the Codex CLI, `anthropic_api` uses an API key.
+3. **Spotify**: an app from the [developer dashboard](https://developer.spotify.com/dashboard), redirect URI `http://127.0.0.1:8888/callback`. Spotify's Web API is [for Premium accounts](https://developer.spotify.com/documentation/web-api/concepts/apps).
+4. Keys go in `~/.config/concert-master/secrets.env`:
 
    ```
    SPOTIFY_CLIENT_ID=yours
@@ -141,4 +141,4 @@ All in Chinese.
 
 The program is [MIT](LICENSE). The written content is [CC BY-NC 4.0](CONTENT-LICENSE.md): you may republish and adapt it with credit, but not sell it.
 
-This is a personal project with no connection to Auckland Philharmonia or Spotify. Check the [orchestra's website](https://aucklandphil.nz) for times, venues and tickets.
+This is a personal project with no connection to Auckland Philharmonia or Spotify. Times, venues and tickets are on the [orchestra's website](https://aucklandphil.nz).
